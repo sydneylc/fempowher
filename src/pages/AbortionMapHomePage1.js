@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect, useMemo } from 'https://esm.sh/react@18.3.1';
-import { renderSubpageBackButton } from './PregnancyHomePage.js?v=291';
-import { isRtlLanguage } from '../data/translations.js?v=291';
+import { renderSubpageBackButton } from './PregnancyHomePage.js?v=292';
+import { isRtlLanguage } from '../data/translations.js?v=292';
 import {
   ABORTION_MAP_CANVAS_WIDTH,
   ABORTION_MAP_CANVAS_HEIGHT,
@@ -12,8 +12,11 @@ import {
   WIKIPEDIA_US_STATES_DATA,
   WIKIPEDIA_CANADA_PROVINCES_DATA,
   WIKIPEDIA_AUSTRALIA_STATES_DATA,
-  WIKIPEDIA_EUROPE_TERM_LIMITS_DATA
-} from '../data/abortionMapWorldData.js?v=291';
+  WIKIPEDIA_EUROPE_TERM_LIMITS_DATA,
+  US_STATE_SVG_POLYGONS,
+  CANADA_PROVINCE_SVG_POLYGONS,
+  AUSTRALIA_STATE_SVG_POLYGONS
+} from '../data/abortionMapWorldData.js?v=292';
 
 const h = React.createElement;
 
@@ -371,6 +374,57 @@ export default function AbortionMapHomePage1({
     );
   };
 
+  const showStateOrProvinceBubble = (statePoly, parentCountryLabel, targetEl, pinned = false) => {
+    if (!statePoly) return;
+    const lvlObj = levelByNum[statePoly.level] || ABORTION_ACCESS_LEVELS[2];
+    const isPermittedElective = statePoly.level <= 4;
+    showFaceTimeWordBubble(
+      {
+        kind: 'subregion_state',
+        countryName: parentCountryLabel,
+        title: `${statePoly.name} (${statePoly.code})`,
+        whoRegionLabel: parentCountryLabel,
+        level: statePoly.level,
+        levelBadgeText: translateLevelShortLabel(lvlObj),
+        colorHex: lvlObj.colorHex,
+        summaryText: statePoly.status,
+        gestationalLimit: statePoly.gestationalLimit,
+        isPermittedElective
+      },
+      targetEl,
+      pinned,
+      false
+    );
+  };
+
+  const handleSelectRegionalSubMap = (regionId) => {
+    const next = activeRegionalSubMap === regionId ? 'none' : regionId;
+    setActiveRegionalSubMap(next);
+    setWordBubble(null);
+    if (next === 'us') {
+      setActiveRegionPreset('custom');
+      setSelectedCountryName('United States of America');
+      setZoom(3.4);
+      setPan({ x: 388, y: 102 });
+    } else if (next === 'canada') {
+      setActiveRegionPreset('custom');
+      setSelectedCountryName('Canada');
+      setZoom(2.85);
+      setPan({ x: 365, y: 190 });
+    } else if (next === 'europe') {
+      setActiveRegionPreset('europe');
+      setZoom(3.15);
+      setPan({ x: 30, y: 165 });
+    } else if (next === 'australia') {
+      setActiveRegionPreset('custom');
+      setSelectedCountryName('Australia');
+      setZoom(3.6);
+      setPan({ x: -435, y: -195 });
+    } else {
+      handleRegionPreset(REGION_PRESETS[0]);
+    }
+  };
+
   const showLevelKeyBubble = (lvlObj, targetEl, pinned = false) => {
     if (!lvlObj) return;
     const matchingCountriesCount = ABORTION_MAP_COUNTRIES.filter(
@@ -556,8 +610,8 @@ export default function AbortionMapHomePage1({
             )
         ),
 
-        // Sub-header pill badge for Country Bubble
-        wordBubble.kind === 'country' &&
+        // Sub-header pill badge for Country or State/Province Bubble
+        (wordBubble.kind === 'country' || wordBubble.kind === 'subregion_state') &&
           h(
             'div',
             { className: 'flex flex-wrap items-center justify-center gap-1.5 mb-2' },
@@ -570,6 +624,18 @@ export default function AbortionMapHomePage1({
               },
               wordBubble.levelBadgeText
             ),
+            wordBubble.gestationalLimit &&
+              h(
+                'span',
+                {
+                  className: `px-2 py-0.5 rounded-full border text-[10px] font-black ${
+                    wordBubble.isPermittedElective
+                      ? 'bg-[#DCFCE7] border-[#15803D] text-[#052E16]'
+                      : 'bg-[#FEE2E2] border-[#B91C1C] text-[#7F1D1D]'
+                  }`
+                },
+                wordBubble.gestationalLimit
+              ),
             wordBubble.whoRegionLabel &&
               h(
                 'span',
@@ -1176,11 +1242,16 @@ export default function AbortionMapHomePage1({
               }
             }),
 
-            // 1. Traced Sovereign Country Polygons (from user's world map image)
+            // 1. Traced Sovereign Country Polygons (excluding USA mainland/Alaska, Canada, and Australia which are rendered as state-by-state and province-by-province polygons right on the map!)
             h(
               'g',
               { id: 'AbortionMapCountryPolygonsLayer' },
-              ABORTION_MAP_SVG_POLYGONS.map((poly) => {
+              ABORTION_MAP_SVG_POLYGONS.filter(
+                (poly) =>
+                  poly.country !== 'United States of America' &&
+                  poly.country !== 'Canada' &&
+                  poly.country !== 'Australia'
+              ).map((poly) => {
                 const cObj = countryByName[poly.country];
                 const lvlNum = cObj ? cObj.level : 7;
                 const lvlObj = levelByNum[lvlNum] || ABORTION_ACCESS_LEVELS[6];
@@ -1214,6 +1285,178 @@ export default function AbortionMapHomePage1({
                   }
                 });
               })
+            ),
+
+            // 1B. UNITED STATES STATE-BY-STATE POLYGONS (Visible at ALL zoom levels so Texas, Arkansas, Florida, etc. are colored Red/Dark Red right on the world map while California, New York, Colorado, etc. are Green!)
+            h(
+              'g',
+              { id: 'AbortionMapUSStatePolygonsLayer' },
+              US_STATE_SVG_POLYGONS.map((stPoly) => {
+                const lvlObj = levelByNum[stPoly.level] || ABORTION_ACCESS_LEVELS[2];
+                const isLevelVisible = visibleLevels[stPoly.level] !== false;
+                const hoverId = `US_${stPoly.code}`;
+                const isHovered = hoveredCountryName === hoverId;
+
+                return h('path', {
+                  key: `us-state-poly-${stPoly.code}`,
+                  d: stPoly.d,
+                  fill: isLevelVisible ? lvlObj.colorHex : '#D1D5DB',
+                  fillOpacity: isLevelVisible ? 1 : 0.45,
+                  stroke: '#000000',
+                  strokeWidth: isHovered ? 1.8 / Math.sqrt(zoom) : 0.72 / Math.sqrt(zoom),
+                  strokeLinejoin: 'round',
+                  className: 'cursor-pointer',
+                  onMouseEnter: (e) => {
+                    setHoveredCountryName(hoverId);
+                    showStateOrProvinceBubble(
+                      stPoly,
+                      tr('abortionSubMapUSPlain', 'United States'),
+                      e.currentTarget,
+                      false
+                    );
+                  },
+                  onMouseLeave: () => {
+                    setHoveredCountryName((prev) => (prev === hoverId ? null : prev));
+                    scheduleHideWordBubble();
+                  },
+                  onClick: (e) => {
+                    e.stopPropagation();
+                    setSelectedCountryName('United States of America');
+                    showStateOrProvinceBubble(
+                      stPoly,
+                      tr('abortionSubMapUSPlain', 'United States'),
+                      e.currentTarget,
+                      true
+                    );
+                  }
+                });
+              }),
+              // Bold outer national border around the United States so the country boundary stays crisp
+              ABORTION_MAP_SVG_POLYGONS.filter((p) => p.country === 'United States of America').map((p) =>
+                h('path', {
+                  key: `us-outer-border-${p.id}`,
+                  d: p.d,
+                  fill: 'none',
+                  stroke: '#000000',
+                  strokeWidth: 1.5 / Math.sqrt(zoom),
+                  strokeLinejoin: 'round',
+                  style: { pointerEvents: 'none' }
+                })
+              )
+            ),
+
+            // 1C. CANADA PROVINCE-BY-PROVINCE POLYGONS (Visible at ALL zoom levels with provincial gestational week coloring)
+            h(
+              'g',
+              { id: 'AbortionMapCanadaProvincePolygonsLayer' },
+              CANADA_PROVINCE_SVG_POLYGONS.map((prPoly) => {
+                const lvlObj = levelByNum[prPoly.level] || ABORTION_ACCESS_LEVELS[0];
+                const isLevelVisible = visibleLevels[prPoly.level] !== false;
+                const hoverId = `CA_${prPoly.code}`;
+                const isHovered = hoveredCountryName === hoverId;
+
+                return h('path', {
+                  key: `ca-prov-poly-${prPoly.code}`,
+                  d: prPoly.d,
+                  fill: isLevelVisible ? lvlObj.colorHex : '#D1D5DB',
+                  fillOpacity: isLevelVisible ? 1 : 0.45,
+                  stroke: '#000000',
+                  strokeWidth: isHovered ? 1.8 / Math.sqrt(zoom) : 0.72 / Math.sqrt(zoom),
+                  strokeLinejoin: 'round',
+                  className: 'cursor-pointer',
+                  onMouseEnter: (e) => {
+                    setHoveredCountryName(hoverId);
+                    showStateOrProvinceBubble(
+                      prPoly,
+                      tr('abortionSubMapCanadaPlain', 'Canada'),
+                      e.currentTarget,
+                      false
+                    );
+                  },
+                  onMouseLeave: () => {
+                    setHoveredCountryName((prev) => (prev === hoverId ? null : prev));
+                    scheduleHideWordBubble();
+                  },
+                  onClick: (e) => {
+                    e.stopPropagation();
+                    setSelectedCountryName('Canada');
+                    showStateOrProvinceBubble(
+                      prPoly,
+                      tr('abortionSubMapCanadaPlain', 'Canada'),
+                      e.currentTarget,
+                      true
+                    );
+                  }
+                });
+              }),
+              ABORTION_MAP_SVG_POLYGONS.filter((p) => p.country === 'Canada').map((p) =>
+                h('path', {
+                  key: `ca-outer-border-${p.id}`,
+                  d: p.d,
+                  fill: 'none',
+                  stroke: '#000000',
+                  strokeWidth: 1.5 / Math.sqrt(zoom),
+                  strokeLinejoin: 'round',
+                  style: { pointerEvents: 'none' }
+                })
+              )
+            ),
+
+            // 1D. AUSTRALIA STATE-BY-STATE POLYGONS (Visible at ALL zoom levels with state gestational week coloring)
+            h(
+              'g',
+              { id: 'AbortionMapAustraliaStatePolygonsLayer' },
+              AUSTRALIA_STATE_SVG_POLYGONS.map((auPoly) => {
+                const lvlObj = levelByNum[auPoly.level] || ABORTION_ACCESS_LEVELS[1];
+                const isLevelVisible = visibleLevels[auPoly.level] !== false;
+                const hoverId = `AU_${auPoly.code}`;
+                const isHovered = hoveredCountryName === hoverId;
+
+                return h('path', {
+                  key: `au-state-poly-${auPoly.code}`,
+                  d: auPoly.d,
+                  fill: isLevelVisible ? lvlObj.colorHex : '#D1D5DB',
+                  fillOpacity: isLevelVisible ? 1 : 0.45,
+                  stroke: '#000000',
+                  strokeWidth: isHovered ? 1.8 / Math.sqrt(zoom) : 0.75 / Math.sqrt(zoom),
+                  strokeLinejoin: 'round',
+                  className: 'cursor-pointer',
+                  onMouseEnter: (e) => {
+                    setHoveredCountryName(hoverId);
+                    showStateOrProvinceBubble(
+                      auPoly,
+                      tr('abortionSubMapAustraliaPlain', 'Australia'),
+                      e.currentTarget,
+                      false
+                    );
+                  },
+                  onMouseLeave: () => {
+                    setHoveredCountryName((prev) => (prev === hoverId ? null : prev));
+                    scheduleHideWordBubble();
+                  },
+                  onClick: (e) => {
+                    e.stopPropagation();
+                    setSelectedCountryName('Australia');
+                    showStateOrProvinceBubble(
+                      auPoly,
+                      tr('abortionSubMapAustraliaPlain', 'Australia'),
+                      e.currentTarget,
+                      true
+                    );
+                  }
+                });
+              }),
+              ABORTION_MAP_SVG_POLYGONS.filter((p) => p.country === 'Australia').map((p) =>
+                h('path', {
+                  key: `au-outer-border-${p.id}`,
+                  d: p.d,
+                  fill: 'none',
+                  stroke: '#000000',
+                  strokeWidth: 1.5 / Math.sqrt(zoom),
+                  strokeLinejoin: 'round',
+                  style: { pointerEvents: 'none' }
+                })
+              )
             ),
 
             // 2. Interactive Dot Markers for Small Island Nations & Microstates in the WHO Excel Table
@@ -1297,7 +1540,78 @@ export default function AbortionMapHomePage1({
                   },
                   translateCountryShortName(cObj)
                 );
-              })
+              }),
+
+              // 3B. State & Province Codes directly on the US, Canada, and Australia polygons when zoomed in (or when that regional sub-map is active!)
+              (zoom >= 2.2 || activeRegionalSubMap === 'us') &&
+                US_STATE_SVG_POLYGONS.filter(
+                  (st) => visibleLevels[st.level] !== false && (zoom >= 3.0 || st.area >= 95)
+                ).map((st) =>
+                  h(
+                    'text',
+                    {
+                      key: `us-st-label-${st.code}`,
+                      x: st.cx,
+                      y: st.cy,
+                      textAnchor: 'middle',
+                      dominantBaseline: 'central',
+                      fill: '#000000',
+                      stroke: 'rgba(255, 255, 255, 0.72)',
+                      strokeWidth: 1.4 / Math.pow(zoom, 0.55),
+                      paintOrder: 'stroke fill',
+                      fontSize: `${(4.8 / Math.pow(zoom, 0.45)).toFixed(2)}px`,
+                      fontWeight: '900',
+                      style: { pointerEvents: 'none' }
+                    },
+                    st.code
+                  )
+                ),
+
+              (zoom >= 2.1 || activeRegionalSubMap === 'canada') &&
+                CANADA_PROVINCE_SVG_POLYGONS.filter((pr) => visibleLevels[pr.level] !== false).map(
+                  (pr) =>
+                    h(
+                      'text',
+                      {
+                        key: `ca-pr-label-${pr.code}`,
+                        x: pr.cx,
+                        y: pr.cy,
+                        textAnchor: 'middle',
+                        dominantBaseline: 'central',
+                        fill: '#000000',
+                        stroke: 'rgba(255, 255, 255, 0.72)',
+                        strokeWidth: 1.4 / Math.pow(zoom, 0.55),
+                        paintOrder: 'stroke fill',
+                        fontSize: `${(5.4 / Math.pow(zoom, 0.45)).toFixed(2)}px`,
+                        fontWeight: '900',
+                        style: { pointerEvents: 'none' }
+                      },
+                      pr.code
+                    )
+                ),
+
+              (zoom >= 2.1 || activeRegionalSubMap === 'australia') &&
+                AUSTRALIA_STATE_SVG_POLYGONS.filter((au) => visibleLevels[au.level] !== false).map(
+                  (au) =>
+                    h(
+                      'text',
+                      {
+                        key: `au-st-label-${au.code}`,
+                        x: au.cx,
+                        y: au.cy,
+                        textAnchor: 'middle',
+                        dominantBaseline: 'central',
+                        fill: '#000000',
+                        stroke: 'rgba(255, 255, 255, 0.72)',
+                        strokeWidth: 1.4 / Math.pow(zoom, 0.55),
+                        paintOrder: 'stroke fill',
+                        fontSize: `${(5.4 / Math.pow(zoom, 0.45)).toFixed(2)}px`,
+                        fontWeight: '900',
+                        style: { pointerEvents: 'none' }
+                      },
+                      au.code
+                    )
+                )
             )
           ),
 
@@ -1362,10 +1676,10 @@ export default function AbortionMapHomePage1({
               'div',
               { className: 'flex flex-wrap items-center gap-1.5' },
               [
-                { id: 'us', labelKey: 'abortionSubMapUS', defaultLabel: 'United States (50 States)' },
-                { id: 'canada', labelKey: 'abortionSubMapCanada', defaultLabel: 'Canada (Provinces)' },
-                { id: 'europe', labelKey: 'abortionSubMapEurope', defaultLabel: 'Europe (Week Limits)' },
-                { id: 'australia', labelKey: 'abortionSubMapAustralia', defaultLabel: 'Australia (States)' }
+                { id: 'us', labelKey: 'abortionSubMapUSPlain', defaultLabel: 'United States' },
+                { id: 'canada', labelKey: 'abortionSubMapCanadaPlain', defaultLabel: 'Canada' },
+                { id: 'europe', labelKey: 'abortionSubMapEuropePlain', defaultLabel: 'Europe' },
+                { id: 'australia', labelKey: 'abortionSubMapAustraliaPlain', defaultLabel: 'Australia' }
               ].map((tab) => {
                 const isActive = activeRegionalSubMap === tab.id;
                 return h(
@@ -1373,9 +1687,8 @@ export default function AbortionMapHomePage1({
                   {
                     key: `submap-tab-${tab.id}`,
                     type: 'button',
-                    onClick: () =>
-                      setActiveRegionalSubMap((prev) => (prev === tab.id ? 'none' : tab.id)),
-                    className: `px-2.5 py-1 rounded-xl border-[1.5px] border-black text-[11px] font-black cursor-pointer transition-colors ${
+                    onClick: () => handleSelectRegionalSubMap(tab.id),
+                    className: `px-3 py-1 rounded-xl border-[1.5px] border-black text-[11px] font-black cursor-pointer transition-colors ${
                       isActive
                         ? 'bg-[#9F133A] text-white'
                         : 'bg-white text-black hover:bg-[#FCE7EB]'
@@ -1402,22 +1715,22 @@ export default function AbortionMapHomePage1({
               const sectionHeading =
                 activeRegionalSubMap === 'us'
                   ? tr(
-                      'abortionSubMapUSHeading',
-                      'Status of Elective Abortion in the United States (State-by-State Gestational Limits)'
+                      'abortionSubMapUSHeadingPlain',
+                      'Status of Elective Abortion in the United States'
                     )
                   : activeRegionalSubMap === 'canada'
                   ? tr(
-                      'abortionSubMapCanadaHeading',
-                      'Availability of Abortion in Canada by Province & Territory (Legal at All Stages Federally)'
+                      'abortionSubMapCanadaHeadingPlain',
+                      'Availability of Abortion in Canada by Province & Territory'
                     )
                   : activeRegionalSubMap === 'australia'
                   ? tr(
-                      'abortionSubMapAustraliaHeading',
-                      'Accessibility of Abortion in Australia by State & Territory (Beyond Limit Legal with Two Doctors’ Approval)'
+                      'abortionSubMapAustraliaHeadingPlain',
+                      'Accessibility of Abortion in Australia by State & Territory'
                     )
                   : tr(
-                      'abortionSubMapEuropeHeading',
-                      'Term Limits of Elective Abortion in Europe (In Weeks of Pregnancy)'
+                      'abortionSubMapEuropeHeadingPlain',
+                      'Term Limits of Elective Abortion in Europe'
                     );
 
               return h(

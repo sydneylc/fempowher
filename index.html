@@ -107,6 +107,49 @@
         transform: scale(1.85);
         filter: drop-shadow(0 3px 6px rgba(159, 19, 58, 0.55)) !important;
       }
+
+      /* Phone-Only Responsive Rules (max-width: 639px) — ZERO effect on laptop/desktop screens (640px+) */
+      @media (max-width: 639px) {
+        .fpw-app-shell {
+          height: 100dvh !important;
+          max-height: 100dvh !important;
+        }
+        .fpw-gif-banner-row {
+          justify-content: space-between !important;
+          gap: 0.5rem !important;
+          padding-inline: 0.25rem !important;
+        }
+        .fpw-gif-banner-img-col {
+          width: 44% !important;
+          max-width: 44% !important;
+          flex-shrink: 0 !important;
+          overflow: visible !important;
+        }
+        .fpw-gif-banner-img {
+          max-width: 145% !important;
+          max-height: 94% !important;
+          width: auto !important;
+          height: auto !important;
+          margin-left: 0 !important;
+          margin-right: 0 !important;
+          object-fit: contain !important;
+        }
+        .fpw-gif-banner-text-col {
+          width: 54% !important;
+          max-width: 54% !important;
+          flex-shrink: 0 !important;
+          padding-inline: 0.25rem !important;
+        }
+        .fpw-bottom-nav {
+          min-height: 72px !important;
+          padding-bottom: env(safe-area-inset-bottom, 0px) !important;
+        }
+        .fpw-bottom-nav-btn {
+          min-height: 68px !important;
+          padding-top: 0.5rem !important;
+          padding-bottom: 0.5rem !important;
+        }
+      }
     </style>
   </head>
   <body>
@@ -124,7 +167,7 @@
 
       import React from 'https://esm.sh/react@18.3.1';
       import { createRoot } from 'https://esm.sh/react-dom@18.3.1/client';
-      import App from './src/App.js?v=294';
+      import App from './src/App.js?v=295';
 
       const root = createRoot(document.getElementById('root'));
       root.render(React.createElement(App));

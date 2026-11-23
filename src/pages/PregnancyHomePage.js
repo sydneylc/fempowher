@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'https://esm.sh/react@18.3.1';
-import { isRtlLanguage, cleanBackLabel } from '../data/translations.js?v=294';
+import { isRtlLanguage, cleanBackLabel } from '../data/translations.js?v=295';
 
 const h = React.createElement;
 
@@ -239,13 +239,13 @@ export function PregHomePageButtons({
         {
           className: `w-full h-full max-w-4xl mx-auto flex ${
             gifOnRight ? 'flex-row-reverse' : 'flex-row'
-          } items-center justify-center gap-3 sm:gap-6`
+          } items-center justify-center gap-3 sm:gap-6 ${btnObj.gifSrc ? 'fpw-gif-banner-row' : ''}`
         },
         btnObj.gifSrc &&
           h(
             'div',
             {
-              className: 'h-full flex items-center justify-center shrink-0 z-10'
+              className: 'fpw-gif-banner-img-col h-full flex items-center justify-center shrink-0 z-10'
             },
             h('img', {
               src: btnObj.gifSrc,
@@ -255,9 +255,10 @@ export function PregHomePageButtons({
                   e.currentTarget.src = btnObj.fallbackGifSrc;
                 }
               },
-              className:
+              className: `fpw-gif-banner-img ${
                 btnObj.imgClassName ||
-                'h-[106%] sm:h-[112%] w-auto max-w-none object-contain select-none pointer-events-none',
+                'h-[106%] sm:h-[112%] w-auto max-w-none object-contain select-none pointer-events-none'
+              }`,
               style: btnObj.imgStyle || undefined
             })
           ),
@@ -265,7 +266,7 @@ export function PregHomePageButtons({
           'div',
           {
             className: btnObj.gifSrc
-              ? 'flex flex-col items-center justify-center text-center z-10 max-w-[54%] sm:max-w-[58%]'
+              ? 'fpw-gif-banner-text-col flex flex-col items-center justify-center text-center z-10 max-w-[54%] sm:max-w-[58%]'
               : 'flex flex-col items-center justify-center text-center z-10 max-w-[90%] sm:max-w-[85%]'
           },
           h(
@@ -274,8 +275,8 @@ export function PregHomePageButtons({
               className:
                 btnObj.labelClassName ||
                 (isHalfWidth
-                  ? 'text-lg sm:text-xl md:text-2xl lg:text-3xl font-extrabold leading-tight tracking-tight'
-                  : 'text-xl sm:text-2xl md:text-3xl lg:text-4xl font-extrabold leading-tight tracking-tight'),
+                  ? 'text-base sm:text-xl md:text-2xl lg:text-3xl font-extrabold leading-tight tracking-tight'
+                  : 'text-lg sm:text-2xl md:text-3xl lg:text-4xl font-extrabold leading-tight tracking-tight'),
               style: btnObj.textStyle || {
                 color: '#9F133A',
                 textShadow: '0 1px 8px rgba(255, 255, 255, 0.85)'
@@ -350,7 +351,7 @@ export default function PregnancyHomePage({
       id: 'questions',
       label: tr('pregFeelQuestions', 'I have questions'),
       targetPage: 'QuestionsPregHomePage',
-      gifSrc: './assets/pregnancy-questions.gif?v=294',
+      gifSrc: './assets/pregnancy-questions.gif?v=295',
       // Tone 1: Light Apple-Mint Green (#B2EAA2) — zero outline, matches the GIF background seamlessly
       backgroundStyle: {
         backgroundColor: '#B2EAA2',
@@ -365,7 +366,7 @@ export default function PregnancyHomePage({
       id: 'feeling-good',
       label: tr('pregFeelGood', "I'm feeling good"),
       targetPage: 'FeelingGoodPregHomePage',
-      gifSrc: './assets/pregnancy-feeling-good.gif?v=294',
+      gifSrc: './assets/pregnancy-feeling-good.gif?v=295',
       // Tone 2: Emerald-Mint Green (#50D5A2) with Dark Olive Green Grass (#546414) — zero outline
       backgroundStyle: {
         background:
@@ -381,7 +382,7 @@ export default function PregnancyHomePage({
       id: 'hard-time',
       label: tr('pregFeelHardTime', "I'm having a hard time"),
       targetPage: 'HardTimePregHomePage',
-      gifSrc: './assets/pregnancy-hard-time.gif?v=294',
+      gifSrc: './assets/pregnancy-hard-time.gif?v=295',
       // Tone 3: Deep Teal-Green (#0DAA8D) with Olive floor horizon & bright lime (#BEFE62) rug/leaves in GIF
       backgroundStyle: {
         background:

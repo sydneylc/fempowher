@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect, useMemo } from 'https://esm.sh/react@18.3.1';
-import { renderSubpageBackButton } from './PregnancyHomePage.js?v=296';
-import { isRtlLanguage } from '../data/translations.js?v=296';
+import { renderSubpageBackButton } from './PregnancyHomePage.js?v=297';
+import { isRtlLanguage } from '../data/translations.js?v=297';
 import {
   ABORTION_MAP_CANVAS_WIDTH,
   ABORTION_MAP_CANVAS_HEIGHT,
@@ -16,8 +16,11 @@ import {
   US_STATE_SVG_POLYGONS,
   CANADA_PROVINCE_SVG_POLYGONS,
   AUSTRALIA_STATE_SVG_POLYGONS
-} from '../data/abortionMapWorldData.js?v=296';
-import { loadNaturalEarthVectorAtlas } from '../data/naturalEarthVectorLoader.js?v=296';
+} from '../data/abortionMapWorldData.js?v=297';
+import {
+  UseWikiStateMap1,
+  loadNaturalEarthVectorAtlas
+} from '../data/naturalEarthVectorLoader.js?v=297';
 
 const h = React.createElement;
 
@@ -1263,12 +1266,13 @@ export default function AbortionMapHomePage1({
         ),
 
         // ====================================================================
-        // AZURE BLUE INTERACTIVE WORLD MAP SVG CANVAS
+        // AZURE BLUE INTERACTIVE WORLD MAP SVG CANVAS (UseWikiStateMap1)
         // ====================================================================
         h(
           'div',
           {
             id: 'AbortionWorldMapAzureCanvas1',
+            'data-map-engine': UseWikiStateMap1.id,
             ref: mapContainerRef,
             onMouseDown: handleMapMouseDown,
             onMouseMove: handleMapMouseMove,

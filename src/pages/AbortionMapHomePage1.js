@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect, useMemo } from 'https://esm.sh/react@18.3.1';
-import { renderSubpageBackButton } from './PregnancyHomePage.js?v=295';
-import { isRtlLanguage } from '../data/translations.js?v=295';
+import { renderSubpageBackButton } from './PregnancyHomePage.js?v=296';
+import { isRtlLanguage } from '../data/translations.js?v=296';
 import {
   ABORTION_MAP_CANVAS_WIDTH,
   ABORTION_MAP_CANVAS_HEIGHT,
@@ -16,7 +16,8 @@ import {
   US_STATE_SVG_POLYGONS,
   CANADA_PROVINCE_SVG_POLYGONS,
   AUSTRALIA_STATE_SVG_POLYGONS
-} from '../data/abortionMapWorldData.js?v=295';
+} from '../data/abortionMapWorldData.js?v=296';
+import { loadNaturalEarthVectorAtlas } from '../data/naturalEarthVectorLoader.js?v=296';
 
 const h = React.createElement;
 
@@ -166,13 +167,47 @@ export default function AbortionMapHomePage1({
   const [wordBubble, setWordBubble] = useState(null);
   const hideBubbleTimeoutRef = useRef(null);
 
+  // Public Domain Natural Earth (CC0) True Vector Atlas state (replaces pixel-traced paths with razor-sharp mathematical vector borders!)
+  const [vectorAtlas, setVectorAtlas] = useState(null);
+
   useEffect(() => {
+    let mounted = true;
+    loadNaturalEarthVectorAtlas({
+      usStatesMeta: WIKIPEDIA_US_STATES_DATA,
+      canadaProvincesMeta: WIKIPEDIA_CANADA_PROVINCES_DATA,
+      australiaStatesMeta: WIKIPEDIA_AUSTRALIA_STATES_DATA
+    }).then((atlas) => {
+      if (mounted && atlas && atlas.worldPolygons && atlas.worldPolygons.length > 0) {
+        setVectorAtlas(atlas);
+      }
+    });
     return () => {
+      mounted = false;
       if (hideBubbleTimeoutRef.current) {
         clearTimeout(hideBubbleTimeoutRef.current);
       }
     };
   }, []);
+
+  const activeWorldPolygons =
+    vectorAtlas && vectorAtlas.worldPolygons && vectorAtlas.worldPolygons.length > 0
+      ? vectorAtlas.worldPolygons
+      : ABORTION_MAP_SVG_POLYGONS;
+
+  const activeUsStatePolygons =
+    vectorAtlas && vectorAtlas.usStatePolygons && vectorAtlas.usStatePolygons.length > 0
+      ? vectorAtlas.usStatePolygons
+      : US_STATE_SVG_POLYGONS;
+
+  const activeCaProvincePolygons =
+    vectorAtlas && vectorAtlas.caProvincePolygons && vectorAtlas.caProvincePolygons.length > 0
+      ? vectorAtlas.caProvincePolygons
+      : CANADA_PROVINCE_SVG_POLYGONS;
+
+  const activeAuStatePolygons =
+    vectorAtlas && vectorAtlas.auStatePolygons && vectorAtlas.auStatePolygons.length > 0
+      ? vectorAtlas.auStatePolygons
+      : AUSTRALIA_STATE_SVG_POLYGONS;
 
   // Fast country lookup map
   const countryByName = useMemo(() => {
@@ -265,9 +300,16 @@ export default function AbortionMapHomePage1({
     if (!countryObj) return;
     setSelectedCountryName(countryObj.name);
     setActiveRegionPreset('custom');
-    const targetZoom = countryObj.area < 120 ? 4.4 : countryObj.area < 700 ? 2.9 : 2.1;
-    const centerOffsetX = (ABORTION_MAP_CANVAS_WIDTH / 2 - countryObj.cx) * 0.78;
-    const centerOffsetY = (ABORTION_MAP_CANVAS_HEIGHT / 2 - countryObj.cy) * 0.78;
+    const vecCentroid =
+      vectorAtlas &&
+      vectorAtlas.countryLabelCentroids &&
+      vectorAtlas.countryLabelCentroids[countryObj.name];
+    const targetCx = vecCentroid ? vecCentroid.cx : countryObj.cx;
+    const targetCy = vecCentroid ? vecCentroid.cy : countryObj.cy;
+    const targetArea = vecCentroid ? vecCentroid.area : countryObj.area;
+    const targetZoom = targetArea < 120 ? 4.4 : targetArea < 700 ? 2.9 : 2.1;
+    const centerOffsetX = (ABORTION_MAP_CANVAS_WIDTH / 2 - targetCx) * 0.78;
+    const centerOffsetY = (ABORTION_MAP_CANVAS_HEIGHT / 2 - targetCy) * 0.78;
     setZoom(targetZoom);
     setPan({ x: centerOffsetX, y: centerOffsetY });
   };
@@ -404,22 +446,43 @@ export default function AbortionMapHomePage1({
     if (next === 'us') {
       setActiveRegionPreset('custom');
       setSelectedCountryName('United States of America');
+      const vc =
+        vectorAtlas &&
+        vectorAtlas.countryLabelCentroids &&
+        vectorAtlas.countryLabelCentroids['United States of America'];
       setZoom(3.6);
-      setPan({ x: 376, y: 112 });
+      setPan({
+        x: vc ? (ABORTION_MAP_CANVAS_WIDTH / 2 - vc.cx) * 0.92 : 340,
+        y: vc ? (ABORTION_MAP_CANVAS_HEIGHT / 2 - vc.cy) * 0.92 : 112
+      });
     } else if (next === 'canada') {
       setActiveRegionPreset('custom');
       setSelectedCountryName('Canada');
+      const vc =
+        vectorAtlas &&
+        vectorAtlas.countryLabelCentroids &&
+        vectorAtlas.countryLabelCentroids['Canada'];
       setZoom(2.85);
-      setPan({ x: 350, y: 185 });
+      setPan({
+        x: vc ? (ABORTION_MAP_CANVAS_WIDTH / 2 - vc.cx) * 0.92 : 310,
+        y: vc ? (ABORTION_MAP_CANVAS_HEIGHT / 2 - vc.cy) * 0.92 : 185
+      });
     } else if (next === 'europe') {
       setActiveRegionPreset('europe');
       setZoom(3.2);
-      setPan({ x: 50, y: 145 });
+      setPan({ x: 35, y: 145 });
     } else if (next === 'australia') {
       setActiveRegionPreset('custom');
       setSelectedCountryName('Australia');
+      const vc =
+        vectorAtlas &&
+        vectorAtlas.countryLabelCentroids &&
+        vectorAtlas.countryLabelCentroids['Australia'];
       setZoom(3.6);
-      setPan({ x: -322, y: -125 });
+      setPan({
+        x: vc ? (ABORTION_MAP_CANVAS_WIDTH / 2 - vc.cx) * 0.95 : -322,
+        y: vc ? (ABORTION_MAP_CANVAS_HEIGHT / 2 - vc.cy) * 0.95 : -125
+      });
     } else {
       handleRegionPreset(REGION_PRESETS[0]);
     }
@@ -1304,15 +1367,15 @@ export default function AbortionMapHomePage1({
               }
             }),
 
-            // 1. Traced Sovereign Country Polygons (excluding USA mainland/Alaska, Canada, and Australia which are rendered as state-by-state and province-by-province polygons right on the map!)
+            // 1. Sovereign Country Vector Polygons (excluding USA, Canada, and Australia when their subdivision layers are present)
             h(
               'g',
               { id: 'AbortionMapCountryPolygonsLayer' },
-              ABORTION_MAP_SVG_POLYGONS.filter(
+              activeWorldPolygons.filter(
                 (poly) =>
                   poly.country !== 'United States of America' &&
-                  poly.country !== 'Canada' &&
-                  poly.country !== 'Australia'
+                  (activeCaProvincePolygons.length === 0 || poly.country !== 'Canada') &&
+                  (activeAuStatePolygons.length === 0 || poly.country !== 'Australia')
               ).map((poly) => {
                 const cObj = countryByName[poly.country];
                 const lvlNum = cObj ? cObj.level : 7;
@@ -1327,7 +1390,7 @@ export default function AbortionMapHomePage1({
                   fill: isLevelVisible ? lvlObj.colorHex : '#D1D5DB',
                   fillOpacity: isLevelVisible ? 1 : 0.45,
                   stroke: '#000000',
-                  strokeWidth: isSelected || isHovered ? 2.2 / Math.sqrt(zoom) : 1.15 / Math.sqrt(zoom),
+                  strokeWidth: isSelected || isHovered ? 1.8 / Math.sqrt(zoom) : 0.85 / Math.sqrt(zoom),
                   strokeLinejoin: 'round',
                   className: 'transition-opacity duration-150 cursor-pointer',
                   onMouseEnter: (e) => {
@@ -1349,11 +1412,11 @@ export default function AbortionMapHomePage1({
               })
             ),
 
-            // 1B. UNITED STATES STATE-BY-STATE POLYGONS (Visible at ALL zoom levels so Texas, Arkansas, Florida, etc. are colored Red/Dark Red right on the world map while California, New York, Colorado, etc. are Green!)
+            // 1B. UNITED STATES STATE-BY-STATE VECTOR POLYGONS (Visible at ALL zoom levels so Texas, Arkansas, Florida, etc. are colored Red/Dark Red right on the world map while California, New York, Colorado, etc. are Green!)
             h(
               'g',
               { id: 'AbortionMapUSStatePolygonsLayer' },
-              US_STATE_SVG_POLYGONS.map((stPoly) => {
+              activeUsStatePolygons.map((stPoly) => {
                 const lvlObj = levelByNum[stPoly.level] || ABORTION_ACCESS_LEVELS[2];
                 const isLevelVisible = visibleLevels[stPoly.level] !== false;
                 const hoverId = `US_${stPoly.code}`;
@@ -1365,7 +1428,7 @@ export default function AbortionMapHomePage1({
                   fill: isLevelVisible ? lvlObj.colorHex : '#D1D5DB',
                   fillOpacity: isLevelVisible ? 1 : 0.45,
                   stroke: '#000000',
-                  strokeWidth: isHovered ? 1.8 / Math.sqrt(zoom) : 0.72 / Math.sqrt(zoom),
+                  strokeWidth: isHovered ? 1.6 / Math.sqrt(zoom) : 0.65 / Math.sqrt(zoom),
                   strokeLinejoin: 'round',
                   className: 'cursor-pointer',
                   onMouseEnter: (e) => {
@@ -1394,24 +1457,24 @@ export default function AbortionMapHomePage1({
                 });
               }),
               // Bold outer national border around the United States so the country boundary stays crisp
-              ABORTION_MAP_SVG_POLYGONS.filter((p) => p.country === 'United States of America').map((p) =>
+              activeWorldPolygons.filter((p) => p.country === 'United States of America').map((p) =>
                 h('path', {
                   key: `us-outer-border-${p.id}`,
                   d: p.d,
                   fill: 'none',
                   stroke: '#000000',
-                  strokeWidth: 1.5 / Math.sqrt(zoom),
+                  strokeWidth: 1.25 / Math.sqrt(zoom),
                   strokeLinejoin: 'round',
                   style: { pointerEvents: 'none' }
                 })
               )
             ),
 
-            // 1C. CANADA PROVINCE-BY-PROVINCE POLYGONS (Visible at ALL zoom levels with provincial gestational week coloring)
+            // 1C. CANADA PROVINCE-BY-PROVINCE VECTOR POLYGONS (Visible at ALL zoom levels with provincial gestational week coloring)
             h(
               'g',
               { id: 'AbortionMapCanadaProvincePolygonsLayer' },
-              CANADA_PROVINCE_SVG_POLYGONS.map((prPoly) => {
+              activeCaProvincePolygons.map((prPoly) => {
                 const lvlObj = levelByNum[prPoly.level] || ABORTION_ACCESS_LEVELS[0];
                 const isLevelVisible = visibleLevels[prPoly.level] !== false;
                 const hoverId = `CA_${prPoly.code}`;
@@ -1423,7 +1486,7 @@ export default function AbortionMapHomePage1({
                   fill: isLevelVisible ? lvlObj.colorHex : '#D1D5DB',
                   fillOpacity: isLevelVisible ? 1 : 0.45,
                   stroke: '#000000',
-                  strokeWidth: isHovered ? 1.8 / Math.sqrt(zoom) : 0.72 / Math.sqrt(zoom),
+                  strokeWidth: isHovered ? 1.6 / Math.sqrt(zoom) : 0.65 / Math.sqrt(zoom),
                   strokeLinejoin: 'round',
                   className: 'cursor-pointer',
                   onMouseEnter: (e) => {
@@ -1451,24 +1514,24 @@ export default function AbortionMapHomePage1({
                   }
                 });
               }),
-              ABORTION_MAP_SVG_POLYGONS.filter((p) => p.country === 'Canada').map((p) =>
+              activeWorldPolygons.filter((p) => p.country === 'Canada').map((p) =>
                 h('path', {
                   key: `ca-outer-border-${p.id}`,
                   d: p.d,
                   fill: 'none',
                   stroke: '#000000',
-                  strokeWidth: 1.5 / Math.sqrt(zoom),
+                  strokeWidth: 1.25 / Math.sqrt(zoom),
                   strokeLinejoin: 'round',
                   style: { pointerEvents: 'none' }
                 })
               )
             ),
 
-            // 1D. AUSTRALIA STATE-BY-STATE POLYGONS (Visible at ALL zoom levels with state gestational week coloring)
+            // 1D. AUSTRALIA STATE-BY-STATE VECTOR POLYGONS (Visible at ALL zoom levels with state gestational week coloring)
             h(
               'g',
               { id: 'AbortionMapAustraliaStatePolygonsLayer' },
-              AUSTRALIA_STATE_SVG_POLYGONS.map((auPoly) => {
+              activeAuStatePolygons.map((auPoly) => {
                 const lvlObj = levelByNum[auPoly.level] || ABORTION_ACCESS_LEVELS[1];
                 const isLevelVisible = visibleLevels[auPoly.level] !== false;
                 const hoverId = `AU_${auPoly.code}`;
@@ -1480,7 +1543,7 @@ export default function AbortionMapHomePage1({
                   fill: isLevelVisible ? lvlObj.colorHex : '#D1D5DB',
                   fillOpacity: isLevelVisible ? 1 : 0.45,
                   stroke: '#000000',
-                  strokeWidth: isHovered ? 1.8 / Math.sqrt(zoom) : 0.75 / Math.sqrt(zoom),
+                  strokeWidth: isHovered ? 1.6 / Math.sqrt(zoom) : 0.65 / Math.sqrt(zoom),
                   strokeLinejoin: 'round',
                   className: 'cursor-pointer',
                   onMouseEnter: (e) => {
@@ -1508,56 +1571,57 @@ export default function AbortionMapHomePage1({
                   }
                 });
               }),
-              ABORTION_MAP_SVG_POLYGONS.filter((p) => p.country === 'Australia').map((p) =>
+              activeWorldPolygons.filter((p) => p.country === 'Australia').map((p) =>
                 h('path', {
                   key: `au-outer-border-${p.id}`,
                   d: p.d,
                   fill: 'none',
                   stroke: '#000000',
-                  strokeWidth: 1.5 / Math.sqrt(zoom),
+                  strokeWidth: 1.25 / Math.sqrt(zoom),
                   strokeLinejoin: 'round',
                   style: { pointerEvents: 'none' }
                 })
               )
             ),
 
-            // 2. Interactive Dot Markers for Small Island Nations & Microstates in the WHO Excel Table
-            h(
-              'g',
-              { id: 'AbortionMapSmallNationsMarkersLayer' },
-              ABORTION_MAP_COUNTRIES.filter((c) => !c.hasPolygon).map((cObj) => {
-                const lvlObj = levelByNum[cObj.level] || ABORTION_ACCESS_LEVELS[6];
-                const isLevelVisible = visibleLevels[cObj.level] !== false;
-                const isHovered = hoveredCountryName === cObj.name;
-                const isSelected = selectedCountryName === cObj.name;
-                const r = (isHovered || isSelected ? 5.2 : 3.6) / Math.pow(zoom, 0.55);
+            // 2. Interactive Dot Markers for Small Island Nations & Microstates (only when zoomed in >= 2.2x so they never clutter the Atlantic/Pacific at world/US view!)
+            zoom >= 2.2 &&
+              h(
+                'g',
+                { id: 'AbortionMapSmallNationsMarkersLayer' },
+                ABORTION_MAP_COUNTRIES.filter((c) => !c.hasPolygon).map((cObj) => {
+                  const lvlObj = levelByNum[cObj.level] || ABORTION_ACCESS_LEVELS[6];
+                  const isLevelVisible = visibleLevels[cObj.level] !== false;
+                  const isHovered = hoveredCountryName === cObj.name;
+                  const isSelected = selectedCountryName === cObj.name;
+                  const r = (isHovered || isSelected ? 4.2 : 2.6) / Math.pow(zoom, 0.6);
 
-                return h('circle', {
-                  key: `marker-${cObj.name}`,
-                  cx: cObj.cx,
-                  cy: cObj.cy,
-                  r,
-                  fill: isLevelVisible ? lvlObj.colorHex : '#D1D5DB',
-                  fillOpacity: isLevelVisible ? 1 : 0.4,
-                  stroke: '#000000',
-                  strokeWidth: (isHovered || isSelected ? 1.8 : 1.1) / Math.pow(zoom, 0.55),
-                  className: 'cursor-pointer',
-                  onMouseEnter: (e) => {
-                    setHoveredCountryName(cObj.name);
-                    showCountryBubble(cObj, e.currentTarget, false);
-                  },
-                  onMouseLeave: () => {
-                    setHoveredCountryName((prev) => (prev === cObj.name ? null : prev));
-                    scheduleHideWordBubble();
-                  },
-                  onClick: (e) => {
-                    e.stopPropagation();
-                    setSelectedCountryName(cObj.name);
-                    showCountryBubble(cObj, e.currentTarget, true);
-                  }
-                });
-              })
-            ),
+                  return h('circle', {
+                    key: `marker-${cObj.name}`,
+                    cx: cObj.cx,
+                    cy: cObj.cy,
+                    r,
+                    fill: isLevelVisible ? lvlObj.colorHex : '#D1D5DB',
+                    fillOpacity: isLevelVisible ? 1 : 0.4,
+                    stroke: '#000000',
+                    strokeWidth: (isHovered || isSelected ? 1.5 : 0.9) / Math.pow(zoom, 0.6),
+                    className: 'cursor-pointer',
+                    onMouseEnter: (e) => {
+                      setHoveredCountryName(cObj.name);
+                      showCountryBubble(cObj, e.currentTarget, false);
+                    },
+                    onMouseLeave: () => {
+                      setHoveredCountryName((prev) => (prev === cObj.name ? null : prev));
+                      scheduleHideWordBubble();
+                    },
+                    onClick: (e) => {
+                      e.stopPropagation();
+                      setSelectedCountryName(cObj.name);
+                      showCountryBubble(cObj, e.currentTarget, true);
+                    }
+                  });
+                })
+              ),
 
             // 3. Bold Black Nation Name Labels Directly on the Countries
             h(
@@ -1566,6 +1630,17 @@ export default function AbortionMapHomePage1({
               ABORTION_MAP_COUNTRIES.filter(shouldShowCountryLabel).map((cObj) => {
                 const isSelected = selectedCountryName === cObj.name;
                 const isHovered = hoveredCountryName === cObj.name;
+                const vecCentroid =
+                  vectorAtlas &&
+                  vectorAtlas.countryLabelCentroids &&
+                  vectorAtlas.countryLabelCentroids[cObj.name];
+                const labelX = vecCentroid ? vecCentroid.cx : cObj.cx;
+                const labelY = vecCentroid
+                  ? vecCentroid.cy
+                  : cObj.hasPolygon
+                  ? cObj.cy
+                  : cObj.cy - 5 / Math.pow(zoom, 0.55);
+
                 const baseFontSize =
                   cObj.area >= 8000
                     ? 10.5
@@ -1584,8 +1659,8 @@ export default function AbortionMapHomePage1({
                   'text',
                   {
                     key: `label-${cObj.name}`,
-                    x: cObj.cx,
-                    y: cObj.hasPolygon ? cObj.cy : cObj.cy - 5 / Math.pow(zoom, 0.55),
+                    x: labelX,
+                    y: labelY,
                     textAnchor: 'middle',
                     dominantBaseline: 'central',
                     fill: '#000000',

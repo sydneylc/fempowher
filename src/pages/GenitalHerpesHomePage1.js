@@ -1,11 +1,11 @@
 import React from 'https://esm.sh/react@18.3.1';
-import { FlyerSTDstyleCartoonCaller1 } from './TrichomonasHomePage1.js?v=295';
+import { FlyerSTDstyleCartoonCaller1 } from './TrichomonasHomePage1.js?v=296';
 import {
   renderBurningUrinationCartoonSvg,
   renderPartnerPillsCartoonSvg,
   renderPregnantLadyHeadingIcon,
   renderSilentInfectionCartoonSvg
-} from './FlyerCartoonIllustrations.js?v=295';
+} from './FlyerCartoonIllustrations.js?v=296';
 
 export default function GenitalHerpesHomePage1({
   onBack,
@@ -78,7 +78,7 @@ export default function GenitalHerpesHomePage1({
   return FlyerSTDstyleCartoonCaller1({
     pageId: 'GenitalHerpesHomePage1',
     title: tr('eduBtnGenitalHerpes', 'Genital Herpes'),
-    gifSrc: './assets/std-genital-herpes.gif?v=295',
+    gifSrc: './assets/std-genital-herpes.gif?v=296',
     // Bright Electric Indigo-Blue background (#4A47F5 -> #2F2CD8)
     bgGradient: 'linear-gradient(180deg, #4E4BF8 0%, #2E2BD4 100%)',
     bgColor: '#3E3BE6',

@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect, useMemo } from 'https://esm.sh/react@18.3.1';
-import { renderSubpageBackButton } from './PregnancyHomePage.js?v=292';
-import { isRtlLanguage } from '../data/translations.js?v=292';
+import { renderSubpageBackButton } from './PregnancyHomePage.js?v=293';
+import { isRtlLanguage } from '../data/translations.js?v=293';
 import {
   ABORTION_MAP_CANVAS_WIDTH,
   ABORTION_MAP_CANVAS_HEIGHT,
@@ -16,17 +16,17 @@ import {
   US_STATE_SVG_POLYGONS,
   CANADA_PROVINCE_SVG_POLYGONS,
   AUSTRALIA_STATE_SVG_POLYGONS
-} from '../data/abortionMapWorldData.js?v=292';
+} from '../data/abortionMapWorldData.js?v=293';
 
 const h = React.createElement;
 
 const REGION_PRESETS = [
   { id: 'world', labelKey: 'abortionMapPresetWorld', defaultLabel: 'All World', zoom: 1, panX: 0, panY: 0 },
-  { id: 'americas', labelKey: 'abortionMapPresetAmericas', defaultLabel: 'Americas', zoom: 1.95, panX: 300, panY: -20 },
-  { id: 'europe', labelKey: 'abortionMapPresetEurope', defaultLabel: 'Europe', zoom: 3.1, panX: 30, panY: 165 },
-  { id: 'africa', labelKey: 'abortionMapPresetAfrica', defaultLabel: 'Africa', zoom: 2.2, panX: -15, panY: -95 },
-  { id: 'me_c_asia', labelKey: 'abortionMapPresetMiddleEast', defaultLabel: 'Middle East & C. Asia', zoom: 2.75, panX: -135, panY: 75 },
-  { id: 'asia_pac', labelKey: 'abortionMapPresetAsiaPacific', defaultLabel: 'Asia & Pacific', zoom: 2.05, panX: -335, panY: -25 }
+  { id: 'americas', labelKey: 'abortionMapPresetAmericas', defaultLabel: 'Americas', zoom: 1.85, panX: 315, panY: 10 },
+  { id: 'europe', labelKey: 'abortionMapPresetEurope', defaultLabel: 'Europe', zoom: 3.1, panX: 50, panY: 145 },
+  { id: 'africa', labelKey: 'abortionMapPresetAfrica', defaultLabel: 'Africa', zoom: 2.15, panX: 35, panY: -25 },
+  { id: 'me_c_asia', labelKey: 'abortionMapPresetMiddleEast', defaultLabel: 'Middle East & C. Asia', zoom: 2.75, panX: -85, panY: 90 },
+  { id: 'asia_pac', labelKey: 'abortionMapPresetAsiaPacific', defaultLabel: 'Asia & Pacific', zoom: 2.05, panX: -275, panY: 10 }
 ];
 
 // Patient-friendly, low-reading-level WHO columns (removes confusing lawyer-only jargon like Civil Code, Ministerial Decree, Other, etc.)
@@ -258,16 +258,16 @@ export default function AbortionMapHomePage1({
 
   const handleZoomStep = (delta) => {
     setActiveRegionPreset('custom');
-    setZoom((prev) => Math.max(1, Math.min(6, Number((prev + delta).toFixed(2)))));
+    setZoom((prev) => Math.max(1, Math.min(8, Number((prev + delta).toFixed(2)))));
   };
 
   const handleFocusCountry = (countryObj) => {
     if (!countryObj) return;
     setSelectedCountryName(countryObj.name);
     setActiveRegionPreset('custom');
-    const targetZoom = countryObj.area < 150 ? 4.2 : countryObj.area < 800 ? 2.8 : 2.0;
-    const centerOffsetX = (ABORTION_MAP_CANVAS_WIDTH / 2 - countryObj.cx) * 0.72;
-    const centerOffsetY = (ABORTION_MAP_CANVAS_HEIGHT / 2 - countryObj.cy) * 0.72;
+    const targetZoom = countryObj.area < 120 ? 4.4 : countryObj.area < 700 ? 2.9 : 2.1;
+    const centerOffsetX = (ABORTION_MAP_CANVAS_WIDTH / 2 - countryObj.cx) * 0.78;
+    const centerOffsetY = (ABORTION_MAP_CANVAS_HEIGHT / 2 - countryObj.cy) * 0.78;
     setZoom(targetZoom);
     setPan({ x: centerOffsetX, y: centerOffsetY });
   };
@@ -404,22 +404,22 @@ export default function AbortionMapHomePage1({
     if (next === 'us') {
       setActiveRegionPreset('custom');
       setSelectedCountryName('United States of America');
-      setZoom(3.4);
-      setPan({ x: 388, y: 102 });
+      setZoom(3.6);
+      setPan({ x: 376, y: 112 });
     } else if (next === 'canada') {
       setActiveRegionPreset('custom');
       setSelectedCountryName('Canada');
       setZoom(2.85);
-      setPan({ x: 365, y: 190 });
+      setPan({ x: 350, y: 185 });
     } else if (next === 'europe') {
       setActiveRegionPreset('europe');
-      setZoom(3.15);
-      setPan({ x: 30, y: 165 });
+      setZoom(3.2);
+      setPan({ x: 50, y: 145 });
     } else if (next === 'australia') {
       setActiveRegionPreset('custom');
       setSelectedCountryName('Australia');
       setZoom(3.6);
-      setPan({ x: -435, y: -195 });
+      setPan({ x: -322, y: -125 });
     } else {
       handleRegionPreset(REGION_PRESETS[0]);
     }
@@ -1211,6 +1211,16 @@ export default function AbortionMapHomePage1({
             onMouseMove: handleMapMouseMove,
             onMouseUp: handleMapMouseUp,
             onMouseLeave: handleMapMouseUp,
+            onDoubleClick: (e) => {
+              e.stopPropagation();
+              handleZoomStep(0.85);
+            },
+            onWheel: (e) => {
+              if (Math.abs(e.deltaY) > 4) {
+                e.preventDefault();
+                handleZoomStep(e.deltaY < 0 ? 0.45 : -0.45);
+              }
+            },
             className:
               'w-full rounded-[26px] border-[3px] border-black overflow-hidden relative shadow-md',
             style: {
@@ -1222,6 +1232,58 @@ export default function AbortionMapHomePage1({
               cursor: isDraggingRef.current ? 'grabbing' : zoom > 1 ? 'grab' : 'default'
             }
           },
+
+          // Floating Top-Right On-Map Zoom In (+) / Zoom Out (-) / Reset Controls
+          h(
+            'div',
+            {
+              onClick: (e) => e.stopPropagation(),
+              onMouseDown: (e) => e.stopPropagation(),
+              className:
+                'absolute top-3 end-3 z-30 flex flex-col gap-1.5 bg-white/95 p-1.5 rounded-2xl border-2 border-black shadow-lg'
+            },
+            h(
+              'button',
+              {
+                type: 'button',
+                onClick: () => handleZoomStep(0.65),
+                className:
+                  'w-8 h-8 rounded-xl border-[1.5px] border-black bg-white hover:bg-[#FFF5F7] text-black font-black text-lg flex items-center justify-center cursor-pointer shadow-sm',
+                title: tr('abortionMapZoomIn', 'Zoom In')
+              },
+              '+'
+            ),
+            h(
+              'div',
+              { className: 'text-[10px] font-black text-black text-center leading-none py-0.5' },
+              `${zoom.toFixed(1)}x`
+            ),
+            h(
+              'button',
+              {
+                type: 'button',
+                onClick: () => handleZoomStep(-0.65),
+                className:
+                  'w-8 h-8 rounded-xl border-[1.5px] border-black bg-white hover:bg-[#FFF5F7] text-black font-black text-lg flex items-center justify-center cursor-pointer shadow-sm',
+                title: tr('abortionMapZoomOut', 'Zoom Out')
+              },
+              '−'
+            ),
+            (zoom !== 1 || pan.x !== 0 || pan.y !== 0) &&
+              h(
+                'button',
+                {
+                  type: 'button',
+                  onClick: () => {
+                    setActiveRegionalSubMap('none');
+                    handleRegionPreset(REGION_PRESETS[0]);
+                  },
+                  className:
+                    'px-1.5 py-1 rounded-lg border border-black bg-[#FFF5F7] hover:bg-[#FCE7EB] text-[9.5px] font-black text-[#9F133A] cursor-pointer'
+                },
+                tr('abortionMapResetZoom', 'Reset')
+              )
+          ),
 
           h(
             'svg',
@@ -1540,78 +1602,7 @@ export default function AbortionMapHomePage1({
                   },
                   translateCountryShortName(cObj)
                 );
-              }),
-
-              // 3B. State & Province Codes directly on the US, Canada, and Australia polygons when zoomed in (or when that regional sub-map is active!)
-              (zoom >= 2.2 || activeRegionalSubMap === 'us') &&
-                US_STATE_SVG_POLYGONS.filter(
-                  (st) => visibleLevels[st.level] !== false && (zoom >= 3.0 || st.area >= 95)
-                ).map((st) =>
-                  h(
-                    'text',
-                    {
-                      key: `us-st-label-${st.code}`,
-                      x: st.cx,
-                      y: st.cy,
-                      textAnchor: 'middle',
-                      dominantBaseline: 'central',
-                      fill: '#000000',
-                      stroke: 'rgba(255, 255, 255, 0.72)',
-                      strokeWidth: 1.4 / Math.pow(zoom, 0.55),
-                      paintOrder: 'stroke fill',
-                      fontSize: `${(4.8 / Math.pow(zoom, 0.45)).toFixed(2)}px`,
-                      fontWeight: '900',
-                      style: { pointerEvents: 'none' }
-                    },
-                    st.code
-                  )
-                ),
-
-              (zoom >= 2.1 || activeRegionalSubMap === 'canada') &&
-                CANADA_PROVINCE_SVG_POLYGONS.filter((pr) => visibleLevels[pr.level] !== false).map(
-                  (pr) =>
-                    h(
-                      'text',
-                      {
-                        key: `ca-pr-label-${pr.code}`,
-                        x: pr.cx,
-                        y: pr.cy,
-                        textAnchor: 'middle',
-                        dominantBaseline: 'central',
-                        fill: '#000000',
-                        stroke: 'rgba(255, 255, 255, 0.72)',
-                        strokeWidth: 1.4 / Math.pow(zoom, 0.55),
-                        paintOrder: 'stroke fill',
-                        fontSize: `${(5.4 / Math.pow(zoom, 0.45)).toFixed(2)}px`,
-                        fontWeight: '900',
-                        style: { pointerEvents: 'none' }
-                      },
-                      pr.code
-                    )
-                ),
-
-              (zoom >= 2.1 || activeRegionalSubMap === 'australia') &&
-                AUSTRALIA_STATE_SVG_POLYGONS.filter((au) => visibleLevels[au.level] !== false).map(
-                  (au) =>
-                    h(
-                      'text',
-                      {
-                        key: `au-st-label-${au.code}`,
-                        x: au.cx,
-                        y: au.cy,
-                        textAnchor: 'middle',
-                        dominantBaseline: 'central',
-                        fill: '#000000',
-                        stroke: 'rgba(255, 255, 255, 0.72)',
-                        strokeWidth: 1.4 / Math.pow(zoom, 0.55),
-                        paintOrder: 'stroke fill',
-                        fontSize: `${(5.4 / Math.pow(zoom, 0.45)).toFixed(2)}px`,
-                        fontWeight: '900',
-                        style: { pointerEvents: 'none' }
-                      },
-                      au.code
-                    )
-                )
+              })
             )
           ),
 

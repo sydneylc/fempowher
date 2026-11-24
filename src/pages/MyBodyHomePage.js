@@ -1,6 +1,6 @@
 import React, { useRef, useState, useEffect } from 'https://esm.sh/react@18.3.1';
-import { renderSubpageBackButton } from './PregnancyHomePage.js?v=299';
-import { renderGearHeartIcon } from '../data/cycleCalendarData.js?v=299';
+import { renderSubpageBackButton } from './PregnancyHomePage.js?v=300';
+import { renderGearHeartIcon } from '../data/cycleCalendarData.js?v=300';
 
 const h = React.createElement;
 
@@ -38,15 +38,19 @@ export default function MyBodyHomePage({
       return;
     }
     try {
-      if (iframeRef.current && iframeRef.current.contentWindow && iframeRef.current.contentWindow.document) {
-        const doc = iframeRef.current.contentWindow.document;
-        const target = doc.getElementById('MyBodySettings1') || doc.getElementById('InteractiveTopSettings1');
+      if (iframeRef.current && iframeRef.current.contentWindow) {
+        const win = iframeRef.current.contentWindow;
+        if (typeof win.toggleMyBodySettingsDrawer === 'function') {
+          win.toggleMyBodySettingsDrawer();
+          return;
+        }
+        const doc = win.document;
+        const target = doc && doc.getElementById('MyBodySettings1');
         if (target) {
-          target.scrollIntoView({ behavior: 'smooth', block: 'center' });
-          target.style.boxShadow = '0 0 0 3px #CF366C';
-          setTimeout(() => {
-            target.style.boxShadow = '';
-          }, 1400);
+          target.classList.toggle('hidden');
+          if (!target.classList.contains('hidden')) {
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
         }
       }
     } catch (err) {
@@ -116,7 +120,7 @@ export default function MyBodyHomePage({
     // Embedded MyBodyInteractiveHomePage1.html
     h('iframe', {
       ref: iframeRef,
-      src: './MyBodyInteractiveHomePage1.html?v=299&old=218',
+      src: './MyBodyInteractiveHomePage1.html?v=300&old=218',
       title: tr('eduBtnMyBody', 'My Body'),
       className: 'flex-1 w-full h-full border-0 bg-white',
       style: { backgroundColor: '#ffffff' },

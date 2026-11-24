@@ -194,20 +194,31 @@
       </div>
     </div>
 
-    <!-- Main Interactive Workspace -->
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+    <!-- Main Interactive Workspace (2-Column Row: Expandable OrganButtons1 on Left + Large MyBodyImage1 on Right) -->
+    <div id="MyBodyMainRow1" class="flex flex-col lg:flex-row gap-4 items-start w-full">
       <!-- 3. Left Column: OrganButtons1 (13 Core Organs including Egg / Ovum) + AddedBubbleButtonType1 Side Bubbles (ConceptionComponents1 & PregnancyComponents1) -->
-      <div class="lg:col-span-3 flex flex-col gap-4">
-        <div id="OrganButtons1" data-piece-name="OrganButtons1" class="bg-[var(--card,#ffffff)] border border-[var(--border,#e5dce8)] rounded-2xl p-4 shadow-sm space-y-3">
-          <div class="flex items-center justify-between">
-            <h2 class="text-sm font-bold uppercase tracking-wider text-[var(--muted-foreground,#6e5d78)]">
-              Organ Buttons (13)
-            </h2>
-            <span class="text-xs text-[var(--muted-foreground,#6e5d78)]">Click to select</span>
+      <div id="OrganButtonsColumn1" class="w-full lg:w-[215px] shrink-0 flex flex-col gap-3 transition-all duration-200">
+        <div id="OrganButtons1" data-piece-name="OrganButtons1" class="bg-[var(--card,#ffffff)] border border-[var(--border,#e5dce8)] rounded-2xl p-3 shadow-sm space-y-2.5 transition-all duration-200">
+          <div class="flex items-center justify-between gap-1.5 border-b border-[var(--border,#e5dce8)] pb-2">
+            <div>
+              <h2 class="text-xs font-extrabold uppercase tracking-wider text-[#9F133A] leading-tight">
+                Organ Buttons (13)
+              </h2>
+              <span id="organ-click-hint" class="hidden text-[11px] text-[var(--muted-foreground,#6e5d78)]">Click to select</span>
+            </div>
+            <button
+              type="button"
+              id="toggle-organ-buttons-expand"
+              onclick="toggleOrganButtonsExpanded()"
+              class="shrink-0 px-2.5 py-1 rounded-lg border-2 border-[#CF366C] bg-[#FFF0F6] hover:bg-[#FEACEC]/50 text-[11px] font-extrabold text-[#9F133A] shadow-sm transition cursor-pointer"
+              title="Expand or shrink Organ Buttons panel"
+            >
+              Expand ⇥
+            </button>
           </div>
-          <div id="organ-pill-list" class="grid grid-cols-1 gap-1.5"></div>
+          <div id="organ-pill-list" class="grid grid-cols-1 gap-1"></div>
 
-          <div class="pt-2 border-t border-[var(--border,#e5dce8)] flex flex-col gap-2">
+          <div id="organ-extra-controls" class="hidden pt-2 border-t border-[var(--border,#e5dce8)] flex-col gap-2">
             <label class="flex items-center gap-2 text-xs font-medium cursor-pointer">
               <input type="checkbox" id="toggle-drag" checked class="rounded text-pink-600" />
               <span>Enable direct drag-to-move on canvas</span>
@@ -231,21 +242,21 @@
           id="ConceptionComponents1"
           data-piece-name="ConceptionComponents1"
           data-bubble-type="AddedBubbleButtonType1"
-          class="hidden bg-[var(--card,#ffffff)] border-2 border-[#F48C06] rounded-2xl p-4 shadow-md space-y-3 transition-all"
+          class="hidden bg-[var(--card,#ffffff)] border-2 border-[#F48C06] rounded-2xl p-3 shadow-md space-y-2.5 transition-all"
         >
           <div class="flex items-center justify-between border-b border-[#FFE2BA] pb-2">
             <div class="flex items-center gap-2">
               <span class="w-3 h-3 rounded-full bg-[#F48C06] inline-block"></span>
-              <h2 class="text-sm font-extrabold uppercase tracking-wider text-[#9F133A]">
+              <h2 class="text-xs font-extrabold uppercase tracking-wider text-[#9F133A]">
                 Conception
               </h2>
             </div>
-            <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-[#FFF3D1] text-[#9F133A] border border-[#F48C06]/40">
-              AddedBubbleButtonType1
+            <span class="text-[9px] font-bold px-1.5 py-0.5 rounded bg-[#FFF3D1] text-[#9F133A] border border-[#F48C06]/40">
+              Active
             </span>
           </div>
           <p id="conception-bubble-subtitle" class="text-[11px] font-medium text-[#6e5d78] leading-snug">
-            Components &amp; characters active during conception (egg moving through Fallopian tube, white-with-black-outline sperm meeting the egg, and fertilized egg nestling in the uterus):
+            Components &amp; characters active during conception:
           </p>
           <div id="conception-pill-list" class="grid grid-cols-1 gap-1.5"></div>
         </div>
@@ -255,56 +266,79 @@
           id="PregnancyComponents1"
           data-piece-name="PregnancyComponents1"
           data-bubble-type="AddedBubbleButtonType1"
-          class="hidden bg-[var(--card,#ffffff)] border-2 border-[#CF366C] rounded-2xl p-4 shadow-md space-y-3 transition-all"
+          class="hidden bg-[var(--card,#ffffff)] border-2 border-[#CF366C] rounded-2xl p-3 shadow-md space-y-2.5 transition-all"
         >
           <div class="flex items-center justify-between border-b border-[#FEACEC] pb-2">
             <div class="flex items-center gap-2">
               <span class="w-3 h-3 rounded-full bg-[#CF366C] inline-block"></span>
-              <h2 class="text-sm font-extrabold uppercase tracking-wider text-[#9F133A]">
+              <h2 class="text-xs font-extrabold uppercase tracking-wider text-[#9F133A]">
                 Pregnancy
               </h2>
             </div>
-            <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-[#FFF0F6] text-[#9F133A] border border-[#CF366C]/40">
-              AddedBubbleButtonType1
+            <span class="text-[9px] font-bold px-1.5 py-0.5 rounded bg-[#FFF0F6] text-[#9F133A] border border-[#CF366C]/40">
+              Active
             </span>
           </div>
           <p id="pregnancy-bubble-subtitle" class="text-[11px] font-medium text-[#6e5d78] leading-snug">
-            Pregnancy components active on your body image. Click any component to inspect/adjust it, or toggle its visibility:
+            Pregnancy components active on your body image:
           </p>
           <div id="pregnancy-pill-list" class="grid grid-cols-1 gap-1.5"></div>
         </div>
       </div>
 
-      <!-- 4. MyBodyImage1 — Center Column: Translucent Loose-Outline SVG Canvas (Pure White Background & Full-Body Viewport Fit) -->
-      <div id="MyBodyImage1" data-piece-name="MyBodyImage1" class="lg:col-span-6 bg-white rounded-2xl border border-[var(--border,#e5dce8)] flex flex-col items-center justify-center relative overflow-hidden p-1.5" style="background-color: #ffffff;">
-        <div id="canvas-container" class="w-full bg-white flex flex-col items-center justify-center" style="background-color: #ffffff;">
-          <svg
-            id="anatomy-svg"
-            viewBox="-440 -430 880 880"
-            preserveAspectRatio="xMidYMid meet"
-            class="select-none bg-white"
-            style="width: 100%; height: auto; max-width: 100%; max-height: calc(100vh - 20px); margin: 0 auto; display: block; background-color: #ffffff;"
-            xmlns="http://www.w3.org/2000/svg"
-          ></svg>
+      <!-- 4. MyBodyImage1 — Expanded Main Interactive Map Column (Grows larger and takes up all remaining room!) -->
+      <div class="flex-1 w-full min-w-0 flex flex-col gap-3">
+        <div id="MyBodyImage1" data-piece-name="MyBodyImage1" class="w-full bg-white rounded-2xl border border-[var(--border,#e5dce8)] flex flex-col items-center justify-center relative overflow-hidden p-2 sm:p-3 shadow-sm" style="background-color: #ffffff;">
+          <div id="canvas-container" class="w-full bg-white flex flex-col items-center justify-center" style="background-color: #ffffff;">
+            <svg
+              id="anatomy-svg"
+              viewBox="-400 -415 800 855"
+              preserveAspectRatio="xMidYMid meet"
+              class="select-none bg-white"
+              style="width: 100%; height: auto; max-width: 980px; max-height: 820px; margin: 0 auto; display: block; background-color: #ffffff;"
+              xmlns="http://www.w3.org/2000/svg"
+            ></svg>
+          </div>
         </div>
       </div>
+    </div>
 
-      <!-- 5. MyBodySettings1 — Right Column: Live Manipulation Inspector for Selected Component -->
-      <div id="MyBodySettings1" data-piece-name="MyBodySettings1" class="lg:col-span-3 bg-[var(--card,#ffffff)] border border-[var(--border,#e5dce8)] rounded-2xl p-4 shadow-sm space-y-4">
-        <div class="flex items-center justify-between border-b border-[var(--border,#e5dce8)] pb-3">
-          <div class="flex items-center gap-2.5">
-            <span id="inspector-swatch" class="w-4 h-4 rounded-full border border-black/30 inline-block"></span>
-            <h2 id="inspector-title" class="text-base font-bold">Endometrium</h2>
-          </div>
-          <button onclick="resetSelectedOrgan()" class="text-xs font-semibold text-pink-600 hover:underline">
-            Reset Part
-          </button>
+    <!-- 5A. Kept Organ Title & Educational Description Box — Moved to Bottom of Page Below the Interactive Map -->
+    <div id="MyBodyOrganDescriptionBottom1" data-piece-name="MyBodyOrganDescriptionBottom1" class="bg-[var(--card,#ffffff)] border-2 border-[#F3C8DA] rounded-2xl p-4 shadow-sm space-y-2">
+      <div class="flex items-center justify-between border-b border-[var(--border,#e5dce8)] pb-2.5">
+        <div class="flex items-center gap-2.5">
+          <span id="inspector-swatch" class="w-4 h-4 rounded-full border border-black/30 inline-block shrink-0"></span>
+          <h2 id="inspector-title" class="text-base sm:text-lg font-extrabold text-[#2B2235]">Uterine Lining</h2>
         </div>
+        <button onclick="resetSelectedOrgan()" class="text-xs font-extrabold text-[#CF366C] hover:underline cursor-pointer">
+          Reset Part
+        </button>
+      </div>
+      <p id="inspector-desc" class="text-xs sm:text-sm text-[var(--muted-foreground,#53445c)] leading-relaxed font-medium"></p>
+    </div>
 
-        <p id="inspector-desc" class="text-xs text-[var(--muted-foreground,#6e5d78)] leading-relaxed"></p>
+    <!-- 5B. MyBodySettings1 — Bottom of Settings Contents for All Organs (Dynamic Organ Sliders & Controls Pop Up Here When Interacting With Different Organs or Clicking My Settings) -->
+    <div id="MyBodySettings1" data-piece-name="MyBodySettings1" class="bg-[var(--card,#ffffff)] border-2 border-[#e5dce8] rounded-2xl p-4 sm:p-5 shadow-sm space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border,#e5dce8)] pb-3">
+        <div class="flex items-center gap-2.5">
+          <span id="settings-inspector-swatch" class="w-4 h-4 rounded-full border border-black/30 inline-block shrink-0"></span>
+          <div>
+            <div class="text-[11px] font-extrabold uppercase tracking-wider text-[#9F133A]">
+              My Settings — Active Organ Controls
+            </div>
+            <h3 id="settings-inspector-title" class="text-sm sm:text-base font-extrabold text-[#2B2235]">
+              Uterine Lining
+            </h3>
+          </div>
+        </div>
+        <button onclick="resetSelectedOrgan()" class="px-3 py-1 rounded-lg border border-[#CF366C]/40 bg-[#FFF0F6] text-xs font-extrabold text-[#9F133A] hover:bg-[#FEACEC]/40 transition cursor-pointer">
+          Reset Part
+        </button>
+      </div>
 
-        <!-- Sliders for Size, Stretch, Wilt/Morph, Position, Highlighter Color & Opacity -->
-        <div class="space-y-3 text-xs">
+      <!-- Sliders for Size, Stretch, Wilt/Morph, Position, Highlighter Color & Opacity -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+        <div class="space-y-3">
           <div>
             <div class="flex justify-between font-semibold mb-1">
               <span>Horizontal Stretch (Scale X)</span>
@@ -328,8 +362,10 @@
             </div>
             <input type="range" id="ctrl-morph" min="-100" max="100" step="2" value="0" class="w-full" oninput="updateSelectedFromControls()" />
           </div>
+        </div>
 
-          <div class="grid grid-cols-2 gap-2 pt-1">
+        <div class="space-y-3">
+          <div class="grid grid-cols-2 gap-2">
             <div>
               <div class="flex justify-between font-semibold mb-1">
                 <span>Move X</span>
@@ -368,15 +404,15 @@
             </div>
           </div>
         </div>
+      </div>
 
-        <div class="pt-2 border-t border-[var(--border,#e5dce8)]">
-          <div class="text-xs font-semibold text-[var(--muted-foreground,#6e5d78)] mb-1">
-            Programmatic JS Hook:
-          </div>
-          <code id="code-preview" class="block text-xs bg-black/5 p-2 rounded-lg font-mono break-all">
-            ReproductiveModel.setOrgan('endometrium', { scaleX: 1, scaleY: 1, morph: 0 })
-          </code>
+      <div class="pt-2 border-t border-[var(--border,#e5dce8)]">
+        <div class="text-xs font-semibold text-[var(--muted-foreground,#6e5d78)] mb-1">
+          Programmatic JS Hook:
         </div>
+        <code id="code-preview" class="block text-xs bg-black/5 p-2 rounded-lg font-mono break-all">
+          ReproductiveModel.setOrgan('endometrium', { scaleX: 1, scaleY: 1, morph: 0 })
+        </code>
       </div>
     </div>
   </div>
@@ -389,6 +425,7 @@
     const ORGAN_DEFS = {
       breasts: {
         name: "Breasts (Mound, Areola & Nipple)",
+        shortName: "Breasts",
         color: "#FF9E7D",
         rimColor: "#FF758F",
         opacity: 0.76,
@@ -397,6 +434,7 @@
       },
       mammary_glands: {
         name: "Mammary Glands & Milk Ducts",
+        shortName: "Mammary Glands",
         color: "#FFB703",
         rimColor: "#FB8500",
         opacity: 0.80,
@@ -405,6 +443,7 @@
       },
       fallopian_tubes: {
         name: "Fallopian Tubes & Fimbriae",
+        shortName: "Fallopian Tubes",
         color: "#B81D5B",
         rimColor: "#9A1148",
         opacity: 0.84,
@@ -413,6 +452,7 @@
       },
       ovaries: {
         name: "Ovaries & Internal Follicles",
+        shortName: "Ovaries & Follicles",
         color: "#F47C6A",
         rimColor: "#E05A47",
         opacity: 0.82,
@@ -421,6 +461,7 @@
       },
       egg_ovum: {
         name: "Egg / Ovum (Oocyte)",
+        shortName: "Egg / Ovum",
         color: "#FFB703",
         rimColor: "#F48C06",
         opacity: 0.90,
@@ -429,6 +470,7 @@
       },
       uterus: {
         name: "Uterus (Myometrium & Fundus)",
+        shortName: "Uterus",
         color: "#F06292",
         rimColor: "#E0457B",
         opacity: 0.82,
@@ -437,6 +479,7 @@
       },
       endometrium: {
         name: "Uterine Lining",
+        shortName: "Uterine Lining",
         color: "#D61F3C",
         rimColor: "#B0122B",
         opacity: 0.84,
@@ -445,6 +488,7 @@
       },
       cervix: {
         name: "Cervix & Cervical Canal",
+        shortName: "Cervix",
         color: "#C42847",
         rimColor: "#9E1933",
         opacity: 0.82,
@@ -453,6 +497,7 @@
       },
       vaginal_canal: {
         name: "Vaginal Canal & Rugae",
+        shortName: "Vaginal Canal",
         color: "#E84A35",
         rimColor: "#C93320",
         opacity: 0.84,
@@ -461,6 +506,7 @@
       },
       clitoris: {
         name: "Clitoris (Glans, Hood & Bulbs)",
+        shortName: "Clitoris",
         color: "#F59E0B",
         rimColor: "#EA580C",
         opacity: 0.86,
@@ -469,6 +515,7 @@
       },
       labia_majora: {
         name: "Outer Lips (Labia Majora)",
+        shortName: "Outer Lips",
         color: "#F46E42",
         rimColor: "#D94E24",
         opacity: 0.80,
@@ -477,6 +524,7 @@
       },
       labia_minora: {
         name: "Inner Lips (Labia Minora)",
+        shortName: "Inner Lips",
         color: "#E83865",
         rimColor: "#C41E48",
         opacity: 0.84,
@@ -485,6 +533,7 @@
       },
       vaginal_opening: {
         name: "Vaginal Opening (Introitus)",
+        shortName: "Vaginal Opening",
         color: "#9E0B28",
         rimColor: "#78051B",
         opacity: 0.86,
@@ -2254,6 +2303,48 @@
     // =========================================================================
     // UI PILLS, INSPECTOR CONTROLS & DIRECT DRAG MANIPULATION
     // =========================================================================
+    let isOrganButtonsExpanded = false;
+
+    function toggleOrganButtonsExpanded() {
+      isOrganButtonsExpanded = !isOrganButtonsExpanded;
+      const col = document.getElementById('OrganButtonsColumn1');
+      const btn = document.getElementById('toggle-organ-buttons-expand');
+      const extraControls = document.getElementById('organ-extra-controls');
+      const clickHint = document.getElementById('organ-click-hint');
+
+      if (col) {
+        if (isOrganButtonsExpanded) {
+          col.classList.remove('lg:w-[215px]');
+          col.classList.add('lg:w-[320px]');
+        } else {
+          col.classList.remove('lg:w-[320px]');
+          col.classList.add('lg:w-[215px]');
+        }
+      }
+      if (btn) {
+        btn.textContent = isOrganButtonsExpanded ? '⇤ Compact' : 'Expand ⇥';
+      }
+      if (extraControls) {
+        if (isOrganButtonsExpanded) {
+          extraControls.classList.remove('hidden');
+          extraControls.classList.add('flex');
+        } else {
+          extraControls.classList.remove('flex');
+          extraControls.classList.add('hidden');
+        }
+      }
+      if (clickHint) {
+        if (isOrganButtonsExpanded) {
+          clickHint.classList.remove('hidden');
+          clickHint.classList.add('block');
+        } else {
+          clickHint.classList.remove('block');
+          clickHint.classList.add('hidden');
+        }
+      }
+      renderOrganPills();
+    }
+
     function renderOrganPills() {
       const container = document.getElementById('organ-pill-list');
       let out = '';
@@ -2261,13 +2352,14 @@
         if (def.isPregnancyComponent || def.isConceptionComponent) continue;
         const isSel = selectedOrgan === id;
         const st = organState[id];
+        const displayName = isOrganButtonsExpanded ? def.name : (def.shortName || def.name);
         out += `
-          <button onclick="selectOrgan('${id}')" class="flex items-center justify-between px-3 py-2 rounded-xl text-xs font-semibold border transition text-left ${isSel ? 'bg-pink-50 border-pink-500 text-pink-900 shadow-sm' : 'border-transparent hover:bg-black/5'}">
+          <button onclick="selectOrgan('${id}')" title="${def.name}" class="flex items-center justify-between ${isOrganButtonsExpanded ? 'px-3 py-2 text-xs' : 'px-2.5 py-1.5 text-[11px]'} rounded-xl font-semibold border transition text-left ${isSel ? 'bg-pink-50 border-pink-500 text-pink-900 shadow-sm' : 'border-transparent hover:bg-black/5'}">
             <span class="flex items-center gap-2 truncate">
-              <span class="w-3.5 h-3.5 rounded-full border border-black/30 shrink-0" style="background:${st.color}; opacity:${Math.min(1, st.opacity + 0.25)}"></span>
-              <span class="truncate">${def.name}</span>
+              <span class="w-3 h-3 rounded-full border border-black/30 shrink-0" style="background:${st.color}; opacity:${Math.min(1, st.opacity + 0.25)}"></span>
+              <span class="truncate">${displayName}</span>
             </span>
-            <span class="text-[11px] opacity-65 ml-1">${st.scaleX.toFixed(1)}x</span>
+            ${isOrganButtonsExpanded ? `<span class="text-[11px] opacity-65 ml-1">${st.scaleX.toFixed(1)}x</span>` : ''}
           </button>
         `;
       }
@@ -2408,6 +2500,10 @@
       document.getElementById('inspector-swatch').style.background = st.color;
       document.getElementById('inspector-title').textContent = def.name;
       document.getElementById('inspector-desc').textContent = def.desc;
+      const settingsSwatch = document.getElementById('settings-inspector-swatch');
+      if (settingsSwatch) settingsSwatch.style.background = st.color;
+      const settingsTitle = document.getElementById('settings-inspector-title');
+      if (settingsTitle) settingsTitle.textContent = def.name;
       document.getElementById('label-morph').textContent = def.morphLabel;
 
       document.getElementById('ctrl-scaleX').value = st.scaleX;

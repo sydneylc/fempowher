@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useMemo } from 'https://esm.sh/react@18.3.1';
-import { ALL_NATIONS_ON_EARTH } from './DatabasePage1.js?v=298';
-import { isRtlLanguage } from '../data/translations.js?v=298';
+import { ALL_NATIONS_ON_EARTH } from './DatabasePage1.js?v=299';
+import { isRtlLanguage } from '../data/translations.js?v=299';
 
 const h = React.createElement;
 
@@ -1000,17 +1000,6 @@ export const MY_BODY_HEALTH_3TIER_INDEX = [
   // ============================================================================
   // TIER 3: IN-PAGE WRITING, HEADINGS & CLINICAL PARAGRAPHS
   // ============================================================================
-  {
-    id: 'tier3-fp-writing-timeline',
-    tier: 3,
-    title: 'What Is Family Planning? Your Body, Your Future, Your Timeline',
-    parentTitle: 'Family Planning → My Family Planning',
-    page: 'FamilyPlanningHomePage1',
-    subPage: 'fp-my-family-planning',
-    snippet:
-      'Family planning gives you the knowledge and medical tools to decide for yourself whether to have children, when to have them, and how many years to wait between each pregnancy.',
-    keywords: 'family planning children fertile window ovulation sperm egg calendar'
-  },
   {
     id: 'tier3-fp-writing-ec',
     tier: 3,

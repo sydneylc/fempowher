@@ -1,5 +1,5 @@
 import React from 'https://esm.sh/react@18.3.1';
-import AnonBeingAWomanWorldViewPage from './AnonBeingAWomanWorldViewPage.js?v=298';
+import AnonBeingAWomanWorldViewPage from './AnonBeingAWomanWorldViewPage.js?v=299';
 
 const h = React.createElement;
 

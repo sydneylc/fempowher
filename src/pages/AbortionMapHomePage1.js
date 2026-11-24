@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect, useMemo } from 'https://esm.sh/react@18.3.1';
-import { renderSubpageBackButton } from './PregnancyHomePage.js?v=297';
-import { isRtlLanguage } from '../data/translations.js?v=297';
+import { renderSubpageBackButton } from './PregnancyHomePage.js?v=298';
+import { isRtlLanguage } from '../data/translations.js?v=298';
 import {
   ABORTION_MAP_CANVAS_WIDTH,
   ABORTION_MAP_CANVAS_HEIGHT,
@@ -16,11 +16,11 @@ import {
   US_STATE_SVG_POLYGONS,
   CANADA_PROVINCE_SVG_POLYGONS,
   AUSTRALIA_STATE_SVG_POLYGONS
-} from '../data/abortionMapWorldData.js?v=297';
+} from '../data/abortionMapWorldData.js?v=298';
 import {
   UseWikiStateMap1,
   loadNaturalEarthVectorAtlas
-} from '../data/naturalEarthVectorLoader.js?v=297';
+} from '../data/naturalEarthVectorLoader.js?v=298';
 
 const h = React.createElement;
 
@@ -868,7 +868,7 @@ export default function AbortionMapHomePage1({
               className: 'text-2xl sm:text-4xl font-black tracking-tight leading-tight',
               style: { color: '#9F133A' }
             },
-            tr('abortionBtnMap', "FemPowHer's Abortion Map")
+            tr('abortionBtnMap', 'Maternal Autonomy Rights Map')
           ),
           h(
             'p',

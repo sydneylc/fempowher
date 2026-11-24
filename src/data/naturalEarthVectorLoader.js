@@ -476,16 +476,14 @@ export async function loadNaturalEarthVectorAtlas({
 
 // ============================================================================
 // UseWikiStateMap1:
-// Reusable identifier for this exact Public Domain Natural Earth (CC0)
-// Wikipedia-style Robinson World + US 50 States + Canada Provinces + Australia States
-// vector map engine (`1024x598` Azure Ocean SVG canvas).
-// Anytime you start a new map in FemPowHer, just reference `UseWikiStateMap1`!
+// Reusable identifier strictly for the Wikipedia-style SVG vector map geometry insert
+// (the Public Domain Natural Earth Robinson projection vector country & state/province
+// <path> polygons themselves, independent of any abortion-map colors, keys, or UI styling).
 // ============================================================================
 export const UseWikiStateMap1 = {
   id: 'UseWikiStateMap1',
   canvasWidth: CANVAS_W,
   canvasHeight: CANVAS_H,
-  oceanGradient: 'linear-gradient(180deg, #2596FF 0%, #1B84F2 55%, #0F6FDB 100%)',
   projection: robinsonProjection,
   pathGenerator,
   loadVectorAtlas: loadNaturalEarthVectorAtlas

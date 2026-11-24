@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useMemo } from 'https://esm.sh/react@18.3.1';
-import { ALL_NATIONS_ON_EARTH } from './DatabasePage1.js?v=297';
-import { isRtlLanguage } from '../data/translations.js?v=297';
+import { ALL_NATIONS_ON_EARTH } from './DatabasePage1.js?v=298';
+import { isRtlLanguage } from '../data/translations.js?v=298';
 
 const h = React.createElement;
 
@@ -287,10 +287,10 @@ export const MY_BODY_HEALTH_3TIER_INDEX = [
   {
     id: 'tier1-abortions',
     tier: 1,
-    title: 'Abortions',
+    title: 'Maternal Autonomy',
     page: 'AbortionsHomePage1',
     subPage: null,
-    keywords: 'abortions termination of pregnancy medication pills mifepristone misoprostol vacuum aspiration karman d&c d&e post-abortion care'
+    keywords: 'maternal autonomy abortions termination of pregnancy medication pills mifepristone misoprostol vacuum aspiration karman d&c d&e post-abortion care'
   },
   {
     id: 'tier1-menopause',
@@ -638,12 +638,12 @@ export const MY_BODY_HEALTH_3TIER_INDEX = [
     keywords: 'i am pregnant after a loss rainbow baby anxiety after miscarriage or stillbirth prenatal care'
   },
 
-  // --- Inside Abortions ---
+  // --- Inside Maternal Autonomy ---
   {
     id: 'tier2-abortion-what-is',
     tier: 2,
     title: 'What Is an Abortion?',
-    parentTitle: 'Abortions',
+    parentTitle: 'Maternal Autonomy',
     page: 'AbortionsHomePage1',
     subPage: 'abortion-what-is',
     keywords: 'what is an abortion definition types of abortions induced spontaneous therapeutic karman vacuum aspiration d&c d&e patient packet'
@@ -652,7 +652,7 @@ export const MY_BODY_HEALTH_3TIER_INDEX = [
     id: 'tier2-abortion-safe-unsafe',
     tier: 2,
     title: 'Safe and Unsafe Abortion Care',
-    parentTitle: 'Abortions',
+    parentTitle: 'Maternal Autonomy',
     page: 'AbortionsHomePage1',
     subPage: 'abortion-safe-and-unsafe',
     keywords: 'safe and unsafe abortion care less safe least safe dangerous methods under 12 weeks over 12 weeks'
@@ -661,7 +661,7 @@ export const MY_BODY_HEALTH_3TIER_INDEX = [
     id: 'tier2-abortion-options',
     tier: 2,
     title: 'What Are My Options?',
-    parentTitle: 'Abortions',
+    parentTitle: 'Maternal Autonomy',
     page: 'AbortionsHomePage1',
     subPage: 'abortion-options',
     keywords: 'what are my options medication pills mifepristone misoprostol in-clinic vacuum aspiration karman cannula d&c d&e pain relief ibuprofen'
@@ -669,17 +669,17 @@ export const MY_BODY_HEALTH_3TIER_INDEX = [
   {
     id: 'tier2-abortion-map',
     tier: 2,
-    title: "FemPowHer's Abortion Map",
-    parentTitle: 'Abortions',
+    title: 'Maternal Autonomy Rights Map',
+    parentTitle: 'Maternal Autonomy',
     page: 'AbortionsHomePage1',
     subPage: 'abortion-map',
-    keywords: 'fempowhers abortion map global abortion laws access clinics'
+    keywords: 'maternal autonomy rights map fempowhers abortion map global abortion laws access clinics'
   },
   {
     id: 'tier2-abortion-recovery',
     tier: 2,
     title: 'I Just Had an Abortion: What Is Happening to My Body?',
-    parentTitle: 'Abortions',
+    parentTitle: 'Maternal Autonomy',
     page: 'AbortionsHomePage1',
     subPage: 'abortion-recovery',
     keywords: 'i just had an abortion what is happening to my body normal bleeding clots cramps pregnancy test 4-question checklist'
@@ -688,7 +688,7 @@ export const MY_BODY_HEALTH_3TIER_INDEX = [
     id: 'tier2-abortion-emergency',
     tier: 2,
     title: 'Emergency Post-Abortion Care & Danger Signs',
-    parentTitle: 'Abortions',
+    parentTitle: 'Maternal Autonomy',
     page: 'AbortionsHomePage1',
     subPage: 'abortion-emergency-care',
     keywords: 'emergency post-abortion care danger signs heavy bleeding 2 pads per hour fever infection identical to miscarriage'
@@ -697,7 +697,7 @@ export const MY_BODY_HEALTH_3TIER_INDEX = [
     id: 'tier2-abortion-emotions-fertility',
     tier: 2,
     title: 'Emotional Care, Privacy & My Future Fertility',
-    parentTitle: 'Abortions',
+    parentTitle: 'Maternal Autonomy',
     page: 'AbortionsHomePage1',
     subPage: 'abortion-emotions-and-fertility',
     keywords: 'emotional care privacy future fertility ovulation 8 to 14 days contraception after abortion'

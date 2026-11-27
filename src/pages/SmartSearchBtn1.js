@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useMemo } from 'https://esm.sh/react@18.3.1';
-import { ALL_NATIONS_ON_EARTH } from './DatabasePage1.js?v=305';
-import { isRtlLanguage } from '../data/translations.js?v=305';
+import { ALL_NATIONS_ON_EARTH } from './DatabasePage1.js?v=306';
+import { isRtlLanguage } from '../data/translations.js?v=306';
 
 const h = React.createElement;
 
@@ -642,20 +642,20 @@ export const MY_BODY_HEALTH_3TIER_INDEX = [
   {
     id: 'tier2-abortion-what-is',
     tier: 2,
-    title: 'What Is an Abortion?',
+    title: 'What Is Maternal Autonomy?',
     parentTitle: 'Maternal Autonomy',
     page: 'AbortionsHomePage1',
     subPage: 'abortion-what-is',
-    keywords: 'what is an abortion definition types of abortions induced spontaneous therapeutic karman vacuum aspiration d&c d&e patient packet'
+    keywords: 'what is maternal autonomy what is an abortion definition types of abortions induced spontaneous therapeutic karman vacuum aspiration d&c d&e patient packet'
   },
   {
     id: 'tier2-abortion-safe-unsafe',
     tier: 2,
-    title: 'Safe and Unsafe Abortion Care',
+    title: 'Safe and Unsafe Maternal Autonomy Care',
     parentTitle: 'Maternal Autonomy',
     page: 'AbortionsHomePage1',
     subPage: 'abortion-safe-and-unsafe',
-    keywords: 'safe and unsafe abortion care less safe least safe dangerous methods under 12 weeks over 12 weeks'
+    keywords: 'safe and unsafe maternal autonomy care safe and unsafe abortion care less safe least safe dangerous methods under 12 weeks over 12 weeks'
   },
   {
     id: 'tier2-abortion-options',
@@ -678,16 +678,16 @@ export const MY_BODY_HEALTH_3TIER_INDEX = [
   {
     id: 'tier2-abortion-recovery',
     tier: 2,
-    title: 'I Just Had an Abortion: What Is Happening to My Body?',
+    title: 'I Just Received Maternal Autonomy Care! What Is Happening to My Body?',
     parentTitle: 'Maternal Autonomy',
     page: 'AbortionsHomePage1',
     subPage: 'abortion-recovery',
-    keywords: 'i just had an abortion what is happening to my body normal bleeding clots cramps pregnancy test 4-question checklist'
+    keywords: 'i just received maternal autonomy care i just had an abortion what is happening to my body normal bleeding clots cramps pregnancy test 4-question checklist'
   },
   {
     id: 'tier2-abortion-emergency',
     tier: 2,
-    title: 'Emergency Post-Abortion Care & Danger Signs',
+    title: 'Emergencies Post-Maternal Autonomy Care & Danger Signs',
     parentTitle: 'Maternal Autonomy',
     page: 'AbortionsHomePage1',
     subPage: 'abortion-emergency-care',

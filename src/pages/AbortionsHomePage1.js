@@ -2,10 +2,10 @@ import React, { useState } from 'https://esm.sh/react@18.3.1';
 import {
   MakingGifButtons1,
   renderSubpageBackButton
-} from './PregnancyHomePage.js?v=305';
-import { IamPregALHomePageStyle } from './PregnancyAfterLossHomePage.js?v=305';
-import { consumePendingEducationSubPage } from './SmartSearchBtn1.js?v=305';
-import AbortionMapHomePage1 from './AbortionMapHomePage1.js?v=305';
+} from './PregnancyHomePage.js?v=306';
+import { IamPregALHomePageStyle } from './PregnancyAfterLossHomePage.js?v=306';
+import { consumePendingEducationSubPage } from './SmartSearchBtn1.js?v=306';
+import AbortionMapHomePage1 from './AbortionMapHomePage1.js?v=306';
 
 const h = React.createElement;
 
@@ -219,8 +219,8 @@ export default function AbortionsHomePage1({
   const abortionButtons = [
     {
       id: 'abortion-what-is',
-      label: tr('abortionBtnWhatIs', 'What Is an Abortion?'),
-      gifSrc: './assets/abortion-what-is.gif?v=305',
+      label: tr('abortionBtnWhatIs', 'What Is Maternal Autonomy?'),
+      gifSrc: './assets/abortion-what-is.gif?v=306',
       imgClassName:
         'h-[116%] sm:h-[124%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -240,8 +240,8 @@ export default function AbortionsHomePage1({
     {
       id: 'abortion-map',
       label: tr('abortionBtnMap', 'Maternal Autonomy Rights Map'),
-      gifSrc: './assets/abortion-map-earth.gif?v=305',
-      fallbackGifSrc: './assets/planet-earth-blowing-kiss.gif?v=305',
+      gifSrc: './assets/abortion-map-earth.gif?v=306',
+      fallbackGifSrc: './assets/planet-earth-blowing-kiss.gif?v=306',
       imgClassName:
         'h-[116%] sm:h-[124%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -260,8 +260,8 @@ export default function AbortionsHomePage1({
     },
     {
       id: 'abortion-safe-and-unsafe',
-      label: tr('abortionBtnSafeAndUnsafe', 'Safe and Unsafe Abortion Care'),
-      gifSrc: './assets/abortion-safe-and-unsafe.gif?v=305',
+      label: tr('abortionBtnSafeAndUnsafe', 'Safe and Unsafe Maternal Autonomy Care'),
+      gifSrc: './assets/abortion-safe-and-unsafe.gif?v=306',
       imgClassName:
         'h-[116%] sm:h-[124%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -281,7 +281,7 @@ export default function AbortionsHomePage1({
     {
       id: 'abortion-options',
       label: tr('abortionBtnOptions', 'What Are My Options?'),
-      gifSrc: './assets/abortion-options.gif?v=305',
+      gifSrc: './assets/abortion-options.gif?v=306',
       imgClassName:
         'h-[116%] sm:h-[124%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -300,8 +300,8 @@ export default function AbortionsHomePage1({
     },
     {
       id: 'abortion-recovery',
-      label: tr('abortionBtnRecovery', 'I Just Had an Abortion: What Is Happening to My Body?'),
-      gifSrc: './assets/abortion-recovery.gif?v=305',
+      label: tr('abortionBtnRecovery', 'I Just Received Maternal Autonomy Care! What Is Happening to My Body?'),
+      gifSrc: './assets/abortion-recovery.gif?v=306',
       imgClassName:
         'h-[116%] sm:h-[124%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -320,8 +320,8 @@ export default function AbortionsHomePage1({
     },
     {
       id: 'abortion-emergency-care',
-      label: tr('abortionBtnEmergencyCare', 'Emergency Post-Abortion Care & Danger Signs'),
-      gifSrc: './assets/abortion-emergency-care.gif?v=305',
+      label: tr('abortionBtnEmergencyCare', 'Emergencies Post-Maternal Autonomy Care & Danger Signs'),
+      gifSrc: './assets/abortion-emergency-care.gif?v=306',
       imgClassName:
         'h-[116%] sm:h-[124%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -341,7 +341,7 @@ export default function AbortionsHomePage1({
     {
       id: 'abortion-emotions-and-fertility',
       label: tr('abortionBtnEmotionsFertility', 'Emotional Care, Privacy & My Future Fertility'),
-      gifSrc: './assets/abortion-emotions-fertility.gif?v=305',
+      gifSrc: './assets/abortion-emotions-fertility.gif?v=306',
       imgClassName:
         'h-[116%] sm:h-[124%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -611,7 +611,7 @@ export default function AbortionsHomePage1({
   const subPageConfigs = {
     'abortion-what-is': {
       pageId: 'WhatIsAnAbortionHomePage1',
-      title: tr('abortionBtnWhatIs', 'What Is an Abortion?'),
+      title: tr('abortionBtnWhatIs', 'What Is Maternal Autonomy?'),
       hidePageTimeline: true,
       palette: {
         pageBg: '#FFFAFC',
@@ -866,7 +866,7 @@ export default function AbortionsHomePage1({
 
     'abortion-safe-and-unsafe': {
       pageId: 'AbortionSafeAndUnsafeHomePage1',
-      title: tr('abortionBtnSafeAndUnsafe', 'Safe and Unsafe Abortion Care'),
+      title: tr('abortionBtnSafeAndUnsafe', 'Safe and Unsafe Maternal Autonomy Care'),
       palette: {
         pageBg: '#FFFDF9',
         headerDark: '#9A3412',
@@ -1040,7 +1040,7 @@ export default function AbortionsHomePage1({
 
     'abortion-recovery': {
       pageId: 'AbortionRecoveryHomePage1',
-      title: tr('abortionBtnRecovery', 'I Just Had an Abortion: What Is Happening to My Body?'),
+      title: tr('abortionBtnRecovery', 'I Just Received Maternal Autonomy Care! What Is Happening to My Body?'),
       palette: {
         pageBg: '#F7FEFD',
         headerDark: '#0F766E',
@@ -1127,7 +1127,7 @@ export default function AbortionsHomePage1({
 
     'abortion-emergency-care': {
       pageId: 'AbortionEmergencyCareHomePage1',
-      title: tr('abortionBtnEmergencyCare', 'Emergency Post-Abortion Care & Danger Signs'),
+      title: tr('abortionBtnEmergencyCare', 'Emergencies Post-Maternal Autonomy Care & Danger Signs'),
       palette: {
         pageBg: '#FFF8F9',
         headerDark: '#9F1239',

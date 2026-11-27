@@ -1068,7 +1068,7 @@ export const UI_TEXT = {
     eduBtnChildbirth: 'Childbirth',
     eduBtnPostpartum: 'Postpartum',
     eduBtnMiscarriage: 'Pregnancy Loss',
-    eduBtnLossOfChild: 'Loss of a Child',
+    eduBtnLossOfChild: 'Loss',
     eduBtnPregnancyAfterLoss: 'Pregnancy After a Loss',
     pregFeelingQuestion: 'Every pregnancy is different, how are you feeling about yours?',
     pregFeelQuestions: 'I have questions',

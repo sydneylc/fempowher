@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useMemo } from 'https://esm.sh/react@18.3.1';
-import { ALL_NATIONS_ON_EARTH } from './DatabasePage1.js?v=304';
-import { isRtlLanguage } from '../data/translations.js?v=304';
+import { ALL_NATIONS_ON_EARTH } from './DatabasePage1.js?v=305';
+import { isRtlLanguage } from '../data/translations.js?v=305';
 
 const h = React.createElement;
 
@@ -279,7 +279,7 @@ export const MY_BODY_HEALTH_3TIER_INDEX = [
   {
     id: 'tier1-loss-of-a-child',
     tier: 1,
-    title: 'Loss of a Child',
+    title: 'Loss',
     page: 'LossOfAChildHomePage',
     subPage: null,
     keywords: 'loss of a child miscarriage stillbirth infant loss baby death grief bereavement pregnant after loss'

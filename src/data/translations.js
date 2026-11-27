@@ -3725,6 +3725,206 @@ export const UI_TEXT = {
   }
 };
 
+// Maternal Choice ("Mother's Choice / Pregnancy Choice") translations for all non-English languages
+// where "Autonomy" is hard to translate, keeping "Maternal Autonomy" in English (Option 1)
+const MATERNAL_CHOICE_BY_LANG = {
+  rhg: {
+    eduBtnAbortions: 'Maár Mrzí (Maternal Choice)',
+    abortionBtnWhatIs: 'Maár Mrzí माने কী? (What Is Maternal Choice?)',
+    abortionBtnMap: 'Maár Mrzír Hoqor Noksha (Maternal Choice Rights Map)',
+    abortionBtnSafeAndUnsafe: 'Nirapod ar Onirapod Maár Mrzír Sheba',
+    abortionBtnOptions: 'Añár Ki Ki Rasta Ase? (What Are My Options?)',
+    abortionBtnRecovery: 'Añí Ehon Maár Mrzír Sheba Loilam! Añár Gaat Ki Hoir?',
+    abortionBtnEmergencyCare: 'Maár Mrzír Shebar Badé JoruriBipod-Nishani'
+  },
+  bn: {
+    eduBtnAbortions: 'মাতৃত্বের পছন্দ (Maternal Choice)',
+    abortionBtnWhatIs: 'মাতৃত্বের পছন্দ কী?',
+    abortionBtnMap: 'মাতৃত্বের পছন্দের অধিকারের মানচিত্র',
+    abortionBtnSafeAndUnsafe: 'নিরাপদ ও অনিরাপদ মাতৃত্বের পছন্দ সেবা',
+    abortionBtnOptions: 'আমার কী কী উপায় বা বিকল্প আছে?',
+    abortionBtnRecovery: 'আমি এইমাত্র মাতৃত্বের পছন্দ সেবা নিয়েছি! আমার শরীরে এখন কী হচ্ছে?',
+    abortionBtnEmergencyCare: 'মাতৃত্বের পছন্দ সেবার পরবর্তী জরুরি বিপদচিহ্ন ও চিকিৎসা'
+  },
+  so: {
+    eduBtnAbortions: 'Doorashada Hooyada',
+    abortionBtnWhatIs: 'Waa Maxay Doorashada Hooyada?',
+    abortionBtnMap: 'Khariidadda Xuquuqda Doorashada Hooyada',
+    abortionBtnSafeAndUnsafe: 'Daryeelka Doorashada Hooyada ee Badbaadada leh iyo kan Halista ah',
+    abortionBtnOptions: 'Maxay Yihiin Doorashooyinkaygu?',
+    abortionBtnRecovery: 'Hadda Ayaan Helay Daryeelka Doorashada Hooyada! Maxaa Jirkeyga KaSocda?',
+    abortionBtnEmergencyCare: 'Xaaladaha Degdegga ah ee Daryeelka Doorashada Hooyada Kadib & Calaamadaha Khatarta'
+  },
+  prs: {
+    eduBtnAbortions: 'انتخاب مادر (حق انتخاب بارداری)',
+    abortionBtnWhatIs: 'انتخاب مادر چیست؟',
+    abortionBtnMap: 'نقشه حقوق انتخاب مادر',
+    abortionBtnSafeAndUnsafe: 'مراقبت مصئون و غیرمصئون انتخاب مادر',
+    abortionBtnOptions: 'گزینه‌های من چیست؟',
+    abortionBtnRecovery: 'من تازه مراقبت انتخاب مادر دریافت کردم! در بدنم چه می‌گذرد؟',
+    abortionBtnEmergencyCare: 'علایم خطر و مراقبت عاجل پس از انتخاب مادر'
+  },
+  fa: {
+    eduBtnAbortions: 'انتخاب مادر (حق انتخاب بارداری)',
+    abortionBtnWhatIs: 'انتخاب مادر چیست؟',
+    abortionBtnMap: 'نقشه حقوق انتخاب مادر',
+    abortionBtnSafeAndUnsafe: 'مراقبت ایمن و غیرایمن انتخاب مادر',
+    abortionBtnOptions: 'گزینه‌های من چیست؟',
+    abortionBtnRecovery: 'من به تازگی مراقبت انتخاب مادر دریافت کرده‌ام! در بدنم چه می‌گذرد؟',
+    abortionBtnEmergencyCare: 'فوریت‌ها و علائم خطر پس از مراقبت انتخاب مادر'
+  },
+  hi: {
+    eduBtnAbortions: 'मातृ पसंद (माँ का चुनाव)',
+    abortionBtnWhatIs: 'मातृ पसंद क्या है?',
+    abortionBtnMap: 'मातृ पसंद अधिकार मानचित्र',
+    abortionBtnSafeAndUnsafe: 'सुरक्षित और असुरक्षित मातृ पसंद देखभाल',
+    abortionBtnOptions: 'मेरे विकल्प क्या हैं?',
+    abortionBtnRecovery: 'मुझे अभी मातृ पसंद देखभाल मिली है! मेरे शरीर में क्या हो रहा है?',
+    abortionBtnEmergencyCare: 'मातृ पसंद देखभाल के बाद आपातकालीन खतरे के संकेत'
+  },
+  ps: {
+    eduBtnAbortions: 'د مور خوښه او انتخاب',
+    abortionBtnWhatIs: 'د مور خوښه او انتخاب څه شی دی؟',
+    abortionBtnMap: 'د مور د انتخاب د حقونو نقشه',
+    abortionBtnSafeAndUnsafe: 'خوندي او ناخوندي د مور د انتخاب پالنه',
+    abortionBtnOptions: 'زما لارې او انتخابونه کوم دي؟',
+    abortionBtnRecovery: 'ما اوس د مور د انتخاب پالنه ترلاسه کړه! زما په وجود کې څه تېرېږي؟',
+    abortionBtnEmergencyCare: 'د مور د انتخاب له پالنې وروسته بېړنۍ نښې او مرسته'
+  },
+  ur: {
+    eduBtnAbortions: 'ماں کا انتخاب (مادرانہ اختیار)',
+    abortionBtnWhatIs: 'ماں کا انتخاب کیا ہے؟',
+    abortionBtnMap: 'ماں کے انتخاب کے حقوق کا نقشہ',
+    abortionBtnSafeAndUnsafe: 'محفوظ اور غیر محفوظ ماں کے انتخاب کی دیکھ بھال',
+    abortionBtnOptions: 'میرے پاس کیا آپشنز ہیں؟',
+    abortionBtnRecovery: 'میں نے ابھی ماں کے انتخاب کی طبی دیکھ بھال حاصل کی ہے! میرے جسم میں کیا ہو رہا ہے؟',
+    abortionBtnEmergencyCare: 'ماں کے انتخاب کی دیکھ بھال کے بعد ہنگامی خطرے کی علامات'
+  },
+  ar: {
+    eduBtnAbortions: 'خيار الأم',
+    abortionBtnWhatIs: 'ما هو خيار الأم؟',
+    abortionBtnMap: 'خريطة حقوق خيار الأم',
+    abortionBtnSafeAndUnsafe: 'رعاية خيار الأم الآمنة وغير الآمنة',
+    abortionBtnOptions: 'ما هي خياراتي؟',
+    abortionBtnRecovery: 'لقد تلقيت للتو رعاية خيار الأم! ماذا يحدث في جسدي؟',
+    abortionBtnEmergencyCare: 'طوارئ ما بعد رعاية خيار الأم وعلامات الخطر'
+  },
+  es: {
+    eduBtnAbortions: 'Elección Materna',
+    abortionBtnWhatIs: '¿Qué es la Elección Materna?',
+    abortionBtnMap: 'Mapa de Derechos de Elección Materna',
+    abortionBtnSafeAndUnsafe: 'Atención de Elección Materna Segura e Insegura',
+    abortionBtnOptions: '¿Cuáles son mis opciones?',
+    abortionBtnRecovery: '¡Acabo de recibir atención de Elección Materna! ¿Qué pasa en mi cuerpo?',
+    abortionBtnEmergencyCare: 'Emergencias y Signos de Peligro Post-Atención de Elección Materna'
+  },
+  fr: {
+    eduBtnAbortions: 'Choix Maternel',
+    abortionBtnWhatIs: 'Qu’est-ce que le Choix Maternel ?',
+    abortionBtnMap: 'Carte des Droits du Choix Maternel',
+    abortionBtnSafeAndUnsafe: 'Soins de Choix Maternel Sûrs et Non Sûrs',
+    abortionBtnOptions: 'Quelles sont mes options ?',
+    abortionBtnRecovery: 'Je viens de recevoir des soins de Choix Maternel ! Que se passe-t-il dans mon corps ?',
+    abortionBtnEmergencyCare: 'Urgences et Signes de Danger Après les Soins de Choix Maternel'
+  },
+  pt: {
+    eduBtnAbortions: 'Escolha Materna',
+    abortionBtnWhatIs: 'O que é a Escolha Materna?',
+    abortionBtnMap: 'Mapa de Direitos de Escolha Materna',
+    abortionBtnSafeAndUnsafe: 'Cuidados de Escolha Materna Seguros e Inseguros',
+    abortionBtnOptions: 'Quais são as minhas opções?',
+    abortionBtnRecovery: 'Acabei de receber cuidados de Escolha Materna! O que está acontecendo no meu corpo?',
+    abortionBtnEmergencyCare: 'Emergências e Sinais de Perigo Pós-Cuidados de Escolha Materna'
+  },
+  ru: {
+    eduBtnAbortions: 'Материнский выбор',
+    abortionBtnWhatIs: 'Что такое материнский выбор?',
+    abortionBtnMap: 'Карта прав материнского выбора',
+    abortionBtnSafeAndUnsafe: 'Безопасная и небезопасная помощь при материнском выборе',
+    abortionBtnOptions: 'Какие у меня есть варианты?',
+    abortionBtnRecovery: 'Я только что получила помощь по материнскому выбору! Что происходит с моим телом?',
+    abortionBtnEmergencyCare: 'Экстренная помощь и опасные симптомы после материнского выбора'
+  },
+  zh: {
+    eduBtnAbortions: '母性选择权',
+    abortionBtnWhatIs: '什么是母性选择？',
+    abortionBtnMap: '全球母性选择权利地图',
+    abortionBtnSafeAndUnsafe: '安全与不安全的母性选择医疗护理',
+    abortionBtnOptions: '我有哪些选择？',
+    abortionBtnRecovery: '我刚接受了母性选择护理！我的身体正在发生什么？',
+    abortionBtnEmergencyCare: '母性选择护理后的紧急情况与危险信号'
+  },
+  uz: {
+    eduBtnAbortions: 'Onalik tanlovi',
+    abortionBtnWhatIs: 'Onalik tanlovi nima?',
+    abortionBtnMap: 'Onalik tanlovi huquqlari xaritasi',
+    abortionBtnSafeAndUnsafe: 'Xavfsiz va xavfli onalik tanlovi parvarishi',
+    abortionBtnOptions: 'Mening qanday imkoniyatlarim bor?',
+    abortionBtnRecovery: 'Men hozirgina onalik tanlovi yordamini oldim! Tanamda nima kechmoqda?',
+    abortionBtnEmergencyCare: 'Onalik tanlovi yordamidan keyingi shoshilinch xavf belgilari'
+  },
+  tr: {
+    eduBtnAbortions: 'Annelik Seçimi',
+    abortionBtnWhatIs: 'Annelik Seçimi Nedir?',
+    abortionBtnMap: 'Annelik Seçimi Hakları Haritası',
+    abortionBtnSafeAndUnsafe: 'Güvenli ve Güvenli Olmayan Annelik Seçimi Bakımı',
+    abortionBtnOptions: 'Seçeneklerim Nelerdir?',
+    abortionBtnRecovery: 'Az Önce Annelik Seçimi Bakımı Aldım! Vücudumda Neler Oluyor?',
+    abortionBtnEmergencyCare: 'Annelik Seçimi Bakımı Sonrası Acil Durumlar ve Tehlike İşaretleri'
+  },
+  mn: {
+    eduBtnAbortions: 'Эхийн сонголт',
+    abortionBtnWhatIs: 'Эхийн сонголт гэж юу вэ?',
+    abortionBtnMap: 'Эхийн сонголтын эрхийн газрын зураг',
+    abortionBtnSafeAndUnsafe: 'Аюулгүй болон аюултай эхийн сонголтын тусламж',
+    abortionBtnOptions: 'Надад ямар сонголтууд байна вэ?',
+    abortionBtnRecovery: 'Би сая эхийн сонголтын тусламж авлаа! Миний биед юу болж байна вэ?',
+    abortionBtnEmergencyCare: 'Эхийн сонголтын дараах яаралтай тусламж ба аюулын шинж тэмдэг'
+  },
+  sw: {
+    eduBtnAbortions: 'Chaguo la Mama',
+    abortionBtnWhatIs: 'Chaguo la Mama ni Nini?',
+    abortionBtnMap: 'Ramani ya Haki za Chaguo la Mama',
+    abortionBtnSafeAndUnsafe: 'Huduma Salama na Isiyo Salama ya Chaguo la Mama',
+    abortionBtnOptions: 'Nina Chaguo Gani?',
+    abortionBtnRecovery: 'Nimepokea Huduma ya Chaguo la Mama Sasa Hivi! Nini Kinatokea Mwilini Mwangu?',
+    abortionBtnEmergencyCare: 'Dharura Baada ya Huduma ya Chaguo la Mama na Dalili za Hatari'
+  },
+  am: {
+    eduBtnAbortions: 'የእናትነት ምርጫ',
+    abortionBtnWhatIs: 'የእናትነት ምርጫ ምንድን ነው?',
+    abortionBtnMap: 'የእናትነት ምርጫ መብቶች ካርታ',
+    abortionBtnSafeAndUnsafe: 'ደህንነቱ የተጠበቀ እና ያልተጠበቀ የእናትነት ምርጫ ክብካቤ',
+    abortionBtnOptions: 'አማራጮቼ ምንድን ናቸው?',
+    abortionBtnRecovery: 'የእናትነት ምርጫ ክብካቤ አሁን አገኘሁ! በሰውነቴ ውስጥ ምን እየተካሄደ ነው?',
+    abortionBtnEmergencyCare: 'ከእናትነት ምርጫ ክብካቤ በኋላ ድንገተኛ አደጋዎች እና የአደጋ ምልክቶች'
+  },
+  ku: {
+    eduBtnAbortions: 'هەڵبژاردنی دایک',
+    abortionBtnWhatIs: 'هەڵبژاردنی دایک چییە؟',
+    abortionBtnMap: 'نەخشەی مافەکانی هەڵبژاردنی دایک',
+    abortionBtnSafeAndUnsafe: 'چاودێری سەلامەت و مەترسیداری هەڵبژاردنی دایک',
+    abortionBtnOptions: 'بژاردەکانم چین؟',
+    abortionBtnRecovery: 'من تازە چاودێری هەڵبژاردنی دایکم وەرگرت! چی لە جەستەمدا ڕوودەدات؟',
+    abortionBtnEmergencyCare: 'حاڵەتی فریاگوزاری و نیشانە مەترسیدارەکان دوای چاودێری هەڵبژاردنی دایک'
+  },
+  bal: {
+    eduBtnAbortions: 'مات ءِ گچین (انتخاب)',
+    abortionBtnWhatIs: 'مات ءِ گچین چے انت؟',
+    abortionBtnMap: 'مات ءِ گچین ءِ حقانی نقشہ',
+    abortionBtnSafeAndUnsafe: 'محفوظ ءُ نامحفوظ مات ءِ گچین ءِ علاج',
+    abortionBtnOptions: 'منی گورءَ کجام راہ ہست انت؟',
+    abortionBtnRecovery: 'من انوں مات ءِ گچین ءِ علاج گپتگ! منی جان ءَ چے بوگءَ انت؟',
+    abortionBtnEmergencyCare: 'مات ءِ گچین ءِ علاج ءَ چہ رند ہنگامی خطرہ ءِ نشانی'
+  }
+};
+
+for (const [langCode, dict] of Object.entries(MATERNAL_CHOICE_BY_LANG)) {
+  if (UI_TEXT[langCode]) {
+    Object.assign(UI_TEXT[langCode], dict);
+  }
+}
+
 export function isRtlLanguage(lang = 'en', writtenLanguage = '') {
   const rtlCodes = new Set(['prs', 'fa', 'ps', 'ur', 'ar', 'ku', 'bal', 'rhg', 'he', 'yi', 'ug', 'sd']);
   if (rtlCodes.has(String(lang || '').toLowerCase())) return true;

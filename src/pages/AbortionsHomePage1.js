@@ -2,10 +2,10 @@ import React, { useState } from 'https://esm.sh/react@18.3.1';
 import {
   MakingGifButtons1,
   renderSubpageBackButton
-} from './PregnancyHomePage.js?v=306';
-import { IamPregALHomePageStyle } from './PregnancyAfterLossHomePage.js?v=306';
-import { consumePendingEducationSubPage } from './SmartSearchBtn1.js?v=306';
-import AbortionMapHomePage1 from './AbortionMapHomePage1.js?v=306';
+} from './PregnancyHomePage.js?v=307';
+import { IamPregALHomePageStyle } from './PregnancyAfterLossHomePage.js?v=307';
+import { consumePendingEducationSubPage } from './SmartSearchBtn1.js?v=307';
+import AbortionMapHomePage1 from './AbortionMapHomePage1.js?v=307';
 
 const h = React.createElement;
 
@@ -220,7 +220,7 @@ export default function AbortionsHomePage1({
     {
       id: 'abortion-what-is',
       label: tr('abortionBtnWhatIs', 'What Is Maternal Autonomy?'),
-      gifSrc: './assets/abortion-what-is.gif?v=306',
+      gifSrc: './assets/abortion-what-is.gif?v=307',
       imgClassName:
         'h-[116%] sm:h-[124%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -240,8 +240,8 @@ export default function AbortionsHomePage1({
     {
       id: 'abortion-map',
       label: tr('abortionBtnMap', 'Maternal Autonomy Rights Map'),
-      gifSrc: './assets/abortion-map-earth.gif?v=306',
-      fallbackGifSrc: './assets/planet-earth-blowing-kiss.gif?v=306',
+      gifSrc: './assets/abortion-map-earth.gif?v=307',
+      fallbackGifSrc: './assets/planet-earth-blowing-kiss.gif?v=307',
       imgClassName:
         'h-[116%] sm:h-[124%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -261,7 +261,7 @@ export default function AbortionsHomePage1({
     {
       id: 'abortion-safe-and-unsafe',
       label: tr('abortionBtnSafeAndUnsafe', 'Safe and Unsafe Maternal Autonomy Care'),
-      gifSrc: './assets/abortion-safe-and-unsafe.gif?v=306',
+      gifSrc: './assets/abortion-safe-and-unsafe.gif?v=307',
       imgClassName:
         'h-[116%] sm:h-[124%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -281,7 +281,7 @@ export default function AbortionsHomePage1({
     {
       id: 'abortion-options',
       label: tr('abortionBtnOptions', 'What Are My Options?'),
-      gifSrc: './assets/abortion-options.gif?v=306',
+      gifSrc: './assets/abortion-options.gif?v=307',
       imgClassName:
         'h-[116%] sm:h-[124%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -301,7 +301,7 @@ export default function AbortionsHomePage1({
     {
       id: 'abortion-recovery',
       label: tr('abortionBtnRecovery', 'I Just Received Maternal Autonomy Care! What Is Happening to My Body?'),
-      gifSrc: './assets/abortion-recovery.gif?v=306',
+      gifSrc: './assets/abortion-recovery.gif?v=307',
       imgClassName:
         'h-[116%] sm:h-[124%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -321,7 +321,7 @@ export default function AbortionsHomePage1({
     {
       id: 'abortion-emergency-care',
       label: tr('abortionBtnEmergencyCare', 'Emergencies Post-Maternal Autonomy Care & Danger Signs'),
-      gifSrc: './assets/abortion-emergency-care.gif?v=306',
+      gifSrc: './assets/abortion-emergency-care.gif?v=307',
       imgClassName:
         'h-[116%] sm:h-[124%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -336,26 +336,6 @@ export default function AbortionsHomePage1({
       textStyle: {
         color: '#FFFFFF',
         textShadow: '0 2px 10px rgba(24, 16, 68, 0.80)'
-      }
-    },
-    {
-      id: 'abortion-emotions-and-fertility',
-      label: tr('abortionBtnEmotionsFertility', 'Emotional Care, Privacy & My Future Fertility'),
-      gifSrc: './assets/abortion-emotions-fertility.gif?v=306',
-      imgClassName:
-        'h-[116%] sm:h-[124%] w-auto max-w-none object-contain select-none pointer-events-none',
-      imgStyle: {
-        marginLeft: '-48px',
-        marginRight: '-48px'
-      },
-      // Ombré Step 7 (Deepest): Royal Periwinkle-Lavender (#4338CA)
-      backgroundStyle: {
-        backgroundColor: '#4338CA',
-        border: 'none'
-      },
-      textStyle: {
-        color: '#FFFFFF',
-        textShadow: '0 2px 10px rgba(18, 12, 56, 0.84)'
       }
     }
   ];

@@ -1,6 +1,6 @@
 import React, { useState } from 'https://esm.sh/react@18.3.1';
-import { renderSubpageBackButton } from './PregnancyHomePage.js?v=306';
-import { isRtlLanguage } from '../data/translations.js?v=306';
+import { renderSubpageBackButton } from './PregnancyHomePage.js?v=307';
+import { isRtlLanguage } from '../data/translations.js?v=307';
 import {
   CYCLE_PHASE_DEFINITIONS,
   computeAdaptiveCyclePrediction,
@@ -8,7 +8,7 @@ import {
   formatMonthYearForLang,
   getPhasesForDate,
   loadUserCycleCalendarState
-} from '../data/cycleCalendarData.js?v=306';
+} from '../data/cycleCalendarData.js?v=307';
 
 const h = React.createElement;
 

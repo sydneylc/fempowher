@@ -1,12 +1,12 @@
 import React, { useState } from 'https://esm.sh/react@18.3.1';
-import { isRtlLanguage } from '../data/translations.js?v=303';
+import { isRtlLanguage } from '../data/translations.js?v=304';
 import {
   renderGearHeartIcon,
   encryptCycleDataWithPassword,
   decryptCycleDataWithPassword,
   hashAccountCredential,
   isAnonymousCycleUser
-} from '../data/cycleCalendarData.js?v=303';
+} from '../data/cycleCalendarData.js?v=304';
 
 const h = React.createElement;
 
@@ -90,7 +90,7 @@ export function renderNeonPinkHeartLockIcon(size = 22) {
 }
 
 // Clickable Star SVG that turns bright yellow (#FACC15) when favorited
-function renderFavoriteStarIcon(isFavorited, onClickStar) {
+export function renderFavoriteStarIcon(isFavorited, onClickStar) {
   return h(
     'span',
     {
@@ -134,7 +134,7 @@ function renderFavoriteStarIcon(isFavorited, onClickStar) {
 // ============================================================================
 // Helper: Load & save user's Favorites star order
 // ============================================================================
-function loadProfileFavoritesState(usernameKey) {
+export function loadProfileFavoritesState(usernameKey) {
   const defaultState = {
     favTimestamps: {}, // itemId -> timestamp when favorited (so favorited items rise to top)
     docFavTimestamps: {} // docCategoryId -> timestamp when favorited
@@ -156,7 +156,7 @@ function loadProfileFavoritesState(usernameKey) {
   }
 }
 
-function saveProfileFavoritesState(usernameKey, stateObj) {
+export function saveProfileFavoritesState(usernameKey, stateObj) {
   if (isAnonymousCycleUser(usernameKey)) return;
   try {
     const cleanUser = String(usernameKey).trim().toLowerCase();
@@ -1081,7 +1081,7 @@ export default function YourProfileHomePage1({
     },
     {
       id: 'my-family-planning',
-      label: tr('favBtnMyFamilyPlanning', 'My Family Planning'),
+      label: tr('favBtnMyFamilyPlanning', 'My Future'),
       // Styled in deep berry-crimson matching the third button in the user's hand-drawn sketch!
       borderHex: '#9F133A',
       bgHex: '#FFF0F6',

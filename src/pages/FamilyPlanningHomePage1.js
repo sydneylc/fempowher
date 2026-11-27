@@ -2,9 +2,9 @@ import React, { useState } from 'https://esm.sh/react@18.3.1';
 import {
   MakingGifButtons1,
   renderSubpageBackButton
-} from './PregnancyHomePage.js?v=303';
-import { FlyerSTDstyleCartoonCaller1 } from './TrichomonasHomePage1.js?v=303';
-import { consumePendingEducationSubPage } from './SmartSearchBtn1.js?v=303';
+} from './PregnancyHomePage.js?v=304';
+import { FlyerSTDstyleCartoonCaller1 } from './TrichomonasHomePage1.js?v=304';
+import { consumePendingEducationSubPage } from './SmartSearchBtn1.js?v=304';
 import {
   renderCervixPapScreenCartoonSvg,
   renderCleanWaterHydrationCartoonSvg,
@@ -12,8 +12,13 @@ import {
   renderPregnantLadyHeadingIcon,
   renderPrepPepShieldCartoonSvg,
   renderThreeMonthRetestCalendarSvg
-} from './FlyerCartoonIllustrations.js?v=303';
-import MyFamilyPlanningHomePage1 from './MyFamilyPlanningHomePage1.js?v=303';
+} from './FlyerCartoonIllustrations.js?v=304';
+import MyFamilyPlanningHomePage1 from './MyFamilyPlanningHomePage1.js?v=304';
+import {
+  renderFavoriteStarIcon,
+  loadProfileFavoritesState,
+  saveProfileFavoritesState
+} from './YourProfileHomePage1.js?v=304';
 
 const h = React.createElement;
 
@@ -148,8 +153,32 @@ export function MyFutureHomePageButtons1({
   speakText = () => {},
   tr = (k, fb) => fb,
   t = {},
-  lang = 'en'
+  lang = 'en',
+  UserNameChoiceInsert1 = 'User'
 }) {
+  const [favState, setFavState] = useState(() =>
+    loadProfileFavoritesState(UserNameChoiceInsert1)
+  );
+
+  const toggleFuturePathFavoriteStar = (pathId) => {
+    const favKey = `my-future-${pathId}`;
+    setFavState((prev) => {
+      const nextFavs = { ...(prev.favTimestamps || {}) };
+      if (nextFavs[favKey]) {
+        delete nextFavs[favKey];
+      } else {
+        nextFavs[favKey] = Date.now();
+        // Also ensure 'my-family-planning' ("My Future" in Your Profile Favorites) is starred if a path is starred
+        if (!nextFavs['my-family-planning']) {
+          nextFavs['my-family-planning'] = Date.now();
+        }
+      }
+      const nextState = { ...prev, favTimestamps: nextFavs };
+      saveProfileFavoritesState(UserNameChoiceInsert1, nextState);
+      return nextState;
+    });
+  };
+
   const fourButtons = [
     {
       id: 'for-just-me',
@@ -161,6 +190,7 @@ export function MyFutureHomePageButtons1({
       titleColor: '#5C1328',
       listenBorder: '#D99B26',
       listenColor: '#9F133A',
+      hasFavoriteStar: true,
       renderCartoon: renderForJustMeCartoonSvg
     },
     {
@@ -173,6 +203,7 @@ export function MyFutureHomePageButtons1({
       titleColor: '#5C1328',
       listenBorder: '#E11D48',
       listenColor: '#9F133A',
+      hasFavoriteStar: true,
       renderCartoon: renderForMeAndMyFamilyCartoonSvg
     },
     {
@@ -185,6 +216,7 @@ export function MyFutureHomePageButtons1({
       titleColor: '#134E4A',
       listenBorder: '#0D9488',
       listenColor: '#0F766E',
+      hasFavoriteStar: true,
       renderCartoon: renderForMyElderYearsCartoonSvg
     },
     {
@@ -197,12 +229,16 @@ export function MyFutureHomePageButtons1({
       titleColor: '#365314',
       listenBorder: '#65A30D',
       listenColor: '#3F6212',
+      hasFavoriteStar: false,
       renderCartoon: renderJustLookingAnonCartoonSvg
     }
   ];
 
   const elements = [];
   fourButtons.forEach((btn, idx) => {
+    const isFav = Boolean(
+      favState.favTimestamps && favState.favTimestamps[`my-future-${btn.id}`]
+    );
     elements.push(
       h(
         'div',
@@ -219,12 +255,21 @@ export function MyFutureHomePageButtons1({
             }
           },
           className:
-            'w-56 h-60 rounded-[26px] p-4 flex flex-col items-center justify-between shadow-sm cursor-pointer transition-transform duration-150 hover:-translate-y-1 active:scale-95 shrink-0',
+            'relative w-56 h-60 rounded-[26px] p-4 flex flex-col items-center justify-between shadow-sm cursor-pointer transition-transform duration-150 hover:-translate-y-1 active:scale-95 shrink-0',
           style: {
             backgroundColor: btn.boxBg,
             border: `3px solid ${btn.boxBorder}`
           }
         },
+        btn.hasFavoriteStar &&
+          h(
+            'div',
+            {
+              className: 'absolute top-2.5 right-2.5 z-10',
+              onClick: (e) => e.stopPropagation()
+            },
+            renderFavoriteStarIcon(isFav, () => toggleFuturePathFavoriteStar(btn.id))
+          ),
         h(
           'div',
           {
@@ -337,6 +382,7 @@ export function MyFutureHomePageButtons1({
 export default function FamilyPlanningHomePage1({
   onBack,
   onNavigateEducationPage = null,
+  UserNameChoiceInsert1 = 'User',
   UserLanguageChoice1 = null,
   lang = 'en',
   t = {},
@@ -366,7 +412,7 @@ export default function FamilyPlanningHomePage1({
     {
       id: 'fp-my-family-planning',
       label: tr('fpBtnMyFamilyPlanning', 'My Family Planning'),
-      gifSrc: './assets/fp-my-family-planning.gif?v=303',
+      gifSrc: './assets/fp-my-family-planning.gif?v=304',
       imgClassName:
         'h-[118%] sm:h-[126%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -386,7 +432,7 @@ export default function FamilyPlanningHomePage1({
       id: 'fp-contraception-for-me',
       label: tr('fpBtnContraceptionForMe', 'My Birth Control & Contraception Options'),
       targetPage: 'ForMeHomePage',
-      gifSrc: './assets/fp-contraception-for-me.gif?v=303',
+      gifSrc: './assets/fp-contraception-for-me.gif?v=304',
       imgClassName:
         'h-[110%] sm:h-[116%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -406,7 +452,7 @@ export default function FamilyPlanningHomePage1({
     {
       id: 'fp-emergency-contraception',
       label: tr('fpBtnEmergencyContraception', 'Emergency Contraceptions & Options'),
-      gifSrc: './assets/fp-emergency-contraception.gif?v=303',
+      gifSrc: './assets/fp-emergency-contraception.gif?v=304',
       imgClassName:
         'h-[118%] sm:h-[126%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -425,7 +471,7 @@ export default function FamilyPlanningHomePage1({
     {
       id: 'fp-healthy-pregnancy-spacing',
       label: tr('fpBtnPregnancySpacing', 'Healthy Spacing Between Pregnancies'),
-      gifSrc: './assets/fp-healthy-pregnancy-spacing.gif?v=303',
+      gifSrc: './assets/fp-healthy-pregnancy-spacing.gif?v=304',
       imgClassName:
         'h-[112%] sm:h-[118%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -446,7 +492,7 @@ export default function FamilyPlanningHomePage1({
       id: 'fp-preconception',
       label: tr('eduBtnPreConception', 'Pre-Conception (Planning for a Baby)'),
       targetPage: 'PreConceptionHomePage',
-      gifSrc: './assets/fp-preconception.gif?v=303',
+      gifSrc: './assets/fp-preconception.gif?v=304',
       imgClassName:
         'h-[118%] sm:h-[126%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -466,8 +512,8 @@ export default function FamilyPlanningHomePage1({
       id: 'fp-for-loved-one',
       label: tr('eduBtnForLovedOne', 'For a Loved One (Supporting a Partner, Sister, or Friend)'),
       targetPage: 'ForALovedOneHomePage',
-      gifSrc: './assets/fp-for-loved-one-card.gif?v=303',
-      fallbackGifSrc: './assets/fp-for-loved-one.gif?v=303',
+      gifSrc: './assets/fp-for-loved-one-card.gif?v=304',
+      fallbackGifSrc: './assets/fp-for-loved-one.gif?v=304',
       imgClassName:
         'h-[112%] sm:h-[118%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -490,7 +536,7 @@ export default function FamilyPlanningHomePage1({
     'fp-contraception-for-me': {
       pageId: 'ForMeHomePage',
       title: tr('fpBtnContraceptionForMe', 'My Birth Control & Contraception Options'),
-      gifSrc: './assets/fp-contraception-for-me.gif?v=303',
+      gifSrc: './assets/fp-contraception-for-me.gif?v=304',
       bgGradient: 'linear-gradient(180deg, #7C3AED 0%, #5B21B6 100%)',
       bgColor: '#6D28D9',
       titleTintColor: '#EDE9FE',
@@ -524,7 +570,7 @@ export default function FamilyPlanningHomePage1({
     'fp-emergency-contraception': {
       pageId: 'EmergencyContraceptionHomePage1',
       title: tr('fpBtnEmergencyContraception', 'Emergency Contraceptions & Options'),
-      gifSrc: './assets/fp-emergency-contraception.gif?v=303',
+      gifSrc: './assets/fp-emergency-contraception.gif?v=304',
       bgGradient: 'linear-gradient(180deg, #E11D48 0%, #BE123C 100%)',
       bgColor: '#D41742',
       titleTintColor: '#FFC9D6',
@@ -548,7 +594,7 @@ export default function FamilyPlanningHomePage1({
     'fp-healthy-pregnancy-spacing': {
       pageId: 'HealthyPregnancySpacingHomePage1',
       title: tr('fpBtnPregnancySpacing', 'Healthy Spacing Between Pregnancies'),
-      gifSrc: './assets/fp-healthy-pregnancy-spacing.gif?v=303',
+      gifSrc: './assets/fp-healthy-pregnancy-spacing.gif?v=304',
       bgGradient: 'linear-gradient(180deg, #0D9488 0%, #0F766E 100%)',
       bgColor: '#0E857B',
       titleTintColor: '#CCFBF1',
@@ -570,7 +616,7 @@ export default function FamilyPlanningHomePage1({
     'fp-for-loved-one': {
       pageId: 'ForALovedOneHomePage',
       title: tr('eduBtnForLovedOne', 'For a Loved One (Supporting a Partner, Sister, or Friend)'),
-      gifSrc: './assets/fp-for-loved-one.gif?v=303',
+      gifSrc: './assets/fp-for-loved-one.gif?v=304',
       bgGradient: 'linear-gradient(180deg, #7C3AED 0%, #5B21B6 100%)',
       bgColor: '#6D28D9',
       titleTintColor: '#EDE9FE',
@@ -646,7 +692,8 @@ export default function FamilyPlanningHomePage1({
       speakText,
       tr,
       t,
-      lang
+      lang,
+      UserNameChoiceInsert1
     });
   }
 

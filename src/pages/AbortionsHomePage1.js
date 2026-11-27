@@ -2,10 +2,10 @@ import React, { useState } from 'https://esm.sh/react@18.3.1';
 import {
   MakingGifButtons1,
   renderSubpageBackButton
-} from './PregnancyHomePage.js?v=307';
-import { IamPregALHomePageStyle } from './PregnancyAfterLossHomePage.js?v=307';
-import { consumePendingEducationSubPage } from './SmartSearchBtn1.js?v=307';
-import AbortionMapHomePage1 from './AbortionMapHomePage1.js?v=307';
+} from './PregnancyHomePage.js?v=308';
+import { IamPregALHomePageStyle } from './PregnancyAfterLossHomePage.js?v=308';
+import { consumePendingEducationSubPage } from './SmartSearchBtn1.js?v=308';
+import AbortionMapHomePage1 from './AbortionMapHomePage1.js?v=308';
 
 const h = React.createElement;
 
@@ -220,7 +220,7 @@ export default function AbortionsHomePage1({
     {
       id: 'abortion-what-is',
       label: tr('abortionBtnWhatIs', 'What Is Maternal Autonomy?'),
-      gifSrc: './assets/abortion-what-is.gif?v=307',
+      gifSrc: './assets/abortion-what-is.gif?v=308',
       imgClassName:
         'h-[116%] sm:h-[124%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -240,8 +240,8 @@ export default function AbortionsHomePage1({
     {
       id: 'abortion-map',
       label: tr('abortionBtnMap', 'Maternal Autonomy Rights Map'),
-      gifSrc: './assets/abortion-map-earth.gif?v=307',
-      fallbackGifSrc: './assets/planet-earth-blowing-kiss.gif?v=307',
+      gifSrc: './assets/abortion-map-earth.gif?v=308',
+      fallbackGifSrc: './assets/planet-earth-blowing-kiss.gif?v=308',
       imgClassName:
         'h-[116%] sm:h-[124%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -261,7 +261,7 @@ export default function AbortionsHomePage1({
     {
       id: 'abortion-safe-and-unsafe',
       label: tr('abortionBtnSafeAndUnsafe', 'Safe and Unsafe Maternal Autonomy Care'),
-      gifSrc: './assets/abortion-safe-and-unsafe.gif?v=307',
+      gifSrc: './assets/abortion-safe-and-unsafe.gif?v=308',
       imgClassName:
         'h-[116%] sm:h-[124%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -281,7 +281,8 @@ export default function AbortionsHomePage1({
     {
       id: 'abortion-options',
       label: tr('abortionBtnOptions', 'What Are My Options?'),
-      gifSrc: './assets/abortion-options.gif?v=307',
+      gifSrc: './assets/abortion-options.gif?v=308',
+      fallbackGifSrc: './assets/abortion-what-is.gif?v=308',
       imgClassName:
         'h-[116%] sm:h-[124%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -301,7 +302,7 @@ export default function AbortionsHomePage1({
     {
       id: 'abortion-recovery',
       label: tr('abortionBtnRecovery', 'I Just Received Maternal Autonomy Care! What Is Happening to My Body?'),
-      gifSrc: './assets/abortion-recovery.gif?v=307',
+      gifSrc: './assets/abortion-recovery.gif?v=308',
       imgClassName:
         'h-[116%] sm:h-[124%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -321,7 +322,7 @@ export default function AbortionsHomePage1({
     {
       id: 'abortion-emergency-care',
       label: tr('abortionBtnEmergencyCare', 'Emergencies Post-Maternal Autonomy Care & Danger Signs'),
-      gifSrc: './assets/abortion-emergency-care.gif?v=307',
+      gifSrc: './assets/abortion-emergency-care.gif?v=308',
       imgClassName:
         'h-[116%] sm:h-[124%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -1089,18 +1090,141 @@ export default function AbortionsHomePage1({
             'Even after a pregnancy has ended completely, the pregnancy hormone hCG takes several weeks to clear out of your bloodstream and urine. Because standard home urine pregnancy tests are very sensitive, taking a urine test 1 or 2 weeks after an abortion will often still show a positive line even when the abortion worked completely. Wait about 3 to 4 weeks before taking a standard home urine pregnancy test.',
             'If you answer YES to all four checklist questions above, you do not need a routine follow-up ultrasound unless you want one. If your urine pregnancy test is still positive 4 weeks after an abortion, or if you had no bleeding or still feel pregnant, visit a local clinic or midwife on your FemPowHer map for an evaluation.'
           ]
+        },
+        {
+          id: 'does-safe-abortion-affect-fertility',
+          keyLabel: 'Future Fertility Facts',
+          heading: 'Does Safe Maternal Autonomy Care Affect My Future Fertility or Future Babies?',
+          gifSrc: null,
+          cartoonRenderer: () => renderFertilityCycleCalendarCartoonSvg('#CCFBF1', '#0F766E', '#0D9488'),
+          paragraphs: [
+            'One of the most common fears women around the world hear from rumors is that having an abortion will make them infertile. According to extensive global medical research, safe, uncomplicated care (whether with medication tablets, vacuum aspiration with a Karman cannula, or D&E) does not cause infertility and does not make it harder to get pregnant in the future.',
+            'Safe, uncomplicated care also does not increase the risk of miscarriage, ectopic pregnancy, birth defects, preterm birth, or low birth weight in your future pregnancies, and it does not cause breast cancer.',
+            'Fertility is only threatened when an unsafe method or repeated sharp metal scraping (sharp D&C) causes an untreated womb infection, uterine scarring (Asherman syndrome), or physical injury to the uterus. That is why safe methods (pills, Karman vacuum aspiration, or skilled D&E) and prompt treatment for any sign of infection are so important for protecting your future family plans.'
+          ]
+        },
+        {
+          id: 'when-ovulation-and-period-return',
+          keyLabel: 'Ovulation & Next Period',
+          heading: 'How Fast Ovulation and Your Monthly Period Return',
+          gifSrc: null,
+          cartoonRenderer: () => renderSafeMedicalCareCartoonSvg('#CCFBF1', '#0F766E', '#0D9488'),
+          paragraphs: [
+            'Your normal menstrual cycle restarts almost immediately. In fact, your ovaries can release a new egg (ovulate) as early as 8 to 14 days after early care, weeks before your next normal period even arrives.',
+            'Because ovulation happens before your first period returns, you can get pregnant again within 2 weeks if you have unprotected sex.',
+            'Your first normal menstrual period usually comes back 4 to 6 weeks later. After medication tablets, the first period is sometimes slightly heavier than usual as the womb finishes shedding any last bits of lining, and then returns to your normal cycle rhythm.'
+          ]
+        },
+        {
+          id: 'starting-contraception-after-abortion',
+          keyLabel: 'Starting Birth Control',
+          heading: 'Starting Birth Control Safely If You Want to Prevent Pregnancy',
+          gifSrc: null,
+          cartoonRenderer: () => renderMedicationTabletsCartoonSvg('#CCFBF1', '#0F766E', '#0D9488'),
+          paragraphs: [
+            'If you want to prevent another pregnancy right now, international clinical guidelines confirm that almost all modern birth control methods can be started right away.',
+            'Hormonal methods, including daily birth control pills, the contraceptive injection, the arm implant, the patch, or the vaginal ring, can be started on the very same day you take the first tablet of medication care or on the same day as an in-clinic procedure. Condoms can be used as soon as you resume sex.',
+            'An intrauterine device (IUD) can be placed inside the womb right at the end of an uncomplicated in-clinic vacuum aspiration, or at a follow-up visit as soon as medication care is confirmed complete.'
+          ]
+        },
+        {
+          id: 'honoring-your-emotions-without-stigma',
+          keyLabel: 'Emotional Wellbeing & Privacy',
+          heading: 'Every Woman’s Feelings Are Different, All of Them Are Valid, and Your Privacy Matters',
+          gifSrc: null,
+          cartoonRenderer: () => renderGentleClinicCareCartoonSvg('#CCFBF1', '#0F766E', '#0D9488'),
+          paragraphs: [
+            'There is no single way you are "supposed" to feel afterward. Many women feel deep relief and peace knowing they made the decision that was right for their life, their health, or their existing children. Other women feel sadness, grief, loss, or a complicated mix of relief and sadness at the same time, especially when care was needed for medical reasons or because of difficult life circumstances.',
+            'As pregnancy hormones drop sharply in the days afterward, it is also normal to have temporary mood swings or crying spells. Social stigma, secrecy, or judgment from others often causes far more emotional distress than the medical procedure itself.',
+            'Your medical choices and your reproductive health history belong to you. Be gentle with yourself, use Anonymous Mode anytime you share a phone or computer, and remember that compassionate counselors and Women’s Safe Havens on your FemPowHer map are always available if you want someone safe and non-judgmental to talk with.'
+          ]
         }
       ],
       bottomSubPages: [
         {
           pageId: 'AbortionRecoveryDayByDayTimelineHomePage1',
           title: 'Day-by-Day Physical Recovery Guide',
-          subtitle: 'What is normal on Day 1, Week 1, and Month 1 after an abortion'
+          subtitle: 'What is normal on Day 1, Week 1, and Month 1 after care'
         },
         {
           pageId: 'AbortionIronAndNutritionGuideHomePage1',
           title: 'Rebuilding Iron & Preventing Anemia After Bleeding',
           subtitle: 'Affordable iron-rich foods and hydration tips around the world'
+        },
+        {
+          pageId: 'AbortionEmotionsFertilitySubPage1',
+          title: tr('abortionBtnEmotionsFertility', 'Emotional Care, Privacy & My Future Fertility'),
+          subtitle: 'When ovulation & periods return, same-day birth control, future fertility facts, and emotional support',
+          palette: {
+            pageBg: '#FDFBFF',
+            headerDark: '#6B21A8',
+            accentMedium: '#9333EA',
+            tintLight: '#F3E8FF',
+            inkColor: '#3B0764',
+            timelineLine: '#D8B4FE'
+          },
+          sections: [
+            {
+              id: 'sub-does-safe-abortion-affect-fertility',
+              keyLabel: 'Future Fertility Facts',
+              heading: 'Does Safe Maternal Autonomy Care Affect My Future Fertility or Future Babies?',
+              gifSrc: null,
+              cartoonRenderer: () => renderFertilityCycleCalendarCartoonSvg('#F3E8FF', '#6B21A8', '#9333EA'),
+              paragraphs: [
+                'One of the most common fears women around the world hear from rumors is that having an abortion will make them infertile. According to extensive global medical research, a safe, uncomplicated abortion (whether with medication tablets, vacuum aspiration with a Karman cannula, or D&E) does not cause infertility and does not make it harder to get pregnant in the future.',
+                'A safe, uncomplicated abortion also does not increase the risk of miscarriage, ectopic pregnancy, birth defects, preterm birth, or low birth weight in your future pregnancies, and it does not cause breast cancer.',
+                'Fertility is only threatened when an unsafe method or repeated sharp metal scraping (sharp D&C) causes an untreated womb infection, uterine scarring (Asherman syndrome), or physical injury to the uterus. That is why safe methods (pills, Karman vacuum aspiration, or skilled D&E) and prompt treatment for any sign of infection are so important for protecting your future family plans.'
+              ]
+            },
+            {
+              id: 'sub-when-ovulation-and-period-return',
+              keyLabel: 'Ovulation & Next Period',
+              heading: 'How Fast Ovulation and Your Monthly Period Return',
+              gifSrc: null,
+              cartoonRenderer: () => renderSafeMedicalCareCartoonSvg('#F3E8FF', '#6B21A8', '#9333EA'),
+              paragraphs: [
+                'Your normal menstrual cycle restarts almost immediately after an abortion. In fact, your ovaries can release a new egg (ovulate) as early as 8 to 14 days after an early abortion, weeks before your next normal period even arrives.',
+                'Because ovulation happens before your first post-abortion period, you can get pregnant again within 2 weeks after an abortion if you have unprotected sex.',
+                'Your first normal menstrual period usually comes back 4 to 6 weeks after the abortion. After a medication abortion, the first period is sometimes slightly heavier than usual as the womb finishes shedding any last bits of lining, and then returns to your normal cycle rhythm.'
+              ]
+            },
+            {
+              id: 'sub-starting-contraception-after-abortion',
+              keyLabel: 'Contraception Options',
+              heading: 'Starting Birth Control Safely If You Want to Prevent Pregnancy',
+              gifSrc: null,
+              cartoonRenderer: () => renderMedicationTabletsCartoonSvg('#F3E8FF', '#6B21A8', '#9333EA'),
+              paragraphs: [
+                'If you want to prevent another pregnancy right now, international clinical guidelines confirm that almost all modern birth control methods can be started right away after an abortion.',
+                'Hormonal methods, including daily birth control pills, the contraceptive injection, the arm implant, the patch, or the vaginal ring, can be started on the very same day you take the first tablet of a medication abortion or on the same day as an in-clinic procedure. Condoms can be used as soon as you resume sex.',
+                'An intrauterine device (IUD) can be placed inside the womb right at the end of an uncomplicated in-clinic vacuum aspiration, or at a follow-up visit as soon as a medication abortion is confirmed complete.'
+              ]
+            },
+            {
+              id: 'sub-honoring-your-emotions-without-stigma',
+              keyLabel: 'Emotional Wellbeing',
+              heading: 'Every Woman’s Feelings Are Different and All of Them Are Valid',
+              gifSrc: null,
+              cartoonRenderer: () => renderGentleClinicCareCartoonSvg('#F3E8FF', '#6B21A8', '#9333EA'),
+              paragraphs: [
+                'There is no single way you are "supposed" to feel after an abortion. Many women feel deep relief and peace knowing they made the decision that was right for their life, their health, or their existing children. Other women feel sadness, grief, loss, or a complicated mix of relief and sadness at the same time, especially when an abortion was needed for medical reasons or because of difficult life circumstances.',
+                'As pregnancy hormones drop sharply in the days after an abortion, it is also normal to have temporary mood swings or crying spells. Social stigma, secrecy, or judgment from others often causes far more emotional distress than the medical procedure itself.',
+                'Be gentle with yourself. You do not owe anyone an explanation of your private medical history, and compassionate counselors and Women’s Safe Havens on your FemPowHer map are always available if you want someone safe and non-judgmental to talk with.'
+              ]
+            },
+            {
+              id: 'sub-privacy-and-local-safety',
+              keyLabel: 'Privacy & Safe Havens',
+              heading: 'Protecting Your Personal and Digital Privacy',
+              gifSrc: null,
+              cartoonRenderer: () => renderWarmComfortRecoveryCartoonSvg('#F3E8FF', '#6B21A8', '#9333EA'),
+              paragraphs: [
+                'Your medical choices and your reproductive health history belong to you. When you use FemPowHer, your calendar and health reading stay stored locally on your own device rather than being broadcast to outside servers, and you can use Anonymous Mode anytime you share a phone or computer.',
+                'If you are experiencing pressure, reproductive coercion (where a partner or relative tries to force you to become pregnant or force you to end a pregnancy against your will), or domestic violence, you deserve safety and protection.',
+                'Use the FemPowHer map to find confidential Women’s Safe Havens, shelters, and women’s clinics near you, or open the Emergency Contacts tab for immediate support lines.'
+              ]
+            }
+          ]
         }
       ]
     },

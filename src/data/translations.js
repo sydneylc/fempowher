@@ -1058,7 +1058,7 @@ export const UI_TEXT = {
     eduHeaderTitle: 'My Body & Health',
     eduSwitchAgePrompt: 'Select an Age Group (Check for yourself, a daughter, or an elder/grandmother):',
     eduBtnMyBody: 'My Body',
-    eduBtnFamilyPlanning: 'Family Planning',
+    eduBtnFamilyPlanning: 'My Future',
     eduBtnPregnancyAndBirth: 'Pregnancy & Birth',
     eduBtnPregnancy: 'Pregnancy',
     eduBtnPreConception: 'Pre-Conception',

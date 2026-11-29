@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'https://esm.sh/react@18.3.1';
-import { isRtlLanguage, cleanBackLabel } from '../data/translations.js?v=311';
+import { isRtlLanguage, cleanBackLabel } from '../data/translations.js?v=312';
 
 const h = React.createElement;
 
@@ -39,18 +39,18 @@ export function renderBigScreenIconSvg(color = '#D81159', sizeClass = 'w-7 h-7')
       xmlns: 'http://www.w3.org/2000/svg',
       'aria-hidden': 'true'
     },
-    h('path', { d: 'M14 38 L11 13 L39 14', stroke: color, strokeWidth: '6.5', strokeLinecap: 'round', strokeLinejoin: 'round' }),
-    h('path', { d: 'M62 15 L88 15 L87 40', stroke: color, strokeWidth: '6.5', strokeLinecap: 'round', strokeLinejoin: 'round' }),
-    h('path', { d: 'M15 60 L17 86 L41 85', stroke: color, strokeWidth: '6.5', strokeLinecap: 'round', strokeLinejoin: 'round' }),
-    h('path', { d: 'M62 88 L86 87 L87 64', stroke: color, strokeWidth: '6.5', strokeLinecap: 'round', strokeLinejoin: 'round' }),
-    h('path', { d: 'M44 42 L26 27', stroke: color, strokeWidth: '8', strokeLinecap: 'round' }),
-    h('polygon', { points: '21,22 41,22 27,39', fill: color, stroke: color, strokeWidth: '3', strokeLinejoin: 'round' }),
-    h('path', { d: 'M57 44 L73 27', stroke: color, strokeWidth: '8', strokeLinecap: 'round' }),
-    h('polygon', { points: '78,22 77,41 60,26', fill: color, stroke: color, strokeWidth: '3', strokeLinejoin: 'round' }),
-    h('path', { d: 'M44 56 L28 72', stroke: color, strokeWidth: '8', strokeLinecap: 'round' }),
-    h('polygon', { points: '23,77 25,58 41,74', fill: color, stroke: color, strokeWidth: '3', strokeLinejoin: 'round' }),
-    h('path', { d: 'M56 56 L72 74', stroke: color, strokeWidth: '8', strokeLinecap: 'round' }),
-    h('polygon', { points: '76,79 58,74 75,58', fill: color, stroke: color, strokeWidth: '3', strokeLinejoin: 'round' })
+    h('path', { d: 'M12 36 V14 C12 12.9 12.9 12 14 12 H36', stroke: color, strokeWidth: '6.5', strokeLinecap: 'round', strokeLinejoin: 'round' }),
+    h('path', { d: 'M64 12 H86 C87.1 12 88 12.9 88 14 V36', stroke: color, strokeWidth: '6.5', strokeLinecap: 'round', strokeLinejoin: 'round' }),
+    h('path', { d: 'M12 64 V86 C12 87.1 12.9 88 14 88 H36', stroke: color, strokeWidth: '6.5', strokeLinecap: 'round', strokeLinejoin: 'round' }),
+    h('path', { d: 'M64 88 H86 C87.1 88 88 87.1 88 86 V64', stroke: color, strokeWidth: '6.5', strokeLinecap: 'round', strokeLinejoin: 'round' }),
+    h('line', { x1: '42', y1: '42', x2: '25', y2: '25', stroke: color, strokeWidth: '6.5', strokeLinecap: 'round' }),
+    h('polygon', { points: '20,20 36,21 21,36', fill: color, stroke: color, strokeWidth: '2', strokeLinejoin: 'round' }),
+    h('line', { x1: '58', y1: '42', x2: '75', y2: '25', stroke: color, strokeWidth: '6.5', strokeLinecap: 'round' }),
+    h('polygon', { points: '80,20 79,36 64,21', fill: color, stroke: color, strokeWidth: '2', strokeLinejoin: 'round' }),
+    h('line', { x1: '42', y1: '58', x2: '25', y2: '75', stroke: color, strokeWidth: '6.5', strokeLinecap: 'round' }),
+    h('polygon', { points: '20,80 21,64 36,79', fill: color, stroke: color, strokeWidth: '2', strokeLinejoin: 'round' }),
+    h('line', { x1: '58', y1: '58', x2: '75', y2: '75', stroke: color, strokeWidth: '6.5', strokeLinecap: 'round' }),
+    h('polygon', { points: '80,80 64,79 79,64', fill: color, stroke: color, strokeWidth: '2', strokeLinejoin: 'round' })
   );
 }
 
@@ -410,7 +410,7 @@ export default function PregnancyHomePage({
       id: 'questions',
       label: tr('pregFeelQuestions', 'I have questions'),
       targetPage: 'QuestionsPregHomePage',
-      gifSrc: './assets/pregnancy-questions.gif?v=311',
+      gifSrc: './assets/pregnancy-questions.gif?v=312',
       // Tone 1: Light Apple-Mint Green (#B2EAA2) — zero outline, matches the GIF background seamlessly
       backgroundStyle: {
         backgroundColor: '#B2EAA2',
@@ -425,7 +425,7 @@ export default function PregnancyHomePage({
       id: 'feeling-good',
       label: tr('pregFeelGood', "I'm feeling good"),
       targetPage: 'FeelingGoodPregHomePage',
-      gifSrc: './assets/pregnancy-feeling-good.gif?v=311',
+      gifSrc: './assets/pregnancy-feeling-good.gif?v=312',
       // Tone 2: Emerald-Mint Green (#50D5A2) with Dark Olive Green Grass (#546414) — zero outline
       backgroundStyle: {
         background:
@@ -441,7 +441,7 @@ export default function PregnancyHomePage({
       id: 'hard-time',
       label: tr('pregFeelHardTime', "I'm having a hard time"),
       targetPage: 'HardTimePregHomePage',
-      gifSrc: './assets/pregnancy-hard-time.gif?v=311',
+      gifSrc: './assets/pregnancy-hard-time.gif?v=312',
       // Tone 3: Deep Teal-Green (#0DAA8D) with Olive floor horizon & bright lime (#BEFE62) rug/leaves in GIF
       backgroundStyle: {
         background:

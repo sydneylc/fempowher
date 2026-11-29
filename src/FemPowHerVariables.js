@@ -8,50 +8,52 @@ import {
   MakingGifButtons1,
   PregHomePageButtons,
   BigScreenButton1,
+  SmallScreenButton1,
   renderBigScreenIconSvg,
+  renderSmallScreenIconSvg,
   renderSubpageBackButton,
   renderEducationIssueCards
-} from './pages/PregnancyHomePage.js?v=320';
+} from './pages/PregnancyHomePage.js?v=321';
 
 import {
   IamPregALHomePageStyle
-} from './pages/PregnancyAfterLossHomePage.js?v=320';
+} from './pages/PregnancyAfterLossHomePage.js?v=321';
 
 import {
   FlyerSTDstyleCartoonCaller1
-} from './pages/TrichomonasHomePage1.js?v=320';
+} from './pages/TrichomonasHomePage1.js?v=321';
 
 import {
   UseWikiStateMap1,
   loadWorldAndSubdivisionsSvgData
-} from './data/naturalEarthVectorLoader.js?v=320';
+} from './data/naturalEarthVectorLoader.js?v=321';
 
 import {
   SmartSearchBtn1,
   findClosestGeoPlace,
   consumePendingEducationSubPage
-} from './pages/SmartSearchBtn1.js?v=320';
+} from './pages/SmartSearchBtn1.js?v=321';
 
 import {
   MyFutureHomePageButtons1
-} from './pages/FamilyPlanningHomePage1.js?v=320';
+} from './pages/FamilyPlanningHomePage1.js?v=321';
 
 import {
   renderFavoriteStarIcon,
   renderNeonPinkHeartLockIcon,
   loadProfileFavoritesState,
   saveProfileFavoritesState
-} from './pages/YourProfileHomePage1.js?v=320';
+} from './pages/YourProfileHomePage1.js?v=321';
 
 import {
   renderGearHeartIcon
-} from './data/cycleCalendarData.js?v=320';
+} from './data/cycleCalendarData.js?v=321';
 
 import {
   resolveUserNationVariables,
   getBeingAWomanContent,
   NATION_TO_DEMONYM_MAP
-} from './data/beingAWomanData.js?v=320';
+} from './data/beingAWomanData.js?v=321';
 
 // ============================================================================
 // MASTER CATALOG OF NAMED FEMPOWHER VARIABLES (For Reference & Prompting)
@@ -68,7 +70,13 @@ export const FEMPOWHER_VARIABLES_CATALOG = {
     name: 'BigScreenButton1',
     source: 'src/pages/PregnancyHomePage.js & MyBodyInteractiveHomePage1.html',
     description:
-      'Top-right corner full-screen toggle button with the symmetrical magenta 4-corner brackets and 4 diagonal arrows icon.'
+      'Top-right corner full-screen toggle button with the symmetrical magenta 4-corner brackets and 4 outward diagonal arrows icon. Expands view to 100% full window (hiding titles and bottom nav) and swaps into SmallScreenButton1.'
+  },
+  SmallScreenButton1: {
+    name: 'SmallScreenButton1',
+    source: 'src/pages/PregnancyHomePage.js & MyBodyInteractiveHomePage1.html',
+    description:
+      'Top-right corner return-to-original-size button with the symmetrical magenta 4-corner brackets and 4 inward diagonal arrows pointing toward the center (shown after BigScreenButton1 is clicked).'
   },
   MyFutureHomePageButtons1: {
     name: 'MyFutureHomePageButtons1',
@@ -175,7 +183,9 @@ export {
   MakingGifButtons1,
   PregHomePageButtons,
   BigScreenButton1,
+  SmallScreenButton1,
   renderBigScreenIconSvg,
+  renderSmallScreenIconSvg,
   renderSubpageBackButton,
   renderEducationIssueCards,
   IamPregALHomePageStyle,

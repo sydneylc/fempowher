@@ -199,18 +199,19 @@
       <!-- 4. MyBodyImage1 — Full-Width Main Interactive Map Canvas -->
       <div id="MyBodyImage1" data-piece-name="MyBodyImage1" class="w-full bg-white rounded-2xl border border-[var(--border,#e5dce8)] flex flex-col items-center justify-center relative overflow-hidden p-2 sm:p-4 shadow-sm" style="background-color: #ffffff; min-height: 520px;">
         
-        <!-- Top-Right Corner Fullscreen Map Toggle Button: BigScreenButton1 (Uses the User's Drawn Magenta 4-Corner Arrows Icon; hides OrganButtonsColumn1 & fills screen with just the My Body map!) -->
+        <!-- Top-Right Corner Fullscreen Map Toggle Button: BigScreenButton1 (Turns into SmallScreenButton1 with 4 inward-pointing arrows when full screen is active!) -->
         <button
           type="button"
           id="BigScreenButton1"
           data-piece-name="BigScreenButton1"
           onclick="toggleMyBodyFullScreen(undefined, event)"
-          title="Open or close Full Screen My Body Map"
-          aria-label="Open or close Full Screen My Body Map"
+          title="Open Full Screen My Body Map"
+          aria-label="Open Full Screen My Body Map"
           class="absolute top-3.5 right-3.5 z-40 w-11 h-11 rounded-2xl border-2 border-[#D81159] bg-white/95 hover:bg-[#FFF0F6] shadow-md flex items-center justify-center cursor-pointer transition-transform active:scale-90"
         >
+          <!-- BigScreenButton1 Icon (4 Corner Brackets + 4 Outward Arrows) -->
           <svg
-            id="mybody-fullscreen-icon-svg"
+            id="mybody-bigscreen-icon-svg"
             viewBox="0 0 100 100"
             class="w-7 h-7"
             fill="none"
@@ -223,21 +224,45 @@
             <path d="M64 88 H86 C87.1 88 88 87.1 88 86 V64" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
 
             <!-- 4 Symmetrical Diagonal Magenta Arrows Pointing Outward Toward Each Corner -->
-            <!-- Top-Left Arrow -->
             <line x1="42" y1="42" x2="25" y2="25" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" />
             <polygon points="20,20 36,21 21,36" fill="#D81159" stroke="#D81159" stroke-width="2" stroke-linejoin="round" />
 
-            <!-- Top-Right Arrow -->
             <line x1="58" y1="42" x2="75" y2="25" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" />
             <polygon points="80,20 79,36 64,21" fill="#D81159" stroke="#D81159" stroke-width="2" stroke-linejoin="round" />
 
-            <!-- Bottom-Left Arrow -->
             <line x1="42" y1="58" x2="25" y2="75" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" />
             <polygon points="20,80 21,64 36,79" fill="#D81159" stroke="#D81159" stroke-width="2" stroke-linejoin="round" />
 
-            <!-- Bottom-Right Arrow -->
             <line x1="58" y1="58" x2="75" y2="75" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" />
             <polygon points="80,80 64,79 79,64" fill="#D81159" stroke="#D81159" stroke-width="2" stroke-linejoin="round" />
+          </svg>
+
+          <!-- SmallScreenButton1 Icon (4 Corner Brackets + 4 Inward Arrows Pointing Toward Center to Shrink Back to Original Size!) -->
+          <svg
+            id="mybody-smallscreen-icon-svg"
+            viewBox="0 0 100 100"
+            class="hidden w-7 h-7"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <!-- 4 Crisp Symmetrical Outer Corner Brackets -->
+            <path d="M12 36 V14 C12 12.9 12.9 12 14 12 H36" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M64 12 H86 C87.1 12 88 12.9 88 14 V36" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M12 64 V86 C12 87.1 12.9 88 14 88 H36" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M64 88 H86 C87.1 88 88 87.1 88 86 V64" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+
+            <!-- 4 Symmetrical Diagonal Magenta Arrows Pointing Inward Toward Center -->
+            <line x1="21" y1="21" x2="38" y2="38" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" />
+            <polygon points="44,44 28,43 43,28" fill="#D81159" stroke="#D81159" stroke-width="2" stroke-linejoin="round" />
+
+            <line x1="79" y1="21" x2="62" y2="38" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" />
+            <polygon points="56,44 57,28 72,43" fill="#D81159" stroke="#D81159" stroke-width="2" stroke-linejoin="round" />
+
+            <line x1="21" y1="79" x2="38" y2="62" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" />
+            <polygon points="44,56 43,72 28,57" fill="#D81159" stroke="#D81159" stroke-width="2" stroke-linejoin="round" />
+
+            <line x1="79" y1="79" x2="62" y2="62" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" />
+            <polygon points="56,56 72,57 57,72" fill="#D81159" stroke="#D81159" stroke-width="2" stroke-linejoin="round" />
           </svg>
         </button>
 
@@ -2455,7 +2480,9 @@
       const ageCarousel = document.getElementById('InteractiveAgeCarousel1');
       const settingsDrawer = document.getElementById('MyBodySettings1');
       const svgNode = document.getElementById('anatomy-svg');
-      const btn = document.getElementById('BigScreenButton1') || document.getElementById('MyBodyFullScreenBtn1');
+      const btn = document.getElementById('BigScreenButton1') || document.getElementById('SmallScreenButton1') || document.getElementById('MyBodyFullScreenBtn1');
+      const bigIcon = document.getElementById('mybody-bigscreen-icon-svg');
+      const smallIcon = document.getElementById('mybody-smallscreen-icon-svg');
 
       if (isMyBodyFullScreen) {
         if (isOrganDropdownOpen) toggleOrganDropdownOpen(false);
@@ -2477,15 +2504,21 @@
           mapBox.style.border = 'none';
         }
         if (svgNode) {
-          svgNode.style.maxWidth = '94vw';
-          svgNode.style.maxHeight = '92vh';
-          svgNode.style.height = '90vh';
+          svgNode.style.maxWidth = '96vw';
+          svgNode.style.maxHeight = '95vh';
+          svgNode.style.height = '94vh';
           svgNode.style.width = 'auto';
         }
+        // Transform BigScreenButton1 into SmallScreenButton1
         if (btn) {
+          btn.id = 'SmallScreenButton1';
+          btn.setAttribute('data-piece-name', 'SmallScreenButton1');
           btn.style.backgroundColor = '#FFF0F6';
-          btn.title = 'Exit Full Screen My Body Map';
+          btn.title = 'SmallScreenButton1 — Return to Original Size';
+          btn.setAttribute('aria-label', 'Return to Original Size');
         }
+        if (bigIcon) bigIcon.classList.add('hidden');
+        if (smallIcon) smallIcon.classList.remove('hidden');
       } else {
         if (organCol) organCol.classList.remove('!hidden');
         if (ageCarousel) ageCarousel.classList.remove('hidden');
@@ -2509,11 +2542,24 @@
           svgNode.style.height = 'auto';
           svgNode.style.width = '100%';
         }
+        // Transform SmallScreenButton1 back into BigScreenButton1
         if (btn) {
+          btn.id = 'BigScreenButton1';
+          btn.setAttribute('data-piece-name', 'BigScreenButton1');
           btn.style.backgroundColor = '';
-          btn.title = 'Open Full Screen My Body Map';
+          btn.title = 'BigScreenButton1 — Open Full Screen My Body Map';
+          btn.setAttribute('aria-label', 'Open Full Screen My Body Map');
         }
+        if (smallIcon) smallIcon.classList.add('hidden');
+        if (bigIcon) bigIcon.classList.remove('hidden');
       }
+
+      // Notify parent React app so the iframe covers the ENTIRE browser viewport (hiding top title bars and bottom 5 navigation tabs!)
+      try {
+        if (window.parent && window.parent !== window) {
+          window.parent.postMessage({ type: 'MY_BODY_FULLSCREEN_STATE', isFullScreen: isMyBodyFullScreen }, '*');
+        }
+      } catch (err) {}
     }
     window.toggleMyBodyFullScreen = toggleMyBodyFullScreen;
 

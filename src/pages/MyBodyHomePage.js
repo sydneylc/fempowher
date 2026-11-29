@@ -1,6 +1,6 @@
 import React, { useRef, useState, useEffect } from 'https://esm.sh/react@18.3.1';
-import { renderSubpageBackButton } from './PregnancyHomePage.js?v=320';
-import { renderGearHeartIcon } from '../data/cycleCalendarData.js?v=320';
+import { renderSubpageBackButton } from './PregnancyHomePage.js?v=321';
+import { renderGearHeartIcon } from '../data/cycleCalendarData.js?v=321';
 
 const h = React.createElement;
 
@@ -15,6 +15,7 @@ export default function MyBodyHomePage({
   const iframeRef = useRef(null);
   const [isScrolledDown, setIsScrolledDown] = useState(false);
   const [isSettingsPageOpen, setIsSettingsPageOpen] = useState(false);
+  const [isFullScreenMap, setIsFullScreenMap] = useState(false);
 
   useEffect(() => {
     const handleMessage = (event) => {
@@ -23,6 +24,9 @@ export default function MyBodyHomePage({
       }
       if (event && event.data && event.data.type === 'MY_BODY_SETTINGS_PAGE_STATE') {
         setIsSettingsPageOpen(Boolean(event.data.isOpen));
+      }
+      if (event && event.data && event.data.type === 'MY_BODY_FULLSCREEN_STATE') {
+        setIsFullScreenMap(Boolean(event.data.isFullScreen));
       }
     };
     window.addEventListener('message', handleMessage);
@@ -90,17 +94,20 @@ export default function MyBodyHomePage({
     'div',
     {
       id: 'MyBodyHomePageList1',
-      'data-piece-list': 'MyBodySettingsButton1,BigScreenButton1,InteractiveTopSettings1,InteractiveAgeCarousel1,InteractiveAgeDial1,InteractiveActiveBodyFilters1,InteractiveAgeButtonsCarousel1,OrganButtons1,ConceptionComponents1,PregnancyComponents1,MyBodyImage1,MyBodyOrganDescriptionBottom1,MyBodySettings1',
-      className: 'min-h-full w-full shrink-0 bg-white flex flex-col overflow-x-hidden'
+      'data-piece-list': 'MyBodySettingsButton1,BigScreenButton1,SmallScreenButton1,InteractiveTopSettings1,InteractiveAgeCarousel1,InteractiveAgeDial1,InteractiveActiveBodyFilters1,InteractiveAgeButtonsCarousel1,OrganButtons1,ConceptionComponents1,PregnancyComponents1,MyBodyImage1,MyBodyOrganDescriptionBottom1,MyBodySettings1',
+      className: isFullScreenMap
+        ? 'fixed inset-0 z-[9999] w-screen h-screen bg-white flex flex-col overflow-hidden'
+        : 'min-h-full w-full shrink-0 bg-white flex flex-col overflow-x-hidden'
     },
-    // Top Header Bar with Back Button + My Body / My Body Settings Title + Top-Right MyBodySettingsButton1
-    h(
-      'div',
-      {
-        className: `w-full px-3 sm:px-5 shrink-0 bg-white border-b border-[#FEACEC]/50 transition-all duration-150 ${
-          isScrolledDown ? 'py-0.5' : 'pt-2.5 pb-1.5'
-        }`
-      },
+    // Top Header Bar with Back Button + My Body / My Body Settings Title + Top-Right MyBodySettingsButton1 (Hidden completely when BigScreenButton1 is active!)
+    !isFullScreenMap &&
+      h(
+        'div',
+        {
+          className: `w-full px-3 sm:px-5 shrink-0 bg-white border-b border-[#FEACEC]/50 transition-all duration-150 ${
+            isScrolledDown ? 'py-0.5' : 'pt-2.5 pb-1.5'
+          }`
+        },
       h(
         'div',
         { className: 'max-w-7xl w-full mx-auto flex items-center justify-between gap-2' },
@@ -150,7 +157,7 @@ export default function MyBodyHomePage({
     // Embedded MyBodyInteractiveHomePage1.html
     h('iframe', {
       ref: iframeRef,
-      src: './MyBodyInteractiveHomePage1.html?v=320&old=218',
+      src: './MyBodyInteractiveHomePage1.html?v=321&old=218',
       title: tr('eduBtnMyBody', 'My Body'),
       className: 'flex-1 w-full h-full border-0 bg-white',
       style: { backgroundColor: '#ffffff' },

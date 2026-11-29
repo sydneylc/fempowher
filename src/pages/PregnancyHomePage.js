@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'https://esm.sh/react@18.3.1';
-import { isRtlLanguage, cleanBackLabel } from '../data/translations.js?v=320';
+import { isRtlLanguage, cleanBackLabel } from '../data/translations.js?v=321';
 
 const h = React.createElement;
 
@@ -23,11 +23,10 @@ export function renderSubpageBackButton(onBack, t = {}, lang = 'en') {
 }
 
 // ============================================================================
-// BigScreenButton1:
-// Reusable Top-Right Corner Full-Screen Toggle Button with the user's hand-drawn
-// magenta 4-corner brackets + 4 outward diagonal arrows icon.
-// Can be placed in the top-right corner of any map, diagram, or container whenever
-// requested via `BigScreenButton1`.
+// BigScreenButton1 & SmallScreenButton1:
+// Reusable Top-Right Corner Full-Screen Toggle Buttons:
+// - BigScreenButton1: Symmetrical magenta 4-corner brackets + 4 outward diagonal arrows (expands to full screen)
+// - SmallScreenButton1: Symmetrical magenta 4-corner brackets + 4 inward diagonal arrows (returns to original size)
 // ============================================================================
 export function renderBigScreenIconSvg(color = '#D81159', sizeClass = 'w-7 h-7') {
   return h(
@@ -54,24 +53,77 @@ export function renderBigScreenIconSvg(color = '#D81159', sizeClass = 'w-7 h-7')
   );
 }
 
-export function BigScreenButton1({
-  id = 'BigScreenButton1',
-  isFullScreen = false,
+export function renderSmallScreenIconSvg(color = '#D81159', sizeClass = 'w-7 h-7') {
+  return h(
+    'svg',
+    {
+      viewBox: '0 0 100 100',
+      className: sizeClass,
+      fill: 'none',
+      xmlns: 'http://www.w3.org/2000/svg',
+      'aria-hidden': 'true'
+    },
+    h('path', { d: 'M12 36 V14 C12 12.9 12.9 12 14 12 H36', stroke: color, strokeWidth: '6.5', strokeLinecap: 'round', strokeLinejoin: 'round' }),
+    h('path', { d: 'M64 12 H86 C87.1 12 88 12.9 88 14 V36', stroke: color, strokeWidth: '6.5', strokeLinecap: 'round', strokeLinejoin: 'round' }),
+    h('path', { d: 'M12 64 V86 C12 87.1 12.9 88 14 88 H36', stroke: color, strokeWidth: '6.5', strokeLinecap: 'round', strokeLinejoin: 'round' }),
+    h('path', { d: 'M64 88 H86 C87.1 88 88 87.1 88 86 V64', stroke: color, strokeWidth: '6.5', strokeLinecap: 'round', strokeLinejoin: 'round' }),
+    h('line', { x1: '21', y1: '21', x2: '38', y2: '38', stroke: color, strokeWidth: '6.5', strokeLinecap: 'round' }),
+    h('polygon', { points: '44,44 28,43 43,28', fill: color, stroke: color, strokeWidth: '2', strokeLinejoin: 'round' }),
+    h('line', { x1: '79', y1: '21', x2: '62', y2: '38', stroke: color, strokeWidth: '6.5', strokeLinecap: 'round' }),
+    h('polygon', { points: '56,44 57,28 72,43', fill: color, stroke: color, strokeWidth: '2', strokeLinejoin: 'round' }),
+    h('line', { x1: '21', y1: '79', x2: '38', y2: '62', stroke: color, strokeWidth: '6.5', strokeLinecap: 'round' }),
+    h('polygon', { points: '44,56 43,72 28,57', fill: color, stroke: color, strokeWidth: '2', strokeLinejoin: 'round' }),
+    h('line', { x1: '79', y1: '79', x2: '62', y2: '62', stroke: color, strokeWidth: '6.5', strokeLinecap: 'round' }),
+    h('polygon', { points: '56,56 72,57 57,72', fill: color, stroke: color, strokeWidth: '2', strokeLinejoin: 'round' })
+  );
+}
+
+export function SmallScreenButton1({
+  id = 'SmallScreenButton1',
   onClick = () => {},
-  title = 'Open or close Full Screen',
-  className = 'absolute top-3.5 right-3.5 z-40 w-11 h-11 rounded-2xl border-2 border-[#D81159] bg-white/95 hover:bg-[#FFF0F6] shadow-md flex items-center justify-center cursor-pointer transition-transform active:scale-90'
+  title = 'Return to Original Size',
+  className = 'absolute top-3.5 right-3.5 z-40 w-11 h-11 rounded-2xl border-2 border-[#D81159] bg-[#FFF0F6] hover:bg-[#FEACEC]/50 shadow-md flex items-center justify-center cursor-pointer transition-transform active:scale-90'
 }) {
   return h(
     'button',
     {
       type: 'button',
       id,
-      'data-piece-name': 'BigScreenButton1',
+      'data-piece-name': 'SmallScreenButton1',
       onClick,
       title,
       'aria-label': title,
-      className,
-      style: isFullScreen ? { backgroundColor: '#FFF0F6' } : undefined
+      className
+    },
+    renderSmallScreenIconSvg('#D81159', 'w-7 h-7')
+  );
+}
+
+export function BigScreenButton1({
+  id,
+  isFullScreen = false,
+  onClick = () => {},
+  title,
+  className = 'absolute top-3.5 right-3.5 z-40 w-11 h-11 rounded-2xl border-2 border-[#D81159] bg-white/95 hover:bg-[#FFF0F6] shadow-md flex items-center justify-center cursor-pointer transition-transform active:scale-90'
+}) {
+  if (isFullScreen) {
+    return SmallScreenButton1({
+      id: id || 'SmallScreenButton1',
+      onClick,
+      title: title || 'Return to Original Size',
+      className
+    });
+  }
+  return h(
+    'button',
+    {
+      type: 'button',
+      id: id || 'BigScreenButton1',
+      'data-piece-name': 'BigScreenButton1',
+      onClick,
+      title: title || 'Open Full Screen',
+      'aria-label': title || 'Open Full Screen',
+      className
     },
     renderBigScreenIconSvg('#D81159', 'w-7 h-7')
   );
@@ -79,6 +131,7 @@ export function BigScreenButton1({
 
 if (typeof window !== 'undefined') {
   window.BigScreenButton1 = BigScreenButton1;
+  window.SmallScreenButton1 = SmallScreenButton1;
 }
 
 export function renderEducationIssueCards({
@@ -410,7 +463,7 @@ export default function PregnancyHomePage({
       id: 'questions',
       label: tr('pregFeelQuestions', 'I have questions'),
       targetPage: 'QuestionsPregHomePage',
-      gifSrc: './assets/pregnancy-questions.gif?v=320',
+      gifSrc: './assets/pregnancy-questions.gif?v=321',
       // Tone 1: Light Apple-Mint Green (#B2EAA2) — zero outline, matches the GIF background seamlessly
       backgroundStyle: {
         backgroundColor: '#B2EAA2',
@@ -425,7 +478,7 @@ export default function PregnancyHomePage({
       id: 'feeling-good',
       label: tr('pregFeelGood', "I'm feeling good"),
       targetPage: 'FeelingGoodPregHomePage',
-      gifSrc: './assets/pregnancy-feeling-good.gif?v=320',
+      gifSrc: './assets/pregnancy-feeling-good.gif?v=321',
       // Tone 2: Emerald-Mint Green (#50D5A2) with Dark Olive Green Grass (#546414) — zero outline
       backgroundStyle: {
         background:
@@ -441,7 +494,7 @@ export default function PregnancyHomePage({
       id: 'hard-time',
       label: tr('pregFeelHardTime', "I'm having a hard time"),
       targetPage: 'HardTimePregHomePage',
-      gifSrc: './assets/pregnancy-hard-time.gif?v=320',
+      gifSrc: './assets/pregnancy-hard-time.gif?v=321',
       // Tone 3: Deep Teal-Green (#0DAA8D) with Olive floor horizon & bright lime (#BEFE62) rug/leaves in GIF
       backgroundStyle: {
         background:

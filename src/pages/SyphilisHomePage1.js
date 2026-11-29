@@ -1,11 +1,11 @@
 import React from 'https://esm.sh/react@18.3.1';
-import { FlyerSTDstyleCartoonCaller1 } from './TrichomonasHomePage1.js?v=321';
+import { FlyerSTDstyleCartoonCaller1 } from './TrichomonasHomePage1.js?v=322';
 import {
   renderClinicInjectionCartoonSvg,
   renderPainlessChancreStagesCartoonSvg,
   renderPartnerPillsCartoonSvg,
   renderPregnantLadyHeadingIcon
-} from './FlyerCartoonIllustrations.js?v=321';
+} from './FlyerCartoonIllustrations.js?v=322';
 
 export default function SyphilisHomePage1({
   onBack,
@@ -78,7 +78,7 @@ export default function SyphilisHomePage1({
   return FlyerSTDstyleCartoonCaller1({
     pageId: 'SyphilisHomePage1',
     title: tr('eduBtnSyphilis', 'Syphilis'),
-    gifSrc: './assets/std-syphilis.gif?v=321',
+    gifSrc: './assets/std-syphilis.gif?v=322',
     // Bright Deep Fuchsia-Berry Magenta background (#E81D76 -> #B80F58)
     bgGradient: 'linear-gradient(180deg, #EC227A 0%, #BA105B 100%)',
     bgColor: '#D6196B',

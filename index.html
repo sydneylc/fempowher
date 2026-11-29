@@ -108,6 +108,41 @@
         filter: drop-shadow(0 3px 6px rgba(159, 19, 58, 0.55)) !important;
       }
 
+      /* Auto-Sink Thin Bottom Navigation Bar (e.g. on My Body page): Sinks down very thin unless user hovers over it! */
+      @media (min-width: 640px) {
+        .fpw-bottom-nav-autohide {
+          max-height: 22px;
+          overflow: hidden;
+          transition: max-height 0.22s ease, opacity 0.22s ease, padding 0.22s ease;
+          opacity: 0.9;
+        }
+        .fpw-bottom-nav-autohide .fpw-bottom-nav-btn {
+          padding-top: 2px !important;
+          padding-bottom: 2px !important;
+        }
+        .fpw-bottom-nav-autohide .fpw-bottom-nav-btn svg,
+        .fpw-bottom-nav-autohide .fpw-bottom-nav-btn span:nth-child(2) {
+          display: none;
+        }
+        .fpw-bottom-nav-autohide:hover,
+        .fpw-bottom-nav-autohide:focus-within {
+          max-height: 84px;
+          overflow: visible;
+          opacity: 1;
+        }
+        .fpw-bottom-nav-autohide:hover .fpw-bottom-nav-btn,
+        .fpw-bottom-nav-autohide:focus-within .fpw-bottom-nav-btn {
+          padding-top: 0.5rem !important;
+          padding-bottom: 0.5rem !important;
+        }
+        .fpw-bottom-nav-autohide:hover .fpw-bottom-nav-btn svg,
+        .fpw-bottom-nav-autohide:hover .fpw-bottom-nav-btn span:nth-child(2),
+        .fpw-bottom-nav-autohide:focus-within .fpw-bottom-nav-btn svg,
+        .fpw-bottom-nav-autohide:focus-within .fpw-bottom-nav-btn span:nth-child(2) {
+          display: inline-block;
+        }
+      }
+
       /* Phone-Only Responsive Rules (max-width: 639px) — ZERO effect on laptop/desktop screens (640px+) */
       @media (max-width: 639px) {
         .fpw-app-shell {
@@ -167,7 +202,7 @@
 
       import React from 'https://esm.sh/react@18.3.1';
       import { createRoot } from 'https://esm.sh/react-dom@18.3.1/client';
-      import App from './src/App.js?v=321';
+      import App from './src/App.js?v=322';
 
       const root = createRoot(document.getElementById('root'));
       root.render(React.createElement(App));

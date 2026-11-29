@@ -3391,11 +3391,22 @@
         minAge: 15,
         maxAge: 20,
         buttons: [
-          { id: 'contraception', label: 'Contraception', preset: 'contraception', bg: '#FFFFFF', arrow: true, parentGroup: 'contraception_group', isParentDefault: true },
           { id: 'iud_insertions', label: 'IUD insertions', preset: 'iud_insertions', bg: '#FFFFFF', arrow: true, parentGroup: 'contraception_group' },
           { id: 'arm_implants', label: 'Arm implants', preset: 'arm_implants', bg: '#FFFFFF', arrow: true, parentGroup: 'contraception_group' },
           { id: 'use_of_the_pill', label: 'Use of the pill', preset: 'use_of_the_pill', bg: '#FFFFFF', arrow: true, parentGroup: 'contraception_group' },
-          { id: 'depo', label: 'Depo', preset: 'depo', bg: '#FFFFFF', arrow: true, parentGroup: 'contraception_group' }
+          { id: 'depo', label: 'Depo', preset: 'depo', bg: '#FFFFFF', arrow: true, parentGroup: 'contraception_group' },
+          {
+            id: 'male_contraception',
+            label: 'Male Contraception',
+            bg: '#FFFFFF',
+            parentGroup: 'contraception_group',
+            isSubFlyoutTrigger: true,
+            subFlyoutTitle: 'Male Contraception Options',
+            subFlyoutSectionTitle: '1. Options',
+            subFlyoutItems: [
+              { id: 'condom', label: 'Condom', bg: '#DBEAFE', textColor: '#1E3A8A', borderColor: '#2563EB', isPlaceholderOnly: true }
+            ]
+          }
         ]
       },
       {
@@ -3635,14 +3646,25 @@
 
     // Format A Flyout + Format B Nested Selected Sub-Buttons State
     let openFormatAFlyoutGroup = null; // e.g., 'pregnancy_group', 'birth_group', 'contraception_group', 'pregnancy_loss_group', 'period_cycle'
+    let openFormatASubFlyoutId = null; // e.g., 'male_contraception'
     let expandedInlineComplicationGroups = {}; // e.g., { pregnancy_group: false, birth_group: false }
 
     function toggleFormatAFlyoutGroup(groupId, ev) {
       if (ev) ev.stopPropagation();
       openFormatAFlyoutGroup = (openFormatAFlyoutGroup === groupId) ? null : groupId;
+      if (!openFormatAFlyoutGroup) {
+        openFormatASubFlyoutId = null;
+      }
       renderAgeCarouselColumns();
     }
     window.toggleFormatAFlyoutGroup = toggleFormatAFlyoutGroup;
+
+    function toggleFormatASubFlyout(subId, ev) {
+      if (ev) ev.stopPropagation();
+      openFormatASubFlyoutId = (openFormatASubFlyoutId === subId) ? null : subId;
+      renderAgeCarouselColumns();
+    }
+    window.toggleFormatASubFlyout = toggleFormatASubFlyout;
 
     function toggleInlineComplicationList(groupId, ev) {
       if (ev) ev.stopPropagation();
@@ -3743,6 +3765,56 @@
             let flyoutHtml = '';
             if (isFlyoutOpen) {
               const stageListHtml = stageButtons.map(stBtn => {
+                if (stBtn.isSubFlyoutTrigger) {
+                  const isSubOpen = openFormatASubFlyoutId === stBtn.id;
+                  const subItemsHtml = isSubOpen
+                    ? `
+                      <div class="mt-1.5 p-2 rounded-xl bg-[#FFF9FC] border-2 border-[#9F133A] shadow-md flex flex-col gap-1.5">
+                        <div class="flex items-center justify-between border-b border-[#F3C8DA] pb-1">
+                          <span class="text-[9.5px] font-extrabold uppercase tracking-wider text-[#9F133A]">
+                            ${stBtn.subFlyoutTitle || (stBtn.label + ' Options')}
+                          </span>
+                          <button
+                            type="button"
+                            onclick="toggleFormatASubFlyout('${stBtn.id}', event)"
+                            class="text-[9.5px] font-extrabold text-[#9F133A] px-1 py-0.2 rounded bg-[#FFF0F6] hover:bg-[#FEACEC]/50"
+                          >
+                            Done ×
+                          </button>
+                        </div>
+                        <div class="text-[9.5px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-0.5">
+                          ${stBtn.subFlyoutSectionTitle || '1. Options'}
+                        </div>
+                        ${(stBtn.subFlyoutItems || []).map(subItem => `
+                          <button
+                            type="button"
+                            onclick="event.stopPropagation()"
+                            class="age-sketch-btn px-2.5 py-1.5 text-[11px] font-bold text-left flex items-center justify-between gap-1.5"
+                            style="background-color: ${subItem.bg || '#DBEAFE'}; color: ${subItem.textColor || '#1E3A8A'}; border-color: ${subItem.borderColor || '#2563EB'};"
+                          >
+                            <span>${subItem.label}</span>
+                          </button>
+                        `).join('')}
+                      </div>
+                    `
+                    : '';
+
+                  return `
+                    <div class="flex flex-col">
+                      <button
+                        type="button"
+                        onclick="toggleFormatASubFlyout('${stBtn.id}', event)"
+                        class="age-sketch-btn px-2.5 py-1.5 text-[11px] font-bold text-[#2B2235] text-left flex items-center justify-between gap-1.5"
+                        style="background-color: ${isSubOpen ? '#FFF0F6' : (stBtn.bg || '#FFFFFF')}; ${isSubOpen ? 'border-color:#9F133A;' : ''}"
+                      >
+                        <span>${stBtn.label}</span>
+                        <span class="text-[#9F133A] font-black text-xs leading-none">${isSubOpen ? '▾' : '▸'}</span>
+                      </button>
+                      ${subItemsHtml}
+                    </div>
+                  `;
+                }
+
                 const isAct = activeIds.has(stBtn.id);
                 const displayLbl = stBtn.isParentDefault ? `Full ${cfg.label}` : stBtn.label;
                 return `

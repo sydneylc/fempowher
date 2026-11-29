@@ -1067,6 +1067,52 @@
         fallopian_tubes: { scaleX: 1.08, scaleY: 1.10, morph: 30,  dx: 0, dy: 0 },
         labia_minora:    { scaleX: 1.06, scaleY: 1.05, morph: 30,  dx: 0, dy: 0 }
       },
+      std_trichomonas: {
+        vaginal_canal:   { scaleX: 1.08, scaleY: 1.04, morph: 42,  dx: 0, dy: 0 },
+        cervix:          { scaleX: 1.07, scaleY: 1.05, morph: 38,  dx: 0, dy: 0 },
+        labia_minora:    { scaleX: 1.06, scaleY: 1.05, morph: 32,  dx: 0, dy: 0 },
+        vaginal_opening: { scaleX: 1.05, scaleY: 1.05, morph: 28,  dx: 0, dy: 0 }
+      },
+      std_hpv: {
+        cervix:          { scaleX: 1.10, scaleY: 1.08, morph: 52,  dx: 0, dy: 0 },
+        vaginal_canal:   { scaleX: 1.05, scaleY: 1.02, morph: 25,  dx: 0, dy: 0 },
+        labia_majora:    { scaleX: 1.06, scaleY: 1.05, morph: 30,  dx: 0, dy: 0 },
+        labia_minora:    { scaleX: 1.06, scaleY: 1.05, morph: 30,  dx: 0, dy: 0 }
+      },
+      std_chlamydia: {
+        cervix:          { scaleX: 1.09, scaleY: 1.06, morph: 48,  dx: 0, dy: 0 },
+        fallopian_tubes: { scaleX: 1.10, scaleY: 1.12, morph: 42,  dx: 0, dy: 0 },
+        uterus:          { scaleX: 1.04, scaleY: 1.04, morph: 24,  dx: 0, dy: 0 },
+        vaginal_canal:   { scaleX: 1.05, scaleY: 1.02, morph: 28,  dx: 0, dy: 0 }
+      },
+      std_gonorrhea: {
+        cervix:          { scaleX: 1.10, scaleY: 1.07, morph: 50,  dx: 0, dy: 0 },
+        fallopian_tubes: { scaleX: 1.12, scaleY: 1.14, morph: 46,  dx: 0, dy: 0 },
+        vaginal_canal:   { scaleX: 1.07, scaleY: 1.03, morph: 36,  dx: 0, dy: 0 },
+        uterus:          { scaleX: 1.05, scaleY: 1.04, morph: 26,  dx: 0, dy: 0 }
+      },
+      std_hepatitis_b: {
+        uterus:          { scaleX: 1.02, scaleY: 1.02, morph: 15,  dx: 0, dy: 0 },
+        cervix:          { scaleX: 1.04, scaleY: 1.02, morph: 22,  dx: 0, dy: 0 },
+        vaginal_canal:   { scaleX: 1.04, scaleY: 1.02, morph: 20,  dx: 0, dy: 0 }
+      },
+      std_genital_herpes: {
+        labia_majora:    { scaleX: 1.09, scaleY: 1.08, morph: 45,  dx: 0, dy: 0 },
+        labia_minora:    { scaleX: 1.10, scaleY: 1.08, morph: 48,  dx: 0, dy: 0 },
+        vaginal_opening: { scaleX: 1.08, scaleY: 1.06, morph: 40,  dx: 0, dy: 0 },
+        cervix:          { scaleX: 1.05, scaleY: 1.04, morph: 25,  dx: 0, dy: 0 }
+      },
+      std_hiv: {
+        cervix:          { scaleX: 1.06, scaleY: 1.04, morph: 32,  dx: 0, dy: 0 },
+        vaginal_canal:   { scaleX: 1.05, scaleY: 1.02, morph: 28,  dx: 0, dy: 0 },
+        uterus:          { scaleX: 1.03, scaleY: 1.03, morph: 18,  dx: 0, dy: 0 }
+      },
+      std_syphilis: {
+        labia_majora:    { scaleX: 1.07, scaleY: 1.06, morph: 36,  dx: 0, dy: 0 },
+        labia_minora:    { scaleX: 1.08, scaleY: 1.06, morph: 38,  dx: 0, dy: 0 },
+        vaginal_opening: { scaleX: 1.07, scaleY: 1.05, morph: 35,  dx: 0, dy: 0 },
+        cervix:          { scaleX: 1.06, scaleY: 1.05, morph: 34,  dx: 0, dy: 0 }
+      },
       luteal: {
         ovaries:         { scaleX: 1.14, scaleY: 1.14, morph: 75,  dx: 0, dy: 0 },
         egg_ovum:        { scaleX: 1.15, scaleY: 1.15, morph: 80,  dx: 0, dy: 0 },
@@ -3374,7 +3420,14 @@
         topNote: '→ till end of period',
         buttons: [
           { id: 'breast_growth', label: 'Breast growth', preset: 'breast_growth', bg: '#FFE2BA' },
-          { id: 'stds_early', label: 'STDs', preset: 'stds', bg: '#FFFFFF', note: 'Sexually Transmitted Diseases' },
+          { id: 'std_trichomonas', label: 'Trichomonas', preset: 'std_trichomonas', bg: '#FFE5F1', parentGroup: 'stds_group' },
+          { id: 'std_hpv', label: 'HPV', preset: 'std_hpv', bg: '#FFEDD5', parentGroup: 'stds_group' },
+          { id: 'std_chlamydia', label: 'Chlamydia', preset: 'std_chlamydia', bg: '#FEF9C3', parentGroup: 'stds_group' },
+          { id: 'std_gonorrhea', label: 'Gonorrhea', preset: 'std_gonorrhea', bg: '#DCFCE7', parentGroup: 'stds_group' },
+          { id: 'std_hepatitis_b', label: 'Hepatitis B', preset: 'std_hepatitis_b', bg: '#E0F2FE', parentGroup: 'stds_group' },
+          { id: 'std_genital_herpes', label: 'Genital Herpes', preset: 'std_genital_herpes', bg: '#DBEAFE', parentGroup: 'stds_group' },
+          { id: 'std_hiv', label: 'HIV', preset: 'std_hiv', bg: '#F3E8FF', parentGroup: 'stds_group' },
+          { id: 'std_syphilis', label: 'Syphilis', preset: 'std_syphilis', bg: '#FCE7F3', parentGroup: 'stds_group' },
           { id: 'menstruation_age', label: 'Menstruation', preset: 'menstruation', bg: '#FFCCE7', parentGroup: 'period_cycle' },
           { id: 'follicular_age', label: 'Follicular', preset: 'follicular', bg: '#FFE8F5', parentGroup: 'period_cycle' },
           { id: 'ovulation_age', label: 'Ovulation', preset: 'ovulation', bg: '#FFE0F0', parentGroup: 'period_cycle' },
@@ -3702,6 +3755,13 @@
     });
 
     const PARENT_CATEGORY_CONFIG = {
+      stds_group: {
+        label: 'STDs',
+        note: 'Sexually Transmitted Diseases',
+        col1Title: '1. Types of STDs',
+        col2Title: null,
+        singleCol: true
+      },
       period_cycle: {
         label: 'Period & Cycle',
         col1Title: '1. Cycle Phases',
@@ -3967,18 +4027,21 @@
                   type="button"
                   id="age-group-btn-${grpId}"
                   onclick="toggleFormatAFlyoutGroup('${grpId}', event)"
-                  class="format-a-parent-trigger age-sketch-btn px-3 py-1.5 text-xs font-extrabold text-[#2B2235] text-left flex items-center justify-between gap-2"
+                  class="format-a-parent-trigger age-sketch-btn px-3 py-1.5 text-xs font-extrabold text-[#2B2235] text-left flex flex-col justify-center"
                   style="background-color: ${parentBg}; ${parentBorderExtra}"
                 >
-                  <span class="whitespace-nowrap">${cfg.label}</span>
-                  <span class="inline-flex items-center gap-1">
-                    ${
-                      totalActiveInGroup > 0
-                        ? `<span class="px-1.5 py-0.2 rounded-full bg-[#9F133A] text-white text-[9.5px] font-extrabold leading-tight">${totalActiveInGroup}</span>`
-                        : ''
-                    }
-                    <span class="text-[#9F133A] font-black text-xs leading-none">${isFlyoutOpen ? '▾' : '▸'}</span>
+                  <span class="inline-flex items-center justify-between w-full gap-2">
+                    <span class="whitespace-nowrap">${cfg.label}</span>
+                    <span class="inline-flex items-center gap-1">
+                      ${
+                        totalActiveInGroup > 0
+                          ? `<span class="px-1.5 py-0.2 rounded-full bg-[#9F133A] text-white text-[9.5px] font-extrabold leading-tight">${totalActiveInGroup}</span>`
+                          : ''
+                      }
+                      <span class="text-[#9F133A] font-black text-xs leading-none">${isFlyoutOpen ? '▾' : '▸'}</span>
+                    </span>
                   </span>
+                  ${cfg.note ? `<span class="block text-[10px] font-bold text-[#CF366C] leading-tight mt-0.5">${cfg.note}</span>` : ''}
                 </button>
                 ${formatBNestedHtml}
                 ${flyoutHtml}

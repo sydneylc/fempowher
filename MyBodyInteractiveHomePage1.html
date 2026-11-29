@@ -398,60 +398,64 @@
       </div>
     </div>
 
-    <!-- 5B. MyBodySettings1 — Inside "My Settings" Page/Drawer (Hidden on the main My Body page; opens ONLY when clicking the top-right "My Settings" button, with all the organ sliders & Programmatic JS Hook at the bottom of the contents of settings!) -->
-    <div id="MyBodySettings1" data-piece-name="MyBodySettings1" class="hidden bg-[#FFF9FC] border-2 border-[#CF366C] rounded-2xl p-4 sm:p-5 shadow-md space-y-4">
-      <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-[#F3C8DA] pb-3">
-        <div class="flex items-center gap-2.5">
-          <span class="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-[#9F133A] text-white font-extrabold text-sm shadow-sm">
-            ⚙
-          </span>
+    <!-- 5B. MyBodySettings1 — Dedicated "My Body Settings" Home Page (Replaces the main My Body view when opened via the top-right "My Settings" button — NOT a popup at the bottom of the page!) -->
+    <div id="MyBodySettings1" data-piece-name="MyBodySettings1" class="hidden max-w-4xl mx-auto bg-[#FFF9FC] border-2 border-[#CF366C] rounded-3xl p-5 sm:p-7 shadow-md space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-[#F3C8DA] pb-3.5">
+        <div class="flex items-center gap-3">
+          <button
+            type="button"
+            onclick="toggleMyBodySettingsDrawer(false)"
+            class="px-3.5 py-1.5 rounded-full border-2 border-[#FEACEC] bg-[#9F133A] hover:opacity-95 text-xs font-extrabold text-white cursor-pointer transition inline-flex items-center gap-1.5 shadow-xs"
+          >
+            <span>←</span>
+            <span>Back to My Body</span>
+          </button>
           <div>
-            <h2 class="text-base sm:text-lg font-extrabold text-[#9F133A] leading-tight">
-              My Settings
+            <h2 class="text-lg sm:text-xl font-black text-[#9F133A] leading-tight">
+              My Body Settings
             </h2>
             <p class="text-[11px] font-semibold text-[#6e5d78]">
-              Canvas preferences and custom organ controls (updates automatically as you click different organs)
+              Canvas display preferences and custom organ controls
             </p>
           </div>
         </div>
-        <button
-          type="button"
-          onclick="toggleMyBodySettingsDrawer(false)"
-          class="px-3 py-1.5 rounded-xl border-2 border-[#2B2235] bg-white hover:bg-[#FEACEC]/30 text-xs font-extrabold text-[#2B2235] cursor-pointer transition"
-        >
-          Close Settings ×
-        </button>
       </div>
 
-      <!-- Top of My Settings Contents: General My Body Canvas & Age Preferences -->
-      <div class="bg-white border border-[#F3C8DA] rounded-xl p-3.5 space-y-2.5">
+      <!-- Top of My Body Settings Contents: General My Body Canvas & Age Preferences -->
+      <div class="bg-white border border-[#F3C8DA] rounded-2xl p-4 space-y-3">
         <div class="text-xs font-extrabold uppercase tracking-wider text-[#9F133A]">
           General My Body Display Settings
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs font-semibold text-[#2B2235]">
-          <label class="flex items-center gap-2 cursor-pointer p-2 rounded-lg bg-[#FFF6FA] border border-[#F3C8DA]/60">
+          <label class="flex items-center gap-2 cursor-pointer p-2.5 rounded-xl bg-[#FFF6FA] border border-[#F3C8DA]/60">
             <input type="checkbox" id="settings-toggle-drag" checked class="rounded text-pink-600" onchange="document.getElementById('toggle-drag').checked = this.checked;" />
             <span>Direct drag-to-move on canvas</span>
           </label>
-          <label class="flex items-center gap-2 cursor-pointer p-2 rounded-lg bg-[#FFF6FA] border border-[#F3C8DA]/60">
+          <label class="flex items-center gap-2 cursor-pointer p-2.5 rounded-xl bg-[#FFF6FA] border border-[#F3C8DA]/60">
             <input type="checkbox" id="settings-toggle-checker" class="rounded text-pink-600" onchange="document.getElementById('toggle-checker').checked = this.checked; updateCanvasBg();" />
             <span>Show transparency checkerboard</span>
           </label>
-          <label class="flex items-center gap-2 cursor-pointer p-2 rounded-lg bg-[#FFF6FA] border border-[#F3C8DA]/60">
+          <label class="flex items-center gap-2 cursor-pointer p-2.5 rounded-xl bg-[#FFF6FA] border border-[#F3C8DA]/60">
             <input type="checkbox" id="settings-toggle-labels" checked class="rounded text-pink-600" onchange="document.getElementById('toggle-labels').checked = this.checked; renderAnatomy();" />
             <span>Show floating organ callout pins</span>
           </label>
         </div>
       </div>
 
-      <!-- Bottom of My Settings Contents: Selected Organ Sliders (Horizontal Stretch through Programmatic JS Hook) -->
-      <div class="bg-white border-2 border-[#e5dce8] rounded-xl p-4 space-y-4">
-        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border,#e5dce8)] pb-2.5">
-          <div class="flex items-center gap-2.5">
+      <!-- Bottom of My Body Settings Contents: Selected Organ Sliders (Horizontal Stretch through Programmatic JS Hook) -->
+      <div class="bg-white border-2 border-[#e5dce8] rounded-2xl p-4 sm:p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border,#e5dce8)] pb-3">
+          <div class="flex flex-wrap items-center gap-2.5">
             <span id="settings-inspector-swatch" class="w-4 h-4 rounded-full border border-black/30 inline-block shrink-0"></span>
             <h3 id="settings-inspector-title" class="text-sm sm:text-base font-extrabold text-[#2B2235]">
               Uterine Lining
             </h3>
+            <select
+              id="settings-organ-selector"
+              onchange="selectOrganFromSettingsPage(this.value)"
+              class="ml-1 px-2.5 py-1 rounded-xl border border-[#CF366C]/50 bg-[#FFF6FA] text-xs font-extrabold text-[#9F133A] cursor-pointer focus:outline-none"
+              title="Choose which organ to adjust"
+            ></select>
           </div>
           <button onclick="resetSelectedOrgan()" class="px-3 py-1 rounded-lg border border-[#CF366C]/40 bg-[#FFF0F6] text-xs font-extrabold text-[#9F133A] hover:bg-[#FEACEC]/40 transition cursor-pointer">
             Reset Part
@@ -2519,18 +2523,58 @@
       }
     });
 
+    let isMyBodySettingsPageOpen = false;
+    let activeSettingsOrgan = 'endometrium';
+
+    function populateSettingsOrganDropdown() {
+      const sel = document.getElementById('settings-organ-selector');
+      if (!sel) return;
+      const targetId = selectedOrgan || activeSettingsOrgan || 'endometrium';
+      let optsHtml = '';
+      for (const [id, def] of Object.entries(ORGAN_DEFS)) {
+        const label = trMyBodyPhrase(def.name);
+        optsHtml += `<option value="${id}" ${id === targetId ? 'selected' : ''}>${label}</option>`;
+      }
+      sel.innerHTML = optsHtml;
+    }
+
+    function selectOrganFromSettingsPage(organId) {
+      if (!organId || !ORGAN_DEFS[organId]) return;
+      activeSettingsOrgan = organId;
+      selectedOrgan = organId;
+      syncControlsToSelected();
+      renderAnatomy();
+    }
+    window.selectOrganFromSettingsPage = selectOrganFromSettingsPage;
+
     function toggleMyBodySettingsDrawer(forceOpen) {
       const drawer = document.getElementById('MyBodySettings1');
+      const ageCarousel = document.getElementById('InteractiveAgeCarousel1');
+      const mainRow = document.getElementById('MyBodyMainRow1');
       if (!drawer) return;
       const shouldOpen = typeof forceOpen === 'boolean' ? forceOpen : drawer.classList.contains('hidden');
+      isMyBodySettingsPageOpen = shouldOpen;
       if (shouldOpen) {
+        if (isMyBodyFullScreen) {
+          toggleMyBodyFullScreen(false);
+        }
+        if (ageCarousel) ageCarousel.classList.add('hidden');
+        if (mainRow) mainRow.classList.add('hidden');
         drawer.classList.remove('hidden');
-        setTimeout(() => {
-          drawer.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }, 40);
+        populateSettingsOrganDropdown();
+        syncControlsToSelected();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
       } else {
         drawer.classList.add('hidden');
+        if (ageCarousel) ageCarousel.classList.remove('hidden');
+        if (mainRow) mainRow.classList.remove('hidden');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
       }
+      try {
+        if (window.parent && window.parent !== window) {
+          window.parent.postMessage({ type: 'MY_BODY_SETTINGS_PAGE_STATE', isOpen: shouldOpen }, '*');
+        }
+      } catch (err) {}
     }
     window.toggleMyBodySettingsDrawer = toggleMyBodySettingsDrawer;
 
@@ -2840,56 +2884,71 @@
 
     function syncControlsToSelected() {
       const descCard = document.getElementById('MyBodyOrganDescriptionBottom1');
-      if (!selectedOrgan || !ORGAN_DEFS[selectedOrgan]) {
+      if (selectedOrgan && ORGAN_DEFS[selectedOrgan]) {
+        activeSettingsOrgan = selectedOrgan;
+        if (descCard) descCard.classList.remove('hidden');
+        const def = ORGAN_DEFS[selectedOrgan];
+        const st = organState[selectedOrgan];
+        document.getElementById('inspector-swatch').style.background = st.color;
+        const displayTitle = isOrganButtonsExpanded ? def.name : (def.shortName || def.name);
+        document.getElementById('inspector-title').textContent = trMyBodyPhrase(displayTitle);
+        document.getElementById('inspector-title').title = trMyBodyPhrase(def.name);
+        document.getElementById('inspector-desc').textContent = trMyBodyPhrase(def.desc);
+        const resetBtn = document.getElementById('inspector-reset-btn');
+        if (resetBtn) resetBtn.textContent = trMyBodyPhrase('Reset');
+      } else {
         if (descCard) descCard.classList.add('hidden');
-        return;
       }
-      if (descCard) descCard.classList.remove('hidden');
 
-      const def = ORGAN_DEFS[selectedOrgan];
-      const st = organState[selectedOrgan];
-      document.getElementById('inspector-swatch').style.background = st.color;
-      const displayTitle = isOrganButtonsExpanded ? def.name : (def.shortName || def.name);
-      document.getElementById('inspector-title').textContent = trMyBodyPhrase(displayTitle);
-      document.getElementById('inspector-title').title = trMyBodyPhrase(def.name);
-      document.getElementById('inspector-desc').textContent = trMyBodyPhrase(def.desc);
-      const resetBtn = document.getElementById('inspector-reset-btn');
-      if (resetBtn) resetBtn.textContent = trMyBodyPhrase('Reset');
+      // Always keep the My Body Settings Home Page sliders synced to whichever organ is selected (or activeSettingsOrgan if none is clicked on the map)
+      const settingsOrganId = (selectedOrgan && ORGAN_DEFS[selectedOrgan]) ? selectedOrgan : (activeSettingsOrgan || 'endometrium');
+      const sDef = ORGAN_DEFS[settingsOrganId];
+      const sSt = organState[settingsOrganId];
+      if (!sDef || !sSt) return;
+
       const settingsSwatch = document.getElementById('settings-inspector-swatch');
-      if (settingsSwatch) settingsSwatch.style.background = st.color;
+      if (settingsSwatch) settingsSwatch.style.background = sSt.color;
       const settingsTitle = document.getElementById('settings-inspector-title');
-      if (settingsTitle) settingsTitle.textContent = trMyBodyPhrase(def.name);
-      document.getElementById('label-morph').textContent = def.morphLabel;
+      if (settingsTitle) settingsTitle.textContent = trMyBodyPhrase(sDef.name);
+      const settingsSelect = document.getElementById('settings-organ-selector');
+      if (settingsSelect) {
+        if (settingsSelect.options.length === 0) {
+          populateSettingsOrganDropdown();
+        }
+        settingsSelect.value = settingsOrganId;
+      }
+      document.getElementById('label-morph').textContent = sDef.morphLabel;
 
-      document.getElementById('ctrl-scaleX').value = st.scaleX;
-      document.getElementById('val-scaleX').textContent = st.scaleX.toFixed(2) + 'x';
+      document.getElementById('ctrl-scaleX').value = sSt.scaleX;
+      document.getElementById('val-scaleX').textContent = sSt.scaleX.toFixed(2) + 'x';
 
-      document.getElementById('ctrl-scaleY').value = st.scaleY;
-      document.getElementById('val-scaleY').textContent = st.scaleY.toFixed(2) + 'x';
+      document.getElementById('ctrl-scaleY').value = sSt.scaleY;
+      document.getElementById('val-scaleY').textContent = sSt.scaleY.toFixed(2) + 'x';
 
-      document.getElementById('ctrl-morph').value = st.morph;
-      document.getElementById('val-morph').textContent = (st.morph > 0 ? '+' : '') + Math.round(st.morph) + '%';
+      document.getElementById('ctrl-morph').value = sSt.morph;
+      document.getElementById('val-morph').textContent = (sSt.morph > 0 ? '+' : '') + Math.round(sSt.morph) + '%';
 
-      document.getElementById('ctrl-dx').value = st.dx;
-      document.getElementById('val-dx').textContent = Math.round(st.dx) + 'px';
+      document.getElementById('ctrl-dx').value = sSt.dx;
+      document.getElementById('val-dx').textContent = Math.round(sSt.dx) + 'px';
 
-      document.getElementById('ctrl-dy').value = st.dy;
-      document.getElementById('val-dy').textContent = Math.round(st.dy) + 'px';
+      document.getElementById('ctrl-dy').value = sSt.dy;
+      document.getElementById('val-dy').textContent = Math.round(sSt.dy) + 'px';
 
-      document.getElementById('ctrl-rot').value = st.rot;
-      document.getElementById('val-rot').textContent = Math.round(st.rot) + '°';
+      document.getElementById('ctrl-rot').value = sSt.rot;
+      document.getElementById('val-rot').textContent = Math.round(sSt.rot) + '°';
 
-      document.getElementById('ctrl-color').value = st.color;
-      document.getElementById('ctrl-opacity').value = st.opacity;
-      document.getElementById('val-opacity').textContent = Math.round(st.opacity * 100) + '%';
+      document.getElementById('ctrl-color').value = sSt.color;
+      document.getElementById('ctrl-opacity').value = sSt.opacity;
+      document.getElementById('val-opacity').textContent = Math.round(sSt.opacity * 100) + '%';
 
       document.getElementById('code-preview').textContent =
-        `ReproductiveModel.setOrgan('${selectedOrgan}', { scaleX: ${st.scaleX.toFixed(2)}, scaleY: ${st.scaleY.toFixed(2)}, morph: ${Math.round(st.morph)}, dx: ${Math.round(st.dx)}, dy: ${Math.round(st.dy)} })`;
+        `ReproductiveModel.setOrgan('${settingsOrganId}', { scaleX: ${sSt.scaleX.toFixed(2)}, scaleY: ${sSt.scaleY.toFixed(2)}, morph: ${Math.round(sSt.morph)}, dx: ${Math.round(sSt.dx)}, dy: ${Math.round(sSt.dy)} })`;
     }
 
     function updateSelectedFromControls() {
-      if (!selectedOrgan || !organState[selectedOrgan]) return;
-      const st = organState[selectedOrgan];
+      const targetId = (selectedOrgan && organState[selectedOrgan]) ? selectedOrgan : (activeSettingsOrgan || 'endometrium');
+      if (!targetId || !organState[targetId]) return;
+      const st = organState[targetId];
       st.scaleX  = parseFloat(document.getElementById('ctrl-scaleX').value);
       st.scaleY  = parseFloat(document.getElementById('ctrl-scaleY').value);
       st.morph   = parseFloat(document.getElementById('ctrl-morph').value);
@@ -2910,9 +2969,10 @@
     }
 
     function resetSelectedOrgan() {
-      if (!selectedOrgan || !organState[selectedOrgan]) return;
-      const def = createDefaultState()[selectedOrgan];
-      Object.assign(organState[selectedOrgan], def);
+      const targetId = (selectedOrgan && organState[selectedOrgan]) ? selectedOrgan : (activeSettingsOrgan || 'endometrium');
+      if (!targetId || !organState[targetId]) return;
+      const def = createDefaultState()[targetId];
+      Object.assign(organState[targetId], def);
       syncControlsToSelected();
       renderAnatomy();
     }

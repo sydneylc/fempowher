@@ -1,6 +1,6 @@
 import React, { useRef, useState, useEffect } from 'https://esm.sh/react@18.3.1';
-import { renderSubpageBackButton } from './PregnancyHomePage.js?v=319';
-import { renderGearHeartIcon } from '../data/cycleCalendarData.js?v=319';
+import { renderSubpageBackButton } from './PregnancyHomePage.js?v=320';
+import { renderGearHeartIcon } from '../data/cycleCalendarData.js?v=320';
 
 const h = React.createElement;
 
@@ -14,11 +14,15 @@ export default function MyBodyHomePage({
 }) {
   const iframeRef = useRef(null);
   const [isScrolledDown, setIsScrolledDown] = useState(false);
+  const [isSettingsPageOpen, setIsSettingsPageOpen] = useState(false);
 
   useEffect(() => {
     const handleMessage = (event) => {
       if (event && event.data && event.data.type === 'MY_BODY_SCROLL') {
         setIsScrolledDown(Boolean(event.data.isScrolled || event.data.scrollTop > 20));
+      }
+      if (event && event.data && event.data.type === 'MY_BODY_SETTINGS_PAGE_STATE') {
+        setIsSettingsPageOpen(Boolean(event.data.isOpen));
       }
     };
     window.addEventListener('message', handleMessage);
@@ -48,6 +52,22 @@ export default function MyBodyHomePage({
     return t[key] || fallback;
   };
 
+  const handleTopBackClick = () => {
+    if (isSettingsPageOpen) {
+      try {
+        if (iframeRef.current && iframeRef.current.contentWindow && typeof iframeRef.current.contentWindow.toggleMyBodySettingsDrawer === 'function') {
+          iframeRef.current.contentWindow.toggleMyBodySettingsDrawer(false);
+          setIsSettingsPageOpen(false);
+          return;
+        }
+      } catch (err) {}
+      setIsSettingsPageOpen(false);
+      return;
+    }
+    if (typeof onBack === 'function') {
+      onBack();
+    }
+  };
   const handleMyBodySettingsClick = () => {
     if (typeof onOpenMyBodySettings === 'function') {
       onOpenMyBodySettings();
@@ -59,14 +79,6 @@ export default function MyBodyHomePage({
         if (typeof win.toggleMyBodySettingsDrawer === 'function') {
           win.toggleMyBodySettingsDrawer();
           return;
-        }
-        const doc = win.document;
-        const target = doc && doc.getElementById('MyBodySettings1');
-        if (target) {
-          target.classList.toggle('hidden');
-          if (!target.classList.contains('hidden')) {
-            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-          }
         }
       }
     } catch (err) {
@@ -81,7 +93,7 @@ export default function MyBodyHomePage({
       'data-piece-list': 'MyBodySettingsButton1,BigScreenButton1,InteractiveTopSettings1,InteractiveAgeCarousel1,InteractiveAgeDial1,InteractiveActiveBodyFilters1,InteractiveAgeButtonsCarousel1,OrganButtons1,ConceptionComponents1,PregnancyComponents1,MyBodyImage1,MyBodyOrganDescriptionBottom1,MyBodySettings1',
       className: 'min-h-full w-full shrink-0 bg-white flex flex-col overflow-x-hidden'
     },
-    // Top Header Bar with Back Button + My Body Title + Top-Right MyBodySettingsButton1 (automatically compacts when scrolling down!)
+    // Top Header Bar with Back Button + My Body / My Body Settings Title + Top-Right MyBodySettingsButton1
     h(
       'div',
       {
@@ -99,7 +111,7 @@ export default function MyBodyHomePage({
               isScrolledDown ? 'scale-75' : 'scale-100'
             }`
           },
-          renderSubpageBackButton(onBack, t, lang)
+          renderSubpageBackButton(handleTopBackClick, t, lang)
         ),
         h(
           'h1',
@@ -109,7 +121,9 @@ export default function MyBodyHomePage({
             }`,
             style: { color: '#9F133A' }
           },
-          tr('eduBtnMyBody', 'My Body')
+          isSettingsPageOpen
+            ? tr('myBodySettingsTitle', 'My Body Settings')
+            : tr('eduBtnMyBody', 'My Body')
         ),
         // Top-Right Corner (Always Available): MyBodySettingsButton1 (New button using the same Gear-with-a-Heart icon as the Cycle Calendar)
         h(
@@ -136,7 +150,7 @@ export default function MyBodyHomePage({
     // Embedded MyBodyInteractiveHomePage1.html
     h('iframe', {
       ref: iframeRef,
-      src: './MyBodyInteractiveHomePage1.html?v=319&old=218',
+      src: './MyBodyInteractiveHomePage1.html?v=320&old=218',
       title: tr('eduBtnMyBody', 'My Body'),
       className: 'flex-1 w-full h-full border-0 bg-white',
       style: { backgroundColor: '#ffffff' },

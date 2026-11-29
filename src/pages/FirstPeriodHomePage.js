@@ -1,6 +1,6 @@
 import React, { useState } from 'https://esm.sh/react@18.3.1';
-import { renderEducationIssueCards, renderSubpageBackButton } from './PregnancyHomePage.js?v=326';
-import { isRtlLanguage } from '../data/translations.js?v=326';
+import { renderEducationIssueCards, renderSubpageBackButton } from './PregnancyHomePage.js?v=327';
+import { isRtlLanguage } from '../data/translations.js?v=327';
 
 const h = React.createElement;
 

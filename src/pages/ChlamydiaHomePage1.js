@@ -1,12 +1,12 @@
 import React from 'https://esm.sh/react@18.3.1';
-import { FlyerSTDstyleCartoonCaller1 } from './TrichomonasHomePage1.js?v=326';
+import { FlyerSTDstyleCartoonCaller1 } from './TrichomonasHomePage1.js?v=327';
 import {
   renderPartnerPillsCartoonSvg,
   renderPregnantLadyHeadingIcon,
   renderSilentInfectionCartoonSvg,
   renderThreeMonthRetestCalendarSvg,
   renderUterusFallopianPidCartoonSvg
-} from './FlyerCartoonIllustrations.js?v=326';
+} from './FlyerCartoonIllustrations.js?v=327';
 
 export default function ChlamydiaHomePage1({
   onBack,
@@ -84,7 +84,7 @@ export default function ChlamydiaHomePage1({
   return FlyerSTDstyleCartoonCaller1({
     pageId: 'ChlamydiaHomePage1',
     title: tr('eduBtnChlamydia', 'Chlamydia'),
-    gifSrc: './assets/std-chlamydia.gif?v=326',
+    gifSrc: './assets/std-chlamydia.gif?v=327',
     bgGradient: 'linear-gradient(180deg, #25CB35 0%, #12A620 100%)',
     bgColor: '#1BB82A',
     titleTintColor: '#C9FFD0',

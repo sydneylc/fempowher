@@ -1,5 +1,5 @@
 import React from 'https://esm.sh/react@18.3.1';
-import { LOADING_SCREEN_WORD_ROWS } from '../data/translations.js?v=326';
+import { LOADING_SCREEN_WORD_ROWS } from '../data/translations.js?v=327';
 
 const h = React.createElement;
 
@@ -16,19 +16,27 @@ export default function FemPowHerPreloader() {
       style: {
         backgroundColor: '#CF366C',
         color: '#FEACEC',
-        fontFamily: "'Kefa', 'Noto Sans Bengali', 'Noto Sans Hanifi Rohingya', Georgia, serif"}
+        fontFamily: "'Kefa', 'Noto Sans Bengali', 'Noto Sans Hanifi Rohingya', Georgia, serif"
+      }
     },
     h(
       'div',
-      { className: 'flex-1 flex flex-col justify-evenly py-4 overflow-hidden'},
+      {
+        className: 'flex-1 min-h-0 flex flex-col justify-between overflow-hidden',
+        style: {
+          paddingTop: 'clamp(4px, 1.4vh, 16px)',
+          paddingBottom: 'clamp(4px, 1.4vh, 16px)'
+        }
+      },
       LOADING_SCREEN_WORD_ROWS.map((rowWords, rowIdx) => {
         const repeated = [...rowWords, ...rowWords, ...rowWords];
-        const animClass = rowIdx % 2 === 0 ? 'train-ticker-left': 'train-ticker-right';
+        const animClass = rowIdx % 2 === 0 ? 'train-ticker-left' : 'train-ticker-right';
         return h(
           'div',
           {
             key: rowIdx,
-            className: 'w-full overflow-hidden whitespace-nowrap'},
+            className: 'flex-1 min-h-0 w-full flex items-center overflow-x-hidden overflow-y-visible whitespace-nowrap'
+          },
           h(
             'div',
             { className: animClass },
@@ -37,8 +45,14 @@ export default function FemPowHerPreloader() {
                 'span',
                 {
                   key: wIdx,
-                  className: 'inline-block mx-5 sm:mx-7 text-2xl sm:text-4xl font-normal tracking-wide leading-tight',
-                  style: { color: '#FEACEC'}
+                  className: 'inline-block font-normal tracking-wide',
+                  style: {
+                    color: '#FEACEC',
+                    fontSize: 'clamp(11px, min(4.2vh, 3.8vw), 36px)',
+                    lineHeight: '1.15',
+                    marginLeft: 'clamp(8px, 1.8vw, 28px)',
+                    marginRight: 'clamp(8px, 1.8vw, 28px)'
+                  }
                 },
                 word
               )
@@ -49,14 +63,25 @@ export default function FemPowHerPreloader() {
     ),
     h(
       'div',
-      { className: 'pb-8 pt-2 text-center shrink-0'},
+      {
+        className: 'text-center shrink-0',
+        style: {
+          paddingTop: 'clamp(4px, 1.2vh, 12px)',
+          paddingBottom: 'clamp(8px, 3vh, 32px)'
+        }
+      },
       h(
         'div',
         {
-          className: 'text-5xl sm:text-7xl font-normal tracking-wide',
-          style: { color: '#FEACEC'}
+          className: 'font-normal tracking-wide',
+          style: {
+            color: '#FEACEC',
+            fontSize: 'clamp(24px, min(11vh, 11vw), 72px)',
+            lineHeight: '1.05'
+          }
         },
-        'FemPowHer')
+        'FemPowHer'
+      )
     )
   );
 }

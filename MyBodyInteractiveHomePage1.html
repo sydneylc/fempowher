@@ -199,11 +199,11 @@
       <!-- 4. MyBodyImage1 — Full-Width Main Interactive Map Canvas -->
       <div id="MyBodyImage1" data-piece-name="MyBodyImage1" class="w-full bg-white rounded-2xl border border-[var(--border,#e5dce8)] flex flex-col items-center justify-center relative overflow-hidden p-2 sm:p-4 shadow-sm" style="background-color: #ffffff; min-height: 640px;">
         
-        <!-- Top-Right Corner Fullscreen Map Toggle Button (Uses the User's Drawn Magenta 4-Corner Arrows Icon; hides OrganButtonsColumn1 & fills screen with just the My Body map!) -->
+        <!-- Top-Right Corner Fullscreen Map Toggle Button: BigScreenButton1 (Uses the User's Drawn Magenta 4-Corner Arrows Icon; hides OrganButtonsColumn1 & fills screen with just the My Body map!) -->
         <button
           type="button"
-          id="MyBodyFullScreenBtn1"
-          data-piece-name="MyBodyFullScreenBtn1"
+          id="BigScreenButton1"
+          data-piece-name="BigScreenButton1"
           onclick="toggleMyBodyFullScreen(undefined, event)"
           title="Open or close Full Screen My Body Map"
           aria-label="Open or close Full Screen My Body Map"
@@ -2440,7 +2440,7 @@
       const ageCarousel = document.getElementById('InteractiveAgeCarousel1');
       const settingsDrawer = document.getElementById('MyBodySettings1');
       const svgNode = document.getElementById('anatomy-svg');
-      const btn = document.getElementById('MyBodyFullScreenBtn1');
+      const btn = document.getElementById('BigScreenButton1') || document.getElementById('MyBodyFullScreenBtn1');
 
       if (isMyBodyFullScreen) {
         if (isOrganDropdownOpen) toggleOrganDropdownOpen(false);

@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'https://esm.sh/react@18.3.1';
-import { isRtlLanguage, cleanBackLabel } from '../data/translations.js?v=310';
+import { isRtlLanguage, cleanBackLabel } from '../data/translations.js?v=311';
 
 const h = React.createElement;
 
@@ -20,6 +20,65 @@ export function renderSubpageBackButton(onBack, t = {}, lang = 'en') {
       h('bdi', null, cleanBackLabel(t.backBtn, lang))
     )
   );
+}
+
+// ============================================================================
+// BigScreenButton1:
+// Reusable Top-Right Corner Full-Screen Toggle Button with the user's hand-drawn
+// magenta 4-corner brackets + 4 outward diagonal arrows icon.
+// Can be placed in the top-right corner of any map, diagram, or container whenever
+// requested via `BigScreenButton1`.
+// ============================================================================
+export function renderBigScreenIconSvg(color = '#D81159', sizeClass = 'w-7 h-7') {
+  return h(
+    'svg',
+    {
+      viewBox: '0 0 100 100',
+      className: sizeClass,
+      fill: 'none',
+      xmlns: 'http://www.w3.org/2000/svg',
+      'aria-hidden': 'true'
+    },
+    h('path', { d: 'M14 38 L11 13 L39 14', stroke: color, strokeWidth: '6.5', strokeLinecap: 'round', strokeLinejoin: 'round' }),
+    h('path', { d: 'M62 15 L88 15 L87 40', stroke: color, strokeWidth: '6.5', strokeLinecap: 'round', strokeLinejoin: 'round' }),
+    h('path', { d: 'M15 60 L17 86 L41 85', stroke: color, strokeWidth: '6.5', strokeLinecap: 'round', strokeLinejoin: 'round' }),
+    h('path', { d: 'M62 88 L86 87 L87 64', stroke: color, strokeWidth: '6.5', strokeLinecap: 'round', strokeLinejoin: 'round' }),
+    h('path', { d: 'M44 42 L26 27', stroke: color, strokeWidth: '8', strokeLinecap: 'round' }),
+    h('polygon', { points: '21,22 41,22 27,39', fill: color, stroke: color, strokeWidth: '3', strokeLinejoin: 'round' }),
+    h('path', { d: 'M57 44 L73 27', stroke: color, strokeWidth: '8', strokeLinecap: 'round' }),
+    h('polygon', { points: '78,22 77,41 60,26', fill: color, stroke: color, strokeWidth: '3', strokeLinejoin: 'round' }),
+    h('path', { d: 'M44 56 L28 72', stroke: color, strokeWidth: '8', strokeLinecap: 'round' }),
+    h('polygon', { points: '23,77 25,58 41,74', fill: color, stroke: color, strokeWidth: '3', strokeLinejoin: 'round' }),
+    h('path', { d: 'M56 56 L72 74', stroke: color, strokeWidth: '8', strokeLinecap: 'round' }),
+    h('polygon', { points: '76,79 58,74 75,58', fill: color, stroke: color, strokeWidth: '3', strokeLinejoin: 'round' })
+  );
+}
+
+export function BigScreenButton1({
+  id = 'BigScreenButton1',
+  isFullScreen = false,
+  onClick = () => {},
+  title = 'Open or close Full Screen',
+  className = 'absolute top-3.5 right-3.5 z-40 w-11 h-11 rounded-2xl border-2 border-[#D81159] bg-white/95 hover:bg-[#FFF0F6] shadow-md flex items-center justify-center cursor-pointer transition-transform active:scale-90'
+}) {
+  return h(
+    'button',
+    {
+      type: 'button',
+      id,
+      'data-piece-name': 'BigScreenButton1',
+      onClick,
+      title,
+      'aria-label': title,
+      className,
+      style: isFullScreen ? { backgroundColor: '#FFF0F6' } : undefined
+    },
+    renderBigScreenIconSvg('#D81159', 'w-7 h-7')
+  );
+}
+
+if (typeof window !== 'undefined') {
+  window.BigScreenButton1 = BigScreenButton1;
 }
 
 export function renderEducationIssueCards({
@@ -351,7 +410,7 @@ export default function PregnancyHomePage({
       id: 'questions',
       label: tr('pregFeelQuestions', 'I have questions'),
       targetPage: 'QuestionsPregHomePage',
-      gifSrc: './assets/pregnancy-questions.gif?v=310',
+      gifSrc: './assets/pregnancy-questions.gif?v=311',
       // Tone 1: Light Apple-Mint Green (#B2EAA2) — zero outline, matches the GIF background seamlessly
       backgroundStyle: {
         backgroundColor: '#B2EAA2',
@@ -366,7 +425,7 @@ export default function PregnancyHomePage({
       id: 'feeling-good',
       label: tr('pregFeelGood', "I'm feeling good"),
       targetPage: 'FeelingGoodPregHomePage',
-      gifSrc: './assets/pregnancy-feeling-good.gif?v=310',
+      gifSrc: './assets/pregnancy-feeling-good.gif?v=311',
       // Tone 2: Emerald-Mint Green (#50D5A2) with Dark Olive Green Grass (#546414) — zero outline
       backgroundStyle: {
         background:
@@ -382,7 +441,7 @@ export default function PregnancyHomePage({
       id: 'hard-time',
       label: tr('pregFeelHardTime', "I'm having a hard time"),
       targetPage: 'HardTimePregHomePage',
-      gifSrc: './assets/pregnancy-hard-time.gif?v=310',
+      gifSrc: './assets/pregnancy-hard-time.gif?v=311',
       // Tone 3: Deep Teal-Green (#0DAA8D) with Olive floor horizon & bright lime (#BEFE62) rug/leaves in GIF
       backgroundStyle: {
         background:

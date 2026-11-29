@@ -131,36 +131,71 @@
         </div>
       </div>
 
-      <!-- TOP PIECE: InteractiveAgeDial1 (Horizontal Age Meter Line + Big Safe Haven Heart Dial) -->
-      <div id="InteractiveAgeDial1" data-piece-name="InteractiveAgeDial1" class="relative w-full pt-5 pb-7 px-4 md:px-7 select-none">
-        <!-- Horizontal Meter Line -->
-        <div id="age-meter-track" class="relative w-full h-10 flex items-center cursor-pointer">
-          <div class="w-full h-[3px] bg-[#2B2235] rounded-full relative"></div>
-          <!-- Dynamic Tick Marks & Age Bracket Labels (8–15 through 85–105) -->
-          <div id="age-meter-ticks" class="absolute inset-0 pointer-events-none"></div>
+      <!-- TOP PIECE: InteractiveAgeDial1 (Horizontal Age Meter Line + Big Safe Haven Heart Dial; on small/phone screens, stretches cleanly to show 2-3 age groups at a time with left/right arrow buttons!) -->
+      <div id="InteractiveAgeDial1" data-piece-name="InteractiveAgeDial1" class="relative w-full flex items-center gap-1.5 select-none">
+        <!-- Left Arrow Button (Shown on small/phone screens to step or scroll left along the stretched dial) -->
+        <button
+          type="button"
+          id="age-dial-prev-btn"
+          onclick="stepAgeDialBracket(-1, event)"
+          title="Previous Age Group"
+          aria-label="Previous Age Group"
+          class="md:hidden shrink-0 w-8 h-8 rounded-full border-2 border-[#CF366C] bg-[#FFF0F6] hover:bg-[#FEACEC]/60 active:scale-90 text-[#9F133A] flex items-center justify-center shadow-xs transition cursor-pointer"
+        >
+          <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M15 18l-6-6 6-6" />
+          </svg>
+        </button>
 
-          <!-- Draggable Safe Haven Heart Dial (Exact same heart as Women's Safe Haven on the map, BUT BIGGER) -->
-          <div
-            id="age-heart-handle"
-            role="slider"
-            aria-valuemin="8"
-            aria-valuemax="105"
-            aria-valuenow="27"
-            tabindex="0"
-            title="Drag the Women's Safe Haven Heart along the age meter (8–105 yrs)"
-            class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 z-20 cursor-grab active:cursor-grabbing transition-transform duration-75 hover:scale-110"
-            style="left: 25%;"
-          >
-            <svg viewBox="0 0 32 32" width="52" height="52" style="display:block;overflow:visible;filter:drop-shadow(0 3px 6px rgba(159,19,58,0.32));">
-              <path
-                d="M16.2 28.4 C13.5 26.2, 4.2 19.6, 3.6 11.8 C3.1 6.4, 7.2 3.2, 11.4 3.6 C14.1 3.9, 15.6 6.2, 16.3 7.9 C17.2 6.1, 19.3 4.1, 22.4 4.3 C26.8 4.6, 29.4 8.2, 28.5 13.2 C27.3 20.1, 18.8 26.5, 16.2 28.4 Z"
-                fill="#CF366C"
-                stroke="#9F133A"
-                stroke-width="1.1"
-              />
-            </svg>
+        <!-- Scrollable Dial Viewport (Full width on desktop; on narrow/phone screens, scrolls smoothly over a stretched 920px track so only 2–3 age groups are visible at a time and labels never overlap!) -->
+        <div
+          id="age-dial-scroll-viewport"
+          class="flex-1 min-w-0 overflow-x-auto md:overflow-visible pt-5 pb-7 px-6 md:px-7"
+          style="scrollbar-width: none; -ms-overflow-style: none;"
+        >
+          <!-- Horizontal Meter Line -->
+          <div id="age-meter-track" class="relative w-full min-w-[860px] md:min-w-0 h-10 flex items-center cursor-pointer">
+            <div class="w-full h-[3px] bg-[#2B2235] rounded-full relative"></div>
+            <!-- Dynamic Tick Marks & Age Bracket Labels (8–15 through 85–105) -->
+            <div id="age-meter-ticks" class="absolute inset-0 pointer-events-none"></div>
+
+            <!-- Draggable Safe Haven Heart Dial (Exact same heart as Women's Safe Haven on the map, BUT BIGGER) -->
+            <div
+              id="age-heart-handle"
+              role="slider"
+              aria-valuemin="8"
+              aria-valuemax="105"
+              aria-valuenow="27"
+              tabindex="0"
+              title="Drag the Women's Safe Haven Heart along the age meter (8–105 yrs)"
+              class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 z-20 cursor-grab active:cursor-grabbing transition-transform duration-75 hover:scale-110"
+              style="left: 25%;"
+            >
+              <svg viewBox="0 0 32 32" width="52" height="52" style="display:block;overflow:visible;filter:drop-shadow(0 3px 6px rgba(159,19,58,0.32));">
+                <path
+                  d="M16.2 28.4 C13.5 26.2, 4.2 19.6, 3.6 11.8 C3.1 6.4, 7.2 3.2, 11.4 3.6 C14.1 3.9, 15.6 6.2, 16.3 7.9 C17.2 6.1, 19.3 4.1, 22.4 4.3 C26.8 4.6, 29.4 8.2, 28.5 13.2 C27.3 20.1, 18.8 26.5, 16.2 28.4 Z"
+                  fill="#CF366C"
+                  stroke="#9F133A"
+                  stroke-width="1.1"
+                />
+              </svg>
+            </div>
           </div>
         </div>
+
+        <!-- Right Arrow Button (Shown on small/phone screens to step or scroll right along the stretched dial) -->
+        <button
+          type="button"
+          id="age-dial-next-btn"
+          onclick="stepAgeDialBracket(1, event)"
+          title="Next Age Group"
+          aria-label="Next Age Group"
+          class="md:hidden shrink-0 w-8 h-8 rounded-full border-2 border-[#CF366C] bg-[#FFF0F6] hover:bg-[#FEACEC]/60 active:scale-90 text-[#9F133A] flex items-center justify-center shadow-xs transition cursor-pointer"
+        >
+          <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 18l6-6-6-6" />
+          </svg>
+        </button>
       </div>
 
       <!-- MIDDLE PIECE: InteractiveAgeButtonsCarousel1 (Horizontal Draggable Carousel of Interactive Buttons by Age Group) -->
@@ -4127,6 +4162,26 @@
       return { idx, bracket: b, age: ageVal };
     }
 
+    function scrollDialViewportToPercent(pct, instant = false) {
+      const vp = document.getElementById('age-dial-scroll-viewport');
+      const track = document.getElementById('age-meter-track');
+      if (!vp || !track) return;
+      if (vp.scrollWidth <= vp.clientWidth + 4) return;
+      const handleX = track.offsetLeft + pct * track.offsetWidth;
+      const targetLeft = handleX - vp.clientWidth / 2;
+      vp.scrollTo({
+        left: Math.max(0, targetLeft),
+        behavior: instant ? 'auto' : 'smooth'
+      });
+    }
+
+    function stepAgeDialBracket(delta, ev) {
+      if (ev) ev.stopPropagation();
+      const nextIdx = Math.max(0, Math.min(AGE_BRACKETS.length - 1, currentBracketIndex + delta));
+      jumpToAgeBracket(nextIdx);
+    }
+    window.stepAgeDialBracket = stepAgeDialBracket;
+
     function setAgeDialPercent(pct, options = { scrollCarousel: true }) {
       const clamped = Math.max(0, Math.min(1, pct));
       currentAgePercent = clamped;
@@ -4149,12 +4204,24 @@
         attachedAgeLbl.textContent = info.bracket.label;
       }
 
+      const prevBtn = document.getElementById('age-dial-prev-btn');
+      const nextBtn = document.getElementById('age-dial-next-btn');
+      if (prevBtn) {
+        prevBtn.style.opacity = currentBracketIndex <= 0 ? '0.38' : '1';
+      }
+      if (nextBtn) {
+        nextBtn.style.opacity = currentBracketIndex >= AGE_BRACKETS.length - 1 ? '0.38' : '1';
+      }
+
       renderAgeMeterTicks();
       renderAgeCarouselColumns();
       updateAttachedBadge();
 
       if (options.scrollCarousel) {
         scrollCarouselToBracket(currentBracketIndex, options.instant);
+      }
+      if (options.scrollDial !== false) {
+        scrollDialViewportToPercent(clamped, options.instant);
       }
     }
 
@@ -4235,12 +4302,12 @@
       const carousel = document.getElementById('InteractiveAgeButtonsCarousel1');
       let isDraggingDial = false;
 
-      function updateFromClientX(clientX, instantScroll) {
+      function updateFromClientX(clientX, instantScroll, scrollDialWhileDragging = false) {
         if (!track) return;
         const rect = track.getBoundingClientRect();
         if (rect.width <= 0) return;
         const pct = (clientX - rect.left) / rect.width;
-        setAgeDialPercent(pct, { scrollCarousel: true, instant: instantScroll });
+        setAgeDialPercent(pct, { scrollCarousel: true, instant: instantScroll, scrollDial: scrollDialWhileDragging });
       }
 
       if (handle) {
@@ -4251,13 +4318,14 @@
         });
         handle.addEventListener('pointermove', (e) => {
           if (!isDraggingDial) return;
-          updateFromClientX(e.clientX, true);
+          updateFromClientX(e.clientX, true, false);
         });
         handle.addEventListener('pointerup', (e) => {
           if (!isDraggingDial) return;
           isDraggingDial = false;
-          // Smoothly center the active age bracket column on release
+          // Smoothly center the active age bracket column and dial viewport on release
           scrollCarouselToBracket(currentBracketIndex, false);
+          scrollDialViewportToPercent(currentAgePercent, false);
         });
       }
 
@@ -4265,7 +4333,7 @@
         track.addEventListener('pointerdown', (e) => {
           if (e.target.closest('#age-heart-handle')) return;
           isDraggingDial = true;
-          updateFromClientX(e.clientX, false);
+          updateFromClientX(e.clientX, false, true);
         });
       }
 

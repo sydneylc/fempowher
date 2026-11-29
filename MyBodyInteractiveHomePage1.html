@@ -547,13 +547,22 @@
     // =========================================================================
     const ORGAN_DEFS = {
       breasts: {
-        name: "Breasts (Mound, Areola & Nipple)",
+        name: "Breasts",
         shortName: "Breasts",
         color: "#FF9E7D",
         rimColor: "#FF758F",
         opacity: 0.76,
         morphLabel: "Droop / Fullness",
-        desc: "Two soft external chest organs made of protective fat, connective tissue, and milk glands, with a darker circle of skin (areola) and a central nipple."
+        desc: "Two soft external chest organs made of protective fat, connective tissue, and milk glands resting over the chest muscles."
+      },
+      areolas: {
+        name: "Areolas & Nipples",
+        shortName: "Areolas",
+        color: "#D96B70",
+        rimColor: "#B5485D",
+        opacity: 0.84,
+        morphLabel: "Areola Diameter / Projection",
+        desc: "The circular darker area of skin (areola) surrounding the central nipple on each breast, containing tiny oil glands that protect the skin and small openings for milk ducts."
       },
       mammary_glands: {
         name: "Mammary Glands & Milk Ducts",
@@ -1678,6 +1687,7 @@
       const mSt = organState.mammary_glands;
       const lobFactor = Math.max(0.55, 1.0 + (mSt.morph / 100) * 0.35);
       let mammaryMarkup = '';
+      let areolasMarkup = '';
       for (const side of [-1, 1]) {
         const bx = side * 146 + organState.breasts.dx;
         const by = breastY + 6 + organState.breasts.dy;
@@ -1702,18 +1712,20 @@
           const cloudLobule = buildCartoonCloudPath(cx, cy, rx, ry, 5, 0.20, ang);
           mammaryMarkup += highlighterGroup('mammary_glands', cloudLobule, { strokeW: 2.1, ox: 1.0, oy: 1.0, whiteMix: 0.82 });
         }
-        // Soft cartoon Areola & Button Nipple rendered over inner duct tips
-        const areolaPath = buildCartoonCloudPath(bx, by, 25, 22, 8, 0.06, 0.2);
+        // Soft cartoon Areola & Button Nipple rendered as its own clickable 'areolas' organ button!
+        const arScale = Math.max(0.65, 1.0 + ((organState.areolas?.morph || 0) / 100) * 0.25);
+        const areolaPath = buildCartoonCloudPath(bx, by, 25 * arScale, 22 * arScale, 8, 0.06, 0.2);
         const nipplePath = `
-          M ${bx - 11} ${by + 2}
-          C ${bx - 12} ${by - 10}, ${bx + 12} ${by - 10}, ${bx + 11} ${by + 2}
-          C ${bx + 10} ${by + 10}, ${bx - 10} ${by + 10}, ${bx - 11} ${by + 2} Z
+          M ${bx - 11 * arScale} ${by + 2}
+          C ${bx - 12 * arScale} ${by - 10 * arScale}, ${bx + 12 * arScale} ${by - 10 * arScale}, ${bx + 11 * arScale} ${by + 2}
+          C ${bx + 10 * arScale} ${by + 10 * arScale}, ${bx - 10 * arScale} ${by + 10 * arScale}, ${bx - 11 * arScale} ${by + 2} Z
         `;
-        mammaryMarkup += highlighterGroup('breasts', areolaPath, { fill: '#D96B70', rim: '#B5485D', opacity: 0.78, strokeW: 2.4, whiteMix: 0.72 });
-        mammaryMarkup += highlighterGroup('breasts', nipplePath, { fill: '#E85D75', rim: '#9E2A2B', opacity: 0.88, strokeW: 2.4, whiteMix: 0.62 });
-        mammaryMarkup += `<circle cx="${bx - 3.5}" cy="${by - 2.5}" r="2.6" fill="#FFFFFF" fill-opacity="0.90" />`;
+        areolasMarkup += highlighterGroup('areolas', areolaPath, { fill: organState.areolas?.color || '#D96B70', rim: '#B5485D', opacity: organState.areolas?.opacity || 0.84, strokeW: 2.4, whiteMix: 0.72 });
+        areolasMarkup += highlighterGroup('areolas', nipplePath, { fill: '#E85D75', rim: '#9E2A2B', opacity: 0.88, strokeW: 2.4, whiteMix: 0.62 });
+        areolasMarkup += `<circle cx="${bx - 3.5}" cy="${by - 2.5}" r="2.6" fill="#FFFFFF" fill-opacity="0.90" />`;
       }
       html += `<g class="organ-btn ${selectedOrgan === 'mammary_glands' ? 'selected-organ' : ''}" data-organ="mammary_glands" onclick="selectOrgan('mammary_glands', event)" transform="${organTransformAttr('mammary_glands', 0, breastY)}">${mammaryMarkup}</g>`;
+      html += `<g class="organ-btn ${selectedOrgan === 'areolas' ? 'selected-organ' : ''}" data-organ="areolas" onclick="selectOrgan('areolas', event)" transform="${organTransformAttr('areolas', 0, breastY)}">${areolasMarkup}</g>`;
 
       // -----------------------------------------------------------------------
       // 3. VAGINAL CANAL & RUGAE (CARTOON CUTAWAY CANAL) - BUTTON: 'vaginal_canal'
@@ -2362,7 +2374,8 @@
       // -----------------------------------------------------------------------
       if (showLabels) {
         const pins = [
-          { id: 'breasts',         x: -235, y: -355, tx: -215, ty: -335, label: 'Breasts' },
+          { id: 'breasts',         x: -235, y: -365, tx: -215, ty: -335, label: 'Breasts' },
+          { id: 'areolas',         x: -235, y: -305, tx: -146, ty: -309, label: 'Areolas' },
           { id: 'mammary_glands',  x:  235, y: -355, tx:  195, ty: -325, label: 'Mammary Glands' },
           { id: 'fallopian_tubes', x: -240, y: -115, tx: -175, ty:  -78, label: 'Fallopian Tubes' },
           { id: 'ovaries',         x: -245, y:   15, tx: -210, ty:   15, label: 'Ovaries & Follicles' },

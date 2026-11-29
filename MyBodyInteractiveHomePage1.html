@@ -306,11 +306,11 @@
             </div>
           </div>
 
-          <!-- Directly Underneath OrganButtons1 (Exact Same Width & Vertical Crop): Selected Organ Title + Explanation Box (Always Present When Clicking Any Organ!) -->
+          <!-- Directly Underneath OrganButtons1 (Exact Same Width & Vertical Crop): Selected Organ Title + Explanation Box (Hidden on load; appears whenever any organ is clicked!) -->
           <div
             id="MyBodyOrganDescriptionBottom1"
             data-piece-name="MyBodyOrganDescriptionBottom1"
-            class="w-full bg-white/95 backdrop-blur-xs border-2 border-[#F3C8DA] rounded-2xl p-3 shadow-md space-y-1.5 transition-all duration-200"
+            class="hidden w-full bg-white/95 backdrop-blur-xs border-2 border-[#F3C8DA] rounded-2xl p-3 shadow-md space-y-1.5 transition-all duration-200"
           >
             <div class="flex items-center justify-between gap-1.5 border-b border-[var(--border,#e5dce8)] pb-1.5">
               <div class="flex items-center gap-2 min-w-0">
@@ -772,7 +772,7 @@
       amniotic_fluid: false,
       fetus_baby: false
     };
-    let selectedOrgan = "endometrium";
+    let selectedOrgan = null;
     let currentPreset = "baseline";
     let animFrameId = null;
 
@@ -791,7 +791,7 @@
           conceptionComponentEnabled[id] = false;
         }
         if (CONCEPTION_COMPONENT_IDS.includes(selectedOrgan)) {
-          selectedOrgan = 'egg_ovum';
+          selectedOrgan = null;
         }
         return;
       }
@@ -827,7 +827,7 @@
           pregnancyComponentEnabled[id] = false;
         }
         if (PREGNANCY_COMPONENT_IDS.includes(selectedOrgan)) {
-          selectedOrgan = 'uterus';
+          selectedOrgan = null;
         }
         return;
       }

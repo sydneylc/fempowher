@@ -197,7 +197,7 @@
     <!-- Main Interactive Workspace: Full-Width Anatomy Map with Floating Top-Left Organ Buttons Overlay + Selected Organ Info Card Directly Underneath -->
     <div id="MyBodyMainRow1" class="relative w-full">
       <!-- 4. MyBodyImage1 — Full-Width Main Interactive Map Canvas -->
-      <div id="MyBodyImage1" data-piece-name="MyBodyImage1" class="w-full bg-white rounded-2xl border border-[var(--border,#e5dce8)] flex flex-col items-center justify-center relative overflow-hidden p-2 sm:p-4 shadow-sm" style="background-color: #ffffff; min-height: 640px;">
+      <div id="MyBodyImage1" data-piece-name="MyBodyImage1" class="w-full bg-white rounded-2xl border border-[var(--border,#e5dce8)] flex flex-col items-center justify-center relative overflow-hidden p-2 sm:p-4 shadow-sm" style="background-color: #ffffff; min-height: 520px;">
         
         <!-- Top-Right Corner Fullscreen Map Toggle Button: BigScreenButton1 (Uses the User's Drawn Magenta 4-Corner Arrows Icon; hides OrganButtonsColumn1 & fills screen with just the My Body map!) -->
         <button
@@ -384,14 +384,14 @@
           </div>
         </div>
 
-        <!-- Interactive SVG Anatomy Map Canvas -->
-        <div id="canvas-container" class="w-full bg-white flex flex-col items-center justify-center" style="background-color: #ffffff;">
+        <!-- Interactive SVG Anatomy Map Canvas (Top whitespace ensures unexpanded OrganButtons1 & BigScreenButton1 never block any part of the anatomy map, and max-height fits the entire map on one laptop screen!) -->
+        <div id="canvas-container" class="w-full bg-white flex flex-col items-center justify-center pt-16 sm:pt-14" style="background-color: #ffffff;">
           <svg
             id="anatomy-svg"
-            viewBox="-400 -415 800 855"
+            viewBox="-450 -485 900 970"
             preserveAspectRatio="xMidYMid meet"
             class="select-none bg-white"
-            style="width: 100%; height: auto; max-width: 980px; max-height: 820px; margin: 0 auto; display: block; background-color: #ffffff;"
+            style="width: 100%; height: auto; max-width: 820px; max-height: calc(100vh - 210px); min-height: 460px; margin: 0 auto; display: block; background-color: #ffffff;"
             xmlns="http://www.w3.org/2000/svg"
           ></svg>
         </div>
@@ -1641,13 +1641,13 @@
       const isChecker = document.getElementById('toggle-checker') && document.getElementById('toggle-checker').checked;
       let html = `
         <defs>
-          <!-- Soft organic cartoon line filter -->
-          <filter id="loose-pencil" x="-8%" y="-8%" width="116%" height="116%">
+          <!-- Soft organic cartoon line filter (userSpaceOnUse prevents straight-line bounding-box cutoff on Fallopian tubes & lower vulva!) -->
+          <filter id="loose-pencil" filterUnits="userSpaceOnUse" x="-520" y="-540" width="1040" height="1080">
             <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" result="noise" seed="7" />
             <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.15" xChannelSelector="R" yChannelSelector="G" />
           </filter>
         </defs>
-        ${isChecker ? '' : '<rect x="-380" y="-510" width="760" height="980" fill="#FFFFFF" />'}
+        ${isChecker ? '' : '<rect x="-460" y="-510" width="920" height="1020" fill="#FFFFFF" />'}
       `;
 
       // -----------------------------------------------------------------------
@@ -2458,6 +2458,10 @@
         if (organCol) organCol.classList.add('!hidden');
         if (ageCarousel) ageCarousel.classList.add('hidden');
         if (settingsDrawer) settingsDrawer.classList.add('hidden');
+        const canvasCont = document.getElementById('canvas-container');
+        if (canvasCont) {
+          canvasCont.classList.remove('pt-16', 'sm:pt-14');
+        }
         if (mapBox) {
           mapBox.style.position = 'fixed';
           mapBox.style.inset = '0';
@@ -2469,9 +2473,9 @@
           mapBox.style.border = 'none';
         }
         if (svgNode) {
-          svgNode.style.maxWidth = '96vw';
-          svgNode.style.maxHeight = '94vh';
-          svgNode.style.height = '92vh';
+          svgNode.style.maxWidth = '94vw';
+          svgNode.style.maxHeight = '92vh';
+          svgNode.style.height = '90vh';
           svgNode.style.width = 'auto';
         }
         if (btn) {
@@ -2481,19 +2485,23 @@
       } else {
         if (organCol) organCol.classList.remove('!hidden');
         if (ageCarousel) ageCarousel.classList.remove('hidden');
+        const canvasCont = document.getElementById('canvas-container');
+        if (canvasCont) {
+          canvasCont.classList.add('pt-16', 'sm:pt-14');
+        }
         if (mapBox) {
           mapBox.style.position = '';
           mapBox.style.inset = '';
           mapBox.style.zIndex = '';
           mapBox.style.width = '';
           mapBox.style.height = '';
-          mapBox.style.minHeight = '640px';
+          mapBox.style.minHeight = '520px';
           mapBox.style.borderRadius = '';
           mapBox.style.border = '';
         }
         if (svgNode) {
-          svgNode.style.maxWidth = '980px';
-          svgNode.style.maxHeight = '820px';
+          svgNode.style.maxWidth = '820px';
+          svgNode.style.maxHeight = 'calc(100vh - 210px)';
           svgNode.style.height = 'auto';
           svgNode.style.width = '100%';
         }

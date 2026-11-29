@@ -260,7 +260,7 @@
               <div class="min-w-0">
                 <div class="flex items-center gap-1.5">
                   <h2 class="text-xs font-extrabold uppercase tracking-wider text-[#9F133A] leading-tight">
-                    Organ Buttons (13)
+                    Organ Buttons
                   </h2>
                   <span id="organ-dropdown-chevron" class="text-[11px] font-black text-[#9F133A] transition-transform duration-150">▼</span>
                 </div>
@@ -2618,7 +2618,7 @@
         }
       } catch (e) {}
 
-      const phrases = ['Reset', 'Organ Buttons (13)', 'Click to open organ list', 'Click an organ below'];
+      const phrases = ['Reset', 'Organ Buttons', 'Click to open organ list', 'Click an organ below'];
       for (const def of Object.values(ORGAN_DEFS)) {
         if (def.name && !phrases.includes(def.name)) phrases.push(def.name);
         if (def.shortName && !phrases.includes(def.shortName)) phrases.push(def.shortName);

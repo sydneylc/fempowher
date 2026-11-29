@@ -1,12 +1,12 @@
 import React, { useState } from 'https://esm.sh/react@18.3.1';
-import { isRtlLanguage } from '../data/translations.js?v=315';
+import { isRtlLanguage } from '../data/translations.js?v=316';
 import {
   renderGearHeartIcon,
   encryptCycleDataWithPassword,
   decryptCycleDataWithPassword,
   hashAccountCredential,
   isAnonymousCycleUser
-} from '../data/cycleCalendarData.js?v=315';
+} from '../data/cycleCalendarData.js?v=316';
 
 const h = React.createElement;
 

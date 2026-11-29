@@ -310,17 +310,18 @@
           <div
             id="MyBodyOrganDescriptionBottom1"
             data-piece-name="MyBodyOrganDescriptionBottom1"
-            class="hidden w-full bg-white/95 backdrop-blur-xs border-2 border-[#F3C8DA] rounded-2xl p-3 shadow-md space-y-1.5 transition-all duration-200"
+            class="hidden w-full bg-white/95 backdrop-blur-xs border-2 border-[#F3C8DA] rounded-2xl p-2.5 shadow-md space-y-1 transition-all duration-200"
           >
-            <div class="flex items-center justify-between gap-1.5 border-b border-[var(--border,#e5dce8)] pb-1.5">
-              <div class="flex items-center gap-2 min-w-0">
-                <span id="inspector-swatch" class="w-3.5 h-3.5 rounded-full border border-black/30 inline-block shrink-0"></span>
-                <h2 id="inspector-title" class="text-xs sm:text-sm font-extrabold text-[#2B2235] leading-snug truncate">
+            <div class="flex items-center justify-between gap-1.5 border-b border-[var(--border,#e5dce8)] pb-1">
+              <div class="flex items-center gap-1.5 min-w-0">
+                <span id="inspector-swatch" class="w-3 h-3 rounded-full border border-black/30 inline-block shrink-0"></span>
+                <h2 id="inspector-title" class="text-[11px] sm:text-xs font-extrabold text-[#2B2235] leading-tight truncate">
                   Uterine Lining
                 </h2>
               </div>
               <button
                 type="button"
+                id="inspector-reset-btn"
                 onclick="clearSelectedOrganCard(event)"
                 class="shrink-0 text-[10px] font-extrabold text-[#CF366C] hover:underline cursor-pointer"
                 title="Clear selected organ and hide this info box until you click another organ"
@@ -330,7 +331,7 @@
             </div>
             <p
               id="inspector-desc"
-              class="text-[11px] sm:text-xs text-[var(--muted-foreground,#53445c)] leading-relaxed font-medium max-h-[155px] overflow-y-auto pr-0.5"
+              class="text-[10.5px] font-bold text-[#4a3b52] leading-[1.32] tracking-[-0.01em] max-h-[155px] overflow-y-auto pr-0.5"
             ></p>
           </div>
 
@@ -552,7 +553,7 @@
         rimColor: "#FF758F",
         opacity: 0.76,
         morphLabel: "Droop / Fullness",
-        desc: "Soft cartoon breast mounds with central areola and nipple. Swells during pregnancy/lactation and gently softens/droops in menopause."
+        desc: "Two soft external chest organs made of protective fat, connective tissue, and milk glands, with a darker circle of skin (areola) and a central nipple."
       },
       mammary_glands: {
         name: "Mammary Glands & Milk Ducts",
@@ -561,7 +562,7 @@
         rimColor: "#FB8500",
         opacity: 0.80,
         morphLabel: "Lobule Blossom / Wilt",
-        desc: "Soft puffy cartoon milk-producing lobules and ducts converging on the nipple. Blossoms in pregnancy/lactation and softens after menopause."
+        desc: "Small round glands inside the breasts that make milk, connected by tiny tubes (milk ducts) that carry milk to the nipple."
       },
       fallopian_tubes: {
         name: "Fallopian Tubes & Fimbriae",
@@ -570,7 +571,7 @@
         rimColor: "#9A1148",
         opacity: 0.84,
         morphLabel: "Lift / Wilt Droop",
-        desc: "Raspberry dark-pink cartoon uterine tubes arching out from the uterus and curling around the ovaries with soft fimbriae fingers."
+        desc: "Two narrow tunnels on each side of the uterus with soft finger-like ends (fimbriae) that catch a released egg and guide it from the ovary to the uterus."
       },
       ovaries: {
         name: "Ovaries & Internal Follicles",
@@ -579,7 +580,7 @@
         rimColor: "#E05A47",
         opacity: 0.82,
         morphLabel: "Follicle Activity / Wilt",
-        desc: "Fluffy cloud-shaped cartoon ovaries containing warm golden-yellow follicles, anchored to the uterus by warm orange-gold ligaments."
+        desc: "Two oval organs on the left and right of the uterus that hold tiny fluid-filled sacs (follicles) containing eggs and make female hormones (estrogen and progesterone)."
       },
       egg_ovum: {
         name: "Egg / Ovum (Oocyte)",
@@ -588,7 +589,7 @@
         rimColor: "#F48C06",
         opacity: 0.90,
         morphLabel: "Maturation / Radiance",
-        desc: "The female reproductive cell (egg / ovum) matured inside the ovarian follicle and released during ovulation into the Fallopian tube, where it can be met by sperm during conception."
+        desc: "The female reproductive cell stored inside the ovaries. It carries half of the genetic code needed to create a new human life."
       },
       uterus: {
         name: "Uterus (Myometrium & Fundus)",
@@ -597,7 +598,7 @@
         rimColor: "#E0457B",
         opacity: 0.82,
         morphLabel: "Fundus Dome Stretch",
-        desc: "Soft rose-pink cartoon pear-shaped muscular organ (myometrium) that stretches during pregnancy and shrinks gently in menopause."
+        desc: "A strong, hollow, pear-shaped muscular organ (also called the womb) resting in the center of the pelvis between the bladder and rectum."
       },
       endometrium: {
         name: "Uterine Lining",
@@ -606,7 +607,7 @@
         rimColor: "#B0122B",
         opacity: 0.84,
         morphLabel: "Lining Thickness / Shed",
-        desc: "Ruby-red uterine lining (endometrium) cushioning the inside of the uterus. Thickens each cycle to nourish a fertilized egg, supports the placenta in pregnancy, sheds in menstruation, and thins in menopause."
+        desc: "The soft, blood-rich inner tissue layer (endometrium) that lines and cushions the inside wall of the uterus."
       },
       cervix: {
         name: "Cervix & Cervical Canal",
@@ -615,7 +616,7 @@
         rimColor: "#9E1933",
         opacity: 0.82,
         morphLabel: "Canal Dilation / Firmness",
-        desc: "Warm cherry-red lower neck of the uterus with a soft rounded cervical canal and dimpled opening."
+        desc: "The firm, rounded lower neck of the uterus with a narrow center tunnel (cervical canal) that connects the inside of the uterus to the vaginal canal."
       },
       vaginal_canal: {
         name: "Vaginal Canal & Rugae",
@@ -624,7 +625,7 @@
         rimColor: "#C93320",
         opacity: 0.84,
         morphLabel: "Elasticity / Rugae Depth",
-        desc: "Warm coral-red cartoon cutaway muscular canal with scalloped inner walls and soft curved horizontal rugae bands."
+        desc: "A stretchy muscular tunnel with soft ridges (rugae) that connects the cervix at the bottom of the uterus to the outside of the body."
       },
       clitoris: {
         name: "Clitoris (Glans, Hood & Bulbs)",
@@ -633,7 +634,7 @@
         rimColor: "#EA580C",
         opacity: 0.86,
         morphLabel: "Engorgement / Sensitivity",
-        desc: "Warm golden-amber cartoon glans clitoris crowned by a soft hood and internal wishbone bulbs."
+        desc: "A sensitive organ at the top of the inner lips with thousands of nerve endings for sexual pleasure, including a small outer tip (glans), a protective fold of skin (hood), and internal roots."
       },
       labia_majora: {
         name: "Outer Lips (Labia Majora)",
@@ -642,7 +643,7 @@
         rimColor: "#D94E24",
         opacity: 0.80,
         morphLabel: "Cushion Fullness / Wilt",
-        desc: "Soft puffy coral-orange cartoon outer vaginal lips framing and protecting the external vulva."
+        desc: "Two soft outer folds of skin and cushioned tissue that surround and protect the delicate inner parts of the external vulva."
       },
       labia_minora: {
         name: "Inner Lips (Labia Minora)",
@@ -651,7 +652,7 @@
         rimColor: "#C41E48",
         opacity: 0.84,
         morphLabel: "Petal Flare / Thinning",
-        desc: "Soft wavy watermelon-pink cartoon inner vaginal lips enclosing the vestibule."
+        desc: "Two smooth, hairless inner folds of skin sitting inside the outer lips that frame and protect the urinary opening and vaginal opening."
       },
       vaginal_opening: {
         name: "Vaginal Opening (Introitus)",
@@ -660,7 +661,7 @@
         rimColor: "#78051B",
         opacity: 0.86,
         morphLabel: "Introitus Opening Width",
-        desc: "Deep scarlet-red soft cartoon vaginal entrance leading into the vaginal canal."
+        desc: "The external entrance (introitus) between the inner lips that leads into the vaginal canal, located just below the urinary opening."
       },
       // --- CONCEPTION COMPONENTS & CHARACTERS (Appear in ConceptionComponents1 Side Bubble when 'Conception' is active) ---
       sperm_cell: {
@@ -669,7 +670,7 @@
         rimColor: "#2B2235",
         opacity: 0.96,
         morphLabel: "Tail Wave / Swim Motion",
-        desc: "Outside sperm cells (drawn with a crisp black outline and pure white interior) swimming up through the cervix and uterus into the Fallopian tube to meet and fertilize the egg.",
+        desc: "The male reproductive cell that swims through the cervix and uterus into the Fallopian tube to join with an egg.",
         isConceptionComponent: true
       },
       fertilized_egg_tube: {
@@ -678,7 +679,7 @@
         rimColor: "#FB8500",
         opacity: 0.92,
         morphLabel: "Zona Pellucida Glow / Division",
-        desc: "The released golden egg (ovum) actively traveling through the ampulla of the Fallopian tube as the outside white-and-black sperm meets and fertilizes it.",
+        desc: "An egg traveling through the Fallopian tube where it meets a sperm cell and becomes fertilized.",
         isConceptionComponent: true
       },
       nestling_egg_uterus: {
@@ -687,7 +688,7 @@
         rimColor: "#D61F3C",
         opacity: 0.92,
         morphLabel: "Nestling Depth in Endometrium",
-        desc: "The fertilized egg (blastocyst) after traveling down the Fallopian tube, gently nestling and implanting into the warm, cushioned ruby-red uterine lining (endometrium).",
+        desc: "A fertilized egg that has traveled down the Fallopian tube and attaches into the soft uterine lining.",
         isConceptionComponent: true
       },
       // --- PREGNANCY COMPONENTS (Appear in PregnancyComponents1 Side Bubble when any Pregnancy filter is active) ---
@@ -697,7 +698,7 @@
         rimColor: "#800F2F",
         opacity: 0.86,
         morphLabel: "Placenta Thickness / Attachment",
-        desc: "Rich crimson-rose vascular organ that develops inside the uterus during pregnancy to provide oxygen and nutrients to the growing baby.",
+        desc: "A temporary blood-rich organ attached to the wall of the uterus that delivers oxygen and food to a growing baby.",
         isPregnancyComponent: true
       },
       umbilical_cord: {
@@ -706,7 +707,7 @@
         rimColor: "#D62828",
         opacity: 0.88,
         morphLabel: "Cord Coil / Length",
-        desc: "Soft coiled lifeline connecting the baby's abdomen to the placenta, carrying nutrient-rich blood and oxygen.",
+        desc: "A flexible tube connecting the baby's belly to the placenta to carry blood, oxygen, and nutrients.",
         isPregnancyComponent: true
       },
       water_sac: {
@@ -715,7 +716,7 @@
         rimColor: "#FB8500",
         opacity: 0.95,
         morphLabel: "Membrane Stretch / Intactness",
-        desc: "Protective membrane sac (amniotic & chorionic membranes) with a clean white interior enclosing the amniotic fluid and baby inside the uterus.",
+        desc: "A thin, strong protective bag of membranes inside the uterus that holds the amniotic fluid and developing baby.",
         isPregnancyComponent: true
       },
       amniotic_fluid: {
@@ -724,7 +725,7 @@
         rimColor: "#FFB703",
         opacity: 0.95,
         morphLabel: "Fluid Cushion Volume",
-        desc: "Clear, protective fluid inside the water sac (rendered with a clean white background) that cushions the baby and supports development.",
+        desc: "Clear protective liquid inside the water sac that cushions the baby, keeps a warm temperature, and lets the baby move.",
         isPregnancyComponent: true
       },
       fetus_baby: {
@@ -733,7 +734,7 @@
         rimColor: "#E07A5F",
         opacity: 0.92,
         morphLabel: "Curled Posture / Growth Size",
-        desc: "In the 1st trimester, appears as the early gestational egg/embryo sac; in the 2nd trimester, a curled baby at half-size; in the 3rd trimester and full-term pregnancy, a full-sized curled baby.",
+        desc: "The growing embryo or baby developing inside the protective water sac within the uterus.",
         isPregnancyComponent: true
       }
     };
@@ -2574,7 +2575,91 @@
         }
       }
       renderOrganPills();
+      syncControlsToSelected();
     }
+
+    // =========================================================================
+    // LIVE UserLanguageChoice1 TRANSLATION FOR ORGAN NAMES & GENERAL DEFINITIONS
+    // =========================================================================
+    let currentMyBodyLangCode = 'en';
+    let myBodyTranslatedMap = {};
+
+    function trMyBodyPhrase(phrase) {
+      if (!phrase) return '';
+      if (!currentMyBodyLangCode || currentMyBodyLangCode === 'en') return phrase;
+      return myBodyTranslatedMap[phrase] || phrase;
+    }
+
+    function applyMyBodyLanguage(langCode) {
+      const code = String(langCode || 'en').toLowerCase().trim();
+      currentMyBodyLangCode = code;
+      if (!code || code === 'en') {
+        myBodyTranslatedMap = {};
+        renderOrganPills();
+        renderConceptionPills();
+        renderPregnancyPills();
+        syncControlsToSelected();
+        renderAnatomy();
+        return;
+      }
+
+      const tlTarget = code === 'prs' ? 'fa' : code === 'rhg' ? 'bn' : code;
+      const cacheKey = `fempowher_mybody_organs_i18n_v316_${tlTarget}`;
+      try {
+        const cached = localStorage.getItem(cacheKey);
+        if (cached) {
+          myBodyTranslatedMap = JSON.parse(cached) || {};
+          renderOrganPills();
+          renderConceptionPills();
+          renderPregnancyPills();
+          syncControlsToSelected();
+          renderAnatomy();
+          return;
+        }
+      } catch (e) {}
+
+      const phrases = ['Reset', 'Organ Buttons (13)', 'Click to open organ list', 'Click an organ below'];
+      for (const def of Object.values(ORGAN_DEFS)) {
+        if (def.name && !phrases.includes(def.name)) phrases.push(def.name);
+        if (def.shortName && !phrases.includes(def.shortName)) phrases.push(def.shortName);
+        if (def.desc && !phrases.includes(def.desc)) phrases.push(def.desc);
+      }
+
+      fetch(
+        `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=${encodeURIComponent(
+          tlTarget
+        )}&dt=t&q=${encodeURIComponent(phrases.join('\n'))}`
+      )
+        .then((r) => r.json())
+        .then((data) => {
+          if (!data || !Array.isArray(data[0])) return;
+          const fullTranslated = data[0].map((seg) => seg[0] || '').join('');
+          const lines = fullTranslated.split('\n');
+          const mapObj = {};
+          phrases.forEach((orig, idx) => {
+            if (lines[idx] && lines[idx].trim()) {
+              mapObj[orig] = lines[idx].trim();
+            }
+          });
+          myBodyTranslatedMap = mapObj;
+          try {
+            localStorage.setItem(cacheKey, JSON.stringify(mapObj));
+          } catch (e) {}
+          renderOrganPills();
+          renderConceptionPills();
+          renderPregnancyPills();
+          syncControlsToSelected();
+          renderAnatomy();
+        })
+        .catch(() => {});
+    }
+    window.applyMyBodyLanguage = applyMyBodyLanguage;
+
+    window.addEventListener('message', (event) => {
+      if (event && event.data && event.data.type === 'MY_BODY_SET_LANG') {
+        applyMyBodyLanguage(event.data.lang || 'en');
+      }
+    });
 
     function renderOrganPills() {
       const container = document.getElementById('organ-pill-list');
@@ -2583,9 +2668,10 @@
         if (def.isPregnancyComponent || def.isConceptionComponent) continue;
         const isSel = selectedOrgan === id;
         const st = organState[id];
-        const displayName = isOrganButtonsExpanded ? def.name : (def.shortName || def.name);
+        const rawDisplayName = isOrganButtonsExpanded ? def.name : (def.shortName || def.name);
+        const displayName = trMyBodyPhrase(rawDisplayName);
         out += `
-          <button onclick="selectOrgan('${id}')" title="${def.name}" class="flex items-center justify-between ${isOrganButtonsExpanded ? 'px-3 py-2 text-xs' : 'px-2.5 py-1.5 text-[11px]'} rounded-xl font-semibold border transition text-left ${isSel ? 'bg-pink-50 border-pink-500 text-pink-900 shadow-sm' : 'border-transparent hover:bg-black/5'}">
+          <button onclick="selectOrgan('${id}')" title="${trMyBodyPhrase(def.name)}" class="flex items-center justify-between ${isOrganButtonsExpanded ? 'px-3 py-2 text-xs' : 'px-2.5 py-1.5 text-[11px]'} rounded-xl font-semibold border transition text-left ${isSel ? 'bg-pink-50 border-pink-500 text-pink-900 shadow-sm' : 'border-transparent hover:bg-black/5'}">
             <span class="flex items-center gap-2 truncate">
               <span class="w-3 h-3 rounded-full border border-black/30 shrink-0" style="background:${st.color}; opacity:${Math.min(1, st.opacity + 0.25)}"></span>
               <span class="truncate">${displayName}</span>
@@ -2742,12 +2828,16 @@
       const def = ORGAN_DEFS[selectedOrgan];
       const st = organState[selectedOrgan];
       document.getElementById('inspector-swatch').style.background = st.color;
-      document.getElementById('inspector-title').textContent = def.name;
-      document.getElementById('inspector-desc').textContent = def.desc;
+      const displayTitle = isOrganButtonsExpanded ? def.name : (def.shortName || def.name);
+      document.getElementById('inspector-title').textContent = trMyBodyPhrase(displayTitle);
+      document.getElementById('inspector-title').title = trMyBodyPhrase(def.name);
+      document.getElementById('inspector-desc').textContent = trMyBodyPhrase(def.desc);
+      const resetBtn = document.getElementById('inspector-reset-btn');
+      if (resetBtn) resetBtn.textContent = trMyBodyPhrase('Reset');
       const settingsSwatch = document.getElementById('settings-inspector-swatch');
       if (settingsSwatch) settingsSwatch.style.background = st.color;
       const settingsTitle = document.getElementById('settings-inspector-title');
-      if (settingsTitle) settingsTitle.textContent = def.name;
+      if (settingsTitle) settingsTitle.textContent = trMyBodyPhrase(def.name);
       document.getElementById('label-morph').textContent = def.morphLabel;
 
       document.getElementById('ctrl-scaleX').value = st.scaleX;

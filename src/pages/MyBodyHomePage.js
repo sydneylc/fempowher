@@ -1,6 +1,6 @@
 import React, { useRef, useState, useEffect } from 'https://esm.sh/react@18.3.1';
-import { renderSubpageBackButton } from './PregnancyHomePage.js?v=315';
-import { renderGearHeartIcon } from '../data/cycleCalendarData.js?v=315';
+import { renderSubpageBackButton } from './PregnancyHomePage.js?v=316';
+import { renderGearHeartIcon } from '../data/cycleCalendarData.js?v=316';
 
 const h = React.createElement;
 
@@ -24,6 +24,22 @@ export default function MyBodyHomePage({
     window.addEventListener('message', handleMessage);
     return () => window.removeEventListener('message', handleMessage);
   }, []);
+
+  const activeLangCode =
+    (UserLanguageChoice1 && typeof UserLanguageChoice1 === 'object' && UserLanguageChoice1.code) ||
+    lang ||
+    'en';
+
+  useEffect(() => {
+    try {
+      if (iframeRef.current && iframeRef.current.contentWindow) {
+        iframeRef.current.contentWindow.postMessage(
+          { type: 'MY_BODY_SET_LANG', lang: activeLangCode },
+          '*'
+        );
+      }
+    } catch (err) {}
+  }, [activeLangCode]);
 
   const tr = (key, fallback) => {
     if (UserLanguageChoice1 && typeof UserLanguageChoice1.translate === 'function') {
@@ -120,7 +136,7 @@ export default function MyBodyHomePage({
     // Embedded MyBodyInteractiveHomePage1.html
     h('iframe', {
       ref: iframeRef,
-      src: './MyBodyInteractiveHomePage1.html?v=315&old=218',
+      src: './MyBodyInteractiveHomePage1.html?v=316&old=218',
       title: tr('eduBtnMyBody', 'My Body'),
       className: 'flex-1 w-full h-full border-0 bg-white',
       style: { backgroundColor: '#ffffff' },
@@ -130,6 +146,11 @@ export default function MyBodyHomePage({
             const win = iframeRef.current.contentWindow;
             if (win.ReproductiveModel) {
               window.ReproductiveModel = win.ReproductiveModel;
+            }
+            if (typeof win.applyMyBodyLanguage === 'function') {
+              win.applyMyBodyLanguage(activeLangCode);
+            } else {
+              win.postMessage({ type: 'MY_BODY_SET_LANG', lang: activeLangCode }, '*');
             }
             win.addEventListener(
               'scroll',

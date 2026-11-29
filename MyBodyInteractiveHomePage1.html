@@ -321,8 +321,9 @@
               </div>
               <button
                 type="button"
-                onclick="resetSelectedOrgan()"
+                onclick="clearSelectedOrganCard(event)"
                 class="shrink-0 text-[10px] font-extrabold text-[#CF366C] hover:underline cursor-pointer"
+                title="Clear selected organ and hide this info box until you click another organ"
               >
                 Reset
               </button>
@@ -2731,6 +2732,13 @@
     }
 
     function syncControlsToSelected() {
+      const descCard = document.getElementById('MyBodyOrganDescriptionBottom1');
+      if (!selectedOrgan || !ORGAN_DEFS[selectedOrgan]) {
+        if (descCard) descCard.classList.add('hidden');
+        return;
+      }
+      if (descCard) descCard.classList.remove('hidden');
+
       const def = ORGAN_DEFS[selectedOrgan];
       const st = organState[selectedOrgan];
       document.getElementById('inspector-swatch').style.background = st.color;
@@ -2769,6 +2777,7 @@
     }
 
     function updateSelectedFromControls() {
+      if (!selectedOrgan || !organState[selectedOrgan]) return;
       const st = organState[selectedOrgan];
       st.scaleX  = parseFloat(document.getElementById('ctrl-scaleX').value);
       st.scaleY  = parseFloat(document.getElementById('ctrl-scaleY').value);
@@ -2782,7 +2791,15 @@
       renderAnatomy();
     }
 
+    function clearSelectedOrganCard(ev) {
+      if (ev) ev.stopPropagation();
+      selectedOrgan = null;
+      syncControlsToSelected();
+      renderAnatomy();
+    }
+
     function resetSelectedOrgan() {
+      if (!selectedOrgan || !organState[selectedOrgan]) return;
       const def = createDefaultState()[selectedOrgan];
       Object.assign(organState[selectedOrgan], def);
       syncControlsToSelected();

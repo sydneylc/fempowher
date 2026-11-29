@@ -1007,6 +1007,12 @@
         cervix:          { scaleX: 1.00, scaleY: 1.00, morph: 35,  dx: 0, dy: 0 },
         ovaries:         { scaleX: 0.96, scaleY: 0.96, morph: -20, dx: 0, dy: 0 }
       },
+      follicular: {
+        ovaries:         { scaleX: 1.06, scaleY: 1.06, morph: 38,  dx: 0, dy: 0 },
+        egg_ovum:        { scaleX: 1.08, scaleY: 1.08, morph: 42,  dx: 0, dy: 0 },
+        endometrium:     { scaleX: 1.02, scaleY: 1.02, morph: 28,  dx: 0, dy: 0 },
+        cervix:          { scaleX: 1.00, scaleY: 1.00, morph: 15,  dx: 0, dy: 0 }
+      },
       pregnancy: {
         uterus:          { scaleX: 1.52, scaleY: 1.48, morph: 95,  dx: 0, dy: 12 },
         endometrium:     { scaleX: 1.52, scaleY: 1.48, morph: 90,  dx: 0, dy: 12 },
@@ -3373,9 +3379,10 @@
         buttons: [
           { id: 'breast_growth', label: 'Breast growth', preset: 'breast_growth', bg: '#FFE2BA' },
           { id: 'stds_early', label: 'STDs', preset: 'stds', bg: '#FFFFFF', note: 'Sexually Transmitted Diseases' },
-          { id: 'first_period', label: 'First period', preset: 'first_period', bg: '#FFD6A5', parentGroup: 'period_cycle' },
-          { id: 'menstruation_age', label: 'Menstruation', preset: 'menstruation', bg: '#FFCCE7', note: '→ till end of period', parentGroup: 'period_cycle' },
-          { id: 'luteal_age', label: 'Luteal', preset: 'luteal', bg: '#FFD6EC', note: '(till menopause) →', parentGroup: 'period_cycle' }
+          { id: 'menstruation_age', label: 'Menstruation', preset: 'menstruation', bg: '#FFCCE7', parentGroup: 'period_cycle' },
+          { id: 'follicular_age', label: 'Follicular', preset: 'follicular', bg: '#FFE8F5', parentGroup: 'period_cycle' },
+          { id: 'ovulation_age', label: 'Ovulation', preset: 'ovulation', bg: '#FFE0F0', parentGroup: 'period_cycle' },
+          { id: 'luteal_age', label: 'Luteal', preset: 'luteal', bg: '#FFD6EC', parentGroup: 'period_cycle' }
         ]
       },
       {

@@ -199,6 +199,52 @@
       <!-- 4. MyBodyImage1 — Full-Width Main Interactive Map Canvas -->
       <div id="MyBodyImage1" data-piece-name="MyBodyImage1" class="w-full bg-white rounded-2xl border border-[var(--border,#e5dce8)] flex flex-col items-center justify-center relative overflow-hidden p-2 sm:p-4 shadow-sm" style="background-color: #ffffff; min-height: 640px;">
         
+        <!-- Top-Right Corner Fullscreen Map Toggle Button (Uses the User's Drawn Magenta 4-Corner Arrows Icon; hides OrganButtonsColumn1 & fills screen with just the My Body map!) -->
+        <button
+          type="button"
+          id="MyBodyFullScreenBtn1"
+          data-piece-name="MyBodyFullScreenBtn1"
+          onclick="toggleMyBodyFullScreen(undefined, event)"
+          title="Open or close Full Screen My Body Map"
+          aria-label="Open or close Full Screen My Body Map"
+          class="absolute top-3.5 right-3.5 z-40 w-11 h-11 rounded-2xl border-2 border-[#D81159] bg-white/95 hover:bg-[#FFF0F6] shadow-md flex items-center justify-center cursor-pointer transition-transform active:scale-90"
+        >
+          <svg
+            id="mybody-fullscreen-icon-svg"
+            viewBox="0 0 100 100"
+            class="w-7 h-7"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <!-- 4 Outer Corner Brackets (Hand-drawn rounded magenta style matching user's uploaded icon) -->
+            <!-- Top-Left Corner Bracket -->
+            <path d="M14 38 L11 13 L39 14" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+            <!-- Top-Right Corner Bracket -->
+            <path d="M62 15 L88 15 L87 40" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+            <!-- Bottom-Left Corner Bracket -->
+            <path d="M15 60 L17 86 L41 85" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+            <!-- Bottom-Right Corner Bracket -->
+            <path d="M62 88 L86 87 L87 64" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+
+            <!-- 4 Thick Diagonal Magenta Arrows Pointing Outward Toward Each Corner -->
+            <!-- Top-Left Arrow -->
+            <path d="M44 42 L26 27" stroke="#D81159" stroke-width="8" stroke-linecap="round" />
+            <polygon points="21,22 41,22 27,39" fill="#D81159" stroke="#D81159" stroke-width="3" stroke-linejoin="round" />
+
+            <!-- Top-Right Arrow -->
+            <path d="M57 44 L73 27" stroke="#D81159" stroke-width="8" stroke-linecap="round" />
+            <polygon points="78,22 77,41 60,26" fill="#D81159" stroke="#D81159" stroke-width="3" stroke-linejoin="round" />
+
+            <!-- Bottom-Left Arrow -->
+            <path d="M44 56 L28 72" stroke="#D81159" stroke-width="8" stroke-linecap="round" />
+            <polygon points="23,77 25,58 41,74" fill="#D81159" stroke="#D81159" stroke-width="3" stroke-linejoin="round" />
+
+            <!-- Bottom-Right Arrow -->
+            <path d="M56 56 L72 74" stroke="#D81159" stroke-width="8" stroke-linecap="round" />
+            <polygon points="76,79 58,74 75,58" fill="#D81159" stroke="#D81159" stroke-width="3" stroke-linejoin="round" />
+          </svg>
+        </button>
+
         <!-- 3. Floating Top-Left Overlay Stack: OrganButtons1 (Dropdown of 13 Organs over the map) + Selected Organ Info Card Underneath (Same Width!) -->
         <div
           id="OrganButtonsColumn1"
@@ -2384,6 +2430,75 @@
     // =========================================================================
     let isOrganButtonsExpanded = false;
     let isOrganDropdownOpen = false;
+    let isMyBodyFullScreen = false;
+
+    function toggleMyBodyFullScreen(forceState, ev) {
+      if (ev) ev.stopPropagation();
+      isMyBodyFullScreen = typeof forceState === 'boolean' ? forceState : !isMyBodyFullScreen;
+      const mapBox = document.getElementById('MyBodyImage1');
+      const organCol = document.getElementById('OrganButtonsColumn1');
+      const ageCarousel = document.getElementById('InteractiveAgeCarousel1');
+      const settingsDrawer = document.getElementById('MyBodySettings1');
+      const svgNode = document.getElementById('anatomy-svg');
+      const btn = document.getElementById('MyBodyFullScreenBtn1');
+
+      if (isMyBodyFullScreen) {
+        if (isOrganDropdownOpen) toggleOrganDropdownOpen(false);
+        if (organCol) organCol.classList.add('!hidden');
+        if (ageCarousel) ageCarousel.classList.add('hidden');
+        if (settingsDrawer) settingsDrawer.classList.add('hidden');
+        if (mapBox) {
+          mapBox.style.position = 'fixed';
+          mapBox.style.inset = '0';
+          mapBox.style.zIndex = '9999';
+          mapBox.style.width = '100vw';
+          mapBox.style.height = '100vh';
+          mapBox.style.minHeight = '100vh';
+          mapBox.style.borderRadius = '0';
+          mapBox.style.border = 'none';
+        }
+        if (svgNode) {
+          svgNode.style.maxWidth = '96vw';
+          svgNode.style.maxHeight = '94vh';
+          svgNode.style.height = '92vh';
+          svgNode.style.width = 'auto';
+        }
+        if (btn) {
+          btn.style.backgroundColor = '#FFF0F6';
+          btn.title = 'Exit Full Screen My Body Map';
+        }
+      } else {
+        if (organCol) organCol.classList.remove('!hidden');
+        if (ageCarousel) ageCarousel.classList.remove('hidden');
+        if (mapBox) {
+          mapBox.style.position = '';
+          mapBox.style.inset = '';
+          mapBox.style.zIndex = '';
+          mapBox.style.width = '';
+          mapBox.style.height = '';
+          mapBox.style.minHeight = '640px';
+          mapBox.style.borderRadius = '';
+          mapBox.style.border = '';
+        }
+        if (svgNode) {
+          svgNode.style.maxWidth = '980px';
+          svgNode.style.maxHeight = '820px';
+          svgNode.style.height = 'auto';
+          svgNode.style.width = '100%';
+        }
+        if (btn) {
+          btn.style.backgroundColor = '';
+          btn.title = 'Open Full Screen My Body Map';
+        }
+      }
+    }
+    window.toggleMyBodyFullScreen = toggleMyBodyFullScreen;
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && isMyBodyFullScreen) {
+        toggleMyBodyFullScreen(false);
+      }
+    });
 
     function toggleMyBodySettingsDrawer(forceOpen) {
       const drawer = document.getElementById('MyBodySettings1');

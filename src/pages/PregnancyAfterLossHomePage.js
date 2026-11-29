@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'https://esm.sh/react@18.3.1';
-import { cleanBackLabel, isRtlLanguage } from '../data/translations.js?v=309';
-import { findClosestHealthQuery } from './SmartSearchBtn1.js?v=309';
+import { cleanBackLabel, isRtlLanguage } from '../data/translations.js?v=310';
+import { findClosestHealthQuery } from './SmartSearchBtn1.js?v=310';
 
 const h = React.createElement;
 

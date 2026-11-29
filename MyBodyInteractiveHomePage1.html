@@ -384,7 +384,7 @@
             <div id="conception-pill-list" class="grid grid-cols-1 gap-1.5"></div>
           </div>
 
-          <!-- 3B. PregnancyComponents1 — AddedBubbleButtonType1 Side Bubble (Appears below when any Pregnancy-related filter is active) -->
+          <!-- 3B. PregnancyComponents1 — AddedBubbleButtonType1 Side Bubble (Appears below when any Pregnancy-related filter is active; includes Format D Stages & Complications checkboxes synced with Format A & Format B!) -->
           <div
             id="PregnancyComponents1"
             data-piece-name="PregnancyComponents1"
@@ -395,17 +395,39 @@
               <div class="flex items-center gap-2">
                 <span class="w-3 h-3 rounded-full bg-[#CF366C] inline-block"></span>
                 <h2 class="text-xs font-extrabold uppercase tracking-wider text-[#9F133A]">
-                  Pregnancy
+                  Pregnancy &amp; Conditions
                 </h2>
               </div>
               <span class="text-[9px] font-bold px-1.5 py-0.5 rounded bg-[#FFF0F6] text-[#9F133A] border border-[#CF366C]/40">
                 Active
               </span>
             </div>
-            <p id="pregnancy-bubble-subtitle" class="text-[11px] font-medium text-[#6e5d78] leading-snug">
+            <div id="pregnancy-format-d-controls" class="space-y-2 border-b border-[#F3C8DA] pb-2"></div>
+            <p id="pregnancy-bubble-subtitle" class="text-[10.5px] font-bold text-[#6e5d78] leading-snug">
               Pregnancy components active on your body image:
             </p>
             <div id="pregnancy-pill-list" class="grid grid-cols-1 gap-1.5"></div>
+          </div>
+
+          <!-- 3C. BirthConditionsSideBox1 — Format D Side Bubble for Birth Modes & Complications (Appears below when Birth or a Birth complication is active; 100% synced with the top Format A/B carousel!) -->
+          <div
+            id="BirthConditionsSideBox1"
+            data-piece-name="BirthConditionsSideBox1"
+            data-bubble-type="AddedBubbleButtonType1"
+            class="hidden w-full bg-white/95 backdrop-blur-xs border-2 border-[#E11D48] rounded-2xl p-3 shadow-md space-y-2 transition-all"
+          >
+            <div class="flex items-center justify-between border-b border-[#FFE5EC] pb-1.5">
+              <div class="flex items-center gap-2">
+                <span class="w-3 h-3 rounded-full bg-[#E11D48] inline-block"></span>
+                <h2 class="text-xs font-extrabold uppercase tracking-wider text-[#9F133A]">
+                  Birth &amp; Complications
+                </h2>
+              </div>
+              <span class="text-[9px] font-bold px-1.5 py-0.5 rounded bg-[#FFE5EC] text-[#9F133A] border border-[#E11D48]/40">
+                Active
+              </span>
+            </div>
+            <div id="birth-format-d-controls" class="space-y-2"></div>
           </div>
         </div>
 
@@ -781,6 +803,24 @@
     const CONCEPTION_PRESET_NAMES = ['conception'];
 
     const PREGNANCY_COMPONENT_IDS = ['placenta', 'umbilical_cord', 'water_sac', 'amniotic_fluid', 'fetus_baby'];
+    const PREGNANCY_COMPLICATION_PRESET_NAMES = [
+      'preeclampsia',
+      'gestational_diabetes',
+      'placenta_previa',
+      'ectopic_pregnancy',
+      'placental_abruption',
+      'hyperemesis'
+    ];
+    const BIRTH_PRESET_NAMES = [
+      'birth',
+      'vaginal_birth',
+      'c_section',
+      'still_birth',
+      'shoulder_dystocia',
+      'postpartum_hemorrhage',
+      'breech_birth',
+      'obstructed_labor'
+    ];
     const PREGNANCY_PRESET_NAMES = [
       'pregnancy',
       'first_trimester',
@@ -794,7 +834,9 @@
       'pregnancy_after_loss',
       'actively_losing_pregnancy',
       'pregnancy_loss',
-      'after_pregnancy_loss'
+      'after_pregnancy_loss',
+      ...PREGNANCY_COMPLICATION_PRESET_NAMES,
+      ...BIRTH_PRESET_NAMES
     ];
 
     // Live state per organ, conception component & pregnancy component
@@ -821,6 +863,10 @@
 
     function isPregnancyContextActive() {
       return hasActivePreset(PREGNANCY_PRESET_NAMES);
+    }
+
+    function isBirthContextActive() {
+      return hasActivePreset(BIRTH_PRESET_NAMES);
     }
 
     function syncConceptionComponentsForActiveFilters() {
@@ -884,7 +930,9 @@
         'c_section',
         'still_birth',
         'second_pregnancy',
-        'pregnancy_after_loss'
+        'pregnancy_after_loss',
+        ...PREGNANCY_COMPLICATION_PRESET_NAMES,
+        ...BIRTH_PRESET_NAMES
       ]);
 
       if (hasOngoingOrFullTerm) {
@@ -1280,6 +1328,60 @@
         labia_minora:    { scaleX: 0.76, scaleY: 0.80, morph: -85,  dx: 0, dy: 0 },
         vaginal_opening: { scaleX: 0.78, scaleY: 0.80, morph: -75,  dx: 0, dy: 0 },
         clitoris:        { scaleX: 0.84, scaleY: 0.84, morph: -50,  dx: 0, dy: 0 }
+      },
+      // --- Shared Presets for Pregnancy & Birth Complications (Format A + Format B + Format D Synced!) ---
+      preeclampsia: {
+        uterus:          { scaleX: 1.46, scaleY: 1.42, morph: 85,  dx: 0, dy: 10 },
+        endometrium:     { scaleX: 1.46, scaleY: 1.42, morph: 82,  dx: 0, dy: 10 },
+        placenta:        { scaleX: 1.12, scaleY: 1.10, morph: 78,  dx: 0, dy: 0 },
+        water_sac:       { scaleX: 0.96, scaleY: 0.96, morph: 42,  dx: 0, dy: 0 },
+        amniotic_fluid:  { scaleX: 0.94, scaleY: 0.94, morph: 38,  dx: 0, dy: 0 },
+        fetus_baby:      { scaleX: 0.96, scaleY: 0.96, morph: 72,  dx: 0, dy: 0 }
+      },
+      gestational_diabetes: {
+        uterus:          { scaleX: 1.54, scaleY: 1.50, morph: 92,  dx: 0, dy: 12 },
+        endometrium:     { scaleX: 1.54, scaleY: 1.50, morph: 88,  dx: 0, dy: 12 },
+        placenta:        { scaleX: 1.14, scaleY: 1.12, morph: 68,  dx: 0, dy: 0 },
+        fetus_baby:      { scaleX: 1.12, scaleY: 1.12, morph: 95,  dx: 0, dy: 0 }
+      },
+      placenta_previa: {
+        uterus:          { scaleX: 1.44, scaleY: 1.42, morph: 80,  dx: 0, dy: 10 },
+        endometrium:     { scaleX: 1.44, scaleY: 1.42, morph: 80,  dx: 0, dy: 10 },
+        placenta:        { scaleX: 1.10, scaleY: 0.95, morph: 65,  dx: 0, dy: 58 },
+        cervix:          { scaleX: 1.08, scaleY: 0.94, morph: -25, dx: 0, dy: 0 }
+      },
+      ectopic_pregnancy: {
+        fallopian_tubes: { scaleX: 1.24, scaleY: 1.22, morph: 85,  dx: 0, dy: 0 },
+        uterus:          { scaleX: 1.06, scaleY: 1.06, morph: 25,  dx: 0, dy: 0 },
+        endometrium:     { scaleX: 1.08, scaleY: 1.08, morph: 50,  dx: 0, dy: 0 }
+      },
+      placental_abruption: {
+        uterus:          { scaleX: 1.48, scaleY: 1.44, morph: 88,  dx: 0, dy: 10 },
+        placenta:        { scaleX: 1.04, scaleY: 1.04, morph: -45, dx: 12, dy: 8 }
+      },
+      hyperemesis: {
+        uterus:          { scaleX: 1.18, scaleY: 1.16, morph: 42,  dx: 0, dy: 4 },
+        endometrium:     { scaleX: 1.18, scaleY: 1.16, morph: 48,  dx: 0, dy: 4 },
+        breasts:         { scaleX: 1.12, scaleY: 1.12, morph: 45,  dx: 0, dy: 0 }
+      },
+      shoulder_dystocia: {
+        uterus:          { scaleX: 1.48, scaleY: 1.42, morph: 88,  dx: 0, dy: 16 },
+        cervix:          { scaleX: 1.38, scaleY: 0.78, morph: 95,  dx: 0, dy: 6 },
+        vaginal_canal:   { scaleX: 1.36, scaleY: 1.06, morph: 90,  dx: 0, dy: 0 },
+        fetus_baby:      { scaleX: 1.08, scaleY: 1.08, morph: 92,  dx: 0, dy: 34 }
+      },
+      postpartum_hemorrhage: {
+        uterus:          { scaleX: 1.32, scaleY: 1.28, morph: -65, dx: 0, dy: 8 },
+        endometrium:     { scaleX: 1.28, scaleY: 1.24, morph: -85, dx: 0, dy: 8 },
+        cervix:          { scaleX: 1.24, scaleY: 0.88, morph: 65,  dx: 0, dy: 0 }
+      },
+      breech_birth: {
+        uterus:          { scaleX: 1.48, scaleY: 1.44, morph: 88,  dx: 0, dy: 12 },
+        fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 85,  dx: 0, dy: 0 }
+      },
+      obstructed_labor: {
+        uterus:          { scaleX: 1.50, scaleY: 1.46, morph: 92,  dx: 0, dy: 14 },
+        cervix:          { scaleX: 1.22, scaleY: 0.88, morph: 55,  dx: 0, dy: 4 }
       }
     };
 
@@ -2463,6 +2565,7 @@
       renderOrganPills();
       renderConceptionPills();
       renderPregnancyPills();
+      renderBirthConditionsSideBox();
     }
 
     // =========================================================================
@@ -2849,6 +2952,7 @@
       const bubble = document.getElementById('PregnancyComponents1');
       const container = document.getElementById('pregnancy-pill-list');
       const subtitle = document.getElementById('pregnancy-bubble-subtitle');
+      const formatDContainer = document.getElementById('pregnancy-format-d-controls');
       if (!bubble || !container) return;
 
       const isPregActive = isPregnancyContextActive();
@@ -2861,10 +2965,83 @@
 
       if (subtitle) {
         if (hasActivePreset(['actively_losing_pregnancy', 'pregnancy_loss', 'after_pregnancy_loss']) && !hasActivePreset(['pregnancy', 'first_trimester', 'second_trimester', 'third_trimester', 'second_pregnancy', 'pregnancy_after_loss'])) {
-          subtitle.textContent = 'Pregnancy loss state active — not all components are automatically added. Click any component to inspect or toggle it on/off:';
+          subtitle.textContent = 'Pregnancy loss state active — click any stage, condition, or anatomy component to inspect or toggle:';
         } else {
-          subtitle.textContent = 'Pregnancy components added to your body image. Click any component to inspect/adjust it, or toggle its visibility:';
+          subtitle.textContent = 'Synced with the top dial carousel! Click a trimester or check a condition here or in the carousel:';
         }
+      }
+
+      if (formatDContainer) {
+        const activeIds = new Set(activeAgeFilters.map(f => f.id));
+        const stages = [
+          { id: 'first_trimester', label: '1st Tri' },
+          { id: 'second_trimester', label: '2nd Tri' },
+          { id: 'third_trimester', label: '3rd Tri' }
+        ];
+        const comps = [
+          { id: 'preeclampsia', label: 'Preeclampsia', sub: 'High BP & placental strain' },
+          { id: 'gestational_diabetes', label: 'Gestational diabetes', sub: 'Blood sugar & fetal growth' },
+          { id: 'placenta_previa', label: 'Placenta previa', sub: 'Placenta low over cervix' },
+          { id: 'ectopic_pregnancy', label: 'Ectopic pregnancy', sub: 'Egg implants in Fallopian tube' },
+          { id: 'placental_abruption', label: 'Placental abruption', sub: 'Placenta separates early' },
+          { id: 'hyperemesis', label: 'Hyperemesis (Severe nausea)', sub: 'Severe pregnancy vomiting' }
+        ];
+
+        const stagePillsHtml = stages.map(st => {
+          const isAct = activeIds.has(st.id);
+          return `
+            <button
+              type="button"
+              onclick="toggleAgeFilterById('${st.id}', event)"
+              class="flex-1 py-1 px-1.5 rounded-lg text-[10px] font-extrabold border transition ${
+                isAct
+                  ? 'bg-[#FEACEC] border-[#9F133A] text-[#2B2235] shadow-sm'
+                  : 'bg-white border-[#F3C8DA] text-[#6e5d78] hover:bg-[#FFF0F6]'
+              }"
+            >
+              ${st.label}${isAct ? ' ✓' : ''}
+            </button>
+          `;
+        }).join('');
+
+        const compRowsHtml = comps.map(c => {
+          const isAct = activeIds.has(c.id);
+          return `
+            <label
+              onclick="toggleAgeFilterById('${c.id}', event); return false;"
+              class="flex items-start gap-2 px-2 py-1.5 rounded-xl border text-[11px] font-bold cursor-pointer transition ${
+                isAct
+                  ? 'bg-[#FFE5EC] border-[#E11D48] text-[#9F133A] shadow-sm'
+                  : 'bg-[#FFF9FC] border-[#F3C8DA] text-[#2B2235] hover:bg-[#FFF0F6]'
+              }"
+            >
+              <input
+                type="checkbox"
+                ${isAct ? 'checked' : ''}
+                readonly
+                class="mt-0.5 rounded text-[#E11D48] pointer-events-none shrink-0"
+              />
+              <span class="flex flex-col leading-tight">
+                <span>${c.label}</span>
+                <span class="text-[9.5px] font-semibold opacity-75">${c.sub}</span>
+              </span>
+            </label>
+          `;
+        }).join('');
+
+        formatDContainer.innerHTML = `
+          <div>
+            <div class="text-[9.5px] font-extrabold uppercase tracking-wider text-[#9F133A] mb-1">Stage / Trimester</div>
+            <div class="flex gap-1">${stagePillsHtml}</div>
+          </div>
+          <div>
+            <div class="text-[9.5px] font-extrabold uppercase tracking-wider text-[#9F133A] mb-1">Conditions / Complications</div>
+            <div class="flex flex-col gap-1">${compRowsHtml}</div>
+          </div>
+          <div class="text-[9.5px] font-extrabold uppercase tracking-wider text-[#8A5A70] pt-1 border-t border-[#F3C8DA]">
+            Pregnancy Anatomy Layers
+          </div>
+        `;
       }
 
       let out = '';
@@ -2903,6 +3080,85 @@
         `;
       }
       container.innerHTML = out;
+    }
+
+    function renderBirthConditionsSideBox() {
+      const bubble = document.getElementById('BirthConditionsSideBox1');
+      const formatDContainer = document.getElementById('birth-format-d-controls');
+      if (!bubble || !formatDContainer) return;
+
+      if (!isBirthContextActive()) {
+        bubble.classList.add('hidden');
+        return;
+      }
+
+      bubble.classList.remove('hidden');
+
+      const activeIds = new Set(activeAgeFilters.map(f => f.id));
+      const modes = [
+        { id: 'vaginal_birth', label: 'Vaginal' },
+        { id: 'c_section', label: 'C-section' },
+        { id: 'still_birth', label: 'Still birth' }
+      ];
+      const comps = [
+        { id: 'shoulder_dystocia', label: 'Shoulder dystocia', sub: 'Baby shoulder stuck at pelvis' },
+        { id: 'postpartum_hemorrhage', label: 'Postpartum hemorrhage', sub: 'Heavy bleeding after birth' },
+        { id: 'breech_birth', label: 'Breech position', sub: 'Feet or bottom first' },
+        { id: 'obstructed_labor', label: 'Obstructed / prolonged labor', sub: 'Slow cervical dilation' }
+      ];
+
+      const modePillsHtml = modes.map(m => {
+        const isAct = activeIds.has(m.id);
+        return `
+          <button
+            type="button"
+            onclick="toggleAgeFilterById('${m.id}', event)"
+            class="flex-1 py-1 px-1.5 rounded-lg text-[10px] font-extrabold border transition ${
+              isAct
+                ? 'bg-[#FEACEC] border-[#9F133A] text-[#2B2235] shadow-sm'
+                : 'bg-white border-[#F3C8DA] text-[#6e5d78] hover:bg-[#FFF0F6]'
+            }"
+          >
+            ${m.label}${isAct ? ' ✓' : ''}
+          </button>
+        `;
+      }).join('');
+
+      const compRowsHtml = comps.map(c => {
+        const isAct = activeIds.has(c.id);
+        return `
+          <label
+            onclick="toggleAgeFilterById('${c.id}', event); return false;"
+            class="flex items-start gap-2 px-2 py-1.5 rounded-xl border text-[11px] font-bold cursor-pointer transition ${
+              isAct
+                ? 'bg-[#FFE5EC] border-[#E11D48] text-[#9F133A] shadow-sm'
+                : 'bg-[#FFF9FC] border-[#F3C8DA] text-[#2B2235] hover:bg-[#FFF0F6]'
+            }"
+          >
+            <input
+              type="checkbox"
+              ${isAct ? 'checked' : ''}
+              readonly
+              class="mt-0.5 rounded text-[#E11D48] pointer-events-none shrink-0"
+            />
+            <span class="flex flex-col leading-tight">
+              <span>${c.label}</span>
+              <span class="text-[9.5px] font-semibold opacity-75">${c.sub}</span>
+            </span>
+          </label>
+        `;
+      }).join('');
+
+      formatDContainer.innerHTML = `
+        <div>
+          <div class="text-[9.5px] font-extrabold uppercase tracking-wider text-[#9F133A] mb-1">Delivery Mode</div>
+          <div class="flex gap-1">${modePillsHtml}</div>
+        </div>
+        <div>
+          <div class="text-[9.5px] font-extrabold uppercase tracking-wider text-[#9F133A] mb-1">Birth Complications</div>
+          <div class="flex flex-col gap-1">${compRowsHtml}</div>
+        </div>
+      `;
     }
 
     function selectPregnancyComponent(compId, ev) {
@@ -3117,9 +3373,9 @@
         buttons: [
           { id: 'breast_growth', label: 'Breast growth', preset: 'breast_growth', bg: '#FFE2BA' },
           { id: 'stds_early', label: 'STDs', preset: 'stds', bg: '#FFFFFF', note: 'Sexually Transmitted Diseases' },
-          { id: 'first_period', label: 'First period', preset: 'first_period', bg: '#FFD6A5' },
-          { id: 'menstruation_age', label: 'Menstruation', preset: 'menstruation', bg: '#FFCCE7', note: '→ till end of period' },
-          { id: 'luteal_age', label: 'Luteal', preset: 'luteal', bg: '#FFD6EC', note: '(till menopause) →' }
+          { id: 'first_period', label: 'First period', preset: 'first_period', bg: '#FFD6A5', parentGroup: 'period_cycle' },
+          { id: 'menstruation_age', label: 'Menstruation', preset: 'menstruation', bg: '#FFCCE7', note: '→ till end of period', parentGroup: 'period_cycle' },
+          { id: 'luteal_age', label: 'Luteal', preset: 'luteal', bg: '#FFD6EC', note: '(till menopause) →', parentGroup: 'period_cycle' }
         ]
       },
       {
@@ -3128,11 +3384,11 @@
         minAge: 15,
         maxAge: 20,
         buttons: [
-          { id: 'contraception', label: 'Contraception', preset: 'contraception', bg: '#FFFFFF', arrow: true },
-          { id: 'iud_insertions', label: 'IUD insertions', preset: 'iud_insertions', bg: '#FFFFFF', arrow: true },
-          { id: 'arm_implants', label: 'Arm implants', preset: 'arm_implants', bg: '#FFFFFF', arrow: true },
-          { id: 'use_of_the_pill', label: 'Use of the pill', preset: 'use_of_the_pill', bg: '#FFFFFF', arrow: true },
-          { id: 'depo', label: 'Depo', preset: 'depo', bg: '#FFFFFF', arrow: true }
+          { id: 'contraception', label: 'Contraception', preset: 'contraception', bg: '#FFFFFF', arrow: true, parentGroup: 'contraception_group', isParentDefault: true },
+          { id: 'iud_insertions', label: 'IUD insertions', preset: 'iud_insertions', bg: '#FFFFFF', arrow: true, parentGroup: 'contraception_group' },
+          { id: 'arm_implants', label: 'Arm implants', preset: 'arm_implants', bg: '#FFFFFF', arrow: true, parentGroup: 'contraception_group' },
+          { id: 'use_of_the_pill', label: 'Use of the pill', preset: 'use_of_the_pill', bg: '#FFFFFF', arrow: true, parentGroup: 'contraception_group' },
+          { id: 'depo', label: 'Depo', preset: 'depo', bg: '#FFFFFF', arrow: true, parentGroup: 'contraception_group' }
         ]
       },
       {
@@ -3142,13 +3398,19 @@
         maxAge: 25,
         buttons: [
           { id: 'conception', label: 'Conception', preset: 'conception', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1' },
-          { id: 'pregnancy_main', label: 'Pregnancy', preset: 'pregnancy', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1' },
-          { id: 'first_trimester', label: '1st trimester', preset: 'first_trimester', bg: '#FFFFFF', arrow: true, bubbleType: 'AddedBubbleButtonType1' },
-          { id: 'second_trimester', label: '2nd trimester', preset: 'second_trimester', bg: '#FFFFFF', arrow: true, bubbleType: 'AddedBubbleButtonType1' },
-          { id: 'third_trimester', label: '3rd trimester', preset: 'third_trimester', bg: '#FFFFFF', arrow: true, bubbleType: 'AddedBubbleButtonType1' },
-          { id: 'actively_losing_pregnancy', label: 'Actively losing a pregnancy', preset: 'actively_losing_pregnancy', bg: '#FFE5EC', bubbleType: 'AddedBubbleButtonType1' },
-          { id: 'pregnancy_loss', label: 'Pregnancy loss', preset: 'pregnancy_loss', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1' },
-          { id: 'after_pregnancy_loss', label: 'After a pregnancy loss', preset: 'after_pregnancy_loss', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1' }
+          { id: 'pregnancy_main', label: 'Pregnancy', preset: 'pregnancy', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'pregnancy_group', isParentDefault: true },
+          { id: 'first_trimester', label: '1st trimester', preset: 'first_trimester', bg: '#FFFFFF', arrow: true, bubbleType: 'AddedBubbleButtonType1', parentGroup: 'pregnancy_group' },
+          { id: 'second_trimester', label: '2nd trimester', preset: 'second_trimester', bg: '#FFFFFF', arrow: true, bubbleType: 'AddedBubbleButtonType1', parentGroup: 'pregnancy_group' },
+          { id: 'third_trimester', label: '3rd trimester', preset: 'third_trimester', bg: '#FFFFFF', arrow: true, bubbleType: 'AddedBubbleButtonType1', parentGroup: 'pregnancy_group' },
+          { id: 'preeclampsia', label: 'Preeclampsia', preset: 'preeclampsia', bg: '#FFE5EC', note: 'High BP & placental strain', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'pregnancy_group', isComplication: true },
+          { id: 'gestational_diabetes', label: 'Gestational diabetes', preset: 'gestational_diabetes', bg: '#FFE5EC', note: 'Blood sugar & fetal growth', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'pregnancy_group', isComplication: true },
+          { id: 'placenta_previa', label: 'Placenta previa', preset: 'placenta_previa', bg: '#FFE5EC', note: 'Placenta low over cervix', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'pregnancy_group', isComplication: true },
+          { id: 'ectopic_pregnancy', label: 'Ectopic pregnancy', preset: 'ectopic_pregnancy', bg: '#FFE5EC', note: 'Egg implants in Fallopian tube', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'pregnancy_group', isComplication: true },
+          { id: 'placental_abruption', label: 'Placental abruption', preset: 'placental_abruption', bg: '#FFE5EC', note: 'Placenta separates early', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'pregnancy_group', isComplication: true },
+          { id: 'hyperemesis', label: 'Hyperemesis (Severe nausea)', preset: 'hyperemesis', bg: '#FFE5EC', note: 'Severe pregnancy vomiting', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'pregnancy_group', isComplication: true },
+          { id: 'actively_losing_pregnancy', label: 'Actively losing a pregnancy', preset: 'actively_losing_pregnancy', bg: '#FFE5EC', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'pregnancy_loss_group' },
+          { id: 'pregnancy_loss', label: 'Pregnancy loss', preset: 'pregnancy_loss', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'pregnancy_loss_group', isParentDefault: true },
+          { id: 'after_pregnancy_loss', label: 'After a pregnancy loss', preset: 'after_pregnancy_loss', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'pregnancy_loss_group' }
         ]
       },
       {
@@ -3157,10 +3419,14 @@
         minAge: 25,
         maxAge: 30,
         buttons: [
-          { id: 'birth', label: 'Birth', preset: 'birth', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1' },
-          { id: 'vaginal_birth', label: 'Vaginal', preset: 'vaginal_birth', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1' },
-          { id: 'c_section', label: 'C-section', preset: 'c_section', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1' },
-          { id: 'still_birth', label: 'Still birth', preset: 'still_birth', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1' }
+          { id: 'birth', label: 'Birth', preset: 'birth', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'birth_group', isParentDefault: true },
+          { id: 'vaginal_birth', label: 'Vaginal', preset: 'vaginal_birth', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'birth_group' },
+          { id: 'c_section', label: 'C-section', preset: 'c_section', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'birth_group' },
+          { id: 'still_birth', label: 'Still birth', preset: 'still_birth', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'birth_group' },
+          { id: 'shoulder_dystocia', label: 'Shoulder dystocia', preset: 'shoulder_dystocia', bg: '#FFE5EC', note: 'Baby shoulder stuck at pelvis', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'birth_group', isComplication: true },
+          { id: 'postpartum_hemorrhage', label: 'Postpartum hemorrhage', preset: 'postpartum_hemorrhage', bg: '#FFE5EC', note: 'Heavy bleeding after birth', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'birth_group', isComplication: true },
+          { id: 'breech_birth', label: 'Breech position', preset: 'breech_birth', bg: '#FFE5EC', note: 'Feet or bottom first', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'birth_group', isComplication: true },
+          { id: 'obstructed_labor', label: 'Obstructed / prolonged labor', preset: 'obstructed_labor', bg: '#FFE5EC', note: 'Slow cervical dilation', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'birth_group', isComplication: true }
         ]
       },
       {
@@ -3360,19 +3626,284 @@
       listContainer.innerHTML = html;
     }
 
+    // Format A Flyout + Format B Nested Selected Sub-Buttons State
+    let openFormatAFlyoutGroup = null; // e.g., 'pregnancy_group', 'birth_group', 'contraception_group', 'pregnancy_loss_group', 'period_cycle'
+    let expandedInlineComplicationGroups = {}; // e.g., { pregnancy_group: false, birth_group: false }
+
+    function toggleFormatAFlyoutGroup(groupId, ev) {
+      if (ev) ev.stopPropagation();
+      openFormatAFlyoutGroup = (openFormatAFlyoutGroup === groupId) ? null : groupId;
+      renderAgeCarouselColumns();
+    }
+    window.toggleFormatAFlyoutGroup = toggleFormatAFlyoutGroup;
+
+    function toggleInlineComplicationList(groupId, ev) {
+      if (ev) ev.stopPropagation();
+      expandedInlineComplicationGroups[groupId] = !expandedInlineComplicationGroups[groupId];
+      renderAgeCarouselColumns();
+    }
+    window.toggleInlineComplicationList = toggleInlineComplicationList;
+
+    function toggleAgeFilterById(btnId, ev) {
+      if (ev) ev.stopPropagation();
+      const isAlreadyActive = activeAgeFilters.some(f => f.id === btnId);
+      if (isAlreadyActive) {
+        removeAgeFilter(btnId);
+      } else {
+        const found = findAgeButtonById(btnId);
+        if (found && found.btn) {
+          handleAgeButtonClick(found.btn.id, found.btn.preset, found.btn.label, found.bracketIdx);
+        }
+      }
+    }
+    window.toggleAgeFilterById = toggleAgeFilterById;
+
+    // Close Format A flyout when clicking anywhere outside of a flyout card or flyout trigger button
+    document.addEventListener('click', (e) => {
+      if (!openFormatAFlyoutGroup) return;
+      if (e.target.closest('.format-a-flyout-card') || e.target.closest('.format-a-parent-trigger')) return;
+      openFormatAFlyoutGroup = null;
+      renderAgeCarouselColumns();
+    });
+
+    const PARENT_CATEGORY_CONFIG = {
+      period_cycle: {
+        label: 'Period & Cycle',
+        col1Title: '1. Cycle Phases',
+        col2Title: null,
+        singleCol: true
+      },
+      contraception_group: {
+        label: 'Contraception',
+        col1Title: '1. Birth Control Options',
+        col2Title: null,
+        singleCol: true
+      },
+      pregnancy_group: {
+        label: 'Pregnancy',
+        col1Title: '1. Trimesters & Stages',
+        col2Title: '2. Conditions & Complications',
+        singleCol: false
+      },
+      pregnancy_loss_group: {
+        label: 'Pregnancy loss',
+        col1Title: '1. Pregnancy Loss Stages',
+        col2Title: null,
+        singleCol: true
+      },
+      birth_group: {
+        label: 'Birth',
+        col1Title: '1. Delivery Modes',
+        col2Title: '2. Birth Complications',
+        singleCol: false
+      }
+    };
+
     function renderAgeCarouselColumns() {
       const colsContainer = document.getElementById('age-carousel-columns');
       if (!colsContainer) return;
       const activeIds = new Set(activeAgeFilters.map(f => f.id));
       let html = '';
+
       for (let i = 0; i < AGE_BRACKETS.length; i++) {
         const b = AGE_BRACKETS[i];
         const isCurrentBracket = i === currentBracketIndex;
         let btnsHtml = '';
-        for (const btn of b.buttons) {
-          // If this button is currently moved into InteractiveActiveBodyFilters1 above, hide it from the carousel column below
-          if (activeIds.has(btn.id)) continue;
+        const renderedGroups = new Set();
 
+        for (const btn of b.buttons) {
+          // If this button belongs to a Format A parent category group (e.g. Pregnancy, Birth, Contraception, Pregnancy loss, Period & Cycle)
+          if (btn.parentGroup && PARENT_CATEGORY_CONFIG[btn.parentGroup]) {
+            const grpId = btn.parentGroup;
+            if (renderedGroups.has(grpId)) continue;
+            renderedGroups.add(grpId);
+
+            const cfg = PARENT_CATEGORY_CONFIG[grpId];
+            const groupButtons = b.buttons.filter(x => x.parentGroup === grpId);
+            const stageButtons = groupButtons.filter(x => !x.isComplication);
+            const compButtons = groupButtons.filter(x => x.isComplication);
+
+            const activeStages = stageButtons.filter(x => activeIds.has(x.id));
+            const activeComps = compButtons.filter(x => activeIds.has(x.id));
+            const totalActiveInGroup = activeStages.length + activeComps.length;
+            const isFlyoutOpen = openFormatAFlyoutGroup === grpId;
+
+            // 1. Format A Parent Category Button
+            const parentBg = (isFlyoutOpen || totalActiveInGroup > 0) ? '#FFF0F6' : '#FFFFFF';
+            const parentBorderExtra = (isFlyoutOpen || totalActiveInGroup > 0) ? 'border-color:#9F133A;' : '';
+
+            // Build Format A Floating Flyout Card (2-column for Pregnancy & Birth; 1-column for Contraception, Pregnancy Loss & Period)
+            let flyoutHtml = '';
+            if (isFlyoutOpen) {
+              const stageListHtml = stageButtons.map(stBtn => {
+                const isAct = activeIds.has(stBtn.id);
+                const displayLbl = stBtn.isParentDefault ? `Full ${cfg.label}` : stBtn.label;
+                return `
+                  <button
+                    type="button"
+                    onclick="toggleAgeFilterById('${stBtn.id}', event)"
+                    class="age-sketch-btn ${isAct ? 'active-age-btn' : ''} px-2.5 py-1.5 text-[11px] font-bold text-[#2B2235] text-left flex items-center justify-between gap-1.5"
+                    style="background-color: ${isAct ? '#FEACEC' : (stBtn.bg || '#FFFFFF')};"
+                  >
+                    <span>${displayLbl}${isAct ? ' ✓' : ''}</span>
+                    ${!isAct && stBtn.arrow ? '<span class="text-[#CF366C] font-extrabold text-xs">→</span>' : ''}
+                  </button>
+                `;
+              }).join('');
+
+              let compColHtml = '';
+              if (!cfg.singleCol && compButtons.length > 0) {
+                const compListHtml = compButtons.map(cBtn => {
+                  const isAct = activeIds.has(cBtn.id);
+                  return `
+                    <button
+                      type="button"
+                      onclick="toggleAgeFilterById('${cBtn.id}', event)"
+                      class="age-sketch-btn ${isAct ? 'active-age-btn' : ''} px-2.5 py-1.5 text-[11px] font-bold text-[#2B2235] text-left flex flex-col justify-center"
+                      style="background-color: ${isAct ? '#FEACEC' : '#FFF5F8'};"
+                    >
+                      <span class="flex items-center justify-between w-full">
+                        <span>${cBtn.label}</span>
+                        <span>${isAct ? '✓' : '+'}</span>
+                      </span>
+                      ${cBtn.note ? `<span class="text-[9.5px] font-semibold text-[#9F133A] leading-tight mt-0.5">${cBtn.note}</span>` : ''}
+                    </button>
+                  `;
+                }).join('');
+
+                compColHtml = `
+                  <div class="flex flex-col gap-1.5 pl-2.5 border-l border-[#F3C8DA]">
+                    <div class="text-[10px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1">
+                      ${cfg.col2Title}
+                    </div>
+                    ${compListHtml}
+                  </div>
+                `;
+              }
+
+              flyoutHtml = `
+                <div
+                  class="format-a-flyout-card mt-1.5 p-2.5 rounded-2xl bg-white border-2 border-[#9F133A] shadow-xl z-40 ${
+                    cfg.singleCol ? 'w-[205px]' : 'w-[340px] sm:w-[390px]'
+                  }"
+                  onclick="event.stopPropagation()"
+                >
+                  <div class="flex items-center justify-between border-b border-[#F3C8DA] pb-1.5 mb-2">
+                    <span class="text-[10.5px] font-extrabold uppercase tracking-wider text-[#9F133A]">
+                      ${cfg.label} Options
+                    </span>
+                    <button
+                      type="button"
+                      onclick="toggleFormatAFlyoutGroup('${grpId}', event)"
+                      class="text-[10px] font-extrabold text-[#9F133A] px-1.5 py-0.5 rounded bg-[#FFF0F6] hover:bg-[#FEACEC]/50"
+                    >
+                      Done ×
+                    </button>
+                  </div>
+                  <div class="grid ${cfg.singleCol ? 'grid-cols-1' : 'grid-cols-2'} gap-2.5">
+                    <div class="flex flex-col gap-1.5">
+                      <div class="text-[10px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1">
+                        ${cfg.col1Title}
+                      </div>
+                      ${stageListHtml}
+                    </div>
+                    ${compColHtml}
+                  </div>
+                </div>
+              `;
+            }
+
+            // 2. Format B Nested Selected Sub-Buttons (Matches the user's screenshots: whenever a trimester/stage or a complication like Preeclampsia is selected, it stays visible right underneath the parent button with the vertical crimson connector line!)
+            let formatBNestedHtml = '';
+            const isCompDrawerOpen = !!expandedInlineComplicationGroups[grpId];
+            if (activeStages.length > 0 || activeComps.length > 0 || isCompDrawerOpen) {
+              const nestedStageBtnsHtml = activeStages.map(stBtn => `
+                <button
+                  type="button"
+                  onclick="toggleAgeFilterById('${stBtn.id}', event)"
+                  title="Click to remove ${stBtn.label.replace(/"/g, '&quot;')}"
+                  class="age-sketch-btn active-age-btn px-2.5 py-1 text-[11px] font-bold text-[#2B2235] text-left flex items-center justify-between w-full"
+                  style="background-color: #FEACEC;"
+                >
+                  <span>${stBtn.label} ✓</span>
+                </button>
+              `).join('');
+
+              let nestedCompSectionHtml = '';
+              if (compButtons.length > 0 && (activeComps.length > 0 || activeStages.length > 0 || isCompDrawerOpen)) {
+                // Show the "+ Complications (N) ▾" sub-button, and directly under it with an inner vertical crimson line, show any selected complications (e.g. "Preeclampsia ✓") plus optional full complication drawer if clicked!
+                const compsToDisplay = isCompDrawerOpen ? compButtons : activeComps;
+                const innerCompsHtml = compsToDisplay.map(cBtn => {
+                  const isAct = activeIds.has(cBtn.id);
+                  return `
+                    <button
+                      type="button"
+                      onclick="toggleAgeFilterById('${cBtn.id}', event)"
+                      title="${isAct ? 'Click to unselect ' : 'Click to select '}${cBtn.label.replace(/"/g, '&quot;')}"
+                      class="age-sketch-btn ${isAct ? 'active-age-btn' : ''} px-2.5 py-1 text-[11px] font-bold text-[#2B2235] text-left flex items-center justify-between w-full"
+                      style="background-color: ${isAct ? '#FFE5EC' : '#FFFFFF'};"
+                    >
+                      <span>${cBtn.label}${isAct ? ' ✓' : ''}</span>
+                    </button>
+                  `;
+                }).join('');
+
+                nestedCompSectionHtml = `
+                  <button
+                    type="button"
+                    onclick="toggleInlineComplicationList('${grpId}', event)"
+                    class="age-sketch-btn px-2.5 py-1 text-[11px] font-extrabold text-[#9F133A] text-left flex items-center justify-between w-full"
+                    style="background-color: #FFE5EC;"
+                  >
+                    <span>+ Complications (${compButtons.length})</span>
+                    <span class="text-[10px] ml-1">${isCompDrawerOpen ? '▴' : '▾'}</span>
+                  </button>
+                  ${
+                    innerCompsHtml
+                      ? `<div class="pl-2.5 ml-1 border-l-2 border-[#E11D48] flex flex-col gap-1.5 mt-0.5">
+                          ${innerCompsHtml}
+                        </div>`
+                      : ''
+                  }
+                `;
+              }
+
+              formatBNestedHtml = `
+                <div class="pl-2.5 ml-1.5 border-l-2 border-[#9F133A] flex flex-col gap-1.5 mt-1">
+                  ${nestedStageBtnsHtml}
+                  ${nestedCompSectionHtml}
+                </div>
+              `;
+            }
+
+            btnsHtml += `
+              <div class="flex flex-col">
+                <button
+                  type="button"
+                  id="age-group-btn-${grpId}"
+                  onclick="toggleFormatAFlyoutGroup('${grpId}', event)"
+                  class="format-a-parent-trigger age-sketch-btn px-3 py-1.5 text-xs font-extrabold text-[#2B2235] text-left flex items-center justify-between gap-2"
+                  style="background-color: ${parentBg}; ${parentBorderExtra}"
+                >
+                  <span class="whitespace-nowrap">${cfg.label}</span>
+                  <span class="inline-flex items-center gap-1">
+                    ${
+                      totalActiveInGroup > 0
+                        ? `<span class="px-1.5 py-0.2 rounded-full bg-[#9F133A] text-white text-[9.5px] font-extrabold leading-tight">${totalActiveInGroup}</span>`
+                        : ''
+                    }
+                    <span class="text-[#9F133A] font-black text-xs leading-none">${isFlyoutOpen ? '▾' : '▸'}</span>
+                  </span>
+                </button>
+                ${formatBNestedHtml}
+                ${flyoutHtml}
+              </div>
+            `;
+            continue;
+          }
+
+          // Standalone button (not part of a collapsible parent category group)
+          const isAct = activeIds.has(btn.id);
           const arrowHtml = btn.arrow
             ? `<span class="ml-1.5 text-[#CF366C] font-extrabold text-sm leading-none">→</span>`
             : '';
@@ -3383,24 +3914,16 @@
             <button
               type="button"
               id="age-btn-${btn.id}"
-              onclick="handleAgeButtonClick('${btn.id}', '${btn.preset}', '${btn.label.replace(/'/g, "\\'")}', ${i})"
-              class="age-sketch-btn px-3 py-1.5 text-xs font-bold text-[#2B2235] text-left flex flex-col justify-center"
-              style="background-color: ${btn.bg || '#FFFFFF'};"
+              onclick="toggleAgeFilterById('${btn.id}', event)"
+              class="age-sketch-btn ${isAct ? 'active-age-btn' : ''} px-3 py-1.5 text-xs font-bold text-[#2B2235] text-left flex flex-col justify-center"
+              style="background-color: ${isAct ? '#FEACEC' : (btn.bg || '#FFFFFF')};"
             >
               <span class="inline-flex items-center justify-between w-full whitespace-nowrap">
-                <span>${btn.label}</span>
-                ${arrowHtml}
+                <span>${btn.label}${isAct ? ' ✓' : ''}</span>
+                ${!isAct ? arrowHtml : ''}
               </span>
               ${noteHtml}
             </button>
-          `;
-        }
-
-        if (!btnsHtml) {
-          btnsHtml = `
-            <div class="px-2.5 py-2 rounded-lg border border-dashed border-[#CF366C]/40 text-[11px] font-semibold text-[#9F133A] text-center">
-              All buttons active above ↑
-            </div>
           `;
         }
 
@@ -3408,7 +3931,7 @@
           <div
             id="age-col-${i}"
             data-bracket-index="${i}"
-            class="flex flex-col gap-2 min-w-[155px] md:min-w-[172px] p-2.5 rounded-xl border transition-all ${
+            class="flex flex-col gap-2 min-w-[162px] md:min-w-[178px] p-2.5 rounded-xl border transition-all ${
               isCurrentBracket
                 ? 'bg-[#FEACEC]/20 border-[#CF366C]/50 shadow-sm'
                 : 'bg-white/70 border-transparent hover:border-[#e5dce8]'

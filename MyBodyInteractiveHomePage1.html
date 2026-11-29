@@ -3927,6 +3927,21 @@
           `;
         }
 
+        // Same Safe Haven Heart SVG as the dial handle, growing slightly larger as the age group index increases!
+        const heartSizePx = Math.round(14 + (i / Math.max(1, AGE_BRACKETS.length - 1)) * 11); // Grows smoothly from 14px (Ages 8–15) up to 25px (Ages 85–105)
+        const dialHeartHtml = isCurrentBracket
+          ? `<span class="inline-flex items-center justify-center shrink-0" title="Active Dial Age Group (${b.label})">
+               <svg viewBox="0 0 32 32" width="${heartSizePx}" height="${heartSizePx}" style="display:block;overflow:visible;filter:drop-shadow(0 1.5px 3px rgba(159,19,58,0.28));transition:width 0.18s ease,height 0.18s ease;">
+                 <path
+                   d="M16.2 28.4 C13.5 26.2, 4.2 19.6, 3.6 11.8 C3.1 6.4, 7.2 3.2, 11.4 3.6 C14.1 3.9, 15.6 6.2, 16.3 7.9 C17.2 6.1, 19.3 4.1, 22.4 4.3 C26.8 4.6, 29.4 8.2, 28.5 13.2 C27.3 20.1, 18.8 26.5, 16.2 28.4 Z"
+                   fill="#CF366C"
+                   stroke="#9F133A"
+                   stroke-width="1.3"
+                 />
+               </svg>
+             </span>`
+          : '';
+
         html += `
           <div
             id="age-col-${i}"
@@ -3937,15 +3952,11 @@
                 : 'bg-white/70 border-transparent hover:border-[#e5dce8]'
             }"
           >
-            <div class="flex items-center justify-between border-b border-[#e5dce8] pb-1 mb-0.5">
+            <div class="flex items-center justify-between border-b border-[#e5dce8] pb-1 mb-0.5 min-h-[26px]">
               <span class="text-xs font-extrabold ${isCurrentBracket ? 'text-[#9F133A]' : 'text-[#6e5d78]'}">
                 Ages ${b.label}
               </span>
-              ${
-                isCurrentBracket
-                  ? '<span class="text-[10px] font-extrabold uppercase px-1.5 py-0.5 rounded bg-[#CF366C] text-white">Dial</span>'
-                  : ''
-              }
+              ${dialHeartHtml}
             </div>
             <div class="flex flex-col gap-1.5">
               ${btnsHtml}

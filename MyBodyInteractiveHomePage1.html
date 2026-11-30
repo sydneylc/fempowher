@@ -2556,26 +2556,63 @@
     // =========================================================================
     // FULL MENSTRUAL CYCLE (7-PART) & FULL MENSES CYCLE (5-PART) VIDEO ENGINE
     // + VidspecificLabel CALLOUTS + TOP-RIGHT PLAY / PAUSE / PINK TURTLE 0.5x CONTROLS
+    // + PlugVideoIntoChoiceButton1 REGISTRY (Maps any Choice Button / Preset -> Video Name!)
     // =========================================================================
-    const VIDEO_CAPABLE_FILTER_IDS = new Set([
-      'first_period',
-      'first_period_cycle_link',
-      'menstruation_age'
-    ]);
-    const VIDEO_CAPABLE_PRESET_NAMES = new Set([
-      'first_period',
-      'menstruation'
-    ]);
+    // HOW TO USE PlugVideoIntoChoiceButton1:
+    // Whenever a new video is made (e.g. 'FullMenstrualCycle', 'FullMensesCycle', 'ConceptionVideo', etc.)
+    // and you want to "put VideoA in for _______ (choice button)", simply add that choice button's ID or preset
+    // into PlugVideoIntoChoiceButton1 (or call registerPlugVideoIntoChoiceButton1(choiceButtonId, videoName)).
+    // It automatically:
+    //  1) Adds the mini Play badge [▶] next to that choice button's toggle (+ / ✓) in both Natural Cycles & Carousel modes
+    //  2) Shows the Play [▶], Pause [⏸], and Pink Turtle Half-Speed [0.5x] buttons to the left of BigScreenButton1 when clicked
+    //  3) Plays that exact assigned video sequence on the live anatomy map when Play is pressed!
+    const PlugVideoIntoChoiceButton1 = {
+      first_period: 'FullMenstrualCycle',
+      first_period_cycle_link: 'FullMenstrualCycle',
+      menstruation_age: 'FullMenstrualCycle',
+      menstruation: 'FullMenstrualCycle'
+    };
+    window.PlugVideoIntoChoiceButton1 = PlugVideoIntoChoiceButton1;
+
+    function registerPlugVideoIntoChoiceButton1(choiceIdOrList, videoSequenceName) {
+      const ids = Array.isArray(choiceIdOrList) ? choiceIdOrList : [choiceIdOrList];
+      for (const id of ids) {
+        if (id) PlugVideoIntoChoiceButton1[id] = videoSequenceName;
+      }
+      if (typeof renderAgeCarouselColumns === 'function') renderAgeCarouselColumns();
+      if (typeof syncMyBodyVideoControlsUI === 'function') syncMyBodyVideoControlsUI();
+    }
+    window.registerPlugVideoIntoChoiceButton1 = registerPlugVideoIntoChoiceButton1;
+
+    function getAssignedVideoForChoiceButton(btnOrItem) {
+      if (!btnOrItem) return null;
+      if (btnOrItem.id && PlugVideoIntoChoiceButton1[btnOrItem.id]) {
+        return PlugVideoIntoChoiceButton1[btnOrItem.id];
+      }
+      if (btnOrItem.targetFilterId && PlugVideoIntoChoiceButton1[btnOrItem.targetFilterId]) {
+        return PlugVideoIntoChoiceButton1[btnOrItem.targetFilterId];
+      }
+      if (btnOrItem.preset && PlugVideoIntoChoiceButton1[btnOrItem.preset]) {
+        return PlugVideoIntoChoiceButton1[btnOrItem.preset];
+      }
+      return null;
+    }
+
+    function getActivePluggedVideoSequenceName() {
+      // Check most recently selected active filter first so its assigned video takes priority
+      for (let i = activeAgeFilters.length - 1; i >= 0; i--) {
+        const f = activeAgeFilters[i];
+        const vid = getAssignedVideoForChoiceButton(f);
+        if (vid) return vid;
+      }
+      if (currentPreset && PlugVideoIntoChoiceButton1[currentPreset]) {
+        return PlugVideoIntoChoiceButton1[currentPreset];
+      }
+      return null;
+    }
 
     function isVideoCapableButton(btnOrItem) {
-      if (!btnOrItem) return false;
-      if (VIDEO_CAPABLE_FILTER_IDS.has(btnOrItem.id) || VIDEO_CAPABLE_FILTER_IDS.has(btnOrItem.targetFilterId)) {
-        return true;
-      }
-      if (btnOrItem.preset && VIDEO_CAPABLE_PRESET_NAMES.has(btnOrItem.preset)) {
-        return true;
-      }
-      return false;
+      return Boolean(getAssignedVideoForChoiceButton(btnOrItem));
     }
 
     function renderMiniVideoPlayBadgeSVG() {
@@ -2592,17 +2629,17 @@
     }
 
     let myBodyMapVideoState = {
-      activeSequence: 'FullMenstrualCycle', // 'FullMenstrualCycle' (7-Part) or 'FullMensesCycle' (5-Part)
+      activeSequence: 'FullMenstrualCycle', // Dynamically set from PlugVideoIntoChoiceButton1
       isPlaying: false,
       isPaused: false,
       isSlowHalfSpeed: false, // 0.5x when Pink Turtle button is active
-      progress: 0,            // 0..1 across the 7-part sequence
+      progress: 0,            // 0..1 across the sequence
       rafId: null,
       lastTickTime: 0
     };
 
     function isMyBodyVideoContextActive() {
-      return hasActivePreset(['first_period', 'menstruation']);
+      return Boolean(getActivePluggedVideoSequenceName());
     }
 
     function syncMyBodyVideoControlsUI() {
@@ -2677,15 +2714,16 @@
 
     function playMyBodyMapVideo(ev) {
       if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
-      if (!isMyBodyVideoContextActive()) return;
+      const assignedSeq = getActivePluggedVideoSequenceName();
+      if (!assignedSeq) return;
 
-      if (myBodyMapVideoState.isPlaying && myBodyMapVideoState.isPaused) {
+      if (myBodyMapVideoState.isPlaying && myBodyMapVideoState.isPaused && myBodyMapVideoState.activeSequence === assignedSeq) {
         // Resume from current paused progress
         myBodyMapVideoState.isPaused = false;
         myBodyMapVideoState.lastTickTime = performance.now();
       } else {
-        // Start (or restart) from the beginning of FullMenstrualCycle (7-Part Full Menstrual Cycle)
-        myBodyMapVideoState.activeSequence = 'FullMenstrualCycle';
+        // Start (or restart) from the beginning of the video plugged into PlugVideoIntoChoiceButton1
+        myBodyMapVideoState.activeSequence = assignedSeq;
         myBodyMapVideoState.progress = 0.005;
         myBodyMapVideoState.isPlaying = true;
         myBodyMapVideoState.isPaused = false;
@@ -6529,7 +6567,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=373"
+              href="./assets/skin_symptoms/${assetFile}?v=374"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -10140,6 +10178,7 @@
             continue;
           }
           const isAct = activeIds.has(btn.id);
+          const hasVid = isVideoCapableButton(btn);
           const arrowHtml = btn.arrow
             ? `<span class="ml-1.5 text-[#CF366C] font-extrabold text-sm leading-none">→</span>`
             : '';
@@ -10154,9 +10193,12 @@
               class="age-sketch-btn ${isAct ? 'active-age-btn' : ''} px-3 py-1.5 text-xs font-bold text-[#2B2235] text-left flex flex-col justify-center"
               style="background-color: ${isAct ? '#FEACEC' : (btn.bg || '#FFFFFF')};"
             >
-              <span class="inline-flex items-center justify-between w-full whitespace-nowrap">
+              <span class="inline-flex items-center justify-between w-full whitespace-nowrap gap-1.5">
                 <span>${btn.label}${isAct ? ' ✓' : ''}</span>
-                ${!isAct ? arrowHtml : ''}
+                <span class="inline-flex items-center gap-1 shrink-0">
+                  ${hasVid ? renderMiniVideoPlayBadgeSVG() : ''}
+                  ${!isAct ? arrowHtml : ''}
+                </span>
               </span>
               ${noteHtml}
             </button>

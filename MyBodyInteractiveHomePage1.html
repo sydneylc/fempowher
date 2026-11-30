@@ -522,7 +522,7 @@
             ></div>
           </div>
 
-          <!-- Right Widget: How it may look. -->
+          <!-- Right Widget: How it may look. (HowItLooksStyle1) -->
           <div class="flex flex-col">
             <h3
               id="mybody-how-it-may-look-title"
@@ -533,7 +533,8 @@
             <div
               id="HowItMayLookWidget1"
               data-piece-name="HowItMayLookWidget1"
-              class="w-full min-h-[380px] sm:min-h-[450px] bg-white rounded-[32px] border-2 border-[#2B2235] shadow-sm p-5 flex flex-col items-center justify-center"
+              data-style-name="HowItLooksStyle1"
+              class="w-full min-h-[420px] sm:min-h-[480px] bg-white rounded-[32px] border-2 border-[#2B2235] shadow-sm overflow-hidden flex flex-col justify-between"
             ></div>
           </div>
         </div>
@@ -915,7 +916,7 @@
             </div>
           </div>
 
-          <!-- Nested Dropdown 2: My Vagina (20 Distinct Vulva / Vagina Types in a 5-Across App-Widget Grid; completely independent from My Character avatar!) -->
+          <!-- Nested Dropdown 2: My Vagina (20 Distinct Vulva / Vagina Types in a 5-Across App-Widget Grid + Vagina Outer Skin Color Dial above the selected vagina preview; completely independent from My Character avatar!) -->
           <div class="bg-[#FFF6FA] border-2 border-[#F3C8DA] rounded-2xl p-3.5 sm:p-4 transition-all">
             <button
               type="button"
@@ -937,9 +938,40 @@
             </button>
             <div
               id="feel-look-sub-my_vagina-body"
-              class="hidden mt-3.5 pt-3.5 border-t border-[#F3C8DA]"
+              class="hidden mt-3.5 pt-3.5 border-t border-[#F3C8DA] space-y-3.5"
             >
-              <!-- 20 Vagina / Vulva Shape App Widgets in a 5-Across Grid (5 apps per row x 4 rows = 20 distinct cartoon shapes with no numbering and no hair controls!) -->
+              <!-- Selected Vagina Preview + Horizontal Outer Skin Color Dial Above the Vagina (Changes outer skin color of the selected vagina while the 20 app-widget choices below keep their original colors!) -->
+              <div class="bg-white border-2 border-[#F3C8DA] rounded-2xl p-3.5 shadow-2xs space-y-3">
+                <div class="space-y-1.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span id="my-vagina-skin-dial-label" class="text-xs font-extrabold uppercase tracking-wider text-[#9F133A]">
+                      Vagina Outer Skin Color Dial
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 text-[11px] font-bold text-[#2B2235]">
+                      <span id="my-vagina-skin-swatch" class="w-4 h-4 rounded-full border border-black/40 inline-block shadow-2xs" style="background:#9E6B43;"></span>
+                    </span>
+                  </div>
+                  <input
+                    type="range"
+                    id="my-vagina-skin-slider"
+                    min="0"
+                    max="100"
+                    step="1"
+                    value="65"
+                    oninput="handleMyVaginaSkinSlider(this.value)"
+                    class="w-full h-3.5 rounded-full appearance-none cursor-pointer border border-[#2B2235]/40"
+                    style="background: linear-gradient(90deg, #FFF3EB 0%, #FDE4D2 12%, #F9D2B5 24%, #F3C095 36%, #E6AD78 48%, #D5965E 58%, #C17F47 68%, #9E6B43 76%, #8C5225 84%, #6E3D19 92%, #3D1E0D 100%);"
+                  />
+                  <div id="my-vagina-skin-swatches-row" class="flex flex-wrap items-center justify-between gap-1 pt-0.5"></div>
+                </div>
+
+                <!-- Selected Vagina Live Preview (With Chosen Outer Skin Tone) -->
+                <div class="flex items-center justify-center pt-1">
+                  <div id="my-vagina-selected-preview-stage" class="w-28 h-28 rounded-2xl border-2 border-[#2B2235] bg-[#FFF9FC] p-2.5 flex items-center justify-center shadow-2xs"></div>
+                </div>
+              </div>
+
+              <!-- 20 Vagina / Vulva Shape App Widgets in a 5-Across Grid (5 apps per row x 4 rows = 20 distinct cartoon shapes; widgets keep their original colors!) -->
               <div class="bg-white border-2 border-[#F3C8DA] rounded-2xl p-3.5 shadow-2xs">
                 <div id="my-vagina-apps-grid-5x4" class="grid grid-cols-5 gap-2 sm:gap-2.5"></div>
               </div>
@@ -4530,17 +4562,57 @@
       { id: 'v20', style: 'triple_ripple_asymm',    outer: '#57321A', shade: '#381D0C', inner: '#DC688E', deep: '#7D092F' }  // Triple-rippled outer and inner folds with uneven left/right lobes and lower opening
     ];
 
+    const MY_VAGINA_SKIN_STOPS = [
+      { pct: 0,   outer: '#FFF3EB', shade: '#E8CBB8', label: 'Alabaster' },
+      { pct: 12,  outer: '#FDE4D2', shade: '#E2BEA5', label: 'Porcelain' },
+      { pct: 24,  outer: '#F9D2B5', shade: '#DAA986', label: 'Fair Peach' },
+      { pct: 36,  outer: '#F3C095', shade: '#D29666', label: 'Light Warm' },
+      { pct: 48,  outer: '#E6AD78', shade: '#C4844C', label: 'Golden Sand' },
+      { pct: 58,  outer: '#D5965E', shade: '#B27038', label: 'Honey Tan' },
+      { pct: 68,  outer: '#C17F47', shade: '#9C5C27', label: 'Warm Caramel' },
+      { pct: 76,  outer: '#9E6B43', shade: '#7A4E2C', label: 'Chestnut' },
+      { pct: 84,  outer: '#8C5225', shade: '#683812', label: 'Rich Amber' },
+      { pct: 92,  outer: '#6E3D19', shade: '#4D270C', label: 'Deep Mahogany' },
+      { pct: 100, outer: '#3D1E0D', shade: '#241005', label: 'Deep Ebony' }
+    ];
+
     const myVaginaState = {
-      selectedTypeId: 'v1'
+      selectedTypeId: 'v1', // First vagina option of the choices is the default on the Vagina page of "How it may look."
+      skinPct: 76,
+      customOuterHex: null, // null means use the selected vagina type's default outer tone until slider/swatch is moved
+      customShadeHex: null
     };
 
-    function buildVaginaTypeIllustrationSVG(vType) {
-      const out = vType.outer;
-      const shd = vType.shade;
+    function interpolateMyVaginaSkinTone(pctVal) {
+      const p = Math.max(0, Math.min(100, Number(pctVal) || 0));
+      for (let i = 0; i < MY_VAGINA_SKIN_STOPS.length - 1; i++) {
+        const a = MY_VAGINA_SKIN_STOPS[i];
+        const b = MY_VAGINA_SKIN_STOPS[i + 1];
+        if (p >= a.pct && p <= b.pct) {
+          const t = (p - a.pct) / Math.max(1, b.pct - a.pct);
+          const [r1, g1, b1] = hexToRgbTuple(a.outer);
+          const [r2, g2, b2] = hexToRgbTuple(b.outer);
+          const outer = rgbTupleToHex(r1 + (r2 - r1) * t, g1 + (g2 - g1) * t, b1 + (b2 - b1) * t);
+
+          const [sr1, sg1, sb1] = hexToRgbTuple(a.shade);
+          const [sr2, sg2, sb2] = hexToRgbTuple(b.shade);
+          const shade = rgbTupleToHex(sr1 + (sr2 - sr1) * t, sg1 + (sg2 - sg1) * t, sb1 + (sb2 - sb1) * t);
+          return { outer, shade, label: t < 0.5 ? a.label : b.label };
+        }
+      }
+      const last = MY_VAGINA_SKIN_STOPS[MY_VAGINA_SKIN_STOPS.length - 1];
+      return { outer: last.outer, shade: last.shade, label: last.label };
+    }
+
+    function buildVaginaTypeIllustrationSVG(vType, opts = {}) {
+      const out = opts.overrideOuter || vType.outer;
+      const shd = opts.overrideShade || vType.shade;
       const inn = vType.inner;
       const dep = vType.deep;
       const ink = '#2B1B17';
       const st = vType.style;
+      const extraOverlaySvg = opts.extraOverlaySvg || '';
+      const vb = opts.viewBox || '-36 -40 72 80';
 
       let art = '';
 
@@ -4761,34 +4833,79 @@
       }
 
       return `
-        <svg viewBox="-36 -40 72 80" class="w-full h-full select-none overflow-visible">
+        <svg viewBox="${vb}" class="w-full h-full select-none overflow-visible">
           ${art}
+          ${extraOverlaySvg}
         </svg>
       `;
     }
 
     function renderMyVaginaAppsGrid() {
       const gridContainer = document.getElementById('my-vagina-apps-grid-5x4');
-      if (!gridContainer) return;
+      const previewStage = document.getElementById('my-vagina-selected-preview-stage');
+      const skinSwatch = document.getElementById('my-vagina-skin-swatch');
+      const skinSlider = document.getElementById('my-vagina-skin-slider');
+      const swatchesRow = document.getElementById('my-vagina-skin-swatches-row');
 
-      gridContainer.innerHTML = MY_VAGINA_TYPES.map((vType) => {
-        const isSel = vType.id === myVaginaState.selectedTypeId;
-        return `
-          <button
-            type="button"
-            onclick="selectMyVaginaType('${vType.id}', event)"
-            class="aspect-square p-2 sm:p-2.5 rounded-2xl border-[2.5px] transition flex items-center justify-center cursor-pointer select-none ${
-              isSel
-                ? 'bg-[#FFF0F6] border-[#9F133A] shadow-md scale-[1.03]'
-                : 'bg-white border-[#2B2235] hover:bg-[#FFF9FC]'
-            }"
-          >
-            <div class="w-full h-full flex items-center justify-center">
-              ${buildVaginaTypeIllustrationSVG(vType)}
-            </div>
-          </button>
-        `;
-      }).join('');
+      const selType = MY_VAGINA_TYPES.find(v => v.id === myVaginaState.selectedTypeId) || MY_VAGINA_TYPES[0];
+      const activeOuter = myVaginaState.customOuterHex || selType.outer;
+      const activeShade = myVaginaState.customShadeHex || selType.shade;
+
+      if (skinSwatch) skinSwatch.style.background = activeOuter;
+      if (skinSlider && Number(skinSlider.value) !== Number(myVaginaState.skinPct)) {
+        skinSlider.value = myVaginaState.skinPct;
+      }
+
+      if (swatchesRow) {
+        swatchesRow.innerHTML = MY_VAGINA_SKIN_STOPS.map(st => {
+          const isSel = Math.abs(myVaginaState.skinPct - st.pct) <= 4 && !!myVaginaState.customOuterHex;
+          return `
+            <button
+              type="button"
+              onclick="handleMyVaginaSkinSlider(${st.pct})"
+              title="${st.label}"
+              class="w-5 h-5 rounded-full border transition-transform cursor-pointer ${
+                isSel ? 'border-2 border-[#9F133A] scale-115 shadow-xs' : 'border-black/35 hover:scale-110'
+              }"
+              style="background-color: ${st.outer};"
+            ></button>
+          `;
+        }).join('');
+      }
+
+      if (previewStage) {
+        previewStage.innerHTML = buildVaginaTypeIllustrationSVG(selType, {
+          overrideOuter: activeOuter,
+          overrideShade: activeShade
+        });
+      }
+
+      if (gridContainer) {
+        // The 20 app-widget choices keep their original distinct colors as requested!
+        gridContainer.innerHTML = MY_VAGINA_TYPES.map((vType) => {
+          const isSel = vType.id === myVaginaState.selectedTypeId;
+          return `
+            <button
+              type="button"
+              onclick="selectMyVaginaType('${vType.id}', event)"
+              class="aspect-square p-2 sm:p-2.5 rounded-2xl border-[2.5px] transition flex items-center justify-center cursor-pointer select-none ${
+                isSel
+                  ? 'bg-[#FFF0F6] border-[#9F133A] shadow-md scale-[1.03]'
+                  : 'bg-white border-[#2B2235] hover:bg-[#FFF9FC]'
+              }"
+            >
+              <div class="w-full h-full flex items-center justify-center">
+                ${buildVaginaTypeIllustrationSVG(vType)}
+              </div>
+            </button>
+          `;
+        }).join('');
+      }
+
+      // Also update the "How it may look." widget below the anatomy map whenever the user picks a vagina shape or outer skin color!
+      if (typeof renderHowItMayLookWidget === 'function') {
+        renderHowItMayLookWidget();
+      }
     }
 
     function selectMyVaginaType(vId, ev) {
@@ -4798,6 +4915,428 @@
       renderMyVaginaAppsGrid();
     }
     window.selectMyVaginaType = selectMyVaginaType;
+
+    function handleMyVaginaSkinSlider(val) {
+      myVaginaState.skinPct = Math.max(0, Math.min(100, Number(val) || 0));
+      const tone = interpolateMyVaginaSkinTone(myVaginaState.skinPct);
+      myVaginaState.customOuterHex = tone.outer;
+      myVaginaState.customShadeHex = tone.shade;
+      renderMyVaginaAppsGrid();
+    }
+    window.handleMyVaginaSkinSlider = handleMyVaginaSkinSlider;
+
+    // =========================================================================
+    // 3. REUSABLE "HowItLooksStyle1" COMPONENT FOR "How it may look." WIDGET
+    // (Reusable across any disease/condition; configured with Genital Herpes 3-page layout: 1. VAGINA, 2. LIPS, 3. MALE ANATOMY, ombre palette, top connected stepper dots, filter pill + "on my vagina." / "on my lips", custom lesion sticker `./assets/skin_symptoms/herpes_grouped_blisters_1.png`, collapsible callout dropdown, and always-visible red bold sub-line!)
+    // =========================================================================
+    const HOW_IT_LOOKS_CONDITIONS_CATALOG = {
+      std_genital_herpes: {
+        id: 'std_genital_herpes',
+        filterLabel: 'Genital Herpes',
+        filterDotColor: '#DBEAFE',
+        pages: [
+          {
+            id: 'vagina',
+            tabLabel: 'VAGINA',
+            subtitle: 'on my vagina.',
+            color: '#3B36A8',       // Deep Royal Indigo (Ombre Stop 1)
+            dotColor: '#3B36A8',
+            calloutTitle: 'Grouped Blisters',
+            calloutRedLine: 'May be red, itchy, tender, or fluid-filled',
+            calloutExplanation: 'Small clusters of painful fluid-filled blisters or shallow sores on the outer or inner vaginal skin and lower perineum that crust over and heal.'
+          },
+          {
+            id: 'lips',
+            tabLabel: 'LIPS',
+            subtitle: 'on my lips.',
+            color: '#2B7CD3',       // Ocean Blue (Ombre Stop 2)
+            dotColor: '#2B7CD3',
+            calloutTitle: 'Lip Sore',
+            calloutRedLine: 'May be red, tingling, itchy, or crusted',
+            calloutExplanation: 'A small cluster of tingling blisters or a fever blister on the border of the lip that opens into a shallow sore before healing.'
+          },
+          {
+            id: 'male_anatomy',
+            tabLabel: 'MALE ANATOMY',
+            subtitle: 'on male anatomy.',
+            color: '#19C4B8',       // Aqua Teal (Ombre Stop 3)
+            dotColor: '#19C4B8',
+            calloutTitle: 'Grouped Blisters',
+            calloutRedLine: 'May be red, itchy, tender, or fluid-filled',
+            calloutExplanation: 'Small grouped blisters or shallow red sores on the skin that can feel tender or itchy before healing.'
+          }
+        ]
+      }
+    };
+
+    const howItLooksWidgetState = {
+      activePageIdx: 0,
+      isCalloutDropdownOpen: false
+    };
+
+    function setHowItLooksPage(pageIdx, ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      howItLooksWidgetState.activePageIdx = pageIdx;
+      howItLooksWidgetState.isCalloutDropdownOpen = false;
+      renderHowItMayLookWidget();
+    }
+    window.setHowItLooksPage = setHowItLooksPage;
+
+    function toggleHowItLooksCalloutDropdown(ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      howItLooksWidgetState.isCalloutDropdownOpen = !howItLooksWidgetState.isCalloutDropdownOpen;
+      renderHowItMayLookWidget();
+    }
+    window.toggleHowItLooksCalloutDropdown = toggleHowItLooksCalloutDropdown;
+
+    function buildHowItLooksAnatomyStageSVG(condConfig, pageObj, selVaginaType, activeOuterHex, activeShadeHex) {
+      const markerCol = pageObj.dotColor || pageObj.color || '#3B36A8';
+
+      if (pageObj.id === 'vagina') {
+        // Place the user's uploaded lesion sticker (./assets/skin_symptoms/herpes_grouped_blisters_1.png)
+        // in the exact two places shown in the user's drawing:
+        // 1. Upper-right outer labia skin
+        // 2. Bottom perineum skin below the vaginal opening
+        // Plus the matching colored indication marker dot & dotted leader line!
+        const herpesOverlaySvg = `
+          <!-- Cluster 1: Upper-Right Outer Labia Skin (matches user drawing) -->
+          <image
+            href="./assets/skin_symptoms/herpes_grouped_blisters_1.png?v=340"
+            x="7"
+            y="-19"
+            width="16.5"
+            height="17.5"
+            preserveAspectRatio="xMidYMid meet"
+          />
+          <!-- Cluster 2: Lower Bottom Skin Below Opening (matches user drawing) -->
+          <image
+            href="./assets/skin_symptoms/herpes_grouped_blisters_1.png?v=340"
+            x="-7.5"
+            y="25.5"
+            width="16.5"
+            height="17.5"
+            preserveAspectRatio="xMidYMid meet"
+          />
+          <!-- Colored Indication Marker Dot on the Upper-Right Lesion Cluster + Dotted Callout Leader Line -->
+          <circle
+            cx="23.5"
+            cy="-11"
+            r="2.4"
+            fill="${markerCol}"
+            stroke="#FFFFFF"
+            stroke-width="1.1"
+          />
+          <line
+            x1="25.8"
+            y1="-11.5"
+            x2="37"
+            y2="-17"
+            stroke="#141118"
+            stroke-width="1.35"
+            stroke-dasharray="1.8,1.8"
+            stroke-linecap="round"
+          />
+        `;
+
+        return buildVaginaTypeIllustrationSVG(selVaginaType, {
+          overrideOuter: activeOuterHex,
+          overrideShade: activeShadeHex,
+          extraOverlaySvg: herpesOverlaySvg,
+          viewBox: '-38 -39 82 88'
+        });
+      }
+
+      if (pageObj.id === 'lips') {
+        // Clean cartoon mouth/lips illustration matching user's "on my lips" sketch with lesion cluster on right upper lip border + matching blue marker dot & dotted line
+        return `
+          <svg viewBox="-50 -35 104 70" class="w-full h-full select-none overflow-visible">
+            <!-- Upper Lip (Cupid's Bow) -->
+            <path
+              d="M -34 2 C -22 -11, -11 -13, 0 -6 C 11 -13, 22 -11, 34 2 Q 0 5 -34 2 Z"
+              fill="#FFF5F7"
+              stroke="#B91C1C"
+              stroke-width="2.1"
+              stroke-linejoin="round"
+            />
+            <!-- Lower Lip -->
+            <path
+              d="M -34 2 Q 0 5 34 2 C 23 19, -23 19, -34 2 Z"
+              fill="#FFF5F7"
+              stroke="#B91C1C"
+              stroke-width="2.1"
+              stroke-linejoin="round"
+            />
+            <!-- Lip Sore / Grouped Blisters Sticker on Upper-Right Lip Border -->
+            <image
+              href="./assets/skin_symptoms/herpes_grouped_blisters_1.png?v=340"
+              x="16"
+              y="-11"
+              width="15"
+              height="15.5"
+              preserveAspectRatio="xMidYMid meet"
+            />
+            <!-- Matching Indication Marker Dot & Dotted Callout Line -->
+            <circle
+              cx="31"
+              cy="-4"
+              r="2.4"
+              fill="${markerCol}"
+              stroke="#FFFFFF"
+              stroke-width="1.1"
+            />
+            <line
+              x1="33"
+              y1="-5.5"
+              x2="45"
+              y2="-17"
+              stroke="#141118"
+              stroke-width="1.35"
+              stroke-dasharray="1.8,1.8"
+              stroke-linecap="round"
+            />
+          </svg>
+        `;
+      }
+
+      // Page 3: Male Anatomy (Clean educational cartoon outline with grouped blisters cluster + matching aqua marker dot & dotted line)
+      return `
+        <svg viewBox="-46 -40 96 84" class="w-full h-full select-none overflow-visible">
+          <!-- Simple Clean Cartoon Male Anatomy Outline in Selected Outer Skin Tone -->
+          <path
+            d="M -18 -26 C -29 -24, -31 4, -16 10 C -11 12, -9 10, -8 6 M 18 -26 C 29 -24, 31 4, 16 10 C 11 12, 9 10, 8 6"
+            fill="${activeOuterHex}"
+            stroke="#2B1B17"
+            stroke-width="2.2"
+            stroke-linecap="round"
+          />
+          <path
+            d="M -9 -28 L -9 14 C -9 24, 9 24, 9 14 L 9 -28 Z"
+            fill="${activeOuterHex}"
+            stroke="#2B1B17"
+            stroke-width="2.2"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M -10 12 C -12 25, 12 25, 10 12 Z"
+            fill="#E8889E"
+            stroke="#2B1B17"
+            stroke-width="2.1"
+            stroke-linejoin="round"
+          />
+          <!-- Grouped Blisters Sticker on Right Side -->
+          <image
+            href="./assets/skin_symptoms/herpes_grouped_blisters_1.png?v=340"
+            x="1"
+            y="-10"
+            width="16"
+            height="16.5"
+            preserveAspectRatio="xMidYMid meet"
+          />
+          <circle
+            cx="17.5"
+            cy="-2"
+            r="2.4"
+            fill="${markerCol}"
+            stroke="#FFFFFF"
+            stroke-width="1.1"
+          />
+          <line
+            x1="19.8"
+            y1="-3.5"
+            x2="33"
+            y2="-14"
+            stroke="#141118"
+            stroke-width="1.35"
+            stroke-dasharray="1.8,1.8"
+            stroke-linecap="round"
+          />
+        </svg>
+      `;
+    }
+
+    function renderHowItMayLookWidget() {
+      const lookWidget = document.getElementById('HowItMayLookWidget1');
+      if (!lookWidget) return;
+
+      const selVaginaType = MY_VAGINA_TYPES.find(v => v.id === myVaginaState.selectedTypeId) || MY_VAGINA_TYPES[0];
+      const activeOuterHex = myVaginaState.customOuterHex || selVaginaType.outer;
+      const activeShadeHex = myVaginaState.customShadeHex || selVaginaType.shade;
+
+      // Check if any filter with a HowItLooksStyle1 config (such as Genital Herpes) is currently in the first 3 selected choices (or in activeAgeFilters)
+      const activeHerpesFilter = activeAgeFilters.find(f => HOW_IT_LOOKS_CONDITIONS_CATALOG[f.id]);
+
+      if (!activeHerpesFilter) {
+        // Baseline state of "How it may look." when no skin-symptom condition is selected yet:
+        // Displays the user's selected My Vagina illustration (defaulting to the 1st vagina option) with its chosen outer skin tone!
+        lookWidget.innerHTML = `
+          <div class="w-full flex-1 flex flex-col items-center justify-between p-4 sm:p-5">
+            <div class="w-full flex items-center justify-center pt-1">
+              <span class="text-sm sm:text-base font-extrabold text-[#3B36A8] tracking-tight">
+                ${trMyBodyPhrase('on my vagina.')}
+              </span>
+            </div>
+            <div class="w-52 h-56 sm:w-60 sm:h-64 flex items-center justify-center my-auto">
+              ${buildVaginaTypeIllustrationSVG(selVaginaType, {
+                overrideOuter: activeOuterHex,
+                overrideShade: activeShadeHex
+              })}
+            </div>
+            <div class="text-[11px] font-bold text-[#8A5A70] text-center">
+              ${trMyBodyPhrase('Select Genital Herpes in STDs above to inspect How it may look.')}
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      // Render full "HowItLooksStyle1" layout for the active condition (e.g. Genital Herpes)
+      const condConfig = HOW_IT_LOOKS_CONDITIONS_CATALOG[activeHerpesFilter.id];
+      const pages = condConfig.pages;
+      const pageIdx = Math.max(0, Math.min(pages.length - 1, howItLooksWidgetState.activePageIdx));
+      const activePage = pages[pageIdx];
+
+      // 1. Top Stepper Dots Connected by Dashed Lines (Circle ring around the active page's dot!)
+      const topStepperDotsHtml = pages.map((p, idx) => {
+        const isCurrent = idx === pageIdx;
+        const dotCircle = isCurrent
+          ? `
+            <button
+              type="button"
+              onclick="setHowItLooksPage(${idx}, event)"
+              title="${trMyBodyPhrase(p.tabLabel)}"
+              class="w-7 h-7 rounded-full border-2 flex items-center justify-center transition-transform scale-105 cursor-pointer"
+              style="border-color: ${p.color}; background-color: #FFFFFF;"
+            >
+              <span class="w-4 h-4 rounded-full" style="background-color: ${p.color};"></span>
+            </button>
+          `
+          : `
+            <button
+              type="button"
+              onclick="setHowItLooksPage(${idx}, event)"
+              title="${trMyBodyPhrase(p.tabLabel)}"
+              class="w-4 h-4 rounded-full transition-transform hover:scale-115 cursor-pointer"
+              style="background-color: ${p.color};"
+            ></button>
+          `;
+
+        const connectorLine = idx < pages.length - 1
+          ? `<div class="w-8 sm:w-11 border-t-2 border-dashed border-[#8A99AD] mx-1.5"></div>`
+          : '';
+
+        return `
+          <div class="inline-flex items-center">
+            ${dotCircle}
+            ${connectorLine}
+          </div>
+        `;
+      }).join('');
+
+      // 2. Second Row: Active Condition Pill (matching the indicator dot color!) + Colored Subtitle ("on my vagina.", "on my lips.", etc. in the exact same color as the active page dot!)
+      const pillAndSubtitleHtml = `
+        <div class="w-full flex flex-wrap items-center justify-center gap-3 px-3 mt-2">
+          <div
+            onclick="removeAgeFilter('${condConfig.id}', event)"
+            title="Click to remove ${condConfig.filterLabel}"
+            class="px-3 py-1 rounded-xl border border-[#E2E8F0] bg-[#FFF9FC] shadow-2xs inline-flex items-center gap-2 cursor-pointer hover:bg-[#FFF0F6] transition"
+          >
+            <span
+              class="w-3 h-3 rounded-full border border-black/30 shrink-0"
+              style="background: ${activePage.dotColor};"
+            ></span>
+            <span class="text-xs font-extrabold text-[#2B2235]">${trMyBodyPhrase(condConfig.filterLabel)}</span>
+            <span class="text-xs font-extrabold text-[#9F133A]/65 hover:text-[#9F133A] leading-none">×</span>
+          </div>
+          <span
+            class="text-base sm:text-lg font-extrabold tracking-tight"
+            style="color: ${activePage.color};"
+          >
+            ${trMyBodyPhrase(activePage.subtitle)}
+          </span>
+        </div>
+      `;
+
+      // 3. Center Interactive Anatomy & Callout Area:
+      //    - Left/Center: Anatomy SVG (Vagina Option 1 with custom outer skin tone & grouped blisters stickers in the 2 exact locations, or Lips, or Male Anatomy)
+      //    - Right: Collapsible Dropdown Title ("Grouped Blisters ▾" / "Lip Sore ▾"), collapsible explanation paragraph, AND the always-visible bold bright red sub-line ("May be red, itchy, tender, or fluid-filled")!
+      const isExpOpen = !!howItLooksWidgetState.isCalloutDropdownOpen;
+      const centerStageHtml = `
+        <div class="w-full flex-1 grid grid-cols-12 items-center gap-1 px-3 sm:px-4 py-2">
+          <div class="col-span-7 flex items-center justify-center">
+            <div class="w-44 h-48 sm:w-52 sm:h-56 flex items-center justify-center">
+              ${buildHowItLooksAnatomyStageSVG(condConfig, activePage, selVaginaType, activeOuterHex, activeShadeHex)}
+            </div>
+          </div>
+          <div class="col-span-5 flex flex-col items-start justify-center pr-1">
+            <button
+              type="button"
+              onclick="toggleHowItLooksCalloutDropdown(event)"
+              class="inline-flex items-center gap-1.5 text-left font-extrabold text-xs sm:text-sm text-[#141118] hover:text-[#3B36A8] cursor-pointer select-none border-b-2 border-[#141118] pb-0.5"
+            >
+              <span>${trMyBodyPhrase(activePage.calloutTitle)}</span>
+              <span class="text-[11px] font-black">${isExpOpen ? '▾' : '▸'}</span>
+            </button>
+
+            ${
+              isExpOpen
+                ? `<p class="mt-1.5 text-[11px] font-bold text-[#2B2235] leading-snug bg-[#F8FAFC] border border-[#CBD5E1] rounded-xl p-2 shadow-2xs">
+                     ${trMyBodyPhrase(activePage.calloutExplanation)}
+                   </p>`
+                : ''
+            }
+
+            <!-- ALWAYS PRESENT Bold Bright Red Sub-Text Line (Even when dropdown is closed!) -->
+            <p
+              class="mt-1.5 text-[11px] sm:text-xs font-extrabold leading-snug"
+              style="color: #D90429;"
+            >
+              ${trMyBodyPhrase(activePage.calloutRedLine)}
+            </p>
+          </div>
+        </div>
+      `;
+
+      // 4. Bottom Ombre Palette Navigation Bar (3 Tabs for Genital Herpes: VAGINA | LIPS | MALE ANATOMY, with a crisp white rim around the chosen tab!)
+      const bottomTabsHtml = pages.map((p, idx) => {
+        const isCurrent = idx === pageIdx;
+        return `
+          <button
+            type="button"
+            onclick="setHowItLooksPage(${idx}, event)"
+            class="flex-1 h-12 sm:h-13 px-2 flex items-center justify-center text-center font-black uppercase tracking-wider text-xs sm:text-sm text-white transition cursor-pointer select-none ${
+              isCurrent ? 'z-10' : 'opacity-95 hover:opacity-100'
+            }"
+            style="
+              background-color: ${p.color};
+              ${isCurrent ? 'box-shadow: inset 0 0 0 3.5px #FFFFFF, 0 -1px 6px rgba(0,0,0,0.12); border-radius: 6px;' : ''}
+            "
+          >
+            <span class="leading-tight">${trMyBodyPhrase(p.tabLabel)}</span>
+          </button>
+        `;
+      }).join('');
+
+      lookWidget.innerHTML = `
+        <div class="w-full h-full flex flex-col justify-between pt-3.5">
+          <!-- Top Connected Ombre Stepper Dots -->
+          <div class="w-full flex items-center justify-center px-4">
+            ${topStepperDotsHtml}
+          </div>
+
+          <!-- Condition Pill + Colored "on my vagina." / "on my lips." Subtitle -->
+          ${pillAndSubtitleHtml}
+
+          <!-- Center Anatomy + Grouped Blisters Callout Dropdown + Always-Visible Bold Red Sub-Line -->
+          ${centerStageHtml}
+
+          <!-- Bottom Ombre Palette Bar with White Rim on Chosen Page -->
+          <div class="w-full flex items-stretch border-t-2 border-[#2B2235] overflow-hidden">
+            ${bottomTabsHtml}
+          </div>
+        </div>
+      `;
+    }
+    window.HowItLooksStyle1 = renderHowItMayLookWidget;
 
     function toggleFeelLookSettingsDropdown(ev) {
       if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
@@ -4857,8 +5396,12 @@
       const clothLabelEl = document.getElementById('my-char-clothing-label');
       if (clothLabelEl) clothLabelEl.textContent = trMyBodyPhrase('Clothing');
 
+      const vagSkinDialEl = document.getElementById('my-vagina-skin-dial-label');
+      if (vagSkinDialEl) vagSkinDialEl.textContent = trMyBodyPhrase('Vagina Outer Skin Color Dial');
+
       renderMyCharacterControlsAndAvatar();
       renderMyVaginaAppsGrid();
+      renderHowItMayLookWidget();
     }
 
     function renderFirstThreeSelectedChoicesSlots() {
@@ -4902,6 +5445,7 @@
       }
 
       slotsContainer.innerHTML = html;
+      renderHowItMayLookWidget();
     }
 
     function applyMyBodyLanguage(langCode) {
@@ -4920,7 +5464,7 @@
       }
 
       const tlTarget = code === 'prs' ? 'fa' : code === 'rhg' ? 'bn' : code;
-      const cacheKey = `fempowher_mybody_organs_i18n_v339_${tlTarget}`;
+      const cacheKey = `fempowher_mybody_organs_i18n_v340_${tlTarget}`;
       try {
         const cached = localStorage.getItem(cacheKey);
         if (cached) {
@@ -4970,7 +5514,22 @@
         'No Hair',
         'Clothing',
         'Blue Top & Office Pants',
-        'Naked Baseline'
+        'Naked Baseline',
+        'Vagina Outer Skin Color Dial',
+        'on my vagina.',
+        'on my lips.',
+        'on male anatomy.',
+        'VAGINA',
+        'LIPS',
+        'MALE ANATOMY',
+        'Grouped Blisters',
+        'Lip Sore',
+        'May be red, itchy, tender, or fluid-filled',
+        'May be red, tingling, itchy, or crusted',
+        'Small clusters of painful fluid-filled blisters or shallow sores on the outer or inner vaginal skin and lower perineum that crust over and heal.',
+        'A small cluster of tingling blisters or a fever blister on the border of the lip that opens into a shallow sore before healing.',
+        'Small grouped blisters or shallow red sores on the skin that can feel tender or itchy before healing.',
+        'Select Genital Herpes in STDs above to inspect How it may look.'
       ];
       for (const def of Object.values(ORGAN_DEFS)) {
         if (def.name && !phrases.includes(def.name)) phrases.push(def.name);

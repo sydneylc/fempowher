@@ -13,47 +13,47 @@ import {
   renderSmallScreenIconSvg,
   renderSubpageBackButton,
   renderEducationIssueCards
-} from './pages/PregnancyHomePage.js?v=339';
+} from './pages/PregnancyHomePage.js?v=340';
 
 import {
   IamPregALHomePageStyle
-} from './pages/PregnancyAfterLossHomePage.js?v=339';
+} from './pages/PregnancyAfterLossHomePage.js?v=340';
 
 import {
   FlyerSTDstyleCartoonCaller1
-} from './pages/TrichomonasHomePage1.js?v=339';
+} from './pages/TrichomonasHomePage1.js?v=340';
 
 import {
   UseWikiStateMap1,
   loadWorldAndSubdivisionsSvgData
-} from './data/naturalEarthVectorLoader.js?v=339';
+} from './data/naturalEarthVectorLoader.js?v=340';
 
 import {
   SmartSearchBtn1,
   findClosestGeoPlace,
   consumePendingEducationSubPage
-} from './pages/SmartSearchBtn1.js?v=339';
+} from './pages/SmartSearchBtn1.js?v=340';
 
 import {
   MyFutureHomePageButtons1
-} from './pages/FamilyPlanningHomePage1.js?v=339';
+} from './pages/FamilyPlanningHomePage1.js?v=340';
 
 import {
   renderFavoriteStarIcon,
   renderNeonPinkHeartLockIcon,
   loadProfileFavoritesState,
   saveProfileFavoritesState
-} from './pages/YourProfileHomePage1.js?v=339';
+} from './pages/YourProfileHomePage1.js?v=340';
 
 import {
   renderGearHeartIcon
-} from './data/cycleCalendarData.js?v=339';
+} from './data/cycleCalendarData.js?v=340';
 
 import {
   resolveUserNationVariables,
   getBeingAWomanContent,
   NATION_TO_DEMONYM_MAP
-} from './data/beingAWomanData.js?v=339';
+} from './data/beingAWomanData.js?v=340';
 
 // ============================================================================
 // MASTER CATALOG OF NAMED FEMPOWHER VARIABLES (For Reference & Prompting)
@@ -103,6 +103,12 @@ export const FEMPOWHER_VARIABLES_CATALOG = {
     source: 'src/pages/TrichomonasHomePage1.js',
     description:
       'Illustrated colorful health flyer template with custom sticker cartoons, Listen Aloud buttons, and nearest clinic link.'
+  },
+  HowItLooksStyle1: {
+    name: 'HowItLooksStyle1',
+    source: 'MyBodyInteractiveHomePage1.html (HOW_IT_LOOKS_CONDITIONS_CATALOG & renderHowItMayLookWidget)',
+    description:
+      'Reusable multi-page "How it may look." skin & surface symptom widget style featuring top connected ombre stepper dots (with outer ring on chosen page), active filter pill + colored "on my vagina." / "on my lips." subtitle, custom lesion/rash sticker overlay on the user’s selected My Vagina shape & outer skin tone, dotted callout leader line with matching colored indicator dot, collapsible explanation dropdown ("Grouped Blisters ▸"), always-visible bold bright red sub-line ("May be red, itchy, tender..."), and bottom ombre navigation tabs with white rim on chosen page.'
   },
 
   // 3. Reusable Vector Map Geometry Insert

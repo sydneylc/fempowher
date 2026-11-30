@@ -83,8 +83,8 @@
   <div id="MyBodyHomePageList1" class="max-w-7xl mx-auto space-y-4">
     <!-- 1 & 2 Unified: InteractiveAgeCarousel1 (Includes InteractiveTopSettings1 title & 6 straight-line state buttons right above "My Body at {age}" + Heart Dial + Carousel) -->
     <div id="InteractiveAgeCarousel1" data-piece-name="InteractiveAgeCarousel1" class="bg-[var(--card,#ffffff)] border border-[var(--border,#e5dce8)] rounded-2xl p-4 shadow-sm space-y-3">
-      <!-- Top Title + 6 State Buttons in One Straight Horizontal Row Above "My Body at __" -->
-      <div id="InteractiveTopSettings1" data-piece-name="InteractiveTopSettings1" class="pb-3 border-b border-[#F3C8DA] space-y-2.5">
+      <!-- Top Title + 4 Mode Buttons in One Straight Horizontal Row -->
+      <div id="InteractiveTopSettings1" data-piece-name="InteractiveTopSettings1" class="space-y-2.5">
         <h1 class="text-base sm:text-lg md:text-xl font-extrabold tracking-tight text-center text-[#9F133A]">
           FemPowHer’s Interactive Female Reproductive System
         </h1>
@@ -106,6 +106,8 @@
         </div>
       </div>
 
+      <!-- Age Dial + Age Carousel Wrapper: Hidden in Baseline mode; shown when Natural Cycles & Processes, Conditions & Injuries, or User's Body is selected! -->
+      <div id="AgeCarouselModeWrapper1" class="hidden space-y-3 pt-3 border-t border-[#F3C8DA]">
       <!-- Header row with live "My Body at {age}" title & optional attach-to-age toggle -->
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div class="flex flex-wrap items-center gap-2.5">
@@ -215,6 +217,7 @@
         >
           Clear all ×
         </button>
+      </div>
       </div>
     </div>
 
@@ -1856,6 +1859,29 @@
       animFrameId = requestAnimationFrame(step);
     }
 
+    let activeTopModeTab = 'baseline';
+
+    function syncTopModeTabUI() {
+      const carouselWrapper = document.getElementById('AgeCarouselModeWrapper1');
+      const isBaselineMode = activeTopModeTab === 'baseline';
+      if (carouselWrapper) {
+        carouselWrapper.classList.toggle('hidden', isBaselineMode);
+      }
+      document.querySelectorAll('#preset-buttons button').forEach(btn => {
+        if (btn.id === 'preset-' + activeTopModeTab) {
+          btn.className = "w-full px-2.5 py-2 rounded-xl text-[11px] sm:text-xs font-extrabold border transition text-center truncate bg-pink-600 text-white border-pink-600 shadow-sm cursor-pointer";
+        } else {
+          btn.className = "w-full px-2.5 py-2 rounded-xl text-[11px] sm:text-xs font-extrabold border border-[var(--border,#dfd5e4)] hover:bg-pink-50/60 transition text-center truncate cursor-pointer";
+        }
+      });
+      if (!isBaselineMode) {
+        setTimeout(() => {
+          if (typeof scrollCarouselToBracket === 'function') scrollCarouselToBracket(currentBracketIndex, true);
+          if (typeof scrollDialViewportToPercent === 'function') scrollDialViewportToPercent(currentAgePercent, true);
+        }, 25);
+      }
+    }
+
     function syncMyBodyUsernameButtonLabel() {
       const labelEl = document.getElementById('preset-user-body-label');
       if (!labelEl) return;
@@ -1874,8 +1900,13 @@
 
     // Smoothly interpolate all organs to a single target preset (top preset bar)
     function applyPreset(presetName, options = { fromCarouselFilter: false }) {
+      if (!options.fromCarouselFilter && ['baseline', 'natural_cycles', 'conditions_injuries', 'user_body'].includes(presetName)) {
+        activeTopModeTab = presetName;
+      }
       currentPreset = presetName;
       syncMyBodyUsernameButtonLabel();
+      syncTopModeTabUI();
+
       if (!options.fromCarouselFilter && presetName === 'baseline') {
         activeAgeFilters = [];
         activeAgeButtonId = null;
@@ -1884,13 +1915,10 @@
         renderAgeCarouselColumns();
         updateAttachedBadge();
       }
-      document.querySelectorAll('#preset-buttons button').forEach(btn => {
-        if (btn.id === 'preset-' + presetName) {
-          btn.className = "w-full px-2.5 py-2 rounded-xl text-[11px] sm:text-xs font-extrabold border transition text-center truncate bg-pink-600 text-white border-pink-600 shadow-sm cursor-pointer";
-        } else {
-          btn.className = "w-full px-2.5 py-2 rounded-xl text-[11px] sm:text-xs font-extrabold border border-[var(--border,#dfd5e4)] hover:bg-pink-50/60 transition text-center truncate cursor-pointer";
-        }
-      });
+
+      if (typeof renderFirstThreeSelectedChoicesSlots === 'function') renderFirstThreeSelectedChoicesSlots();
+      if (typeof renderMyCharacterControlsAndAvatar === 'function') renderMyCharacterControlsAndAvatar();
+      if (typeof renderHowItMayLookWidget === 'function') renderHowItMayLookWidget();
 
       syncPregnancyComponentsForActiveFilters();
       syncConceptionComponentsForActiveFilters();
@@ -1924,7 +1952,7 @@
       }
 
       if (activeAgeFilters.length === 0) {
-        currentPreset = 'baseline';
+        currentPreset = activeTopModeTab || 'baseline';
         activeAgeButtonId = null;
         activeAgeButtonLabel = null;
       } else {
@@ -1947,14 +1975,7 @@
 
       syncPregnancyComponentsForActiveFilters();
       syncConceptionComponentsForActiveFilters();
-
-      document.querySelectorAll('#preset-buttons button').forEach(btn => {
-        if (btn.id === 'preset-' + currentPreset) {
-          btn.className = "w-full px-2 py-2 rounded-xl text-[11px] sm:text-xs font-semibold border transition text-center truncate bg-pink-600 text-white border-pink-600 shadow-sm";
-        } else {
-          btn.className = "w-full px-2 py-2 rounded-xl text-[11px] sm:text-xs font-semibold border border-[var(--border,#dfd5e4)] hover:bg-pink-50/60 transition text-center truncate";
-        }
-      });
+      syncTopModeTabUI();
 
       animateToTargetOrganState(targetState);
     }
@@ -4449,11 +4470,15 @@
 
       const feelWidget = document.getElementById('HowItMayFeelWidget1');
       if (feelWidget) {
-        feelWidget.innerHTML = `
-          <div class="w-full h-full flex flex-col items-center justify-center">
-            ${buildMyCharacterLadySVG(myCharacterState, { maxHeight: '390px', dressed: isDressedNow })}
-          </div>
-        `;
+        if (activeTopModeTab === 'baseline' && selectedOrgan && typeof buildBaselineHowItMayFeelOrganHTML === 'function' && ORGAN_DEFS[selectedOrgan]) {
+          feelWidget.innerHTML = buildBaselineHowItMayFeelOrganHTML(selectedOrgan, isDressedNow);
+        } else {
+          feelWidget.innerHTML = `
+            <div class="w-full h-full flex flex-col items-center justify-center">
+              ${buildMyCharacterLadySVG(myCharacterState, { maxHeight: '390px', dressed: isDressedNow })}
+            </div>
+          `;
+        }
       }
     }
 
@@ -5310,7 +5335,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=348"
+              href="./assets/skin_symptoms/${assetFile}?v=349"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -5510,6 +5535,484 @@
       `;
     }
 
+    const BASELINE_ORGAN_EXPLORER_CATALOG = {
+      labia_minora: {
+        id: 'labia_minora',
+        isVaginaZoom: true,
+        lookSubtitle: 'on my vagina.',
+        lookTitle: 'Inner Labia',
+        lookRedLine: 'Protects vaginal & urethral openings',
+        lookExplanation: 'Two soft, hairless inner skin folds (Slug 3 & Slug 4) inside the outer lips that cushion, moisturize, and protect your vaginal opening and urethral opening.',
+        vagDotX: 39.2,
+        vagDotY: 29.8,
+        charPinX: 31.0,
+        charPinY: 42.8,
+        feelRedLine: 'Soft, warm, sensitive inner skin folds',
+        feelExplanation: 'Located between your legs inside the outer labia. These soft inner folds feel smooth, warm, and naturally moist to protect the opening to your vagina.'
+      },
+      labia_majora: {
+        id: 'labia_majora',
+        isVaginaZoom: true,
+        lookSubtitle: 'on my vagina.',
+        lookTitle: 'Outer Labia',
+        lookRedLine: 'Cushions & shields inner vulva folds',
+        lookExplanation: 'Two rounded outer cushions of skin and protective fat (Slug 1 & Slug 2) that surround and shield all the delicate inner parts of your vulva.',
+        vagDotX: 46.5,
+        vagDotY: 27.5,
+        charPinX: 31.0,
+        charPinY: 42.6,
+        feelRedLine: 'Plump outer protective skin cushions',
+        feelExplanation: 'Located on the outside between your thighs, acting like two soft pillows that cushion your pelvic bone and protect the inner folds from friction.'
+      },
+      clitoris: {
+        id: 'clitoris',
+        isVaginaZoom: true,
+        lookSubtitle: 'on my vagina.',
+        lookTitle: 'Clitoris',
+        lookRedLine: 'Pleasure center with thousands of nerves',
+        lookExplanation: 'A small, sensitive round pearl at the top where the inner folds meet, packed with thousands of nerve endings whose purpose is sexual pleasure.',
+        vagDotX: 32.5,
+        vagDotY: 13.5,
+        charPinX: 31.0,
+        charPinY: 41.8,
+        feelRedLine: 'Very sensitive touch & pleasure pearl',
+        feelExplanation: 'Sits at the very top of your inner folds under a soft hood of skin. Because it has thousands of nerve endings, gentle touch feels very sensitive.'
+      },
+      vaginal_opening: {
+        id: 'vaginal_opening',
+        isVaginaZoom: true,
+        lookSubtitle: 'on my vagina.',
+        lookTitle: 'Vaginal Opening',
+        lookRedLine: 'Entrance for period flow & childbirth',
+        lookExplanation: 'The stretchy lower entrance to the vaginal canal between the inner folds that lets menstrual blood flow out and stretches open for intimacy or birth.',
+        vagDotX: 34.2,
+        vagDotY: 41.5,
+        charPinX: 31.0,
+        charPinY: 43.2,
+        feelRedLine: 'Stretchy muscular entrance between folds',
+        feelExplanation: 'Sits at the lower center between your inner labia folds and gently relaxes and stretches open when needed.'
+      },
+      uterus: {
+        id: 'uterus',
+        isVaginaZoom: false,
+        lookSubtitle: 'in my body.',
+        lookTitle: 'Uterus',
+        lookRedLine: 'Holds & nourishes a growing baby',
+        lookExplanation: 'A strong, hollow, pear-shaped muscular organ (the womb) in the center of your pelvis that holds and protects a baby during pregnancy and contracts during periods.',
+        charPinX: 31.0,
+        charPinY: 37.2,
+        feelRedLine: 'Deep in lower belly; cramps on periods',
+        feelExplanation: 'Sits deep inside your lower pelvis behind your bladder. You usually do not feel it day-to-day, except as gentle squeezing or cramping during your period or pregnancy.'
+      },
+      endometrium: {
+        id: 'endometrium',
+        isVaginaZoom: false,
+        lookSubtitle: 'in my body.',
+        lookTitle: 'Uterine Lining',
+        lookRedLine: 'Cushions a pregnancy or sheds as period',
+        lookExplanation: 'The soft, blood-rich inner blanket lining the inside wall of the uterus. Each month it thickens to welcome a fertilized egg, or sheds as your period flow.',
+        charPinX: 31.0,
+        charPinY: 37.5,
+        feelRedLine: 'Inside the womb; sheds as menstrual flow',
+        feelExplanation: 'Lines the inside of your uterus in the lower belly. When it sheds during menstruation, you feel warm period blood flowing out through the vagina.'
+      },
+      cervix: {
+        id: 'cervix',
+        isVaginaZoom: false,
+        lookSubtitle: 'in my body.',
+        lookTitle: 'Cervix',
+        lookRedLine: 'Gate between the uterus & vaginal canal',
+        lookExplanation: 'The firm, rounded lower neck of the uterus with a tiny center tunnel that keeps the womb closed and protected, and opens wide during childbirth.',
+        charPinX: 31.0,
+        charPinY: 39.2,
+        feelRedLine: 'Firm round dimple at top of vaginal canal',
+        feelExplanation: 'Sits at the very top of the vaginal canal like a firm, smooth nose-tip with a tiny dimple in the center.'
+      },
+      vaginal_canal: {
+        id: 'vaginal_canal',
+        isVaginaZoom: false,
+        lookSubtitle: 'in my body.',
+        lookTitle: 'Vaginal Canal',
+        lookRedLine: 'Stretchy tunnel connecting womb to outside',
+        lookExplanation: 'A muscular tunnel with soft stretchy ridges (rugae) that connects the cervix at the bottom of the uterus to the outside of the body.',
+        charPinX: 31.0,
+        charPinY: 41.0,
+        feelRedLine: 'Warm, stretchy internal muscular tunnel',
+        feelExplanation: 'Extends upward inside your lower pelvis from the vaginal opening to the cervix, lined with soft ridges that stretch and clean themselves naturally.'
+      },
+      ovaries: {
+        id: 'ovaries',
+        isVaginaZoom: false,
+        lookSubtitle: 'in my body.',
+        lookTitle: 'Ovaries & Follicles',
+        lookRedLine: 'Stores eggs & makes female hormones',
+        lookExplanation: 'Two oval organs on the left and right of the uterus that hold tiny fluid-filled sacs (follicles) containing your eggs and release estrogen and progesterone.',
+        charPinX: 27.6,
+        charPinY: 37.2,
+        feelRedLine: 'Left & right lower pelvis; ovulation twinge',
+        feelExplanation: 'Sit on the left and right sides of your lower belly. Around the middle of your cycle, you may feel a quick pinch on one side when an ovary releases an egg.'
+      },
+      egg_ovum: {
+        id: 'egg_ovum',
+        isVaginaZoom: false,
+        lookSubtitle: 'in my body.',
+        lookTitle: 'Egg / Ovum',
+        lookRedLine: 'Female cell that can start a pregnancy',
+        lookExplanation: 'The tiny female reproductive cell stored inside your ovaries that carries half the genetic code needed to create a new human life if fertilized by sperm.',
+        charPinX: 27.6,
+        charPinY: 37.2,
+        feelRedLine: 'Microscopic cell released once a cycle',
+        feelExplanation: 'Stored safely inside your ovaries and released into the fallopian tube during ovulation each cycle.'
+      },
+      fallopian_tubes: {
+        id: 'fallopian_tubes',
+        isVaginaZoom: false,
+        lookSubtitle: 'in my body.',
+        lookTitle: 'Fallopian Tubes',
+        lookRedLine: 'Catches the egg & guides it to the womb',
+        lookExplanation: 'Two narrow tunnels on each side of the uterus with soft finger-like ends (fimbriae) that gently sweep up a released egg and carry it toward the uterus.',
+        charPinX: 28.2,
+        charPinY: 36.4,
+        feelRedLine: 'Delicate pathways on each side of womb',
+        feelExplanation: 'Reach out from the top left and right corners of your uterus in your lower pelvis to catch an egg when you ovulate.'
+      },
+      breasts: {
+        id: 'breasts',
+        isVaginaZoom: false,
+        lookSubtitle: 'in my body.',
+        lookTitle: 'Breasts',
+        lookRedLine: 'Protects milk glands & nourishes babies',
+        lookExplanation: 'Two soft external chest organs made of protective fat, connective tissue, and milk-making glands resting over your chest muscles.',
+        charPinX: 27.5,
+        charPinY: 25.0,
+        feelRedLine: 'Soft chest tissue; may feel tender on cycles',
+        feelExplanation: 'Sit on the front of your chest. Hormone shifts before your period or during pregnancy can make them feel fuller or slightly tender.'
+      },
+      areolas: {
+        id: 'areolas',
+        isVaginaZoom: false,
+        lookSubtitle: 'in my body.',
+        lookTitle: 'Areolas & Nipples',
+        lookRedLine: 'Delivers breast milk & protects nipple skin',
+        lookExplanation: 'The circular pigmented skin surrounding the central nipple on each breast, containing tiny natural oil glands that protect the skin and openings for milk ducts.',
+        charPinX: 28.0,
+        charPinY: 25.2,
+        feelRedLine: 'Sensitive center of each breast',
+        feelExplanation: 'Sit at the center of each breast and respond to touch, cold temperatures, hormones, and nursing.'
+      },
+      mammary_glands: {
+        id: 'mammary_glands',
+        isVaginaZoom: false,
+        lookSubtitle: 'in my body.',
+        lookTitle: 'Mammary Glands',
+        lookRedLine: 'Makes & carries breast milk to the nipple',
+        lookExplanation: 'Small flower-like clusters of glands inside the breasts that produce milk, connected by tiny tubes (milk ducts) that carry milk to the nipple.',
+        charPinX: 27.2,
+        charPinY: 24.6,
+        feelRedLine: 'Inside the breasts; feels fuller with milk',
+        feelExplanation: 'Tucked inside your breasts like tiny clusters of grapes that blossom and fill with warm milk during pregnancy and breastfeeding.'
+      }
+    };
+
+    let isBaselineFeelDropdownOpen = false;
+    function toggleBaselineFeelCalloutDropdown(ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      isBaselineFeelDropdownOpen = !isBaselineFeelDropdownOpen;
+      renderMyCharacterControlsAndAvatar();
+    }
+    window.toggleBaselineFeelCalloutDropdown = toggleBaselineFeelCalloutDropdown;
+
+    function buildBaselineHowItMayFeelOrganHTML(organId, isDressedNow) {
+      const def = ORGAN_DEFS[organId];
+      const info = BASELINE_ORGAN_EXPLORER_CATALOG[organId] || {
+        lookTitle: def?.shortName || def?.name || 'Organ',
+        charPinX: 31.0,
+        charPinY: 38.0,
+        feelRedLine: 'Located inside your reproductive system',
+        feelExplanation: def?.desc || ''
+      };
+      const dotCol = (organState[organId] && organState[organId].color) || def?.color || '#CF366C';
+      const rawCharSvg = buildMyCharacterLadySVG(myCharacterState, { maxHeight: '380px', dressed: isDressedNow });
+      const calloutX = 54.5;
+      const calloutY = 23.0;
+      const topPct = ((calloutY / 68) * 100).toFixed(2);
+      const leftPct = (calloutX + 0.4).toFixed(2);
+
+      return `
+        <div class="w-full h-full flex flex-col justify-between pt-2">
+          <!-- Top Selected Organ Pill + "in my body." -->
+          <div class="w-full flex flex-wrap items-center justify-center gap-2.5 px-3">
+            <div
+              onclick="clearSelectedOrganCard(event)"
+              title="Click to deselect ${info.lookTitle}"
+              class="px-3.5 py-0.5 rounded-2xl border-2 border-[#2B2235] bg-white shadow-2xs inline-flex items-center gap-2 cursor-pointer hover:bg-[#FFF0F6] transition"
+            >
+              <span
+                class="w-3.5 h-3.5 rounded-full shrink-0"
+                style="background: ${dotCol}; border: 1.5px solid #2B2235;"
+              ></span>
+              <span class="text-xs sm:text-sm font-extrabold text-[#2B2235]">${trMyBodyPhrase(info.lookTitle)}</span>
+              <span class="text-xs sm:text-sm font-extrabold text-[#CD5C78] hover:text-[#9F133A] leading-none">×</span>
+            </div>
+            <span class="text-base sm:text-lg font-extrabold tracking-tight text-[#9F133A]">
+              ${trMyBodyPhrase('in my body.')}
+            </span>
+          </div>
+
+          <!-- My Character Avatar with Glowing Organ Pointer & HowItLooksStyle1-Matched Callout -->
+          <div class="w-full flex-1 flex items-center justify-center px-1 sm:px-2 py-0">
+            <div class="relative w-full max-w-[540px] mx-auto" style="aspect-ratio: 100 / 68;">
+              <svg viewBox="0 0 100 68" class="w-full h-full select-none overflow-visible block">
+                <svg x="3" y="1" width="54" height="66" viewBox="0 0 240 460" overflow="visible">
+                  ${rawCharSvg.replace(/<svg[^>]*>|<\/svg>/g, '')}
+                </svg>
+                <!-- Translucent Dotted Leader Line from Organ Location on My Character to Callout Title -->
+                <line
+                  x1="${info.charPinX}"
+                  y1="${info.charPinY}"
+                  x2="${calloutX}"
+                  y2="${calloutY}"
+                  stroke="#141118"
+                  stroke-opacity="0.36"
+                  stroke-width="0.75"
+                  stroke-dasharray="1.4,1.6"
+                  stroke-linecap="round"
+                />
+                <!-- Pulsing Organ Location Dot on My Character -->
+                <circle
+                  cx="${info.charPinX}"
+                  cy="${info.charPinY}"
+                  r="2.4"
+                  fill="${dotCol}"
+                  fill-opacity="0.28"
+                />
+                <circle
+                  cx="${info.charPinX}"
+                  cy="${info.charPinY}"
+                  r="1.25"
+                  fill="${dotCol}"
+                  stroke="#FFFFFF"
+                  stroke-width="0.55"
+                />
+              </svg>
+
+              <!-- Callout Directly at End of Dotted Line (No Outer Bubble; White Background Only on Text Below Header!) -->
+              <div
+                class="absolute z-20 inline-flex flex-col items-start"
+                style="left: ${leftPct}%; top: ${topPct}%; transform: translateY(-10px);"
+              >
+                <button
+                  type="button"
+                  onclick="toggleBaselineFeelCalloutDropdown(event)"
+                  class="inline-flex items-center gap-1.5 whitespace-nowrap text-left font-extrabold text-xs sm:text-[14px] text-[#141118] hover:text-[#9F133A] cursor-pointer select-none border-b-2 border-[#141118] pb-0.5 leading-tight bg-transparent"
+                >
+                  <span>${trMyBodyPhrase(info.lookTitle)}</span>
+                  <span class="text-[11px] font-black shrink-0">${isBaselineFeelDropdownOpen ? '▾' : '▸'}</span>
+                </button>
+
+                ${
+                  isBaselineFeelDropdownOpen
+                    ? `<p
+                         class="mt-1 text-[11px] font-bold text-[#2B2235] leading-snug px-1 py-0.5 rounded-xs"
+                         style="width: 0; min-width: 100%; background-color: rgba(255, 255, 255, 0.96);"
+                       >
+                         ${trMyBodyPhrase(info.feelExplanation)}
+                       </p>`
+                    : ''
+                }
+
+                <p
+                  class="mt-1 text-[11px] sm:text-xs font-extrabold leading-snug px-0.5 rounded-xs"
+                  style="color: #D90429; width: 0; min-width: 100%; background-color: rgba(255, 255, 255, 0.96);"
+                >
+                  ${trMyBodyPhrase(info.feelRedLine)}
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function buildZoomedBaselineOrganStageSVG(organId, info, dotCol, selVaginaType, activeOuterHex, activeShadeHex) {
+      const calloutX = 56.4;
+      const calloutY = 18.2;
+
+      if (info.isVaginaZoom) {
+        const swatchUnderlay = buildVaginaSurroundingSwatchAndThighLinesSVG(activeOuterHex);
+        const rawVaginaSvg = buildVaginaTypeIllustrationSVG(selVaginaType, {
+          overrideOuter: activeOuterHex,
+          overrideShade: activeShadeHex,
+          extraUnderlaySvg: swatchUnderlay,
+          viewBox: '-40 -33.5 80 68'
+        });
+        const dx1 = info.vagDotX || 39.2;
+        const dy1 = info.vagDotY || 29.8;
+        return `
+          <svg viewBox="0 0 100 66" class="w-full h-full select-none overflow-visible block">
+            <svg x="-1" y="0.2" width="66" height="65.6" viewBox="-40 -33.5 80 68" overflow="visible">
+              ${rawVaginaSvg.replace(/<svg[^>]*>|<\/svg>/g, '')}
+            </svg>
+            <line
+              x1="${dx1}"
+              y1="${dy1}"
+              x2="${calloutX}"
+              y2="${calloutY}"
+              stroke="#141118"
+              stroke-opacity="0.34"
+              stroke-width="0.72"
+              stroke-dasharray="1.4,1.6"
+              stroke-linecap="round"
+            />
+            <circle
+              cx="${dx1}"
+              cy="${dy1}"
+              r="1.15"
+              fill="${dotCol}"
+              stroke="#2B2235"
+              stroke-width="0.48"
+            />
+          </svg>
+        `;
+      }
+
+      // Internal Pelvic or Chest Organ Zoomed-In 3D Close-Up Illustration
+      let organCloseUpArt = '';
+      let pinX = 41.5;
+      let pinY = 27.5;
+
+      if (organId === 'uterus' || organId === 'endometrium') {
+        const isLiningFocus = organId === 'endometrium';
+        pinX = isLiningFocus ? 35.5 : 43.0;
+        pinY = isLiningFocus ? 28.0 : 24.5;
+        organCloseUpArt = `
+          <g transform="translate(31, 33) scale(0.95)">
+            <!-- Outer Pear-Shaped Muscular Uterus (Myometrium & Fundus Dome) -->
+            <path
+              d="M -18 -17 C -16 -27, 16 -27, 18 -17 C 21 -6, 12 9, 6 22 L -6 22 C -12 9, -21 -6, -18 -17 Z"
+              fill="#F8B4C8"
+              stroke="#B81D5B"
+              stroke-width="1.35"
+              stroke-linejoin="round"
+            />
+            <!-- Blood-Rich Inner Uterine Lining (Endometrium) & Triangular Cavity -->
+            <path
+              d="M -11 -13 C -6 -16, 6 -16, 11 -13 C 9 -3, 5 8, 2.5 19 L -2.5 19 C -5 8, -9 -3, -11 -13 Z"
+              fill="${isLiningFocus ? '#D61F3C' : '#E65C7B'}"
+              stroke="#880E25"
+              stroke-width="1.15"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M -6 -10 L 6 -10 L 0 12 Z"
+              fill="#7A0B20"
+              opacity="0.75"
+            />
+          </g>
+        `;
+      } else if (organId === 'cervix' || organId === 'vaginal_canal') {
+        const isCervix = organId === 'cervix';
+        pinX = isCervix ? 36.5 : 37.5;
+        pinY = isCervix ? 23.0 : 38.0;
+        organCloseUpArt = `
+          <g transform="translate(31, 33) scale(0.95)">
+            <!-- Lower Uterus & Rounded Cervix Neck -->
+            <path
+              d="M -12 -22 C -12 -12, -8 -4, -7 1 C -6 6, 6 6, 7 1 C 8 -4, 12 -12, 12 -22 Z"
+              fill="#F2849E"
+              stroke="#9E1933"
+              stroke-width="1.3"
+            />
+            <!-- Vaginal Canal with Soft Stretchy Rugae Ridges -->
+            <path
+              d="M -9 0 C -11 10, -10 20, -8 27 L 8 27 C 10 20, 11 10, 9 0 Z"
+              fill="#F9A8B8"
+              stroke="#C93320"
+              stroke-width="1.3"
+            />
+            <!-- Cervical Canal Dimple & Stretchy Rugae Folds -->
+            <line x1="0" y1="-15" x2="0" y2="3" stroke="#7A0B20" stroke-width="1.6" stroke-linecap="round" />
+            <path d="M -6 8 Q 0 11 6 8 M -7 14 Q 0 17 7 14 M -6 20 Q 0 23 6 20" fill="none" stroke="#C93320" stroke-width="0.95" stroke-linecap="round" />
+          </g>
+        `;
+      } else if (organId === 'ovaries' || organId === 'egg_ovum' || organId === 'fallopian_tubes') {
+        pinX = organId === 'fallopian_tubes' ? 38.0 : 41.5;
+        pinY = organId === 'fallopian_tubes' ? 20.0 : 33.5;
+        organCloseUpArt = `
+          <g transform="translate(31, 34) scale(0.96)">
+            <!-- Fallopian Tube Arch & Finger-Like Fimbriae -->
+            <path
+              d="M -22 -6 C -14 -20, 8 -22, 18 -10 C 21 -6, 20 0, 15 3 C 12 -1, 14 -6, 9 -10 C 1 -15, -12 -13, -18 -2 Z"
+              fill="#E06C9F"
+              stroke="#9A1148"
+              stroke-width="1.25"
+              stroke-linejoin="round"
+            />
+            <!-- Oval Ovary with Developing Follicles & Golden Egg/Ovum -->
+            <ellipse cx="4" cy="4" rx="14" ry="10.5" fill="#FDE2CF" stroke="#E05A47" stroke-width="1.3" />
+            <circle cx="-3" cy="2" r="3.2" fill="#FFF0F5" stroke="#E05A47" stroke-width="0.85" />
+            <circle cx="2" cy="8" r="4.0" fill="#FFF0F5" stroke="#E05A47" stroke-width="0.9" />
+            <!-- Mature Follicle & Golden Egg / Ovum -->
+            <circle cx="9.5" cy="2.5" r="5.2" fill="#FFF8DC" stroke="#F48C06" stroke-width="1.0" />
+            <circle cx="9.8" cy="2.5" r="2.3" fill="#FFB703" stroke="#D97706" stroke-width="0.8" />
+          </g>
+        `;
+      } else {
+        // Breasts, Areolas, Mammary Glands Zoomed-In Cross-Section / Anatomy View
+        pinX = organId === 'areolas' ? 42.5 : 37.5;
+        pinY = organId === 'areolas' ? 33.5 : 27.5;
+        organCloseUpArt = `
+          <g transform="translate(31, 33) scale(0.95)">
+            <!-- Rounded Breast Contour -->
+            <path
+              d="M -16 -22 C 6 -22, 22 -11, 22 0 C 22 12, 6 22, -16 22 Z"
+              fill="#FFE5D9"
+              stroke="#D96B70"
+              stroke-width="1.3"
+            />
+            <!-- Grape-Like Mammary Gland Lobules & Milk Ducts Converging to Nipple -->
+            <g fill="#FFB703" stroke="#FB8500" stroke-width="0.8" opacity="0.9">
+              <circle cx="-4" cy="-10" r="3.8" />
+              <circle cx="1" cy="-12" r="3.2" />
+              <circle cx="-6" cy="0" r="4.2" />
+              <circle cx="0" cy="1" r="3.4" />
+              <circle cx="-4" cy="10" r="3.8" />
+              <circle cx="1" cy="11" r="3.2" />
+            </g>
+            <path d="M 3 -10 Q 12 -4 19 0 M 3 0 L 19 0 M 3 10 Q 12 4 19 0" fill="none" stroke="#FB8500" stroke-width="1.1" stroke-linecap="round" />
+            <!-- Areola & Nipple -->
+            <ellipse cx="19.5" cy="0" rx="3.2" ry="6.8" fill="#D96B70" stroke="#B5485D" stroke-width="1.0" />
+            <circle cx="22.2" cy="0" r="2.1" fill="#B5485D" />
+          </g>
+        `;
+      }
+
+      return `
+        <svg viewBox="0 0 100 66" class="w-full h-full select-none overflow-visible block">
+          ${organCloseUpArt}
+          <line
+            x1="${pinX}"
+            y1="${pinY}"
+            x2="${calloutX}"
+            y2="${calloutY}"
+            stroke="#141118"
+            stroke-opacity="0.34"
+            stroke-width="0.72"
+            stroke-dasharray="1.4,1.6"
+            stroke-linecap="round"
+          />
+          <circle
+            cx="${pinX}"
+            cy="${pinY}"
+            r="1.15"
+            fill="${dotCol}"
+            stroke="#2B2235"
+            stroke-width="0.48"
+          />
+        </svg>
+      `;
+    }
+
     function renderHowItMayLookWidget() {
       const lookWidget = document.getElementById('HowItMayLookWidget1');
       if (!lookWidget) return;
@@ -5519,7 +6022,86 @@
       const activeShadeHex = myVaginaState.customShadeHex || selVaginaType.shade;
       const fullscreenBtnHtml = buildHowItLooksFullscreenBtnHTML();
 
-      // Support up to 3 active condition filters from activeAgeFilters that have HowItLooksStyle1 configurations
+      // In BASELINE Mode: When the user touches an organ on the anatomy map (or in Organ Buttons), zoom in on that organ using HowItLooksStyle1 with what it is and its purpose!
+      if (activeTopModeTab === 'baseline' && selectedOrgan && ORGAN_DEFS[selectedOrgan]) {
+        const def = ORGAN_DEFS[selectedOrgan];
+        const info = BASELINE_ORGAN_EXPLORER_CATALOG[selectedOrgan] || {
+          isVaginaZoom: false,
+          lookSubtitle: 'in my body.',
+          lookTitle: def.shortName || def.name,
+          lookRedLine: def.morphLabel || 'Part of your reproductive system',
+          lookExplanation: def.desc || ''
+        };
+        const dotCol = (organState[selectedOrgan] && organState[selectedOrgan].color) || def.color || '#CF366C';
+        const isSignOpen = !!(howItLooksWidgetState.openSignIds[selectedOrgan] || howItLooksWidgetState.isCalloutDropdownOpen);
+        const topPct = ((18.2 / 66) * 100).toFixed(2);
+        const leftPct = (56.4 + 0.3).toFixed(2);
+
+        lookWidget.innerHTML = `
+          ${fullscreenBtnHtml}
+          <div class="w-full h-full flex flex-col justify-between pt-3">
+            <!-- Selected Organ Pill + Subtitle ("on my vagina." or "in my body.") -->
+            <div class="w-full flex flex-wrap items-center justify-center gap-2.5 px-3 mt-1 mb-0">
+              <div
+                onclick="clearSelectedOrganCard(event)"
+                title="Click to deselect ${info.lookTitle}"
+                class="px-3.5 py-0.5 rounded-2xl border-2 border-[#2B2235] bg-white shadow-2xs inline-flex items-center gap-2 cursor-pointer hover:bg-[#FFF0F6] transition"
+              >
+                <span
+                  class="w-3.5 h-3.5 rounded-full shrink-0"
+                  style="background: ${dotCol}; border: 1.5px solid #2B2235;"
+                ></span>
+                <span class="text-xs sm:text-sm font-extrabold text-[#2B2235]">${trMyBodyPhrase(info.lookTitle)}</span>
+                <span class="text-xs sm:text-sm font-extrabold text-[#CD5C78] hover:text-[#9F133A] leading-none">×</span>
+              </div>
+              <span class="text-base sm:text-xl font-extrabold tracking-tight text-[#3B36A8]">
+                ${trMyBodyPhrase(info.lookSubtitle)}
+              </span>
+            </div>
+
+            <!-- Zoomed-In Organ Stage + HowItLooksStyle1 Callout (No Outer Bubble; White Background Only on Text Below Header!) -->
+            <div class="w-full flex-1 flex items-center justify-center px-1 sm:px-2 py-0">
+              <div class="relative w-full max-w-[560px] mx-auto" style="aspect-ratio: 100 / 66;">
+                ${buildZoomedBaselineOrganStageSVG(selectedOrgan, info, dotCol, selVaginaType, activeOuterHex, activeShadeHex)}
+                <div
+                  class="absolute z-20 inline-flex flex-col items-start"
+                  style="left: ${leftPct}%; top: ${topPct}%; transform: translateY(-10px);"
+                >
+                  <button
+                    type="button"
+                    onclick="toggleHowItLooksCalloutDropdown('${selectedOrgan}', event)"
+                    class="inline-flex items-center gap-1.5 whitespace-nowrap text-left font-extrabold text-xs sm:text-[14px] text-[#141118] hover:text-[#3B36A8] cursor-pointer select-none border-b-2 border-[#141118] pb-0.5 leading-tight bg-transparent"
+                  >
+                    <span>${trMyBodyPhrase(info.lookTitle)}</span>
+                    <span class="text-[11px] font-black shrink-0">${isSignOpen ? '▾' : '▸'}</span>
+                  </button>
+
+                  ${
+                    isSignOpen
+                      ? `<p
+                           class="mt-1 text-[11px] font-bold text-[#2B2235] leading-snug px-1 py-0.5 rounded-xs"
+                           style="width: 0; min-width: 100%; background-color: rgba(255, 255, 255, 0.96);"
+                         >
+                           ${trMyBodyPhrase(info.lookExplanation)}
+                         </p>`
+                      : ''
+                  }
+
+                  <p
+                    class="mt-1 text-[11px] sm:text-xs font-extrabold leading-snug px-0.5 rounded-xs"
+                    style="color: #D90429; width: 0; min-width: 100%; background-color: rgba(255, 255, 255, 0.96);"
+                  >
+                    ${trMyBodyPhrase(info.lookRedLine)}
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      // Support up to 3 active condition filters from activeAgeFilters that have HowItLooksStyle1 configurations (in Natural Cycles & Processes / Conditions & Injuries tabs)
       const activeLookFilters = activeAgeFilters.filter(f => HOW_IT_LOOKS_CONDITIONS_CATALOG[f.id]).slice(0, 3);
       const primaryLookFilter = activeLookFilters[0];
 
@@ -5814,7 +6396,50 @@
       const slotsContainer = document.getElementById('mybody-first-three-choices-slots');
       if (!slotsContainer) return;
 
-      // Take up to the first 3 selected filters in activeAgeFilters (updates automatically when filters are removed & re-added!)
+      const upTo3Label = document.getElementById('mybody-up-to-3-label');
+      const isBaselineMode = activeTopModeTab === 'baseline';
+      if (upTo3Label) {
+        upTo3Label.classList.toggle('hidden', isBaselineMode);
+      }
+
+      if (isBaselineMode) {
+        // In Baseline mode: Only 1 single slot showing the organ touched on the anatomy map (or 1 empty slot if no organ is touched yet!)
+        if (selectedOrgan && ORGAN_DEFS[selectedOrgan]) {
+          const def = ORGAN_DEFS[selectedOrgan];
+          const info = BASELINE_ORGAN_EXPLORER_CATALOG[selectedOrgan];
+          const dotColor = (organState[selectedOrgan] && organState[selectedOrgan].color) || def.color || '#CF366C';
+          const rawTitle = info?.lookTitle || def.shortName || def.name;
+          const displayLabel = trMyBodyPhrase(rawTitle);
+          slotsContainer.innerHTML = `
+            <div
+              id="selected-choice-slot-0"
+              onclick="clearSelectedOrganCard(event)"
+              title="Click to deselect ${rawTitle}"
+              class="min-w-[148px] sm:min-w-[172px] h-9 px-3.5 rounded-xl border-2 border-[#2B2235] bg-white shadow-2xs inline-flex items-center justify-between gap-2.5 cursor-pointer select-none transition hover:bg-[#FFF0F6]"
+            >
+              <span class="inline-flex items-center gap-2 min-w-0">
+                <span
+                  class="w-3.5 h-3.5 rounded-full border border-black/40 shrink-0"
+                  style="background:${dotColor};"
+                ></span>
+                <span class="text-xs sm:text-sm font-extrabold text-[#2B2235] truncate">${displayLabel}</span>
+              </span>
+              <span class="text-xs sm:text-sm font-extrabold text-[#9F133A]/65 hover:text-[#9F133A] leading-none shrink-0">×</span>
+            </div>
+          `;
+        } else {
+          slotsContainer.innerHTML = `
+            <div
+              id="selected-choice-slot-0"
+              class="min-w-[148px] sm:min-w-[172px] h-9 px-3.5 rounded-xl border-2 border-[#2B2235] bg-white/80 shadow-2xs inline-flex items-center justify-center select-none"
+            ></div>
+          `;
+        }
+        renderHowItMayLookWidget();
+        return;
+      }
+
+      // In Natural Cycles & Processes / Conditions & Injuries / User's Body modes: 3 slots for up to 3 selected filters!
       const firstThree = activeAgeFilters.slice(0, 3);
       let html = '';
 
@@ -5870,7 +6495,7 @@
       }
 
       const tlTarget = code === 'prs' ? 'fa' : code === 'rhg' ? 'bn' : code;
-      const cacheKey = `fempowher_mybody_organs_i18n_v348_${tlTarget}`;
+      const cacheKey = `fempowher_mybody_organs_i18n_v349_${tlTarget}`;
       try {
         const cached = localStorage.getItem(cacheKey);
         if (cached) {
@@ -6356,6 +6981,9 @@
 
       document.getElementById('code-preview').textContent =
         `ReproductiveModel.setOrgan('${settingsOrganId}', { scaleX: ${sSt.scaleX.toFixed(2)}, scaleY: ${sSt.scaleY.toFixed(2)}, morph: ${Math.round(sSt.morph)}, dx: ${Math.round(sSt.dx)}, dy: ${Math.round(sSt.dy)} })`;
+
+      if (typeof renderFirstThreeSelectedChoicesSlots === 'function') renderFirstThreeSelectedChoicesSlots();
+      if (typeof renderMyCharacterControlsAndAvatar === 'function') renderMyCharacterControlsAndAvatar();
     }
 
     function updateSelectedFromControls() {

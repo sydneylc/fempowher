@@ -5425,7 +5425,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=363"
+              href="./assets/skin_symptoms/${assetFile}?v=364"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -5533,7 +5533,9 @@
       if (pageObj.id === 'vagina') {
         const swatchUnderlay = buildVaginaSurroundingSwatchAndThighLinesSVG(activeOuterHex);
         const curStage =
-          activeTopModeTab === 'diseases' ? howItLooksWidgetState.herpesVaginaStage || 'late' : 'late';
+          activeTopModeTab === 'conditions_injuries' || activeTopModeTab === 'diseases'
+            ? howItLooksWidgetState.herpesVaginaStage || 'late'
+            : 'late';
 
         let herpesBlistersOverlay = '';
         if (curStage === 'early') {
@@ -6408,9 +6410,9 @@
       const activePage = pages[pageIdx];
 
       // Show the 3-part "Early | Late | Healing" latch outside the widget (top-right next to "Up Close")
-      // ONLY in the "Conditions & Injuries" section (activeTopModeTab === 'diseases'), when Genital Herpes is active and on the VAGINA view!
+      // ONLY in the "Conditions & Injuries" section (activeTopModeTab === 'conditions_injuries'), when Genital Herpes is active and on the VAGINA view!
       const isHerpesVaginaInConditions =
-        activeTopModeTab === 'diseases' &&
+        (activeTopModeTab === 'conditions_injuries' || activeTopModeTab === 'diseases') &&
         activeLookFilters.some((f) => f.id === 'std_herpes') &&
         activePage.id === 'vagina';
       syncUpCloseOutsideStageLatch(isHerpesVaginaInConditions);

@@ -3328,6 +3328,244 @@
       const pelvisCreaseBotY = 231 + wNorm * 6;
 
       const maxH = opts.maxHeight || '315px';
+      const isDressed = !!opts.dressed;
+
+      if (isDressed) {
+        // Outfit geometry for the "How it may feel." figure:
+        // - Feminine-fitting long-sleeve Cobalt Blue top (#1D4ED8) with soft sweetheart/scoop neckline, tailored waist, and beautiful wide bell-flare sleeve endings
+        // - Tailored Office Black pants (#1E1E26)
+        // - Simple black office flats/shoes (#111116)
+        const cobaltFill = '#1D4ED8';
+        const cobaltHighlight = '#2563EB';
+        const pantsFill = '#1E1E26';
+        const pantsCrease = '#343442';
+        const shoeFill = '#111116';
+
+        // Bell-sleeve wide cuff coordinates at the wrists
+        const cuffOutX = armOutWrist + 7.5 + wNorm * 2.5;
+        const cuffInX  = Math.max(hipW + 2.5, armInWrist - 5.5);
+        const cuffTopY = 224;
+        const cuffBotY = 236;
+
+        // Top hem sits smoothly across the upper hips
+        const hemSideY = 197 + wNorm * 3;
+        const hemCenterY = 205 + wNorm * 4;
+        const hemW = waistW + (hipW - waistW) * 0.58;
+
+        return `
+          <svg
+            viewBox="0 0 260 440"
+            class="w-full h-auto select-none"
+            style="max-height: ${maxH}; overflow: visible;"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <g transform="translate(130, 0)">
+              <!-- 1. Exposed Skin Base: Neck, Upper Chest Collarbone Scoop, and Left/Right Hands Peeking from Wide Bell Sleeves -->
+              <path
+                d="
+                  M ${-neckW.toFixed(1)} 63
+                  C ${-neckW.toFixed(1)} 75, ${(-neckW - 4).toFixed(1)} 80, ${(-shoulderW + 10).toFixed(1)} 82
+                  L ${(-22 - wNorm * 3).toFixed(1)} 92
+                  Q 0 106 ${(22 + wNorm * 3).toFixed(1)} 92
+                  L ${(shoulderW - 10).toFixed(1)} 82
+                  C ${(neckW + 4).toFixed(1)} 80, ${neckW.toFixed(1)} 75, ${neckW.toFixed(1)} 63
+                  Z
+                "
+                fill="${fillHex}"
+                stroke="${strokeCol}"
+                stroke-width="3.0"
+                stroke-linejoin="round"
+              />
+
+              <!-- Left & Right Hands Peeking Below the Wide Cobalt Bell Cuffs -->
+              <path
+                d="
+                  M ${(-armOutWrist + 0.5).toFixed(1)} 232
+                  C ${(-armOutWrist - 2.5).toFixed(1)} 243, ${(-armOutWrist - 0.5).toFixed(1)} 253, ${(-armOutWrist + 3.8).toFixed(1)} 253
+                  C ${(-armInWrist + 2).toFixed(1)} 253, ${(-armInWrist + 1).toFixed(1)} 243, ${(-armInWrist + 0.5).toFixed(1)} 232
+                  Z
+                "
+                fill="${fillHex}"
+                stroke="${strokeCol}"
+                stroke-width="2.8"
+                stroke-linejoin="round"
+              />
+              <path
+                d="
+                  M ${(armOutWrist - 0.5).toFixed(1)} 232
+                  C ${(armOutWrist + 2.5).toFixed(1)} 243, ${(armOutWrist + 0.5).toFixed(1)} 253, ${(armOutWrist - 3.8).toFixed(1)} 253
+                  C ${(armInWrist - 2).toFixed(1)} 253, ${(armInWrist - 1).toFixed(1)} 243, ${(armInWrist - 0.5).toFixed(1)} 232
+                  Z
+                "
+                fill="${fillHex}"
+                stroke="${strokeCol}"
+                stroke-width="2.8"
+                stroke-linejoin="round"
+              />
+
+              <!-- 2. Tailored Office Black Pants (Follows exact morphed waist/hip/thigh/knee/calf silhouette down to the ankles) -->
+              <path
+                d="
+                  M ${(-hemW).toFixed(1)} ${(hemSideY - 3).toFixed(1)}
+                  C ${(-hipW + 1).toFixed(1)} 204, ${(-hipW).toFixed(1)} 214, ${(-hipW).toFixed(1)} 222
+                  C ${(-hipW - 1.5).toFixed(1)} 248, ${(-midThighW).toFixed(1)} 285, ${(-kneeOutW).toFixed(1)} 325
+                  C ${(-calfOutW).toFixed(1)} 350, ${(-ankleOutW - 1).toFixed(1)} 376, ${(-ankleOutW - 1).toFixed(1)} 388
+                  L ${(-ankleInW + 0.5).toFixed(1)} 388
+                  C ${(-ankleInW - 1).toFixed(1)} 370, ${(-kneeInW - 1).toFixed(1)} 348, ${(-kneeInW).toFixed(1)} 325
+                  C ${(-kneeInW + 1).toFixed(1)} 292, ${(-crotchInW - 1).toFixed(1)} 258, 0 ${pelvisCreaseBotY.toFixed(1)}
+                  C ${(crotchInW + 1).toFixed(1)} 258, ${(kneeInW - 1).toFixed(1)} 292, ${(kneeInW).toFixed(1)} 325
+                  C ${(kneeInW + 1).toFixed(1)} 348, ${(ankleInW + 1).toFixed(1)} 370, ${(ankleInW - 0.5).toFixed(1)} 388
+                  L ${(ankleOutW + 1).toFixed(1)} 388
+                  C ${(ankleOutW + 1).toFixed(1)} 376, ${(calfOutW).toFixed(1)} 350, ${(kneeOutW).toFixed(1)} 325
+                  C ${(midThighW).toFixed(1)} 285, ${(hipW + 1.5).toFixed(1)} 248, ${(hipW).toFixed(1)} 222
+                  C ${(hipW).toFixed(1)} 214, ${(hipW - 1).toFixed(1)} 204, ${(hemW).toFixed(1)} ${(hemSideY - 3).toFixed(1)}
+                  Z
+                "
+                fill="${pantsFill}"
+                stroke="${strokeCol}"
+                stroke-width="3.0"
+                stroke-linejoin="round"
+              />
+
+              <!-- Subtle Tailored Office Trouser Center Seam & Pocket Lines -->
+              <line x1="0" y1="${(hemCenterY).toFixed(1)}" x2="0" y2="${pelvisCreaseBotY.toFixed(1)}" stroke="${strokeCol}" stroke-width="2.2" stroke-linecap="round" />
+              <path d="M ${((-hipW - crotchInW) * 0.46).toFixed(1)} 235 L ${((-kneeOutW - kneeInW) * 0.5).toFixed(1)} 382" stroke="${pantsCrease}" stroke-width="1.5" stroke-linecap="round" opacity="0.7" />
+              <path d="M ${((hipW + crotchInW) * 0.46).toFixed(1)} 235 L ${((kneeOutW + kneeInW) * 0.5).toFixed(1)} 382" stroke="${pantsCrease}" stroke-width="1.5" stroke-linecap="round" opacity="0.7" />
+
+              <!-- 3. Simple Black Office Shoes (Matching the clean cartoon women in the GIF buttons) -->
+              <path
+                d="
+                  M ${(-ankleOutW - 0.5).toFixed(1)} 388
+                  C ${(-ankleOutW - 3.5).toFixed(1)} 403, ${(-ankleOutW - 2.5).toFixed(1)} 415, ${(-ankleOutW + 4.5).toFixed(1)} 416
+                  C ${(-ankleInW - 1.5).toFixed(1)} 416, ${(-ankleInW + 1.5).toFixed(1)} 406, ${(-ankleInW).toFixed(1)} 388
+                  Z
+                "
+                fill="${shoeFill}"
+                stroke="${strokeCol}"
+                stroke-width="2.8"
+                stroke-linejoin="round"
+              />
+              <!-- Small skin peek at top of shoe opening (like a classic flat) -->
+              <ellipse
+                cx="${((-ankleOutW - ankleInW) / 2).toFixed(1)}"
+                cy="393"
+                rx="${(Math.max(2.2, (ankleOutW - ankleInW) * 0.32)).toFixed(1)}"
+                ry="3.8"
+                fill="${fillHex}"
+                stroke="${strokeCol}"
+                stroke-width="1.6"
+              />
+
+              <path
+                d="
+                  M ${(ankleOutW + 0.5).toFixed(1)} 388
+                  C ${(ankleOutW + 3.5).toFixed(1)} 403, ${(ankleOutW + 2.5).toFixed(1)} 415, ${(ankleOutW - 4.5).toFixed(1)} 416
+                  C ${(ankleInW + 1.5).toFixed(1)} 416, ${(ankleInW - 1.5).toFixed(1)} 406, ${(ankleInW).toFixed(1)} 388
+                  Z
+                "
+                fill="${shoeFill}"
+                stroke="${strokeCol}"
+                stroke-width="2.8"
+                stroke-linejoin="round"
+              />
+              <ellipse
+                cx="${((ankleOutW + ankleInW) / 2).toFixed(1)}"
+                cy="393"
+                rx="${(Math.max(2.2, (ankleOutW - ankleInW) * 0.32)).toFixed(1)}"
+                ry="3.8"
+                fill="${fillHex}"
+                stroke="${strokeCol}"
+                stroke-width="1.6"
+              />
+
+              <!-- 4. Feminine-Fitting Cobalt Blue Long-Sleeve Top with Beautiful Wide-Ending Bell Sleeves -->
+              <path
+                d="
+                  M ${(-21 - wNorm * 2.5).toFixed(1)} 81
+                  C ${(-10).toFixed(1)} 98, 10 98, ${(21 + wNorm * 2.5).toFixed(1)} 81
+                  L ${(shoulderW - 7).toFixed(1)} 82
+                  C ${(shoulderW + 2).toFixed(1)} 84, ${(armOutTop).toFixed(1)} 92, ${(armOutTop + 2).toFixed(1)} 110
+                  C ${(armOutMid).toFixed(1)} 155, ${(armOutMid + 2).toFixed(1)} 192, ${(cuffOutX).toFixed(1)} ${cuffTopY}
+                  Q ${((cuffOutX + cuffInX) / 2).toFixed(1)} ${(cuffBotY + 4)} ${(cuffInX).toFixed(1)} ${cuffBotY}
+                  C ${(armInMid - 1).toFixed(1)} 194, ${(armInTop + 2).toFixed(1)} 148, ${(armpitW).toFixed(1)} 116
+                  C ${(armpitW - 2).toFixed(1)} 152, ${(waistW + 2).toFixed(1)} 162, ${(waistW).toFixed(1)} 169
+                  C ${(waistW + 1).toFixed(1)} 180, ${(hemW - 1).toFixed(1)} 188, ${(hemW).toFixed(1)} ${hemSideY.toFixed(1)}
+                  Q 0 ${(hemCenterY + 5).toFixed(1)} ${(-hemW).toFixed(1)} ${hemSideY.toFixed(1)}
+                  C ${(-hemW + 1).toFixed(1)} 188, ${(-waistW - 1).toFixed(1)} 180, ${(-waistW).toFixed(1)} 169
+                  C ${(-waistW - 2).toFixed(1)} 162, ${(-armpitW + 2).toFixed(1)} 152, ${(-armpitW).toFixed(1)} 116
+                  C ${(-armInTop - 2).toFixed(1)} 148, ${(-armInMid + 1).toFixed(1)} 194, ${(-cuffInX).toFixed(1)} ${cuffBotY}
+                  Q ${((-cuffOutX - cuffInX) / 2).toFixed(1)} ${(cuffBotY + 4)} ${(-cuffOutX).toFixed(1)} ${cuffTopY}
+                  C ${(-armOutMid - 2).toFixed(1)} 192, ${(-armOutMid).toFixed(1)} 155, ${(-armOutTop - 2).toFixed(1)} 110
+                  C ${(-armOutTop).toFixed(1)} 92, ${(-shoulderW - 2).toFixed(1)} 84, ${(-shoulderW + 7).toFixed(1)} 82
+                  Z
+                "
+                fill="${cobaltFill}"
+                stroke="${strokeCol}"
+                stroke-width="3.1"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+
+              <!-- Wide Bell Sleeve Ripple / Flare Detail Lines at Both Wrists -->
+              <path
+                d="M ${(-cuffOutX + 3.5).toFixed(1)} ${(cuffTopY - 2)} Q ${((-cuffOutX - cuffInX) / 2).toFixed(1)} ${(cuffTopY - 12)} ${(-cuffInX - 1.5).toFixed(1)} ${(cuffBotY - 3)}"
+                fill="none"
+                stroke="${cobaltHighlight}"
+                stroke-width="2.0"
+                stroke-linecap="round"
+              />
+              <path
+                d="M ${(cuffOutX - 3.5).toFixed(1)} ${(cuffTopY - 2)} Q ${((cuffOutX + cuffInX) / 2).toFixed(1)} ${(cuffTopY - 12)} ${(cuffInX + 1.5).toFixed(1)} ${(cuffBotY - 3)}"
+                fill="none"
+                stroke="${cobaltHighlight}"
+                stroke-width="2.0"
+                stroke-linecap="round"
+              />
+
+              <!-- Feminine Fitted Bust & Waist Contour Lines on the Cobalt Top -->
+              <path
+                d="M ${(-breastOutX + 1).toFixed(1)} 125 C ${(-breastOutX).toFixed(1)} ${(breastDrop + breastR * 0.68).toFixed(1)}, -8 ${(breastDrop + breastR * 0.72).toFixed(1)}, -4 ${(breastDrop).toFixed(1)}"
+                fill="none"
+                stroke="${strokeCol}"
+                stroke-width="2.4"
+                stroke-linecap="round"
+              />
+              <path
+                d="M ${(breastOutX - 1).toFixed(1)} 125 C ${(breastOutX).toFixed(1)} ${(breastDrop + breastR * 0.68).toFixed(1)}, 8 ${(breastDrop + breastR * 0.72).toFixed(1)}, 4 ${(breastDrop).toFixed(1)}"
+                fill="none"
+                stroke="${strokeCol}"
+                stroke-width="2.4"
+                stroke-linecap="round"
+              />
+
+              <!-- 5. Head Oval & Collarbones -->
+              <ellipse
+                cx="0"
+                cy="42"
+                rx="${headRx.toFixed(1)}"
+                ry="${headRy.toFixed(1)}"
+                fill="${fillHex}"
+                stroke="${strokeCol}"
+                stroke-width="3.2"
+              />
+              <path
+                d="M -16 83 Q -9 85 -3.5 84"
+                fill="none"
+                stroke="${strokeCol}"
+                stroke-width="2.0"
+                stroke-linecap="round"
+              />
+              <path
+                d="M 3.5 84 Q 9 85 16 83"
+                fill="none"
+                stroke="${strokeCol}"
+                stroke-width="2.0"
+                stroke-linecap="round"
+              />
+            </g>
+          </svg>
+        `;
+      }
 
       return `
         <svg
@@ -3538,7 +3776,7 @@
       if (feelWidget) {
         feelWidget.innerHTML = `
           <div class="w-full h-full flex flex-col items-center justify-center">
-            ${buildMyCharacterLadySVG(myCharacterState, { maxHeight: '390px' })}
+            ${buildMyCharacterLadySVG(myCharacterState, { maxHeight: '390px', dressed: true })}
           </div>
         `;
       }
@@ -3997,7 +4235,7 @@
       }
 
       const tlTarget = code === 'prs' ? 'fa' : code === 'rhg' ? 'bn' : code;
-      const cacheKey = `fempowher_mybody_organs_i18n_v337_${tlTarget}`;
+      const cacheKey = `fempowher_mybody_organs_i18n_v338_${tlTarget}`;
       try {
         const cached = localStorage.getItem(cacheKey);
         if (cached) {

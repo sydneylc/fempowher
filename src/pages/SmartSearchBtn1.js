@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useMemo } from 'https://esm.sh/react@18.3.1';
-import { ALL_NATIONS_ON_EARTH } from './DatabasePage1.js?v=331';
-import { isRtlLanguage } from '../data/translations.js?v=331';
+import { ALL_NATIONS_ON_EARTH } from './DatabasePage1.js?v=332';
+import { isRtlLanguage } from '../data/translations.js?v=332';
 
 const h = React.createElement;
 

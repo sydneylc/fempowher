@@ -474,6 +474,70 @@
           ></svg>
         </div>
       </div>
+
+      <!-- 4B. Below Anatomy Map Section: "You have selected" (Up to First 3 Selected Filters) + Two Side-by-Side Empty Widgets ("How it may feel." and "How it may look.") -->
+      <div
+        id="MyBodyFeelAndLookSection1"
+        data-piece-name="MyBodyFeelAndLookSection1"
+        class="w-full mt-5 pt-4 pb-8 space-y-5"
+      >
+        <!-- Top Row: "You have selected" + 3 Choice Slots (Shows up to the first 3 filters selected by the user; updates dynamically as filters are removed or added!) -->
+        <div class="w-full flex flex-col items-center justify-center gap-1.5 px-2">
+          <div class="w-full max-w-4xl flex flex-wrap items-center justify-center gap-x-3 gap-y-2">
+            <span
+              id="mybody-you-have-selected-label"
+              class="text-base sm:text-lg font-extrabold text-[#2B2235] tracking-tight"
+            >
+              You have selected
+            </span>
+            <div class="flex flex-col items-center sm:items-end">
+              <span
+                id="mybody-up-to-3-label"
+                class="text-[11px] font-bold text-[#8A5A70] italic mb-1 self-center sm:self-start"
+              >
+                (up to 3 choices)
+              </span>
+              <div
+                id="mybody-first-three-choices-slots"
+                class="flex flex-wrap items-center justify-center gap-2 sm:gap-2.5"
+              ></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Two Side-by-Side Widgets Below Anatomy Map: "How it may feel." (Left) & "How it may look." (Right) -->
+        <div class="w-full grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
+          <!-- Left Widget: How it may feel. -->
+          <div class="flex flex-col">
+            <h3
+              id="mybody-how-it-may-feel-title"
+              class="text-lg sm:text-xl font-extrabold text-[#2B2235] text-center mb-2.5 tracking-tight"
+            >
+              How it may feel.
+            </h3>
+            <div
+              id="HowItMayFeelWidget1"
+              data-piece-name="HowItMayFeelWidget1"
+              class="w-full min-h-[380px] sm:min-h-[450px] bg-white rounded-[32px] border-2 border-[#2B2235] shadow-sm p-5 flex flex-col items-center justify-center"
+            ></div>
+          </div>
+
+          <!-- Right Widget: How it may look. -->
+          <div class="flex flex-col">
+            <h3
+              id="mybody-how-it-may-look-title"
+              class="text-lg sm:text-xl font-extrabold text-[#2B2235] text-center mb-2.5 tracking-tight"
+            >
+              How it may look.
+            </h3>
+            <div
+              id="HowItMayLookWidget1"
+              data-piece-name="HowItMayLookWidget1"
+              class="w-full min-h-[380px] sm:min-h-[450px] bg-white rounded-[32px] border-2 border-[#2B2235] shadow-sm p-5 flex flex-col items-center justify-center"
+            ></div>
+          </div>
+        </div>
+      </div>
     </div>
 
     <!-- 5B. MyBodySettings1 — Dedicated "My Body Settings" Home Page (Replaces the main My Body view when opened via the top-right "My Settings" button — NOT a popup at the bottom of the page!) -->
@@ -617,6 +681,70 @@
           <code id="code-preview" class="block text-xs bg-black/5 p-2 rounded-lg font-mono break-all">
             ReproductiveModel.setOrgan('endometrium', { scaleX: 1, scaleY: 1, morph: 0 })
           </code>
+        </div>
+      </div>
+
+      <!-- New Collapsible Dropdown Section 1 in My Settings: "How it may feel settings" -->
+      <div
+        id="HowItMayFeelSettingsSection1"
+        data-piece-name="HowItMayFeelSettingsSection1"
+        class="bg-white border-2 border-[#e5dce8] rounded-2xl p-4 sm:p-5 transition-all"
+      >
+        <button
+          type="button"
+          onclick="toggleFeelLookSettingsDropdown('feel', event)"
+          class="w-full flex items-center justify-between gap-2 text-left cursor-pointer select-none"
+        >
+          <span
+            id="mybody-how-it-may-feel-settings-title"
+            class="text-sm sm:text-base font-extrabold text-[#9F133A]"
+          >
+            How it may feel settings
+          </span>
+          <span
+            id="feel-settings-dropdown-chevron"
+            class="text-xs font-black text-[#9F133A] transition-transform duration-150"
+          >
+            ▼
+          </span>
+        </button>
+        <div
+          id="feel-settings-dropdown-body"
+          class="hidden mt-3.5 pt-3.5 border-t border-[var(--border,#e5dce8)] text-xs font-semibold text-[#6e5d78] space-y-2"
+        >
+          <p>Custom settings and controls for the "How it may feel." widget will appear here.</p>
+        </div>
+      </div>
+
+      <!-- New Collapsible Dropdown Section 2 in My Settings: "How it may look settings" -->
+      <div
+        id="HowItMayLookSettingsSection1"
+        data-piece-name="HowItMayLookSettingsSection1"
+        class="bg-white border-2 border-[#e5dce8] rounded-2xl p-4 sm:p-5 transition-all"
+      >
+        <button
+          type="button"
+          onclick="toggleFeelLookSettingsDropdown('look', event)"
+          class="w-full flex items-center justify-between gap-2 text-left cursor-pointer select-none"
+        >
+          <span
+            id="mybody-how-it-may-look-settings-title"
+            class="text-sm sm:text-base font-extrabold text-[#9F133A]"
+          >
+            How it may look settings
+          </span>
+          <span
+            id="look-settings-dropdown-chevron"
+            class="text-xs font-black text-[#9F133A] transition-transform duration-150"
+          >
+            ▼
+          </span>
+        </button>
+        <div
+          id="look-settings-dropdown-body"
+          class="hidden mt-3.5 pt-3.5 border-t border-[var(--border,#e5dce8)] text-xs font-semibold text-[#6e5d78] space-y-2"
+        >
+          <p>Custom settings and controls for the "How it may look." widget will appear here.</p>
         </div>
       </div>
     </div>
@@ -2665,6 +2793,7 @@
       const organCol = document.getElementById('OrganButtonsColumn1');
       const ageCarousel = document.getElementById('InteractiveAgeCarousel1');
       const settingsDrawer = document.getElementById('MyBodySettings1');
+      const feelLookSection = document.getElementById('MyBodyFeelAndLookSection1');
       const svgNode = document.getElementById('anatomy-svg');
       const btn = document.getElementById('BigScreenButton1') || document.getElementById('SmallScreenButton1') || document.getElementById('MyBodyFullScreenBtn1');
       const bigIcon = document.getElementById('mybody-bigscreen-icon-svg');
@@ -2675,6 +2804,7 @@
         if (organCol) organCol.classList.add('!hidden');
         if (ageCarousel) ageCarousel.classList.add('hidden');
         if (settingsDrawer) settingsDrawer.classList.add('hidden');
+        if (feelLookSection) feelLookSection.classList.add('hidden');
         const canvasCont = document.getElementById('canvas-container');
         if (canvasCont) {
           canvasCont.classList.remove('pt-16', 'sm:pt-14');
@@ -2708,6 +2838,7 @@
       } else {
         if (organCol) organCol.classList.remove('!hidden');
         if (ageCarousel) ageCarousel.classList.remove('hidden');
+        if (feelLookSection) feelLookSection.classList.remove('hidden');
         const canvasCont = document.getElementById('canvas-container');
         if (canvasCont) {
           canvasCont.classList.add('pt-16', 'sm:pt-14');
@@ -2887,6 +3018,90 @@
       return myBodyTranslatedMap[phrase] || phrase;
     }
 
+    let isFeelSettingsDropdownOpen = false;
+    let isLookSettingsDropdownOpen = false;
+
+    function toggleFeelLookSettingsDropdown(which, ev) {
+      if (ev) ev.stopPropagation();
+      if (which === 'feel') {
+        isFeelSettingsDropdownOpen = !isFeelSettingsDropdownOpen;
+        const body = document.getElementById('feel-settings-dropdown-body');
+        const chev = document.getElementById('feel-settings-dropdown-chevron');
+        if (body) body.classList.toggle('hidden', !isFeelSettingsDropdownOpen);
+        if (chev) chev.textContent = isFeelSettingsDropdownOpen ? '▲' : '▼';
+      } else if (which === 'look') {
+        isLookSettingsDropdownOpen = !isLookSettingsDropdownOpen;
+        const body = document.getElementById('look-settings-dropdown-body');
+        const chev = document.getElementById('look-settings-dropdown-chevron');
+        if (body) body.classList.toggle('hidden', !isLookSettingsDropdownOpen);
+        if (chev) chev.textContent = isLookSettingsDropdownOpen ? '▲' : '▼';
+      }
+    }
+    window.toggleFeelLookSettingsDropdown = toggleFeelLookSettingsDropdown;
+
+    function syncFeelAndLookSectionTranslations() {
+      const youHaveSelEl = document.getElementById('mybody-you-have-selected-label');
+      if (youHaveSelEl) youHaveSelEl.textContent = trMyBodyPhrase('You have selected');
+
+      const upTo3El = document.getElementById('mybody-up-to-3-label');
+      if (upTo3El) upTo3El.textContent = trMyBodyPhrase('(up to 3 choices)');
+
+      const feelTitleEl = document.getElementById('mybody-how-it-may-feel-title');
+      if (feelTitleEl) feelTitleEl.textContent = trMyBodyPhrase('How it may feel.');
+
+      const lookTitleEl = document.getElementById('mybody-how-it-may-look-title');
+      if (lookTitleEl) lookTitleEl.textContent = trMyBodyPhrase('How it may look.');
+
+      const feelSettingsTitleEl = document.getElementById('mybody-how-it-may-feel-settings-title');
+      if (feelSettingsTitleEl) feelSettingsTitleEl.textContent = trMyBodyPhrase('How it may feel settings');
+
+      const lookSettingsTitleEl = document.getElementById('mybody-how-it-may-look-settings-title');
+      if (lookSettingsTitleEl) lookSettingsTitleEl.textContent = trMyBodyPhrase('How it may look settings');
+    }
+
+    function renderFirstThreeSelectedChoicesSlots() {
+      const slotsContainer = document.getElementById('mybody-first-three-choices-slots');
+      if (!slotsContainer) return;
+
+      // Take up to the first 3 selected filters in activeAgeFilters (updates automatically when filters are removed & re-added!)
+      const firstThree = activeAgeFilters.slice(0, 3);
+      let html = '';
+
+      for (let idx = 0; idx < 3; idx++) {
+        const f = firstThree[idx];
+        if (f) {
+          const dotColor = getFilterDotColor(f);
+          const displayLabel = trMyBodyPhrase(f.label);
+          html += `
+            <div
+              id="selected-choice-slot-${idx}"
+              onclick="removeAgeFilter('${f.id}', event)"
+              title="Click to remove ${f.label.replace(/"/g, '&quot;')}"
+              class="min-w-[132px] sm:min-w-[152px] h-9 px-3 rounded-xl border-2 border-[#2B2235] bg-white shadow-2xs inline-flex items-center justify-between gap-2 cursor-pointer select-none transition hover:bg-[#FFF0F6]"
+            >
+              <span class="inline-flex items-center gap-2 min-w-0">
+                <span
+                  class="w-3 h-3 rounded-full border border-black/30 shrink-0"
+                  style="background:${dotColor};"
+                ></span>
+                <span class="text-xs font-extrabold text-[#2B2235] truncate">${displayLabel}</span>
+              </span>
+              <span class="text-xs font-extrabold text-[#9F133A]/65 hover:text-[#9F133A] leading-none shrink-0">×</span>
+            </div>
+          `;
+        } else {
+          html += `
+            <div
+              id="selected-choice-slot-${idx}"
+              class="min-w-[115px] sm:min-w-[138px] h-9 px-3 rounded-xl border-2 border-[#2B2235] bg-white/80 shadow-2xs inline-flex items-center justify-center select-none"
+            ></div>
+          `;
+        }
+      }
+
+      slotsContainer.innerHTML = html;
+    }
+
     function applyMyBodyLanguage(langCode) {
       const code = String(langCode || 'en').toLowerCase().trim();
       currentMyBodyLangCode = code;
@@ -2896,12 +3111,14 @@
         renderConceptionPills();
         renderPregnancyPills();
         syncControlsToSelected();
+        syncFeelAndLookSectionTranslations();
+        renderFirstThreeSelectedChoicesSlots();
         renderAnatomy();
         return;
       }
 
       const tlTarget = code === 'prs' ? 'fa' : code === 'rhg' ? 'bn' : code;
-      const cacheKey = `fempowher_mybody_organs_i18n_v316_${tlTarget}`;
+      const cacheKey = `fempowher_mybody_organs_i18n_v332_${tlTarget}`;
       try {
         const cached = localStorage.getItem(cacheKey);
         if (cached) {
@@ -2910,16 +3127,34 @@
           renderConceptionPills();
           renderPregnancyPills();
           syncControlsToSelected();
+          syncFeelAndLookSectionTranslations();
+          renderFirstThreeSelectedChoicesSlots();
           renderAnatomy();
           return;
         }
       } catch (e) {}
 
-      const phrases = ['Reset', 'Organ Buttons', 'Click to open organ list', 'Click an organ below'];
+      const phrases = [
+        'Reset',
+        'Organ Buttons',
+        'Click to open organ list',
+        'Click an organ below',
+        'You have selected',
+        '(up to 3 choices)',
+        'How it may feel.',
+        'How it may look.',
+        'How it may feel settings',
+        'How it may look settings'
+      ];
       for (const def of Object.values(ORGAN_DEFS)) {
         if (def.name && !phrases.includes(def.name)) phrases.push(def.name);
         if (def.shortName && !phrases.includes(def.shortName)) phrases.push(def.shortName);
         if (def.desc && !phrases.includes(def.desc)) phrases.push(def.desc);
+      }
+      for (const b of AGE_BRACKETS) {
+        for (const btn of b.buttons) {
+          if (btn.label && !phrases.includes(btn.label)) phrases.push(btn.label);
+        }
       }
 
       fetch(
@@ -2946,6 +3181,8 @@
           renderConceptionPills();
           renderPregnancyPills();
           syncControlsToSelected();
+          syncFeelAndLookSectionTranslations();
+          renderFirstThreeSelectedChoicesSlots();
           renderAnatomy();
         })
         .catch(() => {});
@@ -3692,6 +3929,7 @@
         barContainer.classList.add('hidden');
         listContainer.innerHTML = '';
         if (clearAllBtn) clearAllBtn.classList.add('hidden');
+        renderFirstThreeSelectedChoicesSlots();
         return;
       }
 
@@ -3736,6 +3974,7 @@
       }
 
       listContainer.innerHTML = html;
+      renderFirstThreeSelectedChoicesSlots();
     }
 
     // Format A Flyout + Format B Nested Selected Sub-Buttons State
@@ -4373,6 +4612,8 @@
 
     // Initialize
     syncControlsToSelected();
+    syncFeelAndLookSectionTranslations();
+    renderFirstThreeSelectedChoicesSlots();
     renderAnatomy();
 
     // Notify parent MyBodyHomePage when scrolling so the top "My Body" title area shrinks when scrolling down

@@ -816,6 +816,78 @@
                       <div id="my-char-body-type-apps-grid" class="grid grid-cols-5 gap-2"></div>
                     </div>
                   </div>
+
+                  <!-- Collapsible Dropdown of Hair -> Hair Color Dial + 5-Across App-Style Hair / Headwear / Cultural Options (Bob default, Long Waves, Curly Afro, High Bun, Braids, Pixie, Hijab, Niqab, Bindi + Sindoor red strip into hairline, No Hair — NO facial features ever added!) -->
+                  <div class="bg-white border-2 border-[#F3C8DA] rounded-2xl p-3.5 shadow-2xs">
+                    <button
+                      type="button"
+                      onclick="toggleMyCharacterHairDropdown(event)"
+                      class="w-full flex items-center justify-between gap-2 text-left cursor-pointer select-none"
+                    >
+                      <div class="flex items-center gap-2">
+                        <span id="my-char-hair-label" class="text-xs font-extrabold uppercase tracking-wider text-[#9F133A]">
+                          Hair
+                        </span>
+                        <span class="inline-flex items-center gap-1.5 text-[11px] font-extrabold text-[#2B2235] bg-[#FFF0F6] border border-[#CF366C]/40 px-2 py-0.5 rounded-lg">
+                          <span id="my-char-hair-color-swatch" class="w-3 h-3 rounded-full border border-black/40 inline-block" style="background:#141118;"></span>
+                          <span id="my-char-hair-active-pill">Bob</span>
+                        </span>
+                      </div>
+                      <span id="my-char-hair-chevron" class="text-xs font-black text-[#9F133A]">▼</span>
+                    </button>
+
+                    <div id="my-char-hair-dropdown-body" class="hidden mt-3 pt-3 border-t border-[#F3C8DA] space-y-3">
+                      <!-- Horizontal Hair Color Meter Dial -->
+                      <div class="space-y-1.5">
+                        <div class="flex items-center justify-between">
+                          <span id="my-char-hair-color-label" class="text-[11px] font-extrabold uppercase tracking-wider text-[#9F133A]">
+                            Hair Color Dial
+                          </span>
+                          <span id="my-char-hair-color-readout" class="text-[11px] font-bold text-[#2B2235]">
+                            Jet Black
+                          </span>
+                        </div>
+                        <input
+                          type="range"
+                          id="my-char-hair-color-slider"
+                          min="0"
+                          max="100"
+                          step="1"
+                          value="0"
+                          oninput="handleMyCharacterHairColorSlider(this.value)"
+                          class="w-full h-3.5 rounded-full appearance-none cursor-pointer border border-[#2B2235]/40"
+                          style="background: linear-gradient(90deg, #141118 0%, #2C1B12 14%, #4E2F1E 28%, #7B4B2A 42%, #A63A1B 55%, #C96A2B 67%, #E6B85C 79%, #F7E3A1 89%, #D9D9E0 95%, #FFFFFF 100%);"
+                        />
+                        <div id="my-char-hair-swatches-row" class="flex flex-wrap items-center justify-between gap-1 pt-0.5"></div>
+                      </div>
+
+                      <!-- 5-Across App-Style Hair & Cultural Headwear Tiles (10 tiles = 2 rows of 5!) -->
+                      <div id="my-char-hair-apps-grid" class="grid grid-cols-5 gap-2"></div>
+                    </div>
+                  </div>
+
+                  <!-- Collapsible Dropdown of Clothing -> 5-Across App-Style Outfit Widgets (Cobalt Blue Top + Office Black Pants, Naked Baseline) -->
+                  <div class="bg-white border-2 border-[#F3C8DA] rounded-2xl p-3.5 shadow-2xs">
+                    <button
+                      type="button"
+                      onclick="toggleMyCharacterClothingDropdown(event)"
+                      class="w-full flex items-center justify-between gap-2 text-left cursor-pointer select-none"
+                    >
+                      <div class="flex items-center gap-2">
+                        <span id="my-char-clothing-label" class="text-xs font-extrabold uppercase tracking-wider text-[#9F133A]">
+                          Clothing
+                        </span>
+                        <span id="my-char-clothing-active-pill" class="text-[11px] font-extrabold text-[#2B2235] bg-[#FFF0F6] border border-[#CF366C]/40 px-2 py-0.5 rounded-lg">
+                          Blue Top &amp; Office Pants
+                        </span>
+                      </div>
+                      <span id="my-char-clothing-chevron" class="text-xs font-black text-[#9F133A]">▼</span>
+                    </button>
+
+                    <div id="my-char-clothing-dropdown-body" class="hidden mt-3 pt-3 border-t border-[#F3C8DA]">
+                      <div id="my-char-clothing-apps-grid" class="grid grid-cols-5 gap-2"></div>
+                    </div>
+                  </div>
                 </div>
 
                 <!-- RIGHT COLUMN (5 cols on desktop): Blank Canvas Lady Avatar Widget (Live Wii/Duolingo-style preview; also renders inside "How it may feel." below the anatomy map!) -->
@@ -3152,10 +3224,12 @@
       my_vagina: false
     };
     let isMyCharBodyTypeDropdownOpen = true;
+    let isMyCharHairDropdownOpen = false;
+    let isMyCharClothingDropdownOpen = false;
 
     // =========================================================================
     // 1. "MY CHARACTER" WII / DUOLINGO-STYLE AVATAR BUILDER STATE & RENDERER
-    // (Changes to skin tone dial, skinny->thick/obese dial, or 5-across body type apps update both the right-side preview in My Settings AND the "How it may feel." widget below the anatomy map!)
+    // (Changes to skin tone dial, body fullness dial, 5-across body type apps, Hair dropdown + Hair Color dial, or Clothing dropdown update both the right-side preview in My Settings AND the "How it may feel." widget below the anatomy map! NO facial features are ever added.)
     // =========================================================================
     const MY_CHAR_SKIN_STOPS = [
       { pct: 0,   hex: '#FFFFFF', label: 'Blank Canvas' },
@@ -3173,6 +3247,19 @@
       { pct: 100, hex: '#2D1508', label: 'Deep Ebony' }
     ];
 
+    const MY_CHAR_HAIR_COLOR_STOPS = [
+      { pct: 0,   hex: '#141118', label: 'Jet Black' },
+      { pct: 14,  hex: '#2C1B12', label: 'Espresso Brown' },
+      { pct: 28,  hex: '#4E2F1E', label: 'Dark Chocolate' },
+      { pct: 42,  hex: '#7B4B2A', label: 'Chestnut Brown' },
+      { pct: 55,  hex: '#A63A1B', label: 'Auburn Red' },
+      { pct: 67,  hex: '#C96A2B', label: 'Copper Ginger' },
+      { pct: 79,  hex: '#E6B85C', label: 'Honey Blonde' },
+      { pct: 89,  hex: '#F7E3A1', label: 'Platinum Blonde' },
+      { pct: 95,  hex: '#B8B8C4', label: 'Silver Gray' },
+      { pct: 100, hex: '#FFFFFF', label: 'Snow White' }
+    ];
+
     const MY_CHAR_BODY_TYPES = [
       { id: 'rectangle',         label: 'Rectangle',   iconShape: 'rect' },
       { id: 'inverted_triangle', label: 'Triangle',    iconShape: 'inv_tri' },
@@ -3181,12 +3268,35 @@
       { id: 'circle',            label: 'Circle',      iconShape: 'circle' }
     ];
 
+    const MY_CHAR_HAIR_STYLES = [
+      { id: 'bob',         label: 'Bob' },
+      { id: 'long_waves',  label: 'Long Waves' },
+      { id: 'curly_afro',  label: 'Curly Afro' },
+      { id: 'high_bun',    label: 'High Bun' },
+      { id: 'braids',      label: 'Braids' },
+      { id: 'hijab',       label: 'Hijab' },
+      { id: 'niqab',       label: 'Niqab' },
+      { id: 'bindi',       label: 'Bindi' },
+      { id: 'pixie',       label: 'Pixie' },
+      { id: 'none',        label: 'No Hair' }
+    ];
+
+    const MY_CHAR_CLOTHING_OPTIONS = [
+      { id: 'cobalt_office', label: 'Blue Top & Office Pants' },
+      { id: 'naked',         label: 'Naked Baseline' }
+    ];
+
     const myCharacterState = {
-      skinPct: 0,           // 0 = Blank Canvas (#FFFFFF), 1..100 = full continuous human skin tone spectrum
+      skinPct: 0,                    // 0 = Blank Canvas (#FFFFFF), 1..100 = full continuous human skin tone spectrum
       skinHex: '#FFFFFF',
       skinLabel: 'Blank Canvas',
-      weightPct: 38,        // 0 = Very Skinny Lady .. 100 = Very Thick / Obese Lady
-      bodyType: 'hourglass' // 'rectangle' | 'inverted_triangle' | 'hourglass' | 'pear' | 'circle'
+      weightPct: 38,                 // 0 = Very Skinny Lady .. 100 = Very Thick / Obese Lady
+      bodyType: 'hourglass',         // 'rectangle' | 'inverted_triangle' | 'hourglass' | 'pear' | 'circle'
+      hairStyle: 'bob',              // Default: classic black bob hair!
+      hairColorPct: 0,               // 0 = Jet Black (#141118)
+      hairColorHex: '#141118',
+      hairColorLabel: 'Jet Black',
+      clothing: 'cobalt_office'      // Default: Cobalt Blue Bell-Sleeve Top + Office Black Pants + Black Shoes!
     };
 
     function hexToRgbTuple(hex) {
@@ -3220,14 +3330,435 @@
       return { hex: last.hex, label: last.label };
     }
 
-    function getMyCharWeightLabel(wPct) {
-      const w = Number(wPct) || 0;
-      if (w < 16) return 'Very Skinny';
-      if (w < 32) return 'Slender';
-      if (w < 52) return 'Medium Build';
-      if (w < 72) return 'Curvy / Full';
-      if (w < 88) return 'Thick / Plus';
-      return 'Very Thick / Obese';
+    function interpolateMyCharHairColor(pctVal) {
+      const p = Math.max(0, Math.min(100, Number(pctVal) || 0));
+      if (p <= 1) {
+        return { hex: '#141118', label: 'Jet Black' };
+      }
+      for (let i = 0; i < MY_CHAR_HAIR_COLOR_STOPS.length - 1; i++) {
+        const a = MY_CHAR_HAIR_COLOR_STOPS[i];
+        const b = MY_CHAR_HAIR_COLOR_STOPS[i + 1];
+        if (p >= a.pct && p <= b.pct) {
+          const t = (p - a.pct) / Math.max(1, b.pct - a.pct);
+          const [r1, g1, b1] = hexToRgbTuple(a.hex);
+          const [r2, g2, b2] = hexToRgbTuple(b.hex);
+          const hex = rgbTupleToHex(r1 + (r2 - r1) * t, g1 + (g2 - g1) * t, b1 + (b2 - b1) * t);
+          const label = t < 0.5 ? a.label : b.label;
+          return { hex, label };
+        }
+      }
+      const last = MY_CHAR_HAIR_COLOR_STOPS[MY_CHAR_HAIR_COLOR_STOPS.length - 1];
+      return { hex: last.hex, label: last.label };
+    }
+
+    // Builds the Back-Layer + Front-Layer Hair / Cultural Headwear SVGs around the larger head oval (cx=0, cy=36, headRx, headRy).
+    // IMPORTANT: Never draws eyes, nose, mouth, or any facial features!
+    function buildMyCharacterHairLayersSVG(state, headRx, headRy) {
+      const styleId = state.hairStyle || 'bob';
+      const hairCol = state.hairColorHex || '#141118';
+      const skinCol = state.skinHex || '#FFFFFF';
+      const strokeCol = '#141118';
+      const cy = 36;
+      const topY = cy - headRy;       // ~2
+      const botY = cy + headRy;       // ~70
+
+      let backSvg = '';
+      let frontSvg = '';
+
+      if (styleId === 'none') {
+        return { backSvg: '', frontSvg: '' };
+      }
+
+      if (styleId === 'bob') {
+        // Classic Chin/Jaw-Length Bob (Default black bob hair framing the blank face oval!)
+        const bobW = headRx + 10.5;
+        const bobBotY = botY + 8;
+        backSvg = `
+          <path
+            d="
+              M 0 ${(topY - 7).toFixed(1)}
+              C ${(bobW + 5).toFixed(1)} ${(topY - 6).toFixed(1)}, ${(bobW + 6).toFixed(1)} ${(cy + 14).toFixed(1)}, ${(bobW - 2).toFixed(1)} ${bobBotY.toFixed(1)}
+              C ${(bobW - 9).toFixed(1)} ${(bobBotY + 5).toFixed(1)}, ${(-bobW + 9).toFixed(1)} ${(bobBotY + 5).toFixed(1)}, ${(-bobW + 2).toFixed(1)} ${bobBotY.toFixed(1)}
+              C ${(-bobW - 6).toFixed(1)} ${(cy + 14).toFixed(1)}, ${(-bobW - 5).toFixed(1)} ${(topY - 6).toFixed(1)}, 0 ${(topY - 7).toFixed(1)}
+              Z
+            "
+            fill="${hairCol}"
+            stroke="${strokeCol}"
+            stroke-width="2.8"
+            stroke-linejoin="round"
+          />
+        `;
+        frontSvg = `
+          <!-- Side-Swept Bob Bangs & Inward-Curving Chin Bob Sides (Face remains 100% blank canvas!) -->
+          <path
+            d="
+              M 0 ${(topY - 7).toFixed(1)}
+              C ${(-bobW - 3).toFixed(1)} ${(topY - 5).toFixed(1)}, ${(-bobW - 5).toFixed(1)} ${(cy + 14).toFixed(1)}, ${(-bobW + 2).toFixed(1)} ${bobBotY.toFixed(1)}
+              Q ${(-headRx + 4).toFixed(1)} ${(bobBotY + 3).toFixed(1)} ${(-headRx + 2).toFixed(1)} ${(botY - 3).toFixed(1)}
+              C ${(-headRx - 1).toFixed(1)} ${(cy + 4).toFixed(1)}, ${(-headRx + 1).toFixed(1)} ${(topY + 13).toFixed(1)}, -3 ${(topY + 8).toFixed(1)}
+              C 7 ${(topY + 11).toFixed(1)}, ${(headRx - 1).toFixed(1)} ${(topY + 14).toFixed(1)}, ${(headRx + 1).toFixed(1)} ${(cy + 4).toFixed(1)}
+              C ${(headRx + 1).toFixed(1)} ${(botY - 6).toFixed(1)}, ${(headRx - 2).toFixed(1)} ${(bobBotY - 1).toFixed(1)}, ${(headRx - 2).toFixed(1)} ${(botY - 3).toFixed(1)}
+              Q ${(headRx - 4).toFixed(1)} ${(bobBotY + 3).toFixed(1)} ${(bobW - 2).toFixed(1)} ${bobBotY.toFixed(1)}
+              C ${(bobW + 5).toFixed(1)} ${(cy + 14).toFixed(1)}, ${(bobW + 3).toFixed(1)} ${(topY - 5).toFixed(1)}, 0 ${(topY - 7).toFixed(1)}
+              Z
+            "
+            fill="${hairCol}"
+            stroke="${strokeCol}"
+            stroke-width="2.6"
+            stroke-linejoin="round"
+          />
+        `;
+      } else if (styleId === 'long_waves') {
+        const wOut = headRx + 14;
+        backSvg = `
+          <path
+            d="
+              M 0 ${(topY - 7).toFixed(1)}
+              C ${(wOut + 4).toFixed(1)} ${(topY - 4).toFixed(1)}, ${(wOut + 9).toFixed(1)} 40, ${(wOut + 2).toFixed(1)} 68
+              C ${(wOut + 10).toFixed(1)} 92, ${(wOut + 6).toFixed(1)} 118, ${(wOut - 4).toFixed(1)} 132
+              C ${(wOut - 14).toFixed(1)} 138, ${(-wOut + 14).toFixed(1)} 138, ${(-wOut + 4).toFixed(1)} 132
+              C ${(-wOut - 6).toFixed(1)} 118, ${(-wOut - 10).toFixed(1)} 92, ${(-wOut - 2).toFixed(1)} 68
+              C ${(-wOut - 9).toFixed(1)} 40, ${(-wOut - 4).toFixed(1)} ${(topY - 4).toFixed(1)}, 0 ${(topY - 7).toFixed(1)}
+              Z
+            "
+            fill="${hairCol}"
+            stroke="${strokeCol}"
+            stroke-width="2.8"
+            stroke-linejoin="round"
+          />
+        `;
+        frontSvg = `
+          <path
+            d="
+              M 0 ${(topY - 7).toFixed(1)}
+              C ${(-wOut - 2).toFixed(1)} ${(topY - 4).toFixed(1)}, ${(-wOut - 5).toFixed(1)} 35, ${(-headRx - 3).toFixed(1)} 65
+              C ${(-headRx - 1).toFixed(1)} 40, ${(-headRx + 2).toFixed(1)} ${(topY + 14).toFixed(1)}, 0 ${(topY + 8).toFixed(1)}
+              C ${(headRx - 2).toFixed(1)} ${(topY + 14).toFixed(1)}, ${(headRx + 1).toFixed(1)} 40, ${(headRx + 3).toFixed(1)} 65
+              C ${(wOut + 5).toFixed(1)} 35, ${(wOut + 2).toFixed(1)} ${(topY - 4).toFixed(1)}, 0 ${(topY - 7).toFixed(1)}
+              Z
+            "
+            fill="${hairCol}"
+            stroke="${strokeCol}"
+            stroke-width="2.6"
+            stroke-linejoin="round"
+          />
+        `;
+      } else if (styleId === 'curly_afro') {
+        const rAfro = headRx + 21;
+        backSvg = `
+          <path
+            d="
+              M 0 ${(topY - 22).toFixed(1)}
+              C 14 ${(topY - 25).toFixed(1)}, 28 ${(topY - 18).toFixed(1)}, 34 ${(topY - 7).toFixed(1)}
+              C 46 ${(topY - 3).toFixed(1)}, ${(rAfro + 5).toFixed(1)} 14, ${(rAfro + 2).toFixed(1)} 28
+              C ${(rAfro + 7).toFixed(1)} 42, ${(rAfro + 1).toFixed(1)} 58, ${(rAfro - 9).toFixed(1)} 66
+              C ${(rAfro - 14).toFixed(1)} 75, 12 76, 0 74
+              C -12 76, ${(-rAfro + 14).toFixed(1)} 75, ${(-rAfro + 9).toFixed(1)} 66
+              C ${(-rAfro - 1).toFixed(1)} 58, ${(-rAfro - 7).toFixed(1)} 42, ${(-rAfro - 2).toFixed(1)} 28
+              C ${(-rAfro - 5).toFixed(1)} 14, -46 ${(topY - 3).toFixed(1)}, -34 ${(topY - 7).toFixed(1)}
+              C -28 ${(topY - 18).toFixed(1)}, -14 ${(topY - 25).toFixed(1)}, 0 ${(topY - 22).toFixed(1)}
+              Z
+            "
+            fill="${hairCol}"
+            stroke="${strokeCol}"
+            stroke-width="2.8"
+            stroke-linejoin="round"
+          />
+        `;
+        frontSvg = `
+          <path
+            d="
+              M ${(-headRx + 1).toFixed(1)} ${(topY + 13).toFixed(1)}
+              Q ${(-headRx * 0.5).toFixed(1)} ${(topY + 5).toFixed(1)} 0 ${(topY + 9).toFixed(1)}
+              Q ${(headRx * 0.5).toFixed(1)} ${(topY + 5).toFixed(1)} ${(headRx - 1).toFixed(1)} ${(topY + 13).toFixed(1)}
+              C ${(headRx - 5).toFixed(1)} ${(topY + 1).toFixed(1)}, ${(-headRx + 5).toFixed(1)} ${(topY + 1).toFixed(1)}, ${(-headRx + 1).toFixed(1)} ${(topY + 13).toFixed(1)}
+              Z
+            "
+            fill="${hairCol}"
+            stroke="${strokeCol}"
+            stroke-width="2.4"
+          />
+        `;
+      } else if (styleId === 'high_bun') {
+        backSvg = `
+          <circle
+            cx="0"
+            cy="${(topY - 11).toFixed(1)}"
+            r="14.5"
+            fill="${hairCol}"
+            stroke="${strokeCol}"
+            stroke-width="2.8"
+          />
+        `;
+        frontSvg = `
+          <path
+            d="
+              M ${(-headRx).toFixed(1)} ${(cy - 2).toFixed(1)}
+              C ${(-headRx - 1).toFixed(1)} ${(topY - 5).toFixed(1)}, ${(headRx + 1).toFixed(1)} ${(topY - 5).toFixed(1)}, ${(headRx).toFixed(1)} ${(cy - 2).toFixed(1)}
+              C ${(headRx - 3).toFixed(1)} ${(topY + 11).toFixed(1)}, 8 ${(topY + 7).toFixed(1)}, 0 ${(topY + 10).toFixed(1)}
+              C -8 ${(topY + 7).toFixed(1)}, ${(-headRx + 3).toFixed(1)} ${(topY + 11).toFixed(1)}, ${(-headRx).toFixed(1)} ${(cy - 2).toFixed(1)}
+              Z
+            "
+            fill="${hairCol}"
+            stroke="${strokeCol}"
+            stroke-width="2.6"
+            stroke-linejoin="round"
+          />
+        `;
+      } else if (styleId === 'braids') {
+        const bx = headRx + 5;
+        backSvg = `
+          <!-- Left & Right Long Braids Draping Over Shoulders -->
+          <g fill="${hairCol}" stroke="${strokeCol}" stroke-width="2.4">
+            <ellipse cx="${(-bx).toFixed(1)}" cy="62" rx="6.5" ry="8" />
+            <ellipse cx="${(-bx - 1.5).toFixed(1)}" cy="75" rx="6.2" ry="8" />
+            <ellipse cx="${(-bx - 2.5).toFixed(1)}" cy="88" rx="5.8" ry="8" />
+            <ellipse cx="${(-bx - 3).toFixed(1)}" cy="101" rx="5.2" ry="7.5" />
+            <ellipse cx="${(-bx - 3).toFixed(1)}" cy="113" rx="4.2" ry="6.5" />
+
+            <ellipse cx="${(bx).toFixed(1)}" cy="62" rx="6.5" ry="8" />
+            <ellipse cx="${(bx + 1.5).toFixed(1)}" cy="75" rx="6.2" ry="8" />
+            <ellipse cx="${(bx + 2.5).toFixed(1)}" cy="88" rx="5.8" ry="8" />
+            <ellipse cx="${(bx + 3).toFixed(1)}" cy="101" rx="5.2" ry="7.5" />
+            <ellipse cx="${(bx + 3).toFixed(1)}" cy="113" rx="4.2" ry="6.5" />
+          </g>
+        `;
+        frontSvg = `
+          <path
+            d="
+              M ${(-headRx - 1).toFixed(1)} ${(cy + 2).toFixed(1)}
+              C ${(-headRx - 3).toFixed(1)} ${(topY - 6).toFixed(1)}, ${(headRx + 3).toFixed(1)} ${(topY - 6).toFixed(1)}, ${(headRx + 1).toFixed(1)} ${(cy + 2).toFixed(1)}
+              C ${(headRx - 2).toFixed(1)} ${(topY + 12).toFixed(1)}, 5 ${(topY + 7).toFixed(1)}, 0 ${(topY + 10).toFixed(1)}
+              C -5 ${(topY + 7).toFixed(1)}, ${(-headRx + 2).toFixed(1)} ${(topY + 12).toFixed(1)}, ${(-headRx - 1).toFixed(1)} ${(cy + 2).toFixed(1)}
+              Z
+            "
+            fill="${hairCol}"
+            stroke="${strokeCol}"
+            stroke-width="2.6"
+            stroke-linejoin="round"
+          />
+          <line x1="0" y1="${(topY - 4).toFixed(1)}" x2="0" y2="${(topY + 10).toFixed(1)}" stroke="${skinCol}" stroke-width="2.0" stroke-linecap="round" />
+        `;
+      } else if (styleId === 'pixie') {
+        frontSvg = `
+          <path
+            d="
+              M ${(-headRx - 1).toFixed(1)} ${(cy + 1).toFixed(1)}
+              C ${(-headRx - 4).toFixed(1)} ${(topY - 7).toFixed(1)}, ${(headRx + 4).toFixed(1)} ${(topY - 7).toFixed(1)}, ${(headRx + 1).toFixed(1)} ${(cy + 1).toFixed(1)}
+              C ${(headRx - 2).toFixed(1)} ${(topY + 11).toFixed(1)}, 10 ${(topY + 12).toFixed(1)}, -5 ${(topY + 8).toFixed(1)}
+              C -14 ${(topY + 12).toFixed(1)}, ${(-headRx + 1).toFixed(1)} ${(topY + 14).toFixed(1)}, ${(-headRx - 1).toFixed(1)} ${(cy + 1).toFixed(1)}
+              Z
+            "
+            fill="${hairCol}"
+            stroke="${strokeCol}"
+            stroke-width="2.6"
+            stroke-linejoin="round"
+          />
+        `;
+      } else if (styleId === 'hijab') {
+        // Modest Hijab Headscarf Wrapping Head, Neck & Upper Chest Collarbone (Open Blank Face Oval — NO facial features!)
+        const hjOut = headRx + 11;
+        backSvg = `
+          <path
+            d="
+              M 0 ${(topY - 7).toFixed(1)}
+              C ${(hjOut + 5).toFixed(1)} ${(topY - 5).toFixed(1)}, ${(hjOut + 8).toFixed(1)} 42, ${(hjOut + 6).toFixed(1)} 82
+              L ${(-hjOut - 6).toFixed(1)} 82
+              C ${(-hjOut - 8).toFixed(1)} 42, ${(-hjOut - 5).toFixed(1)} ${(topY - 5).toFixed(1)}, 0 ${(topY - 7).toFixed(1)}
+              Z
+            "
+            fill="${hairCol}"
+            stroke="${strokeCol}"
+            stroke-width="2.8"
+            stroke-linejoin="round"
+          />
+        `;
+        frontSvg = `
+          <!-- Hijab Drape Over Forehead, Around Blank Face Oval, and Wrapping Neck & Upper Chest -->
+          <path
+            d="
+              M 0 ${(topY - 7).toFixed(1)}
+              C ${(hjOut + 5).toFixed(1)} ${(topY - 5).toFixed(1)}, ${(hjOut + 8).toFixed(1)} 44, ${(hjOut + 9).toFixed(1)} 85
+              Q 0 107 ${(-hjOut - 9).toFixed(1)} 85
+              C ${(-hjOut - 8).toFixed(1)} 44, ${(-hjOut - 5).toFixed(1)} ${(topY - 5).toFixed(1)}, 0 ${(topY - 7).toFixed(1)}
+              Z
+              M 0 ${(topY + 5).toFixed(1)}
+              C ${(-headRx + 2).toFixed(1)} ${(topY + 5).toFixed(1)}, ${(-headRx + 2).toFixed(1)} ${(botY - 3).toFixed(1)}, 0 ${(botY - 2).toFixed(1)}
+              C ${(headRx - 2).toFixed(1)} ${(botY - 3).toFixed(1)}, ${(headRx - 2).toFixed(1)} ${(topY + 5).toFixed(1)}, 0 ${(topY + 5).toFixed(1)}
+              Z
+            "
+            fill="${hairCol}"
+            fill-rule="evenodd"
+            stroke="${strokeCol}"
+            stroke-width="2.7"
+            stroke-linejoin="round"
+          />
+          <!-- Soft Hijab Fold Crease Lines Across Neck Wrap -->
+          <path d="M ${(-headRx - 2).toFixed(1)} ${(botY + 5).toFixed(1)} Q 0 ${(botY + 17).toFixed(1)} ${(headRx + 2).toFixed(1)} ${(botY + 5).toFixed(1)}" fill="none" stroke="${strokeCol}" stroke-width="2.0" stroke-linecap="round" />
+        `;
+      } else if (styleId === 'niqab') {
+        // Full Niqab Headscarf + Face Veil Leaving a Blank Skin Forehead/Eye Band (NO eyes or facial features!)
+        const nqOut = headRx + 11.5;
+        backSvg = `
+          <path
+            d="
+              M 0 ${(topY - 7).toFixed(1)}
+              C ${(nqOut + 5).toFixed(1)} ${(topY - 5).toFixed(1)}, ${(nqOut + 8).toFixed(1)} 42, ${(nqOut + 6).toFixed(1)} 84
+              L ${(-nqOut - 6).toFixed(1)} 84
+              C ${(-nqOut - 8).toFixed(1)} 42, ${(-nqOut - 5).toFixed(1)} ${(topY - 5).toFixed(1)}, 0 ${(topY - 7).toFixed(1)}
+              Z
+            "
+            fill="${hairCol}"
+            stroke="${strokeCol}"
+            stroke-width="2.8"
+          />
+        `;
+        frontSvg = `
+          <!-- Outer Niqab Drape + Lower Face Veil with Blank Skin Eye Band Opening (No eyes drawn!) -->
+          <path
+            d="
+              M 0 ${(topY - 7).toFixed(1)}
+              C ${(nqOut + 5).toFixed(1)} ${(topY - 5).toFixed(1)}, ${(nqOut + 8).toFixed(1)} 44, ${(nqOut + 10).toFixed(1)} 87
+              Q 0 109 ${(-nqOut - 10).toFixed(1)} 87
+              C ${(-nqOut - 8).toFixed(1)} 44, ${(-nqOut - 5).toFixed(1)} ${(topY - 5).toFixed(1)}, 0 ${(topY - 7).toFixed(1)}
+              Z
+              M ${(-headRx + 4).toFixed(1)} ${(cy - 10).toFixed(1)}
+              L ${(headRx - 4).toFixed(1)} ${(cy - 10).toFixed(1)}
+              C ${(headRx - 2).toFixed(1)} ${(cy - 6).toFixed(1)}, ${(headRx - 2).toFixed(1)} ${(cy + 1).toFixed(1)}, ${(headRx - 4).toFixed(1)} ${(cy + 3).toFixed(1)}
+              L ${(-headRx + 4).toFixed(1)} ${(cy + 3).toFixed(1)}
+              C ${(-headRx + 2).toFixed(1)} ${(cy + 1).toFixed(1)}, ${(-headRx + 2).toFixed(1)} ${(cy - 6).toFixed(1)}, ${(-headRx + 4).toFixed(1)} ${(cy - 10).toFixed(1)}
+              Z
+            "
+            fill="${hairCol}"
+            fill-rule="evenodd"
+            stroke="${strokeCol}"
+            stroke-width="2.7"
+            stroke-linejoin="round"
+          />
+          <line x1="${(-headRx + 1).toFixed(1)}" y1="${(cy + 3).toFixed(1)}" x2="${(headRx - 1).toFixed(1)}" y2="${(cy + 3).toFixed(1)}" stroke="${strokeCol}" stroke-width="2.2" />
+        `;
+      } else if (styleId === 'bindi') {
+        // Center-Parted Hair + Traditional Red Bindi on Forehead + Red Sindoor Strip Going Up Into the Center Hairline Part! (NO eyes or facial features!)
+        const bnW = headRx + 8;
+        backSvg = `
+          <circle cx="0" cy="${(topY - 4).toFixed(1)}" r="15" fill="${hairCol}" stroke="${strokeCol}" stroke-width="2.6" />
+          <path
+            d="
+              M 0 ${(topY - 6).toFixed(1)}
+              C ${(bnW + 4).toFixed(1)} ${(topY - 4).toFixed(1)}, ${(bnW + 4).toFixed(1)} ${(cy + 15).toFixed(1)}, ${(headRx).toFixed(1)} ${(botY - 2).toFixed(1)}
+              L ${(-headRx).toFixed(1)} ${(botY - 2).toFixed(1)}
+              C ${(-bnW - 4).toFixed(1)} ${(cy + 15).toFixed(1)}, ${(-bnW - 4).toFixed(1)} ${(topY - 4).toFixed(1)}, 0 ${(topY - 6).toFixed(1)}
+              Z
+            "
+            fill="${hairCol}"
+            stroke="${strokeCol}"
+            stroke-width="2.7"
+          />
+        `;
+        frontSvg = `
+          <!-- Center-Parted Hair Framing Top of Forehead -->
+          <path
+            d="
+              M ${(-headRx - 1).toFixed(1)} ${(cy + 3).toFixed(1)}
+              C ${(-headRx - 4).toFixed(1)} ${(topY - 6).toFixed(1)}, ${(headRx + 4).toFixed(1)} ${(topY - 6).toFixed(1)}, ${(headRx + 1).toFixed(1)} ${(cy + 3).toFixed(1)}
+              C ${(headRx - 2).toFixed(1)} ${(topY + 13).toFixed(1)}, 6 ${(topY + 10).toFixed(1)}, 0 ${(topY + 12).toFixed(1)}
+              C -6 ${(topY + 10).toFixed(1)}, ${(-headRx + 2).toFixed(1)} ${(topY + 13).toFixed(1)}, ${(-headRx - 1).toFixed(1)} ${(cy + 3).toFixed(1)}
+              Z
+            "
+            fill="${hairCol}"
+            stroke="${strokeCol}"
+            stroke-width="2.6"
+            stroke-linejoin="round"
+          />
+          <!-- Red Sindoor Strip Going Up Into the Center Hairline Part -->
+          <rect
+            x="-2.1"
+            y="${(topY - 5).toFixed(1)}"
+            width="4.2"
+            height="17.5"
+            rx="2.0"
+            fill="#D90429"
+            stroke="#78051B"
+            stroke-width="1.1"
+          />
+          <!-- Red Circular Bindi on Forehead Below the Hairline (Still zero facial features!) -->
+          <circle
+            cx="0"
+            cy="${(topY + 21).toFixed(1)}"
+            r="3.4"
+            fill="#D90429"
+            stroke="#78051B"
+            stroke-width="1.2"
+          />
+        `;
+      }
+
+      return { backSvg, frontSvg };
+    }
+
+    function buildHairStyleAppIconSVG(styleId, hairHex) {
+      const hCol = hairHex || '#141118';
+      const sCol = '#FFFFFF';
+      const ink = '#141118';
+      let extraBack = '';
+      let extraFront = '';
+
+      if (styleId === 'bob') {
+        extraBack = `<path d="M 18 4 C 31 4, 32 21, 29 29 L 7 29 C 4 21, 5 4, 18 4 Z" fill="${hCol}" stroke="${ink}" stroke-width="1.8" />`;
+        extraFront = `<path d="M 18 4 C 7 4, 6 20, 8 28 Q 11 26 10 17 C 13 13, 23 13, 26 17 Q 25 26 28 28 C 30 20, 29 4, 18 4 Z" fill="${hCol}" stroke="${ink}" stroke-width="1.5" />`;
+      } else if (styleId === 'long_waves') {
+        extraBack = `<path d="M 18 4 C 32 4, 33 22, 31 34 L 5 34 C 3 22, 4 4, 18 4 Z" fill="${hCol}" stroke="${ink}" stroke-width="1.8" />`;
+        extraFront = `<path d="M 10 16 Q 18 10 26 16 C 24 8, 12 8, 10 16 Z" fill="${hCol}" />`;
+      } else if (styleId === 'curly_afro') {
+        extraBack = `<circle cx="18" cy="17" r="14" fill="${hCol}" stroke="${ink}" stroke-width="1.8" />`;
+      } else if (styleId === 'high_bun') {
+        extraBack = `<circle cx="18" cy="5.5" r="5" fill="${hCol}" stroke="${ink}" stroke-width="1.8" />`;
+        extraFront = `<path d="M 10 16 C 10 8, 26 8, 26 16 Q 18 12 10 16 Z" fill="${hCol}" stroke="${ink}" stroke-width="1.5" />`;
+      } else if (styleId === 'braids') {
+        extraBack = `<rect x="6.5" y="18" width="4" height="14" rx="2" fill="${hCol}" stroke="${ink}" stroke-width="1.5" /><rect x="25.5" y="18" width="4" height="14" rx="2" fill="${hCol}" stroke="${ink}" stroke-width="1.5" />`;
+        extraFront = `<path d="M 10 16 C 10 8, 26 8, 26 16 Q 18 12 10 16 Z" fill="${hCol}" stroke="${ink}" stroke-width="1.5" />`;
+      } else if (styleId === 'hijab') {
+        extraFront = `<path d="M 18 4 C 30 4, 31 20, 31 33 Q 18 36 5 33 C 5 20, 6 4, 18 4 Z M 18 11 C 13 11, 13 24, 18 24 C 23 24, 23 11, 18 11 Z" fill="${hCol}" fill-rule="evenodd" stroke="${ink}" stroke-width="1.7" />`;
+      } else if (styleId === 'niqab') {
+        extraFront = `<path d="M 18 4 C 30 4, 31 20, 31 33 Q 18 36 5 33 C 5 20, 6 4, 18 4 Z M 12 14 L 24 14 L 24 18 L 12 18 Z" fill="${hCol}" fill-rule="evenodd" stroke="${ink}" stroke-width="1.7" />`;
+      } else if (styleId === 'bindi') {
+        extraFront = `
+          <path d="M 10 16 C 10 7, 26 7, 26 16 Q 18 12 10 16 Z" fill="${hCol}" stroke="${ink}" stroke-width="1.5" />
+          <rect x="16.8" y="6" width="2.4" height="7" rx="1" fill="#D90429" />
+          <circle cx="18" cy="16.5" r="2.1" fill="#D90429" />
+        `;
+      } else if (styleId === 'pixie') {
+        extraFront = `<path d="M 10 16 C 9 7, 27 7, 26 16 Q 19 11 10 16 Z" fill="${hCol}" stroke="${ink}" stroke-width="1.6" />`;
+      }
+
+      return `
+        <svg viewBox="0 0 36 36" class="w-8 h-8 overflow-visible">
+          ${extraBack}
+          <ellipse cx="18" cy="18" rx="8" ry="9.5" fill="${sCol}" stroke="${ink}" stroke-width="1.9" />
+          ${extraFront}
+        </svg>
+      `;
+    }
+
+    function buildClothingAppIconSVG(clothId) {
+      const ink = '#141118';
+      if (clothId === 'cobalt_office') {
+        return `
+          <svg viewBox="0 0 36 36" class="w-8 h-8">
+            <!-- Cobalt Blue Bell-Sleeve Top -->
+            <path d="M 12 6 Q 18 10 24 6 L 29 9 L 33 21 L 27 22 L 25 13 L 24 20 L 12 20 L 11 13 L 9 22 L 3 21 L 7 9 Z" fill="#1D4ED8" stroke="${ink}" stroke-width="1.7" stroke-linejoin="round" />
+            <!-- Office Black Pants -->
+            <path d="M 12 20 L 24 20 L 25 33 L 19.5 33 L 18 24 L 16.5 33 L 11 33 Z" fill="#1E1E26" stroke="${ink}" stroke-width="1.7" stroke-linejoin="round" />
+          </svg>
+        `;
+      }
+      // Naked baseline torso silhouette icon (white with black outline)
+      return `
+        <svg viewBox="0 0 36 36" class="w-8 h-8">
+          <circle cx="18" cy="7" r="4" fill="#FFFFFF" stroke="${ink}" stroke-width="1.8" />
+          <path d="M 11 13 Q 18 12 25 13 L 24 20 L 26 27 L 22 33 L 18 27 L 14 33 L 10 27 L 12 20 Z" fill="#FFFFFF" stroke="${ink}" stroke-width="1.8" stroke-linejoin="round" />
+        </svg>
+      `;
     }
 
     function buildBodyTypeAppIconSVG(shapeType) {
@@ -3291,9 +3822,10 @@
       }
 
       // Continuous morph from Very Skinny (wNorm=0) to Very Thick / Almost Very Obese (wNorm=1)
-      const headRx = 19 + wNorm * 3.2;
-      const headRy = 23.5 + wNorm * 1.5;
-      const neckW = 10.5 + wNorm * 5.5;
+      // Larger, proportional head size so the head never looks small relative to the body!
+      const headRx = 27.5 + wNorm * 3.5;
+      const headRy = 33.0 + wNorm * 2.0;
+      const neckW = 12.0 + wNorm * 5.5;
 
       const shoulderW = Math.max(30, 38 + wNorm * 22 + shMod);
       const armpitW   = Math.max(22, 26 + wNorm * 20 + shMod * 0.55);
@@ -3328,10 +3860,11 @@
       const pelvisCreaseBotY = 231 + wNorm * 6;
 
       const maxH = opts.maxHeight || '315px';
-      const isDressed = !!opts.dressed;
+      const isDressed = opts.dressed !== undefined ? !!opts.dressed : (state.clothing !== 'naked');
+      const hairLayers = buildMyCharacterHairLayersSVG(state, headRx, headRy);
 
       if (isDressed) {
-        // Outfit geometry for the "How it may feel." figure:
+        // Outfit geometry:
         // - Feminine-fitting long-sleeve Cobalt Blue top (#1D4ED8) with soft sweetheart/scoop neckline, tailored waist, and beautiful wide bell-flare sleeve endings
         // - Tailored Office Black pants (#1E1E26)
         // - Simple black office flats/shoes (#111116)
@@ -3354,12 +3887,15 @@
 
         return `
           <svg
-            viewBox="0 0 260 440"
+            viewBox="0 -24 260 468"
             class="w-full h-auto select-none"
             style="max-height: ${maxH}; overflow: visible;"
             xmlns="http://www.w3.org/2000/svg"
           >
             <g transform="translate(130, 0)">
+              <!-- 0. Back Layer of Hair / Cultural Headwear -->
+              ${hairLayers.backSvg}
+
               <!-- 1. Exposed Skin Base: Neck, Upper Chest Collarbone Scoop, and Left/Right Hands Peeking from Wide Bell Sleeves -->
               <path
                 d="
@@ -3538,16 +4074,7 @@
                 stroke-linecap="round"
               />
 
-              <!-- 5. Head Oval & Collarbones -->
-              <ellipse
-                cx="0"
-                cy="42"
-                rx="${headRx.toFixed(1)}"
-                ry="${headRy.toFixed(1)}"
-                fill="${fillHex}"
-                stroke="${strokeCol}"
-                stroke-width="3.2"
-              />
+              <!-- 5. Collarbones, Bigger Head Oval (NO Face!), & Front Layer of Hair / Cultural Headwear -->
               <path
                 d="M -16 83 Q -9 85 -3.5 84"
                 fill="none"
@@ -3562,6 +4089,16 @@
                 stroke-width="2.0"
                 stroke-linecap="round"
               />
+              <ellipse
+                cx="0"
+                cy="36"
+                rx="${headRx.toFixed(1)}"
+                ry="${headRy.toFixed(1)}"
+                fill="${fillHex}"
+                stroke="${strokeCol}"
+                stroke-width="3.2"
+              />
+              ${hairLayers.frontSvg}
             </g>
           </svg>
         `;
@@ -3569,12 +4106,15 @@
 
       return `
         <svg
-          viewBox="0 0 260 440"
+          viewBox="0 -24 260 468"
           class="w-full h-auto select-none"
           style="max-height: ${maxH}; overflow: visible;"
           xmlns="http://www.w3.org/2000/svg"
         >
           <g transform="translate(130, 0)">
+            <!-- 0. Back Layer of Hair / Cultural Headwear -->
+            ${hairLayers.backSvg}
+
             <!-- Continuous Body Silhouette (Neck, Shoulders, Arms, Hands, Torso, Waist, Hips, Legs, Feet) Filled with Selected Skin Tone -->
             <path
               d="
@@ -3616,17 +4156,6 @@
               stroke-linejoin="round"
             />
 
-            <!-- Head Oval (Blank Canvas Face matching uploaded reference image) -->
-            <ellipse
-              cx="0"
-              cy="42"
-              rx="${headRx.toFixed(1)}"
-              ry="${headRy.toFixed(1)}"
-              fill="${fillHex}"
-              stroke="${strokeCol}"
-              stroke-width="3.2"
-            />
-
             <!-- Collarbones -->
             <path
               d="M -21 86 Q -11 88 -4 87"
@@ -3642,6 +4171,20 @@
               stroke-width="2.4"
               stroke-linecap="round"
             />
+
+            <!-- Bigger Head Oval (Blank Canvas Face — NO facial features ever added!) -->
+            <ellipse
+              cx="0"
+              cy="36"
+              rx="${headRx.toFixed(1)}"
+              ry="${headRy.toFixed(1)}"
+              fill="${fillHex}"
+              stroke="${strokeCol}"
+              stroke-width="3.2"
+            />
+
+            <!-- Front Layer of Hair / Cultural Headwear -->
+            ${hairLayers.frontSvg}
 
             <!-- Left & Right Breast Curves -->
             <path
@@ -3766,17 +4309,107 @@
         }).join('');
       }
 
-      // 4. Render the live Blank Canvas Lady Avatar in My Settings (right column) AND inside the "How it may feel." widget below the anatomy map!
+      // 4. Render Hair Color Dial + 5-Across Hair / Cultural Headwear App Tiles (Bob, Long Waves, Curly Afro, High Bun, Braids, Hijab, Niqab, Bindi, Pixie, No Hair)
+      const hairColorInfo = interpolateMyCharHairColor(myCharacterState.hairColorPct);
+      myCharacterState.hairColorHex = hairColorInfo.hex;
+      myCharacterState.hairColorLabel = hairColorInfo.label;
+
+      const hairColorSwatch = document.getElementById('my-char-hair-color-swatch');
+      if (hairColorSwatch) hairColorSwatch.style.background = myCharacterState.hairColorHex;
+      const hairColorReadout = document.getElementById('my-char-hair-color-readout');
+      if (hairColorReadout) hairColorReadout.textContent = trMyBodyPhrase(myCharacterState.hairColorLabel);
+      const hairColorSlider = document.getElementById('my-char-hair-color-slider');
+      if (hairColorSlider && Number(hairColorSlider.value) !== Number(myCharacterState.hairColorPct)) {
+        hairColorSlider.value = myCharacterState.hairColorPct;
+      }
+
+      const hairSwatchesRow = document.getElementById('my-char-hair-swatches-row');
+      if (hairSwatchesRow) {
+        hairSwatchesRow.innerHTML = MY_CHAR_HAIR_COLOR_STOPS.map(st => {
+          const isSel = Math.abs(myCharacterState.hairColorPct - st.pct) <= 4;
+          return `
+            <button
+              type="button"
+              onclick="handleMyCharacterHairColorSlider(${st.pct})"
+              title="${st.label}"
+              class="w-5 h-5 rounded-full border transition-transform cursor-pointer ${
+                isSel ? 'border-2 border-[#9F133A] scale-115 shadow-xs' : 'border-black/35 hover:scale-110'
+              }"
+              style="background-color: ${st.hex};"
+            ></button>
+          `;
+        }).join('');
+      }
+
+      const activeHairObj = MY_CHAR_HAIR_STYLES.find(x => x.id === myCharacterState.hairStyle) || MY_CHAR_HAIR_STYLES[0];
+      const hairActivePill = document.getElementById('my-char-hair-active-pill');
+      if (hairActivePill) hairActivePill.textContent = trMyBodyPhrase(activeHairObj.label);
+
+      const hairGrid = document.getElementById('my-char-hair-apps-grid');
+      if (hairGrid) {
+        hairGrid.innerHTML = MY_CHAR_HAIR_STYLES.map(hs => {
+          const isSel = hs.id === myCharacterState.hairStyle;
+          return `
+            <button
+              type="button"
+              onclick="selectMyCharacterHairStyle('${hs.id}', event)"
+              title="${hs.label}"
+              class="flex flex-col items-center justify-center py-2 px-1 rounded-2xl border-2 transition cursor-pointer select-none ${
+                isSel
+                  ? 'bg-[#FFF0F6] border-[#9F133A] shadow-sm scale-[1.03]'
+                  : 'bg-white border-[#2B2235] hover:bg-[#FFF9FC]'
+              }"
+            >
+              ${buildHairStyleAppIconSVG(hs.id, myCharacterState.hairColorHex)}
+              <span class="mt-1 text-[9.5px] font-extrabold text-[#2B2235] leading-tight text-center truncate w-full">
+                ${trMyBodyPhrase(hs.label)}
+              </span>
+            </button>
+          `;
+        }).join('');
+      }
+
+      // 5. Render 5-Across Clothing App Tiles (Blue Top & Office Pants, Naked Baseline)
+      const activeClothObj = MY_CHAR_CLOTHING_OPTIONS.find(x => x.id === myCharacterState.clothing) || MY_CHAR_CLOTHING_OPTIONS[0];
+      const clothActivePill = document.getElementById('my-char-clothing-active-pill');
+      if (clothActivePill) clothActivePill.textContent = trMyBodyPhrase(activeClothObj.label);
+
+      const clothGrid = document.getElementById('my-char-clothing-apps-grid');
+      if (clothGrid) {
+        clothGrid.innerHTML = MY_CHAR_CLOTHING_OPTIONS.map(cl => {
+          const isSel = cl.id === myCharacterState.clothing;
+          return `
+            <button
+              type="button"
+              onclick="selectMyCharacterClothing('${cl.id}', event)"
+              title="${cl.label}"
+              class="flex flex-col items-center justify-center py-2 px-1 rounded-2xl border-2 transition cursor-pointer select-none ${
+                isSel
+                  ? 'bg-[#FFF0F6] border-[#9F133A] shadow-sm scale-[1.03]'
+                  : 'bg-white border-[#2B2235] hover:bg-[#FFF9FC]'
+              }"
+            >
+              ${buildClothingAppIconSVG(cl.id)}
+              <span class="mt-1 text-[9px] font-extrabold text-[#2B2235] leading-tight text-center truncate w-full">
+                ${trMyBodyPhrase(cl.label)}
+              </span>
+            </button>
+          `;
+        }).join('');
+      }
+
+      // 6. Render the live Lady Avatar in My Settings (right column) AND inside the "How it may feel." widget below the anatomy map!
+      const isDressedNow = myCharacterState.clothing !== 'naked';
       const settingsStage = document.getElementById('my-character-settings-avatar-stage');
       if (settingsStage) {
-        settingsStage.innerHTML = buildMyCharacterLadySVG(myCharacterState, { maxHeight: '305px' });
+        settingsStage.innerHTML = buildMyCharacterLadySVG(myCharacterState, { maxHeight: '305px', dressed: isDressedNow });
       }
 
       const feelWidget = document.getElementById('HowItMayFeelWidget1');
       if (feelWidget) {
         feelWidget.innerHTML = `
           <div class="w-full h-full flex flex-col items-center justify-center">
-            ${buildMyCharacterLadySVG(myCharacterState, { maxHeight: '390px', dressed: true })}
+            ${buildMyCharacterLadySVG(myCharacterState, { maxHeight: '390px', dressed: isDressedNow })}
           </div>
         `;
       }
@@ -3811,11 +4444,54 @@
     }
     window.toggleMyCharacterBodyTypeDropdown = toggleMyCharacterBodyTypeDropdown;
 
+    function toggleMyCharacterHairDropdown(ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      isMyCharHairDropdownOpen = !isMyCharHairDropdownOpen;
+      const body = document.getElementById('my-char-hair-dropdown-body');
+      const chev = document.getElementById('my-char-hair-chevron');
+      if (body) body.classList.toggle('hidden', !isMyCharHairDropdownOpen);
+      if (chev) chev.textContent = isMyCharHairDropdownOpen ? '▲' : '▼';
+    }
+    window.toggleMyCharacterHairDropdown = toggleMyCharacterHairDropdown;
+
+    function handleMyCharacterHairColorSlider(val) {
+      myCharacterState.hairColorPct = Math.max(0, Math.min(100, Number(val) || 0));
+      renderMyCharacterControlsAndAvatar();
+    }
+    window.handleMyCharacterHairColorSlider = handleMyCharacterHairColorSlider;
+
+    function selectMyCharacterHairStyle(styleId, ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      myCharacterState.hairStyle = styleId;
+      renderMyCharacterControlsAndAvatar();
+    }
+    window.selectMyCharacterHairStyle = selectMyCharacterHairStyle;
+
+    function toggleMyCharacterClothingDropdown(ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      isMyCharClothingDropdownOpen = !isMyCharClothingDropdownOpen;
+      const body = document.getElementById('my-char-clothing-dropdown-body');
+      const chev = document.getElementById('my-char-clothing-chevron');
+      if (body) body.classList.toggle('hidden', !isMyCharClothingDropdownOpen);
+      if (chev) chev.textContent = isMyCharClothingDropdownOpen ? '▲' : '▼';
+    }
+    window.toggleMyCharacterClothingDropdown = toggleMyCharacterClothingDropdown;
+
+    function selectMyCharacterClothing(clothId, ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      myCharacterState.clothing = clothId;
+      renderMyCharacterControlsAndAvatar();
+    }
+    window.selectMyCharacterClothing = selectMyCharacterClothing;
+
     function resetMyCharacterAvatar(ev) {
       if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
       myCharacterState.skinPct = 0;
       myCharacterState.weightPct = 38;
       myCharacterState.bodyType = 'hourglass';
+      myCharacterState.hairStyle = 'bob';
+      myCharacterState.hairColorPct = 0;
+      myCharacterState.clothing = 'cobalt_office';
       renderMyCharacterControlsAndAvatar();
     }
     window.resetMyCharacterAvatar = resetMyCharacterAvatar;
@@ -4172,6 +4848,15 @@
       const myVagTitleEl = document.getElementById('mybody-feel-look-sub-my-vagina-title');
       if (myVagTitleEl) myVagTitleEl.textContent = trMyBodyPhrase('My Vagina');
 
+      const hairLabelEl = document.getElementById('my-char-hair-label');
+      if (hairLabelEl) hairLabelEl.textContent = trMyBodyPhrase('Hair');
+
+      const hairColorLabelEl = document.getElementById('my-char-hair-color-label');
+      if (hairColorLabelEl) hairColorLabelEl.textContent = trMyBodyPhrase('Hair Color Dial');
+
+      const clothLabelEl = document.getElementById('my-char-clothing-label');
+      if (clothLabelEl) clothLabelEl.textContent = trMyBodyPhrase('Clothing');
+
       renderMyCharacterControlsAndAvatar();
       renderMyVaginaAppsGrid();
     }
@@ -4235,7 +4920,7 @@
       }
 
       const tlTarget = code === 'prs' ? 'fa' : code === 'rhg' ? 'bn' : code;
-      const cacheKey = `fempowher_mybody_organs_i18n_v338_${tlTarget}`;
+      const cacheKey = `fempowher_mybody_organs_i18n_v339_${tlTarget}`;
       try {
         const cached = localStorage.getItem(cacheKey);
         if (cached) {
@@ -4271,10 +4956,21 @@
         'Hourglass',
         'Pear',
         'Circle',
+        'Hair',
+        'Hair Color Dial',
+        'Bob',
+        'Long Waves',
+        'Curly Afro',
+        'High Bun',
+        'Braids',
+        'Hijab',
+        'Niqab',
+        'Bindi',
+        'Pixie',
         'No Hair',
-        'Light Stubble',
-        'Trimmed Triangle',
-        'Full Natural Bush'
+        'Clothing',
+        'Blue Top & Office Pants',
+        'Naked Baseline'
       ];
       for (const def of Object.values(ORGAN_DEFS)) {
         if (def.name && !phrases.includes(def.name)) phrases.push(def.name);

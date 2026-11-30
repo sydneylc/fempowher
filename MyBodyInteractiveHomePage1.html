@@ -534,7 +534,7 @@
               id="HowItMayLookWidget1"
               data-piece-name="HowItMayLookWidget1"
               data-style-name="HowItLooksStyle1"
-              class="w-full min-h-[420px] sm:min-h-[480px] bg-white rounded-[32px] border-2 border-[#2B2235] shadow-sm overflow-hidden flex flex-col justify-between"
+              class="relative w-full min-h-[450px] sm:min-h-[510px] bg-white rounded-[32px] border-2 border-[#2B2235] shadow-sm overflow-hidden flex flex-col justify-between transition-all"
             ></div>
           </div>
         </div>
@@ -4611,229 +4611,200 @@
       const dep = vType.deep;
       const ink = '#2B1B17';
       const st = vType.style;
+      const extraUnderlaySvg = opts.extraUnderlaySvg || '';
       const extraOverlaySvg = opts.extraOverlaySvg || '';
       const vb = opts.viewBox || '-36 -40 72 80';
 
       let art = '';
 
       if (st === 'asymmetric_left_wing') {
-        // Like row 1 col 1 of user's reference: oval outer, big left inner pink wing flaring upper-left, wavy center slit
+        // Row 1 col 1: oval outer, big left inner pink wing flaring upper-left, wavy center slit (with delicate thin black outlines!)
         art = `
-          <path d="M 0 -32 C 25 -28, 28 24, 0 33 C -28 24, -25 -28, 0 -32 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
-          <path d="M -3 -27 C -19 -16, -20 16, -3 28" fill="none" stroke="${shd}" stroke-width="2.2" stroke-linecap="round" />
-          <path d="M 3 -27 C 19 -16, 20 16, 3 28" fill="none" stroke="${shd}" stroke-width="2.2" stroke-linecap="round" />
+          <path d="M 0 -32 C 25 -28, 28 24, 0 33 C -28 24, -25 -28, 0 -32 Z" fill="${out}" stroke="${ink}" stroke-width="1.15" />
+          <path d="M -3 -27 C -19 -16, -20 16, -3 28" fill="none" stroke="${shd}" stroke-width="1.15" stroke-linecap="round" />
+          <path d="M 3 -27 C 19 -16, 20 16, 3 28" fill="none" stroke="${shd}" stroke-width="1.15" stroke-linecap="round" />
           <!-- Asymmetric inner labia: huge upper-left wing + wavy right fold -->
-          <path d="M 0 -27 C -8 -24, -18 -10, -14 -2 C -9 4, -15 14, 0 27 C 10 18, 8 4, 16 -4 C 19 -10, 6 -16, 0 -27 Z" fill="${inn}" stroke="${ink}" stroke-width="2.1" stroke-linejoin="round" />
-          <path d="M 0 -19 C -6 -10, 4 -2, -2 10 C -4 16, 0 21, 0 24" fill="none" stroke="${ ink }" stroke-width="2.0" stroke-linecap="round" />
-          <ellipse cx="1" cy="11" rx="3.2" ry="7.5" fill="${dep}" stroke="${ink}" stroke-width="1.7" />
-          <circle cx="0" cy="-21" r="2.6" fill="#FFE5EC" stroke="${ink}" stroke-width="1.6" />
+          <path d="M 0 -27 C -8 -24, -18 -10, -14 -2 C -9 4, -15 14, 0 27 C 10 18, 8 4, 16 -4 C 19 -10, 6 -16, 0 -27 Z" fill="${inn}" stroke="${ink}" stroke-width="1.05" stroke-linejoin="round" />
+          <path d="M 0 -19 C -6 -10, 4 -2, -2 10 C -4 16, 0 21, 0 24" fill="none" stroke="${ink}" stroke-width="1.0" stroke-linecap="round" />
+          <ellipse cx="1" cy="11" rx="3.2" ry="7.5" fill="${dep}" stroke="${ink}" stroke-width="0.9" />
+          <circle cx="0" cy="-21" r="2.6" fill="#FFE5EC" stroke="${ink}" stroke-width="0.85" />
         `;
       } else if (st === 'wavy_ribbons_closed') {
-        // Like row 1 col 2 of reference: multi-layered wavy vertical folds almost completely covering the opening
         art = `
-          <path d="M -4 -26 C 18 -27, 27 -4, 22 16 C 18 27, 8 32, 0 33 C -8 32, -18 27, -22 16 C -27 -4, -18 -27, -4 -26 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
-          <path d="M -8 -24 C -19 -10, -20 12, -9 28" fill="none" stroke="${shd}" stroke-width="2.4" stroke-linecap="round" />
-          <path d="M 8 -24 C 19 -10, 20 12, 9 28" fill="none" stroke="${shd}" stroke-width="2.4" stroke-linecap="round" />
-          <!-- Big wavy ribbon inner folds covering the middle -->
-          <path d="M -2 -25 C -12 -15, -7 -2, -13 9 C -16 17, -6 25, 0 31 C 6 25, 16 17, 13 9 C 7 -2, 12 -15, 2 -25 Z" fill="${inn}" stroke="${ink}" stroke-width="2.1" />
-          <path d="M 0 -24 C -5 -14, 4 -4, -3 7 C -7 14, 3 22, 0 30" fill="none" stroke="${dep}" stroke-width="3.2" stroke-linecap="round" />
-          <path d="M 0 -24 C -5 -14, 4 -4, -3 7 C -7 14, 3 22, 0 30" fill="none" stroke="${ink}" stroke-width="1.7" stroke-linecap="round" />
+          <path d="M -4 -26 C 18 -27, 27 -4, 22 16 C 18 27, 8 32, 0 33 C -8 32, -18 27, -22 16 C -27 -4, -18 -27, -4 -26 Z" fill="${out}" stroke="${ink}" stroke-width="1.15" />
+          <path d="M -8 -24 C -19 -10, -20 12, -9 28" fill="none" stroke="${shd}" stroke-width="1.2" stroke-linecap="round" />
+          <path d="M 8 -24 C 19 -10, 20 12, 9 28" fill="none" stroke="${shd}" stroke-width="1.2" stroke-linecap="round" />
+          <path d="M -2 -25 C -12 -15, -7 -2, -13 9 C -16 17, -6 25, 0 31 C 6 25, 16 17, 13 9 C 7 -2, 12 -15, 2 -25 Z" fill="${inn}" stroke="${ink}" stroke-width="1.05" />
+          <path d="M 0 -24 C -5 -14, 4 -4, -3 7 C -7 14, 3 22, 0 30" fill="none" stroke="${dep}" stroke-width="2.1" stroke-linecap="round" />
+          <path d="M 0 -24 C -5 -14, 4 -4, -3 7 C -7 14, 3 22, 0 30" fill="none" stroke="${ink}" stroke-width="0.95" stroke-linecap="round" />
         `;
       } else if (st === 'prominent_clit_diamond') {
-        // Like row 1 col 3 of reference: diamond outer with tall top peak, wavy inner folds, clear clitoris & red center
         art = `
-          <path d="M 0 -35 C 7 -24, 27 -12, 26 3 C 25 17, 10 28, 0 33 C -10 28, -25 17, -26 3 C -27 -12, -7 -24, 0 -35 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" stroke-linejoin="round" />
-          <path d="M -3 -24 C -17 -12, -18 12, -4 26" fill="none" stroke="${shd}" stroke-width="2.2" stroke-linecap="round" />
-          <path d="M 3 -24 C 17 -12, 18 12, 4 26" fill="none" stroke="${shd}" stroke-width="2.2" stroke-linecap="round" />
-          <path d="M 0 -22 C -11 -14, -14 8, 0 26 C 14 8, 11 -14, 0 -22 Z" fill="${inn}" stroke="${ink}" stroke-width="2.1" />
-          <path d="M 0 -12 C -7 -4, -6 10, 0 18 C 6 10, 7 -4, 0 -12 Z" fill="${dep}" stroke="${ink}" stroke-width="1.8" />
-          <ellipse cx="0" cy="-19" rx="3.2" ry="4.5" fill="#FFE5EC" stroke="${ink}" stroke-width="1.8" />
+          <path d="M 0 -35 C 7 -24, 27 -12, 26 3 C 25 17, 10 28, 0 33 C -10 28, -25 17, -26 3 C -27 -12, -7 -24, 0 -35 Z" fill="${out}" stroke="${ink}" stroke-width="1.15" stroke-linejoin="round" />
+          <path d="M -3 -24 C -17 -12, -18 12, -4 26" fill="none" stroke="${shd}" stroke-width="1.15" stroke-linecap="round" />
+          <path d="M 3 -24 C 17 -12, 18 12, 4 26" fill="none" stroke="${shd}" stroke-width="1.15" stroke-linecap="round" />
+          <path d="M 0 -22 C -11 -14, -14 8, 0 26 C 14 8, 11 -14, 0 -22 Z" fill="${inn}" stroke="${ink}" stroke-width="1.05" />
+          <path d="M 0 -12 C -7 -4, -6 10, 0 18 C 6 10, 7 -4, 0 -12 Z" fill="${dep}" stroke="${ink}" stroke-width="0.95" />
+          <ellipse cx="0" cy="-19" rx="3.2" ry="4.5" fill="#FFE5EC" stroke="${ink}" stroke-width="0.95" />
         `;
       } else if (st === 'tucked_neat_oval') {
-        // Like row 2 col 1 of reference: narrower neat almond shape, smooth inner lips, clear slit opening
         art = `
-          <path d="M 0 -31 C 21 -22, 22 18, 0 32 C -22 18, -21 -22, 0 -31 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
-          <path d="M -3 -24 C -14 -12, -14 12, -3 25" fill="none" stroke="${shd}" stroke-width="2.1" stroke-linecap="round" />
-          <path d="M 3 -24 C 14 -12, 14 12, 3 25" fill="none" stroke="${shd}" stroke-width="2.1" stroke-linecap="round" />
-          <path d="M 0 -23 C -11 -12, -11 14, 0 26 C 11 14, 11 -12, 0 -23 Z" fill="${inn}" stroke="${ink}" stroke-width="2.1" />
-          <ellipse cx="0" cy="3" rx="3.4" ry="11" fill="${dep}" stroke="${ink}" stroke-width="1.9" />
-          <circle cx="0" cy="-17" r="2.4" fill="#FFE5EC" stroke="${ink}" stroke-width="1.6" />
+          <path d="M 0 -31 C 21 -22, 22 18, 0 32 C -22 18, -21 -22, 0 -31 Z" fill="${out}" stroke="${ink}" stroke-width="1.15" />
+          <path d="M -3 -24 C -14 -12, -14 12, -3 25" fill="none" stroke="${shd}" stroke-width="1.1" stroke-linecap="round" />
+          <path d="M 3 -24 C 14 -12, 14 12, 3 25" fill="none" stroke="${shd}" stroke-width="1.1" stroke-linecap="round" />
+          <path d="M 0 -23 C -11 -12, -11 14, 0 26 C 11 14, 11 -12, 0 -23 Z" fill="${inn}" stroke="${ink}" stroke-width="1.05" />
+          <ellipse cx="0" cy="3" rx="3.4" ry="11" fill="${dep}" stroke="${ink}" stroke-width="1.0" />
+          <circle cx="0" cy="-17" r="2.4" fill="#FFE5EC" stroke="${ink}" stroke-width="0.85" />
         `;
       } else if (st === 'scalloped_uneven_right') {
-        // Like row 2 col 2 of reference: super wavy/Organic uneven outer & inner contour bulging right at top and curving in at waist
         art = `
-          <path d="M -2 -31 C 10 -33, 28 -18, 25 -5 C 22 6, 15 10, 17 20 C 18 27, 6 33, -2 32 C -14 30, -23 20, -21 7 C -19 -4, -24 -14, -17 -23 C -12 -29, -7 -30, -2 -31 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" stroke-linejoin="round" />
-          <path d="M -2 -25 C 14 -22, 18 -8, 12 3 C 8 10, 11 19, 0 26 C -11 20, -14 8, -11 -4 C -9 -14, -13 -21, -2 -25 Z" fill="${shd}" stroke="${ink}" stroke-width="1.9" />
-          <path d="M -1 -19 C -12 -16, -6 -3, -10 7 C -12 14, -4 19, 0 22 C 6 16, 5 4, 11 -4 C 14 -10, 5 -17, -1 -19 Z" fill="${inn}" stroke="${ink}" stroke-width="2.0" />
-          <ellipse cx="0" cy="1" rx="3.8" ry="10.5" fill="${dep}" stroke="${ink}" stroke-width="1.8" />
-          <circle cx="-1" cy="-15" r="2.5" fill="#FFE5EC" stroke="${ink}" stroke-width="1.6" />
+          <path d="M -2 -31 C 10 -33, 28 -18, 25 -5 C 22 6, 15 10, 17 20 C 18 27, 6 33, -2 32 C -14 30, -23 20, -21 7 C -19 -4, -24 -14, -17 -23 C -12 -29, -7 -30, -2 -31 Z" fill="${out}" stroke="${ink}" stroke-width="1.15" stroke-linejoin="round" />
+          <path d="M -2 -25 C 14 -22, 18 -8, 12 3 C 8 10, 11 19, 0 26 C -11 20, -14 8, -11 -4 C -9 -14, -13 -21, -2 -25 Z" fill="${shd}" stroke="${ink}" stroke-width="1.0" />
+          <path d="M -1 -19 C -12 -16, -6 -3, -10 7 C -12 14, -4 19, 0 22 C 6 16, 5 4, 11 -4 C 14 -10, 5 -17, -1 -19 Z" fill="${inn}" stroke="${ink}" stroke-width="1.05" />
+          <ellipse cx="0" cy="1" rx="3.8" ry="10.5" fill="${dep}" stroke="${ink}" stroke-width="0.95" />
+          <circle cx="-1" cy="-15" r="2.5" fill="#FFE5EC" stroke="${ink}" stroke-width="0.85" />
         `;
       } else if (st === 'ruffled_ruffle_cover') {
-        // Like row 2 col 3 of reference: ruffled cloud-like pink inner folds with multiple scallops covering center
         art = `
-          <path d="M 0 -32 C 23 -26, 26 20, 0 32 C -26 20, -23 -26, 0 -32 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
-          <path d="M -2 -27 C -17 -18, -19 14, -2 27" fill="none" stroke="${shd}" stroke-width="2.3" stroke-linecap="round" />
-          <path d="M 2 -27 C 17 -18, 19 14, 2 27" fill="none" stroke="${shd}" stroke-width="2.3" stroke-linecap="round" />
-          <!-- Multi-lobed ruffled inner labia -->
-          <path d="M 0 -22 C -9 -19, -13 -11, -8 -5 C -15 1, -13 11, -6 15 C -10 21, -3 26, 0 26 C 3 26, 10 21, 6 15 C 13 11, 15 1, 8 -5 C 13 -11, 9 -19, 0 -22 Z" fill="${inn}" stroke="${ink}" stroke-width="2.0" stroke-linejoin="round" />
-          <path d="M 0 -17 C -4 -10, 4 -3, -3 5 C -6 11, 3 16, 0 23" fill="none" stroke="${dep}" stroke-width="3.4" stroke-linecap="round" />
-          <path d="M 0 -17 C -4 -10, 4 -3, -3 5 C -6 11, 3 16, 0 23" fill="none" stroke="${ink}" stroke-width="1.7" stroke-linecap="round" />
+          <path d="M 0 -32 C 23 -26, 26 20, 0 32 C -26 20, -23 -26, 0 -32 Z" fill="${out}" stroke="${ink}" stroke-width="1.15" />
+          <path d="M -2 -27 C -17 -18, -19 14, -2 27" fill="none" stroke="${shd}" stroke-width="1.2" stroke-linecap="round" />
+          <path d="M 2 -27 C 17 -18, 19 14, 2 27" fill="none" stroke="${shd}" stroke-width="1.2" stroke-linecap="round" />
+          <path d="M 0 -22 C -9 -19, -13 -11, -8 -5 C -15 1, -13 11, -6 15 C -10 21, -3 26, 0 26 C 3 26, 10 21, 6 15 C 13 11, 15 1, 8 -5 C 13 -11, 9 -19, 0 -22 Z" fill="${inn}" stroke="${ink}" stroke-width="1.05" stroke-linejoin="round" />
+          <path d="M 0 -17 C -4 -10, 4 -3, -3 5 C -6 11, 3 16, 0 23" fill="none" stroke="${dep}" stroke-width="2.1" stroke-linecap="round" />
+          <path d="M 0 -17 C -4 -10, 4 -3, -3 5 C -6 11, 3 16, 0 23" fill="none" stroke="${ink}" stroke-width="0.95" stroke-linecap="round" />
         `;
       } else if (st === 'bottom_bloom_open') {
-        // Like row 3 col 1 of reference: pear-shaped outer folds tapering at top, wide open lower vestibule & puffy bottom lip
         art = `
-          <path d="M 0 -30 C 12 -26, 25 -2, 23 17 C 21 28, 10 32, 0 32 C -10 32, -21 28, -23 17 C -25 -2, -12 -26, 0 -30 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
-          <path d="M -2 -25 C -14 -6, -17 14, -8 27" fill="none" stroke="${shd}" stroke-width="2.3" stroke-linecap="round" />
-          <path d="M 2 -25 C 14 -6, 17 14, 8 27" fill="none" stroke="${shd}" stroke-width="2.3" stroke-linecap="round" />
-          <path d="M 0 -17 C -7 -8, -11 10, -8 23 C -4 29, 4 29, 8 23 C 11 10, 7 -8, 0 -17 Z" fill="${inn}" stroke="${ink}" stroke-width="2.0" />
-          <path d="M 0 -4 C -6 2, -7 14, 0 18 C 7 14, 6 2, 0 -4 Z" fill="${dep}" stroke="${ink}" stroke-width="1.8" />
-          <ellipse cx="0" cy="-11" rx="3.2" ry="4.5" fill="#FFE5EC" stroke="${ink}" stroke-width="1.7" />
-          <ellipse cx="0" cy="23" rx="7.5" ry="4.5" fill="${inn}" stroke="${ink}" stroke-width="1.8" />
+          <path d="M 0 -30 C 12 -26, 25 -2, 23 17 C 21 28, 10 32, 0 32 C -10 32, -21 28, -23 17 C -25 -2, -12 -26, 0 -30 Z" fill="${out}" stroke="${ink}" stroke-width="1.15" />
+          <path d="M -2 -25 C -14 -6, -17 14, -8 27" fill="none" stroke="${shd}" stroke-width="1.15" stroke-linecap="round" />
+          <path d="M 2 -25 C 14 -6, 17 14, 8 27" fill="none" stroke="${shd}" stroke-width="1.15" stroke-linecap="round" />
+          <path d="M 0 -17 C -7 -8, -11 10, -8 23 C -4 29, 4 29, 8 23 C 11 10, 7 -8, 0 -17 Z" fill="${inn}" stroke="${ink}" stroke-width="1.05" />
+          <path d="M 0 -4 C -6 2, -7 14, 0 18 C 7 14, 6 2, 0 -4 Z" fill="${dep}" stroke="${ink}" stroke-width="0.95" />
+          <ellipse cx="0" cy="-11" rx="3.2" ry="4.5" fill="#FFE5EC" stroke="${ink}" stroke-width="0.9" />
+          <ellipse cx="0" cy="23" rx="7.5" ry="4.5" fill="${inn}" stroke="${ink}" stroke-width="0.95" />
         `;
       } else if (st === 'low_teardrop_inner') {
-        // Like row 3 col 2 of reference: tall wavy outer lips with long dark cleft at top and pink inner petals sitting in the lower half
         art = `
-          <path d="M 0 -33 C 19 -28, 25 -10, 22 4 C 20 14, 25 22, 14 31 C 7 35, -7 35, -14 31 C -25 22, -20 14, -22 4 C -25 -10, -19 -28, 0 -33 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
-          <path d="M 0 -31 L 0 -10" stroke="${ink}" stroke-width="2.2" stroke-linecap="round" />
-          <path d="M -3 -28 C -15 -14, -16 12, -5 29" fill="none" stroke="${shd}" stroke-width="2.3" stroke-linecap="round" />
-          <path d="M 3 -28 C 15 -14, 16 12, 5 29" fill="none" stroke="${shd}" stroke-width="2.3" stroke-linecap="round" />
-          <!-- Lower-positioned inner pink petals -->
-          <path d="M 0 -11 C -11 -2, -12 18, 0 31 C 12 18, 11 -2, 0 -11 Z" fill="${inn}" stroke="${ink}" stroke-width="2.1" />
-          <ellipse cx="0" cy="12" rx="3.6" ry="9.5" fill="${dep}" stroke="${ink}" stroke-width="1.8" />
-          <circle cx="0" cy="-12" r="2.4" fill="#FFE5EC" stroke="${ink}" stroke-width="1.6" />
+          <path d="M 0 -33 C 19 -28, 25 -10, 22 4 C 20 14, 25 22, 14 31 C 7 35, -7 35, -14 31 C -25 22, -20 14, -22 4 C -25 -10, -19 -28, 0 -33 Z" fill="${out}" stroke="${ink}" stroke-width="1.15" />
+          <path d="M 0 -31 L 0 -10" stroke="${ink}" stroke-width="1.1" stroke-linecap="round" />
+          <path d="M -3 -28 C -15 -14, -16 12, -5 29" fill="none" stroke="${shd}" stroke-width="1.15" stroke-linecap="round" />
+          <path d="M 3 -28 C 15 -14, 16 12, 5 29" fill="none" stroke="${shd}" stroke-width="1.15" stroke-linecap="round" />
+          <path d="M 0 -11 C -11 -2, -12 18, 0 31 C 12 18, 11 -2, 0 -11 Z" fill="${inn}" stroke="${ink}" stroke-width="1.05" />
+          <ellipse cx="0" cy="12" rx="3.6" ry="9.5" fill="${dep}" stroke="${ink}" stroke-width="0.95" />
+          <circle cx="0" cy="-12" r="2.4" fill="#FFE5EC" stroke="${ink}" stroke-width="0.85" />
         `;
       } else if (st === 'scalloped_arch_open') {
-        // Like row 3 col 3 of reference: scalloped wavy outer cream rim with tall top spout and large horseshoe/arch lower opening
         art = `
-          <path d="M 0 -36 C 5 -34, 6 -27, 13 -23 C 21 -18, 22 -10, 25 -2 C 28 6, 22 14, 24 21 C 22 29, 10 34, 0 34 C -10 34, -22 29, -24 21 C -22 14, -28 6, -25 -2 C -22 -10, -21 -18, -13 -23 C -6 -27, -5 -34, 0 -36 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" stroke-linejoin="round" />
-          <path d="M 0 -29 C -15 -16, -18 14, -5 29" fill="none" stroke="${shd}" stroke-width="2.4" stroke-linecap="round" />
-          <path d="M 0 -29 C 15 -16, 18 14, 5 29" fill="none" stroke="${shd}" stroke-width="2.4" stroke-linecap="round" />
-          <path d="M 0 -17 C -12 -6, -14 16, 0 28 C 14 16, 12 -6, 0 -17 Z" fill="${inn}" stroke="${ink}" stroke-width="2.1" />
-          <path d="M -7 16 C -8 1, 8 1, 7 16 C 6 24, -6 24, -7 16 Z" fill="${dep}" stroke="${ink}" stroke-width="1.9" />
-          <path d="M -4 18 C -4 8, 4 8, 4 18" fill="none" stroke="${ink}" stroke-width="1.7" stroke-linecap="round" />
+          <path d="M 0 -36 C 5 -34, 6 -27, 13 -23 C 21 -18, 22 -10, 25 -2 C 28 6, 22 14, 24 21 C 22 29, 10 34, 0 34 C -10 34, -22 29, -24 21 C -22 14, -28 6, -25 -2 C -22 -10, -21 -18, -13 -23 C -6 -27, -5 -34, 0 -36 Z" fill="${out}" stroke="${ink}" stroke-width="1.15" stroke-linejoin="round" />
+          <path d="M 0 -29 C -15 -16, -18 14, -5 29" fill="none" stroke="${shd}" stroke-width="1.2" stroke-linecap="round" />
+          <path d="M 0 -29 C 15 -16, 18 14, 5 29" fill="none" stroke="${shd}" stroke-width="1.2" stroke-linecap="round" />
+          <path d="M 0 -17 C -12 -6, -14 16, 0 28 C 14 16, 12 -6, 0 -17 Z" fill="${inn}" stroke="${ink}" stroke-width="1.05" />
+          <path d="M -7 16 C -8 1, 8 1, 7 16 C 6 24, -6 24, -7 16 Z" fill="${dep}" stroke="${ink}" stroke-width="1.0" />
+          <path d="M -4 18 C -4 8, 4 8, 4 18" fill="none" stroke="${ink}" stroke-width="0.9" stroke-linecap="round" />
         `;
       } else if (st === 'butterfly_double_wings') {
-        // Wide butterfly-wing inner labia that flare out past the outer lips on both left and right
         art = `
-          <path d="M 0 -31 C 20 -26, 21 22, 0 31 C -21 22, -20 -26, 0 -31 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
-          <!-- Big butterfly inner wings protruding past the outer labia -->
-          <path d="M 0 -21 C -16 -22, -30 -8, -24 6 C -19 17, -10 22, 0 25 C 10 22, 19 17, 24 6 C 30 -8, 16 -22, 0 -21 Z" fill="${inn}" stroke="${ink}" stroke-width="2.1" stroke-linejoin="round" />
-          <path d="M 0 -17 C -10 -12, -14 4, 0 20 C 14 4, 10 -12, 0 -17 Z" fill="#F8A5C2" stroke="${ink}" stroke-width="1.7" />
-          <ellipse cx="0" cy="3" rx="3.4" ry="9" fill="${dep}" stroke="${ink}" stroke-width="1.8" />
-          <circle cx="0" cy="-19" r="2.8" fill="#FFE5EC" stroke="${ink}" stroke-width="1.7" />
+          <path d="M 0 -31 C 20 -26, 21 22, 0 31 C -21 22, -20 -26, 0 -31 Z" fill="${out}" stroke="${ink}" stroke-width="1.15" />
+          <path d="M 0 -21 C -16 -22, -30 -8, -24 6 C -19 17, -10 22, 0 25 C 10 22, 19 17, 24 6 C 30 -8, 16 -22, 0 -21 Z" fill="${inn}" stroke="${ink}" stroke-width="1.05" stroke-linejoin="round" />
+          <path d="M 0 -17 C -10 -12, -14 4, 0 20 C 14 4, 10 -12, 0 -17 Z" fill="#F8A5C2" stroke="${ink}" stroke-width="0.9" />
+          <ellipse cx="0" cy="3" rx="3.4" ry="9" fill="${dep}" stroke="${ink}" stroke-width="0.95" />
+          <circle cx="0" cy="-19" r="2.8" fill="#FFE5EC" stroke="${ink}" stroke-width="0.9" />
         `;
       } else if (st === 'top_heavy_hood_fold') {
-        // Prominent hooded top with thick upper inner petals tapering down to a narrow base
         art = `
-          <path d="M 0 -33 C 26 -26, 22 20, 0 32 C -22 20, -26 -26, 0 -33 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
-          <path d="M -4 -26 C -18 -14, -15 12, -3 26" fill="none" stroke="${shd}" stroke-width="2.2" stroke-linecap="round" />
-          <path d="M 4 -26 C 18 -14, 15 12, 3 26" fill="none" stroke="${shd}" stroke-width="2.2" stroke-linecap="round" />
-          <!-- Thick upper hood & upper inner petals -->
-          <path d="M 0 -26 C -17 -22, -18 -2, -7 12 C -3 18, -2 23, 0 26 C 2 23, 3 18, 7 12 C 18 -2, 17 -22, 0 -26 Z" fill="${inn}" stroke="${ink}" stroke-width="2.1" />
-          <path d="M -7 -16 Q 0 -25 7 -16" fill="none" stroke="${ink}" stroke-width="2.2" stroke-linecap="round" />
-          <ellipse cx="0" cy="-14" rx="4.2" ry="4.8" fill="#FFE5EC" stroke="${ink}" stroke-width="1.9" />
-          <ellipse cx="0" cy="4" rx="3.0" ry="8.5" fill="${dep}" stroke="${ink}" stroke-width="1.8" />
+          <path d="M 0 -33 C 26 -26, 22 20, 0 32 C -22 20, -26 -26, 0 -33 Z" fill="${out}" stroke="${ink}" stroke-width="1.15" />
+          <path d="M -4 -26 C -18 -14, -15 12, -3 26" fill="none" stroke="${shd}" stroke-width="1.15" stroke-linecap="round" />
+          <path d="M 4 -26 C 18 -14, 15 12, 3 26" fill="none" stroke="${shd}" stroke-width="1.15" stroke-linecap="round" />
+          <path d="M 0 -26 C -17 -22, -18 -2, -7 12 C -3 18, -2 23, 0 26 C 2 23, 3 18, 7 12 C 18 -2, 17 -22, 0 -26 Z" fill="${inn}" stroke="${ink}" stroke-width="1.05" />
+          <path d="M -7 -16 Q 0 -25 7 -16" fill="none" stroke="${ink}" stroke-width="1.1" stroke-linecap="round" />
+          <ellipse cx="0" cy="-14" rx="4.2" ry="4.8" fill="#FFE5EC" stroke="${ink}" stroke-width="1.0" />
+          <ellipse cx="0" cy="4" rx="3.0" ry="8.5" fill="${dep}" stroke="${ink}" stroke-width="0.95" />
         `;
       } else if (st === 'asymmetric_right_hang') {
-        // Right inner petal hangs long and wavy below the bottom outer rim while left petal stays small and tucked
         art = `
-          <path d="M 0 -31 C 23 -25, 24 20, 0 30 C -24 20, -23 -25, 0 -31 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
-          <path d="M -3 -25 C -16 -12, -16 12, -3 24" fill="none" stroke="${shd}" stroke-width="2.2" stroke-linecap="round" />
-          <path d="M 3 -25 C 16 -12, 16 12, 3 24" fill="none" stroke="${shd}" stroke-width="2.2" stroke-linecap="round" />
-          <!-- Left inner lip small; Right inner lip hangs long and wavy past the bottom -->
-          <path d="M 0 -22 C -8 -14, -8 8, 0 18 C 3 26, 4 36, 11 35 C 18 34, 15 16, 18 4 C 20 -8, 10 -18, 0 -22 Z" fill="${inn}" stroke="${ink}" stroke-width="2.1" stroke-linejoin="round" />
-          <ellipse cx="-1" cy="2" rx="3.2" ry="8.5" fill="${dep}" stroke="${ink}" stroke-width="1.8" />
-          <circle cx="0" cy="-18" r="2.6" fill="#FFE5EC" stroke="${ink}" stroke-width="1.6" />
+          <path d="M 0 -31 C 23 -25, 24 20, 0 30 C -24 20, -23 -25, 0 -31 Z" fill="${out}" stroke="${ink}" stroke-width="1.15" />
+          <path d="M -3 -25 C -16 -12, -16 12, -3 24" fill="none" stroke="${shd}" stroke-width="1.15" stroke-linecap="round" />
+          <path d="M 3 -25 C 16 -12, 16 12, 3 24" fill="none" stroke="${shd}" stroke-width="1.15" stroke-linecap="round" />
+          <path d="M 0 -22 C -8 -14, -8 8, 0 18 C 3 26, 4 36, 11 35 C 18 34, 15 16, 18 4 C 20 -8, 10 -18, 0 -22 Z" fill="${inn}" stroke="${ink}" stroke-width="1.05" stroke-linejoin="round" />
+          <ellipse cx="-1" cy="2" rx="3.2" ry="8.5" fill="${dep}" stroke="${ink}" stroke-width="0.95" />
+          <circle cx="0" cy="-18" r="2.6" fill="#FFE5EC" stroke="${ink}" stroke-width="0.85" />
         `;
       } else if (st === 'full_puffy_closed_slit') {
-        // Full cushioned outer labia nearly meeting in the center with a delicate wavy ribbon peeking out
         art = `
-          <path d="M 0 -32 C 28 -28, 29 26, 0 32 C -29 26, -28 -28, 0 -32 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
-          <path d="M -2 -29 C -21 -20, -22 18, -2 29" fill="none" stroke="${shd}" stroke-width="2.6" stroke-linecap="round" />
-          <path d="M 2 -29 C 21 -20, 22 18, 2 29" fill="none" stroke="${shd}" stroke-width="2.6" stroke-linecap="round" />
-          <!-- Narrow wavy ribbon peeking between puffy outer lips -->
-          <path d="M 0 -26 C -6 -16, -5 16, 0 27 C 5 16, 6 -16, 0 -26 Z" fill="${inn}" stroke="${ink}" stroke-width="2.0" />
-          <path d="M 0 -23 C -3 -12, 3 0, -2 12 C -4 18, 1 23, 0 26" fill="none" stroke="${dep}" stroke-width="2.6" stroke-linecap="round" />
-          <circle cx="0" cy="-21" r="2.2" fill="#FFE5EC" stroke="${ink}" stroke-width="1.5" />
+          <path d="M 0 -32 C 28 -28, 29 26, 0 32 C -29 26, -28 -28, 0 -32 Z" fill="${out}" stroke="${ink}" stroke-width="1.15" />
+          <path d="M -2 -29 C -21 -20, -22 18, -2 29" fill="none" stroke="${shd}" stroke-width="1.3" stroke-linecap="round" />
+          <path d="M 2 -29 C 21 -20, 22 18, 2 29" fill="none" stroke="${shd}" stroke-width="1.3" stroke-linecap="round" />
+          <path d="M 0 -26 C -6 -16, -5 16, 0 27 C 5 16, 6 -16, 0 -26 Z" fill="${inn}" stroke="${ink}" stroke-width="1.05" />
+          <path d="M 0 -23 C -3 -12, 3 0, -2 12 C -4 18, 1 23, 0 26" fill="none" stroke="${dep}" stroke-width="1.7" stroke-linecap="round" />
+          <circle cx="0" cy="-21" r="2.2" fill="#FFE5EC" stroke="${ink}" stroke-width="0.85" />
         `;
       } else if (st === 'crinkled_orchid_petals') {
-        // Layered orchid-like crinkled inner petals overlapping across the opening
         art = `
-          <path d="M 0 -31 C 24 -25, 25 22, 0 32 C -25 22, -24 -25, 0 -31 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
-          <!-- Left crinkled orchid wing -->
-          <path d="M 0 -23 C -14 -20, -22 -8, -15 2 C -21 10, -14 22, 0 26 C 4 16, 2 -10, 0 -23 Z" fill="${inn}" stroke="${ink}" stroke-width="2.0" />
-          <!-- Right crinkled orchid wing overlapping the center -->
-          <path d="M 0 -23 C 14 -18, 21 -5, 13 5 C 19 14, 11 24, -2 26 C -5 14, 5 2, -3 -8 C -6 -15, 0 -20, 0 -23 Z" fill="${inn}" stroke="${ink}" stroke-width="2.0" />
-          <ellipse cx="0" cy="7" rx="3.2" ry="7.5" fill="${dep}" stroke="${ink}" stroke-width="1.8" />
-          <circle cx="0" cy="-19" r="2.7" fill="#FFE5EC" stroke="${ink}" stroke-width="1.7" />
+          <path d="M 0 -31 C 24 -25, 25 22, 0 32 C -25 22, -24 -25, 0 -31 Z" fill="${out}" stroke="${ink}" stroke-width="1.15" />
+          <path d="M 0 -23 C -14 -20, -22 -8, -15 2 C -21 10, -14 22, 0 26 C 4 16, 2 -10, 0 -23 Z" fill="${inn}" stroke="${ink}" stroke-width="1.05" />
+          <path d="M 0 -23 C 14 -18, 21 -5, 13 5 C 19 14, 11 24, -2 26 C -5 14, 5 2, -3 -8 C -6 -15, 0 -20, 0 -23 Z" fill="${inn}" stroke="${ink}" stroke-width="1.05" />
+          <ellipse cx="0" cy="7" rx="3.2" ry="7.5" fill="${dep}" stroke="${ink}" stroke-width="0.95" />
+          <circle cx="0" cy="-19" r="2.7" fill="#FFE5EC" stroke="${ink}" stroke-width="0.9" />
         `;
       } else if (st === 'exposed_pearl_split') {
-        // Very clear, prominent exposed clitoris & hood at the top with separated lower inner lips
         art = `
-          <path d="M 0 -33 C 23 -26, 25 22, 0 32 C -25 22, -23 -26, 0 -33 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
-          <path d="M -4 -26 C -17 -14, -17 14, -4 26" fill="none" stroke="${shd}" stroke-width="2.2" stroke-linecap="round" />
-          <path d="M 4 -26 C 17 -14, 17 14, 4 26" fill="none" stroke="${shd}" stroke-width="2.2" stroke-linecap="round" />
-          <!-- Separated lower inner petals -->
-          <path d="M -3 -12 C -14 -4, -14 18, -1 26 C 1 18, -1 -2, -3 -12 Z" fill="${inn}" stroke="${ink}" stroke-width="2.0" />
-          <path d="M 3 -12 C 14 -4, 14 18, 1 26 C -1 18, 1 -2, 3 -12 Z" fill="${inn}" stroke="${ink}" stroke-width="2.0" />
-          <ellipse cx="0" cy="9" rx="4.5" ry="10.5" fill="${dep}" stroke="${ink}" stroke-width="1.9" />
-          <!-- Prominent clear clitoral hood & exposed clitoris at top -->
-          <path d="M -8 -15 C -8 -27, 8 -27, 8 -15" fill="${inn}" stroke="${ink}" stroke-width="2.0" />
-          <ellipse cx="0" cy="-15" rx="4.6" ry="5.5" fill="#FFE5EC" stroke="${ink}" stroke-width="2.0" />
+          <path d="M 0 -33 C 23 -26, 25 22, 0 32 C -25 22, -23 -26, 0 -33 Z" fill="${out}" stroke="${ink}" stroke-width="1.15" />
+          <path d="M -4 -26 C -17 -14, -17 14, -4 26" fill="none" stroke="${shd}" stroke-width="1.15" stroke-linecap="round" />
+          <path d="M 4 -26 C 17 -14, 17 14, 4 26" fill="none" stroke="${shd}" stroke-width="1.15" stroke-linecap="round" />
+          <path d="M -3 -12 C -14 -4, -14 18, -1 26 C 1 18, -1 -2, -3 -12 Z" fill="${inn}" stroke="${ink}" stroke-width="1.05" />
+          <path d="M 3 -12 C 14 -4, 14 18, 1 26 C -1 18, 1 -2, 3 -12 Z" fill="${inn}" stroke="${ink}" stroke-width="1.05" />
+          <ellipse cx="0" cy="9" rx="4.5" ry="10.5" fill="${dep}" stroke="${ink}" stroke-width="1.0" />
+          <path d="M -8 -15 C -8 -27, 8 -27, 8 -15" fill="${inn}" stroke="${ink}" stroke-width="1.05" />
+          <ellipse cx="0" cy="-15" rx="4.6" ry="5.5" fill="#FFE5EC" stroke="${ink}" stroke-width="1.05" />
         `;
       } else if (st === 'wavy_s_curve_seam') {
-        // Dramatic S-curved outer and inner folds where left and right sides wave in unison
         art = `
-          <path d="M 2 -32 C 25 -28, 19 -4, 25 12 C 28 24, 12 33, -2 32 C -22 30, -18 8, -24 -8 C -28 -22, -12 -32, 2 -32 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
-          <path d="M 1 -24 C -13 -18, -7 -2, -14 11 C -17 19, -6 25, 0 26 C 12 24, 7 8, 14 -5 C 18 -14, 9 -22, 1 -24 Z" fill="${inn}" stroke="${ink}" stroke-width="2.1" />
-          <path d="M 1 -20 C -7 -10, 6 2, -3 14 C -6 19, 0 23, 0 25" fill="none" stroke="${dep}" stroke-width="3.2" stroke-linecap="round" />
-          <path d="M 1 -20 C -7 -10, 6 2, -3 14 C -6 19, 0 23, 0 25" fill="none" stroke="${ink}" stroke-width="1.7" stroke-linecap="round" />
-          <circle cx="1" cy="-19" r="2.5" fill="#FFE5EC" stroke="${ink}" stroke-width="1.6" />
+          <path d="M 2 -32 C 25 -28, 19 -4, 25 12 C 28 24, 12 33, -2 32 C -22 30, -18 8, -24 -8 C -28 -22, -12 -32, 2 -32 Z" fill="${out}" stroke="${ink}" stroke-width="1.15" />
+          <path d="M 1 -24 C -13 -18, -7 -2, -14 11 C -17 19, -6 25, 0 26 C 12 24, 7 8, 14 -5 C 18 -14, 9 -22, 1 -24 Z" fill="${inn}" stroke="${ink}" stroke-width="1.05" />
+          <path d="M 1 -20 C -7 -10, 6 2, -3 14 C -6 19, 0 23, 0 25" fill="none" stroke="${dep}" stroke-width="2.1" stroke-linecap="round" />
+          <path d="M 1 -20 C -7 -10, 6 2, -3 14 C -6 19, 0 23, 0 25" fill="none" stroke="${ink}" stroke-width="0.95" stroke-linecap="round" />
+          <circle cx="1" cy="-19" r="2.5" fill="#FFE5EC" stroke="${ink}" stroke-width="0.85" />
         `;
       } else if (st === 'wide_round_peach') {
-        // Wide rounded peach contour with double concentric ruffled inner folds and wide oval opening
         art = `
-          <path d="M 0 -29 C 29 -27, 30 25, 0 30 C -30 25, -29 -27, 0 -29 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
-          <path d="M -3 -24 C -21 -16, -21 16, -3 25" fill="none" stroke="${shd}" stroke-width="2.3" stroke-linecap="round" />
-          <path d="M 3 -24 C 21 -16, 21 16, 3 25" fill="none" stroke="${shd}" stroke-width="2.3" stroke-linecap="round" />
-          <path d="M 0 -21 C -16 -16, -17 16, 0 23 C 17 16, 16 -16, 0 -21 Z" fill="${inn}" stroke="${ink}" stroke-width="2.1" />
-          <path d="M 0 -15 C -10 -10, -10 12, 0 18 C 10 12, 10 -10, 0 -15 Z" fill="#F9A8C2" stroke="${ink}" stroke-width="1.7" />
-          <ellipse cx="0" cy="4" rx="4.8" ry="8.5" fill="${dep}" stroke="${ink}" stroke-width="1.9" />
-          <circle cx="0" cy="-16" r="2.7" fill="#FFE5EC" stroke="${ink}" stroke-width="1.7" />
+          <path d="M 0 -29 C 29 -27, 30 25, 0 30 C -30 25, -29 -27, 0 -29 Z" fill="${out}" stroke="${ink}" stroke-width="1.15" />
+          <path d="M -3 -24 C -21 -16, -21 16, -3 25" fill="none" stroke="${shd}" stroke-width="1.15" stroke-linecap="round" />
+          <path d="M 3 -24 C 21 -16, 21 16, 3 25" fill="none" stroke="${shd}" stroke-width="1.15" stroke-linecap="round" />
+          <path d="M 0 -21 C -16 -16, -17 16, 0 23 C 17 16, 16 -16, 0 -21 Z" fill="${inn}" stroke="${ink}" stroke-width="1.05" />
+          <path d="M 0 -15 C -10 -10, -10 12, 0 18 C 10 12, 10 -10, 0 -15 Z" fill="#F9A8C2" stroke="${ink}" stroke-width="0.9" />
+          <ellipse cx="0" cy="4" rx="4.8" ry="8.5" fill="${dep}" stroke="${ink}" stroke-width="1.0" />
+          <circle cx="0" cy="-16" r="2.7" fill="#FFE5EC" stroke="${ink}" stroke-width="0.9" />
         `;
       } else if (st === 'long_pendulous_lips') {
-        // Both inner labia extend below the lower outer rim like soft hanging ribbons
         art = `
-          <path d="M 0 -32 C 22 -26, 23 16, 0 26 C -23 16, -22 -26, 0 -32 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
-          <path d="M -3 -26 C -15 -14, -15 10, -3 20" fill="none" stroke="${shd}" stroke-width="2.2" stroke-linecap="round" />
-          <path d="M 3 -26 C 15 -14, 15 10, 3 20" fill="none" stroke="${shd}" stroke-width="2.2" stroke-linecap="round" />
-          <!-- Left & right inner petals extending below y=26 down to y=36 -->
-          <path d="M 0 -22 C -12 -12, -16 18, -9 33 C -6 37, -1 35, 0 25 C 1 35, 6 37, 9 33 C 16 18, 12 -12, 0 -22 Z" fill="${inn}" stroke="${ink}" stroke-width="2.1" stroke-linejoin="round" />
-          <ellipse cx="0" cy="4" rx="3.3" ry="9.5" fill="${dep}" stroke="${ink}" stroke-width="1.8" />
-          <circle cx="0" cy="-18" r="2.5" fill="#FFE5EC" stroke="${ink}" stroke-width="1.6" />
+          <path d="M 0 -32 C 22 -26, 23 16, 0 26 C -23 16, -22 -26, 0 -32 Z" fill="${out}" stroke="${ink}" stroke-width="1.15" />
+          <path d="M -3 -26 C -15 -14, -15 10, -3 20" fill="none" stroke="${shd}" stroke-width="1.15" stroke-linecap="round" />
+          <path d="M 3 -26 C 15 -14, 15 10, 3 20" fill="none" stroke="${shd}" stroke-width="1.15" stroke-linecap="round" />
+          <path d="M 0 -22 C -12 -12, -16 18, -9 33 C -6 37, -1 35, 0 25 C 1 35, 6 37, 9 33 C 16 18, 12 -12, 0 -22 Z" fill="${inn}" stroke="${ink}" stroke-width="1.05" stroke-linejoin="round" />
+          <ellipse cx="0" cy="4" rx="3.3" ry="9.5" fill="${dep}" stroke="${ink}" stroke-width="0.95" />
+          <circle cx="0" cy="-18" r="2.5" fill="#FFE5EC" stroke="${ink}" stroke-width="0.85" />
         `;
       } else if (st === 'heart_crested_top') {
-        // Heart-indented top outer labia with prominent clitoral pearl and uneven inner waves
         art = `
-          <path d="M 0 -25 C 10 -35, 27 -22, 24 4 C 22 20, 10 31, 0 33 C -10 31, -22 20, -24 4 C -27 -22, -10 -35, 0 -25 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" stroke-linejoin="round" />
-          <path d="M -4 -24 C -17 -14, -17 12, -3 26" fill="none" stroke="${shd}" stroke-width="2.2" stroke-linecap="round" />
-          <path d="M 4 -24 C 17 -14, 17 12, 3 26" fill="none" stroke="${shd}" stroke-width="2.2" stroke-linecap="round" />
-          <path d="M 0 -18 C -14 -12, -8 4, -13 15 C -15 21, -5 27, 0 27 C 8 25, 14 10, 9 -4 C 7 -11, 5 -16, 0 -18 Z" fill="${inn}" stroke="${ink}" stroke-width="2.0" />
-          <ellipse cx="0" cy="7" rx="3.8" ry="9" fill="${dep}" stroke="${ink}" stroke-width="1.8" />
-          <ellipse cx="0" cy="-18" rx="3.8" ry="4.6" fill="#FFE5EC" stroke="${ink}" stroke-width="1.9" />
+          <path d="M 0 -25 C 10 -35, 27 -22, 24 4 C 22 20, 10 31, 0 33 C -10 31, -22 20, -24 4 C -27 -22, -10 -35, 0 -25 Z" fill="${out}" stroke="${ink}" stroke-width="1.15" stroke-linejoin="round" />
+          <path d="M -4 -24 C -17 -14, -17 12, -3 26" fill="none" stroke="${shd}" stroke-width="1.15" stroke-linecap="round" />
+          <path d="M 4 -24 C 17 -14, 17 12, 3 26" fill="none" stroke="${shd}" stroke-width="1.15" stroke-linecap="round" />
+          <path d="M 0 -18 C -14 -12, -8 4, -13 15 C -15 21, -5 27, 0 27 C 8 25, 14 10, 9 -4 C 7 -11, 5 -16, 0 -18 Z" fill="${inn}" stroke="${ink}" stroke-width="1.05" />
+          <ellipse cx="0" cy="7" rx="3.8" ry="9" fill="${dep}" stroke="${ink}" stroke-width="0.95" />
+          <ellipse cx="0" cy="-18" rx="3.8" ry="4.6" fill="#FFE5EC" stroke="${ink}" stroke-width="1.0" />
         `;
       } else {
-        // triple_ripple_asymm: Triple-rippled outer and inner folds with uneven left/right lobes and lower opening
         art = `
-          <path d="M 0 -33 C 16 -31, 27 -20, 22 -8 C 28 2, 25 14, 19 22 C 15 30, 6 34, 0 33 C -10 33, -22 25, -24 12 C -26 0, -20 -10, -23 -20 C -20 -29, -9 -33, 0 -33 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" stroke-linejoin="round" />
-          <path d="M 0 -25 C -14 -20, -10 -8, -16 2 C -19 11, -10 22, 0 27 C 11 23, 18 14, 13 4 C 19 -5, 13 -19, 0 -25 Z" fill="${inn}" stroke="${ink}" stroke-width="2.1" stroke-linejoin="round" />
-          <path d="M -5 12 C -6 -2, 6 -2, 5 12 C 4 21, -4 21, -5 12 Z" fill="${dep}" stroke="${ink}" stroke-width="1.9" />
-          <circle cx="0" cy="-19" r="2.7" fill="#FFE5EC" stroke="${ink}" stroke-width="1.7" />
+          <path d="M 0 -33 C 16 -31, 27 -20, 22 -8 C 28 2, 25 14, 19 22 C 15 30, 6 34, 0 33 C -10 33, -22 25, -24 12 C -26 0, -20 -10, -23 -20 C -20 -29, -9 -33, 0 -33 Z" fill="${out}" stroke="${ink}" stroke-width="1.15" stroke-linejoin="round" />
+          <path d="M 0 -25 C -14 -20, -10 -8, -16 2 C -19 11, -10 22, 0 27 C 11 23, 18 14, 13 4 C 19 -5, 13 -19, 0 -25 Z" fill="${inn}" stroke="${ink}" stroke-width="1.05" stroke-linejoin="round" />
+          <path d="M -5 12 C -6 -2, 6 -2, 5 12 C 4 21, -4 21, -5 12 Z" fill="${dep}" stroke="${ink}" stroke-width="1.0" />
+          <circle cx="0" cy="-19" r="2.7" fill="#FFE5EC" stroke="${ink}" stroke-width="0.9" />
         `;
       }
 
       return `
         <svg viewBox="${vb}" class="w-full h-full select-none overflow-visible">
+          ${extraUnderlaySvg}
           ${art}
           ${extraOverlaySvg}
         </svg>
@@ -4971,7 +4942,8 @@
 
     const howItLooksWidgetState = {
       activePageIdx: 0,
-      isCalloutDropdownOpen: false
+      isCalloutDropdownOpen: false,
+      isFullScreen: false
     };
 
     function setHowItLooksPage(pageIdx, ev) {
@@ -4989,165 +4961,382 @@
     }
     window.toggleHowItLooksCalloutDropdown = toggleHowItLooksCalloutDropdown;
 
+    function toggleHowItLooksFullScreen(forceState, ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      const lookWidget = document.getElementById('HowItMayLookWidget1');
+      if (!lookWidget) return;
+      const nextState = typeof forceState === 'boolean' ? forceState : !howItLooksWidgetState.isFullScreen;
+      howItLooksWidgetState.isFullScreen = nextState;
+
+      if (nextState) {
+        lookWidget.style.position = 'fixed';
+        lookWidget.style.inset = '14px';
+        lookWidget.style.zIndex = '9999';
+        lookWidget.style.width = 'calc(100vw - 28px)';
+        lookWidget.style.height = 'calc(100vh - 28px)';
+        lookWidget.style.maxWidth = '960px';
+        lookWidget.style.margin = '0 auto';
+        lookWidget.style.boxShadow = '0 25px 60px rgba(20, 17, 24, 0.38)';
+      } else {
+        lookWidget.style.position = '';
+        lookWidget.style.inset = '';
+        lookWidget.style.zIndex = '';
+        lookWidget.style.width = '';
+        lookWidget.style.height = '';
+        lookWidget.style.maxWidth = '';
+        lookWidget.style.margin = '';
+        lookWidget.style.boxShadow = '';
+      }
+      renderHowItMayLookWidget();
+    }
+    window.toggleHowItLooksFullScreen = toggleHowItLooksFullScreen;
+
+    function parseHexToRgbObj(hexStr) {
+      const clean = String(hexStr || '#9E6B43').replace('#', '').trim();
+      if (clean.length === 3) {
+        return {
+          r: parseInt(clean[0] + clean[0], 16) || 158,
+          g: parseInt(clean[1] + clean[1], 16) || 107,
+          b: parseInt(clean[2] + clean[2], 16) || 67
+        };
+      }
+      return {
+        r: parseInt(clean.slice(0, 2), 16) || 158,
+        g: parseInt(clean.slice(2, 4), 16) || 107,
+        b: parseInt(clean.slice(4, 6), 16) || 67
+      };
+    }
+
+    function computeSurroundingSkinHighlightHex(outerHex) {
+      // Returns a soft shade lighter than the vagina outer skin color (matching user's swatch drawing)
+      const { r, g, b } = parseHexToRgbObj(outerHex);
+      const lum = 0.299 * r + 0.587 * g + 0.114 * b;
+      // If skin tone is already very fair ivory, keep a soft warm bisque tint so the swatch is clearly visible on white
+      if (lum > 228) {
+        return '#F4E0CF';
+      }
+      const mixRatio = lum < 95 ? 0.48 : 0.44;
+      const nr = Math.min(250, Math.round(r + (248 - r) * mixRatio));
+      const ng = Math.min(242, Math.round(g + (238 - g) * mixRatio));
+      const nb = Math.min(234, Math.round(b + (228 - b) * mixRatio));
+      const toHex = (n) => n.toString(16).padStart(2, '0');
+      return `#${toHex(nr)}${toHex(ng)}${toHex(nb)}`;
+    }
+
+    function buildVaginaSurroundingSwatchAndThighLinesSVG(outerHex) {
+      const swatchHex = computeSurroundingSkinHighlightHex(outerHex);
+      // Organic tilted brush-stroke highlight swatch behind the vagina + thin curved inner-thigh transition lines on left & right (matching user's drawing)
+      return `
+        <g class="vagina-surrounding-skin-swatch">
+          <!-- Multi-stroke organic angled highlight swatch (a shade lighter than vagina outer skin tone) -->
+          <path
+            d="M -39 -15 C -43 -18, -32 -25, -14 -29 L 25 -37 C 37 -39, 41 -33, 34 -29 L 39 -27 C 46 -25, 44 -18, 37 -16 L 42 -13 C 48 -10, 46 -3, 38 -1 L 41 3 C 47 7, 44 14, 35 16 L 37 20 C 42 24, 37 30, 26 32 L 15 35 C 9 37, 5 41, -3 41 C -9 41, -13 38, -21 37 L -30 35 C -38 33, -40 27, -33 24 L -37 20 C -43 17, -41 10, -34 8 L -39 3 C -45 -1, -41 -7, -33 -9 Z"
+            fill="${swatchHex}"
+            stroke="none"
+          />
+          <!-- Thin curved contour lines showing the groin-to-inner-thigh boundary on left and right -->
+          <path
+            d="M -28 -14 Q -32 4 -23 23"
+            fill="none"
+            stroke="#2B1B17"
+            stroke-width="0.65"
+            stroke-linecap="round"
+            stroke-opacity="0.76"
+          />
+          <path
+            d="M 28 -17 Q 33 1 25 21"
+            fill="none"
+            stroke="#2B1B17"
+            stroke-width="0.65"
+            stroke-linecap="round"
+            stroke-opacity="0.76"
+          />
+        </g>
+      `;
+    }
+
+    function buildHighVisibilityGroupedBlistersSVG(cx, cy, scale, bgSkinHex) {
+      // Computes skin-tone luminance so blisters adapt and pop brightly with an unmistakable glowing outline on EVERY skin tone!
+      const { r, g, b } = parseHexToRgbObj(bgSkinHex);
+      const lum = 0.299 * r + 0.587 * g + 0.114 * b;
+      const isDarkOrMedSkin = lum < 162;
+
+      // On medium/dark skin: bright luminous rose-white outer glow + vivid hot-magenta/coral rim + bright pink/white centers
+      // On light/fair skin: rich crimson outer glow + vivid ruby-red rim + bright rose/white & deep burgundy centers
+      const outerGlowStroke = isDarkOrMedSkin ? '#FFF0F6' : '#881337';
+      const outerGlowWidth  = isDarkOrMedSkin ? '1.25'    : '0.95';
+      const rimStroke       = isDarkOrMedSkin ? '#FF1E56' : '#E11D48';
+      const petalFill       = isDarkOrMedSkin ? '#FDA4AF' : '#FB7185';
+      const brightFluidFill = '#FFFFFF';
+      const darkCrustFill   = isDarkOrMedSkin ? '#3B0414' : '#4C0519';
+
+      // 8 grouped irregular wavy rosette vesicles matching the user's drawn herpes cluster
+      const vesicles = [
+        { dx: -4.2, dy: -5.4, s: 0.92, darkCenter: false, rot: -12 },
+        { dx:  2.2, dy: -6.0, s: 0.95, darkCenter: false, rot: 18 },
+        { dx: -1.1, dy: -2.0, s: 1.05, darkCenter: true,  rot: 5 },
+        { dx:  4.6, dy: -1.6, s: 0.96, darkCenter: false, rot: -22 },
+        { dx: -5.0, dy:  1.4, s: 0.94, darkCenter: false, rot: 14 },
+        { dx:  1.5, dy:  2.2, s: 1.08, darkCenter: true,  rot: -8 },
+        { dx:  5.4, dy:  3.0, s: 0.88, darkCenter: false, rot: 25 },
+        { dx: -1.6, dy:  5.6, s: 0.95, darkCenter: false, rot: -15 }
+      ];
+
+      const wavyPetalPath = 'M 0 -2.5 C 0.8 -2.8, 1.4 -1.9, 2.2 -1.8 C 2.9 -1.7, 2.8 -0.7, 2.3 0 C 2.9 0.8, 2.5 1.8, 1.7 1.9 C 1.1 2.0, 0.7 2.7, 0 2.4 C -0.8 2.8, -1.5 2.1, -2.1 1.8 C -2.8 1.5, -2.7 0.5, -2.2 -0.1 C -2.8 -0.9, -2.4 -1.9, -1.6 -2.0 C -1.0 -2.1, -0.6 -2.7, 0 -2.5 Z';
+
+      const vesiclesSvg = vesicles.map(v => `
+        <g transform="translate(${v.dx}, ${v.dy}) rotate(${v.rot}) scale(${v.s})">
+          <!-- Contrasting Outer Glow Outline so every blister pops on any skin shade -->
+          <path
+            d="${wavyPetalPath}"
+            fill="none"
+            stroke="${outerGlowStroke}"
+            stroke-width="${outerGlowWidth}"
+            stroke-linejoin="round"
+          />
+          <!-- Vivid Inflamed Blister Rim & Petal Body -->
+          <path
+            d="${wavyPetalPath}"
+            fill="${petalFill}"
+            stroke="${rimStroke}"
+            stroke-width="0.72"
+            stroke-linejoin="round"
+          />
+          <!-- Distinct Vesicle Center (Fluid-filled pearly white or crusted dark center matching user's drawing) -->
+          <ellipse
+            cx="0"
+            cy="0"
+            rx="${v.darkCenter ? '1.15' : '0.98'}"
+            ry="${v.darkCenter ? '0.95' : '0.82'}"
+            fill="${v.darkCenter ? darkCrustFill : brightFluidFill}"
+            stroke="${v.darkCenter ? '#FFE4E6' : rimStroke}"
+            stroke-width="0.38"
+          />
+        </g>
+      `).join('');
+
+      return `
+        <g transform="translate(${cx}, ${cy}) scale(${scale})" class="adaptive-grouped-blisters-cluster">
+          <!-- Subtle underlying user lesion asset for authentic hand-drawn texture -->
+          <image
+            href="./assets/skin_symptoms/herpes_grouped_blisters_1.png?v=341"
+            x="-7.5"
+            y="-8"
+            width="15"
+            height="16"
+            opacity="0.55"
+            preserveAspectRatio="xMidYMid meet"
+          />
+          ${vesiclesSvg}
+        </g>
+      `;
+    }
+
+    function buildHowItLooksFullscreenBtnHTML() {
+      const isFS = !!howItLooksWidgetState.isFullScreen;
+      return `
+        <button
+          type="button"
+          id="HowItLooksBigScreenButton1"
+          data-piece-name="HowItLooksBigScreenButton1"
+          onclick="toggleHowItLooksFullScreen(undefined, event)"
+          title="${isFS ? 'Exit Full Screen' : 'Make Image Big (Full Screen)'}"
+          aria-label="${isFS ? 'Exit Full Screen' : 'Make Image Big (Full Screen)'}"
+          class="absolute top-3 right-3 z-30 w-9 h-9 sm:w-10 sm:h-10 rounded-2xl border-2 border-[#D81159] bg-white/95 hover:bg-[#FFF0F6] shadow-sm flex items-center justify-center cursor-pointer transition-transform active:scale-90"
+        >
+          ${
+            !isFS
+              ? `
+                <svg viewBox="0 0 100 100" class="w-6 h-6" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12 36 V14 C12 12.9 12.9 12 14 12 H36" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M64 12 H86 C87.1 12 88 12.9 88 14 V36" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M12 64 V86 C12 87.1 12.9 88 14 88 H36" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M64 88 H86 C87.1 88 88 87.1 88 86 V64" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <line x1="42" y1="42" x2="25" y2="25" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" />
+                  <polygon points="20,20 36,21 21,36" fill="#D81159" stroke="#D81159" stroke-width="2" stroke-linejoin="round" />
+                  <line x1="58" y1="42" x2="75" y2="25" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" />
+                  <polygon points="80,20 79,36 64,21" fill="#D81159" stroke="#D81159" stroke-width="2" stroke-linejoin="round" />
+                  <line x1="42" y1="58" x2="25" y2="75" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" />
+                  <polygon points="20,80 21,64 36,79" fill="#D81159" stroke="#D81159" stroke-width="2" stroke-linejoin="round" />
+                  <line x1="58" y1="58" x2="75" y2="75" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" />
+                  <polygon points="80,80 64,79 79,64" fill="#D81159" stroke="#D81159" stroke-width="2" stroke-linejoin="round" />
+                </svg>
+              `
+              : `
+                <svg viewBox="0 0 100 100" class="w-6 h-6" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12 36 V14 C12 12.9 12.9 12 14 12 H36" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M64 12 H86 C87.1 12 88 12.9 88 14 V36" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M12 64 V86 C12 87.1 12.9 88 14 88 H36" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M64 88 H86 C87.1 88 88 87.1 88 86 V64" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <line x1="21" y1="21" x2="38" y2="38" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" />
+                  <polygon points="44,44 28,43 43,28" fill="#D81159" stroke="#D81159" stroke-width="2" stroke-linejoin="round" />
+                  <line x1="79" y1="21" x2="62" y2="38" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" />
+                  <polygon points="56,44 57,28 72,43" fill="#D81159" stroke="#D81159" stroke-width="2" stroke-linejoin="round" />
+                  <line x1="21" y1="79" x2="38" y2="62" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" />
+                  <polygon points="44,56 43,72 28,57" fill="#D81159" stroke="#D81159" stroke-width="2" stroke-linejoin="round" />
+                  <line x1="79" y1="79" x2="62" y2="62" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" />
+                  <polygon points="56,56 72,57 57,72" fill="#D81159" stroke="#D81159" stroke-width="2" stroke-linejoin="round" />
+                </svg>
+              `
+          }
+        </button>
+      `;
+    }
+
     function buildHowItLooksAnatomyStageSVG(condConfig, pageObj, selVaginaType, activeOuterHex, activeShadeHex) {
       const markerCol = pageObj.dotColor || pageObj.color || '#3B36A8';
 
+      // Unified coordinate stage viewBox="0 0 100 74" so the translucent dotted leader line ALWAYS ends at the exact (57.2, 22.2) point where the Callout Title ("Grouped Blisters ▸" / "Lip Sore ▸") starts!
       if (pageObj.id === 'vagina') {
-        // Place the user's uploaded lesion sticker (./assets/skin_symptoms/herpes_grouped_blisters_1.png)
-        // in the exact two places shown in the user's drawing:
-        // 1. Upper-right outer labia skin
-        // 2. Bottom perineum skin below the vaginal opening
-        // Plus the matching colored indication marker dot & dotted leader line!
-        const herpesOverlaySvg = `
-          <!-- Cluster 1: Upper-Right Outer Labia Skin (matches user drawing) -->
-          <image
-            href="./assets/skin_symptoms/herpes_grouped_blisters_1.png?v=340"
-            x="7"
-            y="-19"
-            width="16.5"
-            height="17.5"
-            preserveAspectRatio="xMidYMid meet"
-          />
-          <!-- Cluster 2: Lower Bottom Skin Below Opening (matches user drawing) -->
-          <image
-            href="./assets/skin_symptoms/herpes_grouped_blisters_1.png?v=340"
-            x="-7.5"
-            y="25.5"
-            width="16.5"
-            height="17.5"
-            preserveAspectRatio="xMidYMid meet"
-          />
-          <!-- Colored Indication Marker Dot on the Upper-Right Lesion Cluster + Dotted Callout Leader Line -->
-          <circle
-            cx="23.5"
-            cy="-11"
-            r="2.4"
-            fill="${markerCol}"
-            stroke="#FFFFFF"
-            stroke-width="1.1"
-          />
-          <line
-            x1="25.8"
-            y1="-11.5"
-            x2="37"
-            y2="-17"
-            stroke="#141118"
-            stroke-width="1.35"
-            stroke-dasharray="1.8,1.8"
-            stroke-linecap="round"
-          />
+        const swatchUnderlay = buildVaginaSurroundingSwatchAndThighLinesSVG(activeOuterHex);
+        // Blister clusters placed directly on the upper-right outer labia skin (cx=14.5, cy=-8.5) and lower bottom labia / surrounding skin (cx=0, cy=26.5)
+        const herpesBlistersOverlay = `
+          ${buildHighVisibilityGroupedBlistersSVG(14.5, -8.5, 1.08, activeOuterHex)}
+          ${buildHighVisibilityGroupedBlistersSVG(0, 26.5, 1.05, activeOuterHex)}
         `;
 
-        return buildVaginaTypeIllustrationSVG(selVaginaType, {
+        // Extract inner vagina SVG content and place it large at (31, 37) scaled up prominently
+        const rawVaginaSvg = buildVaginaTypeIllustrationSVG(selVaginaType, {
           overrideOuter: activeOuterHex,
           overrideShade: activeShadeHex,
-          extraOverlaySvg: herpesOverlaySvg,
-          viewBox: '-38 -39 82 88'
+          extraUnderlaySvg: swatchUnderlay,
+          extraOverlaySvg: herpesBlistersOverlay,
+          viewBox: '-48 -44 96 90'
         });
-      }
 
-      if (pageObj.id === 'lips') {
-        // Clean cartoon mouth/lips illustration matching user's "on my lips" sketch with lesion cluster on right upper lip border + matching blue marker dot & dotted line
+        // Indicator dot at upper-right blister edge: local (22, -9.5) -> stage (31 + 22*0.82, 37 - 9.5*0.82) = (49.0, 29.2)
         return `
-          <svg viewBox="-50 -35 104 70" class="w-full h-full select-none overflow-visible">
-            <!-- Upper Lip (Cupid's Bow) -->
-            <path
-              d="M -34 2 C -22 -11, -11 -13, 0 -6 C 11 -13, 22 -11, 34 2 Q 0 5 -34 2 Z"
-              fill="#FFF5F7"
-              stroke="#B91C1C"
-              stroke-width="2.1"
-              stroke-linejoin="round"
-            />
-            <!-- Lower Lip -->
-            <path
-              d="M -34 2 Q 0 5 34 2 C 23 19, -23 19, -34 2 Z"
-              fill="#FFF5F7"
-              stroke="#B91C1C"
-              stroke-width="2.1"
-              stroke-linejoin="round"
-            />
-            <!-- Lip Sore / Grouped Blisters Sticker on Upper-Right Lip Border -->
-            <image
-              href="./assets/skin_symptoms/herpes_grouped_blisters_1.png?v=340"
-              x="16"
-              y="-11"
-              width="15"
-              height="15.5"
-              preserveAspectRatio="xMidYMid meet"
-            />
-            <!-- Matching Indication Marker Dot & Dotted Callout Line -->
+          <svg viewBox="0 0 100 74" class="w-full h-full select-none overflow-visible block">
+            <!-- Large Vagina Illustration with Lighter Surrounding Skin Highlight Swatch & Thigh Lines -->
+            <svg x="0" y="1" width="62" height="72" viewBox="-48 -44 96 90" overflow="visible">
+              ${rawVaginaSvg.replace(/<svg[^>]*>|<\/svg>/g, '')}
+            </svg>
+
+            <!-- Colored Indication Marker Dot on the Upper-Right Blister Cluster -->
             <circle
-              cx="31"
-              cy="-4"
-              r="2.4"
+              cx="45.2"
+              cy="29.4"
+              r="1.95"
               fill="${markerCol}"
               stroke="#FFFFFF"
-              stroke-width="1.1"
+              stroke-width="0.85"
             />
+            <!-- Translucent Dotted Leader Line Pointing Directly to the Left Edge of "Grouped Blisters ▸" at (57.2, 22.2) -->
             <line
-              x1="33"
-              y1="-5.5"
-              x2="45"
-              y2="-17"
+              x1="47.2"
+              y1="28.3"
+              x2="56.8"
+              y2="22.2"
               stroke="#141118"
-              stroke-width="1.35"
-              stroke-dasharray="1.8,1.8"
+              stroke-opacity="0.34"
+              stroke-width="1.05"
+              stroke-dasharray="1.8,2.0"
               stroke-linecap="round"
             />
           </svg>
         `;
       }
 
-      // Page 3: Male Anatomy (Clean educational cartoon outline with grouped blisters cluster + matching aqua marker dot & dotted line)
+      if (pageObj.id === 'lips') {
+        const swatchHex = computeSurroundingSkinHighlightHex(activeOuterHex);
+        return `
+          <svg viewBox="0 0 100 74" class="w-full h-full select-none overflow-visible block">
+            <g transform="translate(31, 38) scale(0.76)">
+              <!-- Subtle surrounding skin swatch around lips -->
+              <ellipse cx="0" cy="1" rx="40" ry="22" fill="${swatchHex}" opacity="0.65" />
+              <!-- Upper Lip (Cupid's Bow) -->
+              <path
+                d="M -34 2 C -22 -11, -11 -13, 0 -6 C 11 -13, 22 -11, 34 2 Q 0 5 -34 2 Z"
+                fill="#FFF5F7"
+                stroke="#B91C1C"
+                stroke-width="1.45"
+                stroke-linejoin="round"
+              />
+              <!-- Lower Lip -->
+              <path
+                d="M -34 2 Q 0 5 34 2 C 23 19, -23 19, -34 2 Z"
+                fill="#FFF5F7"
+                stroke="#B91C1C"
+                stroke-width="1.45"
+                stroke-linejoin="round"
+              />
+              <!-- High-Visibility Lip Sore / Grouped Blisters Cluster on Upper-Right Lip Border -->
+              ${buildHighVisibilityGroupedBlistersSVG(22, -4.5, 1.05, '#FFF5F7')}
+            </g>
+
+            <!-- Matching Ocean-Blue Indication Marker Dot & Translucent Dotted Callout Line Ending at (56.8, 22.2) -->
+            <circle
+              cx="52.2"
+              cy="33.5"
+              r="1.95"
+              fill="${markerCol}"
+              stroke="#FFFFFF"
+              stroke-width="0.85"
+            />
+            <line
+              x1="53.4"
+              y1="31.5"
+              x2="56.8"
+              y2="22.2"
+              stroke="#141118"
+              stroke-opacity="0.34"
+              stroke-width="1.05"
+              stroke-dasharray="1.8,2.0"
+              stroke-linecap="round"
+            />
+          </svg>
+        `;
+      }
+
+      // Page 3: Male Anatomy (Clean educational cartoon outline with surrounding skin swatch, high-visibility grouped blisters cluster, aqua marker dot & translucent dotted line ending at (56.8, 22.2))
+      const swatchHex = computeSurroundingSkinHighlightHex(activeOuterHex);
       return `
-        <svg viewBox="-46 -40 96 84" class="w-full h-full select-none overflow-visible">
-          <!-- Simple Clean Cartoon Male Anatomy Outline in Selected Outer Skin Tone -->
-          <path
-            d="M -18 -26 C -29 -24, -31 4, -16 10 C -11 12, -9 10, -8 6 M 18 -26 C 29 -24, 31 4, 16 10 C 11 12, 9 10, 8 6"
-            fill="${activeOuterHex}"
-            stroke="#2B1B17"
-            stroke-width="2.2"
-            stroke-linecap="round"
-          />
-          <path
-            d="M -9 -28 L -9 14 C -9 24, 9 24, 9 14 L 9 -28 Z"
-            fill="${activeOuterHex}"
-            stroke="#2B1B17"
-            stroke-width="2.2"
-            stroke-linejoin="round"
-          />
-          <path
-            d="M -10 12 C -12 25, 12 25, 10 12 Z"
-            fill="#E8889E"
-            stroke="#2B1B17"
-            stroke-width="2.1"
-            stroke-linejoin="round"
-          />
-          <!-- Grouped Blisters Sticker on Right Side -->
-          <image
-            href="./assets/skin_symptoms/herpes_grouped_blisters_1.png?v=340"
-            x="1"
-            y="-10"
-            width="16"
-            height="16.5"
-            preserveAspectRatio="xMidYMid meet"
-          />
+        <svg viewBox="0 0 100 74" class="w-full h-full select-none overflow-visible block">
+          <g transform="translate(31, 38) scale(0.78)">
+            <!-- Soft surrounding lighter skin highlight swatch -->
+            <ellipse cx="0" cy="-2" rx="36" ry="32" fill="${swatchHex}" opacity="0.78" />
+            <path
+              d="M -18 -26 C -29 -24, -31 4, -16 10 C -11 12, -9 10, -8 6 M 18 -26 C 29 -24, 31 4, 16 10 C 11 12, 9 10, 8 6"
+              fill="${activeOuterHex}"
+              stroke="#2B1B17"
+              stroke-width="1.35"
+              stroke-linecap="round"
+            />
+            <path
+              d="M -9 -28 L -9 14 C -9 24, 9 24, 9 14 L 9 -28 Z"
+              fill="${activeOuterHex}"
+              stroke="#2B1B17"
+              stroke-width="1.35"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M -10 12 C -12 25, 12 25, 10 12 Z"
+              fill="#E8889E"
+              stroke="#2B1B17"
+              stroke-width="1.3"
+              stroke-linejoin="round"
+            />
+            <!-- High-Visibility Grouped Blisters on Right Side of Shaft -->
+            ${buildHighVisibilityGroupedBlistersSVG(8.5, -4, 1.05, activeOuterHex)}
+          </g>
+
           <circle
-            cx="17.5"
-            cy="-2"
-            r="2.4"
+            cx="43.5"
+            cy="34.2"
+            r="1.95"
             fill="${markerCol}"
             stroke="#FFFFFF"
-            stroke-width="1.1"
+            stroke-width="0.85"
           />
           <line
-            x1="19.8"
-            y1="-3.5"
-            x2="33"
-            y2="-14"
+            x1="45.3"
+            y1="32.7"
+            x2="56.8"
+            y2="22.2"
             stroke="#141118"
-            stroke-width="1.35"
-            stroke-dasharray="1.8,1.8"
+            stroke-opacity="0.34"
+            stroke-width="1.05"
+            stroke-dasharray="1.8,2.0"
             stroke-linecap="round"
           />
         </svg>
@@ -5161,24 +5350,29 @@
       const selVaginaType = MY_VAGINA_TYPES.find(v => v.id === myVaginaState.selectedTypeId) || MY_VAGINA_TYPES[0];
       const activeOuterHex = myVaginaState.customOuterHex || selVaginaType.outer;
       const activeShadeHex = myVaginaState.customShadeHex || selVaginaType.shade;
+      const fullscreenBtnHtml = buildHowItLooksFullscreenBtnHTML();
 
-      // Check if any filter with a HowItLooksStyle1 config (such as Genital Herpes) is currently in the first 3 selected choices (or in activeAgeFilters)
+      // Check if any filter with a HowItLooksStyle1 config (such as Genital Herpes) is currently in activeAgeFilters
       const activeHerpesFilter = activeAgeFilters.find(f => HOW_IT_LOOKS_CONDITIONS_CATALOG[f.id]);
 
       if (!activeHerpesFilter) {
         // Baseline state of "How it may look." when no skin-symptom condition is selected yet:
-        // Displays the user's selected My Vagina illustration (defaulting to the 1st vagina option) with its chosen outer skin tone!
+        // Displays the user's selected My Vagina illustration MUCH LARGER with its surrounding lighter skin highlight swatch & thigh lines!
+        const swatchUnderlay = buildVaginaSurroundingSwatchAndThighLinesSVG(activeOuterHex);
         lookWidget.innerHTML = `
+          ${fullscreenBtnHtml}
           <div class="w-full flex-1 flex flex-col items-center justify-between p-4 sm:p-5">
             <div class="w-full flex items-center justify-center pt-1">
               <span class="text-sm sm:text-base font-extrabold text-[#3B36A8] tracking-tight">
                 ${trMyBodyPhrase('on my vagina.')}
               </span>
             </div>
-            <div class="w-52 h-56 sm:w-60 sm:h-64 flex items-center justify-center my-auto">
+            <div class="w-64 h-68 sm:w-76 sm:h-80 flex items-center justify-center my-auto">
               ${buildVaginaTypeIllustrationSVG(selVaginaType, {
                 overrideOuter: activeOuterHex,
-                overrideShade: activeShadeHex
+                overrideShade: activeShadeHex,
+                extraUnderlaySvg: swatchUnderlay,
+                viewBox: '-46 -42 92 86'
               })}
             </div>
             <div class="text-[11px] font-bold text-[#8A5A70] text-center">
@@ -5232,23 +5426,23 @@
         `;
       }).join('');
 
-      // 2. Second Row: Active Condition Pill (matching the indicator dot color!) + Colored Subtitle ("on my vagina.", "on my lips.", etc. in the exact same color as the active page dot!)
+      // 2. Second Row: Active Condition Pill (Dot remains the same light blue #DBEAFE as the top "You have selected" pill!) + Colored Subtitle ("on my vagina.", "on my lips.", "on male anatomy." in the active page dot/tab color!)
       const pillAndSubtitleHtml = `
         <div class="w-full flex flex-wrap items-center justify-center gap-3 px-3 mt-2">
           <div
             onclick="removeAgeFilter('${condConfig.id}', event)"
             title="Click to remove ${condConfig.filterLabel}"
-            class="px-3 py-1 rounded-xl border border-[#E2E8F0] bg-[#FFF9FC] shadow-2xs inline-flex items-center gap-2 cursor-pointer hover:bg-[#FFF0F6] transition"
+            class="px-3.5 py-1 rounded-2xl border-2 border-[#2B2235] bg-white shadow-2xs inline-flex items-center gap-2 cursor-pointer hover:bg-[#FFF0F6] transition"
           >
             <span
-              class="w-3 h-3 rounded-full border border-black/30 shrink-0"
-              style="background: ${activePage.dotColor};"
+              class="w-3.5 h-3.5 rounded-full shrink-0"
+              style="background: ${condConfig.filterDotColor || '#DBEAFE'}; border: 1.5px solid #8FA3BF;"
             ></span>
-            <span class="text-xs font-extrabold text-[#2B2235]">${trMyBodyPhrase(condConfig.filterLabel)}</span>
-            <span class="text-xs font-extrabold text-[#9F133A]/65 hover:text-[#9F133A] leading-none">×</span>
+            <span class="text-xs sm:text-sm font-extrabold text-[#2B2235]">${trMyBodyPhrase(condConfig.filterLabel)}</span>
+            <span class="text-xs sm:text-sm font-extrabold text-[#CD5C78] hover:text-[#9F133A] leading-none">×</span>
           </div>
           <span
-            class="text-base sm:text-lg font-extrabold tracking-tight"
+            class="text-base sm:text-xl font-extrabold tracking-tight"
             style="color: ${activePage.color};"
           >
             ${trMyBodyPhrase(activePage.subtitle)}
@@ -5257,41 +5451,43 @@
       `;
 
       // 3. Center Interactive Anatomy & Callout Area:
-      //    - Left/Center: Anatomy SVG (Vagina Option 1 with custom outer skin tone & grouped blisters stickers in the 2 exact locations, or Lips, or Male Anatomy)
-      //    - Right: Collapsible Dropdown Title ("Grouped Blisters ▾" / "Lip Sore ▾"), collapsible explanation paragraph, AND the always-visible bold bright red sub-line ("May be red, itchy, tender, or fluid-filled")!
+      //    Unified aspect-ratio stage (100 : 74) where the SVG dotted leader line ends at (56.8%, 30.0%) and the Callout Title ("Grouped Blisters ▸" / "Lip Sore ▸") starts at (57.5%, 30.0%) so the title is ALWAYS directly at the tip of the dotted line!
       const isExpOpen = !!howItLooksWidgetState.isCalloutDropdownOpen;
       const centerStageHtml = `
-        <div class="w-full flex-1 grid grid-cols-12 items-center gap-1 px-3 sm:px-4 py-2">
-          <div class="col-span-7 flex items-center justify-center">
-            <div class="w-44 h-48 sm:w-52 sm:h-56 flex items-center justify-center">
-              ${buildHowItLooksAnatomyStageSVG(condConfig, activePage, selVaginaType, activeOuterHex, activeShadeHex)}
+        <div class="w-full flex-1 flex items-center justify-center px-2 sm:px-4 py-1">
+          <div class="relative w-full max-w-[540px] mx-auto" style="aspect-ratio: 100 / 74;">
+            ${buildHowItLooksAnatomyStageSVG(condConfig, activePage, selVaginaType, activeOuterHex, activeShadeHex)}
+
+            <!-- Callout Box Anchored Directly at the Tip of the Translucent Dotted Line (57.4%, 30.0%) -->
+            <div
+              class="absolute z-20 flex flex-col items-start pr-1"
+              style="left: 57.4%; top: 30%; transform: translateY(-11px); width: 41.5%;"
+            >
+              <button
+                type="button"
+                onclick="toggleHowItLooksCalloutDropdown(event)"
+                class="inline-flex items-center gap-1.5 text-left font-extrabold text-xs sm:text-[15px] text-[#141118] hover:text-[#3B36A8] cursor-pointer select-none border-b-2 border-[#141118] pb-0.5 leading-tight"
+              >
+                <span>${trMyBodyPhrase(activePage.calloutTitle)}</span>
+                <span class="text-[11px] font-black">${isExpOpen ? '▾' : '▸'}</span>
+              </button>
+
+              ${
+                isExpOpen
+                  ? `<p class="mt-1.5 text-[11px] font-bold text-[#2B2235] leading-snug bg-[#F8FAFC]/95 border border-[#CBD5E1] rounded-xl p-2 shadow-xs">
+                       ${trMyBodyPhrase(activePage.calloutExplanation)}
+                     </p>`
+                  : ''
+              }
+
+              <!-- ALWAYS PRESENT Bold Bright Red Sub-Text Line (Even when dropdown is closed!) -->
+              <p
+                class="mt-1.5 text-[11px] sm:text-xs font-extrabold leading-snug"
+                style="color: #D90429;"
+              >
+                ${trMyBodyPhrase(activePage.calloutRedLine)}
+              </p>
             </div>
-          </div>
-          <div class="col-span-5 flex flex-col items-start justify-center pr-1">
-            <button
-              type="button"
-              onclick="toggleHowItLooksCalloutDropdown(event)"
-              class="inline-flex items-center gap-1.5 text-left font-extrabold text-xs sm:text-sm text-[#141118] hover:text-[#3B36A8] cursor-pointer select-none border-b-2 border-[#141118] pb-0.5"
-            >
-              <span>${trMyBodyPhrase(activePage.calloutTitle)}</span>
-              <span class="text-[11px] font-black">${isExpOpen ? '▾' : '▸'}</span>
-            </button>
-
-            ${
-              isExpOpen
-                ? `<p class="mt-1.5 text-[11px] font-bold text-[#2B2235] leading-snug bg-[#F8FAFC] border border-[#CBD5E1] rounded-xl p-2 shadow-2xs">
-                     ${trMyBodyPhrase(activePage.calloutExplanation)}
-                   </p>`
-                : ''
-            }
-
-            <!-- ALWAYS PRESENT Bold Bright Red Sub-Text Line (Even when dropdown is closed!) -->
-            <p
-              class="mt-1.5 text-[11px] sm:text-xs font-extrabold leading-snug"
-              style="color: #D90429;"
-            >
-              ${trMyBodyPhrase(activePage.calloutRedLine)}
-            </p>
           </div>
         </div>
       `;
@@ -5317,16 +5513,17 @@
       }).join('');
 
       lookWidget.innerHTML = `
+        ${fullscreenBtnHtml}
         <div class="w-full h-full flex flex-col justify-between pt-3.5">
           <!-- Top Connected Ombre Stepper Dots -->
-          <div class="w-full flex items-center justify-center px-4">
+          <div class="w-full flex items-center justify-center px-12">
             ${topStepperDotsHtml}
           </div>
 
-          <!-- Condition Pill + Colored "on my vagina." / "on my lips." Subtitle -->
+          <!-- Condition Pill (Light Blue Dot!) + Colored "on my vagina." / "on my lips." Subtitle -->
           ${pillAndSubtitleHtml}
 
-          <!-- Center Anatomy + Grouped Blisters Callout Dropdown + Always-Visible Bold Red Sub-Line -->
+          <!-- Center Anatomy + Grouped Blisters Callout Dropdown Directly at End of Translucent Dotted Line + Always-Visible Bold Red Sub-Line -->
           ${centerStageHtml}
 
           <!-- Bottom Ombre Palette Bar with White Rim on Chosen Page -->
@@ -5464,7 +5661,7 @@
       }
 
       const tlTarget = code === 'prs' ? 'fa' : code === 'rhg' ? 'bn' : code;
-      const cacheKey = `fempowher_mybody_organs_i18n_v340_${tlTarget}`;
+      const cacheKey = `fempowher_mybody_organs_i18n_v341_${tlTarget}`;
       try {
         const cached = localStorage.getItem(cacheKey);
         if (cached) {

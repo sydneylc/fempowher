@@ -77,6 +77,64 @@
       box-shadow: 3px 3px 0px rgba(207, 54, 108, 0.55);
       font-weight: 800;
     }
+
+    /* Whole Body Symptom Animations:
+       1. Single Quick Itch-Once Hand Motion (reaches in, gives 1 quick scratch, and returns to normal resting arm at side!)
+       2. Bouncing Varying-Size Sea-Urchin Static Starbursts on Vagina
+       3. Bright Red Wincing Uterus + 9 Lightning Bolts Pulse */
+    @keyframes fpwRestingRightArmHideOnce {
+      0%, 62% { opacity: 0; }
+      72%, 100% { opacity: 1; }
+    }
+    @keyframes fpwScratchingRightArmShowOnce {
+      0%, 8% { opacity: 1; transform: rotate(0deg) translate(0px, 0px); }
+      22% { opacity: 1; transform: rotate(-5.5deg) translate(-2px, -3px); }
+      36% { opacity: 1; transform: rotate(3.5deg) translate(1px, 2px); }
+      50% { opacity: 1; transform: rotate(-4.5deg) translate(-1.5px, -2px); }
+      62% { opacity: 1; transform: rotate(0deg) translate(0px, 0px); }
+      72%, 100% { opacity: 0; pointer-events: none; }
+    }
+    .fpw-resting-right-arm-once {
+      animation: fpwRestingRightArmHideOnce 1.45s ease-in-out 1 forwards;
+    }
+    .fpw-scratching-right-arm-once {
+      animation: fpwScratchingRightArmShowOnce 1.45s ease-in-out 1 forwards;
+    }
+
+    @keyframes fpwUrchinBounce1 {
+      0%, 100% { transform: translate(0px, 0px) scale(1) rotate(0deg); }
+      25% { transform: translate(-2.2px, -3.2px) scale(1.16) rotate(-12deg); }
+      55% { transform: translate(2.4px, 1.8px) scale(0.92) rotate(10deg); }
+      80% { transform: translate(-1.5px, 2.2px) scale(1.10) rotate(-6deg); }
+    }
+    @keyframes fpwUrchinBounce2 {
+      0%, 100% { transform: translate(0px, 0px) scale(1) rotate(0deg); }
+      30% { transform: translate(2.8px, -2.5px) scale(1.18) rotate(14deg); }
+      60% { transform: translate(-2.2px, 2.2px) scale(0.90) rotate(-11deg); }
+      85% { transform: translate(1.4px, -2.8px) scale(1.08) rotate(7deg); }
+    }
+    @keyframes fpwUrchinBounce3 {
+      0%, 100% { transform: translate(0px, 0px) scale(1) rotate(0deg); }
+      20% { transform: translate(-2.4px, 2.8px) scale(1.20) rotate(-15deg); }
+      50% { transform: translate(2.6px, -2.4px) scale(0.91) rotate(12deg); }
+      75% { transform: translate(-1.2px, -2.0px) scale(1.12) rotate(-8deg); }
+    }
+    .fpw-urchin-b1 { animation: fpwUrchinBounce1 0.65s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .fpw-urchin-b2 { animation: fpwUrchinBounce2 0.56s ease-in-out infinite 0.1s; transform-box: fill-box; transform-origin: center; }
+    .fpw-urchin-b3 { animation: fpwUrchinBounce3 0.60s ease-in-out infinite 0.2s; transform-box: fill-box; transform-origin: center; }
+    .fpw-urchin-b4 { animation: fpwUrchinBounce1 0.52s ease-in-out infinite 0.28s; transform-box: fill-box; transform-origin: center; }
+    .fpw-urchin-b5 { animation: fpwUrchinBounce2 0.58s ease-in-out infinite 0.15s; transform-box: fill-box; transform-origin: center; }
+
+    @keyframes fpwCrampBoltsPulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.08); opacity: 0.92; }
+    }
+    @keyframes fpwUterusWincePulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(0.97, 0.985); }
+    }
+    .fpw-cramp-bolts-anim { animation: fpwCrampBoltsPulse 1.1s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .fpw-uterus-wince-anim { animation: fpwUterusWincePulse 1.1s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
   </style>
 </head>
 <body class="bg-white text-[var(--foreground,#2b2235)] antialiased p-4 md:p-6">
@@ -3958,7 +4016,14 @@
 
       const maxH = opts.maxHeight || '315px';
       const isDressed = opts.dressed !== undefined ? !!opts.dressed : (state.clothing !== 'naked');
+      const scratchOnce = !!opts.scratchOnce;
       const hairLayers = buildMyCharacterHairLayersSVG(state, headRx, headRy);
+
+      // Elbow pivot coordinates for the single quick itch-once right arm (adapts to every body fullness & body type!)
+      const elbowOutX = (armOutTop + armOutMid) * 0.5;
+      const elbowInX = (armInTop + armInMid) * 0.5;
+      const elbowY = 154;
+      const vagItchY = pelvisCreaseBotY - 2;
 
       if (isDressed) {
         // Outfit geometry:
@@ -3981,6 +4046,175 @@
         const hemSideY = 197 + wNorm * 3;
         const hemCenterY = 205 + wNorm * 4;
         const hemW = waistW + (hipW - waistW) * 0.58;
+
+        const dressedScratchOnceArmSvg = scratchOnce
+          ? `
+            <!-- Single Quick Scratch-Once Right Forearm & Hand (Reaches inward to scratch once, then fades as resting arm returns!) -->
+            <g class="fpw-scratching-right-arm-once" style="transform-origin: ${elbowOutX.toFixed(1)}px ${elbowY}px;">
+              <!-- Scratching Hand & Curled Fingers Over Vagina -->
+              <path
+                d="
+                  M 17 ${(vagItchY - 12).toFixed(1)}
+                  C 11 ${(vagItchY - 13).toFixed(1)}, 5 ${(vagItchY - 10).toFixed(1)}, 3 ${(vagItchY - 5).toFixed(1)}
+                  C 1 ${(vagItchY - 1).toFixed(1)}, 4 ${(vagItchY + 4).toFixed(1)}, 9 ${(vagItchY + 4).toFixed(1)}
+                  C 14 ${(vagItchY + 4).toFixed(1)}, 19 ${(vagItchY + 1).toFixed(1)}, 22 ${(vagItchY - 4).toFixed(1)} Z
+                "
+                fill="${fillHex}"
+                stroke="${strokeCol}"
+                stroke-width="2.6"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M 5 ${(vagItchY - 7).toFixed(1)} Q 2 ${(vagItchY - 4).toFixed(1)} 5 ${(vagItchY - 1).toFixed(1)} M 8 ${(vagItchY - 4).toFixed(1)} Q 5 ${(vagItchY - 1).toFixed(1)} 8 ${(vagItchY + 2).toFixed(1)}"
+                fill="none"
+                stroke="${strokeCol}"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              />
+              <!-- Bent Cobalt Blue Forearm Sleeve From Right Elbow to Wrist -->
+              <path
+                d="
+                  M ${elbowInX.toFixed(1)} ${elbowY}
+                  C ${(elbowInX - 4).toFixed(1)} ${(elbowY + 20)}, 24 ${(vagItchY - 32).toFixed(1)}, 13 ${(vagItchY - 14).toFixed(1)}
+                  Q 17 ${(vagItchY - 4).toFixed(1)} 25 ${(vagItchY - 6).toFixed(1)}
+                  C 38 ${(vagItchY - 26).toFixed(1)}, ${(elbowOutX - 3).toFixed(1)} ${(elbowY + 24)}, ${elbowOutX.toFixed(1)} ${elbowY} Z
+                "
+                fill="${cobaltFill}"
+                stroke="${strokeCol}"
+                stroke-width="3.0"
+                stroke-linejoin="round"
+              />
+            </g>
+          `
+          : '';
+
+        const dressedTopAndRightArmMarkup = scratchOnce
+          ? `
+            <!-- Right Resting Forearm & Hand (Hidden during the 1-second quick scratch, then returns cleanly to her side!) -->
+            <g class="fpw-resting-right-arm-once">
+              <path
+                d="
+                  M ${(armOutWrist - 0.5).toFixed(1)} 232
+                  C ${(armOutWrist + 2.5).toFixed(1)} 243, ${(armOutWrist + 0.5).toFixed(1)} 253, ${(armOutWrist - 3.8).toFixed(1)} 253
+                  C ${(armInWrist - 2).toFixed(1)} 253, ${(armInWrist - 1).toFixed(1)} 243, ${(armInWrist - 0.5).toFixed(1)} 232
+                  Z
+                "
+                fill="${fillHex}"
+                stroke="${strokeCol}"
+                stroke-width="2.8"
+                stroke-linejoin="round"
+              />
+              <path
+                d="
+                  M ${elbowInX.toFixed(1)} ${(elbowY - 2)}
+                  L ${elbowOutX.toFixed(1)} ${(elbowY - 2)}
+                  C ${(armOutMid + 2).toFixed(1)} 192, ${(cuffOutX).toFixed(1)} ${cuffTopY}, ${(cuffOutX).toFixed(1)} ${cuffTopY}
+                  Q ${((cuffOutX + cuffInX) / 2).toFixed(1)} ${(cuffBotY + 4)} ${(cuffInX).toFixed(1)} ${cuffBotY}
+                  C ${(armInMid - 1).toFixed(1)} 194, ${elbowInX.toFixed(1)} ${(elbowY + 12)}, ${elbowInX.toFixed(1)} ${(elbowY - 2)}
+                  Z
+                "
+                fill="${cobaltFill}"
+                stroke="${strokeCol}"
+                stroke-width="3.1"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M ${(cuffOutX - 3.5).toFixed(1)} ${(cuffTopY - 2)} Q ${((cuffOutX + cuffInX) / 2).toFixed(1)} ${(cuffTopY - 12)} ${(cuffInX + 1.5).toFixed(1)} ${(cuffBotY - 3)}"
+                fill="none"
+                stroke="${cobaltHighlight}"
+                stroke-width="2.0"
+                stroke-linecap="round"
+              />
+            </g>
+            <!-- Cobalt Blue Top with Left Sleeve Down & Right Upper Sleeve to Elbow -->
+            <path
+              d="
+                M ${(-21 - wNorm * 2.5).toFixed(1)} 81
+                C ${(-10).toFixed(1)} 98, 10 98, ${(21 + wNorm * 2.5).toFixed(1)} 81
+                L ${(shoulderW - 7).toFixed(1)} 82
+                C ${(shoulderW + 2).toFixed(1)} 84, ${(armOutTop).toFixed(1)} 92, ${(armOutTop + 2).toFixed(1)} 110
+                C ${(armOutMid).toFixed(1)} 134, ${elbowOutX.toFixed(1)} ${(elbowY - 6)}, ${elbowOutX.toFixed(1)} ${elbowY}
+                L ${elbowInX.toFixed(1)} ${elbowY}
+                C ${(armInTop + 2).toFixed(1)} 136, ${(armpitW + 1).toFixed(1)} 124, ${(armpitW).toFixed(1)} 116
+                C ${(armpitW - 2).toFixed(1)} 152, ${(waistW + 2).toFixed(1)} 162, ${(waistW).toFixed(1)} 169
+                C ${(waistW + 1).toFixed(1)} 180, ${(hemW - 1).toFixed(1)} 188, ${(hemW).toFixed(1)} ${hemSideY.toFixed(1)}
+                Q 0 ${(hemCenterY + 5).toFixed(1)} ${(-hemW).toFixed(1)} ${hemSideY.toFixed(1)}
+                C ${(-hemW + 1).toFixed(1)} 188, ${(-waistW - 1).toFixed(1)} 180, ${(-waistW).toFixed(1)} 169
+                C ${(-waistW - 2).toFixed(1)} 162, ${(-armpitW + 2).toFixed(1)} 152, ${(-armpitW).toFixed(1)} 116
+                C ${(-armInTop - 2).toFixed(1)} 148, ${(-armInMid + 1).toFixed(1)} 194, ${(-cuffInX).toFixed(1)} ${cuffBotY}
+                Q ${((-cuffOutX - cuffInX) / 2).toFixed(1)} ${(cuffBotY + 4)} ${(-cuffOutX).toFixed(1)} ${cuffTopY}
+                C ${(-armOutMid - 2).toFixed(1)} 192, ${(-armOutMid).toFixed(1)} 155, ${(-armOutTop - 2).toFixed(1)} 110
+                C ${(-armOutTop).toFixed(1)} 92, ${(-shoulderW - 2).toFixed(1)} 84, ${(-shoulderW + 7).toFixed(1)} 82
+                Z
+              "
+              fill="${cobaltFill}"
+              stroke="${strokeCol}"
+              stroke-width="3.1"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M ${(-cuffOutX + 3.5).toFixed(1)} ${(cuffTopY - 2)} Q ${((-cuffOutX - cuffInX) / 2).toFixed(1)} ${(cuffTopY - 12)} ${(-cuffInX - 1.5).toFixed(1)} ${(cuffBotY - 3)}"
+              fill="none"
+              stroke="${cobaltHighlight}"
+              stroke-width="2.0"
+              stroke-linecap="round"
+            />
+          `
+          : `
+            <path
+              d="
+                M ${(armOutWrist - 0.5).toFixed(1)} 232
+                C ${(armOutWrist + 2.5).toFixed(1)} 243, ${(armOutWrist + 0.5).toFixed(1)} 253, ${(armOutWrist - 3.8).toFixed(1)} 253
+                C ${(armInWrist - 2).toFixed(1)} 253, ${(armInWrist - 1).toFixed(1)} 243, ${(armInWrist - 0.5).toFixed(1)} 232
+                Z
+              "
+              fill="${fillHex}"
+              stroke="${strokeCol}"
+              stroke-width="2.8"
+              stroke-linejoin="round"
+            />
+            <path
+              d="
+                M ${(-21 - wNorm * 2.5).toFixed(1)} 81
+                C ${(-10).toFixed(1)} 98, 10 98, ${(21 + wNorm * 2.5).toFixed(1)} 81
+                L ${(shoulderW - 7).toFixed(1)} 82
+                C ${(shoulderW + 2).toFixed(1)} 84, ${(armOutTop).toFixed(1)} 92, ${(armOutTop + 2).toFixed(1)} 110
+                C ${(armOutMid).toFixed(1)} 155, ${(armOutMid + 2).toFixed(1)} 192, ${(cuffOutX).toFixed(1)} ${cuffTopY}
+                Q ${((cuffOutX + cuffInX) / 2).toFixed(1)} ${(cuffBotY + 4)} ${(cuffInX).toFixed(1)} ${cuffBotY}
+                C ${(armInMid - 1).toFixed(1)} 194, ${(armInTop + 2).toFixed(1)} 148, ${(armpitW).toFixed(1)} 116
+                C ${(armpitW - 2).toFixed(1)} 152, ${(waistW + 2).toFixed(1)} 162, ${(waistW).toFixed(1)} 169
+                C ${(waistW + 1).toFixed(1)} 180, ${(hemW - 1).toFixed(1)} 188, ${(hemW).toFixed(1)} ${hemSideY.toFixed(1)}
+                Q 0 ${(hemCenterY + 5).toFixed(1)} ${(-hemW).toFixed(1)} ${hemSideY.toFixed(1)}
+                C ${(-hemW + 1).toFixed(1)} 188, ${(-waistW - 1).toFixed(1)} 180, ${(-waistW).toFixed(1)} 169
+                C ${(-waistW - 2).toFixed(1)} 162, ${(-armpitW + 2).toFixed(1)} 152, ${(-armpitW).toFixed(1)} 116
+                C ${(-armInTop - 2).toFixed(1)} 148, ${(-armInMid + 1).toFixed(1)} 194, ${(-cuffInX).toFixed(1)} ${cuffBotY}
+                Q ${((-cuffOutX - cuffInX) / 2).toFixed(1)} ${(cuffBotY + 4)} ${(-cuffOutX).toFixed(1)} ${cuffTopY}
+                C ${(-armOutMid - 2).toFixed(1)} 192, ${(-armOutMid).toFixed(1)} 155, ${(-armOutTop - 2).toFixed(1)} 110
+                C ${(-armOutTop).toFixed(1)} 92, ${(-shoulderW - 2).toFixed(1)} 84, ${(-shoulderW + 7).toFixed(1)} 82
+                Z
+              "
+              fill="${cobaltFill}"
+              stroke="${strokeCol}"
+              stroke-width="3.1"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M ${(-cuffOutX + 3.5).toFixed(1)} ${(cuffTopY - 2)} Q ${((-cuffOutX - cuffInX) / 2).toFixed(1)} ${(cuffTopY - 12)} ${(-cuffInX - 1.5).toFixed(1)} ${(cuffBotY - 3)}"
+              fill="none"
+              stroke="${cobaltHighlight}"
+              stroke-width="2.0"
+              stroke-linecap="round"
+            />
+            <path
+              d="M ${(cuffOutX - 3.5).toFixed(1)} ${(cuffTopY - 2)} Q ${((cuffOutX + cuffInX) / 2).toFixed(1)} ${(cuffTopY - 12)} ${(cuffInX + 1.5).toFixed(1)} ${(cuffBotY - 3)}"
+              fill="none"
+              stroke="${cobaltHighlight}"
+              stroke-width="2.0"
+              stroke-linecap="round"
+            />
+          `;
 
         return `
           <svg
@@ -4010,24 +4244,12 @@
                 stroke-linejoin="round"
               />
 
-              <!-- Left & Right Hands Peeking Below the Wide Cobalt Bell Cuffs -->
+              <!-- Left Hand Peeking Below the Wide Cobalt Bell Cuff -->
               <path
                 d="
                   M ${(-armOutWrist + 0.5).toFixed(1)} 232
                   C ${(-armOutWrist - 2.5).toFixed(1)} 243, ${(-armOutWrist - 0.5).toFixed(1)} 253, ${(-armOutWrist + 3.8).toFixed(1)} 253
                   C ${(-armInWrist + 2).toFixed(1)} 253, ${(-armInWrist + 1).toFixed(1)} 243, ${(-armInWrist + 0.5).toFixed(1)} 232
-                  Z
-                "
-                fill="${fillHex}"
-                stroke="${strokeCol}"
-                stroke-width="2.8"
-                stroke-linejoin="round"
-              />
-              <path
-                d="
-                  M ${(armOutWrist - 0.5).toFixed(1)} 232
-                  C ${(armOutWrist + 2.5).toFixed(1)} 243, ${(armOutWrist + 0.5).toFixed(1)} 253, ${(armOutWrist - 3.8).toFixed(1)} 253
-                  C ${(armInWrist - 2).toFixed(1)} 253, ${(armInWrist - 1).toFixed(1)} 243, ${(armInWrist - 0.5).toFixed(1)} 232
                   Z
                 "
                 fill="${fillHex}"
@@ -4111,49 +4333,9 @@
                 stroke-width="1.6"
               />
 
-              <!-- 4. Feminine-Fitting Cobalt Blue Long-Sleeve Top with Beautiful Wide-Ending Bell Sleeves -->
-              <path
-                d="
-                  M ${(-21 - wNorm * 2.5).toFixed(1)} 81
-                  C ${(-10).toFixed(1)} 98, 10 98, ${(21 + wNorm * 2.5).toFixed(1)} 81
-                  L ${(shoulderW - 7).toFixed(1)} 82
-                  C ${(shoulderW + 2).toFixed(1)} 84, ${(armOutTop).toFixed(1)} 92, ${(armOutTop + 2).toFixed(1)} 110
-                  C ${(armOutMid).toFixed(1)} 155, ${(armOutMid + 2).toFixed(1)} 192, ${(cuffOutX).toFixed(1)} ${cuffTopY}
-                  Q ${((cuffOutX + cuffInX) / 2).toFixed(1)} ${(cuffBotY + 4)} ${(cuffInX).toFixed(1)} ${cuffBotY}
-                  C ${(armInMid - 1).toFixed(1)} 194, ${(armInTop + 2).toFixed(1)} 148, ${(armpitW).toFixed(1)} 116
-                  C ${(armpitW - 2).toFixed(1)} 152, ${(waistW + 2).toFixed(1)} 162, ${(waistW).toFixed(1)} 169
-                  C ${(waistW + 1).toFixed(1)} 180, ${(hemW - 1).toFixed(1)} 188, ${(hemW).toFixed(1)} ${hemSideY.toFixed(1)}
-                  Q 0 ${(hemCenterY + 5).toFixed(1)} ${(-hemW).toFixed(1)} ${hemSideY.toFixed(1)}
-                  C ${(-hemW + 1).toFixed(1)} 188, ${(-waistW - 1).toFixed(1)} 180, ${(-waistW).toFixed(1)} 169
-                  C ${(-waistW - 2).toFixed(1)} 162, ${(-armpitW + 2).toFixed(1)} 152, ${(-armpitW).toFixed(1)} 116
-                  C ${(-armInTop - 2).toFixed(1)} 148, ${(-armInMid + 1).toFixed(1)} 194, ${(-cuffInX).toFixed(1)} ${cuffBotY}
-                  Q ${((-cuffOutX - cuffInX) / 2).toFixed(1)} ${(cuffBotY + 4)} ${(-cuffOutX).toFixed(1)} ${cuffTopY}
-                  C ${(-armOutMid - 2).toFixed(1)} 192, ${(-armOutMid).toFixed(1)} 155, ${(-armOutTop - 2).toFixed(1)} 110
-                  C ${(-armOutTop).toFixed(1)} 92, ${(-shoulderW - 2).toFixed(1)} 84, ${(-shoulderW + 7).toFixed(1)} 82
-                  Z
-                "
-                fill="${cobaltFill}"
-                stroke="${strokeCol}"
-                stroke-width="3.1"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              />
-
-              <!-- Wide Bell Sleeve Ripple / Flare Detail Lines at Both Wrists -->
-              <path
-                d="M ${(-cuffOutX + 3.5).toFixed(1)} ${(cuffTopY - 2)} Q ${((-cuffOutX - cuffInX) / 2).toFixed(1)} ${(cuffTopY - 12)} ${(-cuffInX - 1.5).toFixed(1)} ${(cuffBotY - 3)}"
-                fill="none"
-                stroke="${cobaltHighlight}"
-                stroke-width="2.0"
-                stroke-linecap="round"
-              />
-              <path
-                d="M ${(cuffOutX - 3.5).toFixed(1)} ${(cuffTopY - 2)} Q ${((cuffOutX + cuffInX) / 2).toFixed(1)} ${(cuffTopY - 12)} ${(cuffInX + 1.5).toFixed(1)} ${(cuffBotY - 3)}"
-                fill="none"
-                stroke="${cobaltHighlight}"
-                stroke-width="2.0"
-                stroke-linecap="round"
-              />
+              <!-- 4. Feminine-Fitting Cobalt Blue Long-Sleeve Top & Right Arm -->
+              ${dressedTopAndRightArmMarkup}
+              ${dressedScratchOnceArmSvg}
 
               <!-- Feminine Fitted Bust & Waist Contour Lines on the Cobalt Top -->
               <path
@@ -4201,6 +4383,71 @@
         `;
       }
 
+      const nakedScratchOnceArmSvg = scratchOnce
+        ? `
+          <!-- Right Resting Naked Forearm & Hand (Hidden during the 1-second quick scratch, then returns cleanly to her side!) -->
+          <g class="fpw-resting-right-arm-once">
+            <path
+              d="
+                M ${elbowInX.toFixed(1)} ${(elbowY - 2)}
+                L ${elbowOutX.toFixed(1)} ${(elbowY - 2)}
+                C ${(armOutWrist - 1).toFixed(1)} 202, ${(armOutWrist).toFixed(1)} 228, ${(armOutWrist).toFixed(1)} 228
+                C ${(armOutWrist + 3).toFixed(1)} 242, ${(armOutWrist + 1).toFixed(1)} 253, ${(armOutWrist - 3.5).toFixed(1)} 253
+                C ${(armInWrist - 2).toFixed(1)} 253, ${(armInWrist - 1).toFixed(1)} 240, ${(armInWrist).toFixed(1)} 226
+                C ${(armInMid).toFixed(1)} 192, ${elbowInX.toFixed(1)} ${(elbowY + 12)}, ${elbowInX.toFixed(1)} ${(elbowY - 2)}
+                Z
+              "
+              fill="${fillHex}"
+              stroke="${strokeCol}"
+              stroke-width="3.2"
+              stroke-linejoin="round"
+            />
+          </g>
+          <!-- Single Quick Scratch-Once Naked Right Forearm & Hand -->
+          <g class="fpw-scratching-right-arm-once" style="transform-origin: ${elbowOutX.toFixed(1)}px ${elbowY}px;">
+            <path
+              d="
+                M ${elbowInX.toFixed(1)} ${elbowY}
+                C ${(elbowInX - 5).toFixed(1)} ${(elbowY + 20)}, 25 ${(vagItchY - 30).toFixed(1)}, 15 ${(vagItchY - 13).toFixed(1)}
+                C 9 ${(vagItchY - 13).toFixed(1)}, 4 ${(vagItchY - 10).toFixed(1)}, 2 ${(vagItchY - 5).toFixed(1)}
+                C 0 ${(vagItchY - 1).toFixed(1)}, 4 ${(vagItchY + 4).toFixed(1)}, 9 ${(vagItchY + 4).toFixed(1)}
+                C 15 ${(vagItchY + 4).toFixed(1)}, 20 ${(vagItchY).toFixed(1)}, 23 ${(vagItchY - 6).toFixed(1)}
+                C 36 ${(vagItchY - 26).toFixed(1)}, ${(elbowOutX - 4).toFixed(1)} ${(elbowY + 24)}, ${elbowOutX.toFixed(1)} ${elbowY}
+                Z
+              "
+              fill="${fillHex}"
+              stroke="${strokeCol}"
+              stroke-width="3.0"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M 5 ${(vagItchY - 7).toFixed(1)} Q 2 ${(vagItchY - 4).toFixed(1)} 5 ${(vagItchY - 1).toFixed(1)} M 8 ${(vagItchY - 4).toFixed(1)} Q 5 ${(vagItchY - 1).toFixed(1)} 8 ${(vagItchY + 2).toFixed(1)}"
+              fill="none"
+              stroke="${strokeCol}"
+              stroke-width="1.8"
+              stroke-linecap="round"
+            />
+          </g>
+        `
+        : '';
+
+      const nakedRightArmSilhouetteSegment = scratchOnce
+        ? `
+          C ${(armpitW - 2).toFixed(1)} 152, ${(armpitW + 1).toFixed(1)} 135, ${(armpitW).toFixed(1)} 116
+          C ${(armInTop + 2).toFixed(1)} 134, ${elbowInX.toFixed(1)} ${(elbowY - 6)}, ${elbowInX.toFixed(1)} ${elbowY}
+          L ${elbowOutX.toFixed(1)} ${elbowY}
+          C ${elbowOutX.toFixed(1)} ${(elbowY - 10)}, ${(armOutTop + 3).toFixed(1)} 128, ${(armOutTop + 2).toFixed(1)} 110
+          C ${(armOutTop).toFixed(1)} 92, ${(shoulderW + 2).toFixed(1)} 84, ${(shoulderW - 8).toFixed(1)} 82
+        `
+        : `
+          C ${(armpitW - 2).toFixed(1)} 152, ${(armpitW + 1).toFixed(1)} 135, ${(armpitW).toFixed(1)} 116
+          C ${(armInTop + 2).toFixed(1)} 148, ${(armInMid).toFixed(1)} 192, ${(armInWrist).toFixed(1)} 226
+          C ${(armInWrist - 1).toFixed(1)} 240, ${(armInWrist - 2).toFixed(1)} 253, ${(armOutWrist - 3.5).toFixed(1)} 253
+          C ${(armOutWrist + 1).toFixed(1)} 253, ${(armOutWrist + 3).toFixed(1)} 242, ${(armOutWrist).toFixed(1)} 228
+          C ${(armOutWrist - 1).toFixed(1)} 202, ${(armOutMid).toFixed(1)} 155, ${(armOutTop + 2).toFixed(1)} 110
+          C ${(armOutTop).toFixed(1)} 92, ${(shoulderW + 2).toFixed(1)} 84, ${(shoulderW - 8).toFixed(1)} 82
+        `;
+
       return `
         <svg
           viewBox="0 -24 260 468"
@@ -4237,12 +4484,7 @@
                 C ${(ankleOutW + 1).toFixed(1)} 378, ${(calfOutW).toFixed(1)} 350, ${(kneeOutW).toFixed(1)} 325
                 C ${(midThighW).toFixed(1)} 285, ${(hipW + 1.5).toFixed(1)} 248, ${(hipW).toFixed(1)} 222
                 C ${(hipW - 2).toFixed(1)} 195, ${(waistW + 2).toFixed(1)} 182, ${(waistW).toFixed(1)} 169
-                C ${(armpitW - 2).toFixed(1)} 152, ${(armpitW + 1).toFixed(1)} 135, ${(armpitW).toFixed(1)} 116
-                C ${(armInTop + 2).toFixed(1)} 148, ${(armInMid).toFixed(1)} 192, ${(armInWrist).toFixed(1)} 226
-                C ${(armInWrist - 1).toFixed(1)} 240, ${(armInWrist - 2).toFixed(1)} 253, ${(armOutWrist - 3.5).toFixed(1)} 253
-                C ${(armOutWrist + 1).toFixed(1)} 253, ${(armOutWrist + 3).toFixed(1)} 242, ${(armOutWrist).toFixed(1)} 228
-                C ${(armOutWrist - 1).toFixed(1)} 202, ${(armOutMid).toFixed(1)} 155, ${(armOutTop + 2).toFixed(1)} 110
-                C ${(armOutTop).toFixed(1)} 92, ${(shoulderW + 2).toFixed(1)} 84, ${(shoulderW - 8).toFixed(1)} 82
+                ${nakedRightArmSilhouetteSegment}
                 C ${(neckW + 4).toFixed(1)} 80, ${neckW.toFixed(1)} 75, ${neckW.toFixed(1)} 63
                 Z
               "
@@ -4252,6 +4494,7 @@
               stroke-linecap="round"
               stroke-linejoin="round"
             />
+            ${nakedScratchOnceArmSvg}
 
             <!-- Collarbones -->
             <path
@@ -4510,6 +4753,8 @@
           : '';
         if (isBaselineNow && selectedOrgan && typeof buildBaselineHowItMayFeelOrganHTML === 'function' && ORGAN_DEFS[selectedOrgan]) {
           feelWidget.innerHTML = `${latchHtml}${buildBaselineHowItMayFeelOrganHTML(selectedOrgan, isDressedNow)}`;
+        } else if (!isBaselineNow && typeof buildWholeBodyConditionFeelHTML === 'function' && activeAgeFilters.length > 0) {
+          feelWidget.innerHTML = buildWholeBodyConditionFeelHTML(isDressedNow);
         } else {
           const seeInsideNow = isBaselineNow && !!isWholeBodySeeInsideLatchOn;
           const charSvg = buildMyCharacterLadySVG(myCharacterState, {
@@ -5440,7 +5685,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=366"
+              href="./assets/skin_symptoms/${assetFile}?v=367"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -6001,6 +6246,257 @@
         <svg viewBox="0 -24 260 468" class="absolute inset-0 w-full h-full pointer-events-auto overflow-visible">
           ${buildWholeBodyInsideOrgansInCharacterCoordsSVG(activeOrganId)}
         </svg>
+      `;
+    }
+
+    function buildWholeBodySeaUrchinItchClusterInCharCoordsSVG(crotchY = 229) {
+      // Group of 5 varying-size bouncing sea-urchin static starbursts centered at (0, crotchY) on My Character's pelvic/vagina area
+      return `
+        <g transform="translate(130, 0)" class="whole-body-sea-urchin-itch-cluster">
+          <g transform="translate(0, ${crotchY.toFixed(1)})">
+            <circle cx="0" cy="0" r="19" fill="#FF4D6D" opacity="0.26" />
+            <!-- 1. Large Sea-Urchin Starburst (Center-Left) -->
+            <g transform="translate(-5, -2) scale(0.46)">
+              <g class="fpw-urchin-b1">
+                <polygon points="0,-22 3,-10 13,-18 7,-7 21,-9 9,-2 22,5 8,5 16,16 4,9 5,22 -1,10 -10,20 -6,8 -20,11 -9,2 -22,-4 -9,-5 -16,-16 -4,-9" fill="#FFF0F3" stroke="#D90429" stroke-width="2.4" stroke-linejoin="round" />
+                <circle cx="0" cy="0" r="5.5" fill="#FB8500" stroke="#D90429" stroke-width="1.8" />
+              </g>
+            </g>
+            <!-- 2. Medium Sea-Urchin Starburst (Upper-Right) -->
+            <g transform="translate(8, -8) scale(0.34)">
+              <g class="fpw-urchin-b2">
+                <polygon points="0,-22 3,-10 13,-18 7,-7 21,-9 9,-2 22,5 8,5 16,16 4,9 5,22 -1,10 -10,20 -6,8 -20,11 -9,2 -22,-4 -9,-5 -16,-16 -4,-9" fill="#FFF0F3" stroke="#D90429" stroke-width="2.6" stroke-linejoin="round" />
+                <circle cx="0" cy="0" r="5.5" fill="#FB8500" stroke="#D90429" stroke-width="2.0" />
+              </g>
+            </g>
+            <!-- 3. Medium-Small Sea-Urchin Starburst (Lower-Center) -->
+            <g transform="translate(4, 9) scale(0.30)">
+              <g class="fpw-urchin-b3">
+                <polygon points="0,-22 3,-10 13,-18 7,-7 21,-9 9,-2 22,5 8,5 16,16 4,9 5,22 -1,10 -10,20 -6,8 -20,11 -9,2 -22,-4 -9,-5 -16,-16 -4,-9" fill="#FFF0F3" stroke="#D90429" stroke-width="2.8" stroke-linejoin="round" />
+                <circle cx="0" cy="0" r="5.8" fill="#FB8500" stroke="#D90429" stroke-width="2.0" />
+              </g>
+            </g>
+            <!-- 4. Tiny Baby Sea-Urchin Starburst (Lower-Left) -->
+            <g transform="translate(-11, 8) scale(0.22)">
+              <g class="fpw-urchin-b4">
+                <polygon points="0,-22 3,-10 13,-18 7,-7 21,-9 9,-2 22,5 8,5 16,16 4,9 5,22 -1,10 -10,20 -6,8 -20,11 -9,2 -22,-4 -9,-5 -16,-16 -4,-9" fill="#FFF0F3" stroke="#D90429" stroke-width="3.2" stroke-linejoin="round" />
+                <circle cx="0" cy="0" r="6.2" fill="#FB8500" stroke="#D90429" stroke-width="2.2" />
+              </g>
+            </g>
+            <!-- 5. Tiny Baby Sea-Urchin Starburst (Top-Left) -->
+            <g transform="translate(-10, -11) scale(0.20)">
+              <g class="fpw-urchin-b5">
+                <polygon points="0,-22 3,-10 13,-18 7,-7 21,-9 9,-2 22,5 8,5 16,16 4,9 5,22 -1,10 -10,20 -6,8 -20,11 -9,2 -22,-4 -9,-5 -16,-16 -4,-9" fill="#FFF0F3" stroke="#D90429" stroke-width="3.4" stroke-linejoin="round" />
+                <circle cx="0" cy="0" r="6.2" fill="#FB8500" stroke="#D90429" stroke-width="2.2" />
+              </g>
+            </g>
+          </g>
+        </g>
+      `;
+    }
+
+    function buildWholeBodyBrightRedCrampUterusSymbolInCharCoordsSVG(pelvisY = 198) {
+      // User's Menstrual Cramps / Uterine & Reproductive Abdominal Pain symbol:
+      // Separated from any background cloud/cushion — just the bright-red wincing uterus (> < eyes + open mouth) with the 9 bright-red lightning bolts around it!
+      return `
+        <g transform="translate(130, 0)" class="whole-body-bright-red-cramp-uterus">
+          <g transform="translate(0, ${pelvisY.toFixed(1)}) scale(0.24)">
+            <!-- Bright Red Wincing Uterus + C-Tubes + Fluffy Ovaries (No background cloud!) -->
+            <g class="fpw-uterus-wince-anim">
+              <g fill="#FF1E42" stroke="#800517" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+                <!-- Left & Right C-Tubes + Fimbriae -->
+                <path d="M -42 -44 C -72 -62, -100 -44, -94 -12 C -92 4, -82 14, -72 14 Q -68 4 -76 -2 C -80 -18, -70 -34, -52 -34 C -42 -34, -36 -24, -35 -14" />
+                <path d="M 42 -44 C 72 -62, 100 -44, 94 -12 C 92 4, 82 14, 72 14 Q 68 4 76 -2 C 80 -18, 70 -34, 52 -34 C 42 -34, 36 -24, 35 -14" />
+                <!-- Utero-Ovarian Ligaments -->
+                <path d="M -33 2 Q -44 10 -52 6 L -52 12 Q -44 16 -31 8 Z" />
+                <path d="M 33 2 Q 44 10 52 6 L 52 12 Q 44 16 31 8 Z" />
+                <!-- Fluffy Cloud Ovaries -->
+                <path d="M -78 2 C -80 -6, -70 -12, -62 -8 C -56 -12, -48 -6, -48 2 C -42 8, -46 18, -54 20 C -58 26, -70 26, -74 20 C -82 20, -86 10, -78 2 Z" />
+                <path d="M 78 2 C 80 -6, 70 -12, 62 -8 C 56 -12, 48 -6, 48 2 C 42 8, 46 18, 54 20 C 58 26, 70 26, 74 20 C 82 20, 86 10, 78 2 Z" />
+                <!-- Main Rounded Uterus Body & Dimpled Bottom Cervix -->
+                <path d="M -42 -36 C -40 -48, -28 -50, -20 -52 C -8 -58, 8 -58, 20 -52 C 28 -50, 40 -48, 42 -36 C 40 -8, 25 16, 17 38 C 15 54, 15 72, 12 84 Q 6 90 0 84 Q -6 90 -12 84 C -15 72, -15 54, -17 38 C -25 16, -40 -8, -42 -36 Z" />
+              </g>
+              <!-- Wincing Face Inside Bright-Red Uterus: "> <" Squeezed Eyes + Oval Mouth -->
+              <path d="M -21 -28 L -7 -20 L -22 -17" fill="none" stroke="#FFFFFF" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M 21 -28 L 7 -20 L 22 -17" fill="none" stroke="#FFFFFF" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round" />
+              <ellipse cx="0" cy="-3" rx="13" ry="6.2" fill="#6E0414" stroke="#FFFFFF" stroke-width="2.0" />
+            </g>
+            <!-- 9 Bright Red Cramp Lightning Bolts Around the Uterus (3 Top, 3 Lower-Left, 3 Lower-Right) -->
+            <g class="fpw-cramp-bolts-anim" fill="#FF1E42" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round">
+              <polygon points="-18,-62 -26,-74 -17,-76 -24,-90 -11,-78 -19,-75 -11,-63" />
+              <polygon points="0,-64 -5,-78 3,-80 -3,-94 9,-80 1,-77 6,-64" />
+              <polygon points="18,-62 15,-76 23,-77 19,-91 29,-77 21,-75 25,-61" />
+              <polygon points="-42,32 -58,28 -54,36 -70,34 -54,44 -57,36 -42,39" />
+              <polygon points="-36,48 -52,50 -46,57 -62,62 -44,64 -49,57 -34,54" />
+              <polygon points="-28,64 -42,72 -35,76 -46,88 -30,80 -36,75 -24,69" />
+              <polygon points="42,32 58,28 54,36 70,34 54,44 57,36 42,39" />
+              <polygon points="36,48 52,50 46,57 62,62 44,64 49,57 34,54" />
+              <polygon points="28,64 42,72 35,76 46,88 30,80 36,75 24,69" />
+            </g>
+          </g>
+        </g>
+      `;
+    }
+
+    let isConditionFeelCalloutOpen = false;
+    function toggleConditionFeelCalloutDropdown(ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      isConditionFeelCalloutOpen = !isConditionFeelCalloutOpen;
+      renderMyCharacterControlsAndAvatar();
+    }
+    window.toggleConditionFeelCalloutDropdown = toggleConditionFeelCalloutDropdown;
+
+    function buildWholeBodyConditionFeelHTML(isDressedNow) {
+      const wNorm = Math.max(0, Math.min(1, (myCharacterState.weightPct || 0) / 100));
+      const crotchY = 229 + wNorm * 6;
+      const pelvisY = 198 + wNorm * 3;
+
+      const hasHerpesFilter = activeAgeFilters.some(f => f.id === 'std_genital_herpes' || f.id === 'std_herpes');
+      const crampFilterIds = new Set([
+        'menstruation_age',
+        'menstruation',
+        'first_period_after_birth',
+        'fibroids',
+        'actively_losing_pregnancy',
+        'pregnancy_loss',
+        'iud_insertions',
+        'ectopic_pregnancy',
+        'placental_abruption'
+      ]);
+      const hasCrampFilter = activeAgeFilters.some(f => crampFilterIds.has(f.id) || crampFilterIds.has(f.preset));
+
+      const rawCharSvg = buildMyCharacterLadySVG(myCharacterState, {
+        maxHeight: '380px',
+        dressed: isDressedNow,
+        scratchOnce: hasHerpesFilter
+      });
+
+      // If Genital Herpes or a Cramp condition is active, render the HowItLooksStyle1-matched Whole Body stage with pill, symptom overlay, and callout!
+      if (hasHerpesFilter || hasCrampFilter) {
+        const primaryFilter = hasHerpesFilter
+          ? activeAgeFilters.find(f => f.id === 'std_genital_herpes' || f.id === 'std_herpes')
+          : activeAgeFilters.find(f => crampFilterIds.has(f.id) || crampFilterIds.has(f.preset));
+
+        const filterPillsHtml = activeAgeFilters.slice(0, 3).map(fObj => {
+          const dotCol = getFilterDotColor(fObj);
+          return `
+            <div
+              onclick="removeAgeFilter('${fObj.id}', event)"
+              title="Click to remove ${fObj.label}"
+              class="px-3.5 py-0.5 rounded-2xl border-2 border-[#2B2235] bg-white shadow-2xs inline-flex items-center gap-2 cursor-pointer hover:bg-[#FFF0F6] transition"
+            >
+              <span
+                class="w-3.5 h-3.5 rounded-full shrink-0"
+                style="background: ${dotCol}; border: 1.5px solid #2B2235;"
+              ></span>
+              <span class="text-xs sm:text-sm font-extrabold text-[#2B2235]">${trMyBodyPhrase(fObj.label)}</span>
+              <span class="text-xs sm:text-sm font-extrabold text-[#CD5C78] hover:text-[#9F133A] leading-none">×</span>
+            </div>
+          `;
+        }).join('');
+
+        const symptomOverlaySvg = `
+          ${hasCrampFilter ? buildWholeBodyBrightRedCrampUterusSymbolInCharCoordsSVG(pelvisY) : ''}
+          ${hasHerpesFilter ? buildWholeBodySeaUrchinItchClusterInCharCoordsSVG(crotchY) : ''}
+        `;
+
+        const targetLocalY = hasHerpesFilter ? crotchY : pelvisY;
+        const pinStageX = (8 + 36.667 * (130 / 260)).toFixed(2);
+        const pinStageY = (1 + 66 * ((targetLocalY + 24) / 468)).toFixed(2);
+        const calloutX = 52.5;
+        const calloutY = 23.0;
+        const topPct = ((calloutY / 68) * 100).toFixed(2);
+        const leftPct = (calloutX + 0.4).toFixed(2);
+
+        const signDotCol = hasHerpesFilter ? '#DBEAFE' : getFilterDotColor(primaryFilter);
+        const signTitle = hasHerpesFilter ? 'Itching & Tingling' : 'Uterine Cramps';
+        const signRedLine = hasHerpesFilter
+          ? 'Prickly, itchy, or tender vaginal skin'
+          : 'Aching, squeezing, or cramping in lower belly';
+        const signExplanation = hasHerpesFilter
+          ? 'Genital herpes often causes prickly itching, tingling, or burning on the outer and inner vaginal folds where blisters form.'
+          : 'Strong muscular squeezing and cramping inside the uterus in your lower pelvis that can feel like tight waves of abdominal pain.';
+
+        return `
+          <div class="w-full h-full flex flex-col justify-between pt-2">
+            <div class="w-full flex flex-wrap items-center justify-center gap-2.5 px-3">
+              ${filterPillsHtml}
+              <span class="text-base sm:text-lg font-extrabold tracking-tight text-[#9F133A]">
+                ${trMyBodyPhrase(hasHerpesFilter ? 'on my body.' : 'in my body.')}
+              </span>
+            </div>
+
+            <div class="w-full flex-1 flex items-center justify-center px-1 sm:px-2 py-0">
+              <div class="relative w-full max-w-[540px] mx-auto" style="aspect-ratio: 100 / 68;">
+                <svg viewBox="0 0 100 68" class="w-full h-full select-none overflow-visible block">
+                  <svg x="8" y="1" width="36.667" height="66" viewBox="0 -24 260 468" overflow="visible">
+                    ${rawCharSvg.replace(/<svg[^>]*>|<\/svg>/g, '')}
+                    ${symptomOverlaySvg}
+                  </svg>
+                  <line
+                    x1="${pinStageX}"
+                    y1="${pinStageY}"
+                    x2="${calloutX}"
+                    y2="${calloutY}"
+                    stroke="#141118"
+                    stroke-opacity="0.34"
+                    stroke-width="0.72"
+                    stroke-dasharray="1.4,1.6"
+                    stroke-linecap="round"
+                  />
+                  <circle
+                    cx="${pinStageX}"
+                    cy="${pinStageY}"
+                    r="1.15"
+                    fill="${signDotCol}"
+                    stroke="#2B2235"
+                    stroke-width="0.48"
+                  />
+                </svg>
+
+                <div
+                  class="absolute z-20 inline-flex flex-col items-start"
+                  style="left: ${leftPct}%; top: ${topPct}%; transform: translateY(-10px);"
+                >
+                  <button
+                    type="button"
+                    onclick="toggleConditionFeelCalloutDropdown(event)"
+                    class="inline-flex items-center gap-1.5 whitespace-nowrap text-left font-extrabold text-xs sm:text-[14px] text-[#141118] hover:text-[#9F133A] cursor-pointer select-none border-b-2 border-[#141118] pb-0.5 leading-tight bg-transparent"
+                  >
+                    <span>${trMyBodyPhrase(signTitle)}</span>
+                    <span class="text-[11px] font-black shrink-0">${isConditionFeelCalloutOpen ? '▾' : '▸'}</span>
+                  </button>
+
+                  ${
+                    isConditionFeelCalloutOpen
+                      ? `<p
+                           class="mt-1 text-[11px] font-bold text-[#2B2235] leading-snug px-1 py-0.5 rounded-xs"
+                           style="width: 0; min-width: max(100%, 156px); background-color: rgba(255, 255, 255, 0.96);"
+                         >
+                           ${trMyBodyPhrase(signExplanation)}
+                         </p>`
+                      : ''
+                  }
+
+                  <p
+                    class="mt-1 text-[11px] sm:text-xs font-extrabold leading-snug px-0.5 rounded-xs"
+                    style="color: #D90429; width: 0; min-width: max(100%, 156px); background-color: rgba(255, 255, 255, 0.96);"
+                  >
+                    ${trMyBodyPhrase(signRedLine)}
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      return `
+        <div class="w-full h-full flex flex-col items-center justify-center">
+          <div class="relative flex items-center justify-center">
+            ${rawCharSvg}
+          </div>
+        </div>
       `;
     }
 
@@ -6799,6 +7295,7 @@
 
       slotsContainer.innerHTML = html;
       renderHowItMayLookWidget();
+      renderMyCharacterControlsAndAvatar();
     }
 
     function applyMyBodyLanguage(langCode) {
@@ -6887,6 +7384,12 @@
         'Blisters calm down, crust over or dry up, and fade back into smooth healthy skin without leaving scars. Antiviral medicine speeds healing and helps prevent new outbreaks.',
         'Small clusters of painful fluid-filled blisters or shallow open sores on the outer or inner vaginal skin and lower perineum before they dry up and heal.',
         'Lip Sore',
+        'Itching & Tingling',
+        'Uterine Cramps',
+        'Prickly, itchy, or tender vaginal skin',
+        'Aching, squeezing, or cramping in lower belly',
+        'Genital herpes often causes prickly itching, tingling, or burning on the outer and inner vaginal folds where blisters form.',
+        'Strong muscular squeezing and cramping inside the uterus in your lower pelvis that can feel like tight waves of abdominal pain.',
         'May be red, itchy, tender, or fluid-filled',
         'May be red, tingling, itchy, or crusted',
         'Small clusters of painful fluid-filled blisters or shallow sores on the outer or inner vaginal skin and lower perineum that crust over and heal.',

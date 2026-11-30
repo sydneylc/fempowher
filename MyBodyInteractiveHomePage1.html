@@ -89,25 +89,19 @@
           FemPowHer’s Interactive Female Reproductive System
         </h1>
 
-        <!-- Top Physiological State Presets in One Straight Line -->
-        <div class="grid grid-cols-2 sm:grid-cols-6 items-center gap-1.5 sm:gap-2 w-full" id="preset-buttons">
-          <button onclick="applyPreset('baseline')" id="preset-baseline" class="w-full px-2 py-2 rounded-xl text-[11px] sm:text-xs font-semibold border transition text-center truncate bg-pink-600 text-white border-pink-600 shadow-sm">
-            Baseline (Normal)
+        <!-- Top 4 Mode Buttons Under "FemPowHer’s Interactive Female Reproductive System" -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 items-center gap-1.5 sm:gap-2 w-full" id="preset-buttons">
+          <button onclick="applyPreset('baseline')" id="preset-baseline" class="w-full px-2.5 py-2 rounded-xl text-[11px] sm:text-xs font-extrabold border transition text-center truncate bg-pink-600 text-white border-pink-600 shadow-sm cursor-pointer">
+            Baseline
           </button>
-          <button onclick="applyPreset('ovulation')" id="preset-ovulation" class="w-full px-2 py-2 rounded-xl text-[11px] sm:text-xs font-semibold border border-[var(--border,#dfd5e4)] hover:bg-pink-50/60 transition text-center truncate">
-            Ovulation / Luteal
+          <button onclick="applyPreset('natural_cycles')" id="preset-natural_cycles" class="w-full px-2.5 py-2 rounded-xl text-[11px] sm:text-xs font-extrabold border border-[var(--border,#dfd5e4)] hover:bg-pink-50/60 transition text-center truncate cursor-pointer">
+            Natural Cycles &amp; Processes
           </button>
-          <button onclick="applyPreset('menstruation')" id="preset-menstruation" class="w-full px-2 py-2 rounded-xl text-[11px] sm:text-xs font-semibold border border-[var(--border,#dfd5e4)] hover:bg-pink-50/60 transition text-center truncate">
-            Menstruation (Period)
+          <button onclick="applyPreset('conditions_injuries')" id="preset-conditions_injuries" class="w-full px-2.5 py-2 rounded-xl text-[11px] sm:text-xs font-extrabold border border-[var(--border,#dfd5e4)] hover:bg-pink-50/60 transition text-center truncate cursor-pointer">
+            Conditions &amp; Injuries
           </button>
-          <button onclick="applyPreset('pregnancy')" id="preset-pregnancy" class="w-full px-2 py-2 rounded-xl text-[11px] sm:text-xs font-semibold border border-[var(--border,#dfd5e4)] hover:bg-pink-50/60 transition text-center truncate">
-            Pregnancy (Stretch)
-          </button>
-          <button onclick="applyPreset('lactation')" id="preset-lactation" class="w-full px-2 py-2 rounded-xl text-[11px] sm:text-xs font-semibold border border-[var(--border,#dfd5e4)] hover:bg-pink-50/60 transition text-center truncate">
-            Lactation
-          </button>
-          <button onclick="applyPreset('menopause')" id="preset-menopause" class="w-full px-2 py-2 rounded-xl text-[11px] sm:text-xs font-semibold border border-[var(--border,#dfd5e4)] hover:bg-pink-50/60 transition text-center truncate">
-            Menopause (Wilt)
+          <button onclick="applyPreset('user_body')" id="preset-user_body" class="w-full px-2.5 py-2 rounded-xl text-[11px] sm:text-xs font-extrabold border border-[var(--border,#dfd5e4)] hover:bg-pink-50/60 transition text-center truncate cursor-pointer">
+            <span id="preset-user-body-label">Anonymous’s Body!</span>
           </button>
         </div>
       </div>
@@ -1862,9 +1856,26 @@
       animFrameId = requestAnimationFrame(step);
     }
 
+    function syncMyBodyUsernameButtonLabel() {
+      const labelEl = document.getElementById('preset-user-body-label');
+      if (!labelEl) return;
+      let activeUser = 'Anonymous';
+      try {
+        if (window.parent && window.parent.UserNameChoiceInsert1) {
+          activeUser = String(window.parent.UserNameChoiceInsert1).trim() || 'Anonymous';
+        } else if (window.UserNameChoiceInsert1) {
+          activeUser = String(window.UserNameChoiceInsert1).trim() || 'Anonymous';
+        }
+      } catch (e) {}
+      labelEl.textContent = `${activeUser}’s Body!`;
+    }
+    setInterval(syncMyBodyUsernameButtonLabel, 800);
+    setTimeout(syncMyBodyUsernameButtonLabel, 50);
+
     // Smoothly interpolate all organs to a single target preset (top preset bar)
     function applyPreset(presetName, options = { fromCarouselFilter: false }) {
       currentPreset = presetName;
+      syncMyBodyUsernameButtonLabel();
       if (!options.fromCarouselFilter && presetName === 'baseline') {
         activeAgeFilters = [];
         activeAgeButtonId = null;
@@ -1875,9 +1886,9 @@
       }
       document.querySelectorAll('#preset-buttons button').forEach(btn => {
         if (btn.id === 'preset-' + presetName) {
-          btn.className = "w-full px-2 py-2 rounded-xl text-[11px] sm:text-xs font-semibold border transition text-center truncate bg-pink-600 text-white border-pink-600 shadow-sm";
+          btn.className = "w-full px-2.5 py-2 rounded-xl text-[11px] sm:text-xs font-extrabold border transition text-center truncate bg-pink-600 text-white border-pink-600 shadow-sm cursor-pointer";
         } else {
-          btn.className = "w-full px-2 py-2 rounded-xl text-[11px] sm:text-xs font-semibold border border-[var(--border,#dfd5e4)] hover:bg-pink-50/60 transition text-center truncate";
+          btn.className = "w-full px-2.5 py-2 rounded-xl text-[11px] sm:text-xs font-extrabold border border-[var(--border,#dfd5e4)] hover:bg-pink-50/60 transition text-center truncate cursor-pointer";
         }
       });
 
@@ -5299,7 +5310,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=347"
+              href="./assets/skin_symptoms/${assetFile}?v=348"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -5859,7 +5870,7 @@
       }
 
       const tlTarget = code === 'prs' ? 'fa' : code === 'rhg' ? 'bn' : code;
-      const cacheKey = `fempowher_mybody_organs_i18n_v347_${tlTarget}`;
+      const cacheKey = `fempowher_mybody_organs_i18n_v348_${tlTarget}`;
       try {
         const cached = localStorage.getItem(cacheKey);
         if (cached) {

@@ -1785,6 +1785,22 @@
         endometrium:     { scaleX: 0.98, scaleY: 0.98, morph: -45, dx: 0, dy: 0 },
         cervix:          { scaleX: 1.02, scaleY: 1.00, morph: 15,  dx: 0, dy: 0 }
       },
+      iud_insertion: {
+        uterus:          { scaleX: 1.02, scaleY: 1.02, morph: 12,  dx: 0, dy: 0 },
+        endometrium:     { scaleX: 0.98, scaleY: 0.98, morph: -40, dx: 0, dy: 0 },
+        cervix:          { scaleX: 1.03, scaleY: 1.00, morph: 22,  dx: 0, dy: 0 }
+      },
+      iud_inside_me: {
+        ovaries:         { scaleX: 0.94, scaleY: 0.94, morph: -30, dx: 0, dy: 0 },
+        uterus:          { scaleX: 1.00, scaleY: 1.00, morph: 0,   dx: 0, dy: 0 },
+        endometrium:     { scaleX: 0.96, scaleY: 0.96, morph: -55, dx: 0, dy: 0 },
+        cervix:          { scaleX: 1.00, scaleY: 1.02, morph: -40, dx: 0, dy: 0 }
+      },
+      iud_removal: {
+        uterus:          { scaleX: 1.01, scaleY: 1.01, morph: 5,   dx: 0, dy: 0 },
+        endometrium:     { scaleX: 0.98, scaleY: 0.98, morph: -45, dx: 0, dy: 0 },
+        cervix:          { scaleX: 1.02, scaleY: 1.00, morph: 18,  dx: 0, dy: 0 }
+      },
       arm_implants: {
         ovaries:         { scaleX: 0.90, scaleY: 0.90, morph: -45, dx: 0, dy: 0 },
         endometrium:     { scaleX: 0.94, scaleY: 0.94, morph: -60, dx: 0, dy: 0 },
@@ -1800,6 +1816,14 @@
         ovaries:         { scaleX: 0.88, scaleY: 0.88, morph: -50, dx: 0, dy: 0 },
         endometrium:     { scaleX: 0.92, scaleY: 0.92, morph: -68, dx: 0, dy: 0 },
         cervix:          { scaleX: 1.00, scaleY: 1.02, morph: -55, dx: 0, dy: 0 }
+      },
+      tubes_tied: {
+        fallopian_tubes: { scaleX: 0.96, scaleY: 0.96, morph: -25, dx: 0, dy: 0 },
+        uterus:          { scaleX: 1.00, scaleY: 1.00, morph: 0,   dx: 0, dy: 0 }
+      },
+      sterilization: {
+        fallopian_tubes: { scaleX: 0.92, scaleY: 0.92, morph: -40, dx: 0, dy: 0 },
+        uterus:          { scaleX: 1.00, scaleY: 1.00, morph: 0,   dx: 0, dy: 0 }
       },
       conception: {
         ovaries:             { scaleX: 1.12, scaleY: 1.12, morph: 70,  dx: 0, dy: 0 },
@@ -3141,6 +3165,29 @@
           Q ${(peakX + side * 8).toFixed(1)} ${(peakY - 14).toFixed(1)} ${(peakX + side * 44).toFixed(1)} ${(peakY - 1).toFixed(1)}
         `;
         tubesMarkup += `<path d="${tubeShinePath}" fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-opacity="0.92" />`;
+
+        // If Tubes Tied ('tubes_tied') or Sterilization ('sterilization') is active: render surgical band/clip or sealed closure on both Fallopian tubes
+        if (hasActivePreset(['tubes_tied', 'sterilization'])) {
+          const clipX = peakX + side * 8;
+          const clipY = peakY - 2;
+          const isSteril = hasActivePreset('sterilization') && !hasActivePreset('tubes_tied');
+          if (isSteril) {
+            tubesMarkup += `
+              <g>
+                <rect x="${(clipX - 8).toFixed(1)}" y="${(clipY - 14).toFixed(1)}" width="16" height="28" rx="5" fill="#F3E8FF" fill-opacity="0.92" stroke="#6B21A8" stroke-width="2.4" stroke-dasharray="3,2" />
+                <line x1="${(clipX - 5).toFixed(1)}" y1="${(clipY - 7).toFixed(1)}" x2="${(clipX + 5).toFixed(1)}" y2="${(clipY + 7).toFixed(1)}" stroke="#6B21A8" stroke-width="2.4" stroke-linecap="round" />
+                <line x1="${(clipX + 5).toFixed(1)}" y1="${(clipY - 7).toFixed(1)}" x2="${(clipX - 5).toFixed(1)}" y2="${(clipY + 7).toFixed(1)}" stroke="#6B21A8" stroke-width="2.4" stroke-linecap="round" />
+              </g>
+            `;
+          } else {
+            tubesMarkup += `
+              <g>
+                <rect x="${(clipX - 5.5).toFixed(1)}" y="${(clipY - 14).toFixed(1)}" width="11" height="28" rx="4.5" fill="#DBEAFE" stroke="#1E40AF" stroke-width="2.4" />
+                <line x1="${(clipX - 5).toFixed(1)}" y1="${clipY.toFixed(1)}" x2="${(clipX + 5).toFixed(1)}" y2="${clipY.toFixed(1)}" stroke="#1E40AF" stroke-width="2.2" />
+              </g>
+            `;
+          }
+        }
       }
       html += `<g class="organ-btn ${selectedOrgan === 'fallopian_tubes' ? 'selected-organ' : ''}" data-organ="fallopian_tubes" onclick="selectOrgan('fallopian_tubes', event)" transform="${organTransformAttr('fallopian_tubes', 0, utTopY)}">${tubesMarkup}</g>`;
 
@@ -3439,22 +3486,63 @@
         `;
       }
 
-      // If IUD insertions selected: render warm golden-orange cartoon T-shaped IUD inside uterine cavity
-      if (hasActivePreset('iud_insertions')) {
-        const iudTopY = cavTopY + 12;
-        const iudBotY = cavBotY - 4;
-        endoMarkup += `
-          <g filter="url(#loose-pencil)">
-            <path d="M -26 ${iudTopY} L 26 ${iudTopY}" stroke="#F48C06" stroke-width="8.5" stroke-linecap="round" stroke-opacity="0.78" />
-            <path d="M 0 ${iudTopY} L 0 ${iudBotY}" stroke="#F48C06" stroke-width="8.5" stroke-linecap="round" stroke-opacity="0.78" />
-            <path d="M -26 ${iudTopY} L 26 ${iudTopY} M 0 ${iudTopY} L 0 ${iudBotY}" stroke="#2B2235" stroke-width="2.8" stroke-linecap="round" />
-            <circle cx="-26" cy="${iudTopY}" r="4.2" fill="#FFF3D1" stroke="#2B2235" stroke-width="1.8" />
-            <circle cx="26" cy="${iudTopY}" r="4.2" fill="#FFF3D1" stroke="#2B2235" stroke-width="1.8" />
-            <circle cx="0" cy="${iudBotY}" r="3.8" fill="#FFF3D1" stroke="#2B2235" stroke-width="1.8" />
-            <path d="M 0 ${iudBotY + 3} Q -7 ${iudBotY + 26} -5 ${iudBotY + 46}" fill="none" stroke="#2B2235" stroke-width="1.8" stroke-dasharray="3,2" />
-            <path d="M 0 ${iudBotY + 3} Q 7 ${iudBotY + 26} 6 ${iudBotY + 46}" fill="none" stroke="#2B2235" stroke-width="1.8" stroke-dasharray="3,2" />
-          </g>
-        `;
+      // If any IUD option is selected: render distinct visual state for IUD Insertion, How an IUD Works Inside Me, or IUD Removal
+      if (hasActivePreset(['iud_insertions', 'iud_insertion', 'iud_inside_me', 'iud_removal'])) {
+        const isRemoval = hasActivePreset('iud_removal') && !hasActivePreset(['iud_insertion', 'iud_inside_me']);
+        const isInsertion = hasActivePreset('iud_insertion') && !hasActivePreset(['iud_inside_me', 'iud_removal']);
+        if (isRemoval) {
+          // IUD Removal: IUD sliding gently downward toward the cervix with flexible arms folding slightly upward into a gentle V
+          const iudTopY = cavTopY + 34;
+          const iudBotY = cavBotY + 12;
+          endoMarkup += `
+            <g filter="url(#loose-pencil)">
+              <path d="M -18 ${iudTopY - 12} L 0 ${iudTopY + 4} L 18 ${iudTopY - 12}" fill="none" stroke="#F48C06" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.78" />
+              <path d="M 0 ${iudTopY + 4} L 0 ${iudBotY}" stroke="#F48C06" stroke-width="8.5" stroke-linecap="round" stroke-opacity="0.78" />
+              <path d="M -18 ${iudTopY - 12} L 0 ${iudTopY + 4} L 18 ${iudTopY - 12} M 0 ${iudTopY + 4} L 0 ${iudBotY}" fill="none" stroke="#2B2235" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+              <circle cx="-18" cy="${iudTopY - 12}" r="4.0" fill="#FFF3D1" stroke="#2B2235" stroke-width="1.8" />
+              <circle cx="18" cy="${iudTopY - 12}" r="4.0" fill="#FFF3D1" stroke="#2B2235" stroke-width="1.8" />
+              <circle cx="0" cy="${iudBotY}" r="3.8" fill="#FFF3D1" stroke="#2B2235" stroke-width="1.8" />
+              <path d="M 0 ${iudBotY + 3} Q -4 ${iudBotY + 26} -3 ${iudBotY + 52}" fill="none" stroke="#2B2235" stroke-width="1.8" stroke-dasharray="3,2" />
+              <path d="M 0 ${iudBotY + 3} Q 4 ${iudBotY + 26} 3 ${iudBotY + 52}" fill="none" stroke="#2B2235" stroke-width="1.8" stroke-dasharray="3,2" />
+            </g>
+          `;
+        } else if (isInsertion) {
+          // IUD Insertion: Slender applicator tube passing through the cervix while the T-shaped IUD unfolds at the top of the uterus
+          const iudTopY = cavTopY + 14;
+          const iudBotY = cavBotY - 2;
+          endoMarkup += `
+            <g filter="url(#loose-pencil)">
+              <!-- Slender insertion tube passing through the cervical canal -->
+              <rect x="-4.5" y="${iudBotY - 4}" width="9" height="58" rx="4" fill="#E0F2FE" fill-opacity="0.88" stroke="#2B2235" stroke-width="2.0" />
+              <path d="M -26 ${iudTopY} L 26 ${iudTopY}" stroke="#F48C06" stroke-width="8.5" stroke-linecap="round" stroke-opacity="0.78" />
+              <path d="M 0 ${iudTopY} L 0 ${iudBotY}" stroke="#F48C06" stroke-width="8.5" stroke-linecap="round" stroke-opacity="0.78" />
+              <path d="M -26 ${iudTopY} L 26 ${iudTopY} M 0 ${iudTopY} L 0 ${iudBotY}" stroke="#2B2235" stroke-width="2.8" stroke-linecap="round" />
+              <circle cx="-26" cy="${iudTopY}" r="4.2" fill="#FFF3D1" stroke="#2B2235" stroke-width="1.8" />
+              <circle cx="26" cy="${iudTopY}" r="4.2" fill="#FFF3D1" stroke="#2B2235" stroke-width="1.8" />
+              <circle cx="0" cy="${iudBotY}" r="3.8" fill="#FFF3D1" stroke="#2B2235" stroke-width="1.8" />
+              <path d="M 0 ${iudBotY + 3} L -2 ${iudBotY + 48}" fill="none" stroke="#2B2235" stroke-width="1.6" stroke-dasharray="3,2" />
+              <path d="M 0 ${iudBotY + 3} L 2 ${iudBotY + 48}" fill="none" stroke="#2B2235" stroke-width="1.6" stroke-dasharray="3,2" />
+            </g>
+          `;
+        } else {
+          // How an IUD Works Inside Me (settled T-shaped IUD resting in uterus + protective cervical mucus plug barrier)
+          const iudTopY = cavTopY + 12;
+          const iudBotY = cavBotY - 4;
+          endoMarkup += `
+            <g filter="url(#loose-pencil)">
+              <!-- Protective thickened cervical mucus barrier at internal os -->
+              <ellipse cx="0" cy="${iudBotY + 15}" rx="9.5" ry="7" fill="#FDE68A" fill-opacity="0.78" stroke="#D97706" stroke-width="1.8" stroke-dasharray="2.5,2" />
+              <path d="M -26 ${iudTopY} L 26 ${iudTopY}" stroke="#F48C06" stroke-width="8.5" stroke-linecap="round" stroke-opacity="0.78" />
+              <path d="M 0 ${iudTopY} L 0 ${iudBotY}" stroke="#F48C06" stroke-width="8.5" stroke-linecap="round" stroke-opacity="0.78" />
+              <path d="M -26 ${iudTopY} L 26 ${iudTopY} M 0 ${iudTopY} L 0 ${iudBotY}" stroke="#2B2235" stroke-width="2.8" stroke-linecap="round" />
+              <circle cx="-26" cy="${iudTopY}" r="4.2" fill="#FFF3D1" stroke="#2B2235" stroke-width="1.8" />
+              <circle cx="26" cy="${iudTopY}" r="4.2" fill="#FFF3D1" stroke="#2B2235" stroke-width="1.8" />
+              <circle cx="0" cy="${iudBotY}" r="3.8" fill="#FFF3D1" stroke="#2B2235" stroke-width="1.8" />
+              <path d="M 0 ${iudBotY + 3} Q -7 ${iudBotY + 26} -5 ${iudBotY + 46}" fill="none" stroke="#2B2235" stroke-width="1.8" stroke-dasharray="3,2" />
+              <path d="M 0 ${iudBotY + 3} Q 7 ${iudBotY + 26} 6 ${iudBotY + 46}" fill="none" stroke="#2B2235" stroke-width="1.8" stroke-dasharray="3,2" />
+            </g>
+          `;
+        }
       }
 
       // If Menstruation / First Period / Postpartum Period / Loss preset (and not currently playing the live FullMenstrualCycle animation), show static cartoon crimson droplets
@@ -6782,7 +6870,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=377"
+              href="./assets/skin_symptoms/${assetFile}?v=378"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -7459,6 +7547,8 @@
         'actively_losing_pregnancy',
         'pregnancy_loss',
         'iud_insertions',
+        'iud_insertion',
+        'iud_removal',
         'ectopic_pregnancy',
         'placental_abruption',
         'placenta_delivery'
@@ -9124,10 +9214,43 @@
         minAge: 15,
         maxAge: 20,
         buttons: [
-          { id: 'iud_insertions', label: 'IUD insertions', preset: 'iud_insertions', bg: '#FFFFFF', arrow: true, parentGroup: 'contraception_group' },
+          {
+            id: 'iuds_group',
+            label: 'IUDs',
+            bg: '#FFFFFF',
+            parentGroup: 'contraception_group',
+            isSubFlyoutTrigger: true,
+            subFlyoutTitle: 'IUDs',
+            subFlyoutSectionTitle: '1. IUD Stages & How It Works',
+            subFlyoutItems: [
+              {
+                id: 'iud_insertion',
+                label: 'IUD Insertion',
+                preset: 'iud_insertion',
+                bg: '#FFFFFF',
+                note: 'Gently sliding the folded T-shaped IUD through the cervix into the uterus.'
+              },
+              {
+                id: 'iud_inside_me',
+                label: 'How an IUD Works Inside Me',
+                preset: 'iud_inside_me',
+                bg: '#FFFFFF',
+                note: 'Rests in the uterus to keep the lining thin and thicken cervical mucus to block sperm.'
+              },
+              {
+                id: 'iud_removal',
+                label: 'IUD Removal',
+                preset: 'iud_removal',
+                bg: '#FFFFFF',
+                note: 'Gently drawing the IUD strings so the flexible arms fold up and slide smoothly out.'
+              }
+            ]
+          },
           { id: 'arm_implants', label: 'Arm implants', preset: 'arm_implants', bg: '#FFFFFF', arrow: true, parentGroup: 'contraception_group' },
-          { id: 'use_of_the_pill', label: 'Use of the pill', preset: 'use_of_the_pill', bg: '#FFFFFF', arrow: true, parentGroup: 'contraception_group' },
+          { id: 'use_of_the_pill', label: 'The Pill', preset: 'use_of_the_pill', bg: '#FFFFFF', arrow: true, parentGroup: 'contraception_group' },
           { id: 'depo', label: 'Depo', preset: 'depo', bg: '#FFFFFF', arrow: true, parentGroup: 'contraception_group' },
+          { id: 'tubes_tied', label: 'Tubes Tied', preset: 'tubes_tied', bg: '#FFFFFF', arrow: true, note: 'Tubal ligation (blocking, clipping, or tying Fallopian tubes)', parentGroup: 'contraception_group' },
+          { id: 'sterilization', label: 'Sterilization', preset: 'sterilization', bg: '#FFFFFF', arrow: true, note: 'Permanent surgical birth control (such as complete Fallopian tube removal)', parentGroup: 'contraception_group' },
           {
             id: 'male_contraception',
             label: 'Male Contraception',
@@ -9339,6 +9462,13 @@
           if (btn.id === btnId) {
             return { btn, bracketIdx: i, bracketLabel: b.label };
           }
+          if (Array.isArray(btn.subFlyoutItems)) {
+            for (const sub of btn.subFlyoutItems) {
+              if (sub.id === btnId) {
+                return { btn: sub, bracketIdx: i, bracketLabel: b.label, parentBtn: btn };
+              }
+            }
+          }
         }
       }
       return null;
@@ -9353,7 +9483,7 @@
       if (PREGNANCY_PRESET_NAMES.includes(p)) return '#F72585';
       if (CONCEPTION_PRESET_NAMES.includes(p)) return '#F48C06';
       if (p.includes('menopause')) return '#F6BC28';
-      if (['contraception', 'iud_insertions', 'arm_implants', 'use_of_the_pill', 'depo'].includes(p)) return '#9D4EDD';
+      if (['contraception', 'iud_insertions', 'iud_insertion', 'iud_inside_me', 'iud_removal', 'arm_implants', 'use_of_the_pill', 'depo', 'tubes_tied', 'sterilization'].includes(p)) return '#9D4EDD';
       return '#CF366C';
     }
 
@@ -9730,10 +9860,30 @@
         subtitle: 'Birth Control & Family Planning Options:',
         items: [
           {
-            id: 'iud_insertions',
-            title: 'IUD insertions',
+            id: 'iuds_group',
+            title: 'IUDs',
             desc: 'Small T-shaped device placed gently inside the uterus for long-term pregnancy protection.',
-            bg: '#FFFFFF'
+            bg: '#FFFFFF',
+            subItems: [
+              {
+                id: 'iud_insertion',
+                title: 'IUD Insertion',
+                desc: 'Gently sliding the folded T-shaped IUD through the cervix into the uterus.',
+                bg: '#FFFFFF'
+              },
+              {
+                id: 'iud_inside_me',
+                title: 'How an IUD Works Inside Me',
+                desc: 'Rests in the uterus to keep the lining thin and thicken cervical mucus to block sperm.',
+                bg: '#FFFFFF'
+              },
+              {
+                id: 'iud_removal',
+                title: 'IUD Removal',
+                desc: 'Gently drawing the IUD strings so the flexible arms fold up and slide smoothly out.',
+                bg: '#FFFFFF'
+              }
+            ]
           },
           {
             id: 'arm_implants',
@@ -9743,7 +9893,7 @@
           },
           {
             id: 'use_of_the_pill',
-            title: 'Use of the pill',
+            title: 'The Pill',
             desc: 'Daily hormone pill that keeps ovaries resting from ovulation and thins the uterine lining.',
             bg: '#FFFFFF'
           },
@@ -9751,6 +9901,18 @@
             id: 'depo',
             title: 'Depo',
             desc: '3-month hormone injection that prevents ovulation and thickens the cervical mucus barrier.',
+            bg: '#FFFFFF'
+          },
+          {
+            id: 'tubes_tied',
+            title: 'Tubes Tied',
+            desc: 'Blocking, clipping, or tying the Fallopian tubes (tubal ligation) so eggs and sperm cannot meet.',
+            bg: '#FFFFFF'
+          },
+          {
+            id: 'sterilization',
+            title: 'Sterilization',
+            desc: 'Permanent surgical birth control (such as complete Fallopian tube removal) to prevent pregnancy permanently.',
             bg: '#FFFFFF'
           }
         ]
@@ -9981,6 +10143,16 @@
 
     let activeNatCyclesTopicId = 'puberty';
     let isNatCyclesSplitDrawerOpen = true;
+    const openNatCyclesSubDropdowns = {
+      iuds_group: false
+    };
+
+    function toggleNatCyclesItemSubDropdown(itemId, ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      openNatCyclesSubDropdowns[itemId] = !openNatCyclesSubDropdowns[itemId];
+      renderNaturalCyclesSplitPanel();
+    }
+    window.toggleNatCyclesItemSubDropdown = toggleNatCyclesItemSubDropdown;
 
     function toggleNaturalCyclesSplitDrawerOpen(forceState, ev) {
       if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
@@ -10032,7 +10204,12 @@
       // 1. Render Left Topic Menu (All 8 categories visible at once!)
       leftNav.innerHTML = NATURAL_CYCLES_SPLIT_TOPICS.map(tp => {
         const isCurrent = tp.id === curTopic.id;
-        const activeCount = tp.items.filter(it => activeIds.has(it.id)).length;
+        const activeCount = tp.items.reduce((acc, it) => {
+          if (Array.isArray(it.subItems) && it.subItems.length > 0) {
+            return acc + it.subItems.filter(sub => activeIds.has(sub.id)).length;
+          }
+          return acc + (activeIds.has(it.id) ? 1 : 0);
+        }, 0);
         return `
           <button
             type="button"
@@ -10060,6 +10237,77 @@
 
       // 2. Render Right Step-by-Step Detail Cards for the Selected Topic
       const cardsHtml = curTopic.items.map(it => {
+        if (Array.isArray(it.subItems) && it.subItems.length > 0) {
+          const isSubOpen = !!openNatCyclesSubDropdowns[it.id];
+          const activeSubCount = it.subItems.filter(sub => activeIds.has(sub.id)).length;
+          const subButtonsHtml = isSubOpen
+            ? `
+              <div class="mt-2 pt-2 border-t border-[#F3C8DA] flex flex-col gap-1.5" onclick="event.stopPropagation()">
+                ${it.subItems.map(sub => {
+                  const isSubAct = activeIds.has(sub.id);
+                  const subHasVid = isVideoCapableButton(sub);
+                  return `
+                    <button
+                      type="button"
+                      onclick="toggleAgeFilterById('${sub.id}', event)"
+                      class="age-sketch-btn ${
+                        isSubAct ? 'active-age-btn' : ''
+                      } p-2 text-left flex flex-col justify-between gap-0.5 cursor-pointer transition"
+                      style="background-color: ${isSubAct ? '#FEACEC' : (sub.bg || '#FFF9FC')};"
+                    >
+                      <div class="w-full flex items-start justify-between gap-1.5">
+                        <span class="text-[11.5px] font-extrabold text-[#2B2235] leading-snug">
+                          ${trMyBodyPhrase(sub.title)}${isSubAct ? ' ✓' : ''}
+                        </span>
+                        <span class="inline-flex items-center gap-1.5 shrink-0">
+                          ${subHasVid ? renderMiniVideoPlayBadgeSVG() : ''}
+                          <span class="text-xs font-black text-[#9F133A] shrink-0">${isSubAct ? '✓' : '+'}</span>
+                        </span>
+                      </div>
+                      ${
+                        sub.desc
+                          ? `<span class="text-[10px] font-semibold text-[#7A1030] leading-snug">
+                               ${trMyBodyPhrase(sub.desc)}
+                             </span>`
+                          : ''
+                      }
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+            `
+            : '';
+
+          return `
+            <div
+              onclick="toggleNatCyclesItemSubDropdown('${it.id}', event)"
+              class="age-sketch-btn ${
+                activeSubCount > 0 ? 'active-age-btn' : ''
+              } p-2.5 text-left flex flex-col justify-between gap-1 cursor-pointer transition"
+              style="background-color: ${
+                activeSubCount > 0 ? '#FFF0F6' : (isSubOpen ? '#FFF9FC' : (it.bg || '#FFFFFF'))
+              }; ${isSubOpen || activeSubCount > 0 ? 'border-color:#9F133A;' : ''}"
+            >
+              <div class="w-full flex items-start justify-between gap-1.5">
+                <span class="text-xs font-extrabold text-[#2B2235] leading-snug">
+                  ${trMyBodyPhrase(it.title)}${activeSubCount > 0 ? ` (${activeSubCount})` : ''}
+                </span>
+                <span class="inline-flex items-center gap-1.5 shrink-0">
+                  <span class="text-xs font-black text-[#9F133A] shrink-0">${isSubOpen ? '▾' : '▸'}</span>
+                </span>
+              </div>
+              ${
+                it.desc
+                  ? `<span class="text-[10.5px] font-semibold text-[#7A1030] leading-snug">
+                       ${trMyBodyPhrase(it.desc)}
+                     </span>`
+                  : ''
+              }
+              ${subButtonsHtml}
+            </div>
+          `;
+        }
+
         const isAct = activeIds.has(it.id);
         const hasVid = isVideoCapableButton(it);
         return `
@@ -10173,7 +10421,19 @@
             const isSingleColNow = cfg.singleCol || isNaturalCyclesOnly || compButtons.length === 0;
 
             const isBtnActive = (x) => activeIds.has(x.targetFilterId || x.id);
-            const activeStages = stageButtons.filter(isBtnActive);
+            const activeStages = [];
+            for (const stBtn of stageButtons) {
+              if (isBtnActive(stBtn)) {
+                activeStages.push(stBtn);
+              }
+              if (Array.isArray(stBtn.subFlyoutItems)) {
+                for (const subItem of stBtn.subFlyoutItems) {
+                  if (!subItem.isPlaceholderOnly && isBtnActive(subItem)) {
+                    activeStages.push(subItem);
+                  }
+                }
+              }
+            }
             const activeComps = compButtons.filter(isBtnActive);
             const totalActiveInGroup = activeStages.length + activeComps.length;
             const isFlyoutOpen = isNaturalCyclesOnly
@@ -10198,6 +10458,7 @@
                     : '';
                 if (stBtn.isSubFlyoutTrigger) {
                   const isSubOpen = openFormatASubFlyoutId === stBtn.id;
+                  const activeSubCount = (stBtn.subFlyoutItems || []).filter(s => !s.isPlaceholderOnly && isBtnActive(s)).length;
                   const subItemsHtml = isSubOpen
                     ? `
                       <div class="mt-1.5 p-2 rounded-xl bg-[#FFF9FC] border-2 border-[#9F133A] shadow-md flex flex-col gap-1.5">
@@ -10216,16 +10477,39 @@
                         <div class="text-[9.5px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-0.5">
                           ${stBtn.subFlyoutSectionTitle || '1. Options'}
                         </div>
-                        ${(stBtn.subFlyoutItems || []).map(subItem => `
-                          <button
-                            type="button"
-                            onclick="event.stopPropagation()"
-                            class="age-sketch-btn px-2.5 py-1.5 text-[11px] font-bold text-left flex items-center justify-between gap-1.5"
-                            style="background-color: ${subItem.bg || '#DBEAFE'}; color: ${subItem.textColor || '#1E3A8A'}; border-color: ${subItem.borderColor || '#2563EB'};"
-                          >
-                            <span>${subItem.label}</span>
-                          </button>
-                        `).join('')}
+                        ${(stBtn.subFlyoutItems || []).map(subItem => {
+                          if (subItem.isPlaceholderOnly) {
+                            return `
+                              <button
+                                type="button"
+                                onclick="event.stopPropagation()"
+                                class="age-sketch-btn px-2.5 py-1.5 text-[11px] font-bold text-left flex items-center justify-between gap-1.5"
+                                style="background-color: ${subItem.bg || '#DBEAFE'}; color: ${subItem.textColor || '#1E3A8A'}; border-color: ${subItem.borderColor || '#2563EB'};"
+                              >
+                                <span>${subItem.label}</span>
+                              </button>
+                            `;
+                          }
+                          const isSubAct = isBtnActive(subItem);
+                          const subHasVid = isVideoCapableButton(subItem);
+                          return `
+                            <button
+                              type="button"
+                              onclick="toggleAgeFilterById('${subItem.id}', event)"
+                              class="age-sketch-btn ${isSubAct ? 'active-age-btn' : ''} px-2.5 py-1.5 text-[11px] font-bold text-[#2B2235] text-left flex flex-col justify-center gap-0.5"
+                              style="background-color: ${isSubAct ? '#FEACEC' : (subItem.bg || '#FFFFFF')};"
+                            >
+                              <span class="flex items-center justify-between gap-1.5 w-full">
+                                <span>${subItem.label}${isSubAct ? ' ✓' : ''}</span>
+                                <span class="inline-flex items-center gap-1 shrink-0">
+                                  ${subHasVid ? renderMiniVideoPlayBadgeSVG() : ''}
+                                  <span class="text-[#9F133A] font-black text-xs">${isSubAct ? '✓' : '+'}</span>
+                                </span>
+                              </span>
+                              ${subItem.note ? `<span class="text-[9px] font-semibold text-[#9F133A] leading-tight">${subItem.note}</span>` : ''}
+                            </button>
+                          `;
+                        }).join('')}
                       </div>
                     `
                     : '';
@@ -10236,10 +10520,12 @@
                       <button
                         type="button"
                         onclick="toggleFormatASubFlyout('${stBtn.id}', event)"
-                        class="age-sketch-btn px-2.5 py-1.5 text-[11px] font-bold text-[#2B2235] text-left flex items-center justify-between gap-1.5"
-                        style="background-color: ${isSubOpen ? '#FFF0F6' : (stBtn.bg || '#FFFFFF')}; ${isSubOpen ? 'border-color:#9F133A;' : ''}"
+                        class="age-sketch-btn ${activeSubCount > 0 ? 'active-age-btn' : ''} px-2.5 py-1.5 text-[11px] font-bold text-[#2B2235] text-left flex items-center justify-between gap-1.5"
+                        style="background-color: ${
+                          activeSubCount > 0 ? '#FFF0F6' : (isSubOpen ? '#FFF0F6' : (stBtn.bg || '#FFFFFF'))
+                        }; ${isSubOpen || activeSubCount > 0 ? 'border-color:#9F133A;' : ''}"
                       >
-                        <span>${stBtn.label}</span>
+                        <span>${stBtn.label}${activeSubCount > 0 ? ` (${activeSubCount})` : ''}</span>
                         <span class="text-[#9F133A] font-black text-xs leading-none">${isSubOpen ? '▾' : '▸'}</span>
                       </button>
                       ${subItemsHtml}

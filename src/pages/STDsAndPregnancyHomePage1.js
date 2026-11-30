@@ -1,5 +1,5 @@
 import React from 'https://esm.sh/react@18.3.1';
-import { FlyerSTDstyleCartoonCaller1 } from './TrichomonasHomePage1.js?v=377';
+import { FlyerSTDstyleCartoonCaller1 } from './TrichomonasHomePage1.js?v=378';
 import {
   renderClinicInjectionCartoonSvg,
   renderMotherHoldingNewbornSvg,
@@ -7,7 +7,7 @@ import {
   renderPregnantLadyHeadingIcon,
   renderUequalsUArtCartoonSvg,
   renderVaccineShieldCartoonSvg
-} from './FlyerCartoonIllustrations.js?v=377';
+} from './FlyerCartoonIllustrations.js?v=378';
 
 export default function STDsAndPregnancyHomePage1({
   onBack,
@@ -83,7 +83,7 @@ export default function STDsAndPregnancyHomePage1({
   return FlyerSTDstyleCartoonCaller1({
     pageId: 'STDsAndPregnancyHomePage1',
     title: tr('stdMenuBtnPregnancy', 'STDs & Pregnancy'),
-    gifSrc: './assets/sexual-health-stds.gif?v=377',
+    gifSrc: './assets/sexual-health-stds.gif?v=378',
     bgGradient: 'linear-gradient(180deg, #2563EB 0%, #1D4ED8 100%)',
     bgColor: '#2057E0',
     titleTintColor: '#CFE2FF',

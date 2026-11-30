@@ -1,5 +1,5 @@
 import React from 'https://esm.sh/react@18.3.1';
-import { LOADING_SCREEN_WORD_ROWS } from '../data/translations.js?v=375';
+import { LOADING_SCREEN_WORD_ROWS } from '../data/translations.js?v=376';
 
 const h = React.createElement;
 

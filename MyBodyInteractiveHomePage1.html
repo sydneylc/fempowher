@@ -1160,13 +1160,17 @@
                   <div id="my-vagina-skin-swatches-row" class="flex flex-wrap items-center justify-between gap-1 pt-0.5"></div>
                 </div>
 
-                <!-- Selected Vagina Live Preview (With Chosen Outer Skin Tone) -->
-                <div class="flex items-center justify-center pt-1">
+                <!-- Selected Vagina Live Preview (With Chosen Outer Skin Tone) + Optional FGM Type I–IV Educational Caption -->
+                <div class="flex flex-col items-center justify-center pt-1 gap-2">
                   <div id="my-vagina-selected-preview-stage" class="w-28 h-28 rounded-2xl border-2 border-[#2B2235] bg-[#FFF9FC] p-2.5 flex items-center justify-center shadow-2xs"></div>
+                  <div id="my-vagina-selected-info-card" class="hidden w-full max-w-md px-3 py-2 rounded-xl bg-[#FFF0F6] border border-[#CF366C] text-center space-y-0.5">
+                    <div id="my-vagina-selected-info-title" class="text-xs font-extrabold text-[#9F133A]"></div>
+                    <div id="my-vagina-selected-info-desc" class="text-[11px] font-semibold text-[#2B2235] leading-snug"></div>
+                  </div>
                 </div>
               </div>
 
-              <!-- 20 Vagina / Vulva Shape App Widgets in a 5-Across Grid (5 apps per row x 4 rows = 20 distinct cartoon shapes; widgets keep their original colors!) -->
+              <!-- 24 Vagina / Vulva Shape App Widgets in a 5-Across Grid (20 natural cartoon morphologies + 4 non-graphic educational FGM Type I–III & Type IV Clitoral Hood Piercing options!) -->
               <div class="bg-white border-2 border-[#F3C8DA] rounded-2xl p-3.5 shadow-2xs">
                 <div id="my-vagina-apps-grid-5x4" class="grid grid-cols-5 gap-2 sm:gap-2.5"></div>
               </div>
@@ -5771,7 +5775,53 @@
       { id: 'v17', style: 'wide_round_peach',       outer: '#D6A174', shade: '#B27B4E', inner: '#F17CA2', deep: '#AA1445' }, // Round peach-shaped outer contour with double concentric ruffled inner folds
       { id: 'v18', style: 'long_pendulous_lips',    outer: '#6B4023', shade: '#4A2812', inner: '#E56F95', deep: '#8C0C36' }, // Both inner labia extend below the lower outer rim like soft hanging ribbons
       { id: 'v19', style: 'heart_crested_top',      outer: '#ECC69D', shade: '#C99E70', inner: '#F382A7', deep: '#B5174B' }, // Heart-indented top outer folds with a prominent clitoral pearl and asymmetric inner waves
-      { id: 'v20', style: 'triple_ripple_asymm',    outer: '#57321A', shade: '#381D0C', inner: '#DC688E', deep: '#7D092F' }  // Triple-rippled outer and inner folds with uneven left/right lobes and lower opening
+      { id: 'v20', style: 'triple_ripple_asymm',    outer: '#57321A', shade: '#381D0C', inner: '#DC688E', deep: '#7D092F' }, // Triple-rippled outer and inner folds with uneven left/right lobes and lower opening
+
+      // Row 5 (4 New Educational & Piercing Vagina Options: FGM Types I–III as gentle healed scar tissue/seam, and Type IV / Clitoral Hood Piercing)
+      {
+        id: 'v21',
+        style: 'fgm_type_1_clitoridectomy',
+        outer: '#B0764B',
+        shade: '#8A5530',
+        inner: '#F284A8',
+        deep: '#A81346',
+        shortBadge: 'Type I',
+        title: 'Type I (Clitoridectomy)',
+        desc: 'The partial or total removal of the clitoral glans and/or prepuce (shown with healed scar tissue where the clitoris was).'
+      },
+      {
+        id: 'v22',
+        style: 'fgm_type_2_excision',
+        outer: '#8C5835',
+        shade: '#663B1E',
+        inner: '#EA789C',
+        deep: '#9E1140',
+        shortBadge: 'Type II',
+        title: 'Type II (Excision)',
+        desc: 'The partial or total removal of the clitoral glans and labia minora, which may include the labia majora (shown with healed scar lines along the clitoral area and excised inner labia).'
+      },
+      {
+        id: 'v23',
+        style: 'fgm_type_3_infibulation',
+        outer: '#6E3D19',
+        shade: '#4D270C',
+        inner: '#DF6B90',
+        deep: '#820A32',
+        shortBadge: 'Type III',
+        title: 'Type III (Infibulation)',
+        desc: 'The sealing of the vaginal opening by cutting and repositioning the labia, with or without clitoral removal (shown with a healed sewn midline seam sealing the upper opening and a small lower opening).'
+      },
+      {
+        id: 'v24',
+        style: 'fgm_type_4_piercing',
+        outer: '#E5B88B',
+        shade: '#C29162',
+        inner: '#F486AA',
+        deep: '#B8194D',
+        shortBadge: 'Type IV',
+        title: 'Type IV (Piercing / Non-Medical Procedures)',
+        desc: 'Any other harmful non-medical procedures, including piercing, scraping, cauterizing, or burning the female genitalia (shown with a vertical clitoral hood barbell piercing).'
+      }
     ];
 
     const MY_VAGINA_SKIN_STOPS = [
@@ -6079,6 +6129,98 @@
           <ellipse cx="0" cy="7" rx="3.8" ry="9" fill="${dep}" stroke="${ink}" stroke-width="0.95" />
           <ellipse cx="0" cy="-18" rx="3.8" ry="4.6" fill="#FFE5EC" stroke="${ink}" stroke-width="1.0" />
         `;
+      } else if (st === 'fgm_type_1_clitoridectomy') {
+        // Type I (Clitoridectomy): Partial or total removal of the clitoral glans and/or prepuce.
+        // Intact outer & inner labia and vaginal opening, but the clitoral pearl is replaced by a gentle pale-pink healed scar tissue patch with fine cross-stitch scar marks.
+        const scarCol = shiftHexLum(rawInn, 0.35);
+        const scarLine = shiftHexLum(rawDep, 0.10);
+        art = `
+          <path d="M 0 -31 C 22 -24, 23 20, 0 32 C -23 20, -22 -24, 0 -31 Z" fill="${out}" stroke="${ink}" stroke-width="1.15" />
+          <path d="M -3 -25 C -15 -13, -15 13, -3 25" fill="none" stroke="${shd}" stroke-width="1.1" stroke-linecap="round" />
+          <path d="M 3 -25 C 15 -13, 15 13, 3 25" fill="none" stroke="${shd}" stroke-width="1.1" stroke-linecap="round" />
+          <path d="M 0 -23 C -11 -12, -11 14, 0 26 C 11 14, 11 -12, 0 -23 Z" fill="${inn}" stroke="${ink}" stroke-width="1.05" />
+          <ellipse cx="0" cy="5" rx="3.5" ry="10.5" fill="${dep}" stroke="${ink}" stroke-width="1.0" />
+          <!-- Healed pale scar tissue pad where the clitoral glans/hood was removed (non-graphic, gentle medical illustration) -->
+          <ellipse cx="0" cy="-17.5" rx="3.6" ry="4.4" fill="${scarCol}" stroke="${scarLine}" stroke-width="0.85" stroke-dasharray="1.6,1.1" />
+          <line x1="0" y1="-21" x2="0" y2="-14" stroke="${scarLine}" stroke-width="0.95" stroke-linecap="round" />
+          <line x1="-2.3" y1="-19.2" x2="2.3" y2="-19.2" stroke="${scarLine}" stroke-width="0.8" stroke-linecap="round" />
+          <line x1="-2.5" y1="-17.5" x2="2.5" y2="-17.5" stroke="${scarLine}" stroke-width="0.8" stroke-linecap="round" />
+          <line x1="-2.2" y1="-15.8" x2="2.2" y2="-15.8" stroke="${scarLine}" stroke-width="0.8" stroke-linecap="round" />
+        `;
+      } else if (st === 'fgm_type_2_excision') {
+        // Type II (Excision): Partial or total removal of the clitoral glans and labia minora (which may include labia majora).
+        // Outer labia remain, while the clitoral glans and protruding inner labia minora petals are absent and replaced by smooth healed pale scar tissue ridges with delicate healed scar hatch marks around the vestibule.
+        const scarCol = shiftHexLum(rawInn, 0.34);
+        const scarLine = shiftHexLum(rawDep, 0.12);
+        art = `
+          <path d="M 0 -31 C 22 -24, 23 20, 0 32 C -23 20, -22 -24, 0 -31 Z" fill="${out}" stroke="${ink}" stroke-width="1.15" />
+          <path d="M -3 -25 C -15 -13, -15 13, -3 25" fill="none" stroke="${shd}" stroke-width="1.1" stroke-linecap="round" />
+          <path d="M 3 -25 C 15 -13, 15 13, 3 25" fill="none" stroke="${shd}" stroke-width="1.1" stroke-linecap="round" />
+          <!-- Flattened vestibule with healed scar tissue borders where clitoris & labia minora were excised -->
+          <path d="M 0 -22 C -8 -14, -8 15, 0 25 C 8 15, 8 -14, 0 -22 Z" fill="${scarCol}" stroke="${scarLine}" stroke-width="0.95" stroke-dasharray="2,1.2" />
+          <!-- Top clitoral scar seam -->
+          <line x1="0" y1="-21" x2="0" y2="-13.5" stroke="${scarLine}" stroke-width="0.95" stroke-linecap="round" />
+          <line x1="-2.2" y1="-19" x2="2.2" y2="-19" stroke="${scarLine}" stroke-width="0.8" stroke-linecap="round" />
+          <line x1="-2.2" y1="-16.5" x2="2.2" y2="-16.5" stroke="${scarLine}" stroke-width="0.8" stroke-linecap="round" />
+          <!-- Left & Right excised labia minora healed scar ridges -->
+          <path d="M -3.5 -11 C -7 -2, -7 11, -3.5 20" fill="none" stroke="${scarLine}" stroke-width="0.95" stroke-linecap="round" />
+          <line x1="-7.2" y1="-6" x2="-4.2" y2="-5" stroke="${scarLine}" stroke-width="0.75" stroke-linecap="round" />
+          <line x1="-7.6" y1="1" x2="-4.5" y2="1.5" stroke="${scarLine}" stroke-width="0.75" stroke-linecap="round" />
+          <line x1="-7.5" y1="8" x2="-4.4" y2="8" stroke="${scarLine}" stroke-width="0.75" stroke-linecap="round" />
+          <line x1="-6.8" y1="15" x2="-4.0" y2="14.5" stroke="${scarLine}" stroke-width="0.75" stroke-linecap="round" />
+          <path d="M 3.5 -11 C 7 -2, 7 11, 3.5 20" fill="none" stroke="${scarLine}" stroke-width="0.95" stroke-linecap="round" />
+          <line x1="4.2" y1="-5" x2="7.2" y2="-6" stroke="${scarLine}" stroke-width="0.75" stroke-linecap="round" />
+          <line x1="4.5" y1="1.5" x2="7.6" y2="1" stroke="${scarLine}" stroke-width="0.75" stroke-linecap="round" />
+          <line x1="4.4" y1="8" x2="7.5" y2="8" stroke="${scarLine}" stroke-width="0.75" stroke-linecap="round" />
+          <line x1="4.0" y1="14.5" x2="6.8" y2="15" stroke="${scarLine}" stroke-width="0.75" stroke-linecap="round" />
+          <!-- Vaginal opening -->
+          <ellipse cx="0" cy="6" rx="3.4" ry="10.2" fill="${dep}" stroke="${ink}" stroke-width="0.95" />
+        `;
+      } else if (st === 'fgm_type_3_infibulation') {
+        // Type III (Infibulation): Sealing of the vaginal opening by cutting and repositioning the labia, with or without clitoral removal.
+        // Shown as a closed/fused midline scar wall across the upper & middle vulva with horizontal healed suture/stitch lines and only a tiny pinhole opening at the very bottom.
+        const scarCol = shiftHexLum(rawInn, 0.28);
+        const scarSeam = shiftHexLum(rawDep, 0.05);
+        art = `
+          <path d="M 0 -32 C 23 -26, 24 22, 0 32 C -24 22, -23 -26, 0 -32 Z" fill="${out}" stroke="${ink}" stroke-width="1.15" />
+          <path d="M -4 -26 C -16 -14, -16 14, -4 26" fill="none" stroke="${shd}" stroke-width="1.15" stroke-linecap="round" />
+          <path d="M 4 -26 C 16 -14, 16 14, 4 26" fill="none" stroke="${shd}" stroke-width="1.15" stroke-linecap="round" />
+          <!-- Fused/repositioned labia covering and sealing the vestibule -->
+          <path d="M 0 -24 C -9 -16, -9 16, 0 27 C 9 16, 9 -16, 0 -24 Z" fill="${scarCol}" stroke="${ink}" stroke-width="0.95" />
+          <!-- Central vertical sewn/healed infibulation seam sealing the top and middle -->
+          <line x1="0" y1="-21" x2="0" y2="14" stroke="${scarSeam}" stroke-width="1.25" stroke-linecap="round" />
+          <!-- Horizontal healed stitch / suture cross-lines along the sealed midline -->
+          <line x1="-3.6" y1="-17" x2="3.6" y2="-17" stroke="${ink}" stroke-width="0.9" stroke-linecap="round" />
+          <line x1="-4.0" y1="-11" x2="4.0" y2="-11" stroke="${ink}" stroke-width="0.9" stroke-linecap="round" />
+          <line x1="-4.2" y1="-5"  x2="4.2" y2="-5"  stroke="${ink}" stroke-width="0.9" stroke-linecap="round" />
+          <line x1="-4.2" y1="1"   x2="4.2" y2="1"   stroke="${ink}" stroke-width="0.9" stroke-linecap="round" />
+          <line x1="-4.0" y1="7"   x2="4.0" y2="7"   stroke="${ink}" stroke-width="0.9" stroke-linecap="round" />
+          <line x1="-3.5" y1="12.5" x2="3.5" y2="12.5" stroke="${ink}" stroke-width="0.9" stroke-linecap="round" />
+          <!-- Very small residual opening left at the bottom for urine and menstrual flow -->
+          <ellipse cx="0" cy="20" rx="2.1" ry="3.4" fill="${dep}" stroke="${ink}" stroke-width="0.95" />
+        `;
+      } else if (st === 'fgm_type_4_piercing') {
+        // Type IV (Piercing / Non-Medical Procedures): Vagina with a vertical clitoral hood piercing (VCH) in the standard anatomical piercing location!
+        art = `
+          <path d="M 0 -32 C 23 -25, 24 21, 0 32 C -24 21, -23 -25, 0 -32 Z" fill="${out}" stroke="${ink}" stroke-width="1.15" />
+          <path d="M -4 -25 C -16 -13, -16 13, -4 25" fill="none" stroke="${shd}" stroke-width="1.15" stroke-linecap="round" />
+          <path d="M 4 -25 C 16 -13, 16 13, 4 25" fill="none" stroke="${shd}" stroke-width="1.15" stroke-linecap="round" />
+          <path d="M 0 -23 C -12 -13, -12 15, 0 26 C 12 15, 12 -13, 0 -23 Z" fill="${inn}" stroke="${ink}" stroke-width="1.05" />
+          <!-- Clitoral hood arch -->
+          <path d="M -6 -16 C -6 -24, 6 -24, 6 -16" fill="${inn}" stroke="${ink}" stroke-width="1.0" />
+          <!-- Clitoral pearl -->
+          <circle cx="0" cy="-15.5" r="2.8" fill="#FFE5EC" stroke="${ink}" stroke-width="0.9" />
+          <!-- Vaginal opening -->
+          <ellipse cx="0" cy="6" rx="3.8" ry="10.2" fill="${dep}" stroke="${ink}" stroke-width="1.0" />
+          <!-- Vertical Clitoral Hood (VCH) Piercing Jewelry: metallic silver curved barbell passing through the hood with top & bottom polished silver beads! -->
+          <line x1="0" y1="-25.5" x2="0" y2="-19.5" stroke="#94A3B8" stroke-width="1.35" stroke-linecap="round" />
+          <!-- Top metallic bead above the clitoral hood -->
+          <circle cx="0" cy="-26.2" r="2.2" fill="#E2E8F0" stroke="#1E293B" stroke-width="0.85" />
+          <circle cx="-0.6" cy="-26.8" r="0.65" fill="#FFFFFF" />
+          <!-- Bottom metallic bead resting just under the hood / above the clitoral glans -->
+          <circle cx="0" cy="-12.2" r="2.3" fill="#E2E8F0" stroke="#1E293B" stroke-width="0.85" />
+          <circle cx="-0.6" cy="-12.8" r="0.7" fill="#FFFFFF" />
+        `;
       } else {
         art = `
           <path d="M 0 -33 C 16 -31, 27 -20, 22 -8 C 28 2, 25 14, 19 22 C 15 30, 6 34, 0 33 C -10 33, -22 25, -24 12 C -26 0, -20 -10, -23 -20 C -20 -29, -9 -33, 0 -33 Z" fill="${out}" stroke="${ink}" stroke-width="1.15" stroke-linejoin="round" />
@@ -6183,23 +6325,41 @@
         });
       }
 
+      const infoCard = document.getElementById('my-vagina-selected-info-card');
+      const infoTitle = document.getElementById('my-vagina-selected-info-title');
+      const infoDesc = document.getElementById('my-vagina-selected-info-desc');
+      if (infoCard && infoTitle && infoDesc) {
+        if (selType.title && selType.desc) {
+          infoCard.classList.remove('hidden');
+          infoTitle.textContent = trMyBodyPhrase(selType.title);
+          infoDesc.textContent = trMyBodyPhrase(selType.desc);
+        } else {
+          infoCard.classList.add('hidden');
+        }
+      }
+
       if (gridContainer) {
-        // The 20 app-widget choices keep their original distinct colors as requested!
+        // The 24 app-widget choices keep their original distinct colors as requested!
         gridContainer.innerHTML = MY_VAGINA_TYPES.map((vType) => {
           const isSel = vType.id === myVaginaState.selectedTypeId;
+          const badgeHtml = vType.shortBadge
+            ? `<span class="mt-0.5 px-1.5 py-0.2 rounded-md bg-[#FFF0F6] border border-[#CF366C] text-[8.5px] font-black text-[#9F133A] leading-tight whitespace-nowrap">${trMyBodyPhrase(vType.shortBadge)}</span>`
+            : '';
           return `
             <button
               type="button"
               onclick="selectMyVaginaType('${vType.id}', event)"
-              class="aspect-square p-2 sm:p-2.5 rounded-2xl border-[2.5px] transition flex items-center justify-center cursor-pointer select-none ${
+              title="${(vType.title ? vType.title + ': ' + vType.desc : '').replace(/"/g, '&quot;')}"
+              class="aspect-square p-1.5 sm:p-2 rounded-2xl border-[2.5px] transition flex flex-col items-center justify-center cursor-pointer select-none ${
                 isSel
                   ? 'bg-[#FFF0F6] border-[#9F133A] shadow-md scale-[1.03]'
                   : 'bg-white border-[#2B2235] hover:bg-[#FFF9FC]'
               }"
             >
-              <div class="w-full h-full flex items-center justify-center">
+              <div class="w-full flex-1 min-h-0 flex items-center justify-center">
                 ${buildVaginaTypeIllustrationSVG(vType)}
               </div>
+              ${badgeHtml}
             </button>
           `;
         }).join('');
@@ -6567,7 +6727,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=375"
+              href="./assets/skin_symptoms/${assetFile}?v=376"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -8268,7 +8428,19 @@
         'Unfertilized Egg',
         'Uterine Lining Thickening',
         'Uterine Lining Shedding',
-        'Menstrual Blood'
+        'Menstrual Blood',
+        'Type I',
+        'Type II',
+        'Type III',
+        'Type IV',
+        'Type I (Clitoridectomy)',
+        'Type II (Excision)',
+        'Type III (Infibulation)',
+        'Type IV (Piercing / Non-Medical Procedures)',
+        'The partial or total removal of the clitoral glans and/or prepuce (shown with healed scar tissue where the clitoris was).',
+        'The partial or total removal of the clitoral glans and labia minora, which may include the labia majora (shown with healed scar lines along the clitoral area and excised inner labia).',
+        'The sealing of the vaginal opening by cutting and repositioning the labia, with or without clitoral removal (shown with a healed sewn midline seam sealing the upper opening and a small lower opening).',
+        'Any other harmful non-medical procedures, including piercing, scraping, cauterizing, or burning the female genitalia (shown with a vertical clitoral hood barbell piercing).'
       ];
       for (const def of Object.values(ORGAN_DEFS)) {
         if (def.name && !phrases.includes(def.name)) phrases.push(def.name);

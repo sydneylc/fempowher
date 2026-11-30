@@ -164,7 +164,65 @@
         </div>
       </div>
 
-      <!-- Age Dial + Age Carousel Wrapper: Hidden in Baseline mode; shown when Natural Cycles & Processes, Conditions & Injuries, or User's Body is selected! -->
+      <!-- NATURAL CYCLES & PROCESSES PANEL (Option C + Option 3 Mix): Sits directly ABOVE the anatomy map (not an overlay on top of the map!), with a collapsible "CYCLES & PROCESSES ▲/▼" drawer header, Left Milestone Menu + Right Step-by-Step Detail Cards, and a compact decentralized "♥ Body Age" mini-slider in the header! -->
+      <div id="NaturalCyclesSplitPanelWrapper1" class="hidden space-y-2.5 pt-3 border-t border-[#F3C8DA]">
+        <div class="w-full rounded-2xl border-2 border-[#9F133A] bg-[#FFFBFD] shadow-sm overflow-hidden">
+          <!-- Header Bar: Collapsible "CYCLES & PROCESSES ▲/▼" Trigger + Decentralized Compact Heart Age Mini-Slider -->
+          <div class="w-full px-3.5 py-2.5 bg-[#FFF0F6] border-b border-[#F3C8DA] flex flex-wrap items-center justify-between gap-2.5">
+            <button
+              type="button"
+              onclick="toggleNaturalCyclesSplitDrawerOpen(undefined, event)"
+              class="inline-flex items-center gap-2 text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#9F133A] cursor-pointer select-none hover:opacity-85"
+              title="Click to open or collapse Cycles & Processes menu"
+            >
+              <span>Cycles &amp; Processes</span>
+              <span id="nat-cycles-split-drawer-chevron" class="text-xs font-black">▲</span>
+              <span class="px-2 py-0.5 rounded-full bg-white border border-[#CF366C] text-[10px] font-extrabold text-[#9F133A] normal-case tracking-normal">
+                8 Topics
+              </span>
+            </button>
+
+            <!-- Decentralized Compact Heart Age Mini-Slider Pill -->
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border-2 border-[#2B2235] shadow-2xs">
+              <svg viewBox="0 0 32 32" width="15" height="15" class="shrink-0">
+                <path
+                  d="M16.2 28.4 C13.5 26.2, 4.2 19.6, 3.6 11.8 C3.1 6.4, 7.2 3.2, 11.4 3.6 C14.1 3.9, 15.6 6.2, 16.3 7.9 C17.2 6.1, 19.3 4.1, 22.4 4.3 C26.8 4.6, 29.4 8.2, 28.5 13.2 C27.3 20.1, 18.8 26.5, 16.2 28.4 Z"
+                  fill="#CF366C"
+                  stroke="#9F133A"
+                  stroke-width="1.5"
+                />
+              </svg>
+              <span id="nat-cycles-mini-age-label" class="text-[11px] font-extrabold text-[#2B2235] whitespace-nowrap">
+                Body Age: 27
+              </span>
+              <input
+                type="range"
+                id="nat-cycles-mini-age-slider"
+                min="0"
+                max="100"
+                value="27"
+                oninput="handleNatCyclesMiniAgeSlider(this.value)"
+                class="w-20 sm:w-24 cursor-pointer"
+                title="Optional: Slide to morph baseline body age (8–105 yrs)"
+              />
+            </div>
+          </div>
+
+          <!-- Option 3 Fixed-Height Split View Body: Left Topic Menu + Right Step-by-Step Detail Cards -->
+          <div id="nat-cycles-split-drawer-body" class="p-3 grid grid-cols-1 md:grid-cols-[225px_1fr] gap-3 items-start">
+            <div
+              id="nat-cycles-left-topic-nav"
+              class="flex flex-col gap-1 md:border-r md:border-[#EBD6E3] md:pr-3"
+            ></div>
+            <div
+              id="nat-cycles-right-stage-cards"
+              class="flex flex-col gap-2 min-h-[205px] max-h-[245px] overflow-y-auto pr-1"
+            ></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Age Dial + Age Carousel Wrapper: Hidden in Baseline and Natural Cycles modes; shown when Conditions & Injuries or User's Body is selected! -->
       <div id="AgeCarouselModeWrapper1" class="hidden space-y-3 pt-3 border-t border-[#F3C8DA]">
       <!-- Header row with live "My Body at {age}" title & optional attach-to-age toggle -->
       <div class="flex flex-wrap items-center justify-between gap-2">
@@ -259,8 +317,9 @@
       >
         <div id="age-carousel-columns" class="inline-flex items-start gap-4 min-w-max pr-12"></div>
       </div>
+      </div>
 
-      <!-- BOTTOM PIECE (BELOW THE AGE & CHOICES CAROUSEL): InteractiveActiveBodyFilters1 — Sleek Horizontal Active Filters Bar (Only appears as you click filters!) -->
+      <!-- BOTTOM PIECE (BELOW THE AGE & CHOICES CAROUSEL OR SPLIT PANEL): InteractiveActiveBodyFilters1 — Sleek Horizontal Active Filters Bar (Only appears as you click filters!) -->
       <div
         id="InteractiveActiveBodyFilters1"
         data-piece-name="InteractiveActiveBodyFilters1"
@@ -275,7 +334,6 @@
         >
           Clear all ×
         </button>
-      </div>
       </div>
     </div>
 
@@ -2023,9 +2081,14 @@
 
     function syncTopModeTabUI() {
       const carouselWrapper = document.getElementById('AgeCarouselModeWrapper1');
+      const natCyclesSplitWrapper = document.getElementById('NaturalCyclesSplitPanelWrapper1');
       const isBaselineMode = activeTopModeTab === 'baseline';
+      const isNatCyclesMode = activeTopModeTab === 'natural_cycles';
+      if (natCyclesSplitWrapper) {
+        natCyclesSplitWrapper.classList.toggle('hidden', !isNatCyclesMode);
+      }
       if (carouselWrapper) {
-        carouselWrapper.classList.toggle('hidden', isBaselineMode);
+        carouselWrapper.classList.toggle('hidden', isBaselineMode || isNatCyclesMode);
       }
       document.querySelectorAll('#preset-buttons button').forEach(btn => {
         if (btn.id === 'preset-' + activeTopModeTab) {
@@ -2034,7 +2097,9 @@
           btn.className = "w-full px-2.5 py-2 rounded-xl text-[11px] sm:text-xs font-extrabold border border-[var(--border,#dfd5e4)] hover:bg-pink-50/60 transition text-center truncate cursor-pointer";
         }
       });
-      if (!isBaselineMode) {
+      if (isNatCyclesMode && typeof renderNaturalCyclesSplitPanel === 'function') {
+        renderNaturalCyclesSplitPanel();
+      } else if (!isBaselineMode) {
         setTimeout(() => {
           if (typeof scrollCarouselToBracket === 'function') scrollCarouselToBracket(currentBracketIndex, true);
           if (typeof scrollDialViewportToPercent === 'function') scrollDialViewportToPercent(currentAgePercent, true);
@@ -5787,7 +5852,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=370"
+              href="./assets/skin_symptoms/${assetFile}?v=371"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -8597,10 +8662,437 @@
       }
     };
 
+    // =========================================================================
+    // OPTION C + OPTION 3 SPLIT-VIEW PANEL FOR "NATURAL CYCLES & PROCESSES"
+    // Sits directly ABOVE the anatomy map (never overlaying the map!),
+    // with a collapsible "CYCLES & PROCESSES ▲/▼" drawer header, Left Topic Menu,
+    // Right Step-by-Step Detail Cards, and a compact decentralized "♥ Body Age" mini-slider!
+    // =========================================================================
+    const NATURAL_CYCLES_SPLIT_TOPICS = [
+      {
+        id: 'puberty',
+        label: '1. Puberty',
+        subtitle: 'Puberty Milestones — Click any milestone below to see how your body develops:',
+        items: [
+          {
+            id: 'breast_growth',
+            title: 'Breast growth',
+            desc: 'Breasts, areolas, and internal milk ducts begin budding and growing during puberty.',
+            bg: '#FFE2BA'
+          },
+          {
+            id: 'vaginal_discharge_puberty',
+            title: 'Vaginal discharge',
+            desc: 'Natural clear or milky self-cleaning fluid that starts 6–12 months before your first period.',
+            bg: '#FFF3D1'
+          },
+          {
+            id: 'first_period',
+            title: 'First period',
+            desc: 'First menstrual bleed (Menarche) as your ovaries and uterine lining begin their monthly cycle.',
+            bg: '#FFCCE7'
+          }
+        ]
+      },
+      {
+        id: 'period_cycle',
+        label: '2. Period & Cycle',
+        subtitle: '1. First Period & 2. Monthly Cycle Phases:',
+        items: [
+          {
+            id: 'first_period',
+            sectionTag: '1. First Period',
+            title: 'First period',
+            desc: 'Your very first menstrual bleed (Menarche) — linked with the Puberty milestone.',
+            bg: '#FFCCE7'
+          },
+          {
+            id: 'menstruation_age',
+            sectionTag: '2. Cycle Phases',
+            title: 'Menstruation',
+            desc: 'The uterus gently contracts to shed the blood-rich uterine lining as your period flow.',
+            bg: '#FFCCE7'
+          },
+          {
+            id: 'follicular_age',
+            sectionTag: '2. Cycle Phases',
+            title: 'Follicular',
+            desc: 'Tiny follicles inside the ovaries mature an egg while estrogen rebuilds a fresh uterine lining.',
+            bg: '#FFE8F5'
+          },
+          {
+            id: 'ovulation_age',
+            sectionTag: '2. Cycle Phases',
+            title: 'Ovulation',
+            desc: 'An ovary releases a mature egg that is swept up by the finger-like fimbriae into the Fallopian tube.',
+            bg: '#FFE0F0'
+          },
+          {
+            id: 'luteal_age',
+            sectionTag: '2. Cycle Phases',
+            title: 'Luteal',
+            desc: 'Progesterone makes the uterine lining extra thick, pillowy, and nutrient-rich.',
+            bg: '#FFD6EC'
+          }
+        ]
+      },
+      {
+        id: 'contraception',
+        label: '3. Contraception',
+        subtitle: 'Birth Control & Family Planning Options:',
+        items: [
+          {
+            id: 'iud_insertions',
+            title: 'IUD insertions',
+            desc: 'Small T-shaped device placed gently inside the uterus for long-term pregnancy protection.',
+            bg: '#FFFFFF'
+          },
+          {
+            id: 'arm_implants',
+            title: 'Arm implants',
+            desc: 'Tiny flexible rod under the arm skin that thickens cervical mucus and pauses ovulation.',
+            bg: '#FFFFFF'
+          },
+          {
+            id: 'use_of_the_pill',
+            title: 'Use of the pill',
+            desc: 'Daily hormone pill that keeps ovaries resting from ovulation and thins the uterine lining.',
+            bg: '#FFFFFF'
+          },
+          {
+            id: 'depo',
+            title: 'Depo',
+            desc: '3-month hormone injection that prevents ovulation and thickens the cervical mucus barrier.',
+            bg: '#FFFFFF'
+          }
+        ]
+      },
+      {
+        id: 'conception_pregnancy',
+        label: '4. Conception & Pregnancy',
+        subtitle: 'Fertilization, Implantation & Trimester Growth:',
+        items: [
+          {
+            id: 'conception',
+            title: 'Conception',
+            desc: 'Sperm meets the egg in the Fallopian tube and the fertilized egg nestles into the uterine lining.',
+            bg: '#FFF3D1'
+          },
+          {
+            id: 'pregnancy_main',
+            title: 'Full Pregnancy',
+            desc: 'Complete overview of the womb, placenta, umbilical cord, amniotic sac, and growing baby.',
+            bg: '#FFFFFF'
+          },
+          {
+            id: 'first_trimester',
+            title: '1st trimester',
+            desc: 'Weeks 1–12: Early embryo, placenta, and water sac form while the cervix seals with a mucus plug.',
+            bg: '#FFFFFF'
+          },
+          {
+            id: 'second_trimester',
+            title: '2nd trimester',
+            desc: 'Weeks 13–27: The uterus expands upward into the abdomen as the baby grows and moves.',
+            bg: '#FFFFFF'
+          },
+          {
+            id: 'third_trimester',
+            title: '3rd trimester',
+            desc: 'Weeks 28–40: Full-term baby and placenta fill the expanded uterus as breasts prepare colostrum.',
+            bg: '#FFFFFF'
+          },
+          {
+            id: 'second_pregnancy',
+            title: '2nd pregnancy',
+            desc: 'Subsequent pregnancy where the muscular uterus and abdominal wall stretch more familiarly.',
+            bg: '#FFFFFF'
+          }
+        ]
+      },
+      {
+        id: 'birth_stages',
+        label: '5. Birth (5 Stages)',
+        subtitle: '5 Natural Stages of Labor, Delivery & Placenta Birth:',
+        items: [
+          {
+            id: 'dropping_of_baby',
+            title: '1. Dropping of Baby',
+            desc: 'Baby settles lower down into the pelvic cradle as the body prepares for labor.',
+            bg: '#FFF0F6'
+          },
+          {
+            id: 'water_breaking',
+            title: '2. Water Breaking',
+            desc: 'The protective amniotic water sac opens and releases warm cushioning fluid.',
+            bg: '#E0F2FE'
+          },
+          {
+            id: 'labor_cervical_dilation',
+            title: '3. Labor & Cervical Effacement / Dilation',
+            desc: 'The cervix softening, thinning out, and opening to 10 cm.',
+            bg: '#FFE5EC'
+          },
+          {
+            id: 'vaginal_birth',
+            title: '4a. Vaginal Delivery',
+            desc: 'Baby travels down through the fully dilated cervix, stretchy vaginal canal, and vaginal opening.',
+            bg: '#FFFFFF'
+          },
+          {
+            id: 'c_section',
+            title: '4b. C-Section Delivery',
+            desc: 'Baby is delivered safely through a gentle low-transverse surgical opening in the lower uterus.',
+            bg: '#FFFFFF'
+          },
+          {
+            id: 'placenta_delivery',
+            title: '5. Placenta Delivery (3rd Stage of Birth)',
+            desc: 'The uterus contracting right after baby is born to deliver the placenta.',
+            bg: '#FFE8F5'
+          }
+        ]
+      },
+      {
+        id: 'breastfeeding_weaning',
+        label: '6. Breastfeeding & Postpartum',
+        subtitle: 'Nursing, Weaning & Postpartum Cycle Return:',
+        items: [
+          {
+            id: 'breast_feeding',
+            title: 'Breast feeding',
+            desc: 'Mammary gland lobules blossom and produce warm milk carried through milk ducts to the nipple.',
+            bg: '#FFF3D1'
+          },
+          {
+            id: 'weaning',
+            title: 'Weaning',
+            desc: 'Gradually stopping breastfeeding as milk production winds down and mammary glands rest.',
+            bg: '#FFE8D6'
+          },
+          {
+            id: 'not_breast_feeding',
+            title: 'Not breast feeding',
+            desc: 'Breasts and milk glands return to their baseline non-lactating state after childbirth.',
+            bg: '#FFFFFF'
+          },
+          {
+            id: 'first_period_after_birth',
+            title: 'First period after birth',
+            desc: 'Ovulation and the monthly menstrual cycle restart after postpartum recovery.',
+            bg: '#FFFFFF'
+          }
+        ]
+      },
+      {
+        id: 'perimenopause_menopause',
+        label: '7. Perimenopause & Menopause',
+        subtitle: 'Early Hormone Shifts, Late Perimenopause & Menopause Milestones:',
+        items: [
+          {
+            id: 'early_perimenopause_shifts',
+            title: 'Early Perimenopause (Hormone Shifts)',
+            desc: 'Estrogen and progesterone starting to fluctuate; cycles may shorten by a few days (e.g., 24–25 days).',
+            bg: '#FFF9DB'
+          },
+          {
+            id: 'changing_period_flow',
+            title: 'Changing Period Flow',
+            desc: 'Periods naturally becoming slightly lighter or occasionally skipping a month as ovulation happens less often.',
+            bg: '#FFF0F6'
+          },
+          {
+            id: 'breast_tissue_softening',
+            title: 'Breast Tissue Softening',
+            desc: 'Mammary gland tissue gradually beginning to transition into softer fat tissue.',
+            bg: '#FFE8D6'
+          },
+          {
+            id: 'perimenopause',
+            title: 'Perimenopause Overview',
+            desc: 'The multi-year natural transition as ovaries gradually slow down egg release and estrogen production.',
+            bg: '#FFF7AE'
+          },
+          {
+            id: 'skipped_cycles_hot_flashes',
+            title: 'Skipped Cycles & Hot Flashes (Late Perimenopause)',
+            desc: 'Ovaries winding down egg release; months between periods.',
+            bg: '#FFEDD5'
+          },
+          {
+            id: 'final_menstrual_period',
+            title: 'Final Menstrual Period (12 Months Period-Free = Menopause)',
+            desc: 'The official milestone marking 1 full year without a period.',
+            bg: '#FEF08A'
+          },
+          {
+            id: 'ovarian_rest',
+            title: 'Ovarian Rest (End of Ovulation)',
+            desc: 'Ovaries retire from releasing eggs while still making gentle baseline hormones.',
+            bg: '#FEF3C7'
+          }
+        ]
+      },
+      {
+        id: 'post_menopause',
+        label: '8. Post-Menopause',
+        subtitle: 'Post-Menopause & Elder Wisdom Years Milestones:',
+        items: [
+          {
+            id: 'hormone_stabilization_55',
+            title: 'Hormone Stabilization (Post-Menopause Calm)',
+            desc: 'Cycle fluctuations and PMS/cramps are completely gone for good.',
+            bg: '#FEF9C3'
+          },
+          {
+            id: 'uterine_lining_rest_55',
+            title: 'Uterine & Uterine Lining Rest',
+            desc: 'The uterus and endometrium stay thin, calm, and resting without monthly shedding.',
+            bg: '#FFF0F6'
+          },
+          {
+            id: 'vaginal_skin_thinning_65',
+            title: 'Vaginal & Vulvar Skin Thinning (Natural Aging)',
+            desc: 'Inner/outer labia and vaginal canal naturally becoming drier and more delicate as estrogen stays low.',
+            bg: '#FFEDD5'
+          },
+          {
+            id: 'breast_gland_retirement_65',
+            title: 'Breast Gland Retirement',
+            desc: 'Milk glands fully retired and replaced by soft adipose tissue.',
+            bg: '#FFE8D6'
+          }
+        ]
+      }
+    ];
+
+    let activeNatCyclesTopicId = 'puberty';
+    let isNatCyclesSplitDrawerOpen = true;
+
+    function toggleNaturalCyclesSplitDrawerOpen(forceState, ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      isNatCyclesSplitDrawerOpen =
+        typeof forceState === 'boolean' ? forceState : !isNatCyclesSplitDrawerOpen;
+      const body = document.getElementById('nat-cycles-split-drawer-body');
+      const chev = document.getElementById('nat-cycles-split-drawer-chevron');
+      if (body) body.classList.toggle('hidden', !isNatCyclesSplitDrawerOpen);
+      if (chev) chev.textContent = isNatCyclesSplitDrawerOpen ? '▲' : '▼';
+    }
+    window.toggleNaturalCyclesSplitDrawerOpen = toggleNaturalCyclesSplitDrawerOpen;
+
+    function selectNatCyclesSplitTopic(topicId, ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      activeNatCyclesTopicId = topicId;
+      if (!isNatCyclesSplitDrawerOpen) {
+        toggleNaturalCyclesSplitDrawerOpen(true);
+      }
+      renderNaturalCyclesSplitPanel();
+    }
+    window.selectNatCyclesSplitTopic = selectNatCyclesSplitTopic;
+
+    function handleNatCyclesMiniAgeSlider(sliderVal) {
+      const pct = Math.max(0, Math.min(1, (Number(sliderVal) || 0) / 100));
+      setAgeDialPercent(pct, { scrollCarousel: false, instant: true });
+      const info = getAgeFromPercent(pct);
+      const lbl = document.getElementById('nat-cycles-mini-age-label');
+      if (lbl) lbl.textContent = `${trMyBodyPhrase('Body Age')}: ${info.age}`;
+    }
+    window.handleNatCyclesMiniAgeSlider = handleNatCyclesMiniAgeSlider;
+
+    function renderNaturalCyclesSplitPanel() {
+      const leftNav = document.getElementById('nat-cycles-left-topic-nav');
+      const rightStage = document.getElementById('nat-cycles-right-stage-cards');
+      if (!leftNav || !rightStage) return;
+
+      const activeIds = new Set(activeAgeFilters.map(f => f.id));
+      const curTopic =
+        NATURAL_CYCLES_SPLIT_TOPICS.find(t => t.id === activeNatCyclesTopicId) ||
+        NATURAL_CYCLES_SPLIT_TOPICS[0];
+
+      // Sync mini age readout
+      const ageInfo = getAgeFromPercent(currentAgePercent);
+      const miniLbl = document.getElementById('nat-cycles-mini-age-label');
+      if (miniLbl) miniLbl.textContent = `${trMyBodyPhrase('Body Age')}: ${ageInfo.age}`;
+      const miniSlider = document.getElementById('nat-cycles-mini-age-slider');
+      if (miniSlider) miniSlider.value = Math.round(currentAgePercent * 100);
+
+      // 1. Render Left Topic Menu (All 8 categories visible at once!)
+      leftNav.innerHTML = NATURAL_CYCLES_SPLIT_TOPICS.map(tp => {
+        const isCurrent = tp.id === curTopic.id;
+        const activeCount = tp.items.filter(it => activeIds.has(it.id)).length;
+        return `
+          <button
+            type="button"
+            onclick="selectNatCyclesSplitTopic('${tp.id}', event)"
+            class="w-full px-3 py-1.5 rounded-xl text-xs font-extrabold text-left flex items-center justify-between gap-2 transition cursor-pointer select-none ${
+              isCurrent
+                ? 'bg-[#9F133A] text-white shadow-xs'
+                : 'bg-white hover:bg-[#FFF0F6] text-[#2B2235] border border-[#EBD6E3]'
+            }"
+          >
+            <span class="truncate">${trMyBodyPhrase(tp.label)}</span>
+            <span class="inline-flex items-center gap-1 shrink-0">
+              ${
+                activeCount > 0
+                  ? `<span class="px-1.5 py-0.2 rounded-full ${
+                      isCurrent ? 'bg-white text-[#9F133A]' : 'bg-[#9F133A] text-white'
+                    } text-[9.5px] font-black">${activeCount}</span>`
+                  : ''
+              }
+              <span class="text-[11px]">${isCurrent ? '▾' : '▸'}</span>
+            </span>
+          </button>
+        `;
+      }).join('');
+
+      // 2. Render Right Step-by-Step Detail Cards for the Selected Topic
+      const cardsHtml = curTopic.items.map(it => {
+        const isAct = activeIds.has(it.id);
+        return `
+          <button
+            type="button"
+            onclick="toggleAgeFilterById('${it.id}', event)"
+            class="age-sketch-btn ${
+              isAct ? 'active-age-btn' : ''
+            } p-2.5 text-left flex flex-col justify-between gap-1 cursor-pointer transition"
+            style="background-color: ${isAct ? '#FEACEC' : (it.bg || '#FFFFFF')};"
+          >
+            <div class="w-full flex items-start justify-between gap-1.5">
+              <span class="text-xs font-extrabold text-[#2B2235] leading-snug">
+                ${trMyBodyPhrase(it.title)}${isAct ? ' ✓' : ''}
+              </span>
+              <span class="text-xs font-black text-[#9F133A] shrink-0">${isAct ? '✓' : '+'}</span>
+            </div>
+            ${
+              it.desc
+                ? `<span class="text-[10.5px] font-semibold text-[#7A1030] leading-snug">
+                     ${trMyBodyPhrase(it.desc)}
+                   </span>`
+                : ''
+            }
+          </button>
+        `;
+      }).join('');
+
+      rightStage.innerHTML = `
+        <div class="text-[11px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1">
+          ${trMyBodyPhrase(curTopic.subtitle)}
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
+          ${cardsHtml}
+        </div>
+      `;
+    }
+
     function renderAgeCarouselColumns() {
+      if (typeof renderNaturalCyclesSplitPanel === 'function') {
+        renderNaturalCyclesSplitPanel();
+      }
       const colsContainer = document.getElementById('age-carousel-columns');
       if (!colsContainer) return;
       const isNaturalCyclesOnly = activeTopModeTab === 'natural_cycles';
+      const isUserBodyMode = activeTopModeTab === 'user_body';
+      const includeNaturalMilestonesInCarousel = isNaturalCyclesOnly || isUserBodyMode;
       const naturalCyclesExcludedStandalonePresets = new Set([
         'fibroids',
         'ovarian_cyst',
@@ -8632,14 +9124,14 @@
         const renderedGroups = new Set();
 
         for (const btn of b.buttons) {
-          if (!isNaturalCyclesOnly && btn.naturalCyclesOnly) {
+          if (!includeNaturalMilestonesInCarousel && btn.naturalCyclesOnly) {
             continue;
           }
-          // If this button belongs to a Format A parent category group (e.g. Pregnancy, Birth, Contraception, Pregnancy loss, Period & Cycle)
+          // If this button belongs to a Format A parent category group (e.g. Pregnancy, Birth, Contraception, Pregnancy loss, Period & Cycle, Puberty, Breastfeeding, Menopause, etc.)
           const effectiveGroupId =
             btn.parentGroup &&
             PARENT_CATEGORY_CONFIG[btn.parentGroup] &&
-            (isNaturalCyclesOnly || !PARENT_CATEGORY_CONFIG[btn.parentGroup].naturalCyclesOnlyGroup)
+            (includeNaturalMilestonesInCarousel || !PARENT_CATEGORY_CONFIG[btn.parentGroup].naturalCyclesOnlyGroup)
               ? btn.parentGroup
               : null;
 
@@ -8655,7 +9147,7 @@
 
             const cfg = PARENT_CATEGORY_CONFIG[grpId];
             const groupButtons = b.buttons.filter(
-              x => x.parentGroup === grpId && (isNaturalCyclesOnly || !x.naturalCyclesOnly)
+              x => x.parentGroup === grpId && (includeNaturalMilestonesInCarousel || !x.naturalCyclesOnly)
             );
             const stageButtons = groupButtons.filter(
               x => !x.isComplication && !(isNaturalCyclesOnly && x.id === 'still_birth')
@@ -8679,10 +9171,10 @@
             let flyoutHtml = '';
             if (isFlyoutOpen) {
               const hasCustomInlineSectionHeaders =
-                isNaturalCyclesOnly && stageButtons.some(x => x.sectionHeaderNatOnly);
+                includeNaturalMilestonesInCarousel && stageButtons.some(x => x.sectionHeaderNatOnly);
               const stageListHtml = stageButtons.map(stBtn => {
                 const inlineHeaderHtml =
-                  isNaturalCyclesOnly && stBtn.sectionHeaderNatOnly
+                  includeNaturalMilestonesInCarousel && stBtn.sectionHeaderNatOnly
                     ? `<div class="text-[10px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1 mt-1 first:mt-0">
                          ${stBtn.sectionHeaderNatOnly}
                        </div>`
@@ -9051,6 +9543,9 @@
 
       renderAgeMeterTicks();
       renderAgeCarouselColumns();
+      if (typeof renderNaturalCyclesSplitPanel === 'function') {
+        renderNaturalCyclesSplitPanel();
+      }
       updateAttachedBadge();
 
       if (options.scrollCarousel) {
@@ -9093,6 +9588,9 @@
       }
       renderActiveAgeFilters();
       renderAgeCarouselColumns();
+      if (typeof renderNaturalCyclesSplitPanel === 'function') {
+        renderNaturalCyclesSplitPanel();
+      }
       applyCombinedAgeFilters();
       updateAttachedBadge();
     }
@@ -9102,6 +9600,9 @@
       activeAgeFilters = activeAgeFilters.filter(f => f.id !== btnId);
       renderActiveAgeFilters();
       renderAgeCarouselColumns();
+      if (typeof renderNaturalCyclesSplitPanel === 'function') {
+        renderNaturalCyclesSplitPanel();
+      }
       applyCombinedAgeFilters();
       updateAttachedBadge();
     }
@@ -9110,6 +9611,9 @@
       activeAgeFilters = [];
       renderActiveAgeFilters();
       renderAgeCarouselColumns();
+      if (typeof renderNaturalCyclesSplitPanel === 'function') {
+        renderNaturalCyclesSplitPanel();
+      }
       applyCombinedAgeFilters();
       updateAttachedBadge();
     }

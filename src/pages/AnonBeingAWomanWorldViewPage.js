@@ -1,6 +1,6 @@
 import React from 'https://esm.sh/react@18.3.1';
-import BeingAWomanInHomePage from './BeingAWomanInHomePage.js?v=370';
-import { getBeingAWomanContent } from '../data/beingAWomanData.js?v=370';
+import BeingAWomanInHomePage from './BeingAWomanInHomePage.js?v=371';
+import { getBeingAWomanContent } from '../data/beingAWomanData.js?v=371';
 
 const h = React.createElement;
 

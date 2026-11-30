@@ -1,5 +1,5 @@
 import React from 'https://esm.sh/react@18.3.1';
-import { SmartSearchBtn1 } from './SmartSearchBtn1.js?v=359';
+import { SmartSearchBtn1 } from './SmartSearchBtn1.js?v=360';
 
 const h = React.createElement;
 
@@ -48,7 +48,7 @@ export default function MyBodyandHealthHomePage1({
       })
     ),
 
-    // Equal-Sized 10 Buttons Directly on Page (2x5 Grid)
+    // 2 Full-Width Hero Buttons on Top (My Body, My Future) + 6 Remaining Buttons in 2-Column Grid Below, with Smooth Dark Red -> Raspberry Ombré
     h(
       'div',
       {
@@ -56,19 +56,21 @@ export default function MyBodyandHealthHomePage1({
       },
       educationTableButtons.map((btn) => {
         const baseBg =
-          btn.shade === 'lighter'
+          btn.background ||
+          (btn.shade === 'lighter'
             ? 'linear-gradient(135deg, #CF366C 0%, #EA689A 100%)'
             : btn.shade === 'darker'
             ? 'linear-gradient(135deg, #6E0926 0%, #8F1034 100%)'
-            : 'linear-gradient(135deg, #9F133A 0%, #CF366C 100%)';
+            : 'linear-gradient(135deg, #9F133A 0%, #CF366C 100%)');
         return h(
           'button',
           {
             key: btn.id,
             type: 'button',
             onClick: () => setEducationPage(btn.page),
-            className:
-              'w-full h-16 sm:h-20 px-4 py-2 rounded-2xl text-xs sm:text-sm font-bold transition text-center flex items-center justify-center shadow-md cursor-pointer leading-snug',
+            className: `${
+              btn.fullWidth ? 'col-span-2 ' : ''
+            }w-full h-16 sm:h-20 px-4 py-2 rounded-2xl text-xs sm:text-sm font-bold transition hover:scale-[1.008] hover:shadow-lg text-center flex items-center justify-center shadow-md cursor-pointer leading-snug`,
             style: {
               background: baseBg,
               color: '#FFFFFF',

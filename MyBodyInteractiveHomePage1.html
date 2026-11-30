@@ -5125,107 +5125,63 @@
     }
 
     function buildSkinContouredGroupedBlistersSVG(cx, cy, scale, bgSkinHex, contourAngleDeg = -18, uid = 'b1') {
-      // Renders anatomical, skin-contoured grouped herpes vesicles that look molded/tattooed onto the rounded 3D skin surface:
-      // - ZERO black middles and ZERO flower petals!
-      // - Features a soft erythematous (inflamed red/rose) rash flush blended into the skin along the rounded anatomical contour angle,
-      //   plus stretched oval/teardrop translucent fluid blisters with 3D curved skin highlights and adaptive skin-tone contrast!
+      // Uses ONLY the user's exact uploaded lesion illustrations (herpes_user_lesion_1.png, herpes_user_lesion_2.png, herpes_user_lesion_3.png),
+      // with solid white centers (no black middles!) and contoured to the curved skin crease (matching the user's 4-skin-tone reference sheet)
+      // so the lesions look naturally attached to the rounded skin surface!
       const { r, g, b } = parseHexToRgbObj(bgSkinHex);
       const lum = 0.299 * r + 0.587 * g + 0.114 * b;
-      const isDarkOrMedSkin = lum < 162;
+      const isDarkOrMedSkin = lum < 145;
 
-      const rashFlushCore   = isDarkOrMedSkin ? '#FF2E63' : '#E11D48';
-      const rashFlushEdge   = isDarkOrMedSkin ? '#FB7185' : '#FDA4AF';
-      const vesicleRimCol   = isDarkOrMedSkin ? '#FF3366' : '#BE123C';
-      const vesicleOuterHalo = isDarkOrMedSkin ? 'rgba(255, 232, 240, 0.72)' : 'rgba(159, 18, 57, 0.42)';
-      const domeTopCol      = isDarkOrMedSkin ? '#FFF5F7' : '#FFF0F3';
-      const domeBaseCol     = isDarkOrMedSkin ? '#FDA4AF' : '#FB7185';
-      const gradIdRash      = `herpes-rash-flush-${uid}`;
-      const gradIdDome      = `herpes-vesicle-dome-${uid}`;
+      // Skin crease contour color (a natural shade darker than the underlying skin, matching the curved crease line in the user's reference sheet)
+      const crR = Math.max(18, Math.round(r * 0.68));
+      const crG = Math.max(12, Math.round(g * 0.64));
+      const crB = Math.max(10, Math.round(b * 0.62));
+      const skinCreaseColor = `rgb(${crR}, ${crG}, ${crB})`;
 
-      // 8 contiguous, skin-stretched oval fluid vesicles following the curved contour of the labia / skin (no black centers!)
-      const vesicles = [
-        { dx: -3.2, dy: -4.2, rx: 1.95, ry: 1.38, rot: -18 },
-        { dx:  1.2, dy: -4.6, rx: 2.10, ry: 1.45, rot:   8 },
-        { dx: -0.8, dy: -1.6, rx: 2.35, ry: 1.62, rot: -10 },
-        { dx:  3.4, dy: -1.5, rx: 1.95, ry: 1.38, rot:  16 },
-        { dx: -3.9, dy:  0.8, rx: 2.05, ry: 1.42, rot: -22 },
-        { dx:  0.6, dy:  1.7, rx: 2.25, ry: 1.56, rot:  -6 },
-        { dx:  4.1, dy:  1.9, rx: 1.80, ry: 1.28, rot:  20 },
-        { dx: -1.4, dy:  4.2, rx: 2.05, ry: 1.42, rot: -12 },
-        { dx:  2.0, dy:  4.4, rx: 1.75, ry: 1.25, rot:  10 }
-      ];
+      let assetFile = 'herpes_user_lesion_1.png';
+      let skewXDeg  = -7;
+      let scaleX    = 0.94;
+      let scaleY    = 1.04;
+      if (uid === 'vag-bot') {
+        assetFile = 'herpes_user_lesion_2.png';
+        skewXDeg  = 3;
+        scaleX    = 1.02;
+        scaleY    = 0.96;
+      } else if (uid === 'lips-top' || uid === 'male-shaft') {
+        assetFile = 'herpes_user_lesion_3.png';
+        skewXDeg  = -5;
+        scaleX    = 0.96;
+        scaleY    = 1.00;
+      }
 
-      const vesiclesSvg = vesicles.map(v => `
-        <g transform="translate(${v.dx}, ${v.dy}) rotate(${v.rot})">
-          <!-- Soft Skin-Merged Inflamed Erythematous Halo (blends blister edge into the skin while keeping high contrast) -->
-          <ellipse
-            cx="0"
-            cy="0.15"
-            rx="${(v.rx + 0.55).toFixed(2)}"
-            ry="${(v.ry + 0.45).toFixed(2)}"
-            fill="none"
-            stroke="${vesicleOuterHalo}"
-            stroke-width="0.65"
-          />
-          <!-- Stretched Oval Fluid Blister Dome Molded Along the Rounded Skin Contour (NO black centers!) -->
-          <ellipse
-            cx="0"
-            cy="0"
-            rx="${v.rx}"
-            ry="${v.ry}"
-            fill="url(#${gradIdDome})"
-            stroke="${vesicleRimCol}"
-            stroke-width="0.62"
-          />
-          <!-- Inner Translucent Serous Fluid Sheen (Warm Pearly Rose-Cream, never black) -->
-          <ellipse
-            cx="-0.15"
-            cy="-0.12"
-            rx="${(v.rx * 0.58).toFixed(2)}"
-            ry="${(v.ry * 0.54).toFixed(2)}"
-            fill="${domeTopCol}"
-            opacity="0.88"
-          />
-          <!-- 3D Curved Skin Specular Highlight Arc Along Upper Contour of Blister -->
-          <path
-            d="M ${(-v.rx * 0.55).toFixed(2)} ${(-v.ry * 0.22).toFixed(2)} Q 0 ${(-v.ry * 0.72).toFixed(2)} ${(v.rx * 0.48).toFixed(2)} ${(-v.ry * 0.25).toFixed(2)}"
-            fill="none"
-            stroke="#FFFFFF"
-            stroke-width="0.42"
-            stroke-linecap="round"
-            stroke-opacity="0.92"
-          />
-        </g>
-      `).join('');
+      const contrastFilterStyle = isDarkOrMedSkin
+        ? 'filter: brightness(1.05) contrast(1.04);'
+        : '';
 
       return `
         <g transform="translate(${cx}, ${cy}) rotate(${contourAngleDeg}) scale(${scale})" class="skin-contoured-grouped-blisters">
-          <defs>
-            <radialGradient id="${gradIdRash}" cx="50%" cy="50%" r="50%">
-              <stop offset="0%" stop-color="${rashFlushCore}" stop-opacity="${isDarkOrMedSkin ? '0.62' : '0.46'}" />
-              <stop offset="62%" stop-color="${rashFlushEdge}" stop-opacity="${isDarkOrMedSkin ? '0.38' : '0.26'}" />
-              <stop offset="100%" stop-color="${rashFlushEdge}" stop-opacity="0" />
-            </radialGradient>
-            <radialGradient id="${gradIdDome}" cx="38%" cy="34%" r="68%">
-              <stop offset="0%" stop-color="${domeTopCol}" />
-              <stop offset="58%" stop-color="${domeBaseCol}" />
-              <stop offset="100%" stop-color="${vesicleRimCol}" />
-            </radialGradient>
-          </defs>
-
-          <!-- Underlying Inflamed Skin Erythema Patch (molds the blister cluster into the rounded skin like a tattoo/rash) -->
-          <ellipse cx="0" cy="0" rx="8.2" ry="7.6" fill="url(#${gradIdRash})" />
-          <!-- Subtle 3D Skin-Fold Curvature Line Passing Through the Rash Base so it wraps naturally with the rounded anatomy -->
+          <!-- Curved Anatomical Skin-Fold Crease Line (Matches the curved skin crease in the user's 4-skin-tone reference drawing!) -->
           <path
-            d="M -3.5 -5.8 Q 1.2 0 -2.6 5.8"
+            d="M -9.2 -1.8 Q -1.2 4.6 8.8 0.6"
             fill="none"
-            stroke="${vesicleRimCol}"
-            stroke-width="0.45"
-            stroke-opacity="0.35"
+            stroke="${skinCreaseColor}"
+            stroke-width="0.65"
             stroke-linecap="round"
+            stroke-opacity="0.62"
           />
 
-          ${vesiclesSvg}
+          <!-- User's Exact Uploaded Lesion Illustration Fitted & Contorted to the Rounded Skin Fold -->
+          <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
+            <image
+              href="./assets/skin_symptoms/${assetFile}?v=344"
+              x="-8.6"
+              y="-8.6"
+              width="17.2"
+              height="17.2"
+              style="${contrastFilterStyle}"
+              preserveAspectRatio="xMidYMid meet"
+            />
+          </g>
         </g>
       `;
     }
@@ -5773,7 +5729,7 @@
       }
 
       const tlTarget = code === 'prs' ? 'fa' : code === 'rhg' ? 'bn' : code;
-      const cacheKey = `fempowher_mybody_organs_i18n_v343_${tlTarget}`;
+      const cacheKey = `fempowher_mybody_organs_i18n_v344_${tlTarget}`;
       try {
         const cached = localStorage.getItem(cacheKey);
         if (cached) {

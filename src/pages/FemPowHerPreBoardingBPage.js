@@ -8,7 +8,7 @@ import {
   UI_TEXT,
   isRtlLanguage,
   cleanBackLabel
-} from '../data/translations.js?v=376';
+} from '../data/translations.js?v=377';
 
 const h = React.createElement;
 

@@ -781,103 +781,158 @@
         </div>
       </div>
 
-      <!-- Bubble 3: Selected Organ Sliders (Horizontal Stretch through Programmatic JS Hook) -->
-      <div class="bg-white border-2 border-[#F3C8DA] rounded-3xl p-4 sm:p-5 shadow-md space-y-4">
-        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border,#e5dce8)] pb-3">
-          <div class="flex flex-wrap items-center gap-2.5">
-            <span id="settings-inspector-swatch" class="w-4 h-4 rounded-full border border-black/30 inline-block shrink-0"></span>
-            <h3 id="settings-inspector-title" class="text-sm sm:text-base font-extrabold text-[#2B2235]">
-              Uterine Lining
-            </h3>
-            <select
-              id="settings-organ-selector"
-              onchange="selectOrganFromSettingsPage(this.value)"
-              class="ml-1 px-2.5 py-1 rounded-xl border border-[#CF366C]/50 bg-[#FFF6FA] text-xs font-extrabold text-[#9F133A] cursor-pointer focus:outline-none"
-              title="Choose which organ to adjust"
-            ></select>
-          </div>
-          <button onclick="resetSelectedOrgan()" class="px-3 py-1 rounded-lg border border-[#CF366C]/40 bg-[#FFF0F6] text-xs font-extrabold text-[#9F133A] hover:bg-[#FEACEC]/40 transition cursor-pointer">
-            Reset Part
-          </button>
-        </div>
-
-        <!-- Sliders for Size, Stretch, Wilt/Morph, Position, Highlighter Color & Opacity -->
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
-          <div class="space-y-3">
-            <div>
-              <div class="flex justify-between font-semibold mb-1">
-                <span>Horizontal Stretch (Scale X)</span>
-                <span id="val-scaleX">1.00x</span>
-              </div>
-              <input type="range" id="ctrl-scaleX" min="0.45" max="2.10" step="0.02" value="1.00" class="w-full" oninput="updateSelectedFromControls()" />
-            </div>
-
-            <div>
-              <div class="flex justify-between font-semibold mb-1">
-                <span>Vertical Stretch (Scale Y)</span>
-                <span id="val-scaleY">1.00x</span>
-              </div>
-              <input type="range" id="ctrl-scaleY" min="0.45" max="2.10" step="0.02" value="1.00" class="w-full" oninput="updateSelectedFromControls()" />
-            </div>
-
-            <div>
-              <div class="flex justify-between font-semibold mb-1">
-                <span id="label-morph">Wilt / Blossom / Thickness</span>
-                <span id="val-morph">0%</span>
-              </div>
-              <input type="range" id="ctrl-morph" min="-100" max="100" step="2" value="0" class="w-full" oninput="updateSelectedFromControls()" />
-            </div>
-          </div>
-
-          <div class="space-y-3">
-            <div class="grid grid-cols-2 gap-2">
-              <div>
-                <div class="flex justify-between font-semibold mb-1">
-                  <span>Move X</span>
-                  <span id="val-dx">0px</span>
+      <!-- Bubble 3: Collapsible Dropdown Bubble in My Settings — "Anatomy Map Settings" -> "Organ Buttons" -->
+      <div
+        id="AnatomyMapSettingsSection1"
+        data-piece-name="AnatomyMapSettingsSection1"
+        class="bg-white border-2 border-[#CF366C] rounded-3xl p-4 sm:p-5 shadow-md transition-all"
+      >
+        <button
+          type="button"
+          onclick="toggleAnatomyMapSettingsDropdown(event)"
+          class="w-full flex items-center justify-between gap-2 text-left cursor-pointer select-none"
+        >
+          <span
+            id="mybody-anatomy-map-settings-title"
+            class="text-sm sm:text-base font-extrabold text-[#9F133A]"
+          >
+            Anatomy Map Settings
+          </span>
+          <span
+            id="anatomy-map-settings-dropdown-chevron"
+            class="text-xs font-black text-[#9F133A] transition-transform duration-150"
+          >
+            ▼
+          </span>
+        </button>
+        <div
+          id="anatomy-map-settings-dropdown-body"
+          class="hidden mt-3.5 pt-3.5 border-t border-[#F3C8DA] space-y-3"
+        >
+          <!-- Nested Dropdown: Organ Buttons (Selected Organ Sliders — Horizontal Stretch through Programmatic JS Hook) -->
+          <div class="bg-[#FFF6FA] border-2 border-[#F3C8DA] rounded-2xl p-3.5 sm:p-4 transition-all">
+            <button
+              type="button"
+              onclick="toggleAnatomyMapSubDropdown('organ_buttons', event)"
+              class="w-full flex items-center justify-between gap-2 text-left cursor-pointer select-none"
+            >
+              <span
+                id="mybody-anatomy-map-sub-organ-buttons-title"
+                class="text-xs sm:text-sm font-extrabold text-[#2B2235]"
+              >
+                Organ Buttons
+              </span>
+              <span
+                id="anatomy-map-sub-organ_buttons-chevron"
+                class="text-[11px] font-black text-[#9F133A] transition-transform duration-150"
+              >
+                ▼
+              </span>
+            </button>
+            <div
+              id="anatomy-map-sub-organ_buttons-body"
+              class="hidden mt-3.5 pt-3.5 border-t border-[#F3C8DA]"
+            >
+              <div class="bg-white border-2 border-[#F3C8DA] rounded-2xl p-3.5 sm:p-4 shadow-2xs space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border,#e5dce8)] pb-3">
+                  <div class="flex flex-wrap items-center gap-2.5">
+                    <span id="settings-inspector-swatch" class="w-4 h-4 rounded-full border border-black/30 inline-block shrink-0"></span>
+                    <h3 id="settings-inspector-title" class="text-sm sm:text-base font-extrabold text-[#2B2235]">
+                      Uterine Lining
+                    </h3>
+                    <select
+                      id="settings-organ-selector"
+                      onchange="selectOrganFromSettingsPage(this.value)"
+                      class="ml-1 px-2.5 py-1 rounded-xl border border-[#CF366C]/50 bg-[#FFF6FA] text-xs font-extrabold text-[#9F133A] cursor-pointer focus:outline-none"
+                      title="Choose which organ to adjust"
+                    ></select>
+                  </div>
+                  <button onclick="resetSelectedOrgan()" class="px-3 py-1 rounded-lg border border-[#CF366C]/40 bg-[#FFF0F6] text-xs font-extrabold text-[#9F133A] hover:bg-[#FEACEC]/40 transition cursor-pointer">
+                    Reset Part
+                  </button>
                 </div>
-                <input type="range" id="ctrl-dx" min="-120" max="120" step="1" value="0" class="w-full" oninput="updateSelectedFromControls()" />
-              </div>
-              <div>
-                <div class="flex justify-between font-semibold mb-1">
-                  <span>Move Y</span>
-                  <span id="val-dy">0px</span>
-                </div>
-                <input type="range" id="ctrl-dy" min="-120" max="120" step="1" value="0" class="w-full" oninput="updateSelectedFromControls()" />
-              </div>
-            </div>
 
-            <div>
-              <div class="flex justify-between font-semibold mb-1">
-                <span>Rotation</span>
-                <span id="val-rot">0°</span>
-              </div>
-              <input type="range" id="ctrl-rot" min="-45" max="45" step="1" value="0" class="w-full" oninput="updateSelectedFromControls()" />
-            </div>
+                <!-- Sliders for Size, Stretch, Wilt/Morph, Position, Highlighter Color & Opacity -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+                  <div class="space-y-3">
+                    <div>
+                      <div class="flex justify-between font-semibold mb-1">
+                        <span>Horizontal Stretch (Scale X)</span>
+                        <span id="val-scaleX">1.00x</span>
+                      </div>
+                      <input type="range" id="ctrl-scaleX" min="0.45" max="2.10" step="0.02" value="1.00" class="w-full" oninput="updateSelectedFromControls()" />
+                    </div>
 
-            <div class="pt-2 border-t border-[var(--border,#e5dce8)] grid grid-cols-2 gap-3 items-center">
-              <div>
-                <label class="block font-semibold mb-1">Highlighter Color</label>
-                <input type="color" id="ctrl-color" value="#d90429" class="w-full h-8 rounded cursor-pointer border border-[var(--border,#e5dce8)]" oninput="updateSelectedFromControls()" />
-              </div>
-              <div>
-                <div class="flex justify-between font-semibold mb-1">
-                  <span>Translucency</span>
-                  <span id="val-opacity">54%</span>
+                    <div>
+                      <div class="flex justify-between font-semibold mb-1">
+                        <span>Vertical Stretch (Scale Y)</span>
+                        <span id="val-scaleY">1.00x</span>
+                      </div>
+                      <input type="range" id="ctrl-scaleY" min="0.45" max="2.10" step="0.02" value="1.00" class="w-full" oninput="updateSelectedFromControls()" />
+                    </div>
+
+                    <div>
+                      <div class="flex justify-between font-semibold mb-1">
+                        <span id="label-morph">Wilt / Blossom / Thickness</span>
+                        <span id="val-morph">0%</span>
+                      </div>
+                      <input type="range" id="ctrl-morph" min="-100" max="100" step="2" value="0" class="w-full" oninput="updateSelectedFromControls()" />
+                    </div>
+                  </div>
+
+                  <div class="space-y-3">
+                    <div class="grid grid-cols-2 gap-2">
+                      <div>
+                        <div class="flex justify-between font-semibold mb-1">
+                          <span>Move X</span>
+                          <span id="val-dx">0px</span>
+                        </div>
+                        <input type="range" id="ctrl-dx" min="-120" max="120" step="1" value="0" class="w-full" oninput="updateSelectedFromControls()" />
+                      </div>
+                      <div>
+                        <div class="flex justify-between font-semibold mb-1">
+                          <span>Move Y</span>
+                          <span id="val-dy">0px</span>
+                        </div>
+                        <input type="range" id="ctrl-dy" min="-120" max="120" step="1" value="0" class="w-full" oninput="updateSelectedFromControls()" />
+                      </div>
+                    </div>
+
+                    <div>
+                      <div class="flex justify-between font-semibold mb-1">
+                        <span>Rotation</span>
+                        <span id="val-rot">0°</span>
+                      </div>
+                      <input type="range" id="ctrl-rot" min="-45" max="45" step="1" value="0" class="w-full" oninput="updateSelectedFromControls()" />
+                    </div>
+
+                    <div class="pt-2 border-t border-[var(--border,#e5dce8)] grid grid-cols-2 gap-3 items-center">
+                      <div>
+                        <label class="block font-semibold mb-1">Highlighter Color</label>
+                        <input type="color" id="ctrl-color" value="#d90429" class="w-full h-8 rounded cursor-pointer border border-[var(--border,#e5dce8)]" oninput="updateSelectedFromControls()" />
+                      </div>
+                      <div>
+                        <div class="flex justify-between font-semibold mb-1">
+                          <span>Translucency</span>
+                          <span id="val-opacity">54%</span>
+                        </div>
+                        <input type="range" id="ctrl-opacity" min="0.15" max="0.92" step="0.02" value="0.54" class="w-full" oninput="updateSelectedFromControls()" />
+                      </div>
+                    </div>
+                  </div>
                 </div>
-                <input type="range" id="ctrl-opacity" min="0.15" max="0.92" step="0.02" value="0.54" class="w-full" oninput="updateSelectedFromControls()" />
+
+                <div class="pt-2 border-t border-[var(--border,#e5dce8)]">
+                  <div class="text-xs font-semibold text-[var(--muted-foreground,#6e5d78)] mb-1">
+                    Programmatic JS Hook:
+                  </div>
+                  <code id="code-preview" class="block text-xs bg-black/5 p-2 rounded-lg font-mono break-all">
+                    ReproductiveModel.setOrgan('endometrium', { scaleX: 1, scaleY: 1, morph: 0 })
+                  </code>
+                </div>
               </div>
             </div>
           </div>
-        </div>
-
-        <div class="pt-2 border-t border-[var(--border,#e5dce8)]">
-          <div class="text-xs font-semibold text-[var(--muted-foreground,#6e5d78)] mb-1">
-            Programmatic JS Hook:
-          </div>
-          <code id="code-preview" class="block text-xs bg-black/5 p-2 rounded-lg font-mono break-all">
-            ReproductiveModel.setOrgan('endometrium', { scaleX: 1, scaleY: 1, morph: 0 })
-          </code>
         </div>
       </div>
 
@@ -6727,7 +6782,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=376"
+              href="./assets/skin_symptoms/${assetFile}?v=377"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -8173,6 +8228,32 @@
     }
     window.HowItLooksStyle1 = renderHowItMayLookWidget;
 
+    let isAnatomyMapSettingsDropdownOpen = false;
+    const openAnatomyMapSubDropdowns = {
+      organ_buttons: false
+    };
+
+    function toggleAnatomyMapSettingsDropdown(ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      isAnatomyMapSettingsDropdownOpen = !isAnatomyMapSettingsDropdownOpen;
+      const body = document.getElementById('anatomy-map-settings-dropdown-body');
+      const chev = document.getElementById('anatomy-map-settings-dropdown-chevron');
+      if (body) body.classList.toggle('hidden', !isAnatomyMapSettingsDropdownOpen);
+      if (chev) chev.textContent = isAnatomyMapSettingsDropdownOpen ? '▲' : '▼';
+    }
+    window.toggleAnatomyMapSettingsDropdown = toggleAnatomyMapSettingsDropdown;
+
+    function toggleAnatomyMapSubDropdown(subKey, ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      openAnatomyMapSubDropdowns[subKey] = !openAnatomyMapSubDropdowns[subKey];
+      const isOpen = !!openAnatomyMapSubDropdowns[subKey];
+      const body = document.getElementById(`anatomy-map-sub-${subKey}-body`);
+      const chev = document.getElementById(`anatomy-map-sub-${subKey}-chevron`);
+      if (body) body.classList.toggle('hidden', !isOpen);
+      if (chev) chev.textContent = isOpen ? '▲' : '▼';
+    }
+    window.toggleAnatomyMapSubDropdown = toggleAnatomyMapSubDropdown;
+
     function toggleFeelLookSettingsDropdown(ev) {
       if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
       isFeelAndLookSettingsDropdownOpen = !isFeelAndLookSettingsDropdownOpen;
@@ -8212,6 +8293,12 @@
 
       const lookTitleEl = document.getElementById('mybody-how-it-may-look-title');
       if (lookTitleEl) lookTitleEl.textContent = trMyBodyPhrase('Up Close');
+
+      const anatomyMapSettingsTitleEl = document.getElementById('mybody-anatomy-map-settings-title');
+      if (anatomyMapSettingsTitleEl) anatomyMapSettingsTitleEl.textContent = trMyBodyPhrase('Anatomy Map Settings');
+
+      const organButtonsSubTitleEl = document.getElementById('mybody-anatomy-map-sub-organ-buttons-title');
+      if (organButtonsSubTitleEl) organButtonsSubTitleEl.textContent = trMyBodyPhrase('Organ Buttons');
 
       const feelLookSettingsTitleEl = document.getElementById('mybody-how-it-may-feel-and-look-settings-title');
       if (feelLookSettingsTitleEl) feelLookSettingsTitleEl.textContent = trMyBodyPhrase('How it May Feel + Look Settings');

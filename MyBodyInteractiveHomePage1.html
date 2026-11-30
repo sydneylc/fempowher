@@ -2015,12 +2015,13 @@
       const oy = opts.oy !== undefined ? opts.oy : -1.2;
       const whiteMix = opts.whiteMix !== undefined ? opts.whiteMix : 0.85;
       const lightInsideCol = mixWithWhite(baseCol, whiteMix);
+      const fillRuleAttr = opts.fillRule ? ` fill-rule="${opts.fillRule}"` : '';
 
       return `
         <!-- 1. Much Lighter (Almost-White) Interior Fill of the Same Color -->
-        <path d="${pathData}" fill="${lightInsideCol}" fill-opacity="0.96" />
+        <path d="${pathData}" fill="${lightInsideCol}" fill-opacity="0.96"${fillRuleAttr} />
         <!-- 2. Soft Offset Pastel Wash -->
-        <path d="${pathData}" fill="${baseCol}" fill-opacity="${(opacity * 0.16).toFixed(2)}" transform="translate(${ox}, ${oy})" />
+        <path d="${pathData}" fill="${baseCol}" fill-opacity="${(opacity * 0.16).toFixed(2)}"${fillRuleAttr} transform="translate(${ox}, ${oy})" />
         <!-- 3. Colored Highlighter Band Highlighting the Black Outline -->
         <path d="${pathData}" fill="none" stroke="${baseCol}" stroke-width="${(strokeW * 4.2).toFixed(1)}" stroke-opacity="${Math.min(0.88, opacity * 0.78).toFixed(2)}" stroke-linecap="round" stroke-linejoin="round" transform="translate(${(ox * 0.4).toFixed(1)}, ${(oy * 0.4).toFixed(1)})" />
         <!-- 4. Deeper Rim Highlighter Accent Along Outline -->
@@ -2665,11 +2666,19 @@
       `;
 
       let endoMarkup = '';
+      let innerCavityUterusMarkup = '';
       if (hasActivePreset('hysterectomy')) {
         endoMarkup += `<path d="${endoOuterPath}" fill="none" stroke="#D61F3C" stroke-opacity="0.22" stroke-width="1.8" stroke-dasharray="5,5" />`;
       } else {
-        endoMarkup += highlighterGroup('endometrium', endoOuterPath, { strokeW: 2.8, whiteMix: 0.78 });
-        endoMarkup += highlighterGroup('endometrium', cavityPath, { fill: '#FF758F', rim: '#D61F3C', opacity: 0.78, strokeW: 2.2, whiteMix: 0.90 });
+        // Uterine Lining ('endometrium') is ONLY the hollow outer rim ring between endoOuterPath and cavityPath (fill-rule="evenodd")!
+        const endoRingPath = `${endoOuterPath} ${cavityPath}`;
+        endoMarkup += highlighterGroup('endometrium', endoRingPath, { strokeW: 2.4, whiteMix: 0.76, fillRule: 'evenodd' });
+
+        // The inner cavity itself belongs to the Uterus ('uterus') so clicking inside the cavity selects Uterus!
+        const cavFillCol = mixWithWhite('#FF758F', 0.90);
+        innerCavityUterusMarkup = `
+          <path d="${cavityPath}" fill="${cavFillCol}" fill-opacity="0.94" />
+        `;
       }
 
       // If IUD insertions selected: render warm golden-orange cartoon T-shaped IUD inside uterine cavity
@@ -2694,6 +2703,9 @@
       if (hasActivePreset(['menstruation', 'first_period', 'first_period_after_birth', 'actively_losing_pregnancy', 'pregnancy_loss', 'after_pregnancy_loss'])) {
         endoMarkup += highlighterGroup('endometrium', `M -6 95 C -6 87, 0 82, 0 82 C 0 82, 6 87, 6 95 A 6 6 0 1 1 -6 95 Z`, { fill: '#D90429', rim: '#9E0B28', opacity: 0.90, strokeW: 1.8, whiteMix: 0.65 });
         endoMarkup += highlighterGroup('endometrium', `M -5 148 C -5 141, 0 136, 0 136 C 0 136, 5 141, 5 148 A 5 5 0 1 1 -5 148 Z`, { fill: '#D90429', rim: '#9E0B28', opacity: 0.90, strokeW: 1.8, whiteMix: 0.65 });
+      }
+      if (innerCavityUterusMarkup) {
+        html += `<g class="organ-btn ${selectedOrgan === 'uterus' ? 'selected-organ' : ''}" data-organ="uterus" onclick="selectOrgan('uterus', event)" transform="${organTransformAttr('endometrium', 0, (utTopY + utBotY) * 0.5)}">${innerCavityUterusMarkup}</g>`;
       }
       html += `<g class="organ-btn ${selectedOrgan === 'endometrium' ? 'selected-organ' : ''}" data-organ="endometrium" onclick="selectOrgan('endometrium', event)" transform="${organTransformAttr('endometrium', 0, (utTopY + utBotY) * 0.5)}">${endoMarkup}</g>`;
 
@@ -5351,7 +5363,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=354"
+              href="./assets/skin_symptoms/${assetFile}?v=355"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -5827,9 +5839,13 @@
           />
           <path
             onclick="selectOrgan('endometrium', event)"
-            d="M -4.5 197 L 4.5 197 L 0 210 Z"
-            fill="${hi('endometrium', '#D61F3C')}"
-            opacity="0.88"
+            d="M -4.8 197 L 4.8 197 L 0 210 Z"
+            fill="none"
+            stroke="${hi('endometrium', '#D61F3C')}"
+            stroke-width="1.35"
+            stroke-linejoin="round"
+            pointer-events="stroke"
+            opacity="0.92"
             class="cursor-pointer"
           />
           <!-- Cervix & Vaginal Canal -->
@@ -6658,7 +6674,7 @@
       }
 
       const tlTarget = code === 'prs' ? 'fa' : code === 'rhg' ? 'bn' : code;
-      const cacheKey = `fempowher_mybody_organs_i18n_v354_${tlTarget}`;
+      const cacheKey = `fempowher_mybody_organs_i18n_v355_${tlTarget}`;
       try {
         const cached = localStorage.getItem(cacheKey);
         if (cached) {

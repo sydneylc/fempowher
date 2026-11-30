@@ -685,7 +685,7 @@
         </div>
       </div>
 
-      <!-- Bubble 4: Combined Collapsible Dropdown Bubble in My Settings — "How it may feel + look settings" -->
+      <!-- Bubble 4: Combined Collapsible Dropdown Bubble in My Settings — "How it May Feel + Look Settings" -->
       <div
         id="HowItMayFeelAndLookSettingsSection1"
         data-piece-name="HowItMayFeelAndLookSettingsSection1"
@@ -700,7 +700,7 @@
             id="mybody-how-it-may-feel-and-look-settings-title"
             class="text-sm sm:text-base font-extrabold text-[#9F133A]"
           >
-            How it may feel + look settings
+            How it May Feel + Look Settings
           </span>
           <span
             id="feel-look-settings-dropdown-chevron"
@@ -711,10 +711,10 @@
         </button>
         <div
           id="feel-look-settings-dropdown-body"
-          class="hidden mt-3.5 pt-3.5 border-t border-[#F3C8DA] space-y-2.5"
+          class="hidden mt-3.5 pt-3.5 border-t border-[#F3C8DA] space-y-3"
         >
-          <!-- Nested Dropdown 1: My Character -->
-          <div class="bg-[#FFF6FA] border-2 border-[#F3C8DA] rounded-2xl p-3.5 transition-all">
+          <!-- Nested Dropdown 1: My Character (Wii / Duolingo Avatar Creator: Left Controls + Right Blank Canvas Lady Widget; also mirrors into How it may feel. widget!) -->
+          <div class="bg-[#FFF6FA] border-2 border-[#F3C8DA] rounded-2xl p-3.5 sm:p-4 transition-all">
             <button
               type="button"
               onclick="toggleFeelLookSubDropdown('my_character', event)"
@@ -735,12 +735,126 @@
             </button>
             <div
               id="feel-look-sub-my_character-body"
-              class="hidden mt-3 pt-2.5 border-t border-[#F3C8DA] text-xs font-semibold text-[#6e5d78]"
-            ></div>
+              class="hidden mt-3.5 pt-3.5 border-t border-[#F3C8DA]"
+            >
+              <div class="grid grid-cols-1 md:grid-cols-12 gap-4 sm:gap-5 items-start">
+                <!-- LEFT COLUMN (7 cols on desktop): Horizontal Skin Tone Meter Dial, Horizontal Body Weight Meter Dial (Very Skinny -> Very Thick / Obese), & Body Type Dropdown with 5 App-Style Icon Tiles Across -->
+                <div class="md:col-span-7 flex flex-col gap-4">
+                  <!-- 1. Horizontal Skin Tone Meter Dial (All Possible Human Skin Tones!) -->
+                  <div class="bg-white border-2 border-[#F3C8DA] rounded-2xl p-3.5 space-y-2.5 shadow-2xs">
+                    <div class="flex items-center justify-between gap-2">
+                      <span id="my-char-skin-tone-label" class="text-xs font-extrabold uppercase tracking-wider text-[#9F133A]">
+                        1. Skin Tone Meter Dial
+                      </span>
+                      <span class="inline-flex items-center gap-1.5 text-[11px] font-bold text-[#2B2235]">
+                        <span id="my-char-skin-swatch" class="w-4 h-4 rounded-full border border-black/40 inline-block shadow-2xs" style="background:#FFFFFF;"></span>
+                        <span id="my-char-skin-readout">Blank Canvas</span>
+                      </span>
+                    </div>
+
+                    <!-- Continuous Horizontal Skin Tone Spectrum Slider -->
+                    <div class="relative pt-1 pb-0.5">
+                      <input
+                        type="range"
+                        id="my-char-skin-slider"
+                        min="0"
+                        max="100"
+                        step="1"
+                        value="0"
+                        oninput="handleMyCharacterSkinSlider(this.value)"
+                        class="w-full h-3.5 rounded-full appearance-none cursor-pointer border border-[#2B2235]/40"
+                        style="background: linear-gradient(90deg, #FFFFFF 0%, #FFF5EE 7%, #FDE7D6 15%, #F9D4B8 24%, #F1C27D 34%, #E0AC69 44%, #C68642 55%, #A56938 66%, #8D5524 76%, #6B3E26 86%, #4B2816 93%, #2C160C 100%);"
+                      />
+                    </div>
+
+                    <!-- Quick-Tap Full-Spectrum Skin Tone Swatches Along the Meter -->
+                    <div id="my-char-skin-swatches-row" class="flex flex-wrap items-center justify-between gap-1 pt-0.5"></div>
+                  </div>
+
+                  <!-- 2. Horizontal Body Weight / Build Meter Dial (Very Skinny Lady -> Very Thick / Obese Lady) -->
+                  <div class="bg-white border-2 border-[#F3C8DA] rounded-2xl p-3.5 space-y-2.5 shadow-2xs">
+                    <div class="flex items-center justify-between gap-2">
+                      <span id="my-char-weight-label" class="text-xs font-extrabold uppercase tracking-wider text-[#9F133A]">
+                        2. Body Fullness / Weight Meter
+                      </span>
+                      <span id="my-char-weight-readout" class="text-[11px] font-extrabold text-[#2B2235] bg-[#FFF0F6] border border-[#F3C8DA] px-2 py-0.5 rounded-lg">
+                        Medium Build
+                      </span>
+                    </div>
+
+                    <div class="space-y-1">
+                      <input
+                        type="range"
+                        id="my-char-weight-slider"
+                        min="0"
+                        max="100"
+                        step="1"
+                        value="38"
+                        oninput="handleMyCharacterWeightSlider(this.value)"
+                        class="w-full cursor-pointer"
+                      />
+                      <div class="flex items-center justify-between text-[10px] font-extrabold text-[#6e5d78]">
+                        <span>Very Skinny</span>
+                        <span>Slender</span>
+                        <span>Mid</span>
+                        <span>Curvy / Thick</span>
+                        <span>Very Thick / Obese</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 3. Collapsible Dropdown of Body Type -> 5 App-Style Buttons in a Horizontal Line (5 apps per row!) -->
+                  <div class="bg-white border-2 border-[#F3C8DA] rounded-2xl p-3.5 shadow-2xs">
+                    <button
+                      type="button"
+                      onclick="toggleMyCharacterBodyTypeDropdown(event)"
+                      class="w-full flex items-center justify-between gap-2 text-left cursor-pointer select-none"
+                    >
+                      <div class="flex items-center gap-2">
+                        <span id="my-char-body-type-label" class="text-xs font-extrabold uppercase tracking-wider text-[#9F133A]">
+                          3. Body Type
+                        </span>
+                        <span id="my-char-body-type-active-pill" class="text-[11px] font-extrabold text-[#2B2235] bg-[#FFF0F6] border border-[#CF366C]/40 px-2 py-0.5 rounded-lg">
+                          Hourglass
+                        </span>
+                      </div>
+                      <span id="my-char-body-type-chevron" class="text-xs font-black text-[#9F133A]">▲</span>
+                    </button>
+
+                    <!-- 5 App-Style Body Type Widgets in a Horizontal Row (grid-cols-5: Rectangle, Inverted Triangle, Hourglass, Pear/Triangle, Circle/Apple) -->
+                    <div id="my-char-body-type-dropdown-body" class="mt-3 pt-3 border-t border-[#F3C8DA]">
+                      <div id="my-char-body-type-apps-grid" class="grid grid-cols-5 gap-2"></div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- RIGHT COLUMN (5 cols on desktop): Blank Canvas Lady Avatar Widget (Live Wii/Duolingo-style preview; also renders inside "How it may feel." below the anatomy map!) -->
+                <div class="md:col-span-5 flex flex-col items-center">
+                  <div class="w-full bg-white border-2 border-[#2B2235] rounded-[28px] p-4 shadow-sm flex flex-col items-center justify-between min-h-[370px]">
+                    <div class="w-full flex items-center justify-between border-b border-[#F3C8DA] pb-1.5 mb-2">
+                      <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#9F133A]">
+                        My Character Preview
+                      </span>
+                      <button
+                        type="button"
+                        onclick="resetMyCharacterAvatar(event)"
+                        class="text-[10px] font-extrabold text-[#CF366C] hover:underline cursor-pointer"
+                      >
+                        Reset
+                      </button>
+                    </div>
+                    <div id="my-character-settings-avatar-stage" class="w-full flex-1 flex items-center justify-center py-1"></div>
+                    <div class="text-[10px] font-bold text-[#6e5d78] text-center mt-1">
+                      Synced with your "How it may feel." widget on My Body
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
 
-          <!-- Nested Dropdown 2: My Vagina -->
-          <div class="bg-[#FFF6FA] border-2 border-[#F3C8DA] rounded-2xl p-3.5 transition-all">
+          <!-- Nested Dropdown 2: My Vagina (20 Distinct Vulva / Vagina Types in a 5-Across App-Widget Grid + Optional Pubic Hair Add-On; completely independent from My Character avatar!) -->
+          <div class="bg-[#FFF6FA] border-2 border-[#F3C8DA] rounded-2xl p-3.5 sm:p-4 transition-all">
             <button
               type="button"
               onclick="toggleFeelLookSubDropdown('my_vagina', event)"
@@ -761,8 +875,31 @@
             </button>
             <div
               id="feel-look-sub-my_vagina-body"
-              class="hidden mt-3 pt-2.5 border-t border-[#F3C8DA] text-xs font-semibold text-[#6e5d78]"
-            ></div>
+              class="hidden mt-3.5 pt-3.5 border-t border-[#F3C8DA] space-y-4"
+            >
+              <!-- Pubic Hair Add-On Controls Bar (Does NOT affect My Character avatar!) -->
+              <div class="bg-white border-2 border-[#F3C8DA] rounded-2xl p-3 flex flex-wrap items-center justify-between gap-2 shadow-2xs">
+                <div class="flex items-center gap-2">
+                  <span class="text-xs font-extrabold uppercase tracking-wider text-[#9F133A]">
+                    Pubic Hair Add-On:
+                  </span>
+                  <span id="my-vagina-active-label" class="text-[11px] font-extrabold text-[#2B2235] bg-[#FFF0F6] border border-[#F3C8DA] px-2 py-0.5 rounded-lg">
+                    Type 1
+                  </span>
+                </div>
+                <div id="my-vagina-hair-addon-pills" class="flex flex-wrap items-center gap-1.5"></div>
+              </div>
+
+              <!-- 20 Vagina / Vulva Shape App Widgets in a 5-Across Grid (5 apps per row x 4 rows = 20 distinct cartoon shapes!) -->
+              <div class="bg-white border-2 border-[#F3C8DA] rounded-2xl p-3.5 space-y-2.5 shadow-2xs">
+                <div class="flex items-center justify-between">
+                  <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#9F133A]">
+                    Choose a Vagina / Vulva Shape (5 Apps Across — Independent from My Character)
+                  </span>
+                </div>
+                <div id="my-vagina-apps-grid-5x4" class="grid grid-cols-5 gap-2 sm:gap-2.5"></div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -3042,6 +3179,692 @@
       my_character: false,
       my_vagina: false
     };
+    let isMyCharBodyTypeDropdownOpen = true;
+
+    // =========================================================================
+    // 1. "MY CHARACTER" WII / DUOLINGO-STYLE AVATAR BUILDER STATE & RENDERER
+    // (Changes to skin tone dial, skinny->thick/obese dial, or 5-across body type apps update both the right-side preview in My Settings AND the "How it may feel." widget below the anatomy map!)
+    // =========================================================================
+    const MY_CHAR_SKIN_STOPS = [
+      { pct: 0,   hex: '#FFFFFF', label: 'Blank Canvas' },
+      { pct: 8,   hex: '#FFF3EB', label: 'Alabaster' },
+      { pct: 16,  hex: '#FDE4D2', label: 'Porcelain' },
+      { pct: 24,  hex: '#F9D2B5', label: 'Fair Peach' },
+      { pct: 33,  hex: '#F3C095', label: 'Light Warm' },
+      { pct: 42,  hex: '#E6AD78', label: 'Golden Sand' },
+      { pct: 51,  hex: '#D5965E', label: 'Honey Tan' },
+      { pct: 60,  hex: '#C17F47', label: 'Warm Caramel' },
+      { pct: 69,  hex: '#A66735', label: 'Chestnut' },
+      { pct: 78,  hex: '#8C5225', label: 'Rich Amber' },
+      { pct: 86,  hex: '#6E3D19', label: 'Deep Mahogany' },
+      { pct: 93,  hex: '#4D2810', label: 'Espresso' },
+      { pct: 100, hex: '#2D1508', label: 'Deep Ebony' }
+    ];
+
+    const MY_CHAR_BODY_TYPES = [
+      { id: 'rectangle',         label: 'Rectangle',   iconShape: 'rect' },
+      { id: 'inverted_triangle', label: 'Inverted',    iconShape: 'inv_tri' },
+      { id: 'hourglass',         label: 'Hourglass',   iconShape: 'hourglass' },
+      { id: 'pear',              label: 'Pear',        iconShape: 'tri' },
+      { id: 'circle',            label: 'Circle',      iconShape: 'circle' }
+    ];
+
+    const myCharacterState = {
+      skinPct: 0,           // 0 = Blank Canvas (#FFFFFF), 1..100 = full continuous human skin tone spectrum
+      skinHex: '#FFFFFF',
+      skinLabel: 'Blank Canvas',
+      weightPct: 38,        // 0 = Very Skinny Lady .. 100 = Very Thick / Obese Lady
+      bodyType: 'hourglass' // 'rectangle' | 'inverted_triangle' | 'hourglass' | 'pear' | 'circle'
+    };
+
+    function hexToRgbTuple(hex) {
+      const clean = hex.replace('#', '');
+      const num = parseInt(clean, 16);
+      return [(num >> 16) & 255, (num >> 8) & 255, num & 255];
+    }
+
+    function rgbTupleToHex(r, g, b) {
+      return '#' + [r, g, b].map(v => Math.max(0, Math.min(255, Math.round(v))).toString(16).padStart(2, '0')).join('');
+    }
+
+    function interpolateMyCharSkinTone(pctVal) {
+      const p = Math.max(0, Math.min(100, Number(pctVal) || 0));
+      if (p <= 1) {
+        return { hex: '#FFFFFF', label: 'Blank Canvas' };
+      }
+      for (let i = 0; i < MY_CHAR_SKIN_STOPS.length - 1; i++) {
+        const a = MY_CHAR_SKIN_STOPS[i];
+        const b = MY_CHAR_SKIN_STOPS[i + 1];
+        if (p >= a.pct && p <= b.pct) {
+          const t = (p - a.pct) / Math.max(1, b.pct - a.pct);
+          const [r1, g1, b1] = hexToRgbTuple(a.hex);
+          const [r2, g2, b2] = hexToRgbTuple(b.hex);
+          const hex = rgbTupleToHex(r1 + (r2 - r1) * t, g1 + (g2 - g1) * t, b1 + (b2 - b1) * t);
+          const label = t < 0.5 ? a.label : b.label;
+          return { hex, label };
+        }
+      }
+      const last = MY_CHAR_SKIN_STOPS[MY_CHAR_SKIN_STOPS.length - 1];
+      return { hex: last.hex, label: last.label };
+    }
+
+    function getMyCharWeightLabel(wPct) {
+      const w = Number(wPct) || 0;
+      if (w < 16) return 'Very Skinny';
+      if (w < 32) return 'Slender';
+      if (w < 52) return 'Medium Build';
+      if (w < 72) return 'Curvy / Full';
+      if (w < 88) return 'Thick / Plus';
+      return 'Very Thick / Obese';
+    }
+
+    function buildBodyTypeAppIconSVG(shapeType) {
+      const fillCol = '#F26B4E';
+      if (shapeType === 'rect') {
+        return `<svg viewBox="0 0 36 36" class="w-6 h-6"><rect x="11" y="7" width="14" height="22" rx="2" fill="${fillCol}" /></svg>`;
+      }
+      if (shapeType === 'inv_tri') {
+        return `<svg viewBox="0 0 36 36" class="w-6 h-6"><polygon points="7,8 29,8 18,28" fill="${fillCol}" /></svg>`;
+      }
+      if (shapeType === 'hourglass') {
+        return `<svg viewBox="0 0 36 36" class="w-6 h-6"><polygon points="9,7 27,7 19.5,18 27,29 9,29 16.5,18" fill="${fillCol}" /></svg>`;
+      }
+      if (shapeType === 'tri') {
+        return `<svg viewBox="0 0 36 36" class="w-6 h-6"><polygon points="18,8 29,28 7,28" fill="${fillCol}" /></svg>`;
+      }
+      return `<svg viewBox="0 0 36 36" class="w-6 h-6"><ellipse cx="18" cy="18" rx="9.5" ry="11" fill="${fillCol}" /></svg>`;
+    }
+
+    // Builds the Blank Canvas Lady SVG (matching the user's uploaded line-art figure!) morphed dynamically by skin tone, skinny->obese weight slider, and 5 body types
+    function buildMyCharacterLadySVG(state, opts = {}) {
+      const wNorm = Math.max(0, Math.min(1, (state.weightPct || 0) / 100)); // 0 (very skinny) .. 1 (very thick/obese)
+      const bt = state.bodyType || 'hourglass';
+      const fillHex = state.skinHex || '#FFFFFF';
+      const strokeCol = '#141118';
+
+      // Shape multipliers for the 5 body types:
+      let shMod = 0;   // shoulder width modifier
+      let bustMod = 0; // breast fullness modifier
+      let waistMod = 0;// waist width modifier
+      let hipMod = 0;  // hip width modifier
+      let bellyMod = 0;// midsection roundness modifier
+
+      if (bt === 'rectangle') {
+        shMod = 0;
+        waistMod = 8;
+        hipMod = -5;
+        bustMod = -2;
+      } else if (bt === 'inverted_triangle') {
+        shMod = 10;
+        bustMod = 3;
+        waistMod = 1;
+        hipMod = -9;
+      } else if (bt === 'hourglass') {
+        shMod = 3;
+        bustMod = 4;
+        waistMod = -7;
+        hipMod = 8;
+      } else if (bt === 'pear') {
+        shMod = -6;
+        bustMod = -2;
+        waistMod = -2;
+        hipMod = 12;
+      } else if (bt === 'circle') {
+        shMod = 2;
+        bustMod = 5;
+        waistMod = 14;
+        hipMod = 7;
+        bellyMod = 8;
+      }
+
+      // Continuous morph from Very Skinny (wNorm=0) to Very Thick / Almost Very Obese (wNorm=1)
+      const headRx = 19 + wNorm * 3.2;
+      const headRy = 23.5 + wNorm * 1.5;
+      const neckW = 10.5 + wNorm * 5.5;
+
+      const shoulderW = Math.max(30, 38 + wNorm * 22 + shMod);
+      const armpitW   = Math.max(22, 26 + wNorm * 20 + shMod * 0.55);
+      const waistW    = Math.max(15.5, 19 + wNorm * 40 + waistMod + bellyMod);
+      const hipW      = Math.max(25, 31 + wNorm * 37 + hipMod);
+      const midThighW = Math.max(21, 26 + wNorm * 31 + hipMod * 0.65);
+      const kneeOutW  = Math.max(16, 19 + wNorm * 15);
+      const calfOutW  = Math.max(15.5, 18.5 + wNorm * 16.5);
+      const ankleOutW = Math.max(12.5, 13.8 + wNorm * 6.5);
+
+      const armThick  = 7.2 + wNorm * 9.5;
+      const armOutTop = shoulderW + 5 + wNorm * 5;
+      const armOutMid = shoulderW + 13 + wNorm * 13;
+      const armOutWrist = shoulderW + 18 + wNorm * 14;
+      const armInTop  = armpitW + 1.5;
+      const armInMid  = armOutMid - armThick;
+      const armInWrist = armOutWrist - Math.max(5.5, armThick * 0.62);
+
+      // Inner leg gap narrows as thighs become fuller
+      const crotchInW = Math.max(0.8, 4.2 - wNorm * 3.4);
+      const kneeInW   = Math.max(4.5, 8.2 - wNorm * 2.5);
+      const ankleInW  = Math.max(5.5, 7.2 - wNorm * 1.2);
+
+      // Breast curves scale with weight + body type
+      const breastR   = 13.5 + wNorm * 10 + bustMod;
+      const breastDrop = 132 + wNorm * 8 + (bt === 'circle' ? 3 : 0);
+      const breastOutX = Math.min(armpitW - 2, 23 + wNorm * 12 + Math.max(0, bustMod));
+
+      // V-crease at pelvis / lower belly fold
+      const pelvisCreaseW = 20 + wNorm * 18 + Math.max(0, hipMod * 0.4);
+      const pelvisCreaseTopY = 211 + wNorm * 4;
+      const pelvisCreaseBotY = 231 + wNorm * 6;
+
+      const maxH = opts.maxHeight || '315px';
+
+      return `
+        <svg
+          viewBox="0 0 260 440"
+          class="w-full h-auto select-none"
+          style="max-height: ${maxH}; overflow: visible;"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <g transform="translate(130, 0)">
+            <!-- Continuous Body Silhouette (Neck, Shoulders, Arms, Hands, Torso, Waist, Hips, Legs, Feet) Filled with Selected Skin Tone -->
+            <path
+              d="
+                M ${-neckW.toFixed(1)} 63
+                C ${-neckW.toFixed(1)} 75, ${(-neckW - 4).toFixed(1)} 80, ${(-shoulderW + 8).toFixed(1)} 82
+                C ${(-shoulderW - 2).toFixed(1)} 84, ${(-armOutTop).toFixed(1)} 92, ${(-armOutTop - 2).toFixed(1)} 110
+                C ${(-armOutMid).toFixed(1)} 155, ${(-armOutWrist + 1).toFixed(1)} 202, ${(-armOutWrist).toFixed(1)} 228
+                C ${(-armOutWrist - 3).toFixed(1)} 242, ${(-armOutWrist - 1).toFixed(1)} 253, ${(-armOutWrist + 3.5).toFixed(1)} 253
+                C ${(-armInWrist + 2).toFixed(1)} 253, ${(-armInWrist + 1).toFixed(1)} 240, ${(-armInWrist).toFixed(1)} 226
+                C ${(-armInMid).toFixed(1)} 192, ${(-armInTop - 2).toFixed(1)} 148, ${(-armpitW).toFixed(1)} 116
+                C ${(-armpitW - 1).toFixed(1)} 135, ${(-armpitW + 2).toFixed(1)} 152, ${(-waistW).toFixed(1)} 169
+                C ${(-waistW - 2).toFixed(1)} 182, ${(-hipW + 2).toFixed(1)} 195, ${(-hipW).toFixed(1)} 222
+                C ${(-hipW - 1.5).toFixed(1)} 248, ${(-midThighW).toFixed(1)} 285, ${(-kneeOutW).toFixed(1)} 325
+                C ${(-calfOutW).toFixed(1)} 350, ${(-ankleOutW - 1).toFixed(1)} 378, ${(-ankleOutW).toFixed(1)} 394
+                C ${(-ankleOutW - 3).toFixed(1)} 406, ${(-ankleOutW - 2).toFixed(1)} 414, ${(-ankleOutW + 4).toFixed(1)} 415
+                C ${(-ankleInW - 1).toFixed(1)} 415, ${(-ankleInW + 1).toFixed(1)} 408, ${(-ankleInW).toFixed(1)} 394
+                C ${(-ankleInW - 1).toFixed(1)} 372, ${(-kneeInW - 1).toFixed(1)} 348, ${(-kneeInW).toFixed(1)} 325
+                C ${(-kneeInW + 1).toFixed(1)} 292, ${(-crotchInW - 1).toFixed(1)} 258, 0 ${pelvisCreaseBotY.toFixed(1)}
+                C ${(crotchInW + 1).toFixed(1)} 258, ${(kneeInW - 1).toFixed(1)} 292, ${(kneeInW).toFixed(1)} 325
+                C ${(kneeInW + 1).toFixed(1)} 348, ${(ankleInW + 1).toFixed(1)} 372, ${(ankleInW).toFixed(1)} 394
+                C ${(ankleInW - 1).toFixed(1)} 408, ${(ankleInW + 1).toFixed(1)} 415, ${(ankleOutW - 4).toFixed(1)} 415
+                C ${(ankleOutW + 2).toFixed(1)} 414, ${(ankleOutW + 3).toFixed(1)} 406, ${(ankleOutW).toFixed(1)} 394
+                C ${(ankleOutW + 1).toFixed(1)} 378, ${(calfOutW).toFixed(1)} 350, ${(kneeOutW).toFixed(1)} 325
+                C ${(midThighW).toFixed(1)} 285, ${(hipW + 1.5).toFixed(1)} 248, ${(hipW).toFixed(1)} 222
+                C ${(hipW - 2).toFixed(1)} 195, ${(waistW + 2).toFixed(1)} 182, ${(waistW).toFixed(1)} 169
+                C ${(armpitW - 2).toFixed(1)} 152, ${(armpitW + 1).toFixed(1)} 135, ${(armpitW).toFixed(1)} 116
+                C ${(armInTop + 2).toFixed(1)} 148, ${(armInMid).toFixed(1)} 192, ${(armInWrist).toFixed(1)} 226
+                C ${(armInWrist - 1).toFixed(1)} 240, ${(armInWrist - 2).toFixed(1)} 253, ${(armOutWrist - 3.5).toFixed(1)} 253
+                C ${(armOutWrist + 1).toFixed(1)} 253, ${(armOutWrist + 3).toFixed(1)} 242, ${(armOutWrist).toFixed(1)} 228
+                C ${(armOutWrist - 1).toFixed(1)} 202, ${(armOutMid).toFixed(1)} 155, ${(armOutTop + 2).toFixed(1)} 110
+                C ${(armOutTop).toFixed(1)} 92, ${(shoulderW + 2).toFixed(1)} 84, ${(shoulderW - 8).toFixed(1)} 82
+                C ${(neckW + 4).toFixed(1)} 80, ${neckW.toFixed(1)} 75, ${neckW.toFixed(1)} 63
+                Z
+              "
+              fill="${fillHex}"
+              stroke="${strokeCol}"
+              stroke-width="3.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+
+            <!-- Head Oval (Blank Canvas Face matching uploaded reference image) -->
+            <ellipse
+              cx="0"
+              cy="42"
+              rx="${headRx.toFixed(1)}"
+              ry="${headRy.toFixed(1)}"
+              fill="${fillHex}"
+              stroke="${strokeCol}"
+              stroke-width="3.2"
+            />
+
+            <!-- Collarbones -->
+            <path
+              d="M -21 86 Q -11 88 -4 87"
+              fill="none"
+              stroke="${strokeCol}"
+              stroke-width="2.4"
+              stroke-linecap="round"
+            />
+            <path
+              d="M 4 87 Q 11 88 21 86"
+              fill="none"
+              stroke="${strokeCol}"
+              stroke-width="2.4"
+              stroke-linecap="round"
+            />
+
+            <!-- Left & Right Breast Curves -->
+            <path
+              d="M ${(-breastOutX).toFixed(1)} 124 C ${(-breastOutX - 1).toFixed(1)} ${(breastDrop + breastR * 0.72).toFixed(1)}, -8 ${(breastDrop + breastR * 0.75).toFixed(1)}, -4 ${(breastDrop + 1).toFixed(1)}"
+              fill="none"
+              stroke="${strokeCol}"
+              stroke-width="2.7"
+              stroke-linecap="round"
+            />
+            <path
+              d="M ${(breastOutX).toFixed(1)} 124 C ${(breastOutX + 1).toFixed(1)} ${(breastDrop + breastR * 0.72).toFixed(1)}, 8 ${(breastDrop + breastR * 0.75).toFixed(1)}, 4 ${(breastDrop + 1).toFixed(1)}"
+              fill="none"
+              stroke="${strokeCol}"
+              stroke-width="2.7"
+              stroke-linecap="round"
+            />
+
+            <!-- Belly Button (Navel) -->
+            <path
+              d="M 0 181 C -1.8 183, -1.8 186.5, 0 188"
+              fill="none"
+              stroke="${strokeCol}"
+              stroke-width="2.5"
+              stroke-linecap="round"
+            />
+
+            <!-- Soft Lower Belly / Pelvis V-Line (matching uploaded reference figure) -->
+            <path
+              d="M ${(-pelvisCreaseW).toFixed(1)} ${pelvisCreaseTopY.toFixed(1)} Q ${(-pelvisCreaseW * 0.45).toFixed(1)} ${(pelvisCreaseBotY - 3).toFixed(1)} 0 ${pelvisCreaseBotY.toFixed(1)} Q ${(pelvisCreaseW * 0.45).toFixed(1)} ${(pelvisCreaseBotY - 3).toFixed(1)} ${pelvisCreaseW.toFixed(1)} ${pelvisCreaseTopY.toFixed(1)}"
+              fill="none"
+              stroke="${strokeCol}"
+              stroke-width="2.6"
+              stroke-linecap="round"
+            />
+
+            <!-- Left & Right Knee Dimple Curves -->
+            <path
+              d="M ${((-kneeOutW - kneeInW) / 2 - 3.5).toFixed(1)} 325 Q ${((-kneeOutW - kneeInW) / 2).toFixed(1)} 328.5 ${((-kneeOutW - kneeInW) / 2 + 3.5).toFixed(1)} 325"
+              fill="none"
+              stroke="${strokeCol}"
+              stroke-width="2.3"
+              stroke-linecap="round"
+            />
+            <path
+              d="M ${((kneeOutW + kneeInW) / 2 - 3.5).toFixed(1)} 325 Q ${((kneeOutW + kneeInW) / 2).toFixed(1)} 328.5 ${((kneeOutW + kneeInW) / 2 + 3.5).toFixed(1)} 325"
+              fill="none"
+              stroke="${strokeCol}"
+              stroke-width="2.3"
+              stroke-linecap="round"
+            />
+          </g>
+        </svg>
+      `;
+    }
+
+    function renderMyCharacterControlsAndAvatar() {
+      // 1. Update skin tone swatch, readout & slider
+      const skinInfo = interpolateMyCharSkinTone(myCharacterState.skinPct);
+      myCharacterState.skinHex = skinInfo.hex;
+      myCharacterState.skinLabel = skinInfo.label;
+
+      const skinSwatch = document.getElementById('my-char-skin-swatch');
+      if (skinSwatch) skinSwatch.style.background = myCharacterState.skinHex;
+      const skinReadout = document.getElementById('my-char-skin-readout');
+      if (skinReadout) skinReadout.textContent = trMyBodyPhrase(myCharacterState.skinLabel);
+      const skinSlider = document.getElementById('my-char-skin-slider');
+      if (skinSlider && Number(skinSlider.value) !== Number(myCharacterState.skinPct)) {
+        skinSlider.value = myCharacterState.skinPct;
+      }
+
+      // Render quick-tap skin tone circles across the full spectrum
+      const swatchesRow = document.getElementById('my-char-skin-swatches-row');
+      if (swatchesRow) {
+        swatchesRow.innerHTML = MY_CHAR_SKIN_STOPS.map(st => {
+          const isSel = Math.abs(myCharacterState.skinPct - st.pct) <= 3;
+          return `
+            <button
+              type="button"
+              onclick="handleMyCharacterSkinSlider(${st.pct})"
+              title="${st.label}"
+              class="w-5 h-5 rounded-full border transition-transform cursor-pointer ${
+                isSel ? 'border-2 border-[#9F133A] scale-115 shadow-xs' : 'border-black/35 hover:scale-110'
+              }"
+              style="background-color: ${st.hex};"
+            ></button>
+          `;
+        }).join('');
+      }
+
+      // 2. Update weight readout & slider
+      const weightReadout = document.getElementById('my-char-weight-readout');
+      if (weightReadout) {
+        weightReadout.textContent = trMyBodyPhrase(getMyCharWeightLabel(myCharacterState.weightPct));
+      }
+      const weightSlider = document.getElementById('my-char-weight-slider');
+      if (weightSlider && Number(weightSlider.value) !== Number(myCharacterState.weightPct)) {
+        weightSlider.value = myCharacterState.weightPct;
+      }
+
+      // 3. Render 5-across app-style Body Type buttons (Rectangle, Inverted, Hourglass, Pear, Circle)
+      const activeBtObj = MY_CHAR_BODY_TYPES.find(x => x.id === myCharacterState.bodyType) || MY_CHAR_BODY_TYPES[2];
+      const btActivePill = document.getElementById('my-char-body-type-active-pill');
+      if (btActivePill) btActivePill.textContent = trMyBodyPhrase(activeBtObj.label);
+
+      const btGrid = document.getElementById('my-char-body-type-apps-grid');
+      if (btGrid) {
+        btGrid.innerHTML = MY_CHAR_BODY_TYPES.map(bt => {
+          const isSel = bt.id === myCharacterState.bodyType;
+          return `
+            <button
+              type="button"
+              onclick="selectMyCharacterBodyType('${bt.id}', event)"
+              title="${bt.label}"
+              class="flex flex-col items-center justify-center p-2 rounded-2xl border-2 transition cursor-pointer select-none ${
+                isSel
+                  ? 'bg-[#FFF0F6] border-[#9F133A] shadow-sm scale-[1.03]'
+                  : 'bg-white border-[#2B2235] hover:bg-[#FFF9FC]'
+              }"
+            >
+              <div class="w-9 h-9 rounded-xl border-2 border-[#2B2235] bg-white flex items-center justify-center shadow-2xs">
+                ${buildBodyTypeAppIconSVG(bt.iconShape)}
+              </div>
+              <span class="mt-1 text-[9.5px] font-extrabold text-[#2B2235] leading-tight text-center truncate w-full">
+                ${trMyBodyPhrase(bt.label)}
+              </span>
+            </button>
+          `;
+        }).join('');
+      }
+
+      // 4. Render the live Blank Canvas Lady Avatar in My Settings (right column) AND inside the "How it may feel." widget below the anatomy map!
+      const settingsStage = document.getElementById('my-character-settings-avatar-stage');
+      if (settingsStage) {
+        settingsStage.innerHTML = buildMyCharacterLadySVG(myCharacterState, { maxHeight: '305px' });
+      }
+
+      const feelWidget = document.getElementById('HowItMayFeelWidget1');
+      if (feelWidget) {
+        feelWidget.innerHTML = `
+          <div class="w-full h-full flex flex-col items-center justify-center">
+            ${buildMyCharacterLadySVG(myCharacterState, { maxHeight: '390px' })}
+          </div>
+        `;
+      }
+    }
+
+    function handleMyCharacterSkinSlider(val) {
+      myCharacterState.skinPct = Math.max(0, Math.min(100, Number(val) || 0));
+      renderMyCharacterControlsAndAvatar();
+    }
+    window.handleMyCharacterSkinSlider = handleMyCharacterSkinSlider;
+
+    function handleMyCharacterWeightSlider(val) {
+      myCharacterState.weightPct = Math.max(0, Math.min(100, Number(val) || 0));
+      renderMyCharacterControlsAndAvatar();
+    }
+    window.handleMyCharacterWeightSlider = handleMyCharacterWeightSlider;
+
+    function selectMyCharacterBodyType(btId, ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      myCharacterState.bodyType = btId;
+      renderMyCharacterControlsAndAvatar();
+    }
+    window.selectMyCharacterBodyType = selectMyCharacterBodyType;
+
+    function toggleMyCharacterBodyTypeDropdown(ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      isMyCharBodyTypeDropdownOpen = !isMyCharBodyTypeDropdownOpen;
+      const body = document.getElementById('my-char-body-type-dropdown-body');
+      const chev = document.getElementById('my-char-body-type-chevron');
+      if (body) body.classList.toggle('hidden', !isMyCharBodyTypeDropdownOpen);
+      if (chev) chev.textContent = isMyCharBodyTypeDropdownOpen ? '▲' : '▼';
+    }
+    window.toggleMyCharacterBodyTypeDropdown = toggleMyCharacterBodyTypeDropdown;
+
+    function resetMyCharacterAvatar(ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      myCharacterState.skinPct = 0;
+      myCharacterState.weightPct = 38;
+      myCharacterState.bodyType = 'hourglass';
+      renderMyCharacterControlsAndAvatar();
+    }
+    window.resetMyCharacterAvatar = resetMyCharacterAvatar;
+
+    // =========================================================================
+    // 2. "MY VAGINA" 20 APP-WIDGET SELECTOR (5 APPS ACROSS x 4 ROWS) + PUBIC HAIR ADD-ON
+    // (Completely independent from the My Character avatar!)
+    // =========================================================================
+    const MY_VAGINA_HAIR_OPTIONS = [
+      { id: 'none',    label: 'No Hair' },
+      { id: 'stubble', label: 'Light Stubble' },
+      { id: 'trimmed', label: 'Trimmed Triangle' },
+      { id: 'natural', label: 'Full Natural Bush' }
+    ];
+
+    // 20 Distinct Vulva / Vagina Anatomy Variations (varying outer labia fullness, inner labia petals/symmetry/projection, clitoral hood shape, opening shape, and natural tone palettes)
+    const MY_VAGINA_TYPES = [
+      { id: 'v1',  name: 'Type 1',  outerTone: '#F6D3B8', outerShade: '#E2B391', innerTone: '#F2849E', openingTone: '#B5174B', outerW: 24, outerH: 31, wave: 0,   innerL: 7,  innerR: 7,  innerDrop: 0,  hoodY: -17, openR: 5.5 },
+      { id: 'v2',  name: 'Type 2',  outerTone: '#E8B896', outerShade: '#CE966E', innerTone: '#E86F8C', openingTone: '#9F133A', outerW: 21, outerH: 33, wave: 2,   innerL: 11, innerR: 11, innerDrop: 2,  hoodY: -18, openR: 5.0 },
+      { id: 'v3',  name: 'Type 3',  outerTone: '#C88D63', outerShade: '#A86E45', innerTone: '#E57A93', openingTone: '#8F0E33', outerW: 26, outerH: 30, wave: 3.5, innerL: 9,  innerR: 13, innerDrop: 3,  hoodY: -16, openR: 5.5 },
+      { id: 'v4',  name: 'Type 4',  outerTone: '#9C623C', outerShade: '#7A4726', innerTone: '#D96B86', openingTone: '#78051B', outerW: 25, outerH: 32, wave: 1.5, innerL: 13, innerR: 8,  innerDrop: 4,  hoodY: -17, openR: 6.0 },
+      { id: 'v5',  name: 'Type 5',  outerTone: '#6E3F22', outerShade: '#4F2A14', innerTone: '#C95F7A', openingTone: '#690418', outerW: 23, outerH: 31, wave: 0.5, innerL: 8,  innerR: 8,  innerDrop: -1, hoodY: -18, openR: 5.2 },
+
+      { id: 'v6',  name: 'Type 6',  outerTone: '#F9DEC9', outerShade: '#E5BF9E', innerTone: '#F48CA4', openingTone: '#B5174B', outerW: 19, outerH: 34, wave: 0,   innerL: 5,  innerR: 5,  innerDrop: -3, hoodY: -19, openR: 4.5 },
+      { id: 'v7',  name: 'Type 7',  outerTone: '#DFAC86', outerShade: '#C28A62', innerTone: '#EA7390', openingTone: '#9F133A', outerW: 27, outerH: 29, wave: 4,   innerL: 14, innerR: 14, innerDrop: 5,  hoodY: -15, openR: 6.2 },
+      { id: 'v8',  name: 'Type 8',  outerTone: '#B87B50', outerShade: '#965D36', innerTone: '#DF6E8A', openingTone: '#8A0C30', outerW: 22, outerH: 32, wave: 2.5, innerL: 15, innerR: 9,  innerDrop: 6,  hoodY: -17, openR: 5.4 },
+      { id: 'v9',  name: 'Type 9',  outerTone: '#8A522E', outerShade: '#693B1D', innerTone: '#D1627E', openingTone: '#78051B', outerW: 26, outerH: 33, wave: 1,   innerL: 9,  innerR: 15, innerDrop: 5,  hoodY: -16, openR: 5.8 },
+      { id: 'v10', name: 'Type 10', outerTone: '#5C3218', outerShade: '#3E1F0C', innerTone: '#C25874', openingTone: '#610315', outerW: 24, outerH: 30, wave: 3,   innerL: 12, innerR: 12, innerDrop: 2,  hoodY: -17, openR: 6.5 },
+
+      { id: 'v11', name: 'Type 11', outerTone: '#F4CEB0', outerShade: '#DCAA84', innerTone: '#EE7B96', openingTone: '#A81442', outerW: 25, outerH: 31, wave: 4.5, innerL: 10, innerR: 10, innerDrop: 7,  hoodY: -15, openR: 7.0 },
+      { id: 'v12', name: 'Type 12', outerTone: '#D49E76', outerShade: '#B67D55', innerTone: '#E56D8A', openingTone: '#961038', outerW: 20, outerH: 30, wave: 1,   innerL: 6,  innerR: 11, innerDrop: 1,  hoodY: -18, openR: 4.8 },
+      { id: 'v13', name: 'Type 13', outerTone: '#A86E44', outerShade: '#87512C', innerTone: '#DA6682', openingTone: '#820A2C', outerW: 28, outerH: 32, wave: 2,   innerL: 13, innerR: 13, innerDrop: -2, hoodY: -17, openR: 5.5 },
+      { id: 'v14', name: 'Type 14', outerTone: '#7D4725', outerShade: '#5C3116', innerTone: '#CC5E7A', openingTone: '#70051A', outerW: 23, outerH: 34, wave: 3.5, innerL: 16, innerR: 11, innerDrop: 8,  hoodY: -16, openR: 5.2 },
+      { id: 'v15', name: 'Type 15', outerTone: '#522B14', outerShade: '#361A0A', innerTone: '#BD5470', openingTone: '#5E0314', outerW: 25, outerH: 29, wave: 1.5, innerL: 8,  innerR: 14, innerDrop: 4,  hoodY: -17, openR: 6.0 },
+
+      { id: 'v16', name: 'Type 16', outerTone: '#F7D8BF', outerShade: '#E0B594', innerTone: '#F0829C', openingTone: '#AD1545', outerW: 27, outerH: 33, wave: 2.5, innerL: 12, innerR: 7,  innerDrop: 3,  hoodY: -18, openR: 6.8 },
+      { id: 'v17', name: 'Type 17', outerTone: '#CCA483', outerShade: '#AD8260', innerTone: '#E4728E', openingTone: '#99113A', outerW: 22, outerH: 31, wave: 5,   innerL: 14, innerR: 15, innerDrop: 7,  hoodY: -15, openR: 5.6 },
+      { id: 'v18', name: 'Type 18', outerTone: '#9E663E', outerShade: '#7D4B28', innerTone: '#D66480', openingTone: '#850B2E', outerW: 24, outerH: 28, wave: 0.5, innerL: 6,  innerR: 6,  innerDrop: -2, hoodY: -16, openR: 4.6 },
+      { id: 'v19', name: 'Type 19', outerTone: '#734121', outerShade: '#542C14', innerTone: '#C85B77', openingTone: '#6E0519', outerW: 26, outerH: 34, wave: 3,   innerL: 11, innerR: 16, innerDrop: 6,  hoodY: -18, openR: 6.4 },
+      { id: 'v20', name: 'Type 20', outerTone: '#492510', outerShade: '#2E1507', innerTone: '#B84F6B', openingTone: '#570212', outerW: 27, outerH: 32, wave: 4,   innerL: 15, innerR: 15, innerDrop: 5,  hoodY: -16, openR: 7.2 }
+    ];
+
+    const myVaginaState = {
+      selectedTypeId: 'v1',
+      pubicHairMode: 'stubble' // 'none' | 'stubble' | 'trimmed' | 'natural'
+    };
+
+    function buildVaginaTypeIllustrationSVG(vType, hairMode) {
+      const w = vType.outerW;
+      const h = vType.outerH;
+      const wv = vType.wave;
+      const inL = vType.innerL;
+      const inR = vType.innerR;
+      const drop = vType.innerDrop;
+      const hoodY = vType.hoodY;
+      const openR = vType.openR;
+      const ink = '#231920';
+
+      // Optional Pubic Hair Add-On Layer
+      let hairSvg = '';
+      if (hairMode === 'stubble') {
+        hairSvg = `
+          <g stroke="${ink}" stroke-width="1.35" stroke-linecap="round" opacity="0.78">
+            <line x1="-12" y1="${-h - 2}" x2="-14" y2="${-h - 5}" />
+            <line x1="-7"  y1="${-h - 3}" x2="-8"  y2="${-h - 7}" />
+            <line x1="-2"  y1="${-h - 4}" x2="-2"  y2="${-h - 8}" />
+            <line x1="3"   y1="${-h - 4}" x2="3"   y2="${-h - 8}" />
+            <line x1="8"   y1="${-h - 3}" x2="9"   y2="${-h - 7}" />
+            <line x1="13"  y1="${-h - 2}" x2="15"  y2="${-h - 5}" />
+            <line x1="${-w - 3}" y1="-12" x2="${-w - 5}" y2="-15" />
+            <line x1="${-w - 4}" y1="-4"  x2="${-w - 6}" y2="-6" />
+            <line x1="${w + 3}"  y1="-12" x2="${w + 5}"  y2="-15" />
+            <line x1="${w + 4}"  y1="-4"  x2="${w + 6}"  y2="-6" />
+          </g>
+        `;
+      } else if (hairMode === 'trimmed') {
+        hairSvg = `
+          <g>
+            <path
+              d="M -18 ${-h + 2} Q 0 ${-h - 13} 18 ${-h + 2} Q 9 ${-h + 9} 0 ${-h + 10} Q -9 ${-h + 9} -18 ${-h + 2} Z"
+              fill="#3B2316"
+              fill-opacity="0.88"
+              stroke="${ink}"
+              stroke-width="1.6"
+              stroke-linejoin="round"
+            />
+          </g>
+        `;
+      } else if (hairMode === 'natural') {
+        hairSvg = `
+          <g>
+            <path
+              d="M ${-w - 2} -12
+                 C ${-w - 7} ${-h - 4}, -14 ${-h - 15}, 0 ${-h - 13}
+                 C 14 ${-h - 15}, ${w + 7} ${-h - 4}, ${w + 2} -12
+                 C ${w - 2} -4, 10 ${-h + 12}, 0 ${-h + 13}
+                 C -10 ${-h + 12}, ${-w + 2} -4, ${-w - 2} -12 Z"
+              fill="#2D1910"
+              fill-opacity="0.9"
+              stroke="${ink}"
+              stroke-width="1.8"
+              stroke-linejoin="round"
+            />
+          </g>
+        `;
+      }
+
+      return `
+        <svg viewBox="-42 -48 84 94" class="w-full h-full select-none overflow-visible">
+          <!-- Outer Lips (Labia Majora) -->
+          <path
+            d="M 0 ${-h}
+               C ${(w + wv).toFixed(1)} ${(-h * 0.72).toFixed(1)}, ${(w + wv * 1.2).toFixed(1)} ${(h * 0.65).toFixed(1)}, 0 ${h}
+               C ${(-w - wv * 1.2).toFixed(1)} ${(h * 0.65).toFixed(1)}, ${(-w - wv).toFixed(1)} ${(-h * 0.72).toFixed(1)}, 0 ${-h} Z"
+            fill="${vType.outerTone}"
+            stroke="${ink}"
+            stroke-width="2.2"
+            stroke-linejoin="round"
+          />
+
+          <!-- Soft Natural Outer Fold Contour Lines -->
+          <path
+            d="M -2 ${(-h + 4).toFixed(1)}
+               C ${(-w * 0.72 - wv).toFixed(1)} ${(-h * 0.45).toFixed(1)}, ${(-w * 0.72 + wv).toFixed(1)} ${(h * 0.45).toFixed(1)}, -2 ${(h - 4).toFixed(1)}"
+            fill="none"
+            stroke="${vType.outerShade}"
+            stroke-width="2.2"
+            stroke-linecap="round"
+          />
+          <path
+            d="M 2 ${(-h + 4).toFixed(1)}
+               C ${(w * 0.72 + wv).toFixed(1)} ${(-h * 0.45).toFixed(1)}, ${(w * 0.72 - wv).toFixed(1)} ${(h * 0.45).toFixed(1)}, 2 ${(h - 4).toFixed(1)}"
+            fill="none"
+            stroke="${vType.outerShade}"
+            stroke-width="2.2"
+            stroke-linecap="round"
+          />
+
+          <!-- Inner Lips (Labia Minora Petals — Left & Right with Unique Symmetry/Length/Wave) -->
+          <path
+            d="M 0 ${(hoodY - 3).toFixed(1)}
+               C ${(-inL - wv * 0.7).toFixed(1)} ${(-8 + drop * 0.3).toFixed(1)}, ${(-inL - 2).toFixed(1)} ${(12 + drop).toFixed(1)}, 0 ${(20 + drop).toFixed(1)}
+               C ${(inR + 2).toFixed(1)} ${(12 + drop).toFixed(1)}, ${(inR + wv * 0.7).toFixed(1)} ${(-8 + drop * 0.3).toFixed(1)}, 0 ${(hoodY - 3).toFixed(1)} Z"
+            fill="${vType.innerTone}"
+            stroke="${ink}"
+            stroke-width="2.0"
+            stroke-linejoin="round"
+          />
+
+          <!-- Vaginal Opening Center Contour -->
+          <ellipse
+            cx="0"
+            cy="${(6 + drop * 0.35).toFixed(1)}"
+            rx="${(openR * 0.72).toFixed(1)}"
+            ry="${(openR * 1.38).toFixed(1)}"
+            fill="${vType.openingTone}"
+            stroke="${ink}"
+            stroke-width="1.8"
+          />
+
+          <!-- Clitoral Hood & Pearl at Top -->
+          <path
+            d="M -4.5 ${(hoodY + 3).toFixed(1)} Q 0 ${(hoodY - 5).toFixed(1)} 4.5 ${(hoodY + 3).toFixed(1)}"
+            fill="none"
+            stroke="${ink}"
+            stroke-width="1.9"
+            stroke-linecap="round"
+          />
+          <circle
+            cx="0"
+            cy="${(hoodY + 2).toFixed(1)}"
+            r="2.4"
+            fill="#FFE5EC"
+            stroke="${ink}"
+            stroke-width="1.5"
+          />
+
+          ${hairSvg}
+        </svg>
+      `;
+    }
+
+    function renderMyVaginaAppsGrid() {
+      const hairContainer = document.getElementById('my-vagina-hair-addon-pills');
+      const gridContainer = document.getElementById('my-vagina-apps-grid-5x4');
+      const activeLabel = document.getElementById('my-vagina-active-label');
+
+      const selObj = MY_VAGINA_TYPES.find(v => v.id === myVaginaState.selectedTypeId) || MY_VAGINA_TYPES[0];
+      const hairObj = MY_VAGINA_HAIR_OPTIONS.find(h => h.id === myVaginaState.pubicHairMode) || MY_VAGINA_HAIR_OPTIONS[0];
+
+      if (activeLabel) {
+        activeLabel.textContent = `${trMyBodyPhrase(selObj.name)} • ${trMyBodyPhrase(hairObj.label)}`;
+      }
+
+      if (hairContainer) {
+        hairContainer.innerHTML = MY_VAGINA_HAIR_OPTIONS.map(hOpt => {
+          const isAct = hOpt.id === myVaginaState.pubicHairMode;
+          return `
+            <button
+              type="button"
+              onclick="selectMyVaginaHairMode('${hOpt.id}', event)"
+              class="px-2.5 py-1 rounded-xl text-[11px] font-extrabold border-2 transition cursor-pointer ${
+                isAct
+                  ? 'bg-[#9F133A] text-white border-[#9F133A] shadow-2xs'
+                  : 'bg-[#FFF6FA] text-[#2B2235] border-[#F3C8DA] hover:bg-[#FFF0F6]'
+              }"
+            >
+              ${trMyBodyPhrase(hOpt.label)}
+            </button>
+          `;
+        }).join('');
+      }
+
+      if (gridContainer) {
+        gridContainer.innerHTML = MY_VAGINA_TYPES.map((vType, idx) => {
+          const isSel = vType.id === myVaginaState.selectedTypeId;
+          return `
+            <button
+              type="button"
+              onclick="selectMyVaginaType('${vType.id}', event)"
+              title="${vType.name}"
+              class="aspect-square p-1.5 sm:p-2 rounded-2xl border-[2.5px] transition flex flex-col items-center justify-center cursor-pointer select-none ${
+                isSel
+                  ? 'bg-[#FFF0F6] border-[#9F133A] shadow-md scale-[1.03]'
+                  : 'bg-white border-[#2B2235] hover:bg-[#FFF9FC]'
+              }"
+            >
+              <div class="w-full h-full flex items-center justify-center">
+                ${buildVaginaTypeIllustrationSVG(vType, myVaginaState.pubicHairMode)}
+              </div>
+              <span class="text-[9px] font-extrabold text-[#2B2235] leading-none mt-0.5">
+                ${idx + 1}
+              </span>
+            </button>
+          `;
+        }).join('');
+      }
+    }
+
+    function selectMyVaginaType(vId, ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      myVaginaState.selectedTypeId = vId;
+      // Intentionally does NOT affect myCharacterState or the My Character avatar!
+      renderMyVaginaAppsGrid();
+    }
+    window.selectMyVaginaType = selectMyVaginaType;
+
+    function selectMyVaginaHairMode(hId, ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      myVaginaState.pubicHairMode = hId;
+      // Intentionally does NOT affect myCharacterState or the My Character avatar!
+      renderMyVaginaAppsGrid();
+    }
+    window.selectMyVaginaHairMode = selectMyVaginaHairMode;
 
     function toggleFeelLookSettingsDropdown(ev) {
       if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
@@ -3061,6 +3884,12 @@
       const chev = document.getElementById(`feel-look-sub-${subKey}-chevron`);
       if (body) body.classList.toggle('hidden', !isOpen);
       if (chev) chev.textContent = isOpen ? '▲' : '▼';
+      if (isOpen && subKey === 'my_character') {
+        renderMyCharacterControlsAndAvatar();
+      }
+      if (isOpen && subKey === 'my_vagina') {
+        renderMyVaginaAppsGrid();
+      }
     }
     window.toggleFeelLookSubDropdown = toggleFeelLookSubDropdown;
 
@@ -3078,13 +3907,16 @@
       if (lookTitleEl) lookTitleEl.textContent = trMyBodyPhrase('How it may look.');
 
       const feelLookSettingsTitleEl = document.getElementById('mybody-how-it-may-feel-and-look-settings-title');
-      if (feelLookSettingsTitleEl) feelLookSettingsTitleEl.textContent = trMyBodyPhrase('How it may feel + look settings');
+      if (feelLookSettingsTitleEl) feelLookSettingsTitleEl.textContent = trMyBodyPhrase('How it May Feel + Look Settings');
 
       const myCharTitleEl = document.getElementById('mybody-feel-look-sub-my-character-title');
       if (myCharTitleEl) myCharTitleEl.textContent = trMyBodyPhrase('My Character');
 
       const myVagTitleEl = document.getElementById('mybody-feel-look-sub-my-vagina-title');
       if (myVagTitleEl) myVagTitleEl.textContent = trMyBodyPhrase('My Vagina');
+
+      renderMyCharacterControlsAndAvatar();
+      renderMyVaginaAppsGrid();
     }
 
     function renderFirstThreeSelectedChoicesSlots() {
@@ -3146,7 +3978,7 @@
       }
 
       const tlTarget = code === 'prs' ? 'fa' : code === 'rhg' ? 'bn' : code;
-      const cacheKey = `fempowher_mybody_organs_i18n_v334_${tlTarget}`;
+      const cacheKey = `fempowher_mybody_organs_i18n_v335_${tlTarget}`;
       try {
         const cached = localStorage.getItem(cacheKey);
         if (cached) {
@@ -3171,9 +4003,24 @@
         '(up to 3 choices)',
         'How it may feel.',
         'How it may look.',
-        'How it may feel + look settings',
+        'How it May Feel + Look Settings',
         'My Character',
-        'My Vagina'
+        'My Vagina',
+        'Rectangle',
+        'Inverted',
+        'Hourglass',
+        'Pear',
+        'Circle',
+        'Very Skinny',
+        'Slender',
+        'Medium Build',
+        'Curvy / Full',
+        'Thick / Plus',
+        'Very Thick / Obese',
+        'No Hair',
+        'Light Stubble',
+        'Trimmed Triangle',
+        'Full Natural Bush'
       ];
       for (const def of Object.values(ORGAN_DEFS)) {
         if (def.name && !phrases.includes(def.name)) phrases.push(def.name);

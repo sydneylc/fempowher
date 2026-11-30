@@ -5786,19 +5786,18 @@
           feelWidget.innerHTML = buildWholeBodyConditionFeelHTML(isDressedNow);
         } else {
           const seeInsideNow = isBaselineNow && !!isWholeBodySeeInsideLatchOn;
-          const charSvg = buildMyCharacterLadySVG(myCharacterState, {
+          let charSvg = buildMyCharacterLadySVG(myCharacterState, {
             maxHeight: '390px',
             dressed: seeInsideNow ? false : isDressedNow
           });
-          const insideOrgansOverlay = seeInsideNow && typeof buildWholeBodyInsideOrgansOverlaySVG === 'function'
-            ? buildWholeBodyInsideOrgansOverlaySVG(selectedOrgan)
-            : '';
+          if (seeInsideNow && typeof buildWholeBodyInsideOrgansInCharacterCoordsSVG === 'function') {
+            charSvg = charSvg.replace('</svg>', `${buildWholeBodyInsideOrgansInCharacterCoordsSVG(selectedOrgan)}</svg>`);
+          }
           feelWidget.innerHTML = `
             ${latchHtml}
             <div class="w-full h-full flex flex-col items-center justify-center">
               <div class="relative flex items-center justify-center">
                 ${charSvg}
-                ${insideOrgansOverlay}
               </div>
             </div>
           `;
@@ -6870,7 +6869,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=378"
+              href="./assets/skin_symptoms/${assetFile}?v=379"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -7337,28 +7336,128 @@
       `;
     }
 
-    function buildWholeBodyInsideOrgansInCharacterCoordsSVG(activeOrganId) {
-      // Drawn in My Character's exact local coordinate space (viewBox="0 -24 260 468", inside <g transform="translate(130, 0)">):
-      // Chest center: x = ±13.5, y = 123
-      // Pelvis / Uterus center: x = 0, y = 201; Ovaries: x = ±13.5, y = 204; Cervix: y = 212; Vaginal Canal: y = 212..226; External Vulva Crotch Apex: x = 0, y = 229 (right at pelvisCreaseBotY = 231!)
+    function getMyCharacterAnatomicalLandmarks(state = myCharacterState) {
+      const wNorm = Math.max(0, Math.min(1, ((state && state.weightPct) || 0) / 100));
+      const bt = (state && state.bodyType) || 'hourglass';
+
+      let shMod = 0;
+      let bustMod = 0;
+      let hipMod = 0;
+
+      if (bt === 'rectangle') {
+        shMod = 0;
+        hipMod = -5;
+        bustMod = -2;
+      } else if (bt === 'inverted_triangle') {
+        shMod = 10;
+        bustMod = 3;
+        hipMod = -9;
+      } else if (bt === 'hourglass') {
+        shMod = 3;
+        bustMod = 4;
+        hipMod = 8;
+      } else if (bt === 'pear') {
+        shMod = -6;
+        bustMod = -2;
+        hipMod = 12;
+      } else if (bt === 'circle') {
+        shMod = 2;
+        bustMod = 5;
+        hipMod = 7;
+      }
+
+      const armpitW = Math.max(22, 26 + wNorm * 20 + shMod * 0.55);
+      const breastR = 13.5 + wNorm * 10 + bustMod;
+      const breastDrop = 132 + wNorm * 8 + (bt === 'circle' ? 3 : 0);
+      const breastOutX = Math.min(armpitW - 2, 23 + wNorm * 12 + Math.max(0, bustMod));
+
+      // Exact bottom of the breast U-curve cubic Bezier:
+      // M ±breastOutX 124 C ±(breastOutX + 1) (breastDrop + breastR * 0.72), ±8 (breastDrop + breastR * 0.75), ±4 (breastDrop + 1)
+      // At t = 0.55 (the lowest belly of the breast cup):
+      const breastBottomY = 11.466 + 0.908875 * breastDrop + 0.54685 * breastR;
+      const breastCupSpan = Math.max(14, breastOutX - 4);
+      const breastCx = 4 + breastCupSpan * 0.485;
+      const mamR = Math.max(7.6, Math.min(13.2, breastCupSpan * 0.43));
+      const breastCy = breastBottomY - mamR - 1.8;
+      const areolaR = Math.max(2.8, mamR * 0.35);
+
+      // Pelvic & Lower Belly V-Crease landmarks:
+      const pelvisCreaseBotY = 231 + wNorm * 6;
+      const vulvaY = pelvisCreaseBotY - 2.0;
+      const vagBotY = vulvaY - 3.2;
+      const cervY = vulvaY - 16.5 - wNorm * 1.4;
+      const utTopY = cervY - 15.8 - wNorm * 1.0;
+      const utCenterY = (utTopY + cervY) * 0.5;
+      const ovY = utTopY + 8.0 + wNorm * 0.5;
+      const pelvisScaleX = 1.0 + wNorm * 0.28 + Math.max(0, hipMod) * 0.01;
+
+      return {
+        wNorm,
+        breastCx,
+        breastCy,
+        mamR,
+        areolaR,
+        pelvisCreaseBotY,
+        vulvaY,
+        vagBotY,
+        cervY,
+        utTopY,
+        utCenterY,
+        ovY,
+        pelvisScaleX
+      };
+    }
+
+    function buildWholeBodyInsideOrgansInCharacterCoordsSVG(activeOrganId, state = myCharacterState) {
+      // Dynamically positioned in My Character's exact local coordinate space (viewBox="0 -24 260 468", inside <g transform="translate(130, 0)">)
+      // so the breasts and pelvic reproductive system fit every body type and fullness slider level!
       const hi = (id, baseCol) => (activeOrganId === id ? '#D90429' : baseCol);
+      const lm = getMyCharacterAnatomicalLandmarks(state);
+      const bx = lm.breastCx;
+      const by = lm.breastCy;
+      const mr = lm.mamR;
+      const ar = lm.areolaR;
+
+      const ps = lm.pelvisScaleX;
+      const utTop = lm.utTopY;
+      const utDome = utTop - 5.2 * Math.min(1.18, ps);
+      const cervY = lm.cervY;
+      const vagBotY = lm.vagBotY;
+      const vulvaY = lm.vulvaY;
+      const ovX = 14.0 * ps;
+      const ovY = lm.ovY;
+      const ovRx = 4.0 * Math.min(1.22, ps);
+      const ovRy = 2.8 * Math.min(1.18, ps);
+
+      const utW = 7.5 * ps;
+      const utCtrlW = 6.5 * ps;
+      const utMidW = 8.5 * ps;
+      const utLowW = 4.2 * ps;
+      const utNeckW = 2.2 * ps;
+      const endoW = 4.8 * ps;
+
+      const tubeStartX = 6.0 * ps;
+      const tubeC1X = 13.0 * ps;
+      const tubeC2X = 18.0 * ps;
+      const tubeEndX = 15.0 * ps;
+
       return `
         <g transform="translate(130, 0)" class="whole-body-see-inside-anatomy-overlay" opacity="0.94">
-          <!-- Chest Mammary Glands & Areolas (Left x=-13.5, Right x=+13.5, y=123) -->
+          <!-- Chest Mammary Glands & Areolas (Cradled directly inside Left & Right Breast Cups!) -->
           <g onclick="selectOrgan('mammary_glands', event)" class="cursor-pointer">
-            <circle cx="-13.5" cy="123" r="8.2" fill="#FFF8DC" stroke="${hi('mammary_glands', '#FFB703')}" stroke-width="1.2" opacity="0.86" />
-            <circle cx="13.5" cy="123" r="8.2" fill="#FFF8DC" stroke="${hi('mammary_glands', '#FFB703')}" stroke-width="1.2" opacity="0.86" />
+            <circle cx="${(-bx).toFixed(2)}" cy="${by.toFixed(2)}" r="${mr.toFixed(2)}" fill="#FFF8DC" stroke="${hi('mammary_glands', '#FFB703')}" stroke-width="1.25" opacity="0.86" />
+            <circle cx="${bx.toFixed(2)}" cy="${by.toFixed(2)}" r="${mr.toFixed(2)}" fill="#FFF8DC" stroke="${hi('mammary_glands', '#FFB703')}" stroke-width="1.25" opacity="0.86" />
           </g>
           <g onclick="selectOrgan('areolas', event)" class="cursor-pointer">
-            <circle cx="-13.5" cy="124" r="3.0" fill="${hi('areolas', '#D96B70')}" />
-            <circle cx="13.5" cy="124" r="3.0" fill="${hi('areolas', '#D96B70')}" />
+            <circle cx="${(-bx).toFixed(2)}" cy="${(by + 0.8).toFixed(2)}" r="${ar.toFixed(2)}" fill="${hi('areolas', '#D96B70')}" />
+            <circle cx="${bx.toFixed(2)}" cy="${(by + 0.8).toFixed(2)}" r="${ar.toFixed(2)}" fill="${hi('areolas', '#D96B70')}" />
           </g>
 
-          <!-- Pelvic Reproductive System Window (Centered at x=0, y=198..230) -->
+          <!-- Pelvic Reproductive System Window (Adapted to exact Pelvis Width & Crotch Apex!) -->
           <!-- Fallopian Tubes -->
           <path
             onclick="selectOrgan('fallopian_tubes', event)"
-            d="M -6 196 C -13 192, -18 196, -15 202 M 6 196 C 13 192, 18 196, 15 202"
+            d="M ${(-tubeStartX).toFixed(2)} ${utTop.toFixed(2)} C ${(-tubeC1X).toFixed(2)} ${(utTop - 4).toFixed(2)}, ${(-tubeC2X).toFixed(2)} ${utTop.toFixed(2)}, ${(-tubeEndX).toFixed(2)} ${(utTop + 6).toFixed(2)} M ${tubeStartX.toFixed(2)} ${utTop.toFixed(2)} C ${tubeC1X.toFixed(2)} ${(utTop - 4).toFixed(2)}, ${tubeC2X.toFixed(2)} ${utTop.toFixed(2)}, ${tubeEndX.toFixed(2)} ${(utTop + 6).toFixed(2)}"
             fill="none"
             stroke="${hi('fallopian_tubes', '#B81D5B')}"
             stroke-width="1.9"
@@ -7367,13 +7466,13 @@
           />
           <!-- Ovaries & Egg Follicles -->
           <g onclick="selectOrgan('ovaries', event)" class="cursor-pointer">
-            <ellipse cx="-14" cy="204" rx="4.0" ry="2.8" fill="#FDE2CF" stroke="${hi('ovaries', '#E05A47')}" stroke-width="1.25" />
-            <ellipse cx="14" cy="204" rx="4.0" ry="2.8" fill="#FDE2CF" stroke="${hi('ovaries', '#E05A47')}" stroke-width="1.25" />
+            <ellipse cx="${(-ovX).toFixed(2)}" cy="${ovY.toFixed(2)}" rx="${ovRx.toFixed(2)}" ry="${ovRy.toFixed(2)}" fill="#FDE2CF" stroke="${hi('ovaries', '#E05A47')}" stroke-width="1.25" />
+            <ellipse cx="${ovX.toFixed(2)}" cy="${ovY.toFixed(2)}" rx="${ovRx.toFixed(2)}" ry="${ovRy.toFixed(2)}" fill="#FDE2CF" stroke="${hi('ovaries', '#E05A47')}" stroke-width="1.25" />
           </g>
           <!-- Pear-Shaped Uterus & Uterine Lining -->
           <path
             onclick="selectOrgan('uterus', event)"
-            d="M -7.5 196 C -6.5 191, 6.5 191, 7.5 196 C 8.5 202, 4.2 208, 2.2 212 L -2.2 212 C -4.2 208, -8.5 202, -7.5 196 Z"
+            d="M ${(-utW).toFixed(2)} ${utTop.toFixed(2)} C ${(-utCtrlW).toFixed(2)} ${utDome.toFixed(2)}, ${utCtrlW.toFixed(2)} ${utDome.toFixed(2)}, ${utW.toFixed(2)} ${utTop.toFixed(2)} C ${utMidW.toFixed(2)} ${(utTop + 6).toFixed(2)}, ${utLowW.toFixed(2)} ${(cervY - 4).toFixed(2)}, ${utNeckW.toFixed(2)} ${cervY.toFixed(2)} L ${(-utNeckW).toFixed(2)} ${cervY.toFixed(2)} C ${(-utLowW).toFixed(2)} ${(cervY - 4).toFixed(2)}, ${(-utMidW).toFixed(2)} ${(utTop + 6).toFixed(2)}, ${(-utW).toFixed(2)} ${utTop.toFixed(2)} Z"
             fill="#F8B4C8"
             stroke="${hi('uterus', '#E0457B')}"
             stroke-width="1.4"
@@ -7381,7 +7480,7 @@
           />
           <path
             onclick="selectOrgan('endometrium', event)"
-            d="M -4.8 197 L 4.8 197 L 0 210 Z"
+            d="M ${(-endoW).toFixed(2)} ${(utTop + 1.2).toFixed(2)} L ${endoW.toFixed(2)} ${(utTop + 1.2).toFixed(2)} L 0 ${(cervY - 2.0).toFixed(2)} Z"
             fill="none"
             stroke="${hi('endometrium', '#D61F3C')}"
             stroke-width="1.35"
@@ -7394,29 +7493,29 @@
           <line
             onclick="selectOrgan('vaginal_canal', event)"
             x1="0"
-            y1="212"
+            y1="${cervY.toFixed(2)}"
             x2="0"
-            y2="226"
+            y2="${vagBotY.toFixed(2)}"
             stroke="${hi('vaginal_canal', '#E84A35')}"
-            stroke-width="2.8"
+            stroke-width="${(2.8 * Math.min(1.18, ps)).toFixed(2)}"
             stroke-linecap="round"
             class="cursor-pointer"
           />
           <circle
             onclick="selectOrgan('cervix', event)"
             cx="0"
-            cy="212"
-            r="2.0"
+            cy="${cervY.toFixed(2)}"
+            r="${(2.0 * Math.min(1.18, ps)).toFixed(2)}"
             fill="${hi('cervix', '#9E1933')}"
             class="cursor-pointer"
           />
-          <!-- External Vulva / Vaginal Opening at Exact Crotch Apex (x=0, y=229) -->
+          <!-- External Vulva / Vaginal Opening at Exact Crotch Apex -->
           <ellipse
             onclick="selectOrgan('labia_minora', event)"
             cx="0"
-            cy="229"
-            rx="2.6"
-            ry="3.6"
+            cy="${vulvaY.toFixed(2)}"
+            rx="${(2.6 * Math.min(1.18, ps)).toFixed(2)}"
+            ry="${(3.6 * Math.min(1.15, ps)).toFixed(2)}"
             fill="#F48FB1"
             stroke="${hi('labia_minora', '#B81D4E')}"
             stroke-width="1.05"
@@ -7704,8 +7803,31 @@
 
       // Exact aspect-ratio locked mapping from My Character's viewBox="0 -24 260 468" (<g transform="translate(130, 0)">)
       // into the outer stage viewBox="0 0 100 68" where inner <svg x="8" y="1" width="36.667" height="66" viewBox="0 -24 260 468">:
-      const lx = typeof info.charLocalX === 'number' ? info.charLocalX : 0;
-      const ly = typeof info.charLocalY === 'number' ? info.charLocalY : 201;
+      const lm = getMyCharacterAnatomicalLandmarks(myCharacterState);
+      let lx = typeof info.charLocalX === 'number' ? info.charLocalX : 0;
+      let ly = typeof info.charLocalY === 'number' ? info.charLocalY : lm.utCenterY;
+      if (organId === 'breasts' || organId === 'mammary_glands' || organId === 'areolas') {
+        lx = lm.breastCx;
+        ly = organId === 'areolas' ? (lm.breastCy + 0.8) : lm.breastCy;
+      } else if (organId === 'fallopian_tubes') {
+        lx = 15.0 * lm.pelvisScaleX;
+        ly = lm.utTopY + 1.0;
+      } else if (organId === 'ovaries' || organId === 'egg_ovum') {
+        lx = 14.0 * lm.pelvisScaleX;
+        ly = lm.ovY;
+      } else if (organId === 'uterus' || organId === 'endometrium') {
+        lx = 0;
+        ly = lm.utCenterY;
+      } else if (organId === 'cervix') {
+        lx = 0;
+        ly = lm.cervY;
+      } else if (organId === 'vaginal_canal') {
+        lx = 0;
+        ly = (lm.cervY + lm.vagBotY) * 0.5;
+      } else if (['labia_majora', 'labia_minora', 'clitoris', 'urethral_opening', 'vaginal_opening'].includes(organId)) {
+        lx = 0;
+        ly = lm.vulvaY;
+      }
       const pinStageX = (8 + 36.667 * ((130 + lx) / 260)).toFixed(2);
       const pinStageY = (1 + 66 * ((ly + 24) / 468)).toFixed(2);
 

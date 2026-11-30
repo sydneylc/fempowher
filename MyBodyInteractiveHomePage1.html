@@ -4877,10 +4877,35 @@
       }
 
       // Upgrade any small circular clitoral ball (fill="#FFE5EC") to the 3D spherical ball gradient + subtle 3D elevation drop-shadow so it visibly sticks out like a round 3D ball!
-      const artWith3DBall = art.replace(
+      let artWith3DBall = art.replace(
         /fill="#FFE5EC"/g,
         `fill="${ballFill}" style="filter: drop-shadow(0 0.55px 0.45px rgba(43, 27, 23, 0.35));"`
       );
+
+      // Universal Birth Dilation / Opening Engine across ALL 20 vagina shapes (opts.dilation: 0..100)
+      const dilationPct = Math.max(0, Math.min(100, Number(opts.dilation ?? myVaginaState.dilationPercent ?? 0) || 0));
+      const dRatio = dilationPct / 100;
+      let dilationHoleOverlay = '';
+      let slugStretchTransform = '';
+      if (dRatio > 0.01) {
+        const stretchX = (1 + dRatio * 0.25).toFixed(3);
+        const stretchY = (1 + dRatio * 0.06).toFixed(3);
+        slugStretchTransform = `transform="scale(${stretchX}, ${stretchY})"`;
+        const dilRx = (3.4 + dRatio * 10.6).toFixed(2);
+        const dilRy = (8.5 + dRatio * 8.5).toFixed(2);
+        dilationHoleOverlay = `
+          <!-- Universal Dilated Birth Opening (HOLE!) that smoothly opens on any of the 20 vagina styles -->
+          <ellipse
+            cx="0"
+            cy="6"
+            rx="${dilRx}"
+            ry="${dilRy}"
+            fill="${dep}"
+            stroke="${ink}"
+            stroke-width="1.05"
+          />
+        `;
+      }
 
       // Subtle 3D wet specular highlights along the rounded crowns of Slug 1, Slug 2, Slug 3, and Slug 4
       const slugSpecularHighlights = `
@@ -4896,8 +4921,11 @@
         <svg viewBox="${vb}" class="w-full h-full select-none overflow-visible">
           ${defs3DSlugsSvg}
           ${extraUnderlaySvg}
-          ${artWith3DBall}
-          ${slugSpecularHighlights}
+          <g ${slugStretchTransform}>
+            ${artWith3DBall}
+            ${dilationHoleOverlay}
+            ${slugSpecularHighlights}
+          </g>
           ${extraOverlaySvg}
         </svg>
       `;
@@ -5272,7 +5300,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=345"
+              href="./assets/skin_symptoms/${assetFile}?v=346"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -5613,20 +5641,20 @@
 
       // 3. Center Interactive Anatomy & Callout Area:
       //    - Tightened vertical stage (aspect-ratio: 100 / 66) with zero wasted vertical whitespace so the vagina spans all the way from right under the "Genital Herpes ×" pill to right above the bottom "VAGINA | LIPS | MALE ANATOMY" bar!
-      //    - Each sign callout box has a crisp white background pill/card (`bg-white/95`), a full-width black underline under `Grouped Blisters ▸`, and the bright red writing (`May be red, itchy, tender, or fluid-filled`) fitted neatly underneath that black line!
+      //    - NO outer bubble around the callout! The title ("Grouped Blisters ▸") has no background box, its black underline spans the exact width of "Grouped Blisters ▸", and ONLY the red text below it has a clean white background while wrapping strictly within the exact width of "Grouped Blisters ▸" (just like the words under the period blood color titles)!
       const calloutBoxesHtml = combinedSigns.map((sign) => {
         const isSignOpen = !!(howItLooksWidgetState.openSignIds[sign.id] || howItLooksWidgetState.isCalloutDropdownOpen);
         const topPct = ((sign.calloutY / 66) * 100).toFixed(2);
-        const leftPct = (sign.calloutX + 0.4).toFixed(2);
+        const leftPct = (sign.calloutX + 0.3).toFixed(2);
         return `
           <div
-            class="absolute z-20 flex flex-col items-stretch bg-white/95 backdrop-blur-xs rounded-xl px-2.5 py-1.5 shadow-xs border border-[#E2E8F0]/90"
-            style="left: ${leftPct}%; top: ${topPct}%; transform: translateY(-13px); width: 41.8%;"
+            class="absolute z-20 inline-flex flex-col items-start"
+            style="left: ${leftPct}%; top: ${topPct}%; transform: translateY(-10px);"
           >
             <button
               type="button"
               onclick="toggleHowItLooksCalloutDropdown('${sign.id}', event)"
-              class="w-full flex items-center justify-between gap-1 text-left font-extrabold text-xs sm:text-[14px] text-[#141118] hover:text-[#3B36A8] cursor-pointer select-none border-b-2 border-[#141118] pb-0.5 leading-tight"
+              class="inline-flex items-center gap-1.5 whitespace-nowrap text-left font-extrabold text-xs sm:text-[14px] text-[#141118] hover:text-[#3B36A8] cursor-pointer select-none border-b-2 border-[#141118] pb-0.5 leading-tight bg-transparent"
             >
               <span>${trMyBodyPhrase(sign.title)}</span>
               <span class="text-[11px] font-black shrink-0">${isSignOpen ? '▾' : '▸'}</span>
@@ -5634,16 +5662,19 @@
 
             ${
               isSignOpen
-                ? `<p class="mt-1.5 text-[11px] font-bold text-[#2B2235] leading-snug bg-[#F8FAFC] border border-[#CBD5E1] rounded-lg p-1.5 shadow-2xs w-full">
+                ? `<p
+                     class="mt-1 text-[11px] font-bold text-[#2B2235] leading-snug px-1 py-0.5 rounded-xs"
+                     style="width: 0; min-width: 100%; background-color: rgba(255, 255, 255, 0.96);"
+                   >
                      ${trMyBodyPhrase(sign.explanation)}
                    </p>`
                 : ''
             }
 
-            <!-- ALWAYS PRESENT Bold Bright Red Sub-Text Line Fitted Cleanly Underneath the Black Underline on a Crisp White Background! -->
+            <!-- ALWAYS PRESENT Bold Bright Red Sub-Text Line: ONLY this red text has a clean white background, and it wraps strictly to the exact width of "Grouped Blisters ▸" above it! -->
             <p
-              class="mt-1 w-full text-[11px] sm:text-xs font-extrabold leading-snug"
-              style="color: #D90429;"
+              class="mt-1 text-[11px] sm:text-xs font-extrabold leading-snug px-0.5 rounded-xs"
+              style="color: #D90429; width: 0; min-width: 100%; background-color: rgba(255, 255, 255, 0.96);"
             >
               ${trMyBodyPhrase(sign.redLine)}
             </p>
@@ -5829,7 +5860,7 @@
       }
 
       const tlTarget = code === 'prs' ? 'fa' : code === 'rhg' ? 'bn' : code;
-      const cacheKey = `fempowher_mybody_organs_i18n_v345_${tlTarget}`;
+      const cacheKey = `fempowher_mybody_organs_i18n_v346_${tlTarget}`;
       try {
         const cached = localStorage.getItem(cacheKey);
         if (cached) {

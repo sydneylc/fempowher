@@ -296,7 +296,7 @@
         <!-- 3. Floating Top-Left Overlay Stack: OrganButtons1 (Dropdown of 14 Organs over the map) + Selected Organ Info Card Underneath (Always pinned top-left, never overlaps BigScreenButton1, and keeps generous gap between ORGAN BUTTONS ▼ and Expand ⇥ at every screen width!) -->
         <div
           id="OrganButtonsColumn1"
-          class="absolute top-3 left-3 sm:top-3.5 sm:left-3.5 z-30 w-max min-w-[228px] sm:min-w-[258px] max-w-[calc(100%-70px)] sm:max-w-[calc(100%-84px)] flex flex-col gap-2 transition-all duration-200"
+          class="absolute top-3 left-3 sm:top-3.5 sm:left-3.5 z-30 w-[228px] sm:w-[252px] max-w-[calc(100%-70px)] flex flex-col gap-2 transition-all duration-200"
         >
           <!-- Top Box: OrganButtons1 Header + Collapsible Dropdown that Partially Covers Map When Open & Auto-Closes When Interacting With Map -->
           <div
@@ -3249,11 +3249,11 @@
 
       if (col) {
         if (isOrganButtonsExpanded) {
-          col.classList.remove('min-w-[228px]', 'sm:min-w-[258px]');
-          col.classList.add('min-w-[280px]', 'sm:min-w-[330px]');
+          col.classList.remove('w-[228px]', 'sm:w-[252px]');
+          col.classList.add('w-[278px]', 'sm:w-[320px]');
         } else {
-          col.classList.remove('min-w-[280px]', 'sm:min-w-[330px]');
-          col.classList.add('min-w-[228px]', 'sm:min-w-[258px]');
+          col.classList.remove('w-[278px]', 'sm:w-[320px]');
+          col.classList.add('w-[228px]', 'sm:w-[252px]');
         }
       }
       if (btn) {
@@ -5363,7 +5363,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=355"
+              href="./assets/skin_symptoms/${assetFile}?v=356"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -6674,7 +6674,7 @@
       }
 
       const tlTarget = code === 'prs' ? 'fa' : code === 'rhg' ? 'bn' : code;
-      const cacheKey = `fempowher_mybody_organs_i18n_v355_${tlTarget}`;
+      const cacheKey = `fempowher_mybody_organs_i18n_v356_${tlTarget}`;
       try {
         const cached = localStorage.getItem(cacheKey);
         if (cached) {

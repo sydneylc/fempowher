@@ -339,16 +339,94 @@
       <!-- 4. MyBodyImage1 — Full-Width Main Interactive Map Canvas -->
       <div id="MyBodyImage1" data-piece-name="MyBodyImage1" class="w-full bg-white rounded-2xl border border-[var(--border,#e5dce8)] flex flex-col items-center justify-center relative overflow-hidden p-2 sm:p-4 shadow-sm" style="background-color: #ffffff; min-height: 520px;">
         
-        <!-- Top-Right Corner Fullscreen Map Toggle Button: BigScreenButton1 (Turns into SmallScreenButton1 with 4 inward-pointing arrows when full screen is active!) -->
-        <button
-          type="button"
-          id="BigScreenButton1"
-          data-piece-name="BigScreenButton1"
-          onclick="toggleMyBodyFullScreen(undefined, event)"
-          title="Open Full Screen My Body Map"
-          aria-label="Open Full Screen My Body Map"
-          class="absolute top-3.5 right-3.5 z-40 w-11 h-11 rounded-2xl border-2 border-[#D81159] bg-white/95 hover:bg-[#FFF0F6] shadow-md flex items-center justify-center cursor-pointer transition-transform active:scale-90"
+        <!-- Top-Right Corner Control Row: Video Learning Controls (Play, Pause, Pink Turtle Half-Speed Slow-Down — appear to the left of BigScreenButton1 when a video-enabled milestone like First period or Menstruation is selected!) + BigScreenButton1 -->
+        <div
+          id="MyBodyTopRightControlsRow1"
+          class="absolute top-3.5 right-3.5 z-40 flex items-center gap-2"
         >
+          <!-- Video Learning Control Buttons (Hidden until a video-capable choice like First period or Menstruation is active) -->
+          <div
+            id="MyBodyVideoControlsGroup1"
+            class="hidden items-center gap-1.5"
+          >
+            <!-- Play Button (Plays FullMenstrualCycle 7-Part Full Menstrual Cycle on the anatomy map) -->
+            <button
+              type="button"
+              id="MyBodyVideoPlayBtn1"
+              onclick="playMyBodyMapVideo(event)"
+              title="Play Full Menstrual Cycle Video on Anatomy Map"
+              aria-label="Play Full Menstrual Cycle Video on Anatomy Map"
+              class="w-11 h-11 rounded-2xl border-2 border-[#D81159] bg-white/95 hover:bg-[#FFF0F6] shadow-md flex items-center justify-center cursor-pointer transition-transform active:scale-90"
+            >
+              <svg viewBox="0 0 36 36" class="w-6 h-6" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M11 8.5 C11 7.2, 12.4 6.4, 13.5 7.1 L27.5 16.1 C28.5 16.8, 28.5 18.2, 27.5 18.9 L13.5 27.9 C12.4 28.6, 11 27.8, 11 26.5 Z"
+                  fill="#D81159"
+                  stroke="#9F133A"
+                  stroke-width="1.6"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+
+            <!-- Pause Button (Pauses the video on the anatomy map) -->
+            <button
+              type="button"
+              id="MyBodyVideoPauseBtn1"
+              onclick="pauseMyBodyMapVideo(event)"
+              title="Pause Video on Anatomy Map"
+              aria-label="Pause Video on Anatomy Map"
+              class="w-11 h-11 rounded-2xl border-2 border-[#D81159] bg-white/95 hover:bg-[#FFF0F6] shadow-md flex items-center justify-center cursor-pointer transition-transform active:scale-90"
+            >
+              <svg viewBox="0 0 36 36" class="w-6 h-6" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="10" y="8" width="5.5" height="20" rx="2.2" fill="#D81159" stroke="#9F133A" stroke-width="1.5" />
+                <rect x="20.5" y="8" width="5.5" height="20" rx="2.2" fill="#D81159" stroke="#9F133A" stroke-width="1.5" />
+              </svg>
+            </button>
+
+            <!-- Slow-Down Half-Speed (0.5x) Button with Pink Turtle SVG Icon -->
+            <button
+              type="button"
+              id="MyBodyVideoSlowTurtleBtn1"
+              onclick="toggleSlowMyBodyMapVideo(event)"
+              title="Slow Down Video to Half Speed (0.5x)"
+              aria-label="Slow Down Video to Half Speed (0.5x)"
+              class="relative w-11 h-11 rounded-2xl border-2 border-[#D81159] bg-white/95 hover:bg-[#FFF0F6] shadow-md flex items-center justify-center cursor-pointer transition-transform active:scale-90"
+            >
+              <svg viewBox="0 0 44 36" class="w-7 h-6" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Cute Cartoon Pink Turtle: Tail, 4 Little Flippers/Feet, Head with Eye, & Domed Scalloped Shell -->
+                <!-- Little Tail -->
+                <path d="M6 22 L2.5 20.5 L5.5 18.5 Z" fill="#F472B6" stroke="#9F133A" stroke-width="1.5" stroke-linejoin="round" />
+                <!-- Back & Front Legs -->
+                <ellipse cx="11.5" cy="25.5" rx="3.2" ry="2.4" transform="rotate(-12 11.5 25.5)" fill="#F472B6" stroke="#9F133A" stroke-width="1.6" />
+                <ellipse cx="25.5" cy="25.5" rx="3.2" ry="2.4" transform="rotate(12 25.5 25.5)" fill="#F472B6" stroke="#9F133A" stroke-width="1.6" />
+                <!-- Turtle Neck & Rounded Head -->
+                <path d="M29 20 C31 20, 32.5 16.5, 35.5 16.5 C38.5 16.5, 40.5 18.6, 40.5 21 C40.5 23.4, 38.2 24.8, 35 24.5 C32.5 24.3, 30.5 23, 28.5 22.8 Z" fill="#F472B6" stroke="#9F133A" stroke-width="1.7" stroke-linejoin="round" />
+                <circle cx="37.2" cy="19.6" r="1.15" fill="#2B2235" />
+                <!-- Domed Pink Turtle Shell -->
+                <path d="M6.5 21.5 C6.5 11.5, 12.2 7.5, 18.8 7.5 C25.4 7.5, 30.8 11.8, 31 21.5 Z" fill="#EC4899" stroke="#9F133A" stroke-width="1.9" stroke-linejoin="round" />
+                <!-- Turtle Shell Pattern Lines & Rim -->
+                <path d="M13 14.5 L18.8 11 L24.6 14.5 L23.5 21 L14.1 21 Z" fill="#F9A8D4" fill-opacity="0.65" stroke="#9F133A" stroke-width="1.4" stroke-linejoin="round" />
+                <path d="M18.8 7.6 V11 M11 11.5 L13 14.5 M26.5 11.5 L24.6 14.5" stroke="#9F133A" stroke-width="1.4" stroke-linecap="round" />
+                <path d="M5.5 21.8 H32" stroke="#9F133A" stroke-width="2.2" stroke-linecap="round" />
+              </svg>
+              <span
+                id="MyBodyVideoSlowBadge1"
+                class="hidden absolute -bottom-1 -right-1 px-1 py-0.2 rounded-md bg-[#9F133A] text-white text-[8.5px] font-black leading-none shadow-2xs"
+              >0.5x</span>
+            </button>
+          </div>
+
+          <!-- Top-Right Corner Fullscreen Map Toggle Button: BigScreenButton1 (Turns into SmallScreenButton1 with 4 inward-pointing arrows when full screen is active!) -->
+          <button
+            type="button"
+            id="BigScreenButton1"
+            data-piece-name="BigScreenButton1"
+            onclick="toggleMyBodyFullScreen(undefined, event)"
+            title="Open Full Screen My Body Map"
+            aria-label="Open Full Screen My Body Map"
+            class="w-11 h-11 rounded-2xl border-2 border-[#D81159] bg-white/95 hover:bg-[#FFF0F6] shadow-md flex items-center justify-center cursor-pointer transition-transform active:scale-90"
+          >
           <!-- BigScreenButton1 Icon (4 Corner Brackets + 4 Outward Arrows) -->
           <svg
             id="mybody-bigscreen-icon-svg"
@@ -404,7 +482,8 @@
             <line x1="79" y1="79" x2="62" y2="62" stroke="#D81159" stroke-width="6.5" stroke-linecap="round" />
             <polygon points="56,56 72,57 57,72" fill="#D81159" stroke="#D81159" stroke-width="2" stroke-linejoin="round" />
           </svg>
-        </button>
+          </button>
+        </div>
 
         <!-- 3. Floating Top-Left Overlay Stack: OrganButtons1 (Dropdown of 14 Organs over the map) + Selected Organ Info Card Underneath (Always pinned top-left, never overlaps BigScreenButton1, and keeps generous gap between ORGAN BUTTONS ▼ and Expand ⇥ at every screen width!) -->
         <div
@@ -2475,6 +2554,293 @@
     }
 
     // =========================================================================
+    // FULL MENSTRUAL CYCLE (7-PART) & FULL MENSES CYCLE (5-PART) VIDEO ENGINE
+    // + VidspecificLabel CALLOUTS + TOP-RIGHT PLAY / PAUSE / PINK TURTLE 0.5x CONTROLS
+    // =========================================================================
+    const VIDEO_CAPABLE_FILTER_IDS = new Set([
+      'first_period',
+      'first_period_cycle_link',
+      'menstruation_age'
+    ]);
+    const VIDEO_CAPABLE_PRESET_NAMES = new Set([
+      'first_period',
+      'menstruation'
+    ]);
+
+    function isVideoCapableButton(btnOrItem) {
+      if (!btnOrItem) return false;
+      if (VIDEO_CAPABLE_FILTER_IDS.has(btnOrItem.id) || VIDEO_CAPABLE_FILTER_IDS.has(btnOrItem.targetFilterId)) {
+        return true;
+      }
+      if (btnOrItem.preset && VIDEO_CAPABLE_PRESET_NAMES.has(btnOrItem.preset)) {
+        return true;
+      }
+      return false;
+    }
+
+    function renderMiniVideoPlayBadgeSVG() {
+      return `
+        <span
+          class="inline-flex items-center justify-center w-5 h-5 rounded-md border-[1.8px] border-[#9F133A] bg-white text-[#D81159] shrink-0 shadow-2xs"
+          title="Includes Interactive Video Learning on Anatomy Map"
+        >
+          <svg viewBox="0 0 20 20" class="w-3 h-3" fill="none">
+            <path d="M6.2 4.5 L15.2 10 L6.2 15.5 Z" fill="#D81159" stroke="#9F133A" stroke-width="1.4" stroke-linejoin="round" />
+          </svg>
+        </span>
+      `;
+    }
+
+    let myBodyMapVideoState = {
+      activeSequence: 'FullMenstrualCycle', // 'FullMenstrualCycle' (7-Part) or 'FullMensesCycle' (5-Part)
+      isPlaying: false,
+      isPaused: false,
+      isSlowHalfSpeed: false, // 0.5x when Pink Turtle button is active
+      progress: 0,            // 0..1 across the 7-part sequence
+      rafId: null,
+      lastTickTime: 0
+    };
+
+    function isMyBodyVideoContextActive() {
+      return hasActivePreset(['first_period', 'menstruation']);
+    }
+
+    function syncMyBodyVideoControlsUI() {
+      const grp = document.getElementById('MyBodyVideoControlsGroup1');
+      const playBtn = document.getElementById('MyBodyVideoPlayBtn1');
+      const pauseBtn = document.getElementById('MyBodyVideoPauseBtn1');
+      const slowBtn = document.getElementById('MyBodyVideoSlowTurtleBtn1');
+      const slowBadge = document.getElementById('MyBodyVideoSlowBadge1');
+      const isVidCapableActive = isMyBodyVideoContextActive();
+
+      if (!grp) return;
+      if (!isVidCapableActive) {
+        grp.classList.add('hidden');
+        grp.classList.remove('flex');
+        if (myBodyMapVideoState.isPlaying || myBodyMapVideoState.progress > 0) {
+          stopMyBodyMapVideo(false);
+        }
+        return;
+      }
+
+      grp.classList.remove('hidden');
+      grp.classList.add('flex');
+
+      if (playBtn) {
+        const isCurrentlyRunning = myBodyMapVideoState.isPlaying && !myBodyMapVideoState.isPaused;
+        playBtn.style.backgroundColor = isCurrentlyRunning ? '#FFE5EC' : 'rgba(255,255,255,0.95)';
+        playBtn.style.boxShadow = isCurrentlyRunning ? '0 0 0 2px #9F133A' : '';
+      }
+      if (pauseBtn) {
+        const isCurrentlyPaused = myBodyMapVideoState.isPlaying && myBodyMapVideoState.isPaused;
+        pauseBtn.style.backgroundColor = isCurrentlyPaused ? '#FFE5EC' : 'rgba(255,255,255,0.95)';
+        pauseBtn.style.boxShadow = isCurrentlyPaused ? '0 0 0 2px #9F133A' : '';
+      }
+      if (slowBtn) {
+        slowBtn.style.backgroundColor = myBodyMapVideoState.isSlowHalfSpeed ? '#FFE5EC' : 'rgba(255,255,255,0.95)';
+        slowBtn.style.boxShadow = myBodyMapVideoState.isSlowHalfSpeed ? '0 0 0 2px #9F133A' : '';
+      }
+      if (slowBadge) {
+        slowBadge.classList.toggle('hidden', !myBodyMapVideoState.isSlowHalfSpeed);
+      }
+    }
+
+    function tickMyBodyMapVideo(now) {
+      if (!myBodyMapVideoState.isPlaying) return;
+      if (!isMyBodyVideoContextActive()) {
+        stopMyBodyMapVideo(true);
+        return;
+      }
+      const dt = Math.min(0.1, (now - myBodyMapVideoState.lastTickTime) / 1000);
+      myBodyMapVideoState.lastTickTime = now;
+
+      if (!myBodyMapVideoState.isPaused) {
+        const baseDurationSec = myBodyMapVideoState.activeSequence === 'FullMensesCycle' ? 9.2 : 12.2;
+        const speedMult = myBodyMapVideoState.isSlowHalfSpeed ? 0.5 : 1.0;
+        myBodyMapVideoState.progress += (dt * speedMult) / baseDurationSec;
+
+        if (myBodyMapVideoState.progress >= 1.0) {
+          // Completed the 7-part FullMenstrualCycle sequence; clean up temporary droplets & VidspecificLabels
+          myBodyMapVideoState.progress = 0;
+          myBodyMapVideoState.isPlaying = false;
+          myBodyMapVideoState.isPaused = false;
+          myBodyMapVideoState.rafId = null;
+          syncMyBodyVideoControlsUI();
+          renderAnatomy();
+          return;
+        }
+        renderAnatomy();
+      }
+
+      myBodyMapVideoState.rafId = requestAnimationFrame(tickMyBodyMapVideo);
+    }
+
+    function playMyBodyMapVideo(ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      if (!isMyBodyVideoContextActive()) return;
+
+      if (myBodyMapVideoState.isPlaying && myBodyMapVideoState.isPaused) {
+        // Resume from current paused progress
+        myBodyMapVideoState.isPaused = false;
+        myBodyMapVideoState.lastTickTime = performance.now();
+      } else {
+        // Start (or restart) from the beginning of FullMenstrualCycle (7-Part Full Menstrual Cycle)
+        myBodyMapVideoState.activeSequence = 'FullMenstrualCycle';
+        myBodyMapVideoState.progress = 0.005;
+        myBodyMapVideoState.isPlaying = true;
+        myBodyMapVideoState.isPaused = false;
+        myBodyMapVideoState.lastTickTime = performance.now();
+      }
+      syncMyBodyVideoControlsUI();
+      if (myBodyMapVideoState.rafId) cancelAnimationFrame(myBodyMapVideoState.rafId);
+      myBodyMapVideoState.rafId = requestAnimationFrame(tickMyBodyMapVideo);
+    }
+    window.playMyBodyMapVideo = playMyBodyMapVideo;
+
+    function pauseMyBodyMapVideo(ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      if (!myBodyMapVideoState.isPlaying) return;
+      myBodyMapVideoState.isPaused = !myBodyMapVideoState.isPaused;
+      myBodyMapVideoState.lastTickTime = performance.now();
+      syncMyBodyVideoControlsUI();
+      renderAnatomy();
+    }
+    window.pauseMyBodyMapVideo = pauseMyBodyMapVideo;
+
+    function toggleSlowMyBodyMapVideo(ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      myBodyMapVideoState.isSlowHalfSpeed = !myBodyMapVideoState.isSlowHalfSpeed;
+      syncMyBodyVideoControlsUI();
+    }
+    window.toggleSlowMyBodyMapVideo = toggleSlowMyBodyMapVideo;
+
+    function stopMyBodyMapVideo(shouldRender = true) {
+      if (myBodyMapVideoState.rafId) {
+        cancelAnimationFrame(myBodyMapVideoState.rafId);
+        myBodyMapVideoState.rafId = null;
+      }
+      myBodyMapVideoState.isPlaying = false;
+      myBodyMapVideoState.isPaused = false;
+      myBodyMapVideoState.progress = 0;
+      syncMyBodyVideoControlsUI();
+      if (shouldRender) renderAnatomy();
+    }
+    window.stopMyBodyMapVideo = stopMyBodyMapVideo;
+
+    // VidspecificLabel Helper: Red temporary dotted-line + dot + bold crimson label (appears with its process & disappears cleanly when done)
+    function renderVidspecificLabel({ labelX, labelY, targetX, targetY, text, alpha = 1, align = 'start' }) {
+      if (alpha <= 0.02) return '';
+      const textOffsetX = align === 'end' ? -8 : 8;
+      return `
+        <g class="vidspecific-label pointer-events-none" opacity="${Math.max(0, Math.min(1, alpha)).toFixed(2)}">
+          <line
+            x1="${labelX.toFixed(1)}"
+            y1="${labelY.toFixed(1)}"
+            x2="${targetX.toFixed(1)}"
+            y2="${targetY.toFixed(1)}"
+            stroke="#2B2235"
+            stroke-opacity="0.82"
+            stroke-width="1.8"
+            stroke-dasharray="3,3"
+          />
+          <circle
+            cx="${targetX.toFixed(1)}"
+            cy="${targetY.toFixed(1)}"
+            r="3.8"
+            fill="#D90429"
+            stroke="#2B2235"
+            stroke-width="1.3"
+          />
+          <text
+            x="${(labelX + textOffsetX).toFixed(1)}"
+            y="${(labelY + 4).toFixed(1)}"
+            text-anchor="${align}"
+            font-size="13"
+            font-weight="800"
+            fill="#D90429"
+          >${trMyBodyPhrase(text)}</text>
+        </g>
+      `;
+    }
+
+    function buildGooeyPeelBlobChain(side, peelP, dissolveP, utTopY, utBotY) {
+      const numBeads = 9;
+      let blobs = '';
+      const sinkY = dissolveP * 26;
+      const baseBotY = utBotY - 56;
+      const spanH = (utBotY - utTopY) * 0.48;
+
+      for (let i = 0; i < numBeads; i++) {
+        const s = i / (numBeads - 1);
+        const wallY = baseBotY - s * spanH;
+        const wallX = side * (14 + Math.sin(s * Math.PI * 0.85) * 21);
+
+        const localPeel = Math.max(0, Math.min(1, (peelP * 1.35) - (1 - s) * 0.55));
+        const curlAngle = localPeel * Math.PI * (0.35 + s * 0.52);
+
+        const dx = -side * (Math.sin(curlAngle) * (10 + s * 22));
+        const dy = (1 - Math.cos(curlAngle)) * (8 + s * 36) + sinkY * (0.4 + 0.6 * s);
+
+        const bx = wallX + dx;
+        const by = wallY + dy;
+        const br = (5.8 + Math.sin(s * Math.PI) * 3.2) * (1 - dissolveP * 0.25);
+
+        blobs += `<circle cx="${bx.toFixed(1)}" cy="${by.toFixed(1)}" r="${br.toFixed(1)}" fill="#D90429" />`;
+      }
+      return blobs;
+    }
+
+    function buildGooeyTopFundusPeelChain(peelP, dissolveP, utTopY) {
+      let blobs = '';
+      const numBeads = 7;
+      const sinkY = dissolveP * 24;
+      const baseTopY = utTopY + 28;
+      for (let i = 0; i < numBeads; i++) {
+        const u = (i / (numBeads - 1)) * 2 - 1;
+        const centerWeight = 1 - u * u;
+        const localPeel = Math.max(0, Math.min(1, peelP * 1.25 - (1 - centerWeight) * 0.35));
+        const bx = u * 24 * (1 - localPeel * 0.35);
+        const by = baseTopY + centerWeight * localPeel * 46 + localPeel * 12 + sinkY;
+        const br = 6.2 + centerWeight * 2.8;
+        blobs += `<circle cx="${bx.toFixed(1)}" cy="${by.toFixed(1)}" r="${br.toFixed(1)}" fill="#D90429" />`;
+      }
+      return blobs;
+    }
+
+    function cubicBezierPtMap(p0, p1, p2, p3, t) {
+      const u = 1 - t;
+      const tt = t * t;
+      const uu = u * u;
+      const uuu = uu * u;
+      const ttt = tt * t;
+      return {
+        x: uuu * p0.x + 3 * uu * t * p1.x + 3 * u * tt * p2.x + ttt * p3.x,
+        y: uuu * p0.y + 3 * uu * t * p1.y + 3 * u * tt * p2.y + ttt * p3.y
+      };
+    }
+
+    function getUnfertilizedEggPointOnMap(eggProgress, utHalfW, utTopY, tubeDroop, utDx, utDy) {
+      const rightOvX = (utHalfW + 102) + utDx;
+      const rightOvY = utTopY + 78 + tubeDroop + utDy;
+
+      if (eggProgress <= 0.62) {
+        const t = eggProgress / 0.62;
+        const p0 = { x: rightOvX + 18,             y: rightOvY - 6 };
+        const p1 = { x: (utHalfW + 178) + utDx,    y: (utTopY - 22) + tubeDroop * 0.5 + utDy };
+        const p2 = { x: (utHalfW + 74) + utDx,     y: (utTopY - 46) + tubeDroop * 0.3 + utDy };
+        const p3 = { x: (utHalfW * 0.45) + utDx,   y: (utTopY + 18) + utDy };
+        return cubicBezierPtMap(p0, p1, p2, p3, t);
+      } else {
+        const t = (eggProgress - 0.62) / 0.38;
+        const p0 = { x: (utHalfW * 0.45) + utDx, y: (utTopY + 18) + utDy };
+        const p1 = { x: 18 + utDx,               y: (utTopY + 46) + utDy };
+        const p2 = { x: -12 + utDx,              y: (utTopY + 68) + utDy };
+        const p3 = { x: 2 + utDx,                y: (utTopY + 88) + utDy };
+        return cubicBezierPtMap(p0, p1, p2, p3, t);
+      }
+    }
+
+    // =========================================================================
     // MAIN PROCEDURAL CARTOON SVG ANATOMY GENERATOR
     // =========================================================================
     function renderAnatomy() {
@@ -2714,23 +3080,26 @@
         const ovaryPath = buildCartoonCloudPath(ovX, ovY, ovW, ovH, 7, bumpDepth, side === 1 ? 0.25 : 0.65);
         ovariesMarkup += highlighterGroup('ovaries', ovaryPath, { strokeW: 3.1, whiteMix: 0.86 });
 
-        // Cute soft cartoon follicles & shine dots inside each ovary (warm yellows & peaches)
+        // Continuous collection of eggs & follicles inside each ovary (7 golden eggs/follicles in healthy ovaries!)
         const fCoords = [
-          [-0.36, -0.20, 7.5],
-          [-0.05,  0.28, 9.0],
-          [ 0.34, -0.16, 11.0],
-          [ 0.36,  0.26, 7.5],
-          [-0.35,  0.24, 6.2]
+          [-0.42, -0.24, 7.2],
+          [-0.14, -0.34, 6.4],
+          [-0.06,  0.26, 8.6],
+          [ 0.28, -0.22, 9.5],
+          [ 0.36,  0.24, 7.4],
+          [-0.38,  0.22, 6.2],
+          [ 0.08, -0.04, 7.8]
         ];
-        const count = isWiltedOvary ? 2 : 5;
+        const count = isWiltedOvary ? 2 : 7;
         const folScale = Math.max(0.5, 1.0 + (oSt.morph / 100) * 0.32);
         for (let f = 0; f < count; f++) {
           const fx = ovX + side * fCoords[f][0] * ovW;
           const fy = ovY + fCoords[f][1] * ovH;
           const fr = fCoords[f][2] * folScale;
           const folPath = `M ${(fx - fr).toFixed(1)} ${fy.toFixed(1)} a ${fr.toFixed(1)} ${fr.toFixed(1)} 0 1 0 ${(fr * 2).toFixed(1)} 0 a ${fr.toFixed(1)} ${fr.toFixed(1)} 0 1 0 -${(fr * 2).toFixed(1)} 0`;
-          ovariesMarkup += highlighterGroup('ovaries', folPath, { fill: '#FFB703', rim: '#FB8500', opacity: 0.82, strokeW: 1.8, ox: 0.8, oy: 0.8, whiteMix: 0.78 });
-          ovariesMarkup += `<circle cx="${(fx - fr * 0.25).toFixed(1)}" cy="${(fy - fr * 0.25).toFixed(1)}" r="${Math.max(1.8, fr * 0.24).toFixed(1)}" fill="#FFFFFF" fill-opacity="0.92" />`;
+          ovariesMarkup += highlighterGroup('ovaries', folPath, { fill: '#FFB703', rim: '#FB8500', opacity: 0.86, strokeW: 1.8, ox: 0.8, oy: 0.8, whiteMix: 0.75 });
+          ovariesMarkup += `<circle cx="${(fx + 1.0).toFixed(1)}" cy="${(fy + 0.8).toFixed(1)}" r="${(fr * 0.34).toFixed(1)}" fill="#F48C06" fill-opacity="0.62" />`;
+          ovariesMarkup += `<circle cx="${(fx - fr * 0.25).toFixed(1)}" cy="${(fy - fr * 0.25).toFixed(1)}" r="${Math.max(1.6, fr * 0.24).toFixed(1)}" fill="#FFFFFF" fill-opacity="0.92" />`;
         }
 
         // If Ovarian Cyst selected: render prominent cartoon cyst in warm amber-coral on right ovary
@@ -2904,7 +3273,38 @@
       `;
 
       // Inner uterine cavity enclosed by the extra-wide pillowy scalloped Option 2 Uterine Lining
-      const liningBand = isPregActive ? 14 : Math.max(16, Math.min(31, 25.5 * endoThick));
+      // If FullMenstrualCycle or FullMensesCycle video is actively playing, dynamically animate the uterine lining thickness across thickening -> peeling -> shedding!
+      const isMapVideoActive = myBodyMapVideoState && myBodyMapVideoState.isPlaying;
+      let videoLiningBandOverride = null;
+      let vidPThicken = 0, vidPPeel = 0, vidPFill = 0, vidPDrain = 0, vidPFadeOut = 0, vidPEggTravel = 0, vidPEggDisintegrate = 0, vidShowEggPhase = false;
+      if (isMapVideoActive) {
+        const clamp01 = (v) => Math.max(0, Math.min(1, v));
+        const normT = myBodyMapVideoState.progress;
+        if (myBodyMapVideoState.activeSequence === 'FullMenstrualCycle') {
+          vidShowEggPhase     = true;
+          vidPEggTravel       = clamp01(normT / 0.28);
+          vidPEggDisintegrate = clamp01((normT - 0.27) / 0.14);
+          vidPThicken         = clamp01(normT / 0.24);
+          vidPPeel            = clamp01((normT - 0.28) / 0.18);
+          vidPFill            = clamp01((normT - 0.42) / 0.18);
+          vidPDrain           = clamp01((normT - 0.60) / 0.28);
+          vidPFadeOut         = clamp01((normT - 0.88) / 0.12);
+        } else {
+          vidShowEggPhase     = false;
+          vidPThicken         = clamp01(normT / 0.18);
+          vidPPeel            = clamp01((normT - 0.18) / 0.22);
+          vidPFill            = clamp01((normT - 0.34) / 0.22);
+          vidPDrain           = clamp01((normT - 0.56) / 0.28);
+          vidPFadeOut         = clamp01((normT - 0.86) / 0.14);
+        }
+        const thickGrow = 17 + vidPThicken * 14.5;
+        const peelThin  = vidPPeel * 10.5 + vidPFill * 4.0;
+        videoLiningBandOverride = Math.max(16, thickGrow - peelThin);
+      }
+
+      const liningBand = videoLiningBandOverride !== null
+        ? videoLiningBandOverride
+        : (isPregActive ? 14 : Math.max(16, Math.min(31, 25.5 * endoThick)));
       const cavW = Math.max(24, inHalfW - liningBand);
       const cavScaleX = cavW / 46.0;
       const cavTopY = utTopY + 32;
@@ -2960,8 +3360,8 @@
         `;
       }
 
-      // If Menstruation / First Period / Postpartum Period / Loss preset, show cartoon crimson droplets
-      if (hasActivePreset(['menstruation', 'first_period', 'first_period_after_birth', 'actively_losing_pregnancy', 'pregnancy_loss', 'after_pregnancy_loss'])) {
+      // If Menstruation / First Period / Postpartum Period / Loss preset (and not currently playing the live FullMenstrualCycle animation), show static cartoon crimson droplets
+      if (!isMapVideoActive && hasActivePreset(['menstruation', 'first_period', 'first_period_after_birth', 'actively_losing_pregnancy', 'pregnancy_loss', 'after_pregnancy_loss'])) {
         endoMarkup += highlighterGroup('endometrium', `M -6 95 C -6 87, 0 82, 0 82 C 0 82, 6 87, 6 95 A 6 6 0 1 1 -6 95 Z`, { fill: '#D90429', rim: '#9E0B28', opacity: 0.90, strokeW: 1.8, whiteMix: 0.65 });
         endoMarkup += highlighterGroup('endometrium', `M -5 148 C -5 141, 0 136, 0 136 C 0 136, 5 141, 5 148 A 5 5 0 1 1 -5 148 Z`, { fill: '#D90429', rim: '#9E0B28', opacity: 0.90, strokeW: 1.8, whiteMix: 0.65 });
       }
@@ -3248,6 +3648,264 @@
       html += `<g class="organ-btn ${selectedOrgan === 'vaginal_opening' ? 'selected-organ' : ''}" data-organ="vaginal_opening" onclick="selectOrgan('vaginal_opening', event)" transform="${organTransformAttr('vaginal_opening', 0, voY)}">${introMarkup}</g>`;
 
       // -----------------------------------------------------------------------
+      // 13. LIVE INTERACTIVE ANATOMY MAP VIDEO LAYER:
+      //     FullMenstrualCycle (7-Part) & FullMensesCycle (5-Part)
+      //     Organic Surface-Tension Peeling Flaps + Gooey Metaball Liquid +
+      //     Unfertilized Egg Travel & Non-Latch Disintegration + VidspecificLabel Callouts
+      // -----------------------------------------------------------------------
+      let activeVidspecificLabelsMarkup = '';
+      if (isMapVideoActive) {
+        const clamp01 = (v) => Math.max(0, Math.min(1, v));
+        const normT = myBodyMapVideoState.progress;
+        let cavityGooBlobs = '';
+        let canalGooBlobs = '';
+
+        // 1) Gooey banana-peel lining flaps curling inward toward center
+        if (vidPPeel > 0.01 && vidPFill < 0.98) {
+          const leftP  = clamp01(vidPPeel * 1.10);
+          const rightP = clamp01((vidPPeel - 0.05) * 1.12);
+          const topP   = clamp01((vidPPeel - 0.10) * 1.15);
+          cavityGooBlobs += buildGooeyPeelBlobChain(-1, leftP, vidPFill, utTopY, utBotY);
+          cavityGooBlobs += buildGooeyPeelBlobChain(1, rightP, vidPFill, utTopY, utBotY);
+          if (topP > 0.01) {
+            cavityGooBlobs += buildGooeyTopFundusPeelChain(topP, vidPFill, utTopY);
+          }
+        }
+
+        // 2) Gooey crimson menstrual liquid coalescing & filling uterine cavity to top, then emptying downward
+        const cavLiquidBotY = utBotY - 26;
+        const cavLiquidTopFullY = utTopY + 18;
+        if (vidPFill > 0.01 && vidPDrain < 0.99) {
+          let surfaceY = cavLiquidBotY;
+          if (vidPDrain <= 0.01) {
+            const easeFill = vidPFill < 0.5 ? 2 * vidPFill * vidPFill : 1 - Math.pow(-2 * vidPFill + 2, 2) / 2;
+            surfaceY = cavLiquidBotY - (cavLiquidBotY - cavLiquidTopFullY) * easeFill;
+          } else {
+            surfaceY = cavLiquidTopFullY + (cavLiquidBotY - cavLiquidTopFullY) * Math.pow(vidPDrain, 0.92);
+          }
+
+          if (cavLiquidBotY - surfaceY > 4) {
+            cavityGooBlobs += `
+              <rect x="-52" y="${(surfaceY + 6).toFixed(1)}" width="104" height="${(cavLiquidBotY - surfaceY + 14).toFixed(1)}" rx="14" fill="#D90429" />
+            `;
+          }
+
+          const numSurfBlobs = 9;
+          for (let b = 0; b < numSurfBlobs; b++) {
+            const u = (b / (numSurfBlobs - 1)) * 2 - 1;
+            const bx = u * 42;
+            const meniscusLift = (u * u) * 7.5;
+            const slosh = Math.sin(normT * Math.PI * 14 + b * 1.15) * 4.2 + Math.cos(normT * Math.PI * 20 - b * 0.8) * 2.4;
+            const by = surfaceY - meniscusLift + slosh + 4;
+            const br = 11.5 - Math.abs(u) * 2.2;
+            cavityGooBlobs += `<circle cx="${bx.toFixed(1)}" cy="${by.toFixed(1)}" r="${br.toFixed(1)}" fill="#D90429" />`;
+          }
+
+          const splashSeeds = [-24, -9, 8, 22, 0];
+          for (let s = 0; s < splashSeeds.length; s++) {
+            const phase = ((normT * 3.8 + s * 0.23) % 1.0);
+            const sy = surfaceY - 4 - Math.sin(phase * Math.PI) * (vidPDrain > 0.01 ? 14 : 22);
+            const sx = splashSeeds[s] * (1 - phase * 0.35);
+            const sr = (1 - phase) * 7.5 + 2.5;
+            if (sy > cavLiquidTopFullY - 6 && sy < cavLiquidBotY) {
+              cavityGooBlobs += `<circle cx="${sx.toFixed(1)}" cy="${sy.toFixed(1)}" r="${sr.toFixed(1)}" fill="#D90429" />`;
+            }
+          }
+        }
+
+        // 3) Gooey metaball liquid stream squeezing down through cervix & pinching into drops along vaginal canal
+        if (vidPDrain > 0.01 && vidPFadeOut < 0.99) {
+          const streamStartY = utBotY - 34;
+          const streamEndY = voY + 8;
+          const numStreamBeads = 22;
+
+          for (let k = 0; k < numStreamBeads; k++) {
+            const parcelStart = (k / numStreamBeads) * 0.68;
+            const parcelDur = 0.44;
+            const localP = (vidPDrain - parcelStart) / parcelDur;
+
+            if (localP >= 0.0 && localP <= 1.0) {
+              const accelP = 0.25 * localP + 0.75 * (localP * localP);
+              const py = streamStartY + accelP * (streamEndY - streamStartY);
+              const px = Math.sin(py * 0.055 + k * 0.9) * (localP < 0.25 ? 1.5 : 4.2);
+              const pr = localP < 0.22
+                ? 6.8
+                : (7.8 - (k % 3) * 1.1) * (1 - vidPFadeOut * 0.5);
+
+              canalGooBlobs += `<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="${pr.toFixed(1)}" fill="#D90429" />`;
+              const tailY = py - 7.5 * (0.5 + localP * 0.7);
+              const tailR = pr * 0.64;
+              canalGooBlobs += `<circle cx="${(px * 0.85).toFixed(1)}" cy="${tailY.toFixed(1)}" r="${tailR.toFixed(1)}" fill="#D90429" />`;
+            }
+          }
+        }
+
+        const streamAlpha = (1 - vidPFadeOut).toFixed(2);
+        html += `
+          <defs>
+            <clipPath id="mybody-cavity-goo-clip">
+              <path d="${cavityPath}" />
+            </clipPath>
+            <filter id="mybody-gooey-liquid-physics" x="-30%" y="-20%" width="160%" height="140%">
+              <feGaussianBlur in="SourceGraphic" stdDeviation="6.2" result="blur" />
+              <feColorMatrix
+                in="blur"
+                mode="matrix"
+                values="1 0 0 0 0
+                        0 1 0 0 0
+                        0 0 1 0 0
+                        0 0 0 21 -9"
+                result="goo"
+              />
+              <feMorphology in="goo" operator="dilate" radius="1.8" result="gooOuter" />
+              <feFlood flood-color="#2B2235" flood-opacity="0.92" result="inkCol" />
+              <feComposite in="inkCol" in2="gooOuter" operator="in" result="gooBorder" />
+              <feMerge>
+                <feMergeNode in="gooBorder" />
+                <feMergeNode in="goo" />
+              </feMerge>
+            </filter>
+          </defs>
+
+          <g clip-path="url(#mybody-cavity-goo-clip)" transform="${organTransformAttr('endometrium', 0, (utTopY + utBotY) * 0.5)}">
+            <g filter="url(#mybody-gooey-liquid-physics)">
+              ${cavityGooBlobs}
+            </g>
+          </g>
+
+          <g opacity="${streamAlpha}" filter="url(#mybody-gooey-liquid-physics)">
+            ${canalGooBlobs}
+          </g>
+        `;
+
+        // 4) Traveling Unfertilized Egg (in FullMenstrualCycle) + VidspecificLabel("Unfertilized Egg")
+        if (vidShowEggPhase && vidPEggDisintegrate < 0.99) {
+          const eggPt = getUnfertilizedEggPointOnMap(vidPEggTravel, utHalfW, utTopY, tubeDroop, utSt.dx, utSt.dy);
+          const eggAlpha = 1 - vidPEggDisintegrate;
+          const baseR = 11.0 * (1 - vidPEggDisintegrate * 0.55);
+
+          if (vidPEggDisintegrate <= 0.05) {
+            const haloR = baseR * 1.32;
+            const eggCorePath = `M ${(eggPt.x - baseR).toFixed(1)} ${eggPt.y.toFixed(1)} a ${baseR.toFixed(1)} ${baseR.toFixed(1)} 0 1 0 ${(baseR * 2).toFixed(1)} 0 a ${baseR.toFixed(1)} ${baseR.toFixed(1)} 0 1 0 -${(baseR * 2).toFixed(1)} 0`;
+            html += `
+              <g opacity="${eggAlpha.toFixed(2)}" class="pointer-events-none">
+                <circle cx="${eggPt.x.toFixed(1)}" cy="${eggPt.y.toFixed(1)}" r="${haloR.toFixed(1)}" fill="#FFF3D1" fill-opacity="0.78" stroke="#FB8500" stroke-width="1.8" stroke-dasharray="3,2" />
+                ${highlighterGroup('egg_ovum', eggCorePath, { fill: '#FFB703', rim: '#F48C06', opacity: 0.95, strokeW: 2.3, whiteMix: 0.65 })}
+                <circle cx="${(eggPt.x + 1.2).toFixed(1)}" cy="${(eggPt.y + 1.0).toFixed(1)}" r="${(baseR * 0.36).toFixed(1)}" fill="#F48C06" fill-opacity="0.72" />
+                <circle cx="${(eggPt.x - baseR * 0.32).toFixed(1)}" cy="${(eggPt.y - baseR * 0.32).toFixed(1)}" r="${(baseR * 0.24).toFixed(1)}" fill="#FFFFFF" fill-opacity="0.95" />
+              </g>
+            `;
+          } else {
+            const fragAngles = [0, 1.05, 2.1, 3.15, 4.2, 5.25];
+            html += `<g opacity="${eggAlpha.toFixed(2)}" class="pointer-events-none">`;
+            html += `<circle cx="${eggPt.x.toFixed(1)}" cy="${eggPt.y.toFixed(1)}" r="${(baseR * 1.1).toFixed(1)}" fill="none" stroke="#FB8500" stroke-width="1.6" stroke-dasharray="2,3" />`;
+            for (let fi = 0; fi < fragAngles.length; fi++) {
+              const ang = fragAngles[fi] + vidPEggDisintegrate * 0.8;
+              const dist = vidPEggDisintegrate * (14 + (fi % 2) * 8);
+              const fx = eggPt.x + Math.cos(ang) * dist;
+              const fy = eggPt.y + Math.sin(ang) * dist + vidPEggDisintegrate * 12;
+              const fr = Math.max(1.4, (4.2 - (fi % 3) * 0.7) * (1 - vidPEggDisintegrate * 0.75));
+              html += `<circle cx="${fx.toFixed(1)}" cy="${fy.toFixed(1)}" r="${fr.toFixed(1)}" fill="#FFB703" stroke="#D90429" stroke-width="1.3" />`;
+            }
+            html += `</g>`;
+          }
+
+          const eggLabelAlpha = Math.min(1, vidPEggTravel * 4.5) * (1 - vidPEggDisintegrate);
+          if (eggLabelAlpha > 0.04) {
+            activeVidspecificLabelsMarkup += renderVidspecificLabel({
+              labelX: 220,
+              labelY: -125,
+              targetX: eggPt.x,
+              targetY: eggPt.y,
+              text: 'Unfertilized Egg',
+              alpha: eggLabelAlpha,
+              align: 'start'
+            });
+          }
+        }
+
+        // 5) VidspecificLabel("Uterine Lining Thickening")
+        const thickenLabelAlpha = Math.min(1, vidPThicken * 3.2) * (1 - clamp01(vidPPeel * 2.5));
+        if (thickenLabelAlpha > 0.04) {
+          activeVidspecificLabelsMarkup += renderVidspecificLabel({
+            labelX: -215,
+            labelY: -45,
+            targetX: -54 + utSt.dx,
+            targetY: -10 + utSt.dy,
+            text: 'Uterine Lining Thickening',
+            alpha: thickenLabelAlpha,
+            align: 'end'
+          });
+        }
+
+        // 6) VidspecificLabel("Uterine Lining Shedding")
+        const sheddingLabelAlpha = Math.min(1, vidPPeel * 2.8) * (1 - clamp01((vidPDrain - 0.15) * 2.2));
+        if (sheddingLabelAlpha > 0.04) {
+          activeVidspecificLabelsMarkup += renderVidspecificLabel({
+            labelX: -215,
+            labelY: -45,
+            targetX: -22 + utSt.dx,
+            targetY: 12 + utSt.dy,
+            text: 'Uterine Lining Shedding',
+            alpha: sheddingLabelAlpha,
+            align: 'end'
+          });
+        }
+
+        // 7) Outside Droplets below Vaginal Opening + VidspecificLabel("Menstrual Blood")
+        const outsideStartP = clamp01((vidPDrain - 0.30) / 0.70);
+        if (outsideStartP > 0.02 && vidPFadeOut < 0.99) {
+          const outAlpha = Math.min(1, outsideStartP * 2.4) * (1 - vidPFadeOut);
+          const d1P = clamp01(outsideStartP * 1.15);
+          const d2P = clamp01((outsideStartP - 0.18) * 1.2);
+          const d3P = clamp01((outsideStartP - 0.36) * 1.25);
+
+          const d1Y = 398 + d1P * d1P * 68;
+          const d2Y = 396 + d2P * d2P * 56;
+          const d3Y = 396 + d3P * d3P * 44;
+
+          const droplets = [
+            { x: 0,   y: d1Y, r: 8.8, show: d1P > 0.02 },
+            { x: -13, y: d2Y, r: 7.0, show: d2P > 0.02 },
+            { x: 12,  y: d3Y, r: 6.2, show: d3P > 0.02 }
+          ];
+
+          html += `<g opacity="${outAlpha.toFixed(2)}" class="pointer-events-none">`;
+          html += `<g filter="url(#mybody-gooey-liquid-physics)">`;
+          if (outsideStartP < 0.75) {
+            html += `<circle cx="0" cy="393" r="6.2" fill="#D90429" />`;
+          }
+          for (const d of droplets) {
+            if (!d.show) continue;
+            html += `
+              <circle cx="${d.x.toFixed(1)}" cy="${d.y.toFixed(1)}" r="${d.r.toFixed(1)}" fill="#D90429" />
+              <circle cx="${d.x.toFixed(1)}" cy="${(d.y - d.r * 0.75).toFixed(1)}" r="${(d.r * 0.58).toFixed(1)}" fill="#D90429" />
+              <circle cx="${d.x.toFixed(1)}" cy="${(d.y - d.r * 1.25).toFixed(1)}" r="${(d.r * 0.32).toFixed(1)}" fill="#D90429" />
+            `;
+          }
+          html += `</g>`;
+
+          for (const d of droplets) {
+            if (!d.show) continue;
+            html += `<circle cx="${(d.x - d.r * 0.28).toFixed(1)}" cy="${(d.y - d.r * 0.1).toFixed(1)}" r="${(d.r * 0.24).toFixed(1)}" fill="#FFFFFF" fill-opacity="0.90" />`;
+          }
+          html += `</g>`;
+
+          if (outAlpha > 0.04) {
+            activeVidspecificLabelsMarkup += renderVidspecificLabel({
+              labelX: 205,
+              labelY: 456,
+              targetX: 9,
+              targetY: d1Y,
+              text: 'Menstrual Blood',
+              alpha: outAlpha,
+              align: 'start'
+            });
+          }
+        }
+      }
+
+      // -----------------------------------------------------------------------
       // OPTIONAL INTERACTIVE CALLOUT PINS
       // -----------------------------------------------------------------------
       if (showLabels) {
@@ -3308,7 +3966,12 @@
         }
       }
 
+      if (activeVidspecificLabelsMarkup) {
+        html += activeVidspecificLabelsMarkup;
+      }
+
       svg.innerHTML = html;
+      syncMyBodyVideoControlsUI();
       renderOrganPills();
       renderConceptionPills();
       renderPregnancyPills();
@@ -5866,7 +6529,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=372"
+              href="./assets/skin_symptoms/${assetFile}?v=373"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -7563,7 +8226,11 @@
         'Small clusters of painful fluid-filled blisters or shallow sores on the outer or inner vaginal skin and lower perineum that crust over and heal.',
         'A small cluster of tingling blisters or a fever blister on the border of the lip that opens into a shallow sore before healing.',
         'Small grouped blisters or shallow red sores on the skin that can feel tender or itchy before healing.',
-        'Select Genital Herpes in STDs above to inspect How it may look.'
+        'Select Genital Herpes in STDs above to inspect How it may look.',
+        'Unfertilized Egg',
+        'Uterine Lining Thickening',
+        'Uterine Lining Shedding',
+        'Menstrual Blood'
       ];
       for (const def of Object.values(ORGAN_DEFS)) {
         if (def.name && !phrases.includes(def.name)) phrases.push(def.name);
@@ -9097,6 +9764,7 @@
       // 2. Render Right Step-by-Step Detail Cards for the Selected Topic
       const cardsHtml = curTopic.items.map(it => {
         const isAct = activeIds.has(it.id);
+        const hasVid = isVideoCapableButton(it);
         return `
           <button
             type="button"
@@ -9110,7 +9778,10 @@
               <span class="text-xs font-extrabold text-[#2B2235] leading-snug">
                 ${trMyBodyPhrase(it.title)}${isAct ? ' ✓' : ''}
               </span>
-              <span class="text-xs font-black text-[#9F133A] shrink-0">${isAct ? '✓' : '+'}</span>
+              <span class="inline-flex items-center gap-1.5 shrink-0">
+                ${hasVid ? renderMiniVideoPlayBadgeSVG() : ''}
+                <span class="text-xs font-black text-[#9F133A] shrink-0">${isAct ? '✓' : '+'}</span>
+              </span>
             </div>
             ${
               it.desc
@@ -9281,6 +9952,7 @@
 
                 const isAct = isBtnActive(stBtn);
                 const displayLbl = stBtn.isParentDefault ? `Full ${cfg.label}` : stBtn.label;
+                const hasVid = isVideoCapableButton(stBtn);
                 return `
                   ${inlineHeaderHtml}
                   <button
@@ -9291,7 +9963,10 @@
                   >
                     <span class="flex items-center justify-between gap-1.5 w-full">
                       <span>${displayLbl}${isAct ? ' ✓' : ''}</span>
-                      ${!isAct && stBtn.arrow ? '<span class="text-[#CF366C] font-extrabold text-xs">→</span>' : ''}
+                      <span class="inline-flex items-center gap-1 shrink-0">
+                        ${hasVid ? renderMiniVideoPlayBadgeSVG() : ''}
+                        ${!isAct && stBtn.arrow ? '<span class="text-[#CF366C] font-extrabold text-xs">→</span>' : ''}
+                      </span>
                     </span>
                     ${stBtn.note ? `<span class="text-[9.5px] font-semibold text-[#9F133A] leading-tight">${stBtn.note}</span>` : ''}
                   </button>
@@ -9373,10 +10048,11 @@
                   type="button"
                   onclick="toggleAgeFilterById('${stBtn.id}', event)"
                   title="Click to remove ${stBtn.label.replace(/"/g, '&quot;')}"
-                  class="age-sketch-btn active-age-btn px-2.5 py-1 text-[11px] font-bold text-[#2B2235] text-left flex items-center justify-between w-full"
+                  class="age-sketch-btn active-age-btn px-2.5 py-1 text-[11px] font-bold text-[#2B2235] text-left flex items-center justify-between w-full gap-1.5"
                   style="background-color: #FEACEC;"
                 >
                   <span>${stBtn.label} ✓</span>
+                  ${isVideoCapableButton(stBtn) ? renderMiniVideoPlayBadgeSVG() : ''}
                 </button>
               `).join('');
 

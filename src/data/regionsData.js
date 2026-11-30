@@ -1,5 +1,5 @@
 // Regions, Upazila District Polygons (matching the Cox's Bazar sketch), Women's Safe Havens, OB/GYN Clinics, Emergency Contacts & Public Health News
-import { WORLD_CENTERS_DIRECTORY } from './worldCentersDirectory.js?v=372';
+import { WORLD_CENTERS_DIRECTORY } from './worldCentersDirectory.js?v=373';
 
 export const FEATURED_REGIONS = [
   {

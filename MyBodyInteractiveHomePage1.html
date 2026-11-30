@@ -4604,16 +4604,90 @@
       return { outer: last.outer, shade: last.shade, label: last.label };
     }
 
+    let _vaginaSvgInstanceCounter = 0;
+
+    function shiftHexLum(hexStr, ratio) {
+      const clean = String(hexStr || '#9E6B43').replace('#', '').trim();
+      const full = clean.length === 3
+        ? clean[0] + clean[0] + clean[1] + clean[1] + clean[2] + clean[2]
+        : clean.padEnd(6, '0');
+      const r = parseInt(full.slice(0, 2), 16) || 158;
+      const g = parseInt(full.slice(2, 4), 16) || 107;
+      const b = parseInt(full.slice(4, 6), 16) || 67;
+      const adj = (c) => {
+        if (ratio >= 0) return Math.min(255, Math.round(c + (255 - c) * ratio));
+        return Math.max(0, Math.round(c * (1 + ratio)));
+      };
+      const toH = (n) => n.toString(16).padStart(2, '0');
+      return `#${toH(adj(r))}${toH(adj(g))}${toH(adj(b))}`;
+    }
+
     function buildVaginaTypeIllustrationSVG(vType, opts = {}) {
-      const out = opts.overrideOuter || vType.outer;
+      const rawOut = opts.overrideOuter || vType.outer;
       const shd = opts.overrideShade || vType.shade;
-      const inn = vType.inner;
-      const dep = vType.deep;
+      const rawInn = vType.inner;
+      const rawDep = vType.deep;
       const ink = '#2B1B17';
       const st = vType.style;
       const extraUnderlaySvg = opts.extraUnderlaySvg || '';
       const extraOverlaySvg = opts.extraOverlaySvg || '';
       const vb = opts.viewBox || '-36 -40 72 80';
+
+      // Unique gradient IDs so each vagina renders with four 3D "Slug" cushion volumes (Slug 1 & Slug 2 outer labia, Slug 3 & Slug 4 inner labia),
+      // shallow creases in between all slugs, a 3D spherical small circular clitoral ball that sticks out, and an inward-recessed HOLE!
+      const uid = `vag3d_${vType.id || 'v1'}_${++_vaginaSvgInstanceCounter}`;
+      const outCrease = shiftHexLum(rawOut, -0.14);
+      const outCrown  = shiftHexLum(rawOut,  0.13);
+      const innCrease = shiftHexLum(rawInn, -0.14);
+      const innCenterCrease = shiftHexLum(rawInn, -0.17);
+      const innCrown  = shiftHexLum(rawInn,  0.17);
+      const depCore   = shiftHexLum(rawDep, -0.45);
+
+      const defs3DSlugsSvg = `
+        <defs>
+          <!-- Slug 1 (Left Outer Labia) & Slug 2 (Right Outer Labia) 3D Cushion Volume + Shallow Creases -->
+          <linearGradient id="${uid}-outer-slug" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="${outCrease}" />
+            <stop offset="14%" stop-color="${outCrown}" />
+            <stop offset="31%" stop-color="${outCrease}" />
+            <stop offset="50%" stop-color="${rawOut}" />
+            <stop offset="69%" stop-color="${outCrease}" />
+            <stop offset="86%" stop-color="${outCrown}" />
+            <stop offset="100%" stop-color="${outCrease}" />
+          </linearGradient>
+
+          <!-- Slug 3 (Left Inner Labia) & Slug 4 (Right Inner Labia) Pressed Together with Shallow Central & Outer Creases -->
+          <linearGradient id="${uid}-inner-slug" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="${innCrease}" />
+            <stop offset="24%" stop-color="${innCrown}" />
+            <stop offset="45%" stop-color="${rawInn}" />
+            <stop offset="50%" stop-color="${innCenterCrease}" />
+            <stop offset="55%" stop-color="${rawInn}" />
+            <stop offset="76%" stop-color="${innCrown}" />
+            <stop offset="100%" stop-color="${innCrease}" />
+          </linearGradient>
+
+          <!-- 3D Spherical Clitoral Ball Gradient (Sticks out like a small round 3D pearl/ball!) -->
+          <radialGradient id="${uid}-clit-ball" cx="35%" cy="28%" r="70%">
+            <stop offset="0%" stop-color="#FFFFFF" />
+            <stop offset="45%" stop-color="#FFE5EC" />
+            <stop offset="82%" stop-color="#E598B2" />
+            <stop offset="100%" stop-color="#9E3B5C" />
+          </radialGradient>
+
+          <!-- 3D Recessed Vaginal Opening (HOLE!) Gradient -->
+          <radialGradient id="${uid}-hole-depth" cx="48%" cy="45%" r="65%">
+            <stop offset="0%" stop-color="${depCore}" />
+            <stop offset="62%" stop-color="${rawDep}" />
+            <stop offset="100%" stop-color="${depCore}" />
+          </radialGradient>
+        </defs>
+      `;
+
+      const out = `url(#${uid}-outer-slug)`;
+      const inn = `url(#${uid}-inner-slug)`;
+      const dep = `url(#${uid}-hole-depth)`;
+      const ballFill = `url(#${uid}-clit-ball)`;
 
       let art = '';
 
@@ -4802,10 +4876,28 @@
         `;
       }
 
+      // Upgrade any small circular clitoral ball (fill="#FFE5EC") to the 3D spherical ball gradient + subtle 3D elevation drop-shadow so it visibly sticks out like a round 3D ball!
+      const artWith3DBall = art.replace(
+        /fill="#FFE5EC"/g,
+        `fill="${ballFill}" style="filter: drop-shadow(0 0.55px 0.45px rgba(43, 27, 23, 0.35));"`
+      );
+
+      // Subtle 3D wet specular highlights along the rounded crowns of Slug 1, Slug 2, Slug 3, and Slug 4
+      const slugSpecularHighlights = `
+        <g pointer-events="none" opacity="0.16">
+          <path d="M -17 -14 Q -20 0 -15 15" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" />
+          <path d="M 16 -14 Q 19 0 14 15" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" />
+          <path d="M -7 -10 Q -11 3 -6 14" fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" />
+          <path d="M 6 -10 Q 10 3 5 14" fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" />
+        </g>
+      `;
+
       return `
         <svg viewBox="${vb}" class="w-full h-full select-none overflow-visible">
+          ${defs3DSlugsSvg}
           ${extraUnderlaySvg}
-          ${art}
+          ${artWith3DBall}
+          ${slugSpecularHighlights}
           ${extraOverlaySvg}
         </svg>
       `;
@@ -5126,54 +5218,61 @@
 
     function buildSkinContouredGroupedBlistersSVG(cx, cy, scale, bgSkinHex, contourAngleDeg = -18, uid = 'b1') {
       // Uses ONLY the user's exact uploaded lesion illustrations (herpes_user_lesion_1.png, herpes_user_lesion_2.png, herpes_user_lesion_3.png),
-      // with solid white centers (no black middles!) and contoured to the curved skin crease (matching the user's 4-skin-tone reference sheet)
-      // so the lesions look naturally attached to the rounded skin surface!
+      // warped over the 3D Four-Slug + Inter-Slug Crease geometry (pinching & foreshortening into the shallow valley creases between Slug 4 & Slug 2 and Slug 3 & Slug 4)
+      // with solid white centers and a very shallow inter-slug crease shadow overlay!
       const { r, g, b } = parseHexToRgbObj(bgSkinHex);
       const lum = 0.299 * r + 0.587 * g + 0.114 * b;
       const isDarkOrMedSkin = lum < 145;
 
-      // Skin crease contour color (a natural shade darker than the underlying skin, matching the curved crease line in the user's reference sheet)
-      const crR = Math.max(18, Math.round(r * 0.68));
-      const crG = Math.max(12, Math.round(g * 0.64));
-      const crB = Math.max(10, Math.round(b * 0.62));
-      const skinCreaseColor = `rgb(${crR}, ${crG}, ${crB})`;
-
       let assetFile = 'herpes_user_lesion_1.png';
-      let skewXDeg  = -7;
+      let skewXDeg  = -6;
       let scaleX    = 0.94;
       let scaleY    = 1.04;
+      let interSlugCreaseOverlay = `
+        <!-- Shallow Inter-Slug Crease Shadow Between Slug 4 (Right Inner Labia) & Slug 2 (Right Outer Labia) -->
+        <path
+          d="M -0.5 -6.8 C 0.8 -2.0, 1.0 2.2, 0.1 6.8"
+          fill="none"
+          stroke="#2B1B17"
+          stroke-width="0.55"
+          stroke-linecap="round"
+          stroke-opacity="0.22"
+        />
+      `;
       if (uid === 'vag-bot') {
         assetFile = 'herpes_user_lesion_2.png';
-        skewXDeg  = 3;
-        scaleX    = 1.02;
+        skewXDeg  = 2;
+        scaleX    = 1.00;
         scaleY    = 0.96;
+        interSlugCreaseOverlay = `
+          <!-- Shallow Inter-Slug Crease Shadow Along Central Cleft Between Slug 3 & Slug 4 and Lower Boundary Crease -->
+          <path
+            d="M -0.3 -5.6 Q 0.3 0 -0.2 6.0 M -5.6 1.8 Q 0 4.2 5.6 1.6"
+            fill="none"
+            stroke="#2B1B17"
+            stroke-width="0.5"
+            stroke-linecap="round"
+            stroke-opacity="0.20"
+          />
+        `;
       } else if (uid === 'lips-top' || uid === 'male-shaft') {
         assetFile = 'herpes_user_lesion_3.png';
         skewXDeg  = -5;
         scaleX    = 0.96;
         scaleY    = 1.00;
+        interSlugCreaseOverlay = '';
       }
 
       const contrastFilterStyle = isDarkOrMedSkin
-        ? 'filter: brightness(1.05) contrast(1.04);'
+        ? 'filter: brightness(1.04) contrast(1.03);'
         : '';
 
       return `
         <g transform="translate(${cx}, ${cy}) rotate(${contourAngleDeg}) scale(${scale})" class="skin-contoured-grouped-blisters">
-          <!-- Curved Anatomical Skin-Fold Crease Line (Matches the curved skin crease in the user's 4-skin-tone reference drawing!) -->
-          <path
-            d="M -9.2 -1.8 Q -1.2 4.6 8.8 0.6"
-            fill="none"
-            stroke="${skinCreaseColor}"
-            stroke-width="0.65"
-            stroke-linecap="round"
-            stroke-opacity="0.62"
-          />
-
-          <!-- User's Exact Uploaded Lesion Illustration Fitted & Contorted to the Rounded Skin Fold -->
+          <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=344"
+              href="./assets/skin_symptoms/${assetFile}?v=345"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -5181,6 +5280,7 @@
               style="${contrastFilterStyle}"
               preserveAspectRatio="xMidYMid meet"
             />
+            ${interSlugCreaseOverlay}
           </g>
         </g>
       `;
@@ -5259,18 +5359,18 @@
             y2="${dy2}"
             stroke="#141118"
             stroke-opacity="0.34"
-            stroke-width="1.05"
-            stroke-dasharray="1.8,2.0"
+            stroke-width="0.72"
+            stroke-dasharray="1.4,1.6"
             stroke-linecap="round"
           />
-          <!-- Light-Blue Symptom Indication Circle Matching the Condition Filter Pill Dot -->
+          <!-- Smaller Light-Blue Symptom Indication Circle Matching the Condition Filter Pill Dot -->
           <circle
             cx="${dx1}"
             cy="${dy1}"
-            r="2.1"
+            r="1.15"
             fill="${dotFill}"
             stroke="${dotBorder}"
-            stroke-width="0.95"
+            stroke-width="0.48"
           />
         `;
       }).join('');
@@ -5729,7 +5829,7 @@
       }
 
       const tlTarget = code === 'prs' ? 'fa' : code === 'rhg' ? 'bn' : code;
-      const cacheKey = `fempowher_mybody_organs_i18n_v344_${tlTarget}`;
+      const cacheKey = `fempowher_mybody_organs_i18n_v345_${tlTarget}`;
       try {
         const cached = localStorage.getItem(cacheKey);
         if (cached) {

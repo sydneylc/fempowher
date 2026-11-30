@@ -121,10 +121,9 @@
           <span id="active-age-button-readout" class="text-xs font-semibold text-[#9F133A] bg-pink-50 border border-pink-200 px-2.5 py-0.5 rounded-lg hidden"></span>
         </div>
         <div class="flex flex-wrap items-center gap-3 text-xs">
-          <label class="inline-flex items-center gap-1.5 font-semibold text-[#2B2235] cursor-pointer select-none">
-            <input type="checkbox" id="toggle-attach-age" checked class="rounded text-[#CF366C]" onchange="updateAttachedBadge()" />
-            <span>Attach clicked button to my age group (<span id="attached-age-label">25–30</span>)</span>
-          </label>
+          <!-- Automatic background attach-to-age behavior (UI hidden for a clean header) -->
+          <input type="checkbox" id="toggle-attach-age" checked class="hidden" onchange="updateAttachedBadge()" />
+          <span id="attached-age-label" class="hidden">25–30</span>
           <span class="text-[11px] text-[var(--muted-foreground,#6e5d78)]">
             Drag the heart dial or swipe the carousel horizontally
           </span>
@@ -5300,7 +5299,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=346"
+              href="./assets/skin_symptoms/${assetFile}?v=347"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -5860,7 +5859,7 @@
       }
 
       const tlTarget = code === 'prs' ? 'fa' : code === 'rhg' ? 'bn' : code;
-      const cacheKey = `fempowher_mybody_organs_i18n_v346_${tlTarget}`;
+      const cacheKey = `fempowher_mybody_organs_i18n_v347_${tlTarget}`;
       try {
         const cached = localStorage.getItem(cacheKey);
         if (cached) {

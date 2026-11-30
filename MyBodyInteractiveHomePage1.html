@@ -5431,16 +5431,11 @@
 
       if (!primaryLookFilter) {
         // Baseline state of "How it may look." when no skin-symptom condition is selected yet:
-        // Displays the user's selected My Vagina illustration spanning almost the full vertical height with its surrounding lighter skin highlight swatch & thigh lines!
+        // Displays the user's selected My Vagina illustration cleanly without the "on my vagina." title (which only appears when Genital Herpes / a condition is clicked!)
         const swatchUnderlay = buildVaginaSurroundingSwatchAndThighLinesSVG(activeOuterHex);
         lookWidget.innerHTML = `
           ${fullscreenBtnHtml}
-          <div class="w-full flex-1 flex flex-col items-center justify-between px-4 py-2.5">
-            <div class="w-full flex items-center justify-center">
-              <span class="text-sm sm:text-base font-extrabold text-[#3B36A8] tracking-tight">
-                ${trMyBodyPhrase('on my vagina.')}
-              </span>
-            </div>
+          <div class="w-full flex-1 flex flex-col items-center justify-center px-4 py-3">
             <div class="w-72 h-76 sm:w-84 sm:h-88 flex items-center justify-center my-auto">
               ${buildVaginaTypeIllustrationSVG(selVaginaType, {
                 overrideOuter: activeOuterHex,
@@ -5448,9 +5443,6 @@
                 extraUnderlaySvg: swatchUnderlay,
                 viewBox: '-40 -33.5 80 68'
               })}
-            </div>
-            <div class="text-[11px] font-bold text-[#8A5A70] text-center">
-              ${trMyBodyPhrase('Select Genital Herpes in STDs above to inspect How it may look.')}
             </div>
           </div>
         `;
@@ -5781,7 +5773,7 @@
       }
 
       const tlTarget = code === 'prs' ? 'fa' : code === 'rhg' ? 'bn' : code;
-      const cacheKey = `fempowher_mybody_organs_i18n_v342_${tlTarget}`;
+      const cacheKey = `fempowher_mybody_organs_i18n_v343_${tlTarget}`;
       try {
         const cached = localStorage.getItem(cacheKey);
         if (cached) {

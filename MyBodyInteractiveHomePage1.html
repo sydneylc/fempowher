@@ -293,30 +293,30 @@
           </svg>
         </button>
 
-        <!-- 3. Floating Top-Left Overlay Stack: OrganButtons1 (Dropdown of 14 Organs over the map) + Selected Organ Info Card Underneath (Always pinned top-left and sized so it NEVER overlaps BigScreenButton1 on the top-right, even on phone screens!) -->
+        <!-- 3. Floating Top-Left Overlay Stack: OrganButtons1 (Dropdown of 14 Organs over the map) + Selected Organ Info Card Underneath (Always pinned top-left, never overlaps BigScreenButton1, and keeps generous gap between ORGAN BUTTONS ▼ and Expand ⇥ at every screen width!) -->
         <div
           id="OrganButtonsColumn1"
-          class="absolute top-3 left-3 sm:top-3.5 sm:left-3.5 z-30 w-[calc(100%-82px)] max-w-[205px] sm:w-[235px] sm:max-w-[calc(100%-92px)] flex flex-col gap-2 transition-all duration-200"
+          class="absolute top-3 left-3 sm:top-3.5 sm:left-3.5 z-30 w-max min-w-[228px] sm:min-w-[258px] max-w-[calc(100%-70px)] sm:max-w-[calc(100%-84px)] flex flex-col gap-2 transition-all duration-200"
         >
           <!-- Top Box: OrganButtons1 Header + Collapsible Dropdown that Partially Covers Map When Open & Auto-Closes When Interacting With Map -->
           <div
             id="OrganButtons1"
             data-piece-name="OrganButtons1"
-            class="w-full bg-white/95 backdrop-blur-xs border-2 border-[#e5dce8] rounded-2xl p-2 sm:p-3 shadow-md transition-all duration-200"
+            class="w-full bg-white/95 backdrop-blur-xs border-2 border-[#e5dce8] rounded-2xl px-3 py-2.5 sm:p-3 shadow-md transition-all duration-200"
           >
             <div
-              class="flex items-center justify-between gap-1.5 sm:gap-2 cursor-pointer select-none"
+              class="w-full flex items-center justify-between gap-3 sm:gap-4 cursor-pointer select-none"
               onclick="toggleOrganDropdownOpen(undefined, event)"
               title="Click to open or close Organ Buttons list"
             >
-              <div class="min-w-0">
-                <div class="flex items-center gap-1">
-                  <h2 class="text-[11px] sm:text-xs font-extrabold uppercase tracking-wider text-[#9F133A] leading-tight whitespace-nowrap">
+              <div class="min-w-0 flex-1 pr-1">
+                <div class="inline-flex items-center gap-1.5 max-w-full">
+                  <h2 class="text-[11px] sm:text-xs font-extrabold uppercase tracking-normal sm:tracking-wide text-[#9F133A] leading-tight truncate">
                     Organ Buttons
                   </h2>
-                  <span id="organ-dropdown-chevron" class="text-[10px] sm:text-[11px] font-black text-[#9F133A] transition-transform duration-150">▼</span>
+                  <span id="organ-dropdown-chevron" class="shrink-0 text-[10px] sm:text-[11px] font-black text-[#9F133A] transition-transform duration-150">▼</span>
                 </div>
-                <span id="organ-click-hint" class="block text-[9.5px] sm:text-[10px] font-semibold text-[var(--muted-foreground,#6e5d78)] truncate">
+                <span id="organ-click-hint" class="block text-[9.5px] sm:text-[10px] font-semibold text-[var(--muted-foreground,#6e5d78)] truncate mt-0.5">
                   Click to open organ list
                 </span>
               </div>
@@ -324,7 +324,7 @@
                 type="button"
                 id="toggle-organ-buttons-expand"
                 onclick="toggleOrganButtonsExpanded(event)"
-                class="shrink-0 px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-lg border-2 border-[#CF366C] bg-[#FFF0F6] hover:bg-[#FEACEC]/50 text-[10px] sm:text-[11px] font-extrabold text-[#9F133A] shadow-xs transition cursor-pointer whitespace-nowrap"
+                class="shrink-0 ml-1 px-2.5 py-1 rounded-lg border-2 border-[#CF366C] bg-[#FFF0F6] hover:bg-[#FEACEC]/50 text-[10px] sm:text-[11px] font-extrabold text-[#9F133A] shadow-xs transition cursor-pointer whitespace-nowrap"
                 title="Expand or shrink Organ Buttons & Organ Info box"
               >
                 Expand ⇥
@@ -3237,11 +3237,11 @@
 
       if (col) {
         if (isOrganButtonsExpanded) {
-          col.classList.remove('max-w-[205px]', 'sm:w-[235px]');
-          col.classList.add('max-w-[295px]', 'sm:w-[330px]');
+          col.classList.remove('min-w-[228px]', 'sm:min-w-[258px]');
+          col.classList.add('min-w-[280px]', 'sm:min-w-[330px]');
         } else {
-          col.classList.remove('max-w-[295px]', 'sm:w-[330px]');
-          col.classList.add('max-w-[205px]', 'sm:w-[235px]');
+          col.classList.remove('min-w-[280px]', 'sm:min-w-[330px]');
+          col.classList.add('min-w-[228px]', 'sm:min-w-[258px]');
         }
       }
       if (btn) {
@@ -5335,7 +5335,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=350"
+              href="./assets/skin_symptoms/${assetFile}?v=351"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -6495,7 +6495,7 @@
       }
 
       const tlTarget = code === 'prs' ? 'fa' : code === 'rhg' ? 'bn' : code;
-      const cacheKey = `fempowher_mybody_organs_i18n_v350_${tlTarget}`;
+      const cacheKey = `fempowher_mybody_organs_i18n_v351_${tlTarget}`;
       try {
         const cached = localStorage.getItem(cacheKey);
         if (cached) {

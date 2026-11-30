@@ -843,7 +843,7 @@
             </div>
           </div>
 
-          <!-- Nested Dropdown 2: My Vagina (20 Distinct Vulva / Vagina Types in a 5-Across App-Widget Grid + Optional Pubic Hair Add-On; completely independent from My Character avatar!) -->
+          <!-- Nested Dropdown 2: My Vagina (20 Distinct Vulva / Vagina Types in a 5-Across App-Widget Grid; completely independent from My Character avatar!) -->
           <div class="bg-[#FFF6FA] border-2 border-[#F3C8DA] rounded-2xl p-3.5 sm:p-4 transition-all">
             <button
               type="button"
@@ -865,28 +865,10 @@
             </button>
             <div
               id="feel-look-sub-my_vagina-body"
-              class="hidden mt-3.5 pt-3.5 border-t border-[#F3C8DA] space-y-4"
+              class="hidden mt-3.5 pt-3.5 border-t border-[#F3C8DA]"
             >
-              <!-- Pubic Hair Add-On Controls Bar (Does NOT affect My Character avatar!) -->
-              <div class="bg-white border-2 border-[#F3C8DA] rounded-2xl p-3 flex flex-wrap items-center justify-between gap-2 shadow-2xs">
-                <div class="flex items-center gap-2">
-                  <span class="text-xs font-extrabold uppercase tracking-wider text-[#9F133A]">
-                    Pubic Hair Add-On:
-                  </span>
-                  <span id="my-vagina-active-label" class="text-[11px] font-extrabold text-[#2B2235] bg-[#FFF0F6] border border-[#F3C8DA] px-2 py-0.5 rounded-lg">
-                    Type 1
-                  </span>
-                </div>
-                <div id="my-vagina-hair-addon-pills" class="flex flex-wrap items-center gap-1.5"></div>
-              </div>
-
-              <!-- 20 Vagina / Vulva Shape App Widgets in a 5-Across Grid (5 apps per row x 4 rows = 20 distinct cartoon shapes!) -->
-              <div class="bg-white border-2 border-[#F3C8DA] rounded-2xl p-3.5 space-y-2.5 shadow-2xs">
-                <div class="flex items-center justify-between">
-                  <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#9F133A]">
-                    Choose a Vagina / Vulva Shape (5 Apps Across — Independent from My Character)
-                  </span>
-                </div>
+              <!-- 20 Vagina / Vulva Shape App Widgets in a 5-Across Grid (5 apps per row x 4 rows = 20 distinct cartoon shapes with no numbering and no hair controls!) -->
+              <div class="bg-white border-2 border-[#F3C8DA] rounded-2xl p-3.5 shadow-2xs">
                 <div id="my-vagina-apps-grid-5x4" class="grid grid-cols-5 gap-2 sm:gap-2.5"></div>
               </div>
             </div>
@@ -3601,238 +3583,298 @@
     window.resetMyCharacterAvatar = resetMyCharacterAvatar;
 
     // =========================================================================
-    // 2. "MY VAGINA" 20 APP-WIDGET SELECTOR (5 APPS ACROSS x 4 ROWS) + PUBIC HAIR ADD-ON
-    // (Completely independent from the My Character avatar!)
+    // 2. "MY VAGINA" 20 APP-WIDGET SELECTOR (5 APPS ACROSS x 4 ROWS)
+    // (No numbering, no hair controls, and 20 truly diverse, anatomically distinct cartoon vulva/vagina morphologies — uneven/asymmetric inner petals, big wavy ruffly folds covering the opening, prominent clear clitoris & hood, butterfly wings, tucked petals, lower-flared labia, scalloped outer rims, etc. — completely independent from My Character avatar!)
     // =========================================================================
-    const MY_VAGINA_HAIR_OPTIONS = [
-      { id: 'none',    label: 'No Hair' },
-      { id: 'stubble', label: 'Light Stubble' },
-      { id: 'trimmed', label: 'Trimmed Triangle' },
-      { id: 'natural', label: 'Full Natural Bush' }
-    ];
-
-    // 20 Distinct Vulva / Vagina Anatomy Variations (varying outer labia fullness, inner labia petals/symmetry/projection, clitoral hood shape, opening shape, and natural tone palettes)
     const MY_VAGINA_TYPES = [
-      { id: 'v1',  name: 'Type 1',  outerTone: '#F6D3B8', outerShade: '#E2B391', innerTone: '#F2849E', openingTone: '#B5174B', outerW: 24, outerH: 31, wave: 0,   innerL: 7,  innerR: 7,  innerDrop: 0,  hoodY: -17, openR: 5.5 },
-      { id: 'v2',  name: 'Type 2',  outerTone: '#E8B896', outerShade: '#CE966E', innerTone: '#E86F8C', openingTone: '#9F133A', outerW: 21, outerH: 33, wave: 2,   innerL: 11, innerR: 11, innerDrop: 2,  hoodY: -18, openR: 5.0 },
-      { id: 'v3',  name: 'Type 3',  outerTone: '#C88D63', outerShade: '#A86E45', innerTone: '#E57A93', openingTone: '#8F0E33', outerW: 26, outerH: 30, wave: 3.5, innerL: 9,  innerR: 13, innerDrop: 3,  hoodY: -16, openR: 5.5 },
-      { id: 'v4',  name: 'Type 4',  outerTone: '#9C623C', outerShade: '#7A4726', innerTone: '#D96B86', openingTone: '#78051B', outerW: 25, outerH: 32, wave: 1.5, innerL: 13, innerR: 8,  innerDrop: 4,  hoodY: -17, openR: 6.0 },
-      { id: 'v5',  name: 'Type 5',  outerTone: '#6E3F22', outerShade: '#4F2A14', innerTone: '#C95F7A', openingTone: '#690418', outerW: 23, outerH: 31, wave: 0.5, innerL: 8,  innerR: 8,  innerDrop: -1, hoodY: -18, openR: 5.2 },
+      // Row 1 (5 distinct shapes across)
+      { id: 'v1',  style: 'asymmetric_left_wing',   outer: '#9E6B43', shade: '#7A4E2C', inner: '#F48FB1', deep: '#B81D4E' }, // Big left inner petal flaring out, tucked right petal
+      { id: 'v2',  style: 'wavy_ribbons_closed',    outer: '#F7DFBA', shade: '#DFBA88', inner: '#F582A8', deep: '#C2185B' }, // Long wavy parallel ribbon folds almost fully covering the opening
+      { id: 'v3',  style: 'prominent_clit_diamond', outer: '#F2D2A9', shade: '#D4AB78', inner: '#F078A0', deep: '#AD1448' }, // Diamond outer contour with prominent top clitoral hood peak & ruffled inner folds
+      { id: 'v4',  style: 'tucked_neat_oval',       outer: '#FAE3C6', shade: '#E0BE93', inner: '#F48FB1', deep: '#B81D4E' }, // Smooth outer lips with neat tucked inner petals & clear clitoral pearl
+      { id: 'v5',  style: 'scalloped_uneven_right', outer: '#8C5835', shade: '#663B1E', inner: '#EC769B', deep: '#9E1140' }, // Deeply wavy/scalloped right outer & inner fold jutting outward asymmetrically
 
-      { id: 'v6',  name: 'Type 6',  outerTone: '#F9DEC9', outerShade: '#E5BF9E', innerTone: '#F48CA4', openingTone: '#B5174B', outerW: 19, outerH: 34, wave: 0,   innerL: 5,  innerR: 5,  innerDrop: -3, hoodY: -19, openR: 4.5 },
-      { id: 'v7',  name: 'Type 7',  outerTone: '#DFAC86', outerShade: '#C28A62', innerTone: '#EA7390', openingTone: '#9F133A', outerW: 27, outerH: 29, wave: 4,   innerL: 14, innerR: 14, innerDrop: 5,  hoodY: -15, openR: 6.2 },
-      { id: 'v8',  name: 'Type 8',  outerTone: '#B87B50', outerShade: '#965D36', innerTone: '#DF6E8A', openingTone: '#8A0C30', outerW: 22, outerH: 32, wave: 2.5, innerL: 15, innerR: 9,  innerDrop: 6,  hoodY: -17, openR: 5.4 },
-      { id: 'v9',  name: 'Type 9',  outerTone: '#8A522E', outerShade: '#693B1D', innerTone: '#D1627E', openingTone: '#78051B', outerW: 26, outerH: 33, wave: 1,   innerL: 9,  innerR: 15, innerDrop: 5,  hoodY: -16, openR: 5.8 },
-      { id: 'v10', name: 'Type 10', outerTone: '#5C3218', outerShade: '#3E1F0C', innerTone: '#C25874', openingTone: '#610315', outerW: 24, outerH: 30, wave: 3,   innerL: 12, innerR: 12, innerDrop: 2,  hoodY: -17, openR: 6.5 },
+      // Row 2 (5 distinct shapes across)
+      { id: 'v6',  style: 'ruffled_ruffle_cover',   outer: '#7D4E2D', shade: '#593318', inner: '#F288AB', deep: '#A31242' }, // Multi-rippled frilly inner folds meeting across the center opening
+      { id: 'v7',  style: 'bottom_bloom_open',      outer: '#F6DCBA', shade: '#D9B484', inner: '#F484A8', deep: '#C4164E' }, // Narrow top hood flaring into wide lower opening & rounded lower inner petal
+      { id: 'v8',  style: 'low_teardrop_inner',     outer: '#96613B', shade: '#6E4223', inner: '#F386AA', deep: '#AD1448' }, // Long outer folds with inner pink teardrop petals sitting lower down
+      { id: 'v9',  style: 'scalloped_arch_open',    outer: '#F8E2C2', shade: '#DCBA8E', inner: '#F07CA2', deep: '#960E3A' }, // Wavy scalloped outer edges, tall top clitoral peak, wide arched lower opening
+      { id: 'v10', style: 'butterfly_double_wings', outer: '#C68B59', shade: '#9E673A', inner: '#F27EA4', deep: '#B01549' }, // Dramatic butterfly-wing inner labia extending past the outer lips on both sides
 
-      { id: 'v11', name: 'Type 11', outerTone: '#F4CEB0', outerShade: '#DCAA84', innerTone: '#EE7B96', openingTone: '#A81442', outerW: 25, outerH: 31, wave: 4.5, innerL: 10, innerR: 10, innerDrop: 7,  hoodY: -15, openR: 7.0 },
-      { id: 'v12', name: 'Type 12', outerTone: '#D49E76', outerShade: '#B67D55', innerTone: '#E56D8A', openingTone: '#961038', outerW: 20, outerH: 30, wave: 1,   innerL: 6,  innerR: 11, innerDrop: 1,  hoodY: -18, openR: 4.8 },
-      { id: 'v13', name: 'Type 13', outerTone: '#A86E44', outerShade: '#87512C', innerTone: '#DA6682', openingTone: '#820A2C', outerW: 28, outerH: 32, wave: 2,   innerL: 13, innerR: 13, innerDrop: -2, hoodY: -17, openR: 5.5 },
-      { id: 'v14', name: 'Type 14', outerTone: '#7D4725', outerShade: '#5C3116', innerTone: '#CC5E7A', openingTone: '#70051A', outerW: 23, outerH: 34, wave: 3.5, innerL: 16, innerR: 11, innerDrop: 8,  hoodY: -16, openR: 5.2 },
-      { id: 'v15', name: 'Type 15', outerTone: '#522B14', outerShade: '#361A0A', innerTone: '#BD5470', openingTone: '#5E0314', outerW: 25, outerH: 29, wave: 1.5, innerL: 8,  innerR: 14, innerDrop: 4,  hoodY: -17, openR: 6.0 },
+      // Row 3 (5 distinct shapes across)
+      { id: 'v11', style: 'top_heavy_hood_fold',    outer: '#61391F', shade: '#422310', inner: '#E06C92', deep: '#870B34' }, // Prominent hooded top with thick upper inner petals tapering to a narrow base
+      { id: 'v12', style: 'asymmetric_right_hang',  outer: '#E5B88B', shade: '#C29162', inner: '#F0789E', deep: '#AB1446' }, // Right inner petal hangs long and wavy below the bottom while left stays short
+      { id: 'v13', style: 'full_puffy_closed_slit', outer: '#B0764B', shade: '#8A5530', inner: '#EB759B', deep: '#99103D' }, // Plump cushioned outer labia nearly meeting in the middle with a peek of ruffled inner lip
+      { id: 'v14', style: 'crinkled_orchid_petals', outer: '#4D2B16', shade: '#30180A', inner: '#D9668B', deep: '#7A082E' }, // Layered orchid-like crinkled inner petals overlapping across the opening
+      { id: 'v15', style: 'exposed_pearl_split',    outer: '#F5D6B4', shade: '#D6AF85', inner: '#F486AA', deep: '#B8194D' }, // Very clear, prominent exposed clitoris & hood at top with separated lower inner lips
 
-      { id: 'v16', name: 'Type 16', outerTone: '#F7D8BF', outerShade: '#E0B594', innerTone: '#F0829C', openingTone: '#AD1545', outerW: 27, outerH: 33, wave: 2.5, innerL: 12, innerR: 7,  innerDrop: 3,  hoodY: -18, openR: 6.8 },
-      { id: 'v17', name: 'Type 17', outerTone: '#CCA483', outerShade: '#AD8260', innerTone: '#E4728E', openingTone: '#99113A', outerW: 22, outerH: 31, wave: 5,   innerL: 14, innerR: 15, innerDrop: 7,  hoodY: -15, openR: 5.6 },
-      { id: 'v18', name: 'Type 18', outerTone: '#9E663E', outerShade: '#7D4B28', innerTone: '#D66480', openingTone: '#850B2E', outerW: 24, outerH: 28, wave: 0.5, innerL: 6,  innerR: 6,  innerDrop: -2, hoodY: -16, openR: 4.6 },
-      { id: 'v19', name: 'Type 19', outerTone: '#734121', outerShade: '#542C14', innerTone: '#C85B77', openingTone: '#6E0519', outerW: 26, outerH: 34, wave: 3,   innerL: 11, innerR: 16, innerDrop: 6,  hoodY: -18, openR: 6.4 },
-      { id: 'v20', name: 'Type 20', outerTone: '#492510', outerShade: '#2E1507', innerTone: '#B84F6B', openingTone: '#570212', outerW: 27, outerH: 32, wave: 4,   innerL: 15, innerR: 15, innerDrop: 5,  hoodY: -16, openR: 7.2 }
+      // Row 4 (5 distinct shapes across)
+      { id: 'v16', style: 'wavy_s_curve_seam',      outer: '#855332', shade: '#5E361C', inner: '#EA749A', deep: '#940E3B' }, // S-curved center seam where wavy left and right inner folds interlock unevenly
+      { id: 'v17', style: 'wide_round_peach',       outer: '#D6A174', shade: '#B27B4E', inner: '#F17CA2', deep: '#AA1445' }, // Round peach-shaped outer contour with double concentric ruffled inner folds
+      { id: 'v18', style: 'long_pendulous_lips',    outer: '#6B4023', shade: '#4A2812', inner: '#E56F95', deep: '#8C0C36' }, // Both inner labia extend below the lower outer rim like soft hanging ribbons
+      { id: 'v19', style: 'heart_crested_top',      outer: '#ECC69D', shade: '#C99E70', inner: '#F382A7', deep: '#B5174B' }, // Heart-indented top outer folds with a prominent clitoral pearl and asymmetric inner waves
+      { id: 'v20', style: 'triple_ripple_asymm',    outer: '#57321A', shade: '#381D0C', inner: '#DC688E', deep: '#7D092F' }  // Triple-rippled outer and inner folds with uneven left/right lobes and lower opening
     ];
 
     const myVaginaState = {
-      selectedTypeId: 'v1',
-      pubicHairMode: 'stubble' // 'none' | 'stubble' | 'trimmed' | 'natural'
+      selectedTypeId: 'v1'
     };
 
-    function buildVaginaTypeIllustrationSVG(vType, hairMode) {
-      const w = vType.outerW;
-      const h = vType.outerH;
-      const wv = vType.wave;
-      const inL = vType.innerL;
-      const inR = vType.innerR;
-      const drop = vType.innerDrop;
-      const hoodY = vType.hoodY;
-      const openR = vType.openR;
-      const ink = '#231920';
+    function buildVaginaTypeIllustrationSVG(vType) {
+      const out = vType.outer;
+      const shd = vType.shade;
+      const inn = vType.inner;
+      const dep = vType.deep;
+      const ink = '#2B1B17';
+      const st = vType.style;
 
-      // Optional Pubic Hair Add-On Layer
-      let hairSvg = '';
-      if (hairMode === 'stubble') {
-        hairSvg = `
-          <g stroke="${ink}" stroke-width="1.35" stroke-linecap="round" opacity="0.78">
-            <line x1="-12" y1="${-h - 2}" x2="-14" y2="${-h - 5}" />
-            <line x1="-7"  y1="${-h - 3}" x2="-8"  y2="${-h - 7}" />
-            <line x1="-2"  y1="${-h - 4}" x2="-2"  y2="${-h - 8}" />
-            <line x1="3"   y1="${-h - 4}" x2="3"   y2="${-h - 8}" />
-            <line x1="8"   y1="${-h - 3}" x2="9"   y2="${-h - 7}" />
-            <line x1="13"  y1="${-h - 2}" x2="15"  y2="${-h - 5}" />
-            <line x1="${-w - 3}" y1="-12" x2="${-w - 5}" y2="-15" />
-            <line x1="${-w - 4}" y1="-4"  x2="${-w - 6}" y2="-6" />
-            <line x1="${w + 3}"  y1="-12" x2="${w + 5}"  y2="-15" />
-            <line x1="${w + 4}"  y1="-4"  x2="${w + 6}"  y2="-6" />
-          </g>
+      let art = '';
+
+      if (st === 'asymmetric_left_wing') {
+        // Like row 1 col 1 of user's reference: oval outer, big left inner pink wing flaring upper-left, wavy center slit
+        art = `
+          <path d="M 0 -32 C 25 -28, 28 24, 0 33 C -28 24, -25 -28, 0 -32 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
+          <path d="M -3 -27 C -19 -16, -20 16, -3 28" fill="none" stroke="${shd}" stroke-width="2.2" stroke-linecap="round" />
+          <path d="M 3 -27 C 19 -16, 20 16, 3 28" fill="none" stroke="${shd}" stroke-width="2.2" stroke-linecap="round" />
+          <!-- Asymmetric inner labia: huge upper-left wing + wavy right fold -->
+          <path d="M 0 -27 C -8 -24, -18 -10, -14 -2 C -9 4, -15 14, 0 27 C 10 18, 8 4, 16 -4 C 19 -10, 6 -16, 0 -27 Z" fill="${inn}" stroke="${ink}" stroke-width="2.1" stroke-linejoin="round" />
+          <path d="M 0 -19 C -6 -10, 4 -2, -2 10 C -4 16, 0 21, 0 24" fill="none" stroke="${ ink }" stroke-width="2.0" stroke-linecap="round" />
+          <ellipse cx="1" cy="11" rx="3.2" ry="7.5" fill="${dep}" stroke="${ink}" stroke-width="1.7" />
+          <circle cx="0" cy="-21" r="2.6" fill="#FFE5EC" stroke="${ink}" stroke-width="1.6" />
         `;
-      } else if (hairMode === 'trimmed') {
-        hairSvg = `
-          <g>
-            <path
-              d="M -18 ${-h + 2} Q 0 ${-h - 13} 18 ${-h + 2} Q 9 ${-h + 9} 0 ${-h + 10} Q -9 ${-h + 9} -18 ${-h + 2} Z"
-              fill="#3B2316"
-              fill-opacity="0.88"
-              stroke="${ink}"
-              stroke-width="1.6"
-              stroke-linejoin="round"
-            />
-          </g>
+      } else if (st === 'wavy_ribbons_closed') {
+        // Like row 1 col 2 of reference: multi-layered wavy vertical folds almost completely covering the opening
+        art = `
+          <path d="M -4 -26 C 18 -27, 27 -4, 22 16 C 18 27, 8 32, 0 33 C -8 32, -18 27, -22 16 C -27 -4, -18 -27, -4 -26 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
+          <path d="M -8 -24 C -19 -10, -20 12, -9 28" fill="none" stroke="${shd}" stroke-width="2.4" stroke-linecap="round" />
+          <path d="M 8 -24 C 19 -10, 20 12, 9 28" fill="none" stroke="${shd}" stroke-width="2.4" stroke-linecap="round" />
+          <!-- Big wavy ribbon inner folds covering the middle -->
+          <path d="M -2 -25 C -12 -15, -7 -2, -13 9 C -16 17, -6 25, 0 31 C 6 25, 16 17, 13 9 C 7 -2, 12 -15, 2 -25 Z" fill="${inn}" stroke="${ink}" stroke-width="2.1" />
+          <path d="M 0 -24 C -5 -14, 4 -4, -3 7 C -7 14, 3 22, 0 30" fill="none" stroke="${dep}" stroke-width="3.2" stroke-linecap="round" />
+          <path d="M 0 -24 C -5 -14, 4 -4, -3 7 C -7 14, 3 22, 0 30" fill="none" stroke="${ink}" stroke-width="1.7" stroke-linecap="round" />
         `;
-      } else if (hairMode === 'natural') {
-        hairSvg = `
-          <g>
-            <path
-              d="M ${-w - 2} -12
-                 C ${-w - 7} ${-h - 4}, -14 ${-h - 15}, 0 ${-h - 13}
-                 C 14 ${-h - 15}, ${w + 7} ${-h - 4}, ${w + 2} -12
-                 C ${w - 2} -4, 10 ${-h + 12}, 0 ${-h + 13}
-                 C -10 ${-h + 12}, ${-w + 2} -4, ${-w - 2} -12 Z"
-              fill="#2D1910"
-              fill-opacity="0.9"
-              stroke="${ink}"
-              stroke-width="1.8"
-              stroke-linejoin="round"
-            />
-          </g>
+      } else if (st === 'prominent_clit_diamond') {
+        // Like row 1 col 3 of reference: diamond outer with tall top peak, wavy inner folds, clear clitoris & red center
+        art = `
+          <path d="M 0 -35 C 7 -24, 27 -12, 26 3 C 25 17, 10 28, 0 33 C -10 28, -25 17, -26 3 C -27 -12, -7 -24, 0 -35 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" stroke-linejoin="round" />
+          <path d="M -3 -24 C -17 -12, -18 12, -4 26" fill="none" stroke="${shd}" stroke-width="2.2" stroke-linecap="round" />
+          <path d="M 3 -24 C 17 -12, 18 12, 4 26" fill="none" stroke="${shd}" stroke-width="2.2" stroke-linecap="round" />
+          <path d="M 0 -22 C -11 -14, -14 8, 0 26 C 14 8, 11 -14, 0 -22 Z" fill="${inn}" stroke="${ink}" stroke-width="2.1" />
+          <path d="M 0 -12 C -7 -4, -6 10, 0 18 C 6 10, 7 -4, 0 -12 Z" fill="${dep}" stroke="${ink}" stroke-width="1.8" />
+          <ellipse cx="0" cy="-19" rx="3.2" ry="4.5" fill="#FFE5EC" stroke="${ink}" stroke-width="1.8" />
+        `;
+      } else if (st === 'tucked_neat_oval') {
+        // Like row 2 col 1 of reference: narrower neat almond shape, smooth inner lips, clear slit opening
+        art = `
+          <path d="M 0 -31 C 21 -22, 22 18, 0 32 C -22 18, -21 -22, 0 -31 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
+          <path d="M -3 -24 C -14 -12, -14 12, -3 25" fill="none" stroke="${shd}" stroke-width="2.1" stroke-linecap="round" />
+          <path d="M 3 -24 C 14 -12, 14 12, 3 25" fill="none" stroke="${shd}" stroke-width="2.1" stroke-linecap="round" />
+          <path d="M 0 -23 C -11 -12, -11 14, 0 26 C 11 14, 11 -12, 0 -23 Z" fill="${inn}" stroke="${ink}" stroke-width="2.1" />
+          <ellipse cx="0" cy="3" rx="3.4" ry="11" fill="${dep}" stroke="${ink}" stroke-width="1.9" />
+          <circle cx="0" cy="-17" r="2.4" fill="#FFE5EC" stroke="${ink}" stroke-width="1.6" />
+        `;
+      } else if (st === 'scalloped_uneven_right') {
+        // Like row 2 col 2 of reference: super wavy/Organic uneven outer & inner contour bulging right at top and curving in at waist
+        art = `
+          <path d="M -2 -31 C 10 -33, 28 -18, 25 -5 C 22 6, 15 10, 17 20 C 18 27, 6 33, -2 32 C -14 30, -23 20, -21 7 C -19 -4, -24 -14, -17 -23 C -12 -29, -7 -30, -2 -31 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" stroke-linejoin="round" />
+          <path d="M -2 -25 C 14 -22, 18 -8, 12 3 C 8 10, 11 19, 0 26 C -11 20, -14 8, -11 -4 C -9 -14, -13 -21, -2 -25 Z" fill="${shd}" stroke="${ink}" stroke-width="1.9" />
+          <path d="M -1 -19 C -12 -16, -6 -3, -10 7 C -12 14, -4 19, 0 22 C 6 16, 5 4, 11 -4 C 14 -10, 5 -17, -1 -19 Z" fill="${inn}" stroke="${ink}" stroke-width="2.0" />
+          <ellipse cx="0" cy="1" rx="3.8" ry="10.5" fill="${dep}" stroke="${ink}" stroke-width="1.8" />
+          <circle cx="-1" cy="-15" r="2.5" fill="#FFE5EC" stroke="${ink}" stroke-width="1.6" />
+        `;
+      } else if (st === 'ruffled_ruffle_cover') {
+        // Like row 2 col 3 of reference: ruffled cloud-like pink inner folds with multiple scallops covering center
+        art = `
+          <path d="M 0 -32 C 23 -26, 26 20, 0 32 C -26 20, -23 -26, 0 -32 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
+          <path d="M -2 -27 C -17 -18, -19 14, -2 27" fill="none" stroke="${shd}" stroke-width="2.3" stroke-linecap="round" />
+          <path d="M 2 -27 C 17 -18, 19 14, 2 27" fill="none" stroke="${shd}" stroke-width="2.3" stroke-linecap="round" />
+          <!-- Multi-lobed ruffled inner labia -->
+          <path d="M 0 -22 C -9 -19, -13 -11, -8 -5 C -15 1, -13 11, -6 15 C -10 21, -3 26, 0 26 C 3 26, 10 21, 6 15 C 13 11, 15 1, 8 -5 C 13 -11, 9 -19, 0 -22 Z" fill="${inn}" stroke="${ink}" stroke-width="2.0" stroke-linejoin="round" />
+          <path d="M 0 -17 C -4 -10, 4 -3, -3 5 C -6 11, 3 16, 0 23" fill="none" stroke="${dep}" stroke-width="3.4" stroke-linecap="round" />
+          <path d="M 0 -17 C -4 -10, 4 -3, -3 5 C -6 11, 3 16, 0 23" fill="none" stroke="${ink}" stroke-width="1.7" stroke-linecap="round" />
+        `;
+      } else if (st === 'bottom_bloom_open') {
+        // Like row 3 col 1 of reference: pear-shaped outer folds tapering at top, wide open lower vestibule & puffy bottom lip
+        art = `
+          <path d="M 0 -30 C 12 -26, 25 -2, 23 17 C 21 28, 10 32, 0 32 C -10 32, -21 28, -23 17 C -25 -2, -12 -26, 0 -30 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
+          <path d="M -2 -25 C -14 -6, -17 14, -8 27" fill="none" stroke="${shd}" stroke-width="2.3" stroke-linecap="round" />
+          <path d="M 2 -25 C 14 -6, 17 14, 8 27" fill="none" stroke="${shd}" stroke-width="2.3" stroke-linecap="round" />
+          <path d="M 0 -17 C -7 -8, -11 10, -8 23 C -4 29, 4 29, 8 23 C 11 10, 7 -8, 0 -17 Z" fill="${inn}" stroke="${ink}" stroke-width="2.0" />
+          <path d="M 0 -4 C -6 2, -7 14, 0 18 C 7 14, 6 2, 0 -4 Z" fill="${dep}" stroke="${ink}" stroke-width="1.8" />
+          <ellipse cx="0" cy="-11" rx="3.2" ry="4.5" fill="#FFE5EC" stroke="${ink}" stroke-width="1.7" />
+          <ellipse cx="0" cy="23" rx="7.5" ry="4.5" fill="${inn}" stroke="${ink}" stroke-width="1.8" />
+        `;
+      } else if (st === 'low_teardrop_inner') {
+        // Like row 3 col 2 of reference: tall wavy outer lips with long dark cleft at top and pink inner petals sitting in the lower half
+        art = `
+          <path d="M 0 -33 C 19 -28, 25 -10, 22 4 C 20 14, 25 22, 14 31 C 7 35, -7 35, -14 31 C -25 22, -20 14, -22 4 C -25 -10, -19 -28, 0 -33 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
+          <path d="M 0 -31 L 0 -10" stroke="${ink}" stroke-width="2.2" stroke-linecap="round" />
+          <path d="M -3 -28 C -15 -14, -16 12, -5 29" fill="none" stroke="${shd}" stroke-width="2.3" stroke-linecap="round" />
+          <path d="M 3 -28 C 15 -14, 16 12, 5 29" fill="none" stroke="${shd}" stroke-width="2.3" stroke-linecap="round" />
+          <!-- Lower-positioned inner pink petals -->
+          <path d="M 0 -11 C -11 -2, -12 18, 0 31 C 12 18, 11 -2, 0 -11 Z" fill="${inn}" stroke="${ink}" stroke-width="2.1" />
+          <ellipse cx="0" cy="12" rx="3.6" ry="9.5" fill="${dep}" stroke="${ink}" stroke-width="1.8" />
+          <circle cx="0" cy="-12" r="2.4" fill="#FFE5EC" stroke="${ink}" stroke-width="1.6" />
+        `;
+      } else if (st === 'scalloped_arch_open') {
+        // Like row 3 col 3 of reference: scalloped wavy outer cream rim with tall top spout and large horseshoe/arch lower opening
+        art = `
+          <path d="M 0 -36 C 5 -34, 6 -27, 13 -23 C 21 -18, 22 -10, 25 -2 C 28 6, 22 14, 24 21 C 22 29, 10 34, 0 34 C -10 34, -22 29, -24 21 C -22 14, -28 6, -25 -2 C -22 -10, -21 -18, -13 -23 C -6 -27, -5 -34, 0 -36 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" stroke-linejoin="round" />
+          <path d="M 0 -29 C -15 -16, -18 14, -5 29" fill="none" stroke="${shd}" stroke-width="2.4" stroke-linecap="round" />
+          <path d="M 0 -29 C 15 -16, 18 14, 5 29" fill="none" stroke="${shd}" stroke-width="2.4" stroke-linecap="round" />
+          <path d="M 0 -17 C -12 -6, -14 16, 0 28 C 14 16, 12 -6, 0 -17 Z" fill="${inn}" stroke="${ink}" stroke-width="2.1" />
+          <path d="M -7 16 C -8 1, 8 1, 7 16 C 6 24, -6 24, -7 16 Z" fill="${dep}" stroke="${ink}" stroke-width="1.9" />
+          <path d="M -4 18 C -4 8, 4 8, 4 18" fill="none" stroke="${ink}" stroke-width="1.7" stroke-linecap="round" />
+        `;
+      } else if (st === 'butterfly_double_wings') {
+        // Wide butterfly-wing inner labia that flare out past the outer lips on both left and right
+        art = `
+          <path d="M 0 -31 C 20 -26, 21 22, 0 31 C -21 22, -20 -26, 0 -31 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
+          <!-- Big butterfly inner wings protruding past the outer labia -->
+          <path d="M 0 -21 C -16 -22, -30 -8, -24 6 C -19 17, -10 22, 0 25 C 10 22, 19 17, 24 6 C 30 -8, 16 -22, 0 -21 Z" fill="${inn}" stroke="${ink}" stroke-width="2.1" stroke-linejoin="round" />
+          <path d="M 0 -17 C -10 -12, -14 4, 0 20 C 14 4, 10 -12, 0 -17 Z" fill="#F8A5C2" stroke="${ink}" stroke-width="1.7" />
+          <ellipse cx="0" cy="3" rx="3.4" ry="9" fill="${dep}" stroke="${ink}" stroke-width="1.8" />
+          <circle cx="0" cy="-19" r="2.8" fill="#FFE5EC" stroke="${ink}" stroke-width="1.7" />
+        `;
+      } else if (st === 'top_heavy_hood_fold') {
+        // Prominent hooded top with thick upper inner petals tapering down to a narrow base
+        art = `
+          <path d="M 0 -33 C 26 -26, 22 20, 0 32 C -22 20, -26 -26, 0 -33 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
+          <path d="M -4 -26 C -18 -14, -15 12, -3 26" fill="none" stroke="${shd}" stroke-width="2.2" stroke-linecap="round" />
+          <path d="M 4 -26 C 18 -14, 15 12, 3 26" fill="none" stroke="${shd}" stroke-width="2.2" stroke-linecap="round" />
+          <!-- Thick upper hood & upper inner petals -->
+          <path d="M 0 -26 C -17 -22, -18 -2, -7 12 C -3 18, -2 23, 0 26 C 2 23, 3 18, 7 12 C 18 -2, 17 -22, 0 -26 Z" fill="${inn}" stroke="${ink}" stroke-width="2.1" />
+          <path d="M -7 -16 Q 0 -25 7 -16" fill="none" stroke="${ink}" stroke-width="2.2" stroke-linecap="round" />
+          <ellipse cx="0" cy="-14" rx="4.2" ry="4.8" fill="#FFE5EC" stroke="${ink}" stroke-width="1.9" />
+          <ellipse cx="0" cy="4" rx="3.0" ry="8.5" fill="${dep}" stroke="${ink}" stroke-width="1.8" />
+        `;
+      } else if (st === 'asymmetric_right_hang') {
+        // Right inner petal hangs long and wavy below the bottom outer rim while left petal stays small and tucked
+        art = `
+          <path d="M 0 -31 C 23 -25, 24 20, 0 30 C -24 20, -23 -25, 0 -31 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
+          <path d="M -3 -25 C -16 -12, -16 12, -3 24" fill="none" stroke="${shd}" stroke-width="2.2" stroke-linecap="round" />
+          <path d="M 3 -25 C 16 -12, 16 12, 3 24" fill="none" stroke="${shd}" stroke-width="2.2" stroke-linecap="round" />
+          <!-- Left inner lip small; Right inner lip hangs long and wavy past the bottom -->
+          <path d="M 0 -22 C -8 -14, -8 8, 0 18 C 3 26, 4 36, 11 35 C 18 34, 15 16, 18 4 C 20 -8, 10 -18, 0 -22 Z" fill="${inn}" stroke="${ink}" stroke-width="2.1" stroke-linejoin="round" />
+          <ellipse cx="-1" cy="2" rx="3.2" ry="8.5" fill="${dep}" stroke="${ink}" stroke-width="1.8" />
+          <circle cx="0" cy="-18" r="2.6" fill="#FFE5EC" stroke="${ink}" stroke-width="1.6" />
+        `;
+      } else if (st === 'full_puffy_closed_slit') {
+        // Full cushioned outer labia nearly meeting in the center with a delicate wavy ribbon peeking out
+        art = `
+          <path d="M 0 -32 C 28 -28, 29 26, 0 32 C -29 26, -28 -28, 0 -32 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
+          <path d="M -2 -29 C -21 -20, -22 18, -2 29" fill="none" stroke="${shd}" stroke-width="2.6" stroke-linecap="round" />
+          <path d="M 2 -29 C 21 -20, 22 18, 2 29" fill="none" stroke="${shd}" stroke-width="2.6" stroke-linecap="round" />
+          <!-- Narrow wavy ribbon peeking between puffy outer lips -->
+          <path d="M 0 -26 C -6 -16, -5 16, 0 27 C 5 16, 6 -16, 0 -26 Z" fill="${inn}" stroke="${ink}" stroke-width="2.0" />
+          <path d="M 0 -23 C -3 -12, 3 0, -2 12 C -4 18, 1 23, 0 26" fill="none" stroke="${dep}" stroke-width="2.6" stroke-linecap="round" />
+          <circle cx="0" cy="-21" r="2.2" fill="#FFE5EC" stroke="${ink}" stroke-width="1.5" />
+        `;
+      } else if (st === 'crinkled_orchid_petals') {
+        // Layered orchid-like crinkled inner petals overlapping across the opening
+        art = `
+          <path d="M 0 -31 C 24 -25, 25 22, 0 32 C -25 22, -24 -25, 0 -31 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
+          <!-- Left crinkled orchid wing -->
+          <path d="M 0 -23 C -14 -20, -22 -8, -15 2 C -21 10, -14 22, 0 26 C 4 16, 2 -10, 0 -23 Z" fill="${inn}" stroke="${ink}" stroke-width="2.0" />
+          <!-- Right crinkled orchid wing overlapping the center -->
+          <path d="M 0 -23 C 14 -18, 21 -5, 13 5 C 19 14, 11 24, -2 26 C -5 14, 5 2, -3 -8 C -6 -15, 0 -20, 0 -23 Z" fill="${inn}" stroke="${ink}" stroke-width="2.0" />
+          <ellipse cx="0" cy="7" rx="3.2" ry="7.5" fill="${dep}" stroke="${ink}" stroke-width="1.8" />
+          <circle cx="0" cy="-19" r="2.7" fill="#FFE5EC" stroke="${ink}" stroke-width="1.7" />
+        `;
+      } else if (st === 'exposed_pearl_split') {
+        // Very clear, prominent exposed clitoris & hood at the top with separated lower inner lips
+        art = `
+          <path d="M 0 -33 C 23 -26, 25 22, 0 32 C -25 22, -23 -26, 0 -33 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
+          <path d="M -4 -26 C -17 -14, -17 14, -4 26" fill="none" stroke="${shd}" stroke-width="2.2" stroke-linecap="round" />
+          <path d="M 4 -26 C 17 -14, 17 14, 4 26" fill="none" stroke="${shd}" stroke-width="2.2" stroke-linecap="round" />
+          <!-- Separated lower inner petals -->
+          <path d="M -3 -12 C -14 -4, -14 18, -1 26 C 1 18, -1 -2, -3 -12 Z" fill="${inn}" stroke="${ink}" stroke-width="2.0" />
+          <path d="M 3 -12 C 14 -4, 14 18, 1 26 C -1 18, 1 -2, 3 -12 Z" fill="${inn}" stroke="${ink}" stroke-width="2.0" />
+          <ellipse cx="0" cy="9" rx="4.5" ry="10.5" fill="${dep}" stroke="${ink}" stroke-width="1.9" />
+          <!-- Prominent clear clitoral hood & exposed clitoris at top -->
+          <path d="M -8 -15 C -8 -27, 8 -27, 8 -15" fill="${inn}" stroke="${ink}" stroke-width="2.0" />
+          <ellipse cx="0" cy="-15" rx="4.6" ry="5.5" fill="#FFE5EC" stroke="${ink}" stroke-width="2.0" />
+        `;
+      } else if (st === 'wavy_s_curve_seam') {
+        // Dramatic S-curved outer and inner folds where left and right sides wave in unison
+        art = `
+          <path d="M 2 -32 C 25 -28, 19 -4, 25 12 C 28 24, 12 33, -2 32 C -22 30, -18 8, -24 -8 C -28 -22, -12 -32, 2 -32 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
+          <path d="M 1 -24 C -13 -18, -7 -2, -14 11 C -17 19, -6 25, 0 26 C 12 24, 7 8, 14 -5 C 18 -14, 9 -22, 1 -24 Z" fill="${inn}" stroke="${ink}" stroke-width="2.1" />
+          <path d="M 1 -20 C -7 -10, 6 2, -3 14 C -6 19, 0 23, 0 25" fill="none" stroke="${dep}" stroke-width="3.2" stroke-linecap="round" />
+          <path d="M 1 -20 C -7 -10, 6 2, -3 14 C -6 19, 0 23, 0 25" fill="none" stroke="${ink}" stroke-width="1.7" stroke-linecap="round" />
+          <circle cx="1" cy="-19" r="2.5" fill="#FFE5EC" stroke="${ink}" stroke-width="1.6" />
+        `;
+      } else if (st === 'wide_round_peach') {
+        // Wide rounded peach contour with double concentric ruffled inner folds and wide oval opening
+        art = `
+          <path d="M 0 -29 C 29 -27, 30 25, 0 30 C -30 25, -29 -27, 0 -29 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
+          <path d="M -3 -24 C -21 -16, -21 16, -3 25" fill="none" stroke="${shd}" stroke-width="2.3" stroke-linecap="round" />
+          <path d="M 3 -24 C 21 -16, 21 16, 3 25" fill="none" stroke="${shd}" stroke-width="2.3" stroke-linecap="round" />
+          <path d="M 0 -21 C -16 -16, -17 16, 0 23 C 17 16, 16 -16, 0 -21 Z" fill="${inn}" stroke="${ink}" stroke-width="2.1" />
+          <path d="M 0 -15 C -10 -10, -10 12, 0 18 C 10 12, 10 -10, 0 -15 Z" fill="#F9A8C2" stroke="${ink}" stroke-width="1.7" />
+          <ellipse cx="0" cy="4" rx="4.8" ry="8.5" fill="${dep}" stroke="${ink}" stroke-width="1.9" />
+          <circle cx="0" cy="-16" r="2.7" fill="#FFE5EC" stroke="${ink}" stroke-width="1.7" />
+        `;
+      } else if (st === 'long_pendulous_lips') {
+        // Both inner labia extend below the lower outer rim like soft hanging ribbons
+        art = `
+          <path d="M 0 -32 C 22 -26, 23 16, 0 26 C -23 16, -22 -26, 0 -32 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" />
+          <path d="M -3 -26 C -15 -14, -15 10, -3 20" fill="none" stroke="${shd}" stroke-width="2.2" stroke-linecap="round" />
+          <path d="M 3 -26 C 15 -14, 15 10, 3 20" fill="none" stroke="${shd}" stroke-width="2.2" stroke-linecap="round" />
+          <!-- Left & right inner petals extending below y=26 down to y=36 -->
+          <path d="M 0 -22 C -12 -12, -16 18, -9 33 C -6 37, -1 35, 0 25 C 1 35, 6 37, 9 33 C 16 18, 12 -12, 0 -22 Z" fill="${inn}" stroke="${ink}" stroke-width="2.1" stroke-linejoin="round" />
+          <ellipse cx="0" cy="4" rx="3.3" ry="9.5" fill="${dep}" stroke="${ink}" stroke-width="1.8" />
+          <circle cx="0" cy="-18" r="2.5" fill="#FFE5EC" stroke="${ink}" stroke-width="1.6" />
+        `;
+      } else if (st === 'heart_crested_top') {
+        // Heart-indented top outer labia with prominent clitoral pearl and uneven inner waves
+        art = `
+          <path d="M 0 -25 C 10 -35, 27 -22, 24 4 C 22 20, 10 31, 0 33 C -10 31, -22 20, -24 4 C -27 -22, -10 -35, 0 -25 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" stroke-linejoin="round" />
+          <path d="M -4 -24 C -17 -14, -17 12, -3 26" fill="none" stroke="${shd}" stroke-width="2.2" stroke-linecap="round" />
+          <path d="M 4 -24 C 17 -14, 17 12, 3 26" fill="none" stroke="${shd}" stroke-width="2.2" stroke-linecap="round" />
+          <path d="M 0 -18 C -14 -12, -8 4, -13 15 C -15 21, -5 27, 0 27 C 8 25, 14 10, 9 -4 C 7 -11, 5 -16, 0 -18 Z" fill="${inn}" stroke="${ink}" stroke-width="2.0" />
+          <ellipse cx="0" cy="7" rx="3.8" ry="9" fill="${dep}" stroke="${ink}" stroke-width="1.8" />
+          <ellipse cx="0" cy="-18" rx="3.8" ry="4.6" fill="#FFE5EC" stroke="${ink}" stroke-width="1.9" />
+        `;
+      } else {
+        // triple_ripple_asymm: Triple-rippled outer and inner folds with uneven left/right lobes and lower opening
+        art = `
+          <path d="M 0 -33 C 16 -31, 27 -20, 22 -8 C 28 2, 25 14, 19 22 C 15 30, 6 34, 0 33 C -10 33, -22 25, -24 12 C -26 0, -20 -10, -23 -20 C -20 -29, -9 -33, 0 -33 Z" fill="${out}" stroke="${ink}" stroke-width="2.3" stroke-linejoin="round" />
+          <path d="M 0 -25 C -14 -20, -10 -8, -16 2 C -19 11, -10 22, 0 27 C 11 23, 18 14, 13 4 C 19 -5, 13 -19, 0 -25 Z" fill="${inn}" stroke="${ink}" stroke-width="2.1" stroke-linejoin="round" />
+          <path d="M -5 12 C -6 -2, 6 -2, 5 12 C 4 21, -4 21, -5 12 Z" fill="${dep}" stroke="${ink}" stroke-width="1.9" />
+          <circle cx="0" cy="-19" r="2.7" fill="#FFE5EC" stroke="${ink}" stroke-width="1.7" />
         `;
       }
 
       return `
-        <svg viewBox="-42 -48 84 94" class="w-full h-full select-none overflow-visible">
-          <!-- Outer Lips (Labia Majora) -->
-          <path
-            d="M 0 ${-h}
-               C ${(w + wv).toFixed(1)} ${(-h * 0.72).toFixed(1)}, ${(w + wv * 1.2).toFixed(1)} ${(h * 0.65).toFixed(1)}, 0 ${h}
-               C ${(-w - wv * 1.2).toFixed(1)} ${(h * 0.65).toFixed(1)}, ${(-w - wv).toFixed(1)} ${(-h * 0.72).toFixed(1)}, 0 ${-h} Z"
-            fill="${vType.outerTone}"
-            stroke="${ink}"
-            stroke-width="2.2"
-            stroke-linejoin="round"
-          />
-
-          <!-- Soft Natural Outer Fold Contour Lines -->
-          <path
-            d="M -2 ${(-h + 4).toFixed(1)}
-               C ${(-w * 0.72 - wv).toFixed(1)} ${(-h * 0.45).toFixed(1)}, ${(-w * 0.72 + wv).toFixed(1)} ${(h * 0.45).toFixed(1)}, -2 ${(h - 4).toFixed(1)}"
-            fill="none"
-            stroke="${vType.outerShade}"
-            stroke-width="2.2"
-            stroke-linecap="round"
-          />
-          <path
-            d="M 2 ${(-h + 4).toFixed(1)}
-               C ${(w * 0.72 + wv).toFixed(1)} ${(-h * 0.45).toFixed(1)}, ${(w * 0.72 - wv).toFixed(1)} ${(h * 0.45).toFixed(1)}, 2 ${(h - 4).toFixed(1)}"
-            fill="none"
-            stroke="${vType.outerShade}"
-            stroke-width="2.2"
-            stroke-linecap="round"
-          />
-
-          <!-- Inner Lips (Labia Minora Petals — Left & Right with Unique Symmetry/Length/Wave) -->
-          <path
-            d="M 0 ${(hoodY - 3).toFixed(1)}
-               C ${(-inL - wv * 0.7).toFixed(1)} ${(-8 + drop * 0.3).toFixed(1)}, ${(-inL - 2).toFixed(1)} ${(12 + drop).toFixed(1)}, 0 ${(20 + drop).toFixed(1)}
-               C ${(inR + 2).toFixed(1)} ${(12 + drop).toFixed(1)}, ${(inR + wv * 0.7).toFixed(1)} ${(-8 + drop * 0.3).toFixed(1)}, 0 ${(hoodY - 3).toFixed(1)} Z"
-            fill="${vType.innerTone}"
-            stroke="${ink}"
-            stroke-width="2.0"
-            stroke-linejoin="round"
-          />
-
-          <!-- Vaginal Opening Center Contour -->
-          <ellipse
-            cx="0"
-            cy="${(6 + drop * 0.35).toFixed(1)}"
-            rx="${(openR * 0.72).toFixed(1)}"
-            ry="${(openR * 1.38).toFixed(1)}"
-            fill="${vType.openingTone}"
-            stroke="${ink}"
-            stroke-width="1.8"
-          />
-
-          <!-- Clitoral Hood & Pearl at Top -->
-          <path
-            d="M -4.5 ${(hoodY + 3).toFixed(1)} Q 0 ${(hoodY - 5).toFixed(1)} 4.5 ${(hoodY + 3).toFixed(1)}"
-            fill="none"
-            stroke="${ink}"
-            stroke-width="1.9"
-            stroke-linecap="round"
-          />
-          <circle
-            cx="0"
-            cy="${(hoodY + 2).toFixed(1)}"
-            r="2.4"
-            fill="#FFE5EC"
-            stroke="${ink}"
-            stroke-width="1.5"
-          />
-
-          ${hairSvg}
+        <svg viewBox="-36 -40 72 80" class="w-full h-full select-none overflow-visible">
+          ${art}
         </svg>
       `;
     }
 
     function renderMyVaginaAppsGrid() {
-      const hairContainer = document.getElementById('my-vagina-hair-addon-pills');
       const gridContainer = document.getElementById('my-vagina-apps-grid-5x4');
-      const activeLabel = document.getElementById('my-vagina-active-label');
+      if (!gridContainer) return;
 
-      const selObj = MY_VAGINA_TYPES.find(v => v.id === myVaginaState.selectedTypeId) || MY_VAGINA_TYPES[0];
-      const hairObj = MY_VAGINA_HAIR_OPTIONS.find(h => h.id === myVaginaState.pubicHairMode) || MY_VAGINA_HAIR_OPTIONS[0];
-
-      if (activeLabel) {
-        activeLabel.textContent = `${trMyBodyPhrase(selObj.name)} • ${trMyBodyPhrase(hairObj.label)}`;
-      }
-
-      if (hairContainer) {
-        hairContainer.innerHTML = MY_VAGINA_HAIR_OPTIONS.map(hOpt => {
-          const isAct = hOpt.id === myVaginaState.pubicHairMode;
-          return `
-            <button
-              type="button"
-              onclick="selectMyVaginaHairMode('${hOpt.id}', event)"
-              class="px-2.5 py-1 rounded-xl text-[11px] font-extrabold border-2 transition cursor-pointer ${
-                isAct
-                  ? 'bg-[#9F133A] text-white border-[#9F133A] shadow-2xs'
-                  : 'bg-[#FFF6FA] text-[#2B2235] border-[#F3C8DA] hover:bg-[#FFF0F6]'
-              }"
-            >
-              ${trMyBodyPhrase(hOpt.label)}
-            </button>
-          `;
-        }).join('');
-      }
-
-      if (gridContainer) {
-        gridContainer.innerHTML = MY_VAGINA_TYPES.map((vType, idx) => {
-          const isSel = vType.id === myVaginaState.selectedTypeId;
-          return `
-            <button
-              type="button"
-              onclick="selectMyVaginaType('${vType.id}', event)"
-              title="${vType.name}"
-              class="aspect-square p-1.5 sm:p-2 rounded-2xl border-[2.5px] transition flex flex-col items-center justify-center cursor-pointer select-none ${
-                isSel
-                  ? 'bg-[#FFF0F6] border-[#9F133A] shadow-md scale-[1.03]'
-                  : 'bg-white border-[#2B2235] hover:bg-[#FFF9FC]'
-              }"
-            >
-              <div class="w-full h-full flex items-center justify-center">
-                ${buildVaginaTypeIllustrationSVG(vType, myVaginaState.pubicHairMode)}
-              </div>
-              <span class="text-[9px] font-extrabold text-[#2B2235] leading-none mt-0.5">
-                ${idx + 1}
-              </span>
-            </button>
-          `;
-        }).join('');
-      }
+      gridContainer.innerHTML = MY_VAGINA_TYPES.map((vType) => {
+        const isSel = vType.id === myVaginaState.selectedTypeId;
+        return `
+          <button
+            type="button"
+            onclick="selectMyVaginaType('${vType.id}', event)"
+            class="aspect-square p-2 sm:p-2.5 rounded-2xl border-[2.5px] transition flex items-center justify-center cursor-pointer select-none ${
+              isSel
+                ? 'bg-[#FFF0F6] border-[#9F133A] shadow-md scale-[1.03]'
+                : 'bg-white border-[#2B2235] hover:bg-[#FFF9FC]'
+            }"
+          >
+            <div class="w-full h-full flex items-center justify-center">
+              ${buildVaginaTypeIllustrationSVG(vType)}
+            </div>
+          </button>
+        `;
+      }).join('');
     }
 
     function selectMyVaginaType(vId, ev) {
@@ -3842,14 +3884,6 @@
       renderMyVaginaAppsGrid();
     }
     window.selectMyVaginaType = selectMyVaginaType;
-
-    function selectMyVaginaHairMode(hId, ev) {
-      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
-      myVaginaState.pubicHairMode = hId;
-      // Intentionally does NOT affect myCharacterState or the My Character avatar!
-      renderMyVaginaAppsGrid();
-    }
-    window.selectMyVaginaHairMode = selectMyVaginaHairMode;
 
     function toggleFeelLookSettingsDropdown(ev) {
       if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
@@ -3963,7 +3997,7 @@
       }
 
       const tlTarget = code === 'prs' ? 'fa' : code === 'rhg' ? 'bn' : code;
-      const cacheKey = `fempowher_mybody_organs_i18n_v336_${tlTarget}`;
+      const cacheKey = `fempowher_mybody_organs_i18n_v337_${tlTarget}`;
       try {
         const cached = localStorage.getItem(cacheKey);
         if (cached) {

@@ -1979,8 +1979,12 @@
         renderActiveAgeFilters();
         renderAgeCarouselColumns();
         updateAttachedBadge();
+      } else if (!options.fromCarouselFilter) {
+        renderAgeCarouselColumns();
       }
 
+      if (typeof renderPregnancyPills === 'function') renderPregnancyPills();
+      if (typeof renderBirthConditionsSideBox === 'function') renderBirthConditionsSideBox();
       if (typeof renderFirstThreeSelectedChoicesSlots === 'function') renderFirstThreeSelectedChoicesSlots();
       if (typeof renderMyCharacterControlsAndAvatar === 'function') renderMyCharacterControlsAndAvatar();
       if (typeof renderHowItMayLookWidget === 'function') renderHowItMayLookWidget();
@@ -5685,7 +5689,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=367"
+              href="./assets/skin_symptoms/${assetFile}?v=368"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -6433,6 +6437,7 @@
                     ${rawCharSvg.replace(/<svg[^>]*>|<\/svg>/g, '')}
                     ${symptomOverlaySvg}
                   </svg>
+                  <!-- Translucent Dotted Leader Line from Exact Symptom Location on My Character to Callout Title (NO round indication bubble in Whole Body!) -->
                   <line
                     x1="${pinStageX}"
                     y1="${pinStageY}"
@@ -6443,14 +6448,6 @@
                     stroke-width="0.72"
                     stroke-dasharray="1.4,1.6"
                     stroke-linecap="round"
-                  />
-                  <circle
-                    cx="${pinStageX}"
-                    cy="${pinStageY}"
-                    r="1.15"
-                    fill="${signDotCol}"
-                    stroke="#2B2235"
-                    stroke-width="0.48"
                   />
                 </svg>
 
@@ -6560,7 +6557,7 @@
                   ${rawCharSvg.replace(/<svg[^>]*>|<\/svg>/g, '')}
                   ${insideOrgansGroup}
                 </svg>
-                <!-- Translucent Dotted Leader Line from Exact Organ Location on My Character to Callout Title -->
+                <!-- Translucent Dotted Leader Line from Exact Organ Location on My Character to Callout Title (NO round indication bubble in Whole Body!) -->
                 <line
                   x1="${pinStageX}"
                   y1="${pinStageY}"
@@ -6571,15 +6568,6 @@
                   stroke-width="0.72"
                   stroke-dasharray="1.4,1.6"
                   stroke-linecap="round"
-                />
-                <!-- Dainty Organ Location Circle on My Character -->
-                <circle
-                  cx="${pinStageX}"
-                  cy="${pinStageY}"
-                  r="1.15"
-                  fill="${dotCol}"
-                  stroke="#FFFFFF"
-                  stroke-width="0.48"
                 />
               </svg>
 
@@ -7543,20 +7531,23 @@
       }
 
       if (formatDContainer) {
+        const isNaturalCyclesOnly = activeTopModeTab === 'natural_cycles';
         const activeIds = new Set(activeAgeFilters.map(f => f.id));
         const stages = [
           { id: 'first_trimester', label: '1st Tri' },
           { id: 'second_trimester', label: '2nd Tri' },
           { id: 'third_trimester', label: '3rd Tri' }
         ];
-        const comps = [
-          { id: 'preeclampsia', label: 'Preeclampsia', sub: 'High BP & placental strain' },
-          { id: 'gestational_diabetes', label: 'Gestational diabetes', sub: 'Blood sugar & fetal growth' },
-          { id: 'placenta_previa', label: 'Placenta previa', sub: 'Placenta low over cervix' },
-          { id: 'ectopic_pregnancy', label: 'Ectopic pregnancy', sub: 'Egg implants in Fallopian tube' },
-          { id: 'placental_abruption', label: 'Placental abruption', sub: 'Placenta separates early' },
-          { id: 'hyperemesis', label: 'Hyperemesis (Severe nausea)', sub: 'Severe pregnancy vomiting' }
-        ];
+        const comps = isNaturalCyclesOnly
+          ? []
+          : [
+              { id: 'preeclampsia', label: 'Preeclampsia', sub: 'High BP & placental strain' },
+              { id: 'gestational_diabetes', label: 'Gestational diabetes', sub: 'Blood sugar & fetal growth' },
+              { id: 'placenta_previa', label: 'Placenta previa', sub: 'Placenta low over cervix' },
+              { id: 'ectopic_pregnancy', label: 'Ectopic pregnancy', sub: 'Egg implants in Fallopian tube' },
+              { id: 'placental_abruption', label: 'Placental abruption', sub: 'Placenta separates early' },
+              { id: 'hyperemesis', label: 'Hyperemesis (Severe nausea)', sub: 'Severe pregnancy vomiting' }
+            ];
 
         const stagePillsHtml = stages.map(st => {
           const isAct = activeIds.has(st.id);
@@ -7600,15 +7591,21 @@
           `;
         }).join('');
 
+        const compSectionHtml = isNaturalCyclesOnly
+          ? ''
+          : `
+            <div>
+              <div class="text-[9.5px] font-extrabold uppercase tracking-wider text-[#9F133A] mb-1">Conditions / Complications</div>
+              <div class="flex flex-col gap-1">${compRowsHtml}</div>
+            </div>
+          `;
+
         formatDContainer.innerHTML = `
           <div>
             <div class="text-[9.5px] font-extrabold uppercase tracking-wider text-[#9F133A] mb-1">Stage / Trimester</div>
             <div class="flex gap-1">${stagePillsHtml}</div>
           </div>
-          <div>
-            <div class="text-[9.5px] font-extrabold uppercase tracking-wider text-[#9F133A] mb-1">Conditions / Complications</div>
-            <div class="flex flex-col gap-1">${compRowsHtml}</div>
-          </div>
+          ${compSectionHtml}
           <div class="text-[9.5px] font-extrabold uppercase tracking-wider text-[#8A5A70] pt-1 border-t border-[#F3C8DA]">
             Pregnancy Anatomy Layers
           </div>
@@ -7665,18 +7662,26 @@
 
       bubble.classList.remove('hidden');
 
+      const isNaturalCyclesOnly = activeTopModeTab === 'natural_cycles';
       const activeIds = new Set(activeAgeFilters.map(f => f.id));
-      const modes = [
-        { id: 'vaginal_birth', label: 'Vaginal' },
-        { id: 'c_section', label: 'C-section' },
-        { id: 'still_birth', label: 'Still birth' }
-      ];
-      const comps = [
-        { id: 'shoulder_dystocia', label: 'Shoulder dystocia', sub: 'Baby shoulder stuck at pelvis' },
-        { id: 'postpartum_hemorrhage', label: 'Postpartum hemorrhage', sub: 'Heavy bleeding after birth' },
-        { id: 'breech_birth', label: 'Breech position', sub: 'Feet or bottom first' },
-        { id: 'obstructed_labor', label: 'Obstructed / prolonged labor', sub: 'Slow cervical dilation' }
-      ];
+      const modes = isNaturalCyclesOnly
+        ? [
+            { id: 'vaginal_birth', label: 'Vaginal' },
+            { id: 'c_section', label: 'C-section' }
+          ]
+        : [
+            { id: 'vaginal_birth', label: 'Vaginal' },
+            { id: 'c_section', label: 'C-section' },
+            { id: 'still_birth', label: 'Still birth' }
+          ];
+      const comps = isNaturalCyclesOnly
+        ? []
+        : [
+            { id: 'shoulder_dystocia', label: 'Shoulder dystocia', sub: 'Baby shoulder stuck at pelvis' },
+            { id: 'postpartum_hemorrhage', label: 'Postpartum hemorrhage', sub: 'Heavy bleeding after birth' },
+            { id: 'breech_birth', label: 'Breech position', sub: 'Feet or bottom first' },
+            { id: 'obstructed_labor', label: 'Obstructed / prolonged labor', sub: 'Slow cervical dilation' }
+          ];
 
       const modePillsHtml = modes.map(m => {
         const isAct = activeIds.has(m.id);
@@ -7720,15 +7725,21 @@
         `;
       }).join('');
 
+      const compSectionHtml = isNaturalCyclesOnly
+        ? ''
+        : `
+          <div>
+            <div class="text-[9.5px] font-extrabold uppercase tracking-wider text-[#9F133A] mb-1">Birth Complications</div>
+            <div class="flex flex-col gap-1">${compRowsHtml}</div>
+          </div>
+        `;
+
       formatDContainer.innerHTML = `
         <div>
           <div class="text-[9.5px] font-extrabold uppercase tracking-wider text-[#9F133A] mb-1">Delivery Mode</div>
           <div class="flex gap-1">${modePillsHtml}</div>
         </div>
-        <div>
-          <div class="text-[9.5px] font-extrabold uppercase tracking-wider text-[#9F133A] mb-1">Birth Complications</div>
-          <div class="flex flex-col gap-1">${compRowsHtml}</div>
-        </div>
+        ${compSectionHtml}
       `;
     }
 
@@ -8325,6 +8336,28 @@
     function renderAgeCarouselColumns() {
       const colsContainer = document.getElementById('age-carousel-columns');
       if (!colsContainer) return;
+      const isNaturalCyclesOnly = activeTopModeTab === 'natural_cycles';
+      const naturalCyclesExcludedStandalonePresets = new Set([
+        'fibroids',
+        'ovarian_cyst',
+        'hysterectomy',
+        'ovarian_cancer',
+        'pregnancy_after_loss'
+      ]);
+      const naturalCyclesExcludedStandaloneIds = new Set([
+        'fibroids',
+        'fibroids_45',
+        'ovarian_cyst',
+        'ovarian_cyst_45',
+        'hysterectomy_40',
+        'hysterectomy',
+        'hysterectomy_50',
+        'ovarian_cancer',
+        'ovarian_cancer_50',
+        'ovarian_cancer_65',
+        'pregnancy_after_loss',
+        'still_birth'
+      ]);
       const activeIds = new Set(activeAgeFilters.map(f => f.id));
       let html = '';
 
@@ -8341,10 +8374,18 @@
             if (renderedGroups.has(grpId)) continue;
             renderedGroups.add(grpId);
 
+            // In Natural Cycles & Processes mode: hide STDs ('stds_group') and Pregnancy Loss ('pregnancy_loss_group'), keeping them in Conditions & Injuries and User's Body!
+            if (isNaturalCyclesOnly && (grpId === 'stds_group' || grpId === 'pregnancy_loss_group')) {
+              continue;
+            }
+
             const cfg = PARENT_CATEGORY_CONFIG[grpId];
             const groupButtons = b.buttons.filter(x => x.parentGroup === grpId);
-            const stageButtons = groupButtons.filter(x => !x.isComplication);
-            const compButtons = groupButtons.filter(x => x.isComplication);
+            const stageButtons = groupButtons.filter(
+              x => !x.isComplication && !(isNaturalCyclesOnly && x.id === 'still_birth')
+            );
+            const compButtons = isNaturalCyclesOnly ? [] : groupButtons.filter(x => x.isComplication);
+            const isSingleColNow = cfg.singleCol || isNaturalCyclesOnly || compButtons.length === 0;
 
             const activeStages = stageButtons.filter(x => activeIds.has(x.id));
             const activeComps = compButtons.filter(x => activeIds.has(x.id));
@@ -8425,7 +8466,7 @@
               }).join('');
 
               let compColHtml = '';
-              if (!cfg.singleCol && compButtons.length > 0) {
+              if (!isSingleColNow && compButtons.length > 0) {
                 const compListHtml = compButtons.map(cBtn => {
                   const isAct = activeIds.has(cBtn.id);
                   return `
@@ -8457,7 +8498,7 @@
               flyoutHtml = `
                 <div
                   class="format-a-flyout-card mt-1.5 p-2.5 rounded-2xl bg-white border-2 border-[#9F133A] shadow-xl z-40 ${
-                    cfg.singleCol ? 'w-[205px]' : 'w-[340px] sm:w-[390px]'
+                    isSingleColNow ? 'w-[205px]' : 'w-[340px] sm:w-[390px]'
                   }"
                   onclick="event.stopPropagation()"
                 >
@@ -8473,7 +8514,7 @@
                       Done ×
                     </button>
                   </div>
-                  <div class="grid ${cfg.singleCol ? 'grid-cols-1' : 'grid-cols-2'} gap-2.5">
+                  <div class="grid ${isSingleColNow ? 'grid-cols-1' : 'grid-cols-2'} gap-2.5">
                     <div class="flex flex-col gap-1.5">
                       <div class="text-[10px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1">
                         ${cfg.col1Title}
@@ -8579,6 +8620,12 @@
           }
 
           // Standalone button (not part of a collapsible parent category group)
+          if (
+            isNaturalCyclesOnly &&
+            (naturalCyclesExcludedStandaloneIds.has(btn.id) || naturalCyclesExcludedStandalonePresets.has(btn.preset))
+          ) {
+            continue;
+          }
           const isAct = activeIds.has(btn.id);
           const arrowHtml = btn.arrow
             ? `<span class="ml-1.5 text-[#CF366C] font-extrabold text-sm leading-none">→</span>`

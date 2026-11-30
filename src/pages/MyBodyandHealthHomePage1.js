@@ -1,5 +1,5 @@
 import React from 'https://esm.sh/react@18.3.1';
-import { SmartSearchBtn1 } from './SmartSearchBtn1.js?v=365';
+import { SmartSearchBtn1 } from './SmartSearchBtn1.js?v=366';
 
 const h = React.createElement;
 

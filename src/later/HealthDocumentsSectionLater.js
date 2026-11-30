@@ -23,11 +23,11 @@ import {
   encryptCycleDataWithPassword,
   decryptCycleDataWithPassword,
   hashAccountCredential
-} from '../data/cycleCalendarData.js?v=365';
+} from '../data/cycleCalendarData.js?v=366';
 import {
   renderFavoriteStarIcon,
   renderNeonPinkHeartLockIcon
-} from '../pages/YourProfileHomePage1.js?v=365';
+} from '../pages/YourProfileHomePage1.js?v=366';
 
 const h = React.createElement;
 

@@ -514,7 +514,7 @@
             <div
               id="HowItMayFeelWidget1"
               data-piece-name="HowItMayFeelWidget1"
-              class="w-full min-h-[380px] sm:min-h-[450px] bg-white rounded-[32px] border-2 border-[#2B2235] shadow-sm p-5 flex flex-col items-center justify-center"
+              class="relative w-full min-h-[410px] sm:min-h-[445px] bg-white rounded-[32px] border-2 border-[#2B2235] shadow-sm p-5 flex flex-col items-center justify-center transition-all"
             ></div>
           </div>
 
@@ -4470,12 +4470,28 @@
 
       const feelWidget = document.getElementById('HowItMayFeelWidget1');
       if (feelWidget) {
-        if (activeTopModeTab === 'baseline' && selectedOrgan && typeof buildBaselineHowItMayFeelOrganHTML === 'function' && ORGAN_DEFS[selectedOrgan]) {
-          feelWidget.innerHTML = buildBaselineHowItMayFeelOrganHTML(selectedOrgan, isDressedNow);
+        const isBaselineNow = activeTopModeTab === 'baseline';
+        const latchHtml = isBaselineNow && typeof buildWholeBodySeeInsideLatchHTML === 'function'
+          ? buildWholeBodySeeInsideLatchHTML()
+          : '';
+        if (isBaselineNow && selectedOrgan && typeof buildBaselineHowItMayFeelOrganHTML === 'function' && ORGAN_DEFS[selectedOrgan]) {
+          feelWidget.innerHTML = `${latchHtml}${buildBaselineHowItMayFeelOrganHTML(selectedOrgan, isDressedNow)}`;
         } else {
+          const seeInsideNow = isBaselineNow && !!isWholeBodySeeInsideLatchOn;
+          const charSvg = buildMyCharacterLadySVG(myCharacterState, {
+            maxHeight: '390px',
+            dressed: seeInsideNow ? false : isDressedNow
+          });
+          const insideOrgansOverlay = seeInsideNow && typeof buildWholeBodyInsideOrgansOverlaySVG === 'function'
+            ? buildWholeBodyInsideOrgansOverlaySVG(selectedOrgan)
+            : '';
           feelWidget.innerHTML = `
+            ${latchHtml}
             <div class="w-full h-full flex flex-col items-center justify-center">
-              ${buildMyCharacterLadySVG(myCharacterState, { maxHeight: '390px', dressed: isDressedNow })}
+              <div class="relative flex items-center justify-center">
+                ${charSvg}
+                ${insideOrgansOverlay}
+              </div>
             </div>
           `;
         }
@@ -5335,7 +5351,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=351"
+              href="./assets/skin_symptoms/${assetFile}?v=352"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -5715,12 +5731,150 @@
     };
 
     let isBaselineFeelDropdownOpen = false;
+    let isWholeBodySeeInsideLatchOn = false;
+
     function toggleBaselineFeelCalloutDropdown(ev) {
       if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
       isBaselineFeelDropdownOpen = !isBaselineFeelDropdownOpen;
       renderMyCharacterControlsAndAvatar();
     }
     window.toggleBaselineFeelCalloutDropdown = toggleBaselineFeelCalloutDropdown;
+
+    function toggleWholeBodySeeInsideLatch(forceState, ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      isWholeBodySeeInsideLatchOn = typeof forceState === 'boolean' ? forceState : !isWholeBodySeeInsideLatchOn;
+      renderMyCharacterControlsAndAvatar();
+    }
+    window.toggleWholeBodySeeInsideLatch = toggleWholeBodySeeInsideLatch;
+
+    function buildWholeBodySeeInsideLatchHTML() {
+      // Only rendered inside Whole Body when activeTopModeTab === 'baseline'
+      const isInside = !!isWholeBodySeeInsideLatchOn;
+      return `
+        <div
+          id="WholeBodySeeInsideLatch1"
+          data-piece-name="WholeBodySeeInsideLatch1"
+          class="absolute top-3 right-3 z-30 inline-flex items-center rounded-full border-2 border-[#2B2235] bg-[#FFF0F6] p-0.5 shadow-xs select-none"
+          title="${trMyBodyPhrase('See Inside')}"
+        >
+          <button
+            type="button"
+            onclick="toggleWholeBodySeeInsideLatch(false, event)"
+            class="px-2.5 py-0.5 rounded-full text-[10px] sm:text-[11px] font-extrabold transition cursor-pointer ${
+              !isInside
+                ? 'bg-[#9F133A] text-white shadow-2xs'
+                : 'bg-transparent text-[#2B2235]/75 hover:text-[#9F133A]'
+            }"
+          >
+            ${trMyBodyPhrase('Outside')}
+          </button>
+          <button
+            type="button"
+            onclick="toggleWholeBodySeeInsideLatch(true, event)"
+            class="px-2.5 py-0.5 rounded-full text-[10px] sm:text-[11px] font-extrabold transition cursor-pointer ${
+              isInside
+                ? 'bg-[#9F133A] text-white shadow-2xs'
+                : 'bg-transparent text-[#2B2235]/75 hover:text-[#9F133A]'
+            }"
+          >
+            ${trMyBodyPhrase('Inside')}
+          </button>
+        </div>
+      `;
+    }
+
+    function buildWholeBodyInsideOrgansInCharacterCoordsSVG(activeOrganId) {
+      // Drawn in My Character's local coordinate space (viewBox="0 0 240 460", centered at x=120):
+      // Chest center: x=120, y=132 (left breast x=104, right breast x=136)
+      // Pelvis center: x=120, y=218 (uterus y=212, ovaries x=103/137 y=210, vaginal canal y=224..236, external vulva y=240)
+      const hi = (id, baseCol) => (activeOrganId === id ? '#D90429' : baseCol);
+      return `
+        <g class="whole-body-see-inside-anatomy-overlay" opacity="0.94">
+          <!-- Chest Mammary Glands & Areolas (Left x=104, Right x=136, y=132) -->
+          <g onclick="selectOrgan('mammary_glands', event)" class="cursor-pointer">
+            <circle cx="104" cy="132" r="8.5" fill="#FFF8DC" stroke="${hi('mammary_glands', '#FFB703')}" stroke-width="1.2" opacity="0.85" />
+            <circle cx="136" cy="132" r="8.5" fill="#FFF8DC" stroke="${hi('mammary_glands', '#FFB703')}" stroke-width="1.2" opacity="0.85" />
+          </g>
+          <g onclick="selectOrgan('areolas', event)" class="cursor-pointer">
+            <circle cx="104" cy="132" r="3.2" fill="${hi('areolas', '#D96B70')}" />
+            <circle cx="136" cy="132" r="3.2" fill="${hi('areolas', '#D96B70')}" />
+          </g>
+
+          <!-- Pelvic Reproductive System Window (Centered at x=120, y=214) -->
+          <!-- Fallopian Tubes -->
+          <path
+            onclick="selectOrgan('fallopian_tubes', event)"
+            d="M 113 206 C 104 201, 98 205, 100 212 M 127 206 C 136 201, 142 205, 140 212"
+            fill="none"
+            stroke="${hi('fallopian_tubes', '#B81D5B')}"
+            stroke-width="2.1"
+            stroke-linecap="round"
+            class="cursor-pointer"
+          />
+          <!-- Ovaries & Egg Follicles -->
+          <g onclick="selectOrgan('ovaries', event)" class="cursor-pointer">
+            <ellipse cx="101" cy="213" rx="4.2" ry="3.0" fill="#FDE2CF" stroke="${hi('ovaries', '#E05A47')}" stroke-width="1.3" />
+            <ellipse cx="139" cy="213" rx="4.2" ry="3.0" fill="#FDE2CF" stroke="${hi('ovaries', '#E05A47')}" stroke-width="1.3" />
+          </g>
+          <!-- Pear-Shaped Uterus & Uterine Lining -->
+          <path
+            onclick="selectOrgan('uterus', event)"
+            d="M 112 205 C 113 200, 127 200, 128 205 C 129 211, 124 218, 122 223 L 118 223 C 116 218, 111 211, 112 205 Z"
+            fill="#F8B4C8"
+            stroke="${hi('uterus', '#E0457B')}"
+            stroke-width="1.5"
+            class="cursor-pointer"
+          />
+          <path
+            onclick="selectOrgan('endometrium', event)"
+            d="M 115 206 L 125 206 L 120 220 Z"
+            fill="${hi('endometrium', '#D61F3C')}"
+            opacity="0.85"
+            class="cursor-pointer"
+          />
+          <!-- Cervix & Vaginal Canal -->
+          <line
+            onclick="selectOrgan('vaginal_canal', event)"
+            x1="120"
+            y1="223"
+            x2="120"
+            y2="236"
+            stroke="${hi('vaginal_canal', '#E84A35')}"
+            stroke-width="3.2"
+            stroke-linecap="round"
+            class="cursor-pointer"
+          />
+          <circle
+            onclick="selectOrgan('cervix', event)"
+            cx="120"
+            cy="223"
+            r="2.2"
+            fill="${hi('cervix', '#9E1933')}"
+            class="cursor-pointer"
+          />
+          <!-- External Vulva / Vaginal Opening Apex -->
+          <ellipse
+            onclick="selectOrgan('labia_minora', event)"
+            cx="120"
+            cy="239"
+            rx="3.0"
+            ry="4.2"
+            fill="#F48FB1"
+            stroke="${hi('labia_minora', '#B81D4E')}"
+            stroke-width="1.1"
+            class="cursor-pointer"
+          />
+        </g>
+      `;
+    }
+
+    function buildWholeBodyInsideOrgansOverlaySVG(activeOrganId) {
+      return `
+        <svg viewBox="0 0 240 460" class="absolute inset-0 w-full h-full pointer-events-auto overflow-visible">
+          ${buildWholeBodyInsideOrgansInCharacterCoordsSVG(activeOrganId)}
+        </svg>
+      `;
+    }
 
     function buildBaselineHowItMayFeelOrganHTML(organId, isDressedNow) {
       const def = ORGAN_DEFS[organId];
@@ -5732,7 +5886,14 @@
         feelExplanation: def?.desc || ''
       };
       const dotCol = (organState[organId] && organState[organId].color) || def?.color || '#CF366C';
-      const rawCharSvg = buildMyCharacterLadySVG(myCharacterState, { maxHeight: '380px', dressed: isDressedNow });
+      const seeInsideNow = !!isWholeBodySeeInsideLatchOn;
+      const rawCharSvg = buildMyCharacterLadySVG(myCharacterState, {
+        maxHeight: '380px',
+        dressed: seeInsideNow ? false : isDressedNow
+      });
+      const insideOrgansGroup = seeInsideNow
+        ? buildWholeBodyInsideOrgansInCharacterCoordsSVG(organId)
+        : '';
       const calloutX = 54.5;
       const calloutY = 23.0;
       const topPct = ((calloutY / 68) * 100).toFixed(2);
@@ -5741,7 +5902,7 @@
       return `
         <div class="w-full h-full flex flex-col justify-between pt-2">
           <!-- Top Selected Organ Pill + "in my body." -->
-          <div class="w-full flex flex-wrap items-center justify-center gap-2.5 px-3">
+          <div class="w-full flex flex-wrap items-center justify-center gap-2.5 px-3 pr-24">
             <div
               onclick="clearSelectedOrganCard(event)"
               title="Click to deselect ${info.lookTitle}"
@@ -5765,6 +5926,7 @@
               <svg viewBox="0 0 100 68" class="w-full h-full select-none overflow-visible block">
                 <svg x="3" y="1" width="54" height="66" viewBox="0 0 240 460" overflow="visible">
                   ${rawCharSvg.replace(/<svg[^>]*>|<\/svg>/g, '')}
+                  ${insideOrgansGroup}
                 </svg>
                 <!-- Translucent Dotted Leader Line from Organ Location on My Character to Callout Title -->
                 <line
@@ -6495,7 +6657,7 @@
       }
 
       const tlTarget = code === 'prs' ? 'fa' : code === 'rhg' ? 'bn' : code;
-      const cacheKey = `fempowher_mybody_organs_i18n_v351_${tlTarget}`;
+      const cacheKey = `fempowher_mybody_organs_i18n_v352_${tlTarget}`;
       try {
         const cached = localStorage.getItem(cacheKey);
         if (cached) {

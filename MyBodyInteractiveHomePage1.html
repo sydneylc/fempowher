@@ -5787,7 +5787,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=369"
+              href="./assets/skin_symptoms/${assetFile}?v=370"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -8375,13 +8375,12 @@
     let openFormatASubFlyoutId = null; // e.g., 'male_contraception'
     let expandedInlineComplicationGroups = {}; // e.g., { pregnancy_group: false, birth_group: false }
 
+    // In Natural Cycles & Processes: At most ONE dropdown is open per age column (accordion style),
+    // and on initial open, the FIRST dropdown in each age column starts open so every column has the exact same uniform height as Ages 8-15 (Puberty open + Period & Cycle closed below), Ages 15-20 (Contraception open), and Ages 20-25 (Conception open + Pregnancy & Breastfeeding closed below)!
     const NATURAL_CYCLES_DEFAULT_OPEN_GROUPS = [
       'puberty_group',
-      'period_cycle',
       'contraception_group',
       'conception_20_group',
-      'pregnancy_group',
-      'breastfeeding_20_group',
       'birth_group',
       'later_pregnancy_group',
       'breastfeeding_35_group',
@@ -8394,6 +8393,14 @@
       'postmenopause_85_group'
     ];
 
+    const NATURAL_CYCLES_COLUMN_SIBLING_GROUPS = {
+      puberty_group: ['puberty_group', 'period_cycle'],
+      period_cycle: ['puberty_group', 'period_cycle'],
+      conception_20_group: ['conception_20_group', 'pregnancy_group', 'breastfeeding_20_group'],
+      pregnancy_group: ['conception_20_group', 'pregnancy_group', 'breastfeeding_20_group'],
+      breastfeeding_20_group: ['conception_20_group', 'pregnancy_group', 'breastfeeding_20_group']
+    };
+
     function resetNaturalCyclesDefaultOpenGroups() {
       openFormatAFlyoutGroupsSet = new Set(NATURAL_CYCLES_DEFAULT_OPEN_GROUPS);
     }
@@ -8405,6 +8412,11 @@
         if (openFormatAFlyoutGroupsSet.has(groupId)) {
           openFormatAFlyoutGroupsSet.delete(groupId);
         } else {
+          // Close any sibling dropdown in the same age column so only 1 dropdown is open per column at a time!
+          const siblings = NATURAL_CYCLES_COLUMN_SIBLING_GROUPS[groupId] || [];
+          for (const sib of siblings) {
+            openFormatAFlyoutGroupsSet.delete(sib);
+          }
           openFormatAFlyoutGroupsSet.add(groupId);
         }
       } else {
@@ -8779,7 +8791,7 @@
                 <div
                   class="format-a-flyout-card mt-1.5 p-2.5 rounded-2xl bg-white border-2 border-[#9F133A] shadow-xl z-40 ${
                     isSingleColNow ? 'w-[205px]' : 'w-[340px] sm:w-[390px]'
-                  }"
+                  } ${isNaturalCyclesOnly ? 'max-h-[295px] overflow-y-auto' : ''}"
                   onclick="event.stopPropagation()"
                 >
                   <div class="flex items-center justify-between border-b border-[#F3C8DA] pb-1.5 mb-2">

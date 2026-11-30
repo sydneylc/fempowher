@@ -1268,6 +1268,10 @@
       'vaginal_birth',
       'c_section',
       'still_birth',
+      'dropping_of_baby',
+      'water_breaking',
+      'labor_cervical_dilation',
+      'placenta_delivery',
       'shoulder_dystocia',
       'postpartum_hemorrhage',
       'breech_birth',
@@ -1886,6 +1890,97 @@
       obstructed_labor: {
         uterus:          { scaleX: 1.50, scaleY: 1.46, morph: 92,  dx: 0, dy: 14 },
         cervix:          { scaleX: 1.22, scaleY: 0.88, morph: 55,  dx: 0, dy: 4 }
+      },
+      // --- Natural Cycles & Processes Life Milestone Presets ---
+      vaginal_discharge: {
+        vaginal_canal:   { scaleX: 1.06, scaleY: 1.02, morph: 35,  dx: 0, dy: 0 },
+        cervix:          { scaleX: 1.04, scaleY: 1.00, morph: 20,  dx: 0, dy: 0 },
+        labia_minora:    { scaleX: 1.05, scaleY: 1.05, morph: 25,  dx: 0, dy: 0 }
+      },
+      first_period: {
+        uterus:          { scaleX: 1.04, scaleY: 1.04, morph: -18, dx: 0, dy: 0 },
+        endometrium:     { scaleX: 1.04, scaleY: 1.04, morph: -72, dx: 0, dy: 0 },
+        cervix:          { scaleX: 1.04, scaleY: 1.00, morph: 30,  dx: 0, dy: 0 },
+        vaginal_canal:   { scaleX: 1.04, scaleY: 1.00, morph: 20,  dx: 0, dy: 0 }
+      },
+      weaning: {
+        breasts:         { scaleX: 1.06, scaleY: 1.06, morph: 18,  dx: 0, dy: -2 },
+        mammary_glands:  { scaleX: 1.04, scaleY: 1.04, morph: 10,  dx: 0, dy: -2 },
+        uterus:          { scaleX: 1.00, scaleY: 1.00, morph: 0,   dx: 0, dy: 0 }
+      },
+      dropping_of_baby: {
+        uterus:          { scaleX: 1.48, scaleY: 1.44, morph: 80,  dx: 0, dy: 16 },
+        endometrium:     { scaleX: 1.48, scaleY: 1.44, morph: 72,  dx: 0, dy: 16 },
+        cervix:          { scaleX: 1.18, scaleY: 0.90, morph: 42,  dx: 0, dy: 4 },
+        fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 88,  dx: 0, dy: 24 }
+      },
+      water_breaking: {
+        uterus:          { scaleX: 1.46, scaleY: 1.42, morph: 72,  dx: 0, dy: 14 },
+        cervix:          { scaleX: 1.28, scaleY: 0.85, morph: 68,  dx: 0, dy: 2 },
+        water_sac:       { scaleX: 0.92, scaleY: 0.90, morph: -85, dx: 0, dy: 14 },
+        amniotic_fluid:  { scaleX: 0.72, scaleY: 0.70, morph: -85, dx: 0, dy: 22 },
+        fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 90,  dx: 0, dy: 20 }
+      },
+      labor_cervical_dilation: {
+        uterus:          { scaleX: 1.48, scaleY: 1.42, morph: 78,  dx: 0, dy: 12 },
+        cervix:          { scaleX: 1.48, scaleY: 0.74, morph: 100, dx: 0, dy: 0 },
+        vaginal_canal:   { scaleX: 1.38, scaleY: 1.04, morph: 90,  dx: 0, dy: 0 },
+        vaginal_opening: { scaleX: 1.42, scaleY: 1.36, morph: 92,  dx: 0, dy: 0 },
+        fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 92,  dx: 0, dy: 22 }
+      },
+      placenta_delivery: {
+        uterus:          { scaleX: 1.24, scaleY: 1.20, morph: 35,  dx: 0, dy: 6 },
+        endometrium:     { scaleX: 1.22, scaleY: 1.18, morph: -45, dx: 0, dy: 6 },
+        cervix:          { scaleX: 1.32, scaleY: 0.82, morph: 80,  dx: 0, dy: 0 },
+        placenta:        { scaleX: 0.92, scaleY: 0.90, morph: -35, dx: 0, dy: 42 },
+        umbilical_cord:  { scaleX: 0.90, scaleY: 1.10, morph: 40,  dx: 0, dy: 46 }
+      },
+      early_perimenopause_shifts: {
+        ovaries:         { scaleX: 0.90, scaleY: 0.88, morph: -30, dx: 0, dy: -4 },
+        uterus:          { scaleX: 0.96, scaleY: 0.96, morph: -18, dx: 0, dy: -2 },
+        endometrium:     { scaleX: 0.94, scaleY: 0.94, morph: -25, dx: 0, dy: -2 }
+      },
+      changing_period_flow: {
+        uterus:          { scaleX: 0.95, scaleY: 0.95, morph: -22, dx: 0, dy: -2 },
+        endometrium:     { scaleX: 0.90, scaleY: 0.90, morph: -42, dx: 0, dy: -2 },
+        ovaries:         { scaleX: 0.88, scaleY: 0.86, morph: -35, dx: 0, dy: -4 }
+      },
+      breast_tissue_softening: {
+        breasts:         { scaleX: 0.96, scaleY: 0.95, morph: -28, dx: 0, dy: -5 },
+        mammary_glands:  { scaleX: 0.88, scaleY: 0.88, morph: -38, dx: 0, dy: -5 }
+      },
+      skipped_cycles_hot_flashes: {
+        ovaries:         { scaleX: 0.78, scaleY: 0.74, morph: -65, dx: 0, dy: -10 },
+        uterus:          { scaleX: 0.88, scaleY: 0.88, morph: -42, dx: 0, dy: -6 },
+        endometrium:     { scaleX: 0.84, scaleY: 0.84, morph: -58, dx: 0, dy: -6 }
+      },
+      final_menstrual_period: {
+        ovaries:         { scaleX: 0.70, scaleY: 0.66, morph: -82, dx: 0, dy: -14 },
+        uterus:          { scaleX: 0.80, scaleY: 0.80, morph: -65, dx: 0, dy: -8 },
+        endometrium:     { scaleX: 0.76, scaleY: 0.76, morph: -80, dx: 0, dy: -8 }
+      },
+      ovarian_rest: {
+        ovaries:         { scaleX: 0.64, scaleY: 0.58, morph: -92, dx: 0, dy: -18 },
+        fallopian_tubes: { scaleX: 0.86, scaleY: 0.86, morph: -80, dx: 0, dy: -14 }
+      },
+      hormone_stabilization: {
+        ovaries:         { scaleX: 0.60, scaleY: 0.54, morph: -96, dx: 0, dy: -20 },
+        uterus:          { scaleX: 0.72, scaleY: 0.72, morph: -85, dx: 0, dy: -10 },
+        endometrium:     { scaleX: 0.70, scaleY: 0.70, morph: -92, dx: 0, dy: -10 }
+      },
+      uterine_lining_rest: {
+        uterus:          { scaleX: 0.68, scaleY: 0.70, morph: -90, dx: 0, dy: -12 },
+        endometrium:     { scaleX: 0.64, scaleY: 0.66, morph: -98, dx: 0, dy: -12 }
+      },
+      vaginal_skin_thinning: {
+        vaginal_canal:   { scaleX: 0.76, scaleY: 0.88, morph: -82, dx: 0, dy: 0 },
+        labia_majora:    { scaleX: 0.80, scaleY: 0.82, morph: -80, dx: 0, dy: 0 },
+        labia_minora:    { scaleX: 0.76, scaleY: 0.78, morph: -85, dx: 0, dy: 0 },
+        vaginal_opening: { scaleX: 0.78, scaleY: 0.80, morph: -75, dx: 0, dy: 0 }
+      },
+      breast_gland_retirement: {
+        breasts:         { scaleX: 0.84, scaleY: 0.82, morph: -92, dx: 0, dy: -18 },
+        mammary_glands:  { scaleX: 0.64, scaleY: 0.64, morph: -98, dx: 0, dy: -18 }
       }
     };
 
@@ -1980,6 +2075,9 @@
         renderAgeCarouselColumns();
         updateAttachedBadge();
       } else if (!options.fromCarouselFilter) {
+        if (presetName === 'natural_cycles') {
+          resetNaturalCyclesDefaultOpenGroups();
+        }
         renderAgeCarouselColumns();
       }
 
@@ -5689,7 +5787,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=368"
+              href="./assets/skin_symptoms/${assetFile}?v=369"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -6357,15 +6455,18 @@
 
       const hasHerpesFilter = activeAgeFilters.some(f => f.id === 'std_genital_herpes' || f.id === 'std_herpes');
       const crampFilterIds = new Set([
+        'labor_cervical_dilation',
         'menstruation_age',
         'menstruation',
+        'first_period',
         'first_period_after_birth',
         'fibroids',
         'actively_losing_pregnancy',
         'pregnancy_loss',
         'iud_insertions',
         'ectopic_pregnancy',
-        'placental_abruption'
+        'placental_abruption',
+        'placenta_delivery'
       ]);
       const hasCrampFilter = activeAgeFilters.some(f => crampFilterIds.has(f.id) || crampFilterIds.has(f.preset));
 
@@ -7956,7 +8057,9 @@
         maxAge: 15,
         topNote: '→ till end of period',
         buttons: [
-          { id: 'breast_growth', label: 'Breast growth', preset: 'breast_growth', bg: '#FFE2BA' },
+          { id: 'breast_growth', label: 'Breast growth', preset: 'breast_growth', bg: '#FFE2BA', parentGroup: 'puberty_group' },
+          { id: 'vaginal_discharge_puberty', label: 'Vaginal discharge', preset: 'vaginal_discharge', bg: '#FFF3D1', note: 'Natural clear/milky self-cleaning fluid', parentGroup: 'puberty_group', naturalCyclesOnly: true },
+          { id: 'first_period', label: 'First period', preset: 'first_period', bg: '#FFCCE7', note: 'First menstrual bleed (Menarche)', parentGroup: 'puberty_group', naturalCyclesOnly: true },
           { id: 'std_trichomonas', label: 'Trichomonas', preset: 'std_trichomonas', bg: '#FFE5F1', parentGroup: 'stds_group' },
           { id: 'std_hpv', label: 'HPV', preset: 'std_hpv', bg: '#FFEDD5', parentGroup: 'stds_group' },
           { id: 'std_chlamydia', label: 'Chlamydia', preset: 'std_chlamydia', bg: '#FEF9C3', parentGroup: 'stds_group' },
@@ -7965,7 +8068,8 @@
           { id: 'std_genital_herpes', label: 'Genital Herpes', preset: 'std_genital_herpes', bg: '#DBEAFE', parentGroup: 'stds_group' },
           { id: 'std_hiv', label: 'HIV', preset: 'std_hiv', bg: '#F3E8FF', parentGroup: 'stds_group' },
           { id: 'std_syphilis', label: 'Syphilis', preset: 'std_syphilis', bg: '#FCE7F3', parentGroup: 'stds_group' },
-          { id: 'menstruation_age', label: 'Menstruation', preset: 'menstruation', bg: '#FFCCE7', parentGroup: 'period_cycle' },
+          { id: 'first_period_cycle_link', targetFilterId: 'first_period', label: 'First period', preset: 'first_period', bg: '#FFCCE7', sectionHeader: '1. First Period', sectionHeaderNatOnly: '1. First Period', parentGroup: 'period_cycle', naturalCyclesOnly: true },
+          { id: 'menstruation_age', label: 'Menstruation', preset: 'menstruation', bg: '#FFCCE7', sectionHeaderNatOnly: '2. Cycle Phases', parentGroup: 'period_cycle' },
           { id: 'follicular_age', label: 'Follicular', preset: 'follicular', bg: '#FFE8F5', parentGroup: 'period_cycle' },
           { id: 'ovulation_age', label: 'Ovulation', preset: 'ovulation', bg: '#FFE0F0', parentGroup: 'period_cycle' },
           { id: 'luteal_age', label: 'Luteal', preset: 'luteal', bg: '#FFD6EC', parentGroup: 'period_cycle' }
@@ -8001,7 +8105,7 @@
         minAge: 20,
         maxAge: 25,
         buttons: [
-          { id: 'conception', label: 'Conception', preset: 'conception', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1' },
+          { id: 'conception', label: 'Conception', preset: 'conception', bg: '#FFF3D1', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'conception_20_group' },
           { id: 'pregnancy_main', label: 'Pregnancy', preset: 'pregnancy', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'pregnancy_group', isParentDefault: true },
           { id: 'first_trimester', label: '1st trimester', preset: 'first_trimester', bg: '#FFFFFF', arrow: true, bubbleType: 'AddedBubbleButtonType1', parentGroup: 'pregnancy_group' },
           { id: 'second_trimester', label: '2nd trimester', preset: 'second_trimester', bg: '#FFFFFF', arrow: true, bubbleType: 'AddedBubbleButtonType1', parentGroup: 'pregnancy_group' },
@@ -8014,7 +8118,10 @@
           { id: 'hyperemesis', label: 'Hyperemesis (Severe nausea)', preset: 'hyperemesis', bg: '#FFE5EC', note: 'Severe pregnancy vomiting', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'pregnancy_group', isComplication: true },
           { id: 'actively_losing_pregnancy', label: 'Actively losing a pregnancy', preset: 'actively_losing_pregnancy', bg: '#FFE5EC', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'pregnancy_loss_group' },
           { id: 'pregnancy_loss', label: 'Pregnancy loss', preset: 'pregnancy_loss', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'pregnancy_loss_group', isParentDefault: true },
-          { id: 'after_pregnancy_loss', label: 'After a pregnancy loss', preset: 'after_pregnancy_loss', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'pregnancy_loss_group' }
+          { id: 'after_pregnancy_loss', label: 'After a pregnancy loss', preset: 'after_pregnancy_loss', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'pregnancy_loss_group' },
+          { id: 'bf_20_breast_feeding', targetFilterId: 'breast_feeding', label: 'Breast feeding', preset: 'breast_feeding', bg: '#FFF3D1', note: 'Milk glands active & nursing', parentGroup: 'breastfeeding_20_group', naturalCyclesOnly: true },
+          { id: 'bf_20_weaning', targetFilterId: 'weaning', label: 'Weaning', preset: 'weaning', bg: '#FFE8D6', note: 'Gradually stopping breastfeeding', parentGroup: 'breastfeeding_20_group', naturalCyclesOnly: true },
+          { id: 'bf_20_not_breast_feeding', targetFilterId: 'not_breast_feeding', label: 'Not breast feeding', preset: 'not_breast_feeding', bg: '#FFFFFF', parentGroup: 'breastfeeding_20_group', naturalCyclesOnly: true }
         ]
       },
       {
@@ -8023,10 +8130,14 @@
         minAge: 25,
         maxAge: 30,
         buttons: [
-          { id: 'birth', label: 'Birth', preset: 'birth', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'birth_group', isParentDefault: true },
+          { id: 'dropping_of_baby', label: 'Dropping of baby', preset: 'dropping_of_baby', bg: '#FFF0F6', note: 'Baby settles lower into the pelvis', sectionHeaderNatOnly: '1. Dropping of Baby', parentGroup: 'birth_group', naturalCyclesOnly: true },
+          { id: 'water_breaking', label: 'Water breaking', preset: 'water_breaking', bg: '#E0F2FE', note: 'Amniotic sac releases fluid', sectionHeaderNatOnly: '2. Water Breaking', parentGroup: 'birth_group', naturalCyclesOnly: true },
+          { id: 'labor_cervical_dilation', label: 'Labor & Cervical Effacement / Dilation', preset: 'labor_cervical_dilation', bg: '#FFE5EC', note: 'The cervix softening, thinning out, and opening to 10 cm.', sectionHeaderNatOnly: '3. Labor & Cervical Effacement / Dilation', parentGroup: 'birth_group', naturalCyclesOnly: true },
+          { id: 'birth', label: 'Birth', preset: 'birth', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1', sectionHeaderNatOnly: '4. Delivery Modes', parentGroup: 'birth_group', isParentDefault: true },
           { id: 'vaginal_birth', label: 'Vaginal', preset: 'vaginal_birth', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'birth_group' },
           { id: 'c_section', label: 'C-section', preset: 'c_section', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'birth_group' },
           { id: 'still_birth', label: 'Still birth', preset: 'still_birth', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'birth_group' },
+          { id: 'placenta_delivery', label: 'Placenta Delivery (3rd Stage of Birth)', preset: 'placenta_delivery', bg: '#FFE8F5', note: 'The uterus contracting right after baby is born to deliver the placenta.', sectionHeaderNatOnly: '5. Placenta Delivery (3rd Stage of Birth)', parentGroup: 'birth_group', naturalCyclesOnly: true },
           { id: 'shoulder_dystocia', label: 'Shoulder dystocia', preset: 'shoulder_dystocia', bg: '#FFE5EC', note: 'Baby shoulder stuck at pelvis', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'birth_group', isComplication: true },
           { id: 'postpartum_hemorrhage', label: 'Postpartum hemorrhage', preset: 'postpartum_hemorrhage', bg: '#FFE5EC', note: 'Heavy bleeding after birth', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'birth_group', isComplication: true },
           { id: 'breech_birth', label: 'Breech position', preset: 'breech_birth', bg: '#FFE5EC', note: 'Feet or bottom first', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'birth_group', isComplication: true },
@@ -8039,9 +8150,9 @@
         minAge: 30,
         maxAge: 35,
         buttons: [
-          { id: 'second_pregnancy', label: '2nd pregnancy', preset: 'second_pregnancy', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1' },
+          { id: 'second_pregnancy', label: '2nd pregnancy', preset: 'second_pregnancy', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'later_pregnancy_group' },
           { id: 'pregnancy_after_loss', label: 'Pregnancy after loss', preset: 'pregnancy_after_loss', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1' },
-          { id: 'first_period_after_birth', label: 'First period after birth', preset: 'first_period_after_birth', bg: '#FFFFFF' }
+          { id: 'first_period_after_birth', label: 'First period after birth', preset: 'first_period_after_birth', bg: '#FFFFFF', parentGroup: 'later_pregnancy_group' }
         ]
       },
       {
@@ -8050,8 +8161,9 @@
         minAge: 35,
         maxAge: 40,
         buttons: [
-          { id: 'breast_feeding', label: 'Breast feeding', preset: 'breast_feeding', bg: '#FFFFFF' },
-          { id: 'not_breast_feeding', label: 'Not breast feeding', preset: 'not_breast_feeding', bg: '#FFFFFF' }
+          { id: 'breast_feeding', label: 'Breast feeding', preset: 'breast_feeding', bg: '#FFF3D1', parentGroup: 'breastfeeding_35_group' },
+          { id: 'weaning', label: 'Weaning', preset: 'weaning', bg: '#FFE8D6', note: 'Gradually stopping breastfeeding & milk glands resting', parentGroup: 'breastfeeding_35_group', naturalCyclesOnly: true },
+          { id: 'not_breast_feeding', label: 'Not breast feeding', preset: 'not_breast_feeding', bg: '#FFFFFF', parentGroup: 'breastfeeding_35_group' }
         ]
       },
       {
@@ -8060,6 +8172,9 @@
         minAge: 40,
         maxAge: 45,
         buttons: [
+          { id: 'early_perimenopause_shifts', label: 'Early Perimenopause (Hormone Shifts)', preset: 'early_perimenopause_shifts', bg: '#FFF9DB', note: 'Estrogen and progesterone starting to fluctuate; cycles may shorten by a few days (e.g., 24–25 days).', parentGroup: 'early_perimenopause_40_group', naturalCyclesOnly: true },
+          { id: 'changing_period_flow', label: 'Changing Period Flow', preset: 'changing_period_flow', bg: '#FFF0F6', note: 'Periods naturally becoming slightly lighter or occasionally skipping a month as ovulation happens less often.', parentGroup: 'early_perimenopause_40_group', naturalCyclesOnly: true },
+          { id: 'breast_tissue_softening', label: 'Breast Tissue Softening', preset: 'breast_tissue_softening', bg: '#FFE8D6', note: 'Mammary gland tissue gradually beginning to transition into softer fat tissue.', parentGroup: 'early_perimenopause_40_group', naturalCyclesOnly: true },
           { id: 'fibroids', label: 'Fibroids', preset: 'fibroids', bg: '#FFFFFF' },
           { id: 'ovarian_cyst', label: 'Ovarian cyst', preset: 'ovarian_cyst', bg: '#FFFFFF' },
           { id: 'hysterectomy_40', label: 'Hysterectomy', preset: 'hysterectomy', bg: '#FFFFFF' }
@@ -8075,7 +8190,9 @@
           { id: 'ovarian_cancer', label: 'Ovarian cancer', preset: 'ovarian_cancer', bg: '#FFFFFF' },
           { id: 'fibroids_45', label: 'Fibroids', preset: 'fibroids', bg: '#FFFFFF' },
           { id: 'ovarian_cyst_45', label: 'Ovarian cyst', preset: 'ovarian_cyst', bg: '#FFFFFF' },
-          { id: 'perimenopause', label: 'Perimenopause', preset: 'perimenopause', bg: '#FFF7AE' }
+          { id: 'perimenopause', label: 'Perimenopause', preset: 'perimenopause', bg: '#FFF7AE', parentGroup: 'perimenopause_45_group' },
+          { id: 'skipped_cycles_hot_flashes', label: 'Skipped Cycles & Hot Flashes (Late Perimenopause)', preset: 'skipped_cycles_hot_flashes', bg: '#FFEDD5', note: 'Ovaries winding down egg release; months between periods.', parentGroup: 'perimenopause_45_group', naturalCyclesOnly: true },
+          { id: 'ovarian_rest_45', targetFilterId: 'ovarian_rest', label: 'Ovarian Rest (End of Ovulation)', preset: 'ovarian_rest', bg: '#FEF3C7', note: 'Ovaries retire from releasing eggs while still making gentle baseline hormones.', parentGroup: 'perimenopause_45_group', naturalCyclesOnly: true }
         ]
       },
       {
@@ -8084,7 +8201,9 @@
         minAge: 50,
         maxAge: 55,
         buttons: [
-          { id: 'menopause_50', label: 'Menopause', preset: 'menopause', bg: '#FCE052' },
+          { id: 'menopause_50', label: 'Menopause', preset: 'menopause', bg: '#FCE052', parentGroup: 'menopause_50_group' },
+          { id: 'final_menstrual_period', label: 'Final Menstrual Period (12 Months Period-Free = Menopause)', preset: 'final_menstrual_period', bg: '#FEF08A', note: 'The official milestone marking 1 full year without a period.', parentGroup: 'menopause_50_group', naturalCyclesOnly: true },
+          { id: 'ovarian_rest', label: 'Ovarian Rest (End of Ovulation)', preset: 'ovarian_rest', bg: '#FEF3C7', note: 'Ovaries retire from releasing eggs while still making gentle baseline hormones.', parentGroup: 'menopause_50_group', naturalCyclesOnly: true },
           { id: 'ovarian_cancer_50', label: 'Ovarian cancer', preset: 'ovarian_cancer', bg: '#FFFFFF' },
           { id: 'hysterectomy_50', label: 'Hysterectomy', preset: 'hysterectomy', bg: '#FFFFFF' }
         ]
@@ -8095,8 +8214,10 @@
         minAge: 55,
         maxAge: 65,
         buttons: [
-          { id: 'menopause_55', label: 'Menopause', preset: 'menopause', bg: '#F6BC28' },
-          { id: 'post_menopause_55', label: 'Post-menopause', preset: 'post_menopause', bg: '#FFFFFF' }
+          { id: 'menopause_55', label: 'Menopause', preset: 'menopause', bg: '#F6BC28', parentGroup: 'postmenopause_55_group' },
+          { id: 'post_menopause_55', label: 'Post-menopause', preset: 'post_menopause', bg: '#FFFFFF', parentGroup: 'postmenopause_55_group' },
+          { id: 'hormone_stabilization_55', label: 'Hormone Stabilization (Post-Menopause Calm)', preset: 'hormone_stabilization', bg: '#FEF9C3', note: 'Cycle fluctuations and PMS/cramps are completely gone for good.', parentGroup: 'postmenopause_55_group', naturalCyclesOnly: true },
+          { id: 'uterine_lining_rest_55', label: 'Uterine & Uterine Lining Rest', preset: 'uterine_lining_rest', bg: '#FFF0F6', note: 'The uterus and endometrium stay thin, calm, and resting without monthly shedding.', parentGroup: 'postmenopause_55_group', naturalCyclesOnly: true }
         ]
       },
       {
@@ -8105,7 +8226,9 @@
         minAge: 65,
         maxAge: 75,
         buttons: [
-          { id: 'post_menopause_65', label: 'Post-menopause', preset: 'post_menopause', bg: '#D6A124' },
+          { id: 'post_menopause_65', label: 'Post-menopause', preset: 'post_menopause', bg: '#D6A124', parentGroup: 'postmenopause_65_group' },
+          { id: 'vaginal_skin_thinning_65', label: 'Vaginal & Vulvar Skin Thinning (Natural Aging)', preset: 'vaginal_skin_thinning', bg: '#FFEDD5', note: 'Inner/outer labia and vaginal canal naturally becoming drier and more delicate as estrogen stays low.', parentGroup: 'postmenopause_65_group', naturalCyclesOnly: true },
+          { id: 'breast_gland_retirement_65', label: 'Breast Gland Retirement', preset: 'breast_gland_retirement', bg: '#FFE8D6', note: 'Milk glands fully retired and replaced by soft adipose tissue.', parentGroup: 'postmenopause_65_group', naturalCyclesOnly: true },
           { id: 'ovarian_cancer_65', label: 'Ovarian cancer', preset: 'ovarian_cancer', bg: '#FFFFFF' }
         ]
       },
@@ -8115,7 +8238,9 @@
         minAge: 75,
         maxAge: 85,
         buttons: [
-          { id: 'post_menopause_75', label: 'Post-menopause (75–85)', preset: 'post_menopause', bg: '#FFFFFF' }
+          { id: 'post_menopause_75', label: 'Post-menopause (75–85)', preset: 'post_menopause', bg: '#FFFFFF', parentGroup: 'postmenopause_75_group' },
+          { id: 'uterine_lining_rest_75', label: 'Uterine & Uterine Lining Rest', preset: 'uterine_lining_rest', bg: '#FFF0F6', note: 'The uterus and endometrium stay thin, calm, and resting without monthly shedding.', parentGroup: 'postmenopause_75_group', naturalCyclesOnly: true },
+          { id: 'vaginal_skin_thinning_75', label: 'Vaginal & Vulvar Skin Thinning (Natural Aging)', preset: 'vaginal_skin_thinning', bg: '#FFEDD5', note: 'Inner/outer labia and vaginal canal naturally becoming drier and more delicate as estrogen stays low.', parentGroup: 'postmenopause_75_group', naturalCyclesOnly: true }
         ]
       },
       {
@@ -8124,7 +8249,9 @@
         minAge: 85,
         maxAge: 105,
         buttons: [
-          { id: 'post_menopause_85', label: 'Post-menopause (85–105)', preset: 'post_menopause', bg: '#FFFFFF' }
+          { id: 'post_menopause_85', label: 'Post-menopause (85–105)', preset: 'post_menopause', bg: '#FFFFFF', parentGroup: 'postmenopause_85_group' },
+          { id: 'hormone_stabilization_85', label: 'Hormone Stabilization (Post-Menopause Calm)', preset: 'hormone_stabilization', bg: '#FEF9C3', note: 'Cycle fluctuations and PMS/cramps are completely gone for good.', parentGroup: 'postmenopause_85_group', naturalCyclesOnly: true },
+          { id: 'breast_gland_retirement_85', label: 'Breast Gland Retirement', preset: 'breast_gland_retirement', bg: '#FFE8D6', note: 'Milk glands fully retired and replaced by soft adipose tissue.', parentGroup: 'postmenopause_85_group', naturalCyclesOnly: true }
         ]
       }
     ];
@@ -8243,15 +8370,48 @@
     }
 
     // Format A Flyout + Format B Nested Selected Sub-Buttons State
-    let openFormatAFlyoutGroup = null; // e.g., 'pregnancy_group', 'birth_group', 'contraception_group', 'pregnancy_loss_group', 'period_cycle'
+    let openFormatAFlyoutGroup = null; // Used in Conditions & Injuries / User's Body modes
+    let openFormatAFlyoutGroupsSet = new Set(); // Used in Natural Cycles & Processes mode so every age column starts uniformly dropped down!
     let openFormatASubFlyoutId = null; // e.g., 'male_contraception'
     let expandedInlineComplicationGroups = {}; // e.g., { pregnancy_group: false, birth_group: false }
 
+    const NATURAL_CYCLES_DEFAULT_OPEN_GROUPS = [
+      'puberty_group',
+      'period_cycle',
+      'contraception_group',
+      'conception_20_group',
+      'pregnancy_group',
+      'breastfeeding_20_group',
+      'birth_group',
+      'later_pregnancy_group',
+      'breastfeeding_35_group',
+      'early_perimenopause_40_group',
+      'perimenopause_45_group',
+      'menopause_50_group',
+      'postmenopause_55_group',
+      'postmenopause_65_group',
+      'postmenopause_75_group',
+      'postmenopause_85_group'
+    ];
+
+    function resetNaturalCyclesDefaultOpenGroups() {
+      openFormatAFlyoutGroupsSet = new Set(NATURAL_CYCLES_DEFAULT_OPEN_GROUPS);
+    }
+    resetNaturalCyclesDefaultOpenGroups();
+
     function toggleFormatAFlyoutGroup(groupId, ev) {
       if (ev) ev.stopPropagation();
-      openFormatAFlyoutGroup = (openFormatAFlyoutGroup === groupId) ? null : groupId;
-      if (!openFormatAFlyoutGroup) {
-        openFormatASubFlyoutId = null;
+      if (activeTopModeTab === 'natural_cycles') {
+        if (openFormatAFlyoutGroupsSet.has(groupId)) {
+          openFormatAFlyoutGroupsSet.delete(groupId);
+        } else {
+          openFormatAFlyoutGroupsSet.add(groupId);
+        }
+      } else {
+        openFormatAFlyoutGroup = (openFormatAFlyoutGroup === groupId) ? null : groupId;
+        if (!openFormatAFlyoutGroup) {
+          openFormatASubFlyoutId = null;
+        }
       }
       renderAgeCarouselColumns();
     }
@@ -8273,20 +8433,28 @@
 
     function toggleAgeFilterById(btnId, ev) {
       if (ev) ev.stopPropagation();
-      const isAlreadyActive = activeAgeFilters.some(f => f.id === btnId);
+      const found = findAgeButtonById(btnId);
+      const canonicalId = (found && found.btn && found.btn.targetFilterId) ? found.btn.targetFilterId : btnId;
+      const isAlreadyActive = activeAgeFilters.some(f => f.id === canonicalId);
       if (isAlreadyActive) {
-        removeAgeFilter(btnId);
+        removeAgeFilter(canonicalId);
       } else {
-        const found = findAgeButtonById(btnId);
-        if (found && found.btn) {
-          handleAgeButtonClick(found.btn.id, found.btn.preset, found.btn.label, found.bracketIdx);
+        const canonicalFound = findAgeButtonById(canonicalId) || found;
+        if (canonicalFound && canonicalFound.btn) {
+          handleAgeButtonClick(
+            canonicalId,
+            canonicalFound.btn.preset,
+            canonicalFound.btn.label,
+            canonicalFound.bracketIdx
+          );
         }
       }
     }
     window.toggleAgeFilterById = toggleAgeFilterById;
 
-    // Close Format A flyout when clicking anywhere outside of a flyout card or flyout trigger button
+    // Close Format A flyout when clicking anywhere outside of a flyout card or flyout trigger button (in non-Natural-Cycles modes)
     document.addEventListener('click', (e) => {
+      if (activeTopModeTab === 'natural_cycles') return;
       if (!openFormatAFlyoutGroup) return;
       if (e.target.closest('.format-a-flyout-card') || e.target.closest('.format-a-parent-trigger')) return;
       openFormatAFlyoutGroup = null;
@@ -8294,6 +8462,13 @@
     });
 
     const PARENT_CATEGORY_CONFIG = {
+      puberty_group: {
+        label: 'Puberty',
+        col1Title: '1. Puberty Milestones',
+        col2Title: null,
+        singleCol: true,
+        naturalCyclesOnlyGroup: true
+      },
       stds_group: {
         label: 'STDs',
         note: 'Sexually Transmitted Diseases',
@@ -8313,6 +8488,13 @@
         col2Title: null,
         singleCol: true
       },
+      conception_20_group: {
+        label: 'Conception',
+        col1Title: '1. Fertilization & Implantation',
+        col2Title: null,
+        singleCol: true,
+        naturalCyclesOnlyGroup: true
+      },
       pregnancy_group: {
         label: 'Pregnancy',
         col1Title: '1. Trimesters & Stages',
@@ -8325,11 +8507,81 @@
         col2Title: null,
         singleCol: true
       },
+      breastfeeding_20_group: {
+        label: 'Breastfeeding',
+        col1Title: '1. Nursing & Weaning',
+        col2Title: null,
+        singleCol: true,
+        naturalCyclesOnlyGroup: true
+      },
       birth_group: {
         label: 'Birth',
         col1Title: '1. Delivery Modes',
         col2Title: '2. Birth Complications',
         singleCol: false
+      },
+      later_pregnancy_group: {
+        label: 'Pregnancy & Postpartum',
+        col1Title: '1. Later Pregnancy & Cycle Return',
+        col2Title: null,
+        singleCol: true,
+        naturalCyclesOnlyGroup: true
+      },
+      breastfeeding_35_group: {
+        label: 'Breastfeeding',
+        col1Title: '1. Nursing & Weaning',
+        col2Title: null,
+        singleCol: true,
+        naturalCyclesOnlyGroup: true
+      },
+      early_perimenopause_40_group: {
+        label: 'Early Perimenopause',
+        col1Title: '1. Early Transition Milestones',
+        col2Title: null,
+        singleCol: true,
+        naturalCyclesOnlyGroup: true
+      },
+      perimenopause_45_group: {
+        label: 'Perimenopause',
+        col1Title: '1. Perimenopause Milestones',
+        col2Title: null,
+        singleCol: true,
+        naturalCyclesOnlyGroup: true
+      },
+      menopause_50_group: {
+        label: 'Menopause',
+        col1Title: '1. Menopause Milestones',
+        col2Title: null,
+        singleCol: true,
+        naturalCyclesOnlyGroup: true
+      },
+      postmenopause_55_group: {
+        label: 'Menopause & Post-Menopause',
+        col1Title: '1. Post-Menopause Milestones',
+        col2Title: null,
+        singleCol: true,
+        naturalCyclesOnlyGroup: true
+      },
+      postmenopause_65_group: {
+        label: 'Post-Menopause',
+        col1Title: '1. Post-Menopause Milestones',
+        col2Title: null,
+        singleCol: true,
+        naturalCyclesOnlyGroup: true
+      },
+      postmenopause_75_group: {
+        label: 'Post-Menopause (75–85)',
+        col1Title: '1. Post-Menopause Milestones',
+        col2Title: null,
+        singleCol: true,
+        naturalCyclesOnlyGroup: true
+      },
+      postmenopause_85_group: {
+        label: 'Post-Menopause (85–105)',
+        col1Title: '1. Post-Menopause Milestones',
+        col2Title: null,
+        singleCol: true,
+        naturalCyclesOnlyGroup: true
       }
     };
 
@@ -8368,9 +8620,19 @@
         const renderedGroups = new Set();
 
         for (const btn of b.buttons) {
+          if (!isNaturalCyclesOnly && btn.naturalCyclesOnly) {
+            continue;
+          }
           // If this button belongs to a Format A parent category group (e.g. Pregnancy, Birth, Contraception, Pregnancy loss, Period & Cycle)
-          if (btn.parentGroup && PARENT_CATEGORY_CONFIG[btn.parentGroup]) {
-            const grpId = btn.parentGroup;
+          const effectiveGroupId =
+            btn.parentGroup &&
+            PARENT_CATEGORY_CONFIG[btn.parentGroup] &&
+            (isNaturalCyclesOnly || !PARENT_CATEGORY_CONFIG[btn.parentGroup].naturalCyclesOnlyGroup)
+              ? btn.parentGroup
+              : null;
+
+          if (effectiveGroupId) {
+            const grpId = effectiveGroupId;
             if (renderedGroups.has(grpId)) continue;
             renderedGroups.add(grpId);
 
@@ -8380,17 +8642,22 @@
             }
 
             const cfg = PARENT_CATEGORY_CONFIG[grpId];
-            const groupButtons = b.buttons.filter(x => x.parentGroup === grpId);
+            const groupButtons = b.buttons.filter(
+              x => x.parentGroup === grpId && (isNaturalCyclesOnly || !x.naturalCyclesOnly)
+            );
             const stageButtons = groupButtons.filter(
               x => !x.isComplication && !(isNaturalCyclesOnly && x.id === 'still_birth')
             );
             const compButtons = isNaturalCyclesOnly ? [] : groupButtons.filter(x => x.isComplication);
             const isSingleColNow = cfg.singleCol || isNaturalCyclesOnly || compButtons.length === 0;
 
-            const activeStages = stageButtons.filter(x => activeIds.has(x.id));
-            const activeComps = compButtons.filter(x => activeIds.has(x.id));
+            const isBtnActive = (x) => activeIds.has(x.targetFilterId || x.id);
+            const activeStages = stageButtons.filter(isBtnActive);
+            const activeComps = compButtons.filter(isBtnActive);
             const totalActiveInGroup = activeStages.length + activeComps.length;
-            const isFlyoutOpen = openFormatAFlyoutGroup === grpId;
+            const isFlyoutOpen = isNaturalCyclesOnly
+              ? openFormatAFlyoutGroupsSet.has(grpId)
+              : openFormatAFlyoutGroup === grpId;
 
             // 1. Format A Parent Category Button
             const parentBg = (isFlyoutOpen || totalActiveInGroup > 0) ? '#FFF0F6' : '#FFFFFF';
@@ -8399,7 +8666,15 @@
             // Build Format A Floating Flyout Card (2-column for Pregnancy & Birth; 1-column for Contraception, Pregnancy Loss & Period)
             let flyoutHtml = '';
             if (isFlyoutOpen) {
+              const hasCustomInlineSectionHeaders =
+                isNaturalCyclesOnly && stageButtons.some(x => x.sectionHeaderNatOnly);
               const stageListHtml = stageButtons.map(stBtn => {
+                const inlineHeaderHtml =
+                  isNaturalCyclesOnly && stBtn.sectionHeaderNatOnly
+                    ? `<div class="text-[10px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1 mt-1 first:mt-0">
+                         ${stBtn.sectionHeaderNatOnly}
+                       </div>`
+                    : '';
                 if (stBtn.isSubFlyoutTrigger) {
                   const isSubOpen = openFormatASubFlyoutId === stBtn.id;
                   const subItemsHtml = isSubOpen
@@ -8435,6 +8710,7 @@
                     : '';
 
                   return `
+                    ${inlineHeaderHtml}
                     <div class="flex flex-col">
                       <button
                         type="button"
@@ -8450,17 +8726,21 @@
                   `;
                 }
 
-                const isAct = activeIds.has(stBtn.id);
+                const isAct = isBtnActive(stBtn);
                 const displayLbl = stBtn.isParentDefault ? `Full ${cfg.label}` : stBtn.label;
                 return `
+                  ${inlineHeaderHtml}
                   <button
                     type="button"
                     onclick="toggleAgeFilterById('${stBtn.id}', event)"
-                    class="age-sketch-btn ${isAct ? 'active-age-btn' : ''} px-2.5 py-1.5 text-[11px] font-bold text-[#2B2235] text-left flex items-center justify-between gap-1.5"
+                    class="age-sketch-btn ${isAct ? 'active-age-btn' : ''} px-2.5 py-1.5 text-[11px] font-bold text-[#2B2235] text-left flex flex-col justify-center gap-0.5"
                     style="background-color: ${isAct ? '#FEACEC' : (stBtn.bg || '#FFFFFF')};"
                   >
-                    <span>${displayLbl}${isAct ? ' ✓' : ''}</span>
-                    ${!isAct && stBtn.arrow ? '<span class="text-[#CF366C] font-extrabold text-xs">→</span>' : ''}
+                    <span class="flex items-center justify-between gap-1.5 w-full">
+                      <span>${displayLbl}${isAct ? ' ✓' : ''}</span>
+                      ${!isAct && stBtn.arrow ? '<span class="text-[#CF366C] font-extrabold text-xs">→</span>' : ''}
+                    </span>
+                    ${stBtn.note ? `<span class="text-[9.5px] font-semibold text-[#9F133A] leading-tight">${stBtn.note}</span>` : ''}
                   </button>
                 `;
               }).join('');
@@ -8468,7 +8748,7 @@
               let compColHtml = '';
               if (!isSingleColNow && compButtons.length > 0) {
                 const compListHtml = compButtons.map(cBtn => {
-                  const isAct = activeIds.has(cBtn.id);
+                  const isAct = isBtnActive(cBtn);
                   return `
                     <button
                       type="button"
@@ -8516,9 +8796,13 @@
                   </div>
                   <div class="grid ${isSingleColNow ? 'grid-cols-1' : 'grid-cols-2'} gap-2.5">
                     <div class="flex flex-col gap-1.5">
-                      <div class="text-[10px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1">
-                        ${cfg.col1Title}
-                      </div>
+                      ${
+                        hasCustomInlineSectionHeaders
+                          ? ''
+                          : `<div class="text-[10px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1">
+                               ${cfg.col1Title}
+                             </div>`
+                      }
                       ${stageListHtml}
                     </div>
                     ${compColHtml}
@@ -8527,10 +8811,10 @@
               `;
             }
 
-            // 2. Format B Nested Selected Sub-Buttons (Matches the user's screenshots: whenever a trimester/stage or a complication like Preeclampsia is selected, it stays visible right underneath the parent button with the vertical crimson connector line!)
+            // 2. Format B Nested Selected Sub-Buttons (Shown below the parent button when the flyout card is closed so selected items stay visible!)
             let formatBNestedHtml = '';
             const isCompDrawerOpen = !!expandedInlineComplicationGroups[grpId];
-            if (activeStages.length > 0 || activeComps.length > 0 || isCompDrawerOpen) {
+            if (!isFlyoutOpen && (activeStages.length > 0 || activeComps.length > 0 || isCompDrawerOpen)) {
               const nestedStageBtnsHtml = activeStages.map(stBtn => `
                 <button
                   type="button"

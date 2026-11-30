@@ -5351,7 +5351,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=353"
+              href="./assets/skin_symptoms/${assetFile}?v=354"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -5977,7 +5977,7 @@
                   isBaselineFeelDropdownOpen
                     ? `<p
                          class="mt-1 text-[11px] font-bold text-[#2B2235] leading-snug px-1 py-0.5 rounded-xs"
-                         style="width: 0; min-width: 100%; background-color: rgba(255, 255, 255, 0.96);"
+                         style="width: 0; min-width: max(100%, 156px); background-color: rgba(255, 255, 255, 0.96);"
                        >
                          ${trMyBodyPhrase(info.feelExplanation)}
                        </p>`
@@ -5986,7 +5986,7 @@
 
                 <p
                   class="mt-1 text-[11px] sm:text-xs font-extrabold leading-snug px-0.5 rounded-xs"
-                  style="color: #D90429; width: 0; min-width: 100%; background-color: rgba(255, 255, 255, 0.96);"
+                  style="color: #D90429; width: 0; min-width: max(100%, 156px); background-color: rgba(255, 255, 255, 0.96);"
                 >
                   ${trMyBodyPhrase(info.feelRedLine)}
                 </p>
@@ -6243,7 +6243,7 @@
                     isSignOpen
                       ? `<p
                            class="mt-1 text-[11px] font-bold text-[#2B2235] leading-snug px-1 py-0.5 rounded-xs"
-                           style="width: 0; min-width: 100%; background-color: rgba(255, 255, 255, 0.96);"
+                           style="width: 0; min-width: max(100%, 156px); background-color: rgba(255, 255, 255, 0.96);"
                          >
                            ${trMyBodyPhrase(info.lookExplanation)}
                          </p>`
@@ -6252,7 +6252,7 @@
 
                   <p
                     class="mt-1 text-[11px] sm:text-xs font-extrabold leading-snug px-0.5 rounded-xs"
-                    style="color: #D90429; width: 0; min-width: 100%; background-color: rgba(255, 255, 255, 0.96);"
+                    style="color: #D90429; width: 0; min-width: max(100%, 156px); background-color: rgba(255, 255, 255, 0.96);"
                   >
                     ${trMyBodyPhrase(info.lookRedLine)}
                   </p>
@@ -6419,17 +6419,17 @@
               isSignOpen
                 ? `<p
                      class="mt-1 text-[11px] font-bold text-[#2B2235] leading-snug px-1 py-0.5 rounded-xs"
-                     style="width: 0; min-width: 100%; background-color: rgba(255, 255, 255, 0.96);"
+                     style="width: 0; min-width: max(100%, 156px); background-color: rgba(255, 255, 255, 0.96);"
                    >
                      ${trMyBodyPhrase(sign.explanation)}
                    </p>`
                 : ''
             }
 
-            <!-- ALWAYS PRESENT Bold Bright Red Sub-Text Line: ONLY this red text has a clean white background, and it wraps strictly to the exact width of "Grouped Blisters ▸" above it! -->
+            <!-- ALWAYS PRESENT Bold Bright Red Sub-Text Line: ONLY this red text has a clean white background, and it wraps strictly to the exact width of "Grouped Blisters ▸" above it (or at least 156px for short 1-word titles)! -->
             <p
               class="mt-1 text-[11px] sm:text-xs font-extrabold leading-snug px-0.5 rounded-xs"
-              style="color: #D90429; width: 0; min-width: 100%; background-color: rgba(255, 255, 255, 0.96);"
+              style="color: #D90429; width: 0; min-width: max(100%, 156px); background-color: rgba(255, 255, 255, 0.96);"
             >
               ${trMyBodyPhrase(sign.redLine)}
             </p>
@@ -6658,7 +6658,7 @@
       }
 
       const tlTarget = code === 'prs' ? 'fa' : code === 'rhg' ? 'bn' : code;
-      const cacheKey = `fempowher_mybody_organs_i18n_v353_${tlTarget}`;
+      const cacheKey = `fempowher_mybody_organs_i18n_v354_${tlTarget}`;
       try {
         const cached = localStorage.getItem(cacheKey);
         if (cached) {

@@ -501,15 +501,15 @@
           </div>
         </div>
 
-        <!-- Two Side-by-Side Widgets Below Anatomy Map: "How it may feel." (Left) & "How it may look." (Right) -->
+        <!-- Two Side-by-Side Widgets Below Anatomy Map: "Whole Body" (Left) & "Up Close" (Right) -->
         <div class="w-full grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
-          <!-- Left Widget: How it may feel. -->
+          <!-- Left Widget: Whole Body -->
           <div class="flex flex-col">
             <h3
               id="mybody-how-it-may-feel-title"
               class="text-lg sm:text-xl font-extrabold text-[#2B2235] text-center mb-2.5 tracking-tight"
             >
-              How it may feel.
+              Whole Body
             </h3>
             <div
               id="HowItMayFeelWidget1"
@@ -518,13 +518,13 @@
             ></div>
           </div>
 
-          <!-- Right Widget: How it may look. (HowItLooksStyle1) -->
+          <!-- Right Widget: Up Close (HowItLooksStyle1) -->
           <div class="flex flex-col">
             <h3
               id="mybody-how-it-may-look-title"
               class="text-lg sm:text-xl font-extrabold text-[#2B2235] text-center mb-2.5 tracking-tight"
             >
-              How it may look.
+              Up Close
             </h3>
             <div
               id="HowItMayLookWidget1"
@@ -5335,7 +5335,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=349"
+              href="./assets/skin_symptoms/${assetFile}?v=350"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -6361,10 +6361,10 @@
       if (upTo3El) upTo3El.textContent = trMyBodyPhrase('(up to 3 choices)');
 
       const feelTitleEl = document.getElementById('mybody-how-it-may-feel-title');
-      if (feelTitleEl) feelTitleEl.textContent = trMyBodyPhrase('How it may feel.');
+      if (feelTitleEl) feelTitleEl.textContent = trMyBodyPhrase('Whole Body');
 
       const lookTitleEl = document.getElementById('mybody-how-it-may-look-title');
-      if (lookTitleEl) lookTitleEl.textContent = trMyBodyPhrase('How it may look.');
+      if (lookTitleEl) lookTitleEl.textContent = trMyBodyPhrase('Up Close');
 
       const feelLookSettingsTitleEl = document.getElementById('mybody-how-it-may-feel-and-look-settings-title');
       if (feelLookSettingsTitleEl) feelLookSettingsTitleEl.textContent = trMyBodyPhrase('How it May Feel + Look Settings');
@@ -6495,7 +6495,7 @@
       }
 
       const tlTarget = code === 'prs' ? 'fa' : code === 'rhg' ? 'bn' : code;
-      const cacheKey = `fempowher_mybody_organs_i18n_v349_${tlTarget}`;
+      const cacheKey = `fempowher_mybody_organs_i18n_v350_${tlTarget}`;
       try {
         const cached = localStorage.getItem(cacheKey);
         if (cached) {
@@ -6518,8 +6518,8 @@
         'Click an organ below',
         'You have selected',
         '(up to 3 choices)',
-        'How it may feel.',
-        'How it may look.',
+        'Whole Body',
+        'Up Close',
         'How it May Feel + Look Settings',
         'My Character',
         'My Vagina',

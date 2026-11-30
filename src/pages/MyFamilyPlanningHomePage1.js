@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useMemo } from 'https://esm.sh/react@18.3.1';
-import { renderSubpageBackButton } from './PregnancyHomePage.js?v=374';
-import { isRtlLanguage } from '../data/translations.js?v=374';
+import { renderSubpageBackButton } from './PregnancyHomePage.js?v=375';
+import { isRtlLanguage } from '../data/translations.js?v=375';
 
 const h = React.createElement;
 

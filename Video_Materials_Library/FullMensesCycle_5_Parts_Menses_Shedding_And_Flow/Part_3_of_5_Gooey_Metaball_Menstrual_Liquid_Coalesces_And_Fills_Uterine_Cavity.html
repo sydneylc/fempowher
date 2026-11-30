@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FullMensesCycle — Part 3 of 5 — Gooey crimson menstrual fluid melts together and rises with a sloshing meniscus to the top of the uterine cavity</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background: #FFF9FC;
+      color: #2B2235;
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .sketch-card {
+      border: 2.5px solid #9F133A;
+      border-radius: 22px;
+      background: #FFFFFF;
+      box-shadow: 0 8px 24px rgba(159, 19, 58, 0.10);
+    }
+    .stage-pill {
+      border: 2px solid #2B2235;
+      border-radius: 12px;
+      box-shadow: 0 2px 0 #2B2235;
+      transition: all 0.15s ease;
+    }
+    .stage-pill.active-stage {
+      background: #9F133A !important;
+      color: #FFFFFF !important;
+      border-color: #9F133A !important;
+      box-shadow: 0 2px 0 #5E0821 !important;
+    }
+    .mode-switch-btn {
+      border: 2.5px solid #2B2235;
+      border-radius: 16px;
+      box-shadow: 0 3px 0 #2B2235;
+      transition: all 0.15s ease;
+    }
+    .mode-switch-btn.active-mode {
+      background: #9F133A !important;
+      color: #FFFFFF !important;
+      border-color: #9F133A !important;
+      box-shadow: 0 3px 0 #5E0821 !important;
+    }
+  </style>
+</head>
+<body class="p-4 md:p-6 max-w-6xl mx-auto space-y-6">
+
+  <!-- Top Header & Explanation -->
+  <div class="p-4 rounded-2xl bg-[#FFF0F6] border-2 border-[#9F133A] space-y-2">
+    <div class="flex flex-wrap items-center justify-between gap-2">
+      <h1 class="text-lg md:text-xl font-extrabold text-[#9F133A]">
+        Saved Animation Library: <code>FullMenstrualCycle</code> (7-Part) &amp; <code>FullMensesCycle</code> (5-Part) + <code>VidspecificLabel</code> Callouts
+      </h1>
+      <span class="px-3 py-1 rounded-full bg-white border border-[#CF366C] text-xs font-extrabold text-[#9F133A]">
+        Both Videos Saved &amp; Switchable Below
+      </span>
+    </div>
+    <p class="text-xs md:text-sm text-[#5A4664] font-medium">
+      Both complete animations are saved below with a continuous collection of eggs inside the <strong>Ovaries &amp; Follicles</strong> and our reusable red <strong><code>VidspecificLabel</code></strong> callout system (which appears during its stage and disappears cleanly when that stage finishes):
+    </p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 pt-1 text-xs">
+      <div class="p-2.5 rounded-xl bg-white border border-[#F3C8DA]">
+        <strong class="text-[#9F133A]">Video 1 — <code>FullMenstrualCycle</code> (7-Part Full Menstrual Cycle):</strong>
+        Includes the 2-part pre-segment where an egg releases from the continuous collection of eggs in the ovary, travels through the Fallopian tube with a <strong><code>VidspecificLabel("Unfertilized Egg")</code></strong> while the lining thickens (<strong><code>VidspecificLabel("Uterine Lining Thickening")</code></strong>), enters the uterine cavity <em>without latching on anywhere</em>, and disintegrates right into the organic peeling flaps (<strong><code>VidspecificLabel("Uterine Lining Shedding")</code></strong>) &amp; gooey metaball menstrual flow (<strong><code>VidspecificLabel("Menstrual Blood")</code></strong>).
+      </div>
+      <div class="p-2.5 rounded-xl bg-white border border-[#F3C8DA]">
+        <strong class="text-[#9F133A]">Video 2 — <code>FullMensesCycle</code> (5-Part Period / Menses Sequence):</strong>
+        Our saved 5-part Organic Surface-Tension Peeling &amp; Metaball Fluid sequence (Thickens → Peels Inward → Gooey Liquid Coalesces &amp; Fills → Squeezes Down Canal &amp; Drips Out → Disappears Cleanly) with its 3 <strong><code>VidspecificLabel</code></strong> callouts (<em>Uterine Lining Thickening</em>, <em>Uterine Lining Shedding</em>, and <em>Menstrual Blood</em>).
+      </div>
+    </div>
+  </div>
+
+  <!-- Switch Between Video 1 (FullMenstrualCycle - 7 Parts) and Video 2 (FullMensesCycle - 5 Parts) -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+    <button
+      type="button"
+      id="btn-mode-FullMenstrualCycle"
+      onclick="selectVideoSequenceMode('FullMenstrualCycle')"
+      class="mode-switch-btn active-mode p-3.5 bg-white text-left cursor-pointer flex items-center justify-between gap-2"
+    >
+      <div>
+        <div class="text-[10px] font-black uppercase tracking-wider opacity-85">
+          Video 1 (7-Part Sequence — Pre-Segment + Menses)
+        </div>
+        <div class="text-sm md:text-base font-extrabold mt-0.5">
+          FullMenstrualCycle (Full Menstrual Cycle)
+        </div>
+        <div class="text-[11px] opacity-90 mt-0.5">
+          Unfertilized Egg Travel → Non-Latch &amp; Disintegrate → Lining Peels &amp; Gooey Flow
+        </div>
+      </div>
+      <span class="px-2.5 py-1 rounded-full bg-white/20 text-xs font-black shrink-0">7 Parts</span>
+    </button>
+
+    <button
+      type="button"
+      id="btn-mode-FullMensesCycle"
+      onclick="selectVideoSequenceMode('FullMensesCycle')"
+      class="mode-switch-btn p-3.5 bg-white text-left cursor-pointer flex items-center justify-between gap-2"
+    >
+      <div>
+        <div class="text-[10px] font-black uppercase tracking-wider opacity-75">
+          Video 2 (Saved 5-Part Menses Sequence)
+        </div>
+        <div class="text-sm md:text-base font-extrabold mt-0.5">
+          FullMensesCycle (Period / Shedding Only)
+        </div>
+        <div class="text-[11px] opacity-85 mt-0.5">
+          Lining Thickens → Organic Peeling Flaps → Gooey Liquid Fills, Drains &amp; Drips
+        </div>
+      </div>
+      <span class="px-2.5 py-1 rounded-full bg-[#FFF0F6] text-[#9F133A] border border-[#F3C8DA] text-xs font-black shrink-0">5 Parts</span>
+    </button>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- INTERACTIVE STAGE PLAYER FOR ACTIVE VIDEO SEQUENCE                    -->
+  <!-- ===================================================================== -->
+  <div class="sketch-card overflow-hidden">
+    <div class="px-4 py-3 bg-[#FFF0F6] border-b border-[#F3C8DA] flex flex-wrap items-center justify-between gap-3">
+      <div>
+        <span id="active-video-badge" class="px-2.5 py-0.5 rounded-full bg-[#9F133A] text-white text-[10px] font-black uppercase tracking-wider">
+          Active Sequence: FullMenstrualCycle (7-Part Full Menstrual Cycle)
+        </span>
+        <h2 id="active-video-title" class="text-base font-extrabold text-[#2B2235] mt-1">
+          Egg Travels Through Tube (VidspecificLabel) + Lining Thickens → Enters Cavity Without Latching &amp; Disintegrates Into Peeling Flaps → Gooey Metaball Menstrual Flow
+        </h2>
+      </div>
+      <div class="flex items-center gap-2">
+        <button
+          type="button"
+          onclick="restartMainSequence()"
+          class="stage-pill px-3.5 py-1.5 bg-[#FEACEC] text-xs font-extrabold text-[#2B2235] cursor-pointer hover:bg-[#f794e1]"
+        >
+          ↻ Replay Video
+        </button>
+        <button
+          type="button"
+          id="pause-play-btn"
+          onclick="togglePauseMainSequence()"
+          class="stage-pill px-3 py-1.5 bg-white text-xs font-extrabold text-[#9F133A] cursor-pointer hover:bg-[#FFF0F6]"
+        >
+          ⏸ Pause
+        </button>
+      </div>
+    </div>
+
+    <!-- Dynamic Stage Progress Pills Bar -->
+    <div class="px-4 py-2.5 bg-[#FFFBFD] border-b border-[#F3C8DA] flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-1.5" id="stage-indicator-pills"></div>
+      <div class="flex items-center gap-2">
+        <span id="live-stage-caption" class="text-xs font-extrabold text-[#9F133A]"></span>
+      </div>
+    </div>
+
+    <!-- Active VidspecificLabel Readout Banner -->
+    <div class="px-4 py-2 bg-white border-b border-[#F3C8DA] flex flex-wrap items-center justify-between gap-2 text-xs">
+      <div class="flex flex-wrap items-center gap-2">
+        <span class="font-extrabold text-[#2B2235] uppercase tracking-wider text-[10.5px]">
+          Active <code>VidspecificLabel</code> Callouts on Map:
+        </span>
+        <div id="active-vidspecific-badges" class="flex flex-wrap items-center gap-1.5"></div>
+      </div>
+      <span class="text-[11px] text-[#6e5d78] font-medium">
+        Red dotted labels automatically appear with their process &amp; disappear when done
+      </span>
+    </div>
+
+    <!-- Main Interactive SVG Stage Canvas -->
+    <div class="p-4 flex flex-col items-center justify-center bg-white">
+      <svg
+        id="main-period-anim-svg"
+        viewBox="-335 -135 670 645"
+        class="w-full max-w-[690px] h-auto select-none"
+      ></svg>
+    </div>
+  </div>
+
+  <script>
+    function mixWithWhite(hex, whiteWeight = 0.85) {
+      let c = hex.trim().replace('#', '');
+      const num = parseInt(c, 16);
+      const r = (num >> 16) & 255;
+      const g = (num >> 8) & 255;
+      const b = num & 255;
+      const w = Math.max(0, Math.min(1, whiteWeight));
+      const nr = Math.round(r * (1 - w) + 255 * w);
+      const ng = Math.round(g * (1 - w) + 255 * w);
+      const nb = Math.round(b * (1 - w) + 255 * w);
+      return '#' + [nr, ng, nb].map(v => v.toString(16).padStart(2, '0')).join('');
+    }
+
+    function highlighterLayer(pathData, baseCol, rimCol, opts = {}) {
+      const opacity = opts.opacity ?? 0.90;
+      const strokeW = opts.strokeW ?? 3.0;
+      const ox = opts.ox ?? 1.6;
+      const oy = opts.oy ?? -1.2;
+      const whiteMix = opts.whiteMix ?? 0.85;
+      const lightInsideCol = mixWithWhite(baseCol, whiteMix);
+      const fillRuleAttr = opts.fillRule ? ` fill-rule="${opts.fillRule}"` : '';
+      return `
+        <path d="${pathData}" fill="${lightInsideCol}" fill-opacity="0.96"${fillRuleAttr} />
+        <path d="${pathData}" fill="${baseCol}" fill-opacity="${(opacity * 0.16).toFixed(2)}"${fillRuleAttr} transform="translate(${ox}, ${oy})" />
+        <path d="${pathData}" fill="none" stroke="${baseCol}" stroke-width="${(strokeW * 4.0).toFixed(1)}" stroke-opacity="${Math.min(0.88, opacity * 0.78).toFixed(2)}" stroke-linecap="round" stroke-linejoin="round" transform="translate(${(ox * 0.4).toFixed(1)}, ${(oy * 0.4).toFixed(1)})" />
+        <path d="${pathData}" fill="none" stroke="${rimCol}" stroke-width="${(strokeW * 2.2).toFixed(1)}" stroke-opacity="${Math.min(0.82, opacity * 0.56).toFixed(2)}" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="${pathData}" fill="none" stroke="#2B2235" stroke-width="${(strokeW * 1.12).toFixed(1)}" stroke-opacity="0.92" stroke-linecap="round" stroke-linejoin="round" />
+      `;
+    }
+
+    function buildCartoonCloudPath(cx, cy, rx, ry, numBumps = 7, bumpDepth = 0.17, phaseOffset = 0) {
+      let d = '';
+      for (let i = 0; i < numBumps; i++) {
+        const a0 = (i * 2 * Math.PI / numBumps) + phaseOffset;
+        const a1 = ((i + 1) * 2 * Math.PI / numBumps) + phaseOffset;
+        const aMid = (a0 + a1) * 0.5;
+        const rIn = 1.0 - bumpDepth * 0.35;
+        const rOut = 1.0 + bumpDepth * (i % 2 === 0 ? 1.15 : 0.85);
+        const x0 = cx + Math.cos(a0) * rx * rIn;
+        const y0 = cy + Math.sin(a0) * ry * rIn;
+        const x1 = cx + Math.cos(a1) * rx * rIn;
+        const y1 = cy + Math.sin(a1) * ry * rIn;
+        const ctrlX = cx + Math.cos(aMid) * rx * rOut;
+        const ctrlY = cy + Math.sin(aMid) * ry * rOut;
+        if (i === 0) d += `M ${x0.toFixed(1)} ${y0.toFixed(1)} `;
+        d += `Q ${ctrlX.toFixed(1)} ${ctrlY.toFixed(1)} ${x1.toFixed(1)} ${y1.toFixed(1)} `;
+      }
+      return d + 'Z';
+    }
+
+    function renderVidspecificLabel({ labelX, labelY, targetX, targetY, text, alpha = 1, align = 'start' }) {
+      if (alpha <= 0.02) return '';
+      const textOffsetX = align === 'end' ? -8 : 8;
+      return `
+        <g class="vidspecific-label" opacity="${Math.max(0, Math.min(1, alpha)).toFixed(2)}">
+          <line
+            x1="${labelX.toFixed(1)}"
+            y1="${labelY.toFixed(1)}"
+            x2="${targetX.toFixed(1)}"
+            y2="${targetY.toFixed(1)}"
+            stroke="#2B2235"
+            stroke-opacity="0.80"
+            stroke-width="1.8"
+            stroke-dasharray="3,3"
+          />
+          <circle
+            cx="${targetX.toFixed(1)}"
+            cy="${targetY.toFixed(1)}"
+            r="3.8"
+            fill="#D90429"
+            stroke="#2B2235"
+            stroke-width="1.3"
+          />
+          <text
+            x="${(labelX + textOffsetX).toFixed(1)}"
+            y="${(labelY + 4).toFixed(1)}"
+            text-anchor="${align}"
+            font-size="13"
+            font-weight="800"
+            fill="#D90429"
+          >${text}</text>
+        </g>
+      `;
+    }
+
+    function buildGooeyPeelBlobChain(side, peelP, dissolveP) {
+      const numBeads = 9;
+      let blobs = '';
+      const sinkY = dissolveP * 26;
+
+      for (let i = 0; i < numBeads; i++) {
+        const s = i / (numBeads - 1);
+        const wallY = 62 - s * 86;
+        const wallX = side * (14 + Math.sin(s * Math.PI * 0.85) * 21);
+
+        const localPeel = Math.max(0, Math.min(1, (peelP * 1.35) - (1 - s) * 0.55));
+        const curlAngle = localPeel * Math.PI * (0.35 + s * 0.52);
+
+        const dx = -side * (Math.sin(curlAngle) * (10 + s * 22));
+        const dy = (1 - Math.cos(curlAngle)) * (8 + s * 36) + sinkY * (0.4 + 0.6 * s);
+
+        const bx = wallX + dx;
+        const by = wallY + dy;
+        const br = (5.8 + Math.sin(s * Math.PI) * 3.2) * (1 - dissolveP * 0.25);
+
+        blobs += `<circle cx="${bx.toFixed(1)}" cy="${by.toFixed(1)}" r="${br.toFixed(1)}" fill="#D90429" />`;
+      }
+      return blobs;
+    }
+
+    function buildGooeyTopFundusPeelChain(peelP, dissolveP) {
+      let blobs = '';
+      const numBeads = 7;
+      const sinkY = dissolveP * 24;
+      for (let i = 0; i < numBeads; i++) {
+        const u = (i / (numBeads - 1)) * 2 - 1;
+        const centerWeight = 1 - u * u;
+        const localPeel = Math.max(0, Math.min(1, peelP * 1.25 - (1 - centerWeight) * 0.35));
+        const bx = u * 24 * (1 - localPeel * 0.35);
+        const by = -34 + centerWeight * localPeel * 46 + localPeel * 12 + sinkY;
+        const br = 6.2 + centerWeight * 2.8;
+        blobs += `<circle cx="${bx.toFixed(1)}" cy="${by.toFixed(1)}" r="${br.toFixed(1)}" fill="#D90429" />`;
+      }
+      return blobs;
+    }
+
+    function cubicBezierPt(p0, p1, p2, p3, t) {
+      const u = 1 - t;
+      const tt = t * t;
+      const uu = u * u;
+      const uuu = uu * u;
+      const ttt = tt * t;
+      return {
+        x: uuu * p0.x + 3 * uu * t * p1.x + 3 * u * tt * p2.x + ttt * p3.x,
+        y: uuu * p0.y + 3 * uu * t * p1.y + 3 * u * tt * p2.y + ttt * p3.y
+      };
+    }
+
+    function getUnfertilizedEggPoint(eggProgress, utHalfW, utTopY) {
+      const rightOvX = utHalfW + 102;
+      const rightOvY = utTopY + 78;
+
+      if (eggProgress <= 0.62) {
+        const t = eggProgress / 0.62;
+        const p0 = { x: rightOvX + 18, y: rightOvY - 6 };
+        const p1 = { x: utHalfW + 178, y: utTopY - 22 };
+        const p2 = { x: utHalfW + 74,  y: utTopY - 46 };
+        const p3 = { x: utHalfW * 0.45, y: utTopY + 18 };
+        return cubicBezierPt(p0, p1, p2, p3, t);
+      } else {
+        const t = (eggProgress - 0.62) / 0.38;
+        const p0 = { x: utHalfW * 0.45, y: utTopY + 18 };
+        const p1 = { x: 18,             y: utTopY + 46 };
+        const p2 = { x: -12,            y: utTopY + 68 };
+        const p3 = { x: 2,              y: utTopY + 88 };
+        return cubicBezierPt(p0, p1, p2, p3, t);
+      }
+    }
+
+    function renderCycleMapAtProgress(normT, videoMode = 'FullMenstrualCycle') {
+      const utTopY = -62;
+      const utHalfW = 84;
+      const utBotY = 118;
+      const cervixW = 36;
+      const cervTopY = utBotY - 14;
+      const cervBotY = utBotY + 50;
+      const vagTopY = cervTopY + 12;
+      const vagBotY = 298;
+      const vagW = 44;
+      const vulvaCY = 366;
+      const voY = vulvaCY + 16;
+
+      const clamp01 = (v) => Math.max(0, Math.min(1, v));
+
+      let pEggTravel = 0;
+      let pEggDisintegrate = 0;
+      let pThicken = 0;
+      let pPeel = 0;
+      let pFill = 0;
+      let pDrain = 0;
+      let pFadeOut = 0;
+      let showEggPhase = false;
+
+      if (videoMode === 'FullMenstrualCycle') {
+        showEggPhase     = true;
+        pEggTravel       = clamp01(normT / 0.28);
+        pEggDisintegrate = clamp01((normT - 0.27) / 0.14);
+        pThicken         = clamp01(normT / 0.24);
+        pPeel            = clamp01((normT - 0.28) / 0.18);
+        pFill            = clamp01((normT - 0.42) / 0.18);
+        pDrain           = clamp01((normT - 0.60) / 0.28);
+        pFadeOut         = clamp01((normT - 0.88) / 0.12);
+      } else {
+        showEggPhase     = false;
+        pThicken         = clamp01(normT / 0.18);
+        pPeel            = clamp01((normT - 0.18) / 0.22);
+        pFill            = clamp01((normT - 0.34) / 0.22);
+        pDrain           = clamp01((normT - 0.56) / 0.28);
+        pFadeOut         = clamp01((normT - 0.86) / 0.14);
+      }
+
+      const thickGrow = 17 + pThicken * 14.5;
+      const peelThin  = pPeel * 10.5 + pFill * 4.0;
+      const liningBand = Math.max(16, thickGrow - peelThin);
+
+      const inHalfW = utHalfW * 0.881;
+      const cavW = Math.max(20, inHalfW - liningBand);
+      const cavScaleX = cavW / 46.0;
+      const cavTopY = utTopY + 32;
+      const cavBotY = utBotY - 36;
+      const cavSpanY = cavBotY - cavTopY;
+      const cyAt = (normY) => (cavTopY + normY * cavSpanY).toFixed(1);
+      const cxAt = (baseX) => (baseX * cavScaleX).toFixed(1);
+
+      const cavityPath = `
+        M ${cxAt(-46)} ${cyAt(0.0)}
+        Q ${cxAt(-24)} ${cyAt(-0.196)} 0 ${cyAt(-0.143)}
+        Q ${cxAt(24)} ${cyAt(-0.196)} ${cxAt(46)} ${cyAt(0.0)}
+        Q ${cxAt(52)} ${cyAt(0.196)} ${cxAt(40)} ${cyAt(0.375)}
+        Q ${cxAt(42)} ${cyAt(0.554)} ${cxAt(28)} ${cyAt(0.714)}
+        Q ${cxAt(24)} ${cyAt(0.893)} ${cxAt(10)} ${cyAt(1.0)}
+        Q 0 ${cyAt(1.071)} ${cxAt(-10)} ${cyAt(1.0)}
+        Q ${cxAt(-24)} ${cyAt(0.893)} ${cxAt(-28)} ${cyAt(0.714)}
+        Q ${cxAt(-42)} ${cyAt(0.554)} ${cxAt(-40)} ${cyAt(0.375)}
+        Q ${cxAt(-52)} ${cyAt(0.196)} ${cxAt(-46)} ${cyAt(0.0)} Z
+      `;
+
+      const domeLift = 30;
+      const uW = utHalfW * 1.024;
+      const shW = utHalfW * 0.571;
+      const shY = utTopY - 13;
+      const domeCtrlY = utTopY - domeLift;
+
+      const uterusPath = `
+        M ${(-uW).toFixed(1)} ${(utTopY + 22).toFixed(1)}
+        C ${(-uW * 1.046).toFixed(1)} ${utTopY.toFixed(1)}, ${(-utHalfW * 0.786).toFixed(1)} ${shY.toFixed(1)}, ${(-shW).toFixed(1)} ${shY.toFixed(1)}
+        C ${(-utHalfW * 0.286).toFixed(1)} ${domeCtrlY.toFixed(1)}, ${(utHalfW * 0.286).toFixed(1)} ${domeCtrlY.toFixed(1)}, ${shW.toFixed(1)} ${shY.toFixed(1)}
+        C ${(utHalfW * 0.786).toFixed(1)} ${shY.toFixed(1)}, ${(uW * 1.046).toFixed(1)} ${utTopY.toFixed(1)}, ${uW.toFixed(1)} ${(utTopY + 22).toFixed(1)}
+        C ${(uW * 0.976).toFixed(1)} ${((utTopY + utBotY) * 0.25).toFixed(1)}, ${(cervixW * 1.61).toFixed(1)} ${(utBotY - 62).toFixed(1)}, ${(cervixW * 1.167).toFixed(1)} ${(utBotY - 30).toFixed(1)}
+        Q ${cervixW.toFixed(1)} ${(utBotY - 16).toFixed(1)} ${cervixW.toFixed(1)} ${(utBotY - 6).toFixed(1)}
+        Q 0 ${(utBotY + 2).toFixed(1)} ${(-cervixW).toFixed(1)} ${(utBotY - 6).toFixed(1)}
+        Q ${(-cervixW).toFixed(1)} ${(utBotY - 16).toFixed(1)} ${(-cervixW * 1.167).toFixed(1)} ${(utBotY - 30).toFixed(1)}
+        C ${(-cervixW * 1.61).toFixed(1)} ${(utBotY - 62).toFixed(1)}, ${(-uW * 0.976).toFixed(1)} ${((utTopY + utBotY) * 0.25).toFixed(1)}, ${(-uW).toFixed(1)} ${(utTopY + 22).toFixed(1)} Z
+      `;
+
+      const inShW = utHalfW * 0.452;
+      const inShY = shY + 9;
+      const inDomeCtrlY = domeCtrlY + 12;
+      const inBotY = utBotY - 14;
+      const endoOuterPath = `
+        M ${(-inHalfW).toFixed(1)} ${(utTopY + 26).toFixed(1)}
+        C ${(-inHalfW * 1.014).toFixed(1)} ${(utTopY + 7).toFixed(1)}, ${(-utHalfW * 0.619).toFixed(1)} ${(inShY + 1).toFixed(1)}, ${(-inShW).toFixed(1)} ${inShY.toFixed(1)}
+        C ${(-utHalfW * 0.214).toFixed(1)} ${inDomeCtrlY.toFixed(1)}, ${(utHalfW * 0.214).toFixed(1)} ${inDomeCtrlY.toFixed(1)}, ${inShW.toFixed(1)} ${inShY.toFixed(1)}
+        C ${(utHalfW * 0.619).toFixed(1)} ${(inShY + 1).toFixed(1)}, ${(inHalfW * 1.014).toFixed(1)} ${(utTopY + 7).toFixed(1)}, ${inHalfW.toFixed(1)} ${(utTopY + 26).toFixed(1)}
+        C ${(inHalfW * 0.973).toFixed(1)} ${(utTopY + 68).toFixed(1)}, ${(cervixW * 1.333).toFixed(1)} ${(utBotY - 66).toFixed(1)}, ${(cervixW * 0.861).toFixed(1)} ${(utBotY - 32).toFixed(1)}
+        Q ${(cervixW * 0.5).toFixed(1)} ${inBotY.toFixed(1)} 0 ${inBotY.toFixed(1)}
+        Q ${(-cervixW * 0.5).toFixed(1)} ${inBotY.toFixed(1)} ${(-cervixW * 0.861).toFixed(1)} ${(utBotY - 32).toFixed(1)}
+        C ${(-cervixW * 1.333).toFixed(1)} ${(utBotY - 66).toFixed(1)}, ${(-inHalfW * 0.973).toFixed(1)} ${(utTopY + 68).toFixed(1)}, ${(-inHalfW).toFixed(1)} ${(utTopY + 26).toFixed(1)} Z
+      `;
+
+      const vagPath = `
+        M ${-cervixW * 0.96} ${vagTopY + 4}
+        C ${-vagW * 1.08} ${vagTopY + 26}, ${-vagW * 1.06} ${(vagTopY + vagBotY) * 0.55}, ${-vagW * 0.94} ${vagBotY - 12}
+        Q ${-vagW * 0.88} ${vagBotY + 14} ${-vagW * 0.56} ${vagBotY + 8}
+        Q ${-vagW * 0.42} ${vagBotY - 6} 0 ${vagBotY - 6}
+        Q ${vagW * 0.42} ${vagBotY - 6} ${vagW * 0.56} ${vagBotY + 8}
+        Q ${vagW * 0.88} ${vagBotY + 14} ${vagW * 0.94} ${vagBotY - 12}
+        C ${vagW * 1.06} ${(vagTopY + vagBotY) * 0.55}, ${vagW * 1.08} ${vagTopY + 26}, ${cervixW * 0.96} ${vagTopY + 4} Z
+      `;
+      const innerCanalTopY = cervBotY + 4;
+      const innerCanalBotY = vagBotY - 8;
+      const innerW = vagW * 0.54;
+      let innerRecessPath = `M ${-innerW} ${innerCanalTopY} Q 0 ${innerCanalTopY + 8} ${innerW} ${innerCanalTopY}`;
+      for (let r = 0; r < 5; r++) {
+        const y0 = innerCanalTopY + (r / 5) * (innerCanalBotY - innerCanalTopY);
+        const y1 = innerCanalTopY + ((r + 1) / 5) * (innerCanalBotY - innerCanalTopY);
+        innerRecessPath += ` Q ${innerW + 6} ${(y0 + y1) * 0.5} ${innerW} ${y1}`;
+      }
+      innerRecessPath += ` Q 0 ${innerCanalBotY - 8} ${-innerW} ${innerCanalBotY}`;
+      for (let r = 4; r >= 0; r--) {
+        const y0 = innerCanalTopY + (r / 5) * (innerCanalBotY - innerCanalTopY);
+        const y1 = innerCanalTopY + ((r + 1) / 5) * (innerCanalBotY - innerCanalTopY);
+        innerRecessPath += ` Q ${-innerW - 6} ${(y0 + y1) * 0.5} ${-innerW} ${y0}`;
+      }
+      innerRecessPath += ' Z';
+
+      let rugaeMarkup = '';
+      for (let r = 1; r <= 4; r++) {
+        const ry = innerCanalTopY + (r / 5) * (innerCanalBotY - innerCanalTopY);
+        const rw = innerW * 0.92;
+        rugaeMarkup += `<path d="M ${-rw.toFixed(1)} ${ry.toFixed(1)} Q 0 ${(ry - 6).toFixed(1)} ${rw.toFixed(1)} ${ry.toFixed(1)}" fill="none" stroke="#C93320" stroke-opacity="0.55" stroke-width="5.5" stroke-linecap="round" />`;
+        rugaeMarkup += `<path d="M ${-rw.toFixed(1)} ${ry.toFixed(1)} Q 0 ${(ry - 6).toFixed(1)} ${rw.toFixed(1)} ${ry.toFixed(1)}" fill="none" stroke="#2B2235" stroke-width="2.5" stroke-linecap="round" />`;
+      }
+
+      let tubesMarkup = '';
+      let ovariesMarkup = '';
+      for (const side of [-1, 1]) {
+        const startX = side * (utHalfW * 0.82);
+        const startY = utTopY + 12;
+        const ovX = side * (utHalfW + 102);
+        const ovY = utTopY + 78;
+        const peakX = side * (utHalfW + 92);
+        const peakY = utTopY - 38;
+        const outerCurveX = side * (utHalfW + 178);
+        const outerCurveY = utTopY + 18;
+        const fimBaseX = ovX + side * 34;
+        const fimBaseY = ovY - 6;
+        const f1TipX = ovX + side * 48, f1TipY = ovY + 22;
+        const f2TipX = ovX + side * 30, f2TipY = ovY + 18;
+        const f3TipX = ovX + side * 14, f3TipY = ovY + 4;
+        const f4TipX = ovX + side * 4,  f4TipY = ovY - 14;
+        const tubePath = `
+          M ${startX.toFixed(1)} ${(startY - 14).toFixed(1)}
+          C ${(startX + side * 38).toFixed(1)} ${(peakY - 14).toFixed(1)}, ${(peakX + side * 42).toFixed(1)} ${(peakY - 16).toFixed(1)}, ${(outerCurveX - side * 8).toFixed(1)} ${(outerCurveY - 22).toFixed(1)}
+          C ${(outerCurveX + side * 14).toFixed(1)} ${(outerCurveY + 12).toFixed(1)}, ${(fimBaseX + side * 24).toFixed(1)} ${(fimBaseY - 4).toFixed(1)}, ${(fimBaseX + side * 16).toFixed(1)} ${(fimBaseY + 12).toFixed(1)}
+          Q ${(f1TipX + side * 6).toFixed(1)} ${(f1TipY + 8).toFixed(1)} ${(fimBaseX + side * 4).toFixed(1)} ${(fimBaseY + 16).toFixed(1)}
+          Q ${f2TipX.toFixed(1)} ${(f2TipY + 14).toFixed(1)} ${(fimBaseX - side * 8).toFixed(1)} ${(fimBaseY + 8).toFixed(1)}
+          Q ${f3TipX.toFixed(1)} ${(f3TipY + 12).toFixed(1)} ${(fimBaseX - side * 16).toFixed(1)} ${(fimBaseY - 2).toFixed(1)}
+          Q ${(f4TipX - side * 8).toFixed(1)} ${(f4TipY - 4).toFixed(1)} ${(fimBaseX - side * 14).toFixed(1)} ${(fimBaseY - 18).toFixed(1)}
+          C ${(outerCurveX - side * 22).toFixed(1)} ${(outerCurveY + 2).toFixed(1)}, ${(peakX + side * 16).toFixed(1)} ${(peakY + 12).toFixed(1)}, ${(startX + side * 28).toFixed(1)} ${(startY + 4).toFixed(1)}
+          Q ${(startX + side * 12).toFixed(1)} ${(startY + 10).toFixed(1)} ${startX.toFixed(1)} ${(startY + 14).toFixed(1)} Z
+        `;
+        tubesMarkup += highlighterLayer(tubePath, '#D81B60', '#9F133A', { strokeW: 3.0, whiteMix: 0.82 });
+
+        const ligStartX = side * (utHalfW * 0.68);
+        const ligStartY = utTopY + 76;
+        const ligEndX = ovX - side * (46 * 0.72);
+        const ligEndY = ovY + 8;
+        const ligCtrlX = (ligStartX + ligEndX) * 0.5;
+        const ligCtrlY = Math.max(ligStartY, ligEndY) + 18;
+        const ligTubePath = `
+          M ${ligStartX.toFixed(1)} ${(ligStartY - 6).toFixed(1)}
+          Q ${ligCtrlX.toFixed(1)} ${(ligCtrlY - 6).toFixed(1)} ${ligEndX.toFixed(1)} ${(ligEndY - 5).toFixed(1)}
+          L ${ligEndX.toFixed(1)} ${(ligEndY + 5).toFixed(1)}
+          Q ${ligCtrlX.toFixed(1)} ${(ligCtrlY + 6).toFixed(1)} ${ligStartX.toFixed(1)} ${(ligStartY + 6).toFixed(1)} Z
+        `;
+        ovariesMarkup += highlighterLayer(ligTubePath, '#F48C06', '#E85D04', { strokeW: 2.4, whiteMix: 0.82 });
+        const ovaryPath = buildCartoonCloudPath(ovX, ovY, 46, 34, 7, 0.17, side === 1 ? 0.25 : 0.65);
+        ovariesMarkup += highlighterLayer(ovaryPath, '#FF9E6D', '#E85D04', { strokeW: 3.0, whiteMix: 0.86 });
+
+        const ovW = 46, ovH = 34;
+        const follicleCluster = [
+          [-0.42, -0.24, 7.2],
+          [-0.14, -0.34, 6.4],
+          [-0.06,  0.26, 8.6],
+          [ 0.28, -0.22, 9.5],
+          [ 0.36,  0.24, 7.4],
+          [-0.38,  0.22, 6.2],
+          [ 0.08, -0.04, 7.8]
+        ];
+        for (let f = 0; f < follicleCluster.length; f++) {
+          const fx = ovX + side * follicleCluster[f][0] * ovW;
+          const fy = ovY + follicleCluster[f][1] * ovH;
+          const fr = follicleCluster[f][2];
+          const folPath = `M ${(fx - fr).toFixed(1)} ${fy.toFixed(1)} a ${fr.toFixed(1)} ${fr.toFixed(1)} 0 1 0 ${(fr * 2).toFixed(1)} 0 a ${fr.toFixed(1)} ${fr.toFixed(1)} 0 1 0 -${(fr * 2).toFixed(1)} 0`;
+          ovariesMarkup += highlighterLayer(folPath, '#FFB703', '#FB8500', { opacity: 0.86, strokeW: 1.7, ox: 0.7, oy: 0.7, whiteMix: 0.74 });
+          ovariesMarkup += `<circle cx="${(fx + 1.0).toFixed(1)}" cy="${(fy + 0.8).toFixed(1)}" r="${(fr * 0.34).toFixed(1)}" fill="#F48C06" fill-opacity="0.62" />`;
+          ovariesMarkup += `<circle cx="${(fx - fr * 0.28).toFixed(1)}" cy="${(fy - fr * 0.28).toFixed(1)}" r="${Math.max(1.5, fr * 0.24).toFixed(1)}" fill="#FFFFFF" fill-opacity="0.92" />`;
+        }
+      }
+
+      const canalW = 9.5;
+      const cervixPath = `
+        M ${-cervixW * 0.96} ${cervTopY + 6}
+        Q 0 ${cervTopY - 8} ${cervixW * 0.96} ${cervTopY + 6}
+        C ${cervixW * 1.06} ${(cervTopY + cervBotY) * 0.5}, ${cervixW * 0.86} ${cervBotY + 2}, ${cervixW * 0.42} ${cervBotY}
+        Q ${cervixW * 0.22} ${cervBotY - 8} 0 ${cervBotY - 3}
+        Q ${-cervixW * 0.22} ${cervBotY - 8} ${-cervixW * 0.42} ${cervBotY}
+        C ${-cervixW * 0.86} ${cervBotY + 2}, ${-cervixW * 1.06} ${(cervTopY + cervBotY) * 0.5}, ${-cervixW * 0.96} ${cervTopY + 6} Z
+      `;
+      const canalPath = `
+        M 0 ${cervTopY - 2}
+        Q ${-canalW * 1.2} ${(cervTopY + cervBotY) * 0.5} 0 ${cervBotY - 5}
+        Q ${canalW * 1.2} ${(cervTopY + cervBotY) * 0.5} 0 ${cervTopY - 2} Z
+      `;
+
+      const majW = 74, majH = 88, minW = 40, minH = 64;
+      const clitY = vulvaCY - minH * 0.68;
+      let vulvaMarkup = '';
+      for (const side of [-1, 1]) {
+        const lmPath = `
+          M 0 ${vulvaCY - majH * 0.84}
+          C ${side * majW * 1.06} ${vulvaCY - majH * 0.84}, ${side * majW * 1.12} ${vulvaCY + majH * 0.74}, 0 ${vulvaCY + majH * 0.88}
+          C ${side * majW * 0.38} ${vulvaCY + majH * 0.56}, ${side * majW * 0.42} ${vulvaCY - majH * 0.46}, 0 ${vulvaCY - majH * 0.84} Z
+        `;
+        vulvaMarkup += highlighterLayer(lmPath, '#F47C54', '#C84B31', { strokeW: 2.9, whiteMix: 0.84 });
+      }
+      for (const side of [-1, 1]) {
+        const lminPath = `
+          M 0 ${vulvaCY - minH * 0.82}
+          C ${side * minW * 0.96} ${vulvaCY - minH * 0.54}, ${side * minW * 1.16} ${vulvaCY - minH * 0.05}, ${side * minW * 0.92} ${vulvaCY + minH * 0.35}
+          C ${side * minW * 0.78} ${vulvaCY + minH * 0.64}, ${side * minW * 0.36} ${vulvaCY + minH * 0.82}, 0 ${vulvaCY + minH * 0.80}
+          C ${side * minW * 0.28} ${vulvaCY + minH * 0.44}, ${side * minW * 0.32} ${vulvaCY - minH * 0.38}, 0 ${vulvaCY - minH * 0.82} Z
+        `;
+        vulvaMarkup += highlighterLayer(lminPath, '#E84A7F', '#AD1457', { strokeW: 2.7, whiteMix: 0.84 });
+      }
+      const hoodPath = `M -18 ${clitY + 4} C -16 ${clitY - 22}, 16 ${clitY - 22}, 18 ${clitY + 4} Q 0 ${clitY - 6} -18 ${clitY + 4} Z`;
+      const glansPath = `M -9.5 ${clitY + 1} a 9.5 9.5 0 1 0 19 0 a 9.5 9.5 0 1 0 -19 0`;
+      vulvaMarkup += highlighterLayer(hoodPath, '#F46E42', '#D94E24', { strokeW: 2.4, whiteMix: 0.82 });
+      vulvaMarkup += highlighterLayer(glansPath, '#FFB703', '#FB8500', { strokeW: 2.5, whiteMix: 0.78 });
+      const introitusPath = `M 0 ${voY - 22} C 18 ${voY - 18}, 20 ${voY + 18}, 0 ${voY + 24} C -20 ${voY + 18}, -18 ${voY - 18}, 0 ${voY - 22} Z`;
+      vulvaMarkup += highlighterLayer(introitusPath, '#B5173E', '#78051B', { strokeW: 2.7, whiteMix: 0.80 });
+
+      let cavityGooBlobs = '';
+      let canalGooBlobs = '';
+
+      if (pPeel > 0.01 && pFill < 0.98) {
+        const leftP  = clamp01(pPeel * 1.10);
+        const rightP = clamp01((pPeel - 0.05) * 1.12);
+        const topP   = clamp01((pPeel - 0.10) * 1.15);
+        cavityGooBlobs += buildGooeyPeelBlobChain(-1, leftP, pFill);
+        cavityGooBlobs += buildGooeyPeelBlobChain(1, rightP, pFill);
+        if (topP > 0.01) {
+          cavityGooBlobs += buildGooeyTopFundusPeelChain(topP, pFill);
+        }
+      }
+
+      const cavLiquidBotY = 92;
+      const cavLiquidTopFullY = -44;
+      if (pFill > 0.01 && pDrain < 0.99) {
+        let surfaceY = cavLiquidBotY;
+        if (pDrain <= 0.01) {
+          const easeFill = pFill < 0.5 ? 2 * pFill * pFill : 1 - Math.pow(-2 * pFill + 2, 2) / 2;
+          surfaceY = cavLiquidBotY - (cavLiquidBotY - cavLiquidTopFullY) * easeFill;
+        } else {
+          surfaceY = cavLiquidTopFullY + (cavLiquidBotY - cavLiquidTopFullY) * Math.pow(pDrain, 0.92);
+        }
+
+        if (cavLiquidBotY - surfaceY > 4) {
+          cavityGooBlobs += `
+            <rect x="-52" y="${(surfaceY + 6).toFixed(1)}" width="104" height="${(cavLiquidBotY - surfaceY + 14).toFixed(1)}" rx="14" fill="#D90429" />
+          `;
+        }
+
+        const numSurfBlobs = 9;
+        for (let b = 0; b < numSurfBlobs; b++) {
+          const u = (b / (numSurfBlobs - 1)) * 2 - 1;
+          const bx = u * 42;
+          const meniscusLift = (u * u) * 7.5;
+          const slosh = Math.sin(normT * Math.PI * 14 + b * 1.15) * 4.2 + Math.cos(normT * Math.PI * 20 - b * 0.8) * 2.4;
+          const by = surfaceY - meniscusLift + slosh + 4;
+          const br = 11.5 - Math.abs(u) * 2.2;
+          cavityGooBlobs += `<circle cx="${bx.toFixed(1)}" cy="${by.toFixed(1)}" r="${br.toFixed(1)}" fill="#D90429" />`;
+        }
+
+        const splashSeeds = [-24, -9, 8, 22, 0];
+        for (let s = 0; s < splashSeeds.length; s++) {
+          const phase = ((normT * 3.8 + s * 0.23) % 1.0);
+          const sy = surfaceY - 4 - Math.sin(phase * Math.PI) * (pDrain > 0.01 ? 14 : 22);
+          const sx = splashSeeds[s] * (1 - phase * 0.35);
+          const sr = (1 - phase) * 7.5 + 2.5;
+          if (sy > cavLiquidTopFullY - 6 && sy < cavLiquidBotY) {
+            cavityGooBlobs += `<circle cx="${sx.toFixed(1)}" cy="${sy.toFixed(1)}" r="${sr.toFixed(1)}" fill="#D90429" />`;
+          }
+        }
+      }
+
+      if (pDrain > 0.01 && pFadeOut < 0.99) {
+        const streamStartY = 82;
+        const streamEndY = voY + 8;
+        const numStreamBeads = 22;
+
+        for (let k = 0; k < numStreamBeads; k++) {
+          const parcelStart = (k / numStreamBeads) * 0.68;
+          const parcelDur = 0.44;
+          const localP = (pDrain - parcelStart) / parcelDur;
+
+          if (localP >= 0.0 && localP <= 1.0) {
+            const accelP = 0.25 * localP + 0.75 * (localP * localP);
+            const py = streamStartY + accelP * (streamEndY - streamStartY);
+            const px = Math.sin(py * 0.055 + k * 0.9) * (localP < 0.25 ? 1.5 : 4.2);
+            const pr = localP < 0.22
+              ? 6.8
+              : (7.8 - (k % 3) * 1.1) * (1 - pFadeOut * 0.5);
+
+            canalGooBlobs += `<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="${pr.toFixed(1)}" fill="#D90429" />`;
+            const tailY = py - 7.5 * (0.5 + localP * 0.7);
+            const tailR = pr * 0.64;
+            canalGooBlobs += `<circle cx="${(px * 0.85).toFixed(1)}" cy="${tailY.toFixed(1)}" r="${tailR.toFixed(1)}" fill="#D90429" />`;
+          }
+        }
+      }
+
+      const clipId = `cavity-goo-clip-${Math.random().toString(36).slice(2, 7)}`;
+      const streamAlpha = (1 - pFadeOut).toFixed(2);
+
+      let menstrualAnimMarkup = `
+        <defs>
+          <clipPath id="${clipId}">
+            <path d="${cavityPath}" />
+          </clipPath>
+          <filter id="gooey-liquid-physics" x="-30%" y="-20%" width="160%" height="140%">
+            <feGaussianBlur in="SourceGraphic" stdDeviation="6.2" result="blur" />
+            <feColorMatrix
+              in="blur"
+              mode="matrix"
+              values="1 0 0 0 0
+                      0 1 0 0 0
+                      0 0 1 0 0
+                      0 0 0 21 -9"
+              result="goo"
+            />
+            <feMorphology in="goo" operator="dilate" radius="1.8" result="gooOuter" />
+            <feFlood flood-color="#2B2235" flood-opacity="0.92" result="inkCol" />
+            <feComposite in="inkCol" in2="gooOuter" operator="in" result="gooBorder" />
+            <feMerge>
+              <feMergeNode in="gooBorder" />
+              <feMergeNode in="goo" />
+            </feMerge>
+          </filter>
+        </defs>
+
+        <g clip-path="url(#${clipId})">
+          <g filter="url(#gooey-liquid-physics)">
+            ${cavityGooBlobs}
+          </g>
+        </g>
+
+        <g opacity="${streamAlpha}" filter="url(#gooey-liquid-physics)">
+          ${canalGooBlobs}
+        </g>
+      `;
+
+      let travelingEggMarkup = '';
+      let activeVidspecificLabelsHtml = '';
+      const activeBadgeNames = [];
+
+      if (showEggPhase && pEggDisintegrate < 0.99) {
+        const eggPt = getUnfertilizedEggPoint(pEggTravel, utHalfW, utTopY);
+        const eggAlpha = 1 - pEggDisintegrate;
+        const baseR = 11.0 * (1 - pEggDisintegrate * 0.55);
+
+        if (pEggDisintegrate <= 0.05) {
+          const haloR = baseR * 1.32;
+          const eggCorePath = `M ${(eggPt.x - baseR).toFixed(1)} ${eggPt.y.toFixed(1)} a ${baseR.toFixed(1)} ${baseR.toFixed(1)} 0 1 0 ${(baseR * 2).toFixed(1)} 0 a ${baseR.toFixed(1)} ${baseR.toFixed(1)} 0 1 0 -${(baseR * 2).toFixed(1)} 0`;
+          travelingEggMarkup += `
+            <g opacity="${eggAlpha.toFixed(2)}">
+              <circle cx="${eggPt.x.toFixed(1)}" cy="${eggPt.y.toFixed(1)}" r="${haloR.toFixed(1)}" fill="#FFF3D1" fill-opacity="0.78" stroke="#FB8500" stroke-width="1.8" stroke-dasharray="3,2" />
+              ${highlighterLayer(eggCorePath, '#FFB703', '#F48C06', { opacity: 0.95, strokeW: 2.3, whiteMix: 0.65 })}
+              <circle cx="${(eggPt.x + 1.2).toFixed(1)}" cy="${(eggPt.y + 1.0).toFixed(1)}" r="${(baseR * 0.36).toFixed(1)}" fill="#F48C06" fill-opacity="0.72" />
+              <circle cx="${(eggPt.x - baseR * 0.32).toFixed(1)}" cy="${(eggPt.y - baseR * 0.32).toFixed(1)}" r="${(baseR * 0.24).toFixed(1)}" fill="#FFFFFF" fill-opacity="0.95" />
+            </g>
+          `;
+        } else {
+          const fragAngles = [0, 1.05, 2.1, 3.15, 4.2, 5.25];
+          travelingEggMarkup += `<g opacity="${eggAlpha.toFixed(2)}">`;
+          travelingEggMarkup += `<circle cx="${eggPt.x.toFixed(1)}" cy="${eggPt.y.toFixed(1)}" r="${(baseR * 1.1).toFixed(1)}" fill="none" stroke="#FB8500" stroke-width="1.6" stroke-dasharray="2,3" />`;
+          for (let fi = 0; fi < fragAngles.length; fi++) {
+            const ang = fragAngles[fi] + pEggDisintegrate * 0.8;
+            const dist = pEggDisintegrate * (14 + (fi % 2) * 8);
+            const fx = eggPt.x + Math.cos(ang) * dist;
+            const fy = eggPt.y + Math.sin(ang) * dist + pEggDisintegrate * 12;
+            const fr = Math.max(1.4, (4.2 - (fi % 3) * 0.7) * (1 - pEggDisintegrate * 0.75));
+            travelingEggMarkup += `<circle cx="${fx.toFixed(1)}" cy="${fy.toFixed(1)}" r="${fr.toFixed(1)}" fill="#FFB703" stroke="#D90429" stroke-width="1.3" />`;
+          }
+          travelingEggMarkup += `</g>`;
+        }
+
+        const eggLabelAlpha = Math.min(1, pEggTravel * 4.5) * (1 - pEggDisintegrate);
+        if (eggLabelAlpha > 0.04) {
+          activeBadgeNames.push('Unfertilized Egg');
+          activeVidspecificLabelsHtml += renderVidspecificLabel({
+            labelX: 185,
+            labelY: -116,
+            targetX: eggPt.x,
+            targetY: eggPt.y,
+            text: 'Unfertilized Egg',
+            alpha: eggLabelAlpha,
+            align: 'start'
+          });
+        }
+      }
+
+      const thickenLabelAlpha = Math.min(1, pThicken * 3.2) * (1 - clamp01(pPeel * 2.5));
+      if (thickenLabelAlpha > 0.04) {
+        activeBadgeNames.push('Uterine Lining Thickening');
+        activeVidspecificLabelsHtml += renderVidspecificLabel({
+          labelX: -195,
+          labelY: -45,
+          targetX: -54,
+          targetY: -10,
+          text: 'Uterine Lining Thickening',
+          alpha: thickenLabelAlpha,
+          align: 'end'
+        });
+      }
+
+      const sheddingLabelAlpha = Math.min(1, pPeel * 2.8) * (1 - clamp01((pDrain - 0.15) * 2.2));
+      if (sheddingLabelAlpha > 0.04) {
+        activeBadgeNames.push('Uterine Lining Shedding');
+        activeVidspecificLabelsHtml += renderVidspecificLabel({
+          labelX: -195,
+          labelY: -45,
+          targetX: -22,
+          targetY: 12,
+          text: 'Uterine Lining Shedding',
+          alpha: sheddingLabelAlpha,
+          align: 'end'
+        });
+      }
+
+      const outsideStartP = clamp01((pDrain - 0.30) / 0.70);
+      if (outsideStartP > 0.02 && pFadeOut < 0.99) {
+        const outAlpha = Math.min(1, outsideStartP * 2.4) * (1 - pFadeOut);
+        const d1P = clamp01(outsideStartP * 1.15);
+        const d2P = clamp01((outsideStartP - 0.18) * 1.2);
+        const d3P = clamp01((outsideStartP - 0.36) * 1.25);
+
+        const d1Y = 398 + d1P * d1P * 68;
+        const d2Y = 396 + d2P * d2P * 56;
+        const d3Y = 396 + d3P * d3P * 44;
+
+        const droplets = [
+          { x: 0,   y: d1Y, r: 8.8, show: d1P > 0.02 },
+          { x: -13, y: d2Y, r: 7.0, show: d2P > 0.02 },
+          { x: 12,  y: d3Y, r: 6.2, show: d3P > 0.02 }
+        ];
+
+        menstrualAnimMarkup += `<g opacity="${outAlpha.toFixed(2)}">`;
+        menstrualAnimMarkup += `<g filter="url(#gooey-liquid-physics)">`;
+        if (outsideStartP < 0.75) {
+          menstrualAnimMarkup += `<circle cx="0" cy="393" r="6.2" fill="#D90429" />`;
+        }
+        for (const d of droplets) {
+          if (!d.show) continue;
+          menstrualAnimMarkup += `
+            <circle cx="${d.x.toFixed(1)}" cy="${d.y.toFixed(1)}" r="${d.r.toFixed(1)}" fill="#D90429" />
+            <circle cx="${d.x.toFixed(1)}" cy="${(d.y - d.r * 0.75).toFixed(1)}" r="${(d.r * 0.58).toFixed(1)}" fill="#D90429" />
+            <circle cx="${d.x.toFixed(1)}" cy="${(d.y - d.r * 1.25).toFixed(1)}" r="${(d.r * 0.32).toFixed(1)}" fill="#D90429" />
+          `;
+        }
+        menstrualAnimMarkup += `</g>`;
+
+        for (const d of droplets) {
+          if (!d.show) continue;
+          menstrualAnimMarkup += `<circle cx="${(d.x - d.r * 0.28).toFixed(1)}" cy="${(d.y - d.r * 0.1).toFixed(1)}" r="${(d.r * 0.24).toFixed(1)}" fill="#FFFFFF" fill-opacity="0.90" />`;
+        }
+        menstrualAnimMarkup += `</g>`;
+
+        if (outAlpha > 0.04) {
+          activeBadgeNames.push('Menstrual Blood');
+          activeVidspecificLabelsHtml += renderVidspecificLabel({
+            labelX: 185,
+            labelY: 456,
+            targetX: 9,
+            targetY: d1Y,
+            text: 'Menstrual Blood',
+            alpha: outAlpha,
+            align: 'start'
+          });
+        }
+      }
+
+      const badgeContainer = document.getElementById('active-vidspecific-badges');
+      if (badgeContainer) {
+        if (activeBadgeNames.length === 0) {
+          badgeContainer.innerHTML = `<span class="px-2 py-0.5 rounded-md bg-gray-100 text-gray-500 text-[11px] font-bold">None (All temporary labels cleared)</span>`;
+        } else {
+          badgeContainer.innerHTML = activeBadgeNames
+            .map(name => `<span class="px-2.5 py-0.5 rounded-full bg-[#FFE5EC] border border-[#D90429] text-[#D90429] text-[11px] font-extrabold">● ${name}</span>`)
+            .join('');
+        }
+      }
+
+      let pinsMarkup = '';
+      const pins = [
+        { x: -200, y: -102, tx: -155, ty: -78, label: 'Fallopian Tubes', col: '#D81B60' },
+        { x: -205, y:  15,  tx: -186, ty:  15, label: 'Ovaries & Follicles', col: '#FF9E6D' },
+        { x:  185, y: -76,  tx:   76, ty: -55, label: 'Uterus', col: '#FF758F' },
+        { x:  185, y: -22,  tx:   66, ty:  -5, label: 'Uterine Lining', col: '#D61F3C' },
+        { x:  185, y:  18,  tx:  186, ty:  15, label: 'Eggs / Follicles', col: '#FFB703' },
+        { x:  185, y: 135,  tx:   32, ty: 135, label: 'Cervix', col: '#C42847' },
+        { x: -185, y: 215,  tx:  -42, ty: 215, label: 'Vaginal Canal', col: '#E0533C' },
+        { x: -185, y: 310,  tx:  -12, ty: 315, label: 'Clitoris', col: '#FFB703' },
+        { x:  185, y: 340,  tx:   62, ty: 345, label: 'Outer Lips (Labia Majora)', col: '#F47C54' },
+        { x: -185, y: 375,  tx:  -34, ty: 365, label: 'Inner Lips (Labia Minora)', col: '#E84A7F' },
+        { x:  185, y: 405,  tx:   16, ty: 382, label: 'Vaginal Opening', col: '#B5173E' }
+      ];
+      for (const p of pins) {
+        pinsMarkup += `
+          <g>
+            <line x1="${p.x}" y1="${p.y}" x2="${p.tx}" y2="${p.ty}" stroke="#2B2235" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="3,3" />
+            <circle cx="${p.tx}" cy="${p.ty}" r="3.5" fill="${p.col}" stroke="#2B2235" stroke-width="1.2" />
+            <text x="${p.x + (p.x < 0 ? -6 : 6)}" y="${p.y + 4}" text-anchor="${p.x < 0 ? 'end' : 'start'}" font-size="11.5" font-weight="600" fill="#2B2235">${p.label}</text>
+          </g>
+        `;
+      }
+
+      const endoRingPath = `${endoOuterPath} ${cavityPath}`;
+      const cavFillCol = mixWithWhite('#FF758F', 0.90);
+
+      return `
+        ${highlighterLayer(vagPath, '#E0533C', '#AD2E24', { strokeW: 3.0, whiteMix: 0.85 })}
+        ${highlighterLayer(innerRecessPath, '#D93829', '#9E1933', { strokeW: 2.4, whiteMix: 0.78 })}
+        ${rugaeMarkup}
+        ${tubesMarkup}
+        ${ovariesMarkup}
+        ${highlighterLayer(uterusPath, '#FF758F', '#C9184A', { strokeW: 3.3, whiteMix: 0.85 })}
+        ${highlighterLayer(cervixPath, '#C42847', '#800F2F', { strokeW: 2.9, whiteMix: 0.84 })}
+        ${highlighterLayer(canalPath, '#9E0B28', '#78051B', { strokeW: 2.0, whiteMix: 0.75 })}
+        <path d="${cavityPath}" fill="${cavFillCol}" fill-opacity="0.94" />
+        ${highlighterLayer(endoRingPath, '#D61F3C', '#9E0B28', { strokeW: 2.4, whiteMix: 0.65, fillRule: 'evenodd' })}
+        ${vulvaMarkup}
+        ${menstrualAnimMarkup}
+        ${travelingEggMarkup}
+        ${pinsMarkup}
+        ${activeVidspecificLabelsHtml}
+      `;
+    }
+
+    const VIDEO_SEQUENCES = {
+      FullMenstrualCycle: {
+        id: 'FullMenstrualCycle',
+        durationSec: 12.2,
+        badge: 'Active Sequence: FullMenstrualCycle (7-Part Full Menstrual Cycle)',
+        title: 'Egg Travels Through Tube (VidspecificLabel) + Lining Thickens → Enters Cavity Without Latching & Disintegrates Into Peeling Flaps → Gooey Metaball Menstrual Flow',
+        stages: [
+          { label: '1. Egg Travels in Tube & Lining Thickens', startT: 0.01, endT: 0.16, caption: 'Part 1 of 7: Egg releases from ovary collection & travels through Fallopian tube while uterine lining thickens...' },
+          { label: '2. Enters Cavity (Does Not Latch)',        startT: 0.16, endT: 0.28, caption: 'Part 2 of 7: Unfertilized egg enters the uterine cavity with thickened lining but does NOT latch on...' },
+          { label: '3. Egg Disintegrates & Lining Peels',      startT: 0.28, endT: 0.44, caption: 'Part 3 of 7: Unfertilized egg disintegrates into the organic peeling flaps as uterine lining sheds...' },
+          { label: '4. Gooey Liquid Coalesces & Fills',        startT: 0.44, endT: 0.60, caption: 'Part 4 of 7: Gooey red menstrual liquid coalesces & fills to the top of the uterine cavity...' },
+          { label: '5. Squeezes Down Canal',                   startT: 0.60, endT: 0.75, caption: 'Part 5 of 7: Cavity slowly empties as fluid squeezes down through the cervix & vaginal canal...' },
+          { label: '6. Outside Droplets + Menstrual Blood Label', startT: 0.75, endT: 0.89, caption: 'Part 6 of 7: Drops emerge out of the vaginal opening with VidspecificLabel("Menstrual Blood")...' },
+          { label: '7. Droplets & Labels Disappear',           startT: 0.89, endT: 1.00, caption: 'Part 7 of 7: Final drops finish falling & all temporary VidspecificLabels disappear cleanly!' }
+        ]
+      },
+      FullMensesCycle: {
+        id: 'FullMensesCycle',
+        durationSec: 9.2,
+        badge: 'Active Sequence: FullMensesCycle (Saved 5-Part Menses Sequence)',
+        title: 'Uterine Lining Thickening (VidspecificLabel) → Uterine Lining Shedding Peels (VidspecificLabel) → Gooey Metaball Liquid Fills, Drains & Drips Out as Menstrual Blood (VidspecificLabel)',
+        stages: [
+          { label: '1. Lining Thickens',                  startT: 0.01, endT: 0.18, caption: 'Part 1 of 5: Red uterine lining thickens inward with VidspecificLabel("Uterine Lining Thickening")...' },
+          { label: '2. Organic Peeling Flaps Curl In',    startT: 0.18, endT: 0.36, caption: 'Part 2 of 5: Gooey banana-peel flaps curl inward with VidspecificLabel("Uterine Lining Shedding")...' },
+          { label: '3. Gooey Liquid Coalesces & Fills',   startT: 0.36, endT: 0.56, caption: 'Part 3 of 5: Coalescing menstrual fluid sloshes & fills to the top of the uterine cavity...' },
+          { label: '4. Squeezes Down & Drips Out + Label', startT: 0.56, endT: 0.86, caption: 'Part 4 of 5: Fluid squeezes down canal & exits as droplets with VidspecificLabel("Menstrual Blood")...' },
+          { label: '5. Last Drops Fall & Label Fades',    startT: 0.86, endT: 1.00, caption: 'Part 5 of 5: Final drops finish falling & outside droplets + VidspecificLabel disappear cleanly!' }
+        ]
+      }
+    };
+
+    let activeVideoMode = 'FullMensesCycle';
+    let isMainPaused = false;
+    let mainProgress = 0.3600;
+    let lastTime = performance.now();
+
+    function buildStagePillsBar() {
+      const seq = VIDEO_SEQUENCES[activeVideoMode];
+      const container = document.getElementById('stage-indicator-pills');
+      if (!container || !seq) return;
+      container.innerHTML = seq.stages.map((st, idx) => `
+        ${idx > 0 ? '<span class="text-[#CF366C] font-black text-xs">→</span>' : ''}
+        <button
+          type="button"
+          onclick="scrubToStage(${idx})"
+          id="pill-st-${idx}"
+          class="stage-pill px-2.5 py-1 text-[11px] font-extrabold bg-white text-[#2B2235] cursor-pointer"
+        >
+          ${st.label}
+        </button>
+      `).join('');
+    }
+
+    function selectVideoSequenceMode(modeName) {
+      if (!VIDEO_SEQUENCES[modeName]) return;
+      activeVideoMode = modeName;
+      mainProgress = 0;
+      isMainPaused = false;
+      const pauseBtn = document.getElementById('pause-play-btn');
+      if (pauseBtn) pauseBtn.textContent = '⏸ Pause';
+
+      document.getElementById('btn-mode-FullMenstrualCycle')?.classList.toggle('active-mode', modeName === 'FullMenstrualCycle');
+      document.getElementById('btn-mode-FullMensesCycle')?.classList.toggle('active-mode', modeName === 'FullMensesCycle');
+
+      const seq = VIDEO_SEQUENCES[modeName];
+      const badgeEl = document.getElementById('active-video-badge');
+      const titleEl = document.getElementById('active-video-title');
+      if (badgeEl) badgeEl.textContent = seq.badge;
+      if (titleEl) titleEl.textContent = seq.title;
+
+      buildStagePillsBar();
+      updateStagePillsUI(mainProgress);
+    }
+
+    function getStageIdx(p) {
+      const seq = VIDEO_SEQUENCES[activeVideoMode];
+      for (let i = 0; i < seq.stages.length; i++) {
+        if (p < seq.stages[i].endT) return i;
+      }
+      return seq.stages.length - 1;
+    }
+
+    function updateStagePillsUI(p) {
+      const seq = VIDEO_SEQUENCES[activeVideoMode];
+      const idx = getStageIdx(p);
+      for (let i = 0; i < seq.stages.length; i++) {
+        const el = document.getElementById(`pill-st-${i}`);
+        if (el) el.classList.toggle('active-stage', i === idx);
+      }
+      const cap = document.getElementById('live-stage-caption');
+      if (cap && seq.stages[idx]) cap.textContent = seq.stages[idx].caption;
+    }
+
+    function restartMainSequence() {
+      mainProgress = 0;
+      isMainPaused = false;
+      const btn = document.getElementById('pause-play-btn');
+      if (btn) btn.textContent = '⏸ Pause';
+    }
+
+    function togglePauseMainSequence() {
+      isMainPaused = !isMainPaused;
+      const btn = document.getElementById('pause-play-btn');
+      if (btn) btn.textContent = isMainPaused ? '▶ Play' : '⏸ Pause';
+    }
+
+    function scrubToStage(stageIdx) {
+      const seq = VIDEO_SEQUENCES[activeVideoMode];
+      const st = seq.stages[stageIdx];
+      if (!st) return;
+      mainProgress = st.startT + 0.01;
+      updateStagePillsUI(mainProgress);
+      const mainSvg = document.getElementById('main-period-anim-svg');
+      if (mainSvg) mainSvg.innerHTML = renderCycleMapAtProgress(mainProgress, activeVideoMode);
+    }
+
+    buildStagePillsBar();
+
+    function tick(now) {
+      const dt = Math.min(0.1, (now - lastTime) / 1000);
+      lastTime = now;
+
+      const seq = VIDEO_SEQUENCES[activeVideoMode];
+      if (!isMainPaused) {
+        const span = 0.5600 - 0.3600; const rel = ((mainProgress - 0.3600 + span) % span) + dt / 3.00; mainProgress = 0.3600 + (rel % span);
+      }
+
+      const mainSvg = document.getElementById('main-period-anim-svg');
+      if (mainSvg) {
+        mainSvg.innerHTML = renderCycleMapAtProgress(mainProgress, activeVideoMode);
+      }
+      updateStagePillsUI(mainProgress);
+
+      requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  </script>
+</body>
+</html>

@@ -711,9 +711,59 @@
         </button>
         <div
           id="feel-look-settings-dropdown-body"
-          class="hidden mt-3.5 pt-3.5 border-t border-[#F3C8DA] text-xs font-semibold text-[#6e5d78] space-y-2"
+          class="hidden mt-3.5 pt-3.5 border-t border-[#F3C8DA] space-y-2.5"
         >
-          <p>Custom settings and controls for the "How it may feel." and "How it may look." widgets will appear here.</p>
+          <!-- Nested Dropdown 1: My Character -->
+          <div class="bg-[#FFF6FA] border-2 border-[#F3C8DA] rounded-2xl p-3.5 transition-all">
+            <button
+              type="button"
+              onclick="toggleFeelLookSubDropdown('my_character', event)"
+              class="w-full flex items-center justify-between gap-2 text-left cursor-pointer select-none"
+            >
+              <span
+                id="mybody-feel-look-sub-my-character-title"
+                class="text-xs sm:text-sm font-extrabold text-[#2B2235]"
+              >
+                My Character
+              </span>
+              <span
+                id="feel-look-sub-my_character-chevron"
+                class="text-[11px] font-black text-[#9F133A] transition-transform duration-150"
+              >
+                ▼
+              </span>
+            </button>
+            <div
+              id="feel-look-sub-my_character-body"
+              class="hidden mt-3 pt-2.5 border-t border-[#F3C8DA] text-xs font-semibold text-[#6e5d78]"
+            ></div>
+          </div>
+
+          <!-- Nested Dropdown 2: My Vagina -->
+          <div class="bg-[#FFF6FA] border-2 border-[#F3C8DA] rounded-2xl p-3.5 transition-all">
+            <button
+              type="button"
+              onclick="toggleFeelLookSubDropdown('my_vagina', event)"
+              class="w-full flex items-center justify-between gap-2 text-left cursor-pointer select-none"
+            >
+              <span
+                id="mybody-feel-look-sub-my-vagina-title"
+                class="text-xs sm:text-sm font-extrabold text-[#2B2235]"
+              >
+                My Vagina
+              </span>
+              <span
+                id="feel-look-sub-my_vagina-chevron"
+                class="text-[11px] font-black text-[#9F133A] transition-transform duration-150"
+              >
+                ▼
+              </span>
+            </button>
+            <div
+              id="feel-look-sub-my_vagina-body"
+              class="hidden mt-3 pt-2.5 border-t border-[#F3C8DA] text-xs font-semibold text-[#6e5d78]"
+            ></div>
+          </div>
         </div>
       </div>
     </div>
@@ -2988,6 +3038,10 @@
     }
 
     let isFeelAndLookSettingsDropdownOpen = false;
+    let openFeelLookSubDropdowns = {
+      my_character: false,
+      my_vagina: false
+    };
 
     function toggleFeelLookSettingsDropdown(ev) {
       if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
@@ -2998,6 +3052,17 @@
       if (chev) chev.textContent = isFeelAndLookSettingsDropdownOpen ? '▲' : '▼';
     }
     window.toggleFeelLookSettingsDropdown = toggleFeelLookSettingsDropdown;
+
+    function toggleFeelLookSubDropdown(subKey, ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      openFeelLookSubDropdowns[subKey] = !openFeelLookSubDropdowns[subKey];
+      const isOpen = !!openFeelLookSubDropdowns[subKey];
+      const body = document.getElementById(`feel-look-sub-${subKey}-body`);
+      const chev = document.getElementById(`feel-look-sub-${subKey}-chevron`);
+      if (body) body.classList.toggle('hidden', !isOpen);
+      if (chev) chev.textContent = isOpen ? '▲' : '▼';
+    }
+    window.toggleFeelLookSubDropdown = toggleFeelLookSubDropdown;
 
     function syncFeelAndLookSectionTranslations() {
       const youHaveSelEl = document.getElementById('mybody-you-have-selected-label');
@@ -3014,6 +3079,12 @@
 
       const feelLookSettingsTitleEl = document.getElementById('mybody-how-it-may-feel-and-look-settings-title');
       if (feelLookSettingsTitleEl) feelLookSettingsTitleEl.textContent = trMyBodyPhrase('How it may feel + look settings');
+
+      const myCharTitleEl = document.getElementById('mybody-feel-look-sub-my-character-title');
+      if (myCharTitleEl) myCharTitleEl.textContent = trMyBodyPhrase('My Character');
+
+      const myVagTitleEl = document.getElementById('mybody-feel-look-sub-my-vagina-title');
+      if (myVagTitleEl) myVagTitleEl.textContent = trMyBodyPhrase('My Vagina');
     }
 
     function renderFirstThreeSelectedChoicesSlots() {
@@ -3075,7 +3146,7 @@
       }
 
       const tlTarget = code === 'prs' ? 'fa' : code === 'rhg' ? 'bn' : code;
-      const cacheKey = `fempowher_mybody_organs_i18n_v333_${tlTarget}`;
+      const cacheKey = `fempowher_mybody_organs_i18n_v334_${tlTarget}`;
       try {
         const cached = localStorage.getItem(cacheKey);
         if (cached) {
@@ -3100,7 +3171,9 @@
         '(up to 3 choices)',
         'How it may feel.',
         'How it may look.',
-        'How it may feel + look settings'
+        'How it may feel + look settings',
+        'My Character',
+        'My Vagina'
       ];
       for (const def of Object.values(ORGAN_DEFS)) {
         if (def.name && !phrases.includes(def.name)) phrases.push(def.name);

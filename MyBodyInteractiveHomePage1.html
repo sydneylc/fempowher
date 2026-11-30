@@ -5363,7 +5363,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=356"
+              href="./assets/skin_symptoms/${assetFile}?v=357"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -5567,6 +5567,7 @@
       labia_minora: {
         id: 'labia_minora',
         isVaginaZoom: true,
+        feelSubtitle: 'on my body.',
         lookSubtitle: 'on my vagina.',
         lookTitle: 'Inner Labia',
         lookRedLine: 'Protects vaginal & urethral openings',
@@ -5581,6 +5582,7 @@
       labia_majora: {
         id: 'labia_majora',
         isVaginaZoom: true,
+        feelSubtitle: 'on my body.',
         lookSubtitle: 'on my vagina.',
         lookTitle: 'Outer Labia',
         lookRedLine: 'Cushions & shields inner vulva folds',
@@ -5595,6 +5597,7 @@
       clitoris: {
         id: 'clitoris',
         isVaginaZoom: true,
+        feelSubtitle: 'on my body.',
         lookSubtitle: 'on my vagina.',
         lookTitle: 'Clitoris',
         lookRedLine: 'Pleasure center with thousands of nerves',
@@ -5609,6 +5612,7 @@
       vaginal_opening: {
         id: 'vaginal_opening',
         isVaginaZoom: true,
+        feelSubtitle: 'on my body.',
         lookSubtitle: 'on my vagina.',
         lookTitle: 'Vaginal Opening',
         lookRedLine: 'Entrance for period flow & childbirth',
@@ -5623,6 +5627,7 @@
       uterus: {
         id: 'uterus',
         isVaginaZoom: false,
+        feelSubtitle: 'in my body.',
         lookSubtitle: 'in my body.',
         lookTitle: 'Uterus',
         lookRedLine: 'Holds & nourishes a growing baby',
@@ -5635,6 +5640,7 @@
       endometrium: {
         id: 'endometrium',
         isVaginaZoom: false,
+        feelSubtitle: 'in my body.',
         lookSubtitle: 'in my body.',
         lookTitle: 'Uterine Lining',
         lookRedLine: 'Cushions a pregnancy or sheds as period',
@@ -5647,6 +5653,7 @@
       cervix: {
         id: 'cervix',
         isVaginaZoom: false,
+        feelSubtitle: 'in my body.',
         lookSubtitle: 'in my body.',
         lookTitle: 'Cervix',
         lookRedLine: 'Gate between the uterus & vaginal canal',
@@ -5659,6 +5666,7 @@
       vaginal_canal: {
         id: 'vaginal_canal',
         isVaginaZoom: false,
+        feelSubtitle: 'in my body.',
         lookSubtitle: 'in my body.',
         lookTitle: 'Vaginal Canal',
         lookRedLine: 'Stretchy tunnel connecting womb to outside',
@@ -5671,6 +5679,7 @@
       ovaries: {
         id: 'ovaries',
         isVaginaZoom: false,
+        feelSubtitle: 'in my body.',
         lookSubtitle: 'in my body.',
         lookTitle: 'Ovaries & Follicles',
         lookRedLine: 'Stores eggs & makes female hormones',
@@ -5683,6 +5692,7 @@
       egg_ovum: {
         id: 'egg_ovum',
         isVaginaZoom: false,
+        feelSubtitle: 'in my body.',
         lookSubtitle: 'in my body.',
         lookTitle: 'Egg / Ovum',
         lookRedLine: 'Female cell that can start a pregnancy',
@@ -5695,6 +5705,7 @@
       fallopian_tubes: {
         id: 'fallopian_tubes',
         isVaginaZoom: false,
+        feelSubtitle: 'in my body.',
         lookSubtitle: 'in my body.',
         lookTitle: 'Fallopian Tubes',
         lookRedLine: 'Catches the egg & guides it to the womb',
@@ -5707,7 +5718,8 @@
       breasts: {
         id: 'breasts',
         isVaginaZoom: false,
-        lookSubtitle: 'in my body.',
+        feelSubtitle: 'on my body.',
+        lookSubtitle: 'on my body.',
         lookTitle: 'Breasts',
         lookRedLine: 'Protects milk glands & nourishes babies',
         lookExplanation: 'Two soft external chest organs made of protective fat, connective tissue, and milk-making glands resting over your chest muscles.',
@@ -5719,7 +5731,8 @@
       areolas: {
         id: 'areolas',
         isVaginaZoom: false,
-        lookSubtitle: 'in my body.',
+        feelSubtitle: 'on my body.',
+        lookSubtitle: 'on my body.',
         lookTitle: 'Areolas & Nipples',
         lookRedLine: 'Delivers breast milk & protects nipple skin',
         lookExplanation: 'The circular pigmented skin surrounding the central nipple on each breast, containing tiny natural oil glands that protect the skin and openings for milk ducts.',
@@ -5731,6 +5744,7 @@
       mammary_glands: {
         id: 'mammary_glands',
         isVaginaZoom: false,
+        feelSubtitle: 'in my body.',
         lookSubtitle: 'in my body.',
         lookTitle: 'Mammary Glands',
         lookRedLine: 'Makes & carries breast milk to the nipple',
@@ -5940,7 +5954,7 @@
               <span class="text-xs sm:text-sm font-extrabold text-[#CD5C78] hover:text-[#9F133A] leading-none">×</span>
             </div>
             <span class="text-base sm:text-lg font-extrabold tracking-tight text-[#9F133A]">
-              ${trMyBodyPhrase('in my body.')}
+              ${trMyBodyPhrase(info.feelSubtitle || 'in my body.')}
             </span>
           </div>
 
@@ -6674,7 +6688,7 @@
       }
 
       const tlTarget = code === 'prs' ? 'fa' : code === 'rhg' ? 'bn' : code;
-      const cacheKey = `fempowher_mybody_organs_i18n_v356_${tlTarget}`;
+      const cacheKey = `fempowher_mybody_organs_i18n_v357_${tlTarget}`;
       try {
         const cached = localStorage.getItem(cacheKey);
         if (cached) {

@@ -177,9 +177,6 @@
             >
               <span>Cycles &amp; Processes</span>
               <span id="nat-cycles-split-drawer-chevron" class="text-xs font-black">▲</span>
-              <span class="px-2 py-0.5 rounded-full bg-white border border-[#CF366C] text-[10px] font-extrabold text-[#9F133A] normal-case tracking-normal">
-                8 Topics
-              </span>
             </button>
 
             <!-- Decentralized Compact Heart Age Mini-Slider Pill -->
@@ -1843,6 +1840,23 @@
         endometrium:     { scaleX: 1.04, scaleY: 1.04, morph: -72, dx: 0, dy: 0 },
         cervix:          { scaleX: 1.06, scaleY: 1.00, morph: 40,  dx: 0, dy: 0 },
         vaginal_canal:   { scaleX: 1.06, scaleY: 1.00, morph: 20,  dx: 0, dy: 0 }
+      },
+      uterine_involution: {
+        uterus:          { scaleX: 1.16, scaleY: 1.14, morph: 25,  dx: 0, dy: 4 },
+        endometrium:     { scaleX: 1.12, scaleY: 1.10, morph: -40, dx: 0, dy: 4 },
+        cervix:          { scaleX: 1.10, scaleY: 0.96, morph: 30,  dx: 0, dy: 0 }
+      },
+      lochia_bleeding: {
+        uterus:          { scaleX: 1.12, scaleY: 1.10, morph: -25, dx: 0, dy: 2 },
+        endometrium:     { scaleX: 1.08, scaleY: 1.06, morph: -78, dx: 0, dy: 2 },
+        cervix:          { scaleX: 1.10, scaleY: 0.98, morph: 38,  dx: 0, dy: 0 },
+        vaginal_canal:   { scaleX: 1.08, scaleY: 1.02, morph: 28,  dx: 0, dy: 0 }
+      },
+      postpartum_pelvic_recovery: {
+        cervix:          { scaleX: 1.04, scaleY: 1.00, morph: 12,  dx: 0, dy: 0 },
+        vaginal_canal:   { scaleX: 1.06, scaleY: 1.00, morph: 18,  dx: 0, dy: 0 },
+        vaginal_opening: { scaleX: 1.06, scaleY: 1.04, morph: 16,  dx: 0, dy: 0 },
+        labia_minora:    { scaleX: 1.04, scaleY: 1.04, morph: 10,  dx: 0, dy: 0 }
       },
       breast_feeding: {
         breasts:         { scaleX: 1.26, scaleY: 1.24, morph: 88,  dx: 0, dy: 0 },
@@ -5852,7 +5866,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=371"
+              href="./assets/skin_symptoms/${assetFile}?v=372"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -8215,9 +8229,12 @@
         minAge: 30,
         maxAge: 35,
         buttons: [
+          { id: 'uterine_involution', label: 'Uterine Involution (Womb Shrinking Back)', preset: 'uterine_involution', bg: '#FFE8F5', note: 'The stretched uterus gently contracting back down to its resting pear size over 6 weeks.', parentGroup: 'postpartum_group', naturalCyclesOnly: true },
+          { id: 'lochia_bleeding', label: 'Lochia (Postpartum Healing Flow)', preset: 'lochia_bleeding', bg: '#FFCCE7', note: 'Natural postpartum shedding of the remaining uterine lining after childbirth.', parentGroup: 'postpartum_group', naturalCyclesOnly: true },
+          { id: 'postpartum_pelvic_recovery', label: 'Cervix & Vaginal Canal Recovery', preset: 'postpartum_pelvic_recovery', bg: '#FFF0F6', note: 'The cervix closing back up and vaginal canal muscle tone recovering after delivery.', parentGroup: 'postpartum_group', naturalCyclesOnly: true },
+          { id: 'first_period_after_birth', label: 'First period after birth', preset: 'first_period_after_birth', bg: '#FFFFFF', note: 'Ovulation and the monthly menstrual cycle restart after postpartum recovery.', parentGroup: 'postpartum_group' },
           { id: 'second_pregnancy', label: '2nd pregnancy', preset: 'second_pregnancy', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'later_pregnancy_group' },
-          { id: 'pregnancy_after_loss', label: 'Pregnancy after loss', preset: 'pregnancy_after_loss', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1' },
-          { id: 'first_period_after_birth', label: 'First period after birth', preset: 'first_period_after_birth', bg: '#FFFFFF', parentGroup: 'later_pregnancy_group' }
+          { id: 'pregnancy_after_loss', label: 'Pregnancy after loss', preset: 'pregnancy_after_loss', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1' }
         ]
       },
       {
@@ -8597,9 +8614,16 @@
         col2Title: '2. Birth Complications',
         singleCol: false
       },
+      postpartum_group: {
+        label: 'Postpartum',
+        col1Title: '1. Postpartum Healing & Cycle Return',
+        col2Title: null,
+        singleCol: true,
+        naturalCyclesOnlyGroup: true
+      },
       later_pregnancy_group: {
-        label: 'Pregnancy & Postpartum',
-        col1Title: '1. Later Pregnancy & Cycle Return',
+        label: 'Later Pregnancy',
+        col1Title: '1. Subsequent Pregnancy',
         col2Title: null,
         singleCol: true,
         naturalCyclesOnlyGroup: true
@@ -8671,7 +8695,7 @@
     const NATURAL_CYCLES_SPLIT_TOPICS = [
       {
         id: 'puberty',
-        label: '1. Puberty',
+        label: 'Puberty',
         subtitle: 'Puberty Milestones — Click any milestone below to see how your body develops:',
         items: [
           {
@@ -8696,8 +8720,8 @@
       },
       {
         id: 'period_cycle',
-        label: '2. Period & Cycle',
-        subtitle: '1. First Period & 2. Monthly Cycle Phases:',
+        label: 'Period & Cycle',
+        subtitle: 'First Period & Monthly Cycle Phases:',
         items: [
           {
             id: 'first_period',
@@ -8738,7 +8762,7 @@
       },
       {
         id: 'contraception',
-        label: '3. Contraception',
+        label: 'Contraception',
         subtitle: 'Birth Control & Family Planning Options:',
         items: [
           {
@@ -8769,7 +8793,7 @@
       },
       {
         id: 'conception_pregnancy',
-        label: '4. Conception & Pregnancy',
+        label: 'Conception & Pregnancy',
         subtitle: 'Fertilization, Implantation & Trimester Growth:',
         items: [
           {
@@ -8812,8 +8836,8 @@
       },
       {
         id: 'birth_stages',
-        label: '5. Birth (5 Stages)',
-        subtitle: '5 Natural Stages of Labor, Delivery & Placenta Birth:',
+        label: 'Birth',
+        subtitle: 'Natural Stages of Labor, Delivery & Placenta Birth:',
         items: [
           {
             id: 'dropping_of_baby',
@@ -8854,9 +8878,40 @@
         ]
       },
       {
+        id: 'postpartum',
+        label: 'Postpartum',
+        subtitle: 'Postpartum Healing, Recovery & Cycle Return After Birth:',
+        items: [
+          {
+            id: 'uterine_involution',
+            title: 'Uterine Involution (Womb Shrinking Back)',
+            desc: 'The stretched uterus gently contracting back down to its resting pear size over 6 weeks.',
+            bg: '#FFE8F5'
+          },
+          {
+            id: 'lochia_bleeding',
+            title: 'Lochia (Postpartum Healing Flow)',
+            desc: 'Natural postpartum shedding of the remaining uterine lining after childbirth.',
+            bg: '#FFCCE7'
+          },
+          {
+            id: 'postpartum_pelvic_recovery',
+            title: 'Cervix & Vaginal Canal Recovery',
+            desc: 'The cervix closing back up and vaginal canal muscle tone recovering after delivery.',
+            bg: '#FFF0F6'
+          },
+          {
+            id: 'first_period_after_birth',
+            title: 'First period after birth',
+            desc: 'Ovulation and the monthly menstrual cycle restart after postpartum recovery.',
+            bg: '#FFFFFF'
+          }
+        ]
+      },
+      {
         id: 'breastfeeding_weaning',
-        label: '6. Breastfeeding & Postpartum',
-        subtitle: 'Nursing, Weaning & Postpartum Cycle Return:',
+        label: 'Breastfeeding & Weaning',
+        subtitle: 'Nursing, Milk Production & Weaning Milestones:',
         items: [
           {
             id: 'breast_feeding',
@@ -8875,18 +8930,12 @@
             title: 'Not breast feeding',
             desc: 'Breasts and milk glands return to their baseline non-lactating state after childbirth.',
             bg: '#FFFFFF'
-          },
-          {
-            id: 'first_period_after_birth',
-            title: 'First period after birth',
-            desc: 'Ovulation and the monthly menstrual cycle restart after postpartum recovery.',
-            bg: '#FFFFFF'
           }
         ]
       },
       {
         id: 'perimenopause_menopause',
-        label: '7. Perimenopause & Menopause',
+        label: 'Perimenopause & Menopause',
         subtitle: 'Early Hormone Shifts, Late Perimenopause & Menopause Milestones:',
         items: [
           {
@@ -8935,7 +8984,7 @@
       },
       {
         id: 'post_menopause',
-        label: '8. Post-Menopause',
+        label: 'Post-Menopause',
         subtitle: 'Post-Menopause & Elder Wisdom Years Milestones:',
         items: [
           {

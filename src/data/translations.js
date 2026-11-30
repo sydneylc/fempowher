@@ -3919,7 +3919,409 @@ const MATERNAL_CHOICE_BY_LANG = {
   }
 };
 
+const COMBINED_HUB_BY_LANG = {
+  en: {
+    eduBtnPregBirthPostpartumHub: 'Pregnancy, Birth & Postpartum',
+    eduBtnSexualHealthConditionsHub: 'Sexual Health, Conditions & Injuries',
+    eduBtnWorldviewStigmasHub: 'Worldview & Stigmas',
+    eduSubPregBirthPostpartumHub:
+      'Choose a section below to explore pregnancy, childbirth, postpartum recovery, or pregnancy and child loss support.',
+    eduSubSexualHealthConditionsHub:
+      'Choose a section below to explore sexual health, STDs/STIs, or reproductive health conditions and injuries.',
+    eduSubWorldviewStigmasHub:
+      "Choose a section below to explore cultural perspectives, global traditions, and breaking stigmas in women's health.",
+    eduHubDescPregBirth: 'Pre-Conception, Pregnancy & Childbirth',
+    eduHubDescPostpartum: 'Healing, body changes & support after birth',
+    eduHubDescLoss: 'Miscarriage, pregnancy loss & child loss care',
+    eduHubDescSexualHealth: 'Protection, consent, pleasure & STI/STD education',
+    eduHubDescDiseasesInjuries: 'Fibroids, fistulas, prolapse, FGM & chronic conditions',
+    eduHubDescStigmas: 'Unpacking myths, shame & taboos around our bodies',
+    eduHubDescWorldview: "Global women's health experiences & cultural perspectives"
+  },
+  ar: {
+    eduBtnPregBirthPostpartumHub: 'الحمل والولادة وما بعد الولادة',
+    eduBtnSexualHealthConditionsHub: 'الصحة الجنسية والأمراض والإصابات',
+    eduBtnWorldviewStigmasHub: 'نظرة عالمية والوصم المجتمعي',
+    eduSubPregBirthPostpartumHub:
+      'اختاري قسماً أدناه لاستكشاف الحمل والولادة، أو فترة النفاس، أو الدعم عند فقدان الحمل أو الطفل.',
+    eduSubSexualHealthConditionsHub:
+      'اختاري قسماً أدناه لاستكشاف الصحة الجنسية والأمراض المنقولة جنسياً، أو أمراض وإصابات الصحة الإنجابية.',
+    eduSubWorldviewStigmasHub:
+      'اختاري قسماً أدناه لاستكشاف الثقافات العالمية وكسر الوصم والخرافات حول صحة المرأة.',
+    eduHubDescPregBirth: 'ما قبل الحمل، الحمل والولادة',
+    eduHubDescPostpartum: 'التعافي والتغيرات الجسدية والدعم بعد الولادة',
+    eduHubDescLoss: 'الإجهاض التلقائي، فقدان الحمل وفقدان الطفل',
+    eduHubDescSexualHealth: 'الوقاية، الموافقة، والتثقيف حول الأمراض المنقولة جنسياً',
+    eduHubDescDiseasesInjuries: 'الأورام الليفية، الناسور، هبوط الرحم، ختان الإناث والحالات المزمنة',
+    eduHubDescStigmas: 'كسر الخرافات والخجل والمحظورات حول أجسادنا',
+    eduHubDescWorldview: 'تجارب صحة المرأة حول العالم ووجهات النظر الثقافية'
+  },
+  prs: {
+    eduBtnPregBirthPostpartumHub: 'حاملگی، ولادت و مراقبت پس از ولادت',
+    eduBtnSexualHealthConditionsHub: 'صحت جنسی، امراض و صدمات',
+    eduBtnWorldviewStigmasHub: 'دیدگاه جهانی و تابوهای صحی زنان',
+    eduSubPregBirthPostpartumHub:
+      'یکی از بخش‌های زیر را برای معلومات دربارهٔ حاملگی، ولادت، دورهٔ پس از ولادت یا حمایت در فقدان فرزند انتخاب کنید.',
+    eduSubSexualHealthConditionsHub:
+      'یکی از بخش‌های زیر را برای صحت جنسی یا امراض و صدمات صحت باروری انتخاب کنید.',
+    eduSubWorldviewStigmasHub:
+      'یکی از بخش‌های زیر را برای دیدگاه‌های فرهنگی و شکستن تابوها در صحت زنان انتخاب کنید.',
+    eduHubDescPregBirth: 'قبل از حاملگی، دوران حاملگی و ولادت',
+    eduHubDescPostpartum: 'بهبودی، تغییرات بدن و حمایت پس از ولادت',
+    eduHubDescLoss: 'سقط جنین، از دست دادن حاملگی و مراقبت در سوگ فرزند',
+    eduHubDescSexualHealth: 'محافظت، رضایت و آموزش امراض مقاربتی',
+    eduHubDescDiseasesInjuries: 'فیبروم، فیستول، افتادگی رحم و حالات مزمن',
+    eduHubDescStigmas: 'بررسی باورهای نادرست، شرم و تابوها دربارهٔ بدن ما',
+    eduHubDescWorldview: 'تجارب صحت زنان در جهان و دیدگاه‌های فرهنگی'
+  },
+  fa: {
+    eduBtnPregBirthPostpartumHub: 'بارداری، زایمان و پس از زایمان',
+    eduBtnSexualHealthConditionsHub: 'سلامت جنسی، بیماری‌ها و آسیب‌ها',
+    eduBtnWorldviewStigmasHub: 'دیدگاه جهانی و تابوهای سلامت زنان',
+    eduSubPregBirthPostpartumHub:
+      'یکی از بخش‌های زیر را برای بررسی بارداری، زایمان، بهبودی پس از زایمان یا حمایت در فقدان فرزند انتخاب کنید.',
+    eduSubSexualHealthConditionsHub:
+      'یکی از بخش‌های زیر را برای سلامت جنسی یا بیماری‌ها و آسیب‌های سلامت باروری انتخاب کنید.',
+    eduSubWorldviewStigmasHub:
+      'یکی از بخش‌های زیر را برای دیدگاه‌های فرهنگی و شکستن تابوها در سلامت زنان انتخاب کنید.',
+    eduHubDescPregBirth: 'پیش از بارداری، بارداری و زایمان',
+    eduHubDescPostpartum: 'بهبودی، تغییرات بدن و حمایت پس از زایمان',
+    eduHubDescLoss: 'سقط جنین، از دست دادن بارداری و مراقبت در سوگ فرزند',
+    eduHubDescSexualHealth: 'محافظت، رضایت و آموزش عفونت‌های مقاربتی',
+    eduHubDescDiseasesInjuries: 'فیبروم، فیستول، افتادگی رحم و بیماری‌های مزمن',
+    eduHubDescStigmas: 'بررسی باورهای نادرست، شرم و تابوها دربارهٔ بدن ما',
+    eduHubDescWorldview: 'تجربه‌های سلامت زنان در جهان و دیدگاه‌های فرهنگی'
+  },
+  ps: {
+    eduBtnPregBirthPostpartumHub: 'امیدواري، زیږون او له زیږون وروسته پالنه',
+    eduBtnSexualHealthConditionsHub: 'جنسي روغتیا، ناروغۍ او ټپونه',
+    eduBtnWorldviewStigmasHub: 'نړیوال لید او د ښځو روغتیايي پیغورونه',
+    eduSubPregBirthPostpartumHub:
+      'د امیدوارۍ، زیږون، له زیږون وروسته رغېدو یا د ماشوم د لاسه ورکولو ملاتړ لپاره لاندې برخه وټاکئ.',
+    eduSubSexualHealthConditionsHub:
+      'د جنسي روغتیا یا د زیږون روغتیا ناروغیو او ټپونو لپاره لاندې برخه وټاکئ.',
+    eduSubWorldviewStigmasHub:
+      'د کلتوري لیدلورو او د ښځو په روغتیا کې د ناسمو دودونو ماتولو لپاره لاندې برخه وټاکئ.',
+    eduHubDescPregBirth: 'له امیدوارۍ مخکې، امیدواري او زیږون',
+    eduHubDescPostpartum: 'له زیږون وروسته رغېدل، د بدن بدلونونه او ملاتړ',
+    eduHubDescLoss: 'د حمل ضایع کېدل او د ماشوم د لاسه ورکولو پالنه',
+    eduHubDescSexualHealth: 'وقایه، رضایت او د جنسي ناروغیو پوهاوی',
+    eduHubDescDiseasesInjuries: 'فیبروم، فیسټولا، د رحم پرېوتل او اوږدمهاله ناروغۍ',
+    eduHubDescStigmas: 'زموږ د بدن په اړه د ناسمو باورونو او شرم له منځه وړل',
+    eduHubDescWorldview: 'په نړۍ کې د ښځو روغتیايي تجربې او کلتوري لیدلوري'
+  },
+  ur: {
+    eduBtnPregBirthPostpartumHub: 'حمل، پیدائش اور بعد از زچگی',
+    eduBtnSexualHealthConditionsHub: 'جنسی صحت، بیماریاں اور چوٹیں',
+    eduBtnWorldviewStigmasHub: 'عالمی نقطہ نظر اور سماجی ممنوعات',
+    eduSubPregBirthPostpartumHub:
+      'حمل، زچگی، بعد از پیدائش صحت یابی، یا حمل و بچے کے نقصان میں مدد کے لیے نیچے ایک سیکشن منتخب کریں۔',
+    eduSubSexualHealthConditionsHub:
+      'جنسی صحت یا تولیدی صحت کی بیماریوں اور چوٹوں کے بارے میں جاننے کے لیے نیچے ایک سیکشن منتخب کریں۔',
+    eduSubWorldviewStigmasHub:
+      'ثقافتی نقطہ نظر اور خواتین کی صحت سے جڑے سماجی رویوں کو سمجھنے کے لیے نیچے ایک سیکشن منتخب کریں۔',
+    eduHubDescPregBirth: 'حمل سے پہلے، حمل اور زچگی',
+    eduHubDescPostpartum: 'پیدائش کے بعد شفا یابی، جسمانی تبدیلیاں اور مدد',
+    eduHubDescLoss: 'اسقاط حمل، حمل کا ضیاع اور بچے کے نقصان کا دکھ',
+    eduHubDescSexualHealth: 'تحفظ، رضامندی اور جنسی بیماریوں سے آگاہی',
+    eduHubDescDiseasesInjuries: 'رسولیاں، فسٹولا، رحم کا کھسکنا اور دائمی مسائل',
+    eduHubDescStigmas: 'ہمارے جسموں کے بارے میں غلط فہمیوں اور شرم کو توڑنا',
+    eduHubDescWorldview: 'دنیا بھر میں خواتین کی صحت کے تجربات اور ثقافتی نقطہ نظر'
+  },
+  hi: {
+    eduBtnPregBirthPostpartumHub: 'गर्भावस्था, प्रसव और प्रसवोत्तर देखभाल',
+    eduBtnSexualHealthConditionsHub: 'यौन स्वास्थ्य, रोग और चोटें',
+    eduBtnWorldviewStigmasHub: 'वैश्विक दृष्टिकोण और सामाजिक वर्जनाएँ',
+    eduSubPregBirthPostpartumHub:
+      'गर्भावस्था, प्रसव, प्रसव के बाद स्वास्थ्य लाभ, या गर्भपात/शिशु हानि सहायता के लिए नीचे एक अनुभाग चुनें।',
+    eduSubSexualHealthConditionsHub:
+      'यौन स्वास्थ्य या प्रजनन स्वास्थ्य रोगों और चोटों को जानने के लिए नीचे एक अनुभाग चुनें।',
+    eduSubWorldviewStigmasHub:
+      'सांस्कृतिक दृष्टिकोण और महिला स्वास्थ्य से जुड़े कलंक को तोड़ने के लिए नीचे एक अनुभाग चुनें।',
+    eduHubDescPregBirth: 'गर्भधारण से पहले, गर्भावस्था और प्रसव',
+    eduHubDescPostpartum: 'प्रसव के बाद रिकवरी, शारीरिक बदलाव और सहायता',
+    eduHubDescLoss: 'गर्भपात, गर्भावस्था हानि और शिशु हानि देखभाल',
+    eduHubDescSexualHealth: 'सुरक्षा, सहमति और यौन संचारित रोगों की जानकारी',
+    eduHubDescDiseasesInjuries: 'फाइब्रॉएड, फिस्टुला, प्रोलैप्स, FGM और पुरानी स्थितियाँ',
+    eduHubDescStigmas: 'हमारे शरीर के बारे में मिथकों, शर्म और वर्जनाओं को समझना',
+    eduHubDescWorldview: 'वैश्विक महिला स्वास्थ्य अनुभव और सांस्कृतिक दृष्टिकोण'
+  },
+  bn: {
+    eduBtnPregBirthPostpartumHub: 'গর্ভাবস্থা, প্রসব ও প্রসব-পরবর্তী সেবা',
+    eduBtnSexualHealthConditionsHub: 'যৌন স্বাস্থ্য, রোগ ও আঘাত',
+    eduBtnWorldviewStigmasHub: 'বিশ্বদৃষ্টি ও সামাজিক কুসংস্কার',
+    eduSubPregBirthPostpartumHub:
+      'গর্ভাবস্থা, সন্তান জন্মদান, প্রসব-পরবর্তী সুস্থতা বা সন্তান হারানোর সহায়তা জানতে নিচের একটি বিভাগ বেছে নিন।',
+    eduSubSexualHealthConditionsHub:
+      'যৌন স্বাস্থ্য বা প্রজনন স্বাস্থ্যের রোগ ও আঘাত সম্পর্কে জানতে নিচের একটি বিভাগ বেছে নিন।',
+    eduSubWorldviewStigmasHub:
+      'সাংস্কৃতিক দৃষ্টিভঙ্গি এবং নারী স্বাস্থ্যের কুসংস্কার দূর করতে নিচের একটি বিভাগ বেছে নিন।',
+    eduHubDescPregBirth: 'গর্ভধারণের প্রস্তুতি, গর্ভাবস্থা ও প্রসব',
+    eduHubDescPostpartum: 'প্রসবের পর সুস্থতা, শারীরিক পরিবর্তন ও সহায়তা',
+    eduHubDescLoss: 'গর্ভপাত ও সন্তান হারানোর যত্ন ও মানসিক সহায়তা',
+    eduHubDescSexualHealth: 'সুরক্ষা, সম্মতি ও যৌনবাহিত রোগ (STI/STD) শিক্ষা',
+    eduHubDescDiseasesInjuries: 'ফাইব্রয়েড, ফিস্টুলা, জরায়ু স্থানচ্যুতি ও দীর্ঘমেয়াদী সমস্যা',
+    eduHubDescStigmas: 'আমাদের শরীর নিয়ে ভ্রান্ত ধারণা, লজ্জা ও ট্যাবু দূর করা',
+    eduHubDescWorldview: 'বিশ্বজুড়ে নারীদের স্বাস্থ্য অভিজ্ঞতা ও সাংস্কৃতিক দৃষ্টিভঙ্গি'
+  },
+  rhg: {
+    eduBtnPregBirthPostpartumHub: 'Hamel, Fua Khalas ar Fua Hoibar Badé',
+    eduBtnSexualHealthConditionsHub: 'Joun Sehat, Bimar ar Zokhom',
+    eduBtnWorldviewStigmasHub: 'Duniyar Nozor ar Shorom/Kusongskar',
+    eduSubPregBirthPostpartumHub:
+      'Hamel, fua khalas, fua hoibar badé shifa, yá fua haranor modot janibállai nisor ekkan bhaag basó.',
+    eduSubSexualHealthConditionsHub:
+      'Joun sehat yá maiyafuar bimar ar zokhom janibállai nisor ekkan bhaag basó.',
+    eduSubWorldviewStigmasHub:
+      'Duniyar riti-niti ar maiyafuar sehat লই মিছা শরম ভাঙিবাল্লাই নিসর এক্কান ভাগ বাসো।',
+    eduHubDescPregBirth: 'Hamelor Agé, Hamel ar Fua Khalas',
+    eduHubDescPostpartum: 'Fua hoibar badé shifa ar modot',
+    eduHubDescLoss: 'Hamel nosto ar fua haranor dard ar sheba',
+    eduHubDescSexualHealth: 'Hefazot, razi-khushi ar STD bimaror talim',
+    eduHubDescDiseasesInjuries: 'Fibroids, fistula, prolapse ar purana bimar',
+    eduHubDescStigmas: 'Añárar gaa loi misa kotha ar shorom dur goron',
+    eduHubDescWorldview: 'Duniyar maiyafuar sehat ar somajor nozor'
+  },
+  so: {
+    eduBtnPregBirthPostpartumHub: 'Uurka, Dhalmada & Dhalmada Kadib',
+    eduBtnSexualHealthConditionsHub: 'Caafimaadka Galmada, Cudurrada & Dhaawacyada',
+    eduBtnWorldviewStigmasHub: 'Aragtida Adduunka & Ceebaynta Caafimaadka',
+    eduSubPregBirthPostpartumHub:
+      'Dooro qayb hoose si aad u barato uurka, dhalmada, soo kabashada dhalmada kadib, ama taageerada luminta ilmaha.',
+    eduSubSexualHealthConditionsHub:
+      'Dooro qayb hoose si aad u barato caafimaadka galmada ama cudurrada iyo dhaawacyada taranka.',
+    eduSubWorldviewStigmasHub:
+      'Dooro qayb hoose si aad u barato dhaqamada adduunka iyo la dagaalanka ceebaynta caafimaadka haweenka.',
+    eduHubDescPregBirth: 'Ka hor Uurka, Uurka & Dhalmada',
+    eduHubDescPostpartum: 'Bogsashada, isbeddelka jirka & taageerada dhalmada kadib',
+    eduHubDescLoss: 'Dhicinta uurka & daryeelka luminta ilmaha',
+    eduHubDescSexualHealth: 'Badbaadada, ogolaanshaha & waxbarashada cudurrada galmada',
+    eduHubDescDiseasesInjuries: 'Burooyinka, isku-furanka (fistula), soo-dhaca & gudniinka FGM',
+    eduHubDescStigmas: 'Burburinta khuraafaadka, xishoodka & ceebaynta jirkeena',
+    eduHubDescWorldview: 'Khibradaha caafimaadka haweenka adduunka & aragtida dhaqanka'
+  },
+  es: {
+    eduBtnPregBirthPostpartumHub: 'Embarazo, Parto y Posparto',
+    eduBtnSexualHealthConditionsHub: 'Salud Sexual, Afecciones y Lesiones',
+    eduBtnWorldviewStigmasHub: 'Visión Mundial y Estigmas',
+    eduSubPregBirthPostpartumHub:
+      'Elige una sección para explorar el embarazo, el parto, la recuperación posparto o el apoyo ante la pérdida gestacional o de un hijo.',
+    eduSubSexualHealthConditionsHub:
+      'Elige una sección para explorar la salud sexual, las ITS/ETS o las enfermedades y lesiones de salud reproductiva.',
+    eduSubWorldviewStigmasHub:
+      'Elige una sección para explorar perspectivas culturales y romper estigmas en la salud de la mujer.',
+    eduHubDescPregBirth: 'Preconcepción, Embarazo y Parto',
+    eduHubDescPostpartum: 'Recuperación, cambios corporales y apoyo tras el parto',
+    eduHubDescLoss: 'Aborto espontáneo, pérdida gestacional y duelo perinatal',
+    eduHubDescSexualHealth: 'Protección, consentimiento, placer y educación sobre ITS/ETS',
+    eduHubDescDiseasesInjuries: 'Miomas, fístulas, prolapso, MGF y afecciones crónicas',
+    eduHubDescStigmas: 'Rompiendo mitos, vergüenza y tabúes sobre nuestros cuerpos',
+    eduHubDescWorldview: 'Experiencias globales de salud femenina y perspectivas culturales'
+  },
+  fr: {
+    eduBtnPregBirthPostpartumHub: 'Grossesse, Accouchement & Post-partum',
+    eduBtnSexualHealthConditionsHub: 'Santé Sexuelle, Affections & Lésions',
+    eduBtnWorldviewStigmasHub: 'Vision du Monde & Stigmates',
+    eduSubPregBirthPostpartumHub:
+      'Choisissez une section ci-dessous pour explorer la grossesse, l’accouchement, le post-partum ou le soutien après une perte.',
+    eduSubSexualHealthConditionsHub:
+      'Choisissez une section ci-dessous pour explorer la santé sexuelle, les IST/MST ou les affections et lésions reproductives.',
+    eduSubWorldviewStigmasHub:
+      'Choisissez une section ci-dessous pour explorer les perspectives culturelles et briser les tabous sur la santé des femmes.',
+    eduHubDescPregBirth: 'Pré-conception, Grossesse & Accouchement',
+    eduHubDescPostpartum: 'Guérison, changements corporels et soutien après la naissance',
+    eduHubDescLoss: 'Fausse couche, perte de grossesse et deuil périnatal',
+    eduHubDescSexualHealth: 'Protection, consentement et éducation sur les IST/MST',
+    eduHubDescDiseasesInjuries: 'Fibromes, fistules, prolapsus, MGF et affections chroniques',
+    eduHubDescStigmas: 'Déconstruire les mythes, la honte et les tabous autour de notre corps',
+    eduHubDescWorldview: 'Expériences mondiales de la santé des femmes et perspectives culturelles'
+  },
+  pt: {
+    eduBtnPregBirthPostpartumHub: 'Gravidez, Parto e Pós-Parto',
+    eduBtnSexualHealthConditionsHub: 'Saúde Sexual, Condições e Lesões',
+    eduBtnWorldviewStigmasHub: 'Visão de Mundo e Estigmas',
+    eduSubPregBirthPostpartumHub:
+      'Escolha uma seção abaixo para explorar gravidez, parto, recuperação pós-parto ou apoio na perda gestacional e infantil.',
+    eduSubSexualHealthConditionsHub:
+      'Escolha uma seção abaixo para explorar saúde sexual, ISTs/DSTs ou doenças e lesões reprodutivas.',
+    eduSubWorldviewStigmasHub:
+      'Escolha uma seção abaixo para explorar perspectivas culturais e quebrar estigmas na saúde da mulher.',
+    eduHubDescPregBirth: 'Pré-concepção, Gravidez e Parto',
+    eduHubDescPostpartum: 'Recuperação, mudanças no corpo e apoio após o parto',
+    eduHubDescLoss: 'Aborto espontâneo, perda gestacional e luto materno',
+    eduHubDescSexualHealth: 'Proteção, consentimento e educação sobre ISTs/DSTs',
+    eduHubDescDiseasesInjuries: 'Miomas, fístulas, prolapso, MGF e condições crônicas',
+    eduHubDescStigmas: 'Desfazendo mitos, vergonha e tabus sobre nossos corpos',
+    eduHubDescWorldview: 'Experiências globais de saúde da mulher e perspectivas culturais'
+  },
+  ru: {
+    eduBtnPregBirthPostpartumHub: 'Беременность, роды и послеродовой период',
+    eduBtnSexualHealthConditionsHub: 'Сексуальное здоровье, болезни и травмы',
+    eduBtnWorldviewStigmasHub: 'Мировоззрение и стигмы',
+    eduSubPregBirthPostpartumHub:
+      'Выберите раздел ниже: беременность, роды, послеродовое восстановление или поддержка при потере ребёнка.',
+    eduSubSexualHealthConditionsHub:
+      'Выберите раздел ниже: сексуальное здоровье, ИППП или заболевания и травмы репродуктивной системы.',
+    eduSubWorldviewStigmasHub:
+      'Выберите раздел ниже: культурные взгляды и преодоление стигм в женском здоровье.',
+    eduHubDescPregBirth: 'Подготовка к зачатию, беременность и роды',
+    eduHubDescPostpartum: 'Восстановление, изменения тела и поддержка после родов',
+    eduHubDescLoss: 'Выкидыш, потеря беременности и помощь при утрате ребёнка',
+    eduHubDescSexualHealth: 'Защита, согласие и информация об ИППП',
+    eduHubDescDiseasesInjuries: 'Миомы, свищи, опущение органов, калечащие операции и хронические состояния',
+    eduHubDescStigmas: 'Развенчание мифов, стыда и табу вокруг нашего тела',
+    eduHubDescWorldview: 'Мировой опыт женского здоровья и культурные особенности'
+  },
+  zh: {
+    eduBtnPregBirthPostpartumHub: '孕育、分娩与产后恢复',
+    eduBtnSexualHealthConditionsHub: '性健康、疾病与损伤',
+    eduBtnWorldviewStigmasHub: '世界观与打破偏见',
+    eduSubPregBirthPostpartumHub: '请选择下方板块，了解备孕与怀孕、分娩、产后恢复或流产与丧子心理支持。',
+    eduSubSexualHealthConditionsHub: '请选择下方板块，了解性健康、性传播感染（STI/STD）或生殖健康疾病与损伤。',
+    eduSubWorldviewStigmasHub: '请选择下方板块，探索全球文化视角并打破对女性健康的偏见与羞耻。',
+    eduHubDescPregBirth: '备孕、孕期与分娩',
+    eduHubDescPostpartum: '产后身体恢复、变化与心理支持',
+    eduHubDescLoss: '流产、妊娠丢失与丧子关怀',
+    eduHubDescSexualHealth: '安全保护、知情同意与性传播疾病科普',
+    eduHubDescDiseasesInjuries: '子宫肌瘤、瘘管、脱垂、女性割礼与慢性疾病',
+    eduHubDescStigmas: '打破围绕女性身体的误区、羞耻与禁忌',
+    eduHubDescWorldview: '全球女性健康经历与文化视角'
+  },
+  uz: {
+    eduBtnPregBirthPostpartumHub: 'Homiladorlik, tugʻruq va tugʻruqdan keyingi davr',
+    eduBtnSexualHealthConditionsHub: 'Jinsiy salomatlik, kasalliklar va jarohatlar',
+    eduBtnWorldviewStigmasHub: 'Dunyoqarash va tamgʻalar (stigmalar)',
+    eduSubPregBirthPostpartumHub:
+      'Homiladorlik, tugʻruq, tugʻruqdan keyingi tiklanish yoki farzand yoʻqotishda yordam uchun quyidagi boʻlimni tanlang.',
+    eduSubSexualHealthConditionsHub:
+      'Jinsiy salomatlik yoki reproduktiv kasalliklar va jarohatlar haqida bilish uchun quyidagi boʻlimni tanlang.',
+    eduSubWorldviewStigmasHub:
+      'Madaniy qarashlar va ayollar salomatligidagi uyat hamda notoʻgʻri tushunchalarni yengish uchun boʻlimni tanlang.',
+    eduHubDescPregBirth: 'Homiladorlikka tayyorgarlik, homiladorlik va tugʻruq',
+    eduHubDescPostpartum: 'Tugʻruqdan keyingi tiklanish, tana oʻzgarishlari va yordam',
+    eduHubDescLoss: 'Homila tushishi va farzand yoʻqotishda gʻamxoʻrlik',
+    eduHubDescSexualHealth: 'Himoya, rozilik va jinsiy yoʻl bilan юqadigan kasalliklar',
+    eduHubDescDiseasesInjuries: 'Mioma, oqma (fistula), bachadon tushishi va surunkali holatlar',
+    eduHubDescStigmas: 'Tanamiz haqidagi afsonalar, uyat va taqiqlarni ochiqlash',
+    eduHubDescWorldview: 'Jahon ayollari salomatligi tajribasi va madaniy qarashlar'
+  },
+  tr: {
+    eduBtnPregBirthPostpartumHub: 'Gebelik, Doğum ve Lohusalık',
+    eduBtnSexualHealthConditionsHub: 'Cinsel Sağlık, Hastalıklar ve Yaralanmalar',
+    eduBtnWorldviewStigmasHub: 'Dünya Görüşü ve Tabular',
+    eduSubPregBirthPostpartumHub:
+      'Gebelik, doğum, doğum sonrası iyileşme veya gebelik/evlat kaybı desteği için aşağıdan bir bölüm seçin.',
+    eduSubSexualHealthConditionsHub:
+      'Cinsel sağlık, CYBE/CYBH veya üreme sağlığı hastalıkları ve yaralanmaları için aşağıdan bir bölüm seçin.',
+    eduSubWorldviewStigmasHub:
+      'Kültürel bakış açılarını keşfetmek ve kadın sağlığındaki tabuları yıkmak için aşağıdan bir bölüm seçin.',
+    eduHubDescPregBirth: 'Gebelik Öncesi, Gebelik ve Doğum',
+    eduHubDescPostpartum: 'Doğum sonrası iyileşme, bedensel değişimler ve destek',
+    eduHubDescLoss: 'Düşük, gebelik kaybı ve evlat kaybı desteği',
+    eduHubDescSexualHealth: 'Korunma, rıza ve cinsel yolla bulaşan enfeksiyonlar eğitimi',
+    eduHubDescDiseasesInjuries: 'Miyomlar, fistül, sarkma (prolapsus), FGM ve kronik durumlar',
+    eduHubDescStigmas: 'Bedenimizle ilgili yanlış inanışları, utancı ve tabuları aşmak',
+    eduHubDescWorldview: 'Küresel kadın sağlığı deneyimleri ve kültürel bakış açıları'
+  },
+  mn: {
+    eduBtnPregBirthPostpartumHub: 'Жирэмслэлт, төрөлт ба төрсний дараах үе',
+    eduBtnSexualHealthConditionsHub: 'Бэлгийн эрүүл мэнд, өвчин ба гэмтэл',
+    eduBtnWorldviewStigmasHub: 'Дэлхийн үзэл ба хэвшмэл ойлголт',
+    eduSubPregBirthPostpartumHub:
+      'Жирэмслэлт, төрөлт, төрсний дараах сэргэлт эсвэл зулбалт, хүүхдээ алдсан үеийн дэмжлэгийг доороос сонгоно уу.',
+    eduSubSexualHealthConditionsHub:
+      'Бэлгийн эрүүл мэнд, БЗДХ эсвэл нөхөн үржихүйн өвчин, гэмтлийн талаар доороос сонгоно уу.',
+    eduSubWorldviewStigmasHub:
+      'Соёлын ялгаа болон эмэгтэйчүүдийн эрүүл мэндийн эргэн тойрон дахь хэвшмэл ойлголтыг задлах хэсгийг сонгоно уу.',
+    eduHubDescPregBirth: 'Жирэмслэлтэд бэлтгэх, жирэмслэлт ба төрөлт',
+    eduHubDescPostpartum: 'Төрсний дараах эдгэрэлт, биеийн өөрчлөлт ба дэмжлэг',
+    eduHubDescLoss: 'Зулбалт, жирэмсний алдагдал ба сэтгэл зүйн дэмжлэг',
+    eduHubDescSexualHealth: 'Хамгаалалт, зөвшөөрөл ба БЗДХ-ын боловсрол',
+    eduHubDescDiseasesInjuries: 'Миом, цоорхой (фистул), умай унжих болон архаг өвчнүүд',
+    eduHubDescStigmas: 'Бие махбодын тухай буруу ойлголт, ичгүүр ба хоригийг тайлах',
+    eduHubDescWorldview: 'Дэлхийн эмэгтэйчүүдийн эрүүл мэндийн туршлага ба соёл'
+  },
+  sw: {
+    eduBtnPregBirthPostpartumHub: 'Ujauzito, Kujifungua na Baada ya Kujifungua',
+    eduBtnSexualHealthConditionsHub: 'Afya ya Ngono, Magonjwa na Majeraha',
+    eduBtnWorldviewStigmasHub: 'Mtazamo wa Dunia na Unyanyapaa',
+    eduSubPregBirthPostpartumHub:
+      'Chagua sehemu hapa chini kuchunguza ujauzito, kujifungua, kupona baada ya kujifungua, au msaada baada ya kupoteza mimba au mtoto.',
+    eduSubSexualHealthConditionsHub:
+      'Chagua sehemu hapa chini kuchunguza afya ya ngono, magonjwa ya zinaa, au magonjwa na majeraha ya uzazi.',
+    eduSubWorldviewStigmasHub:
+      'Chagua sehemu hapa chini kuchunguza mitazamo ya kitamaduni na kuvunja unyanyapaa katika afya ya wanawake.',
+    eduHubDescPregBirth: 'Kabla ya Mimba, Ujauzito na Kujifungua',
+    eduHubDescPostpartum: 'uponyaji, mabadiliko ya mwili na msaada baada ya kujifungua',
+    eduHubDescLoss: 'Kuharibika kwa mimba na huduma ya kufiwa na mtoto',
+    eduHubDescSexualHealth: 'Kinga, ridhaa na elimu ya magonjwa ya zinaa (STI/STD)',
+    eduHubDescDiseasesInjuries: 'Uvimbe wa kizazi (fibroids), fistula, kushuka kwa kizazi na ukeketaji (FGM)',
+    eduHubDescStigmas: 'Kuondoa dhana potofu, aibu na miiko kuhusu miili yetu',
+    eduHubDescWorldview: 'Uzoefu wa afya ya wanawake duniani na mitazamo ya kitamaduni'
+  },
+  am: {
+    eduBtnPregBirthPostpartumHub: 'እርግዝና፣ ወሊድ እና ከወሊድ በኋላ',
+    eduBtnSexualHealthConditionsHub: 'የወሲብ ጤና፣ በሽታዎች እና ጉዳቶች',
+    eduBtnWorldviewStigmasHub: 'ዓለም አቀፍ እይታ እና ማኅበራዊ መገለል',
+    eduSubPregBirthPostpartumHub:
+      'ስለ እርግዝና፣ ወሊድ፣ ከወሊድ በኋላ ማገገም ወይም የፅንስ/የልጅ ማጣት ድጋፍ ለማወቅ ከታች አንዱን ይምረጡ።',
+    eduSubSexualHealthConditionsHub:
+      'ስለ ወሲባዊ ጤና፣ በግብረ ሥጋ ግንኙነት የሚተላለፉ በሽታዎች ወይም የስነ-ተዋልዶ ጉዳቶች ለማወቅ ከታች ይምረጡ።',
+    eduSubWorldviewStigmasHub:
+      'ባህላዊ አመለካከቶችን እና በሴቶች ጤና ላይ ያሉ የተሳሳቱ እምነቶችን ለመስበር ከታች አንዱን ይምረጡ።',
+    eduHubDescPregBirth: 'ከእርግዝና በፊት፣ እርግዝና እና ወሊድ',
+    eduHubDescPostpartum: 'ከወሊድ በኋላ ማገገም፣ የሰውነት ለውጦች እና ድጋፍ',
+    eduHubDescLoss: 'የፅንስ መጨንገፍ እና ልጅን የማጣት እንክብካቤ',
+    eduHubDescSexualHealth: 'ጥበቃ፣ ፈቃደኝነት እና የአባላዘር በሽታዎች ትምህርት',
+    eduHubDescDiseasesInjuries: 'ዕጢ (ፋይብሮይድ)፣ ፊስቱላ፣ የማህፀን መውረድ፣ ግርዛት እና ሥር የሰደዱ ችግሮች',
+    eduHubDescStigmas: 'ስለ ሰውነታችን ያሉ አፈ ታሪኮችን፣ እፍረትን እና  taboo ማስወገድ',
+    eduHubDescWorldview: 'ዓለም አቀፍ የሴቶች ጤና ተሞክሮዎች እና ባህላዊ እይታዎች'
+  },
+  ku: {
+    eduBtnPregBirthPostpartumHub: 'دووگیانی، منداڵبوون و دوای منداڵبوون',
+    eduBtnSexualHealthConditionsHub: 'تەندروستی سێکسی، نەخۆشی و برینەکان',
+    eduBtnWorldviewStigmasHub: 'جیهانبینی و شەرمە کۆمەڵایەتییەکان',
+    eduSubPregBirthPostpartumHub:
+      'بەشێک لە خوارەوە هەڵبژێرە بۆ زانیاری لەسەر دووگیانی، منداڵبوون، چاکبوونەوەی دوای منداڵبوون یان پشتگیری لەدەستدانی کۆرپە.',
+    eduSubSexualHealthConditionsHub:
+      'بەشێک لە خوارەوە هەڵبژێرە بۆ تەندروستی سێکسی یان نەخۆشی و برینەکانی کۆئەندامی زاوزێ.',
+    eduSubWorldviewStigmasHub:
+      'بەشێک لە خوارەوە هەڵبژێرە بۆ تێڕوانینی کولتووری و شکاندنی تابۆکان لە تەندروستی ژناندا.',
+    eduHubDescPregBirth: 'پێش دووگیانی، دووگیانی و منداڵبوون',
+    eduHubDescPostpartum: 'چاکبوونەوە، گۆڕانکارییەکانی جەستە و پشتگیری دوای منداڵبوون',
+    eduHubDescLoss: 'لەبارچوون و چاودێری لەدەستدانی منداڵ',
+    eduHubDescSexualHealth: 'پاراستن، ڕەزامەندی و هۆشیاری نەخۆشییە سێکسییەکان',
+    eduHubDescDiseasesInjuries: 'گرێی منداڵدان، فیستولا، دابەزینی منداڵدان و خەتەنەکردن',
+    eduHubDescStigmas: 'شکاندنی ئەفسانە و شەرم و تابۆکان دەربارەی جەستەمان',
+    eduHubDescWorldview: 'ئەزموونەکانی تەندروستی ژنان لە جیهاندا و تێڕوانینی کولتووری'
+  },
+  bal: {
+    eduBtnPregBirthPostpartumHub: 'حمل، زچگی ءُ چہ زچگی ءَ رند',
+    eduBtnSexualHealthConditionsHub: 'جنسی جان دراہی، نادراہی ءُ ٹپّ',
+    eduBtnWorldviewStigmasHub: 'جہانی لیکہ ءُ چاگردی شرم',
+    eduSubPregBirthPostpartumHub:
+      'حمل، زچگی، چہ زچگی ءَ رند دراہ بوگ یا زہگ ءِ تاوان ءِ کمک ءِ واستہ چیرءِ یک بھرے گچین کن ات۔',
+    eduSubSexualHealthConditionsHub:
+      'جنسی جان دراہی یا زچگی ءِ نادراہی ءُ ٹپّانی بابت ءَ زانگ ءِ واستہ چیرءِ یک بھرے گچین کن ات۔',
+    eduSubWorldviewStigmasHub:
+      'ربیدگی لیکہ ءُ جنینانی جان دراہی ءِ باروا ردیں گپانی پروشگ ءِ واستہ یک بھرے گچین کن ات۔',
+    eduHubDescPregBirth: 'حمل ءَ چہ پیسر، حمل ءُ زچگی',
+    eduHubDescPostpartum: 'زچگی ءَ چہ رند دراہ بوگ، جان ءِ مٹّی ءُ کمک',
+    eduHubDescLoss: 'حمل ءِ زیان بوگ ءُ زہگ ءِ گم ءِ کمک',
+    eduHubDescSexualHealth: 'پہازگ، رضا ءُ جنسی نادراہیانی زانت',
+    eduHubDescDiseasesInjuries: 'رسولی، فسٹولا، رحم ءِ ایر کپگ ءُ کوہنیں نادراہی',
+    eduHubDescStigmas: 'مئے جان ءِ باروا ردیں گپ ءُ شرم ءِ ہلاس کنگ',
+    eduHubDescWorldview: 'جہان ءِ جنینانی جان دراہی ءِ تجربہ ءُ ربیدگی لیکہ'
+  }
+};
+
 for (const [langCode, dict] of Object.entries(MATERNAL_CHOICE_BY_LANG)) {
+  if (UI_TEXT[langCode]) {
+    Object.assign(UI_TEXT[langCode], dict);
+  }
+}
+
+for (const [langCode, dict] of Object.entries(COMBINED_HUB_BY_LANG)) {
   if (UI_TEXT[langCode]) {
     Object.assign(UI_TEXT[langCode], dict);
   }

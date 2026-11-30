@@ -10,93 +10,93 @@ import {
   resolveUserLanguageChoice1,
   isRtlLanguage,
   cleanBackLabel
-} from './data/translations.js?v=360';
-import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=360';
-import { AGE_SPECIFIC_ISSUES, getEducationTopicIssues } from './data/healthContent.js?v=360';
-import { fetchLiveCentersNearPoint, isInvalidFacilityName } from './data/liveOverpassDiscovery.js?v=360';
-import { getImmediateCrisisInfoForArea } from './data/emergencyHotlinesByArea.js?v=360';
+} from './data/translations.js?v=361';
+import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=361';
+import { AGE_SPECIFIC_ISSUES, getEducationTopicIssues } from './data/healthContent.js?v=361';
+import { fetchLiveCentersNearPoint, isInvalidFacilityName } from './data/liveOverpassDiscovery.js?v=361';
+import { getImmediateCrisisInfoForArea } from './data/emergencyHotlinesByArea.js?v=361';
 import {
   resolveUserNationVariables,
   getBeingAWomanContent,
   NATION_TO_DEMONYM_MAP
-} from './data/beingAWomanData.js?v=360';
+} from './data/beingAWomanData.js?v=361';
 
 // Import individual Page Components from src/pages/
-import FemPowHerPreloader from './pages/FemPowHerPreloader.js?v=360';
-import FemPowHerPreBoardingAPage from './pages/FemPowHerPreBoardingAPage.js?v=360';
-import NewUserPage from './pages/NewUserPage.js?v=360';
-import SignInPage from './pages/SignInPage.js?v=360';
-import AnonPage1 from './pages/AnonPage1.js?v=360';
-import TOTAL_ANON_CONFIG from './pages/TotalAnon.js?v=360';
-import FemPowHerPreBoardingBPage from './pages/FemPowHerPreBoardingBPage.js?v=360';
-import MapLegend1 from './pages/MapLegend1.js?v=360';
-import DatabasePage1 from './pages/DatabasePage1.js?v=360';
-import MyBodyandHealthHomePage1 from './pages/MyBodyandHealthHomePage1.js?v=360';
-import { findClosestGeoPlace } from './pages/SmartSearchBtn1.js?v=360';
-import MyBodyHomePage from './pages/MyBodyHomePage.js?v=360';
-import FamilyPlanningHomePage1 from './pages/FamilyPlanningHomePage1.js?v=360';
-import PregnancyAndBirthHomePage from './pages/PregnancyAndBirthHomePage.js?v=360';
-import PregnancyHomePage from './pages/PregnancyHomePage.js?v=360';
-import PreConceptionHomePage from './pages/PreConceptionHomePage.js?v=360';
-import ThinkingAboutBabyHomePage from './pages/ThinkingAboutBabyHomePage.js?v=360';
-import TryingToHaveBabyHomePage from './pages/TryingToHaveBabyHomePage.js?v=360';
-import HardTimeGettingPregnantHomePage from './pages/HardTimeGettingPregnantHomePage.js?v=360';
-import FeelingGoodPregHomePage from './pages/FeelingGoodPregHomePage.js?v=360';
-import QuestionsPregHomePage from './pages/QuestionsPregHomePage.js?v=360';
-import HardTimePregHomePage from './pages/HardTimePregHomePage.js?v=360';
-import ChildbirthHomePage from './pages/ChildbirthHomePage.js?v=360';
-import PostpartumHomePage from './pages/PostpartumHomePage.js?v=360';
-import MiscarriageHomePage from './pages/MiscarriageHomePage.js?v=360';
-import LossOfAChildHomePage from './pages/LossOfAChildHomePage.js?v=360';
-import PregnancyAfterLossHomePage from './pages/PregnancyAfterLossHomePage.js?v=360';
-import MenopauseHomePage from './pages/MenopauseHomePage.js?v=360';
-import WhatIsMenopauseHomePage from './pages/WhatIsMenopauseHomePage.js?v=360';
-import StartingMenopauseHomePage from './pages/StartingMenopauseHomePage.js?v=360';
-import HardTimeMenopauseHomePage from './pages/HardTimeMenopauseHomePage.js?v=360';
-import AfterMenopauseHomePage from './pages/AfterMenopauseHomePage.js?v=360';
-import MenstrualCycleHomePage from './pages/MenstrualCycleHomePage.js?v=360';
-import FirstPeriodHomePage from './pages/FirstPeriodHomePage.js?v=360';
-import MyCycleSubHomePage from './pages/MyCycleSubHomePage.js?v=360';
-import FertilityAndMyCycleHomePage1 from './pages/FertilityAndMyCycleHomePage1.js?v=360';
-import InteractiveCalendarHomePage1 from './pages/InteractiveCalendarHomePage1.js?v=360';
-import CalendarSettingsHomePage1 from './pages/CalendarSettingsHomePage1.js?v=360';
+import FemPowHerPreloader from './pages/FemPowHerPreloader.js?v=361';
+import FemPowHerPreBoardingAPage from './pages/FemPowHerPreBoardingAPage.js?v=361';
+import NewUserPage from './pages/NewUserPage.js?v=361';
+import SignInPage from './pages/SignInPage.js?v=361';
+import AnonPage1 from './pages/AnonPage1.js?v=361';
+import TOTAL_ANON_CONFIG from './pages/TotalAnon.js?v=361';
+import FemPowHerPreBoardingBPage from './pages/FemPowHerPreBoardingBPage.js?v=361';
+import MapLegend1 from './pages/MapLegend1.js?v=361';
+import DatabasePage1 from './pages/DatabasePage1.js?v=361';
+import MyBodyandHealthHomePage1 from './pages/MyBodyandHealthHomePage1.js?v=361';
+import { findClosestGeoPlace } from './pages/SmartSearchBtn1.js?v=361';
+import MyBodyHomePage from './pages/MyBodyHomePage.js?v=361';
+import FamilyPlanningHomePage1 from './pages/FamilyPlanningHomePage1.js?v=361';
+import PregnancyAndBirthHomePage from './pages/PregnancyAndBirthHomePage.js?v=361';
+import PregnancyHomePage from './pages/PregnancyHomePage.js?v=361';
+import PreConceptionHomePage from './pages/PreConceptionHomePage.js?v=361';
+import ThinkingAboutBabyHomePage from './pages/ThinkingAboutBabyHomePage.js?v=361';
+import TryingToHaveBabyHomePage from './pages/TryingToHaveBabyHomePage.js?v=361';
+import HardTimeGettingPregnantHomePage from './pages/HardTimeGettingPregnantHomePage.js?v=361';
+import FeelingGoodPregHomePage from './pages/FeelingGoodPregHomePage.js?v=361';
+import QuestionsPregHomePage from './pages/QuestionsPregHomePage.js?v=361';
+import HardTimePregHomePage from './pages/HardTimePregHomePage.js?v=361';
+import ChildbirthHomePage from './pages/ChildbirthHomePage.js?v=361';
+import PostpartumHomePage from './pages/PostpartumHomePage.js?v=361';
+import MiscarriageHomePage from './pages/MiscarriageHomePage.js?v=361';
+import LossOfAChildHomePage from './pages/LossOfAChildHomePage.js?v=361';
+import PregnancyAfterLossHomePage from './pages/PregnancyAfterLossHomePage.js?v=361';
+import MenopauseHomePage from './pages/MenopauseHomePage.js?v=361';
+import WhatIsMenopauseHomePage from './pages/WhatIsMenopauseHomePage.js?v=361';
+import StartingMenopauseHomePage from './pages/StartingMenopauseHomePage.js?v=361';
+import HardTimeMenopauseHomePage from './pages/HardTimeMenopauseHomePage.js?v=361';
+import AfterMenopauseHomePage from './pages/AfterMenopauseHomePage.js?v=361';
+import MenstrualCycleHomePage from './pages/MenstrualCycleHomePage.js?v=361';
+import FirstPeriodHomePage from './pages/FirstPeriodHomePage.js?v=361';
+import MyCycleSubHomePage from './pages/MyCycleSubHomePage.js?v=361';
+import FertilityAndMyCycleHomePage1 from './pages/FertilityAndMyCycleHomePage1.js?v=361';
+import InteractiveCalendarHomePage1 from './pages/InteractiveCalendarHomePage1.js?v=361';
+import CalendarSettingsHomePage1 from './pages/CalendarSettingsHomePage1.js?v=361';
 import {
   loadUserCycleCalendarState,
   setAuthenticatedCycleUserPassword,
   clearAnonymousCycleSession,
   createBlankCycleCalendarState,
   hashAccountCredential
-} from './data/cycleCalendarData.js?v=360';
-import PainfulPeriodsHomePage from './pages/PainfulPeriodsHomePage.js?v=360';
-import PeriodStoppedHomePage from './pages/PeriodStoppedHomePage.js?v=360';
-import SexualHealthHomePage from './pages/SexualHealthHomePage.js?v=360';
-import STDMenuHomePage from './pages/STDMenuHomePage.js?v=360';
-import WhatAreSTDsHomePage1 from './pages/WhatAreSTDsHomePage1.js?v=360';
-import ThinkIHaveSTDHomePage1 from './pages/ThinkIHaveSTDHomePage1.js?v=360';
-import JustDiagnosedSTDHomePage1 from './pages/JustDiagnosedSTDHomePage1.js?v=360';
-import TypesOfSTDsHomePage1 from './pages/TypesOfSTDsHomePage1.js?v=360';
-import STDsAndPregnancyHomePage1 from './pages/STDsAndPregnancyHomePage1.js?v=360';
-import TrichomonasHomePage1 from './pages/TrichomonasHomePage1.js?v=360';
-import HPVHomePage1 from './pages/HPVHomePage1.js?v=360';
-import ChlamydiaHomePage1 from './pages/ChlamydiaHomePage1.js?v=360';
-import GonorrheaHomePage1 from './pages/GonorrheaHomePage1.js?v=360';
-import HepatitisBHomePage1 from './pages/HepatitisBHomePage1.js?v=360';
-import GenitalHerpesHomePage1 from './pages/GenitalHerpesHomePage1.js?v=360';
-import HIVHomePage1 from './pages/HIVHomePage1.js?v=360';
-import SyphilisHomePage1 from './pages/SyphilisHomePage1.js?v=360';
-import FistulasHomePage1 from './pages/FistulasHomePage1.js?v=360';
-import FibroidsHomePage1 from './pages/FibroidsHomePage1.js?v=360';
-import ProlapseHomePage1 from './pages/ProlapseHomePage1.js?v=360';
-import FGMHomePage1 from './pages/FGMHomePage1.js?v=360';
-import AbortionsHomePage1 from './pages/AbortionsHomePage1.js?v=360';
-import StigmasInWomensHealthHomePage1 from './pages/StigmasInWomensHealthHomePage1.js?v=360';
-import ForALovedOneHomePage from './pages/ForALovedOneHomePage.js?v=360';
-import ForMeHomePage from './pages/ForMeHomePage.js?v=360';
-import DiseasesAndInjuriesHomePage from './pages/DiseasesAndInjuriesHomePage.js?v=360';
-import WorldviewHomePage from './pages/WorldviewHomePage.js?v=360';
-import BeingAWomanInHomePage from './pages/BeingAWomanInHomePage.js?v=360';
-import AnonBeingAWomanWorldViewPage from './pages/AnonBeingAWomanWorldViewPage.js?v=360';
-import YourProfileHomePage1 from './pages/YourProfileHomePage1.js?v=360';
+} from './data/cycleCalendarData.js?v=361';
+import PainfulPeriodsHomePage from './pages/PainfulPeriodsHomePage.js?v=361';
+import PeriodStoppedHomePage from './pages/PeriodStoppedHomePage.js?v=361';
+import SexualHealthHomePage from './pages/SexualHealthHomePage.js?v=361';
+import STDMenuHomePage from './pages/STDMenuHomePage.js?v=361';
+import WhatAreSTDsHomePage1 from './pages/WhatAreSTDsHomePage1.js?v=361';
+import ThinkIHaveSTDHomePage1 from './pages/ThinkIHaveSTDHomePage1.js?v=361';
+import JustDiagnosedSTDHomePage1 from './pages/JustDiagnosedSTDHomePage1.js?v=361';
+import TypesOfSTDsHomePage1 from './pages/TypesOfSTDsHomePage1.js?v=361';
+import STDsAndPregnancyHomePage1 from './pages/STDsAndPregnancyHomePage1.js?v=361';
+import TrichomonasHomePage1 from './pages/TrichomonasHomePage1.js?v=361';
+import HPVHomePage1 from './pages/HPVHomePage1.js?v=361';
+import ChlamydiaHomePage1 from './pages/ChlamydiaHomePage1.js?v=361';
+import GonorrheaHomePage1 from './pages/GonorrheaHomePage1.js?v=361';
+import HepatitisBHomePage1 from './pages/HepatitisBHomePage1.js?v=361';
+import GenitalHerpesHomePage1 from './pages/GenitalHerpesHomePage1.js?v=361';
+import HIVHomePage1 from './pages/HIVHomePage1.js?v=361';
+import SyphilisHomePage1 from './pages/SyphilisHomePage1.js?v=361';
+import FistulasHomePage1 from './pages/FistulasHomePage1.js?v=361';
+import FibroidsHomePage1 from './pages/FibroidsHomePage1.js?v=361';
+import ProlapseHomePage1 from './pages/ProlapseHomePage1.js?v=361';
+import FGMHomePage1 from './pages/FGMHomePage1.js?v=361';
+import AbortionsHomePage1 from './pages/AbortionsHomePage1.js?v=361';
+import StigmasInWomensHealthHomePage1 from './pages/StigmasInWomensHealthHomePage1.js?v=361';
+import ForALovedOneHomePage from './pages/ForALovedOneHomePage.js?v=361';
+import ForMeHomePage from './pages/ForMeHomePage.js?v=361';
+import DiseasesAndInjuriesHomePage from './pages/DiseasesAndInjuriesHomePage.js?v=361';
+import WorldviewHomePage from './pages/WorldviewHomePage.js?v=361';
+import BeingAWomanInHomePage from './pages/BeingAWomanInHomePage.js?v=361';
+import AnonBeingAWomanWorldViewPage from './pages/AnonBeingAWomanWorldViewPage.js?v=361';
+import YourProfileHomePage1 from './pages/YourProfileHomePage1.js?v=361';
 
 const h = React.createElement;
 
@@ -383,7 +383,7 @@ export default function App() {
       setCustomTranslatedUi(null);
       return;
     }
-    const cacheKey = `fempowher_ai_ui_v133_${tlTarget}`;
+    const cacheKey = `fempowher_ai_ui_v361_${tlTarget}`;
     try {
       const cached = localStorage.getItem(cacheKey);
       if (cached) {
@@ -526,6 +526,19 @@ export default function App() {
       'stigmasYouAreNotAloneCaps',
       'cycleBtnFertilityAndMyCycle',
       'eduBtnWorldview',
+      'eduBtnPregBirthPostpartumHub',
+      'eduBtnSexualHealthConditionsHub',
+      'eduBtnWorldviewStigmasHub',
+      'eduSubPregBirthPostpartumHub',
+      'eduSubSexualHealthConditionsHub',
+      'eduSubWorldviewStigmasHub',
+      'eduHubDescPregBirth',
+      'eduHubDescPostpartum',
+      'eduHubDescLoss',
+      'eduHubDescSexualHealth',
+      'eduHubDescDiseasesInjuries',
+      'eduHubDescStigmas',
+      'eduHubDescWorldview',
       'eduBtnWomensHealthNews',
       'eduBackToTable',
       'profileTitle',
@@ -2123,11 +2136,17 @@ export default function App() {
       : currentRegion.nameEn && !currentRegion.nameEn.includes('Total Anon')
       ? currentRegion.nameEn
       : 'Your Country';
+  const trUi = (key, fallback) => {
+    if (UserLanguageChoice1 && typeof UserLanguageChoice1.translate === 'function') {
+      return UserLanguageChoice1.translate(key, t[key] || fallback);
+    }
+    return t[key] || fallback;
+  };
   const educationTableButtons = [
     {
       id: 'my-body',
       page: 'MyBodyHomePage',
-      label: t.eduBtnMyBody || 'My Body',
+      label: trUi('eduBtnMyBody', 'My Body'),
       fullWidth: true,
       ombreRow: 0,
       background: 'linear-gradient(135deg, #6E0926 0%, #8C0F33 100%)'
@@ -2135,7 +2154,7 @@ export default function App() {
     {
       id: 'family-planning',
       page: 'FamilyPlanningHomePage1',
-      label: t.eduBtnFamilyPlanning || 'My Future',
+      label: trUi('eduBtnFamilyPlanning', 'My Future'),
       fullWidth: true,
       ombreRow: 1,
       background: 'linear-gradient(135deg, #860E31 0%, #A41541 100%)'
@@ -2143,42 +2162,42 @@ export default function App() {
     {
       id: 'menstrual-cycle',
       page: 'MenstrualCycleHomePage',
-      label: t.eduBtnMenstrualCycle || 'Menstrual Cycle',
+      label: trUi('eduBtnMenstrualCycle', 'Menstrual Cycle'),
       ombreRow: 2,
       background: 'linear-gradient(135deg, #9F133A 0%, #BD2051 100%)'
     },
     {
       id: 'abortions',
       page: 'AbortionsHomePage1',
-      label: t.eduBtnAbortions || 'Maternal Autonomy',
+      label: trUi('eduBtnAbortions', 'Maternal Autonomy'),
       ombreRow: 2,
       background: 'linear-gradient(135deg, #9F133A 0%, #BD2051 100%)'
     },
     {
       id: 'pregnancy-birth-postpartum-hub',
       page: 'PregnancyBirthPostpartumLossHubPage',
-      label: t.eduBtnPregBirthPostpartumHub || 'Pregnancy, Birth & Postpartum',
+      label: trUi('eduBtnPregBirthPostpartumHub', 'Pregnancy, Birth & Postpartum'),
       ombreRow: 3,
       background: 'linear-gradient(135deg, #B91E4E 0%, #D6376B 100%)'
     },
     {
       id: 'sexual-health-conditions-hub',
       page: 'SexualHealthAndConditionsHubPage',
-      label: t.eduBtnSexualHealthConditionsHub || 'Sexual Health, Conditions & Injuries',
+      label: trUi('eduBtnSexualHealthConditionsHub', 'Sexual Health, Conditions & Injuries'),
       ombreRow: 3,
       background: 'linear-gradient(135deg, #B91E4E 0%, #D6376B 100%)'
     },
     {
       id: 'menopause',
       page: 'MenopauseHomePage',
-      label: t.eduBtnMenopause || 'Menopause',
+      label: trUi('eduBtnMenopause', 'Menopause'),
       ombreRow: 4,
       background: 'linear-gradient(135deg, #CF366C 0%, #EA689A 100%)'
     },
     {
       id: 'worldview-stigmas-hub',
       page: 'WorldviewAndStigmasHubPage',
-      label: t.eduBtnWorldviewStigmasHub || 'Worldview & Stigmas',
+      label: trUi('eduBtnWorldviewStigmasHub', 'Worldview & Stigmas'),
       ombreRow: 4,
       background: 'linear-gradient(135deg, #CF366C 0%, #EA689A 100%)'
     }
@@ -3177,30 +3196,31 @@ export default function App() {
           if (educationPage === 'PregnancyBirthPostpartumLossHubPage') {
             return renderCombinedEducationHubPage({
               hubId: 'PregnancyBirthPostpartumLossHubPage',
-              hubTitle: t.eduBtnPregBirthPostpartumHub || 'Pregnancy, Birth & Postpartum',
-              hubSubtitle:
-                t.eduSubPregBirthPostpartumHub ||
-                'Choose a section below to explore pregnancy, childbirth, postpartum recovery, or pregnancy and child loss support.',
+              hubTitle: trUi('eduBtnPregBirthPostpartumHub', 'Pregnancy, Birth & Postpartum'),
+              hubSubtitle: trUi(
+                'eduSubPregBirthPostpartumHub',
+                'Choose a section below to explore pregnancy, childbirth, postpartum recovery, or pregnancy and child loss support.'
+              ),
               buttons: [
                 {
                   id: 'pregnancy-and-birth',
                   page: 'PregnancyAndBirthHomePage',
-                  label: t.eduBtnPregnancyAndBirth || 'Pregnancy & Birth',
-                  desc: 'Pre-Conception, Pregnancy & Childbirth',
+                  label: trUi('eduBtnPregnancyAndBirth', 'Pregnancy & Birth'),
+                  desc: trUi('eduHubDescPregBirth', 'Pre-Conception, Pregnancy & Childbirth'),
                   shade: 'standard'
                 },
                 {
                   id: 'postpartum',
                   page: 'PostpartumHomePage',
-                  label: t.eduBtnPostpartum || 'Postpartum',
-                  desc: 'Healing, body changes & support after birth',
+                  label: trUi('eduBtnPostpartum', 'Postpartum'),
+                  desc: trUi('eduHubDescPostpartum', 'Healing, body changes & support after birth'),
                   shade: 'standard'
                 },
                 {
                   id: 'loss-of-a-child',
                   page: 'LossOfAChildHomePage',
-                  label: t.eduBtnLossOfChild || 'Loss',
-                  desc: 'Miscarriage, pregnancy loss & child loss care',
+                  label: trUi('eduBtnLossOfChild', 'Loss'),
+                  desc: trUi('eduHubDescLoss', 'Miscarriage, pregnancy loss & child loss care'),
                   shade: 'lighter'
                 }
               ]
@@ -3210,23 +3230,24 @@ export default function App() {
           if (educationPage === 'SexualHealthAndConditionsHubPage') {
             return renderCombinedEducationHubPage({
               hubId: 'SexualHealthAndConditionsHubPage',
-              hubTitle: t.eduBtnSexualHealthConditionsHub || 'Sexual Health, Conditions & Injuries',
-              hubSubtitle:
-                t.eduSubSexualHealthConditionsHub ||
-                'Choose a section below to explore sexual health, STDs/STIs, or reproductive health conditions and injuries.',
+              hubTitle: trUi('eduBtnSexualHealthConditionsHub', 'Sexual Health, Conditions & Injuries'),
+              hubSubtitle: trUi(
+                'eduSubSexualHealthConditionsHub',
+                'Choose a section below to explore sexual health, STDs/STIs, or reproductive health conditions and injuries.'
+              ),
               buttons: [
                 {
                   id: 'sexual-health',
                   page: 'SexualHealthHomePage',
-                  label: t.eduBtnSexualHealth || 'Sexual Health',
-                  desc: 'Protection, consent, pleasure & STI/STD education',
+                  label: trUi('eduBtnSexualHealth', 'Sexual Health'),
+                  desc: trUi('eduHubDescSexualHealth', 'Protection, consent, pleasure & STI/STD education'),
                   shade: 'standard'
                 },
                 {
                   id: 'diseases-injuries',
                   page: 'DiseasesAndInjuriesHomePage',
-                  label: t.eduBtnDiseasesInjuries || 'Reproductive Health Diseases & Injuries',
-                  desc: 'Fibroids, fistulas, prolapse, FGM & chronic conditions',
+                  label: trUi('eduBtnDiseasesInjuries', 'Reproductive Health Diseases & Injuries'),
+                  desc: trUi('eduHubDescDiseasesInjuries', 'Fibroids, fistulas, prolapse, FGM & chronic conditions'),
                   shade: 'darker'
                 }
               ]
@@ -3236,23 +3257,24 @@ export default function App() {
           if (educationPage === 'WorldviewAndStigmasHubPage') {
             return renderCombinedEducationHubPage({
               hubId: 'WorldviewAndStigmasHubPage',
-              hubTitle: t.eduBtnWorldviewStigmasHub || 'Worldview & Stigmas',
-              hubSubtitle:
-                t.eduSubWorldviewStigmasHub ||
-                "Choose a section below to explore cultural perspectives, global traditions, and breaking stigmas in women's health.",
+              hubTitle: trUi('eduBtnWorldviewStigmasHub', 'Worldview & Stigmas'),
+              hubSubtitle: trUi(
+                'eduSubWorldviewStigmasHub',
+                "Choose a section below to explore cultural perspectives, global traditions, and breaking stigmas in women's health."
+              ),
               buttons: [
                 {
                   id: 'stigmas-in-womens-health',
                   page: 'StigmasInWomensHealthHomePage1',
-                  label: t.eduBtnStigmasInWomensHealth || "Stigmas in Women's Health",
-                  desc: 'Unpacking myths, shame & taboos around our bodies',
+                  label: trUi('eduBtnStigmasInWomensHealth', "Stigmas in Women's Health"),
+                  desc: trUi('eduHubDescStigmas', 'Unpacking myths, shame & taboos around our bodies'),
                   shade: 'lighter'
                 },
                 {
                   id: 'worldview',
                   page: 'WorldviewHomePage',
-                  label: t.eduBtnWorldview || 'Worldview',
-                  desc: 'Global womens health experiences & cultural perspectives',
+                  label: trUi('eduBtnWorldview', 'Worldview'),
+                  desc: trUi('eduHubDescWorldview', "Global women's health experiences & cultural perspectives"),
                   shade: 'darker'
                 }
               ]

@@ -1,9 +1,9 @@
 import React, { useState } from 'https://esm.sh/react@18.3.1';
-import { isRtlLanguage } from '../data/translations.js?v=364';
+import { isRtlLanguage } from '../data/translations.js?v=365';
 import {
   renderGearHeartIcon,
   isAnonymousCycleUser
-} from '../data/cycleCalendarData.js?v=364';
+} from '../data/cycleCalendarData.js?v=365';
 
 const h = React.createElement;
 

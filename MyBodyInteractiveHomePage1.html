@@ -534,7 +534,7 @@
               id="HowItMayLookWidget1"
               data-piece-name="HowItMayLookWidget1"
               data-style-name="HowItLooksStyle1"
-              class="relative w-full min-h-[450px] sm:min-h-[510px] bg-white rounded-[32px] border-2 border-[#2B2235] shadow-sm overflow-hidden flex flex-col justify-between transition-all"
+              class="relative w-full min-h-[410px] sm:min-h-[445px] bg-white rounded-[32px] border-2 border-[#2B2235] shadow-sm overflow-hidden flex flex-col justify-between transition-all"
             ></div>
           </div>
         </div>
@@ -4905,36 +4905,79 @@
         id: 'std_genital_herpes',
         filterLabel: 'Genital Herpes',
         filterDotColor: '#DBEAFE',
+        filterDotBorderColor: '#64748B',
         pages: [
           {
             id: 'vagina',
             tabLabel: 'VAGINA',
             subtitle: 'on my vagina.',
             color: '#3B36A8',       // Deep Royal Indigo (Ombre Stop 1)
-            dotColor: '#3B36A8',
+            dotColor: '#DBEAFE',    // Light Blue indicator dot for Genital Herpes
             calloutTitle: 'Grouped Blisters',
             calloutRedLine: 'May be red, itchy, tender, or fluid-filled',
-            calloutExplanation: 'Small clusters of painful fluid-filled blisters or shallow sores on the outer or inner vaginal skin and lower perineum that crust over and heal.'
+            calloutExplanation: 'Small clusters of painful fluid-filled blisters or shallow sores on the outer or inner vaginal skin and lower perineum that crust over and heal.',
+            signs: [
+              {
+                id: 'herpes_vagina_grouped_blisters',
+                title: 'Grouped Blisters',
+                redLine: 'May be red, itchy, tender, or fluid-filled',
+                explanation: 'Small clusters of painful fluid-filled blisters or shallow sores on the outer or inner vaginal skin and lower perineum that crust over and heal.',
+                dotColor: '#DBEAFE',
+                dotBorderColor: '#64748B',
+                dotX: 48.2,
+                dotY: 25.0,
+                calloutX: 56.4,
+                calloutY: 18.2
+              }
+            ]
           },
           {
             id: 'lips',
             tabLabel: 'LIPS',
             subtitle: 'on my lips.',
             color: '#2B7CD3',       // Ocean Blue (Ombre Stop 2)
-            dotColor: '#2B7CD3',
+            dotColor: '#DBEAFE',    // Light Blue indicator dot for Genital Herpes
             calloutTitle: 'Lip Sore',
             calloutRedLine: 'May be red, tingling, itchy, or crusted',
-            calloutExplanation: 'A small cluster of tingling blisters or a fever blister on the border of the lip that opens into a shallow sore before healing.'
+            calloutExplanation: 'A small cluster of tingling blisters or a fever blister on the border of the lip that opens into a shallow sore before healing.',
+            signs: [
+              {
+                id: 'herpes_lips_sore',
+                title: 'Lip Sore',
+                redLine: 'May be red, tingling, itchy, or crusted',
+                explanation: 'A small cluster of tingling blisters or a fever blister on the border of the lip that opens into a shallow sore before healing.',
+                dotColor: '#DBEAFE',
+                dotBorderColor: '#64748B',
+                dotX: 52.8,
+                dotY: 31.2,
+                calloutX: 56.4,
+                calloutY: 18.2
+              }
+            ]
           },
           {
             id: 'male_anatomy',
             tabLabel: 'MALE ANATOMY',
             subtitle: 'on male anatomy.',
             color: '#19C4B8',       // Aqua Teal (Ombre Stop 3)
-            dotColor: '#19C4B8',
+            dotColor: '#DBEAFE',    // Light Blue indicator dot for Genital Herpes
             calloutTitle: 'Grouped Blisters',
             calloutRedLine: 'May be red, itchy, tender, or fluid-filled',
-            calloutExplanation: 'Small grouped blisters or shallow red sores on the skin that can feel tender or itchy before healing.'
+            calloutExplanation: 'Small grouped blisters or shallow red sores on the skin that can feel tender or itchy before healing.',
+            signs: [
+              {
+                id: 'herpes_male_grouped_blisters',
+                title: 'Grouped Blisters',
+                redLine: 'May be red, itchy, tender, or fluid-filled',
+                explanation: 'Small grouped blisters or shallow red sores on the skin that can feel tender or itchy before healing.',
+                dotColor: '#DBEAFE',
+                dotBorderColor: '#64748B',
+                dotX: 45.4,
+                dotY: 32.0,
+                calloutX: 56.4,
+                calloutY: 18.2
+              }
+            ]
           }
         ]
       }
@@ -4943,6 +4986,7 @@
     const howItLooksWidgetState = {
       activePageIdx: 0,
       isCalloutDropdownOpen: false,
+      openSignIds: {},
       isFullScreen: false
     };
 
@@ -4950,13 +4994,19 @@
       if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
       howItLooksWidgetState.activePageIdx = pageIdx;
       howItLooksWidgetState.isCalloutDropdownOpen = false;
+      howItLooksWidgetState.openSignIds = {};
       renderHowItMayLookWidget();
     }
     window.setHowItLooksPage = setHowItLooksPage;
 
-    function toggleHowItLooksCalloutDropdown(ev) {
+    function toggleHowItLooksCalloutDropdown(signIdOrEv, maybeEv) {
+      const ev = typeof signIdOrEv === 'string' ? maybeEv : signIdOrEv;
       if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
-      howItLooksWidgetState.isCalloutDropdownOpen = !howItLooksWidgetState.isCalloutDropdownOpen;
+      if (typeof signIdOrEv === 'string' && signIdOrEv) {
+        howItLooksWidgetState.openSignIds[signIdOrEv] = !howItLooksWidgetState.openSignIds[signIdOrEv];
+      } else {
+        howItLooksWidgetState.isCalloutDropdownOpen = !howItLooksWidgetState.isCalloutDropdownOpen;
+      }
       renderHowItMayLookWidget();
     }
     window.toggleHowItLooksCalloutDropdown = toggleHowItLooksCalloutDropdown;
@@ -5011,7 +5061,6 @@
       // Returns a soft shade lighter than the vagina outer skin color (matching user's swatch drawing)
       const { r, g, b } = parseHexToRgbObj(outerHex);
       const lum = 0.299 * r + 0.587 * g + 0.114 * b;
-      // If skin tone is already very fair ivory, keep a soft warm bisque tint so the swatch is clearly visible on white
       if (lum > 228) {
         return '#F4E0CF';
       }
@@ -5025,14 +5074,34 @@
 
     function buildVaginaSurroundingSwatchAndThighLinesSVG(outerHex) {
       const swatchHex = computeSurroundingSkinHighlightHex(outerHex);
-      // Organic tilted brush-stroke highlight swatch behind the vagina + thin curved inner-thigh transition lines on left & right (matching user's drawing)
+      // Organic tilted brush-stroke highlight swatch behind the vagina + subtle anatomical pelvic/mons pubis & perineal contour lines (from user's Circular Anatomical SVG) + thin curved inner-thigh transition lines on left & right
       return `
         <g class="vagina-surrounding-skin-swatch">
           <!-- Multi-stroke organic angled highlight swatch (a shade lighter than vagina outer skin tone) -->
           <path
-            d="M -39 -15 C -43 -18, -32 -25, -14 -29 L 25 -37 C 37 -39, 41 -33, 34 -29 L 39 -27 C 46 -25, 44 -18, 37 -16 L 42 -13 C 48 -10, 46 -3, 38 -1 L 41 3 C 47 7, 44 14, 35 16 L 37 20 C 42 24, 37 30, 26 32 L 15 35 C 9 37, 5 41, -3 41 C -9 41, -13 38, -21 37 L -30 35 C -38 33, -40 27, -33 24 L -37 20 C -43 17, -41 10, -34 8 L -39 3 C -45 -1, -41 -7, -33 -9 Z"
+            d="M -39 -15 C -43 -18, -32 -25, -14 -29 L 25 -35 C 37 -37, 41 -32, 34 -28 L 39 -26 C 46 -24, 44 -18, 37 -16 L 42 -13 C 48 -10, 46 -3, 38 -1 L 41 3 C 47 7, 44 14, 35 16 L 37 20 C 42 24, 37 30, 26 32 L 15 34.5 C 9 36, 5 39, -3 39 C -9 39, -13 37, -21 36 L -30 34 C -38 32, -40 27, -33 24 L -37 20 C -43 17, -41 10, -34 8 L -39 3 C -45 -1, -41 -7, -33 -9 Z"
             fill="${swatchHex}"
             stroke="none"
+          />
+          <!-- Subtle Mons Pubis & Pelvic Contour Arc (from Circular Anatomical SVG) to show 3D rounded skin curvature -->
+          <path
+            d="M -22 -30.5 Q 0 -25.5 22 -30.5"
+            fill="none"
+            stroke="#2B1B17"
+            stroke-width="0.55"
+            stroke-linecap="round"
+            stroke-opacity="0.32"
+          />
+          <!-- Subtle Perineal Lower Contour Line (from Circular Anatomical SVG) -->
+          <line
+            x1="0"
+            y1="31.2"
+            x2="0"
+            y2="36.2"
+            stroke="#2B1B17"
+            stroke-width="0.55"
+            stroke-linecap="round"
+            stroke-opacity="0.35"
           />
           <!-- Thin curved contour lines showing the groin-to-inner-thigh boundary on left and right -->
           <path
@@ -5055,78 +5124,107 @@
       `;
     }
 
-    function buildHighVisibilityGroupedBlistersSVG(cx, cy, scale, bgSkinHex) {
-      // Computes skin-tone luminance so blisters adapt and pop brightly with an unmistakable glowing outline on EVERY skin tone!
+    function buildSkinContouredGroupedBlistersSVG(cx, cy, scale, bgSkinHex, contourAngleDeg = -18, uid = 'b1') {
+      // Renders anatomical, skin-contoured grouped herpes vesicles that look molded/tattooed onto the rounded 3D skin surface:
+      // - ZERO black middles and ZERO flower petals!
+      // - Features a soft erythematous (inflamed red/rose) rash flush blended into the skin along the rounded anatomical contour angle,
+      //   plus stretched oval/teardrop translucent fluid blisters with 3D curved skin highlights and adaptive skin-tone contrast!
       const { r, g, b } = parseHexToRgbObj(bgSkinHex);
       const lum = 0.299 * r + 0.587 * g + 0.114 * b;
       const isDarkOrMedSkin = lum < 162;
 
-      // On medium/dark skin: bright luminous rose-white outer glow + vivid hot-magenta/coral rim + bright pink/white centers
-      // On light/fair skin: rich crimson outer glow + vivid ruby-red rim + bright rose/white & deep burgundy centers
-      const outerGlowStroke = isDarkOrMedSkin ? '#FFF0F6' : '#881337';
-      const outerGlowWidth  = isDarkOrMedSkin ? '1.25'    : '0.95';
-      const rimStroke       = isDarkOrMedSkin ? '#FF1E56' : '#E11D48';
-      const petalFill       = isDarkOrMedSkin ? '#FDA4AF' : '#FB7185';
-      const brightFluidFill = '#FFFFFF';
-      const darkCrustFill   = isDarkOrMedSkin ? '#3B0414' : '#4C0519';
+      const rashFlushCore   = isDarkOrMedSkin ? '#FF2E63' : '#E11D48';
+      const rashFlushEdge   = isDarkOrMedSkin ? '#FB7185' : '#FDA4AF';
+      const vesicleRimCol   = isDarkOrMedSkin ? '#FF3366' : '#BE123C';
+      const vesicleOuterHalo = isDarkOrMedSkin ? 'rgba(255, 232, 240, 0.72)' : 'rgba(159, 18, 57, 0.42)';
+      const domeTopCol      = isDarkOrMedSkin ? '#FFF5F7' : '#FFF0F3';
+      const domeBaseCol     = isDarkOrMedSkin ? '#FDA4AF' : '#FB7185';
+      const gradIdRash      = `herpes-rash-flush-${uid}`;
+      const gradIdDome      = `herpes-vesicle-dome-${uid}`;
 
-      // 8 grouped irregular wavy rosette vesicles matching the user's drawn herpes cluster
+      // 8 contiguous, skin-stretched oval fluid vesicles following the curved contour of the labia / skin (no black centers!)
       const vesicles = [
-        { dx: -4.2, dy: -5.4, s: 0.92, darkCenter: false, rot: -12 },
-        { dx:  2.2, dy: -6.0, s: 0.95, darkCenter: false, rot: 18 },
-        { dx: -1.1, dy: -2.0, s: 1.05, darkCenter: true,  rot: 5 },
-        { dx:  4.6, dy: -1.6, s: 0.96, darkCenter: false, rot: -22 },
-        { dx: -5.0, dy:  1.4, s: 0.94, darkCenter: false, rot: 14 },
-        { dx:  1.5, dy:  2.2, s: 1.08, darkCenter: true,  rot: -8 },
-        { dx:  5.4, dy:  3.0, s: 0.88, darkCenter: false, rot: 25 },
-        { dx: -1.6, dy:  5.6, s: 0.95, darkCenter: false, rot: -15 }
+        { dx: -3.2, dy: -4.2, rx: 1.95, ry: 1.38, rot: -18 },
+        { dx:  1.2, dy: -4.6, rx: 2.10, ry: 1.45, rot:   8 },
+        { dx: -0.8, dy: -1.6, rx: 2.35, ry: 1.62, rot: -10 },
+        { dx:  3.4, dy: -1.5, rx: 1.95, ry: 1.38, rot:  16 },
+        { dx: -3.9, dy:  0.8, rx: 2.05, ry: 1.42, rot: -22 },
+        { dx:  0.6, dy:  1.7, rx: 2.25, ry: 1.56, rot:  -6 },
+        { dx:  4.1, dy:  1.9, rx: 1.80, ry: 1.28, rot:  20 },
+        { dx: -1.4, dy:  4.2, rx: 2.05, ry: 1.42, rot: -12 },
+        { dx:  2.0, dy:  4.4, rx: 1.75, ry: 1.25, rot:  10 }
       ];
 
-      const wavyPetalPath = 'M 0 -2.5 C 0.8 -2.8, 1.4 -1.9, 2.2 -1.8 C 2.9 -1.7, 2.8 -0.7, 2.3 0 C 2.9 0.8, 2.5 1.8, 1.7 1.9 C 1.1 2.0, 0.7 2.7, 0 2.4 C -0.8 2.8, -1.5 2.1, -2.1 1.8 C -2.8 1.5, -2.7 0.5, -2.2 -0.1 C -2.8 -0.9, -2.4 -1.9, -1.6 -2.0 C -1.0 -2.1, -0.6 -2.7, 0 -2.5 Z';
-
       const vesiclesSvg = vesicles.map(v => `
-        <g transform="translate(${v.dx}, ${v.dy}) rotate(${v.rot}) scale(${v.s})">
-          <!-- Contrasting Outer Glow Outline so every blister pops on any skin shade -->
-          <path
-            d="${wavyPetalPath}"
+        <g transform="translate(${v.dx}, ${v.dy}) rotate(${v.rot})">
+          <!-- Soft Skin-Merged Inflamed Erythematous Halo (blends blister edge into the skin while keeping high contrast) -->
+          <ellipse
+            cx="0"
+            cy="0.15"
+            rx="${(v.rx + 0.55).toFixed(2)}"
+            ry="${(v.ry + 0.45).toFixed(2)}"
             fill="none"
-            stroke="${outerGlowStroke}"
-            stroke-width="${outerGlowWidth}"
-            stroke-linejoin="round"
+            stroke="${vesicleOuterHalo}"
+            stroke-width="0.65"
           />
-          <!-- Vivid Inflamed Blister Rim & Petal Body -->
-          <path
-            d="${wavyPetalPath}"
-            fill="${petalFill}"
-            stroke="${rimStroke}"
-            stroke-width="0.72"
-            stroke-linejoin="round"
-          />
-          <!-- Distinct Vesicle Center (Fluid-filled pearly white or crusted dark center matching user's drawing) -->
+          <!-- Stretched Oval Fluid Blister Dome Molded Along the Rounded Skin Contour (NO black centers!) -->
           <ellipse
             cx="0"
             cy="0"
-            rx="${v.darkCenter ? '1.15' : '0.98'}"
-            ry="${v.darkCenter ? '0.95' : '0.82'}"
-            fill="${v.darkCenter ? darkCrustFill : brightFluidFill}"
-            stroke="${v.darkCenter ? '#FFE4E6' : rimStroke}"
-            stroke-width="0.38"
+            rx="${v.rx}"
+            ry="${v.ry}"
+            fill="url(#${gradIdDome})"
+            stroke="${vesicleRimCol}"
+            stroke-width="0.62"
+          />
+          <!-- Inner Translucent Serous Fluid Sheen (Warm Pearly Rose-Cream, never black) -->
+          <ellipse
+            cx="-0.15"
+            cy="-0.12"
+            rx="${(v.rx * 0.58).toFixed(2)}"
+            ry="${(v.ry * 0.54).toFixed(2)}"
+            fill="${domeTopCol}"
+            opacity="0.88"
+          />
+          <!-- 3D Curved Skin Specular Highlight Arc Along Upper Contour of Blister -->
+          <path
+            d="M ${(-v.rx * 0.55).toFixed(2)} ${(-v.ry * 0.22).toFixed(2)} Q 0 ${(-v.ry * 0.72).toFixed(2)} ${(v.rx * 0.48).toFixed(2)} ${(-v.ry * 0.25).toFixed(2)}"
+            fill="none"
+            stroke="#FFFFFF"
+            stroke-width="0.42"
+            stroke-linecap="round"
+            stroke-opacity="0.92"
           />
         </g>
       `).join('');
 
       return `
-        <g transform="translate(${cx}, ${cy}) scale(${scale})" class="adaptive-grouped-blisters-cluster">
-          <!-- Subtle underlying user lesion asset for authentic hand-drawn texture -->
-          <image
-            href="./assets/skin_symptoms/herpes_grouped_blisters_1.png?v=341"
-            x="-7.5"
-            y="-8"
-            width="15"
-            height="16"
-            opacity="0.55"
-            preserveAspectRatio="xMidYMid meet"
+        <g transform="translate(${cx}, ${cy}) rotate(${contourAngleDeg}) scale(${scale})" class="skin-contoured-grouped-blisters">
+          <defs>
+            <radialGradient id="${gradIdRash}" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="${rashFlushCore}" stop-opacity="${isDarkOrMedSkin ? '0.62' : '0.46'}" />
+              <stop offset="62%" stop-color="${rashFlushEdge}" stop-opacity="${isDarkOrMedSkin ? '0.38' : '0.26'}" />
+              <stop offset="100%" stop-color="${rashFlushEdge}" stop-opacity="0" />
+            </radialGradient>
+            <radialGradient id="${gradIdDome}" cx="38%" cy="34%" r="68%">
+              <stop offset="0%" stop-color="${domeTopCol}" />
+              <stop offset="58%" stop-color="${domeBaseCol}" />
+              <stop offset="100%" stop-color="${vesicleRimCol}" />
+            </radialGradient>
+          </defs>
+
+          <!-- Underlying Inflamed Skin Erythema Patch (molds the blister cluster into the rounded skin like a tattoo/rash) -->
+          <ellipse cx="0" cy="0" rx="8.2" ry="7.6" fill="url(#${gradIdRash})" />
+          <!-- Subtle 3D Skin-Fold Curvature Line Passing Through the Rash Base so it wraps naturally with the rounded anatomy -->
+          <path
+            d="M -3.5 -5.8 Q 1.2 0 -2.6 5.8"
+            fill="none"
+            stroke="${vesicleRimCol}"
+            stroke-width="0.45"
+            stroke-opacity="0.35"
+            stroke-linecap="round"
           />
+
           ${vesiclesSvg}
         </g>
       `;
@@ -5183,56 +5281,70 @@
       `;
     }
 
-    function buildHowItLooksAnatomyStageSVG(condConfig, pageObj, selVaginaType, activeOuterHex, activeShadeHex) {
-      const markerCol = pageObj.dotColor || pageObj.color || '#3B36A8';
+    function buildHowItLooksAnatomyStageSVG(condConfig, pageObj, selVaginaType, activeOuterHex, activeShadeHex, signsList) {
+      // Every sign on the anatomy uses its condition's indicator circle color (Light Blue #DBEAFE with #64748B border for Genital Herpes across VAGINA, LIPS, and MALE ANATOMY!)
+      const resolvedSigns = Array.isArray(signsList) && signsList.length
+        ? signsList
+        : (pageObj.signs || []);
 
-      // Unified coordinate stage viewBox="0 0 100 74" so the translucent dotted leader line ALWAYS ends at the exact (57.2, 22.2) point where the Callout Title ("Grouped Blisters ▸" / "Lip Sore ▸") starts!
+      const signMarkersAndLinesSvg = resolvedSigns.map(s => {
+        const dotFill   = s.dotColor || condConfig.filterDotColor || '#DBEAFE';
+        const dotBorder = s.dotBorderColor || condConfig.filterDotBorderColor || '#64748B';
+        const dx1 = s.dotX;
+        const dy1 = s.dotY;
+        const dx2 = s.calloutX || 56.4;
+        const dy2 = s.calloutY || 18.2;
+        return `
+          <!-- Translucent Dotted Leader Line Pointing Directly to the Left Edge of the Sign Callout Box -->
+          <line
+            x1="${dx1}"
+            y1="${dy1}"
+            x2="${dx2}"
+            y2="${dy2}"
+            stroke="#141118"
+            stroke-opacity="0.34"
+            stroke-width="1.05"
+            stroke-dasharray="1.8,2.0"
+            stroke-linecap="round"
+          />
+          <!-- Light-Blue Symptom Indication Circle Matching the Condition Filter Pill Dot -->
+          <circle
+            cx="${dx1}"
+            cy="${dy1}"
+            r="2.1"
+            fill="${dotFill}"
+            stroke="${dotBorder}"
+            stroke-width="0.95"
+          />
+        `;
+      }).join('');
+
+      // Unified coordinate stage viewBox="0 0 100 66":
+      // On Page 1 (VAGINA), the vagina is scaled up to span almost the entire vertical height of the stage (from y=0.5 right under the "Genital Herpes ×" pill to y=65.5 right above the bottom "VAGINA | LIPS | MALE ANATOMY" bar, eliminating extra white space as indicated by the user's black arrows!)
       if (pageObj.id === 'vagina') {
         const swatchUnderlay = buildVaginaSurroundingSwatchAndThighLinesSVG(activeOuterHex);
-        // Blister clusters placed directly on the upper-right outer labia skin (cx=14.5, cy=-8.5) and lower bottom labia / surrounding skin (cx=0, cy=26.5)
+        // Two skin-contoured blister clusters molded along the rounded curvature of the upper-right labia majora (cx=14.2, cy=-9.2, angle=-16deg) and lower bottom labia/perineum (cx=0, cy=25.8, angle=6deg)
         const herpesBlistersOverlay = `
-          ${buildHighVisibilityGroupedBlistersSVG(14.5, -8.5, 1.08, activeOuterHex)}
-          ${buildHighVisibilityGroupedBlistersSVG(0, 26.5, 1.05, activeOuterHex)}
+          ${buildSkinContouredGroupedBlistersSVG(14.2, -9.2, 1.05, activeOuterHex, -16, 'vag-top')}
+          ${buildSkinContouredGroupedBlistersSVG(0, 25.8, 1.02, activeOuterHex, 6, 'vag-bot')}
         `;
 
-        // Extract inner vagina SVG content and place it large at (31, 37) scaled up prominently
+        // Tight vertical viewBox '-40 -33.5 80 68' so the top of the vagina (-32) reaches the top of the stage and the bottom blister cluster (+33) reaches the bottom of the stage!
         const rawVaginaSvg = buildVaginaTypeIllustrationSVG(selVaginaType, {
           overrideOuter: activeOuterHex,
           overrideShade: activeShadeHex,
           extraUnderlaySvg: swatchUnderlay,
           extraOverlaySvg: herpesBlistersOverlay,
-          viewBox: '-48 -44 96 90'
+          viewBox: '-40 -33.5 80 68'
         });
 
-        // Indicator dot at upper-right blister edge: local (22, -9.5) -> stage (31 + 22*0.82, 37 - 9.5*0.82) = (49.0, 29.2)
         return `
-          <svg viewBox="0 0 100 74" class="w-full h-full select-none overflow-visible block">
-            <!-- Large Vagina Illustration with Lighter Surrounding Skin Highlight Swatch & Thigh Lines -->
-            <svg x="0" y="1" width="62" height="72" viewBox="-48 -44 96 90" overflow="visible">
+          <svg viewBox="0 0 100 66" class="w-full h-full select-none overflow-visible block">
+            <!-- Full-Height Vagina Illustration Spanning Top-to-Bottom of the Stage -->
+            <svg x="-1" y="0.2" width="66" height="65.6" viewBox="-40 -33.5 80 68" overflow="visible">
               ${rawVaginaSvg.replace(/<svg[^>]*>|<\/svg>/g, '')}
             </svg>
-
-            <!-- Colored Indication Marker Dot on the Upper-Right Blister Cluster -->
-            <circle
-              cx="45.2"
-              cy="29.4"
-              r="1.95"
-              fill="${markerCol}"
-              stroke="#FFFFFF"
-              stroke-width="0.85"
-            />
-            <!-- Translucent Dotted Leader Line Pointing Directly to the Left Edge of "Grouped Blisters ▸" at (57.2, 22.2) -->
-            <line
-              x1="47.2"
-              y1="28.3"
-              x2="56.8"
-              y2="22.2"
-              stroke="#141118"
-              stroke-opacity="0.34"
-              stroke-width="1.05"
-              stroke-dasharray="1.8,2.0"
-              stroke-linecap="round"
-            />
+            ${signMarkersAndLinesSvg}
           </svg>
         `;
       }
@@ -5240,10 +5352,10 @@
       if (pageObj.id === 'lips') {
         const swatchHex = computeSurroundingSkinHighlightHex(activeOuterHex);
         return `
-          <svg viewBox="0 0 100 74" class="w-full h-full select-none overflow-visible block">
-            <g transform="translate(31, 38) scale(0.76)">
+          <svg viewBox="0 0 100 66" class="w-full h-full select-none overflow-visible block">
+            <g transform="translate(31, 34) scale(0.78)">
               <!-- Subtle surrounding skin swatch around lips -->
-              <ellipse cx="0" cy="1" rx="40" ry="22" fill="${swatchHex}" opacity="0.65" />
+              <ellipse cx="0" cy="1" rx="40" ry="22" fill="${swatchHex}" opacity="0.68" />
               <!-- Upper Lip (Cupid's Bow) -->
               <path
                 d="M -34 2 C -22 -11, -11 -13, 0 -6 C 11 -13, 22 -11, 34 2 Q 0 5 -34 2 Z"
@@ -5260,85 +5372,46 @@
                 stroke-width="1.45"
                 stroke-linejoin="round"
               />
-              <!-- High-Visibility Lip Sore / Grouped Blisters Cluster on Upper-Right Lip Border -->
-              ${buildHighVisibilityGroupedBlistersSVG(22, -4.5, 1.05, '#FFF5F7')}
+              <!-- Skin-Contoured Lip Sore / Grouped Blisters Cluster Molded Along Upper-Right Lip Border -->
+              ${buildSkinContouredGroupedBlistersSVG(21.5, -4.2, 1.0, '#FFF5F7', 18, 'lips-top')}
             </g>
-
-            <!-- Matching Ocean-Blue Indication Marker Dot & Translucent Dotted Callout Line Ending at (56.8, 22.2) -->
-            <circle
-              cx="52.2"
-              cy="33.5"
-              r="1.95"
-              fill="${markerCol}"
-              stroke="#FFFFFF"
-              stroke-width="0.85"
-            />
-            <line
-              x1="53.4"
-              y1="31.5"
-              x2="56.8"
-              y2="22.2"
-              stroke="#141118"
-              stroke-opacity="0.34"
-              stroke-width="1.05"
-              stroke-dasharray="1.8,2.0"
-              stroke-linecap="round"
-            />
+            ${signMarkersAndLinesSvg}
           </svg>
         `;
       }
 
-      // Page 3: Male Anatomy (Clean educational cartoon outline with surrounding skin swatch, high-visibility grouped blisters cluster, aqua marker dot & translucent dotted line ending at (56.8, 22.2))
+      // Page 3: Male Anatomy (Clean educational cartoon outline with surrounding skin swatch, skin-contoured grouped blisters cluster, light-blue indicator dot & translucent dotted line)
       const swatchHex = computeSurroundingSkinHighlightHex(activeOuterHex);
       return `
-        <svg viewBox="0 0 100 74" class="w-full h-full select-none overflow-visible block">
-          <g transform="translate(31, 38) scale(0.78)">
+        <svg viewBox="0 0 100 66" class="w-full h-full select-none overflow-visible block">
+          <g transform="translate(31, 34) scale(0.84)">
             <!-- Soft surrounding lighter skin highlight swatch -->
             <ellipse cx="0" cy="-2" rx="36" ry="32" fill="${swatchHex}" opacity="0.78" />
             <path
               d="M -18 -26 C -29 -24, -31 4, -16 10 C -11 12, -9 10, -8 6 M 18 -26 C 29 -24, 31 4, 16 10 C 11 12, 9 10, 8 6"
               fill="${activeOuterHex}"
               stroke="#2B1B17"
-              stroke-width="1.35"
+              stroke-width="1.3"
               stroke-linecap="round"
             />
             <path
               d="M -9 -28 L -9 14 C -9 24, 9 24, 9 14 L 9 -28 Z"
               fill="${activeOuterHex}"
               stroke="#2B1B17"
-              stroke-width="1.35"
+              stroke-width="1.3"
               stroke-linejoin="round"
             />
             <path
               d="M -10 12 C -12 25, 12 25, 10 12 Z"
               fill="#E8889E"
               stroke="#2B1B17"
-              stroke-width="1.3"
+              stroke-width="1.25"
               stroke-linejoin="round"
             />
-            <!-- High-Visibility Grouped Blisters on Right Side of Shaft -->
-            ${buildHighVisibilityGroupedBlistersSVG(8.5, -4, 1.05, activeOuterHex)}
+            <!-- Skin-Contoured Grouped Blisters on Right Side of Shaft -->
+            ${buildSkinContouredGroupedBlistersSVG(8.2, -3.5, 1.0, activeOuterHex, -8, 'male-shaft')}
           </g>
-
-          <circle
-            cx="43.5"
-            cy="34.2"
-            r="1.95"
-            fill="${markerCol}"
-            stroke="#FFFFFF"
-            stroke-width="0.85"
-          />
-          <line
-            x1="45.3"
-            y1="32.7"
-            x2="56.8"
-            y2="22.2"
-            stroke="#141118"
-            stroke-opacity="0.34"
-            stroke-width="1.05"
-            stroke-dasharray="1.8,2.0"
-            stroke-linecap="round"
-          />
+          ${signMarkersAndLinesSvg}
         </svg>
       `;
     }
@@ -5352,27 +5425,28 @@
       const activeShadeHex = myVaginaState.customShadeHex || selVaginaType.shade;
       const fullscreenBtnHtml = buildHowItLooksFullscreenBtnHTML();
 
-      // Check if any filter with a HowItLooksStyle1 config (such as Genital Herpes) is currently in activeAgeFilters
-      const activeHerpesFilter = activeAgeFilters.find(f => HOW_IT_LOOKS_CONDITIONS_CATALOG[f.id]);
+      // Support up to 3 active condition filters from activeAgeFilters that have HowItLooksStyle1 configurations
+      const activeLookFilters = activeAgeFilters.filter(f => HOW_IT_LOOKS_CONDITIONS_CATALOG[f.id]).slice(0, 3);
+      const primaryLookFilter = activeLookFilters[0];
 
-      if (!activeHerpesFilter) {
+      if (!primaryLookFilter) {
         // Baseline state of "How it may look." when no skin-symptom condition is selected yet:
-        // Displays the user's selected My Vagina illustration MUCH LARGER with its surrounding lighter skin highlight swatch & thigh lines!
+        // Displays the user's selected My Vagina illustration spanning almost the full vertical height with its surrounding lighter skin highlight swatch & thigh lines!
         const swatchUnderlay = buildVaginaSurroundingSwatchAndThighLinesSVG(activeOuterHex);
         lookWidget.innerHTML = `
           ${fullscreenBtnHtml}
-          <div class="w-full flex-1 flex flex-col items-center justify-between p-4 sm:p-5">
-            <div class="w-full flex items-center justify-center pt-1">
+          <div class="w-full flex-1 flex flex-col items-center justify-between px-4 py-2.5">
+            <div class="w-full flex items-center justify-center">
               <span class="text-sm sm:text-base font-extrabold text-[#3B36A8] tracking-tight">
                 ${trMyBodyPhrase('on my vagina.')}
               </span>
             </div>
-            <div class="w-64 h-68 sm:w-76 sm:h-80 flex items-center justify-center my-auto">
+            <div class="w-72 h-76 sm:w-84 sm:h-88 flex items-center justify-center my-auto">
               ${buildVaginaTypeIllustrationSVG(selVaginaType, {
                 overrideOuter: activeOuterHex,
                 overrideShade: activeShadeHex,
                 extraUnderlaySvg: swatchUnderlay,
-                viewBox: '-46 -42 92 86'
+                viewBox: '-40 -33.5 80 68'
               })}
             </div>
             <div class="text-[11px] font-bold text-[#8A5A70] text-center">
@@ -5383,11 +5457,43 @@
         return;
       }
 
-      // Render full "HowItLooksStyle1" layout for the active condition (e.g. Genital Herpes)
-      const condConfig = HOW_IT_LOOKS_CONDITIONS_CATALOG[activeHerpesFilter.id];
+      // Render full "HowItLooksStyle1" layout for the active condition(s) (e.g. Genital Herpes + up to 2 additional selected conditions)
+      const condConfig = HOW_IT_LOOKS_CONDITIONS_CATALOG[primaryLookFilter.id];
       const pages = condConfig.pages;
       const pageIdx = Math.max(0, Math.min(pages.length - 1, howItLooksWidgetState.activePageIdx));
       const activePage = pages[pageIdx];
+
+      // Gather all signs for the current page across up to 3 selected HowItLooksStyle1 filters
+      const combinedSigns = [];
+      activeLookFilters.forEach((fObj, fIdx) => {
+        const cfg = HOW_IT_LOOKS_CONDITIONS_CATALOG[fObj.id];
+        if (!cfg) return;
+        const matchingPage = cfg.pages.find(p => p.id === activePage.id) || cfg.pages[0];
+        const pageSigns = Array.isArray(matchingPage.signs) && matchingPage.signs.length
+          ? matchingPage.signs
+          : [
+              {
+                id: `${cfg.id}_${matchingPage.id}_sign_0`,
+                title: matchingPage.calloutTitle,
+                redLine: matchingPage.calloutRedLine,
+                explanation: matchingPage.calloutExplanation,
+                dotColor: cfg.filterDotColor || '#DBEAFE',
+                dotBorderColor: cfg.filterDotBorderColor || '#64748B',
+                dotX: 48.2,
+                dotY: 25.0 + fIdx * 12,
+                calloutX: 56.4,
+                calloutY: 18.2 + fIdx * 20
+              }
+            ];
+        pageSigns.forEach((s, sIdx) => {
+          const offsetIdx = combinedSigns.length;
+          combinedSigns.push({
+            ...s,
+            calloutX: s.calloutX || 56.4,
+            calloutY: offsetIdx === 0 ? (s.calloutY || 18.2) : (18.2 + offsetIdx * 21)
+          });
+        });
+      });
 
       // 1. Top Stepper Dots Connected by Dashed Lines (Circle ring around the active page's dot!)
       const topStepperDotsHtml = pages.map((p, idx) => {
@@ -5426,21 +5532,28 @@
         `;
       }).join('');
 
-      // 2. Second Row: Active Condition Pill (Dot remains the same light blue #DBEAFE as the top "You have selected" pill!) + Colored Subtitle ("on my vagina.", "on my lips.", "on male anatomy." in the active page dot/tab color!)
-      const pillAndSubtitleHtml = `
-        <div class="w-full flex flex-wrap items-center justify-center gap-3 px-3 mt-2">
+      // 2. Second Row: Active Condition Pill(s) (Light-Blue Dot #DBEAFE for Genital Herpes matching the symptom indicator dot on the anatomy!) + Colored Subtitle ("on my vagina.", "on my lips.", "on male anatomy." in the active page dot/tab color!)
+      const filterPillsHtml = activeLookFilters.map(fObj => {
+        const cfg = HOW_IT_LOOKS_CONDITIONS_CATALOG[fObj.id];
+        return `
           <div
-            onclick="removeAgeFilter('${condConfig.id}', event)"
-            title="Click to remove ${condConfig.filterLabel}"
-            class="px-3.5 py-1 rounded-2xl border-2 border-[#2B2235] bg-white shadow-2xs inline-flex items-center gap-2 cursor-pointer hover:bg-[#FFF0F6] transition"
+            onclick="removeAgeFilter('${cfg.id}', event)"
+            title="Click to remove ${cfg.filterLabel}"
+            class="px-3.5 py-0.5 rounded-2xl border-2 border-[#2B2235] bg-white shadow-2xs inline-flex items-center gap-2 cursor-pointer hover:bg-[#FFF0F6] transition"
           >
             <span
               class="w-3.5 h-3.5 rounded-full shrink-0"
-              style="background: ${condConfig.filterDotColor || '#DBEAFE'}; border: 1.5px solid #8FA3BF;"
+              style="background: ${cfg.filterDotColor || '#DBEAFE'}; border: 1.5px solid ${cfg.filterDotBorderColor || '#64748B'};"
             ></span>
-            <span class="text-xs sm:text-sm font-extrabold text-[#2B2235]">${trMyBodyPhrase(condConfig.filterLabel)}</span>
+            <span class="text-xs sm:text-sm font-extrabold text-[#2B2235]">${trMyBodyPhrase(cfg.filterLabel)}</span>
             <span class="text-xs sm:text-sm font-extrabold text-[#CD5C78] hover:text-[#9F133A] leading-none">×</span>
           </div>
+        `;
+      }).join('');
+
+      const pillAndSubtitleHtml = `
+        <div class="w-full flex flex-wrap items-center justify-center gap-2.5 px-3 mt-1 mb-0">
+          ${filterPillsHtml}
           <span
             class="text-base sm:text-xl font-extrabold tracking-tight"
             style="color: ${activePage.color};"
@@ -5451,43 +5564,50 @@
       `;
 
       // 3. Center Interactive Anatomy & Callout Area:
-      //    Unified aspect-ratio stage (100 : 74) where the SVG dotted leader line ends at (56.8%, 30.0%) and the Callout Title ("Grouped Blisters ▸" / "Lip Sore ▸") starts at (57.5%, 30.0%) so the title is ALWAYS directly at the tip of the dotted line!
-      const isExpOpen = !!howItLooksWidgetState.isCalloutDropdownOpen;
-      const centerStageHtml = `
-        <div class="w-full flex-1 flex items-center justify-center px-2 sm:px-4 py-1">
-          <div class="relative w-full max-w-[540px] mx-auto" style="aspect-ratio: 100 / 74;">
-            ${buildHowItLooksAnatomyStageSVG(condConfig, activePage, selVaginaType, activeOuterHex, activeShadeHex)}
-
-            <!-- Callout Box Anchored Directly at the Tip of the Translucent Dotted Line (57.4%, 30.0%) -->
-            <div
-              class="absolute z-20 flex flex-col items-start pr-1"
-              style="left: 57.4%; top: 30%; transform: translateY(-11px); width: 41.5%;"
+      //    - Tightened vertical stage (aspect-ratio: 100 / 66) with zero wasted vertical whitespace so the vagina spans all the way from right under the "Genital Herpes ×" pill to right above the bottom "VAGINA | LIPS | MALE ANATOMY" bar!
+      //    - Each sign callout box has a crisp white background pill/card (`bg-white/95`), a full-width black underline under `Grouped Blisters ▸`, and the bright red writing (`May be red, itchy, tender, or fluid-filled`) fitted neatly underneath that black line!
+      const calloutBoxesHtml = combinedSigns.map((sign) => {
+        const isSignOpen = !!(howItLooksWidgetState.openSignIds[sign.id] || howItLooksWidgetState.isCalloutDropdownOpen);
+        const topPct = ((sign.calloutY / 66) * 100).toFixed(2);
+        const leftPct = (sign.calloutX + 0.4).toFixed(2);
+        return `
+          <div
+            class="absolute z-20 flex flex-col items-stretch bg-white/95 backdrop-blur-xs rounded-xl px-2.5 py-1.5 shadow-xs border border-[#E2E8F0]/90"
+            style="left: ${leftPct}%; top: ${topPct}%; transform: translateY(-13px); width: 41.8%;"
+          >
+            <button
+              type="button"
+              onclick="toggleHowItLooksCalloutDropdown('${sign.id}', event)"
+              class="w-full flex items-center justify-between gap-1 text-left font-extrabold text-xs sm:text-[14px] text-[#141118] hover:text-[#3B36A8] cursor-pointer select-none border-b-2 border-[#141118] pb-0.5 leading-tight"
             >
-              <button
-                type="button"
-                onclick="toggleHowItLooksCalloutDropdown(event)"
-                class="inline-flex items-center gap-1.5 text-left font-extrabold text-xs sm:text-[15px] text-[#141118] hover:text-[#3B36A8] cursor-pointer select-none border-b-2 border-[#141118] pb-0.5 leading-tight"
-              >
-                <span>${trMyBodyPhrase(activePage.calloutTitle)}</span>
-                <span class="text-[11px] font-black">${isExpOpen ? '▾' : '▸'}</span>
-              </button>
+              <span>${trMyBodyPhrase(sign.title)}</span>
+              <span class="text-[11px] font-black shrink-0">${isSignOpen ? '▾' : '▸'}</span>
+            </button>
 
-              ${
-                isExpOpen
-                  ? `<p class="mt-1.5 text-[11px] font-bold text-[#2B2235] leading-snug bg-[#F8FAFC]/95 border border-[#CBD5E1] rounded-xl p-2 shadow-xs">
-                       ${trMyBodyPhrase(activePage.calloutExplanation)}
-                     </p>`
-                  : ''
-              }
+            ${
+              isSignOpen
+                ? `<p class="mt-1.5 text-[11px] font-bold text-[#2B2235] leading-snug bg-[#F8FAFC] border border-[#CBD5E1] rounded-lg p-1.5 shadow-2xs w-full">
+                     ${trMyBodyPhrase(sign.explanation)}
+                   </p>`
+                : ''
+            }
 
-              <!-- ALWAYS PRESENT Bold Bright Red Sub-Text Line (Even when dropdown is closed!) -->
-              <p
-                class="mt-1.5 text-[11px] sm:text-xs font-extrabold leading-snug"
-                style="color: #D90429;"
-              >
-                ${trMyBodyPhrase(activePage.calloutRedLine)}
-              </p>
-            </div>
+            <!-- ALWAYS PRESENT Bold Bright Red Sub-Text Line Fitted Cleanly Underneath the Black Underline on a Crisp White Background! -->
+            <p
+              class="mt-1 w-full text-[11px] sm:text-xs font-extrabold leading-snug"
+              style="color: #D90429;"
+            >
+              ${trMyBodyPhrase(sign.redLine)}
+            </p>
+          </div>
+        `;
+      }).join('');
+
+      const centerStageHtml = `
+        <div class="w-full flex-1 flex items-center justify-center px-1 sm:px-2 py-0">
+          <div class="relative w-full max-w-[560px] mx-auto" style="aspect-ratio: 100 / 66;">
+            ${buildHowItLooksAnatomyStageSVG(condConfig, activePage, selVaginaType, activeOuterHex, activeShadeHex, combinedSigns)}
+            ${calloutBoxesHtml}
           </div>
         </div>
       `;
@@ -5499,7 +5619,7 @@
           <button
             type="button"
             onclick="setHowItLooksPage(${idx}, event)"
-            class="flex-1 h-12 sm:h-13 px-2 flex items-center justify-center text-center font-black uppercase tracking-wider text-xs sm:text-sm text-white transition cursor-pointer select-none ${
+            class="flex-1 h-11 sm:h-12 px-2 flex items-center justify-center text-center font-black uppercase tracking-wider text-xs sm:text-sm text-white transition cursor-pointer select-none ${
               isCurrent ? 'z-10' : 'opacity-95 hover:opacity-100'
             }"
             style="
@@ -5514,7 +5634,7 @@
 
       lookWidget.innerHTML = `
         ${fullscreenBtnHtml}
-        <div class="w-full h-full flex flex-col justify-between pt-3.5">
+        <div class="w-full h-full flex flex-col justify-between pt-2.5">
           <!-- Top Connected Ombre Stepper Dots -->
           <div class="w-full flex items-center justify-center px-12">
             ${topStepperDotsHtml}
@@ -5523,7 +5643,7 @@
           <!-- Condition Pill (Light Blue Dot!) + Colored "on my vagina." / "on my lips." Subtitle -->
           ${pillAndSubtitleHtml}
 
-          <!-- Center Anatomy + Grouped Blisters Callout Dropdown Directly at End of Translucent Dotted Line + Always-Visible Bold Red Sub-Line -->
+          <!-- Full-Height Center Anatomy + Grouped Blisters Callout Dropdown Directly at End of Translucent Dotted Line + Always-Visible Bold Red Sub-Line Under the Black Line -->
           ${centerStageHtml}
 
           <!-- Bottom Ombre Palette Bar with White Rim on Chosen Page -->
@@ -5661,7 +5781,7 @@
       }
 
       const tlTarget = code === 'prs' ? 'fa' : code === 'rhg' ? 'bn' : code;
-      const cacheKey = `fempowher_mybody_organs_i18n_v341_${tlTarget}`;
+      const cacheKey = `fempowher_mybody_organs_i18n_v342_${tlTarget}`;
       try {
         const cached = localStorage.getItem(cacheKey);
         if (cached) {

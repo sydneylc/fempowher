@@ -143,19 +143,19 @@
     <div id="InteractiveAgeCarousel1" data-piece-name="InteractiveAgeCarousel1" class="bg-[var(--card,#ffffff)] border border-[var(--border,#e5dce8)] rounded-2xl p-4 shadow-sm space-y-3">
       <!-- Top Title + 4 Mode Buttons in One Straight Horizontal Row -->
       <div id="InteractiveTopSettings1" data-piece-name="InteractiveTopSettings1" class="space-y-2.5">
-        <h1 class="text-base sm:text-lg md:text-xl font-extrabold tracking-tight text-center text-[#9F133A]">
+        <h1 id="mybody-main-top-title" data-mybody-i18n="FemPowHer’s Interactive Female Reproductive System" class="text-base sm:text-lg md:text-xl font-extrabold tracking-tight text-center text-[#9F133A]">
           FemPowHer’s Interactive Female Reproductive System
         </h1>
 
         <!-- Top 4 Mode Buttons Under "FemPowHer’s Interactive Female Reproductive System" -->
         <div class="grid grid-cols-2 sm:grid-cols-4 items-center gap-1.5 sm:gap-2 w-full" id="preset-buttons">
-          <button onclick="applyPreset('baseline')" id="preset-baseline" class="w-full px-2.5 py-2 rounded-xl text-[11px] sm:text-xs font-extrabold border transition text-center truncate bg-pink-600 text-white border-pink-600 shadow-sm cursor-pointer">
+          <button onclick="applyPreset('baseline')" id="preset-baseline" data-mybody-i18n="Baseline" class="w-full px-2.5 py-2 rounded-xl text-[11px] sm:text-xs font-extrabold border transition text-center truncate bg-pink-600 text-white border-pink-600 shadow-sm cursor-pointer">
             Baseline
           </button>
-          <button onclick="applyPreset('natural_cycles')" id="preset-natural_cycles" class="w-full px-2.5 py-2 rounded-xl text-[11px] sm:text-xs font-extrabold border border-[var(--border,#dfd5e4)] hover:bg-pink-50/60 transition text-center truncate cursor-pointer">
+          <button onclick="applyPreset('natural_cycles')" id="preset-natural_cycles" data-mybody-i18n="Natural Cycles & Processes" class="w-full px-2.5 py-2 rounded-xl text-[11px] sm:text-xs font-extrabold border border-[var(--border,#dfd5e4)] hover:bg-pink-50/60 transition text-center truncate cursor-pointer">
             Natural Cycles &amp; Processes
           </button>
-          <button onclick="applyPreset('conditions_injuries')" id="preset-conditions_injuries" class="w-full px-2.5 py-2 rounded-xl text-[11px] sm:text-xs font-extrabold border border-[var(--border,#dfd5e4)] hover:bg-pink-50/60 transition text-center truncate cursor-pointer">
+          <button onclick="applyPreset('conditions_injuries')" id="preset-conditions_injuries" data-mybody-i18n="Conditions & Injuries" class="w-full px-2.5 py-2 rounded-xl text-[11px] sm:text-xs font-extrabold border border-[var(--border,#dfd5e4)] hover:bg-pink-50/60 transition text-center truncate cursor-pointer">
             Conditions &amp; Injuries
           </button>
           <button onclick="applyPreset('user_body')" id="preset-user_body" class="w-full px-2.5 py-2 rounded-xl text-[11px] sm:text-xs font-extrabold border border-[var(--border,#dfd5e4)] hover:bg-pink-50/60 transition text-center truncate cursor-pointer">
@@ -175,7 +175,7 @@
               class="inline-flex items-center gap-2 text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#9F133A] cursor-pointer select-none hover:opacity-85"
               title="Click to open or collapse Cycles & Processes menu"
             >
-              <span>Cycles &amp; Processes</span>
+              <span id="nat-cycles-split-drawer-title" data-mybody-i18n="Cycles & Processes">Cycles &amp; Processes</span>
               <span id="nat-cycles-split-drawer-chevron" class="text-xs font-black">▲</span>
             </button>
 
@@ -233,7 +233,7 @@
           <!-- Automatic background attach-to-age behavior (UI hidden for a clean header) -->
           <input type="checkbox" id="toggle-attach-age" checked class="hidden" onchange="updateAttachedBadge()" />
           <span id="attached-age-label" class="hidden">25–30</span>
-          <span class="text-[11px] text-[var(--muted-foreground,#6e5d78)]">
+          <span id="age-dial-drag-hint" data-mybody-i18n="Drag the heart dial or swipe the carousel horizontally" class="text-[11px] text-[var(--muted-foreground,#6e5d78)]">
             Drag the heart dial or swipe the carousel horizontally
           </span>
         </div>
@@ -326,6 +326,7 @@
         <button
           type="button"
           id="clear-all-body-filters-btn"
+          data-mybody-i18n="Clear all ×"
           onclick="clearAllAgeFilters()"
           class="hidden shrink-0 text-[11px] font-extrabold text-[#CF366C] hover:text-[#9F133A] hover:underline transition cursor-pointer"
         >
@@ -503,7 +504,7 @@
             >
               <div class="min-w-0 flex-1 pr-1">
                 <div class="inline-flex items-center gap-1.5 max-w-full">
-                  <h2 class="text-[11px] sm:text-xs font-extrabold uppercase tracking-normal sm:tracking-wide text-[#9F133A] leading-tight truncate">
+                  <h2 id="organ-buttons-main-title" data-mybody-i18n="Organ Buttons" class="text-[11px] sm:text-xs font-extrabold uppercase tracking-normal sm:tracking-wide text-[#9F133A] leading-tight truncate">
                     Organ Buttons
                   </h2>
                   <span id="organ-dropdown-chevron" class="shrink-0 text-[10px] sm:text-[11px] font-black text-[#9F133A] transition-transform duration-150">▼</span>
@@ -533,17 +534,17 @@
               <div id="organ-extra-controls" class="hidden pt-2 border-t border-[var(--border,#e5dce8)] flex-col gap-2">
                 <label class="flex items-center gap-2 text-xs font-medium cursor-pointer">
                   <input type="checkbox" id="toggle-drag" checked class="rounded text-pink-600" />
-                  <span>Enable direct drag-to-move on canvas</span>
+                  <span data-mybody-i18n="Enable direct drag-to-move on canvas">Enable direct drag-to-move on canvas</span>
                 </label>
                 <label class="flex items-center gap-2 text-xs font-medium cursor-pointer">
                   <input type="checkbox" id="toggle-checker" class="rounded text-pink-600" onchange="updateCanvasBg()" />
-                  <span>Show transparency checkerboard</span>
+                  <span data-mybody-i18n="Show transparency checkerboard">Show transparency checkerboard</span>
                 </label>
                 <label class="flex items-center gap-2 text-xs font-medium cursor-pointer">
                   <input type="checkbox" id="toggle-labels" checked class="rounded text-pink-600" onchange="renderAnatomy()" />
-                  <span>Show subtle floating callout pins</span>
+                  <span data-mybody-i18n="Show subtle floating callout pins">Show subtle floating callout pins</span>
                 </label>
-                <button onclick="exportSVG()" class="mt-1 w-full py-2 px-3 rounded-xl text-xs font-semibold bg-purple-600 text-white hover:bg-purple-700 transition shadow-sm">
+                <button onclick="exportSVG()" data-mybody-i18n="Download Transparent SVG" class="mt-1 w-full py-2 px-3 rounded-xl text-xs font-semibold bg-purple-600 text-white hover:bg-purple-700 transition shadow-sm">
                   Download Transparent SVG
                 </button>
               </div>
@@ -566,6 +567,7 @@
               <button
                 type="button"
                 id="inspector-reset-btn"
+                data-mybody-i18n="Reset"
                 onclick="clearSelectedOrganCard(event)"
                 class="shrink-0 text-[10px] font-extrabold text-[#CF366C] hover:underline cursor-pointer"
                 title="Clear selected organ and hide this info box until you click another organ"
@@ -589,15 +591,15 @@
             <div class="flex items-center justify-between border-b border-[#FFE2BA] pb-1.5">
               <div class="flex items-center gap-2">
                 <span class="w-3 h-3 rounded-full bg-[#F48C06] inline-block"></span>
-                <h2 class="text-xs font-extrabold uppercase tracking-wider text-[#9F133A]">
+                <h2 data-mybody-i18n="Conception" class="text-xs font-extrabold uppercase tracking-wider text-[#9F133A]">
                   Conception
                 </h2>
               </div>
-              <span class="text-[9px] font-bold px-1.5 py-0.5 rounded bg-[#FFF3D1] text-[#9F133A] border border-[#F48C06]/40">
+              <span data-mybody-i18n="Active" class="text-[9px] font-bold px-1.5 py-0.5 rounded bg-[#FFF3D1] text-[#9F133A] border border-[#F48C06]/40">
                 Active
               </span>
             </div>
-            <p id="conception-bubble-subtitle" class="text-[11px] font-medium text-[#6e5d78] leading-snug">
+            <p id="conception-bubble-subtitle" data-mybody-i18n="Components & characters active during conception:" class="text-[11px] font-medium text-[#6e5d78] leading-snug">
               Components &amp; characters active during conception:
             </p>
             <div id="conception-pill-list" class="grid grid-cols-1 gap-1.5"></div>
@@ -613,16 +615,16 @@
             <div class="flex items-center justify-between border-b border-[#FEACEC] pb-1.5">
               <div class="flex items-center gap-2">
                 <span class="w-3 h-3 rounded-full bg-[#CF366C] inline-block"></span>
-                <h2 class="text-xs font-extrabold uppercase tracking-wider text-[#9F133A]">
+                <h2 data-mybody-i18n="Pregnancy & Conditions" class="text-xs font-extrabold uppercase tracking-wider text-[#9F133A]">
                   Pregnancy &amp; Conditions
                 </h2>
               </div>
-              <span class="text-[9px] font-bold px-1.5 py-0.5 rounded bg-[#FFF0F6] text-[#9F133A] border border-[#CF366C]/40">
+              <span data-mybody-i18n="Active" class="text-[9px] font-bold px-1.5 py-0.5 rounded bg-[#FFF0F6] text-[#9F133A] border border-[#CF366C]/40">
                 Active
               </span>
             </div>
             <div id="pregnancy-format-d-controls" class="space-y-2 border-b border-[#F3C8DA] pb-2"></div>
-            <p id="pregnancy-bubble-subtitle" class="text-[10.5px] font-bold text-[#6e5d78] leading-snug">
+            <p id="pregnancy-bubble-subtitle" data-mybody-i18n="Pregnancy components active on your body image:" class="text-[10.5px] font-bold text-[#6e5d78] leading-snug">
               Pregnancy components active on your body image:
             </p>
             <div id="pregnancy-pill-list" class="grid grid-cols-1 gap-1.5"></div>
@@ -638,11 +640,11 @@
             <div class="flex items-center justify-between border-b border-[#FFE5EC] pb-1.5">
               <div class="flex items-center gap-2">
                 <span class="w-3 h-3 rounded-full bg-[#E11D48] inline-block"></span>
-                <h2 class="text-xs font-extrabold uppercase tracking-wider text-[#9F133A]">
+                <h2 data-mybody-i18n="Birth & Complications" class="text-xs font-extrabold uppercase tracking-wider text-[#9F133A]">
                   Birth &amp; Complications
                 </h2>
               </div>
-              <span class="text-[9px] font-bold px-1.5 py-0.5 rounded bg-[#FFE5EC] text-[#9F133A] border border-[#E11D48]/40">
+              <span data-mybody-i18n="Active" class="text-[9px] font-bold px-1.5 py-0.5 rounded bg-[#FFE5EC] text-[#9F133A] border border-[#E11D48]/40">
                 Active
               </span>
             </div>
@@ -747,13 +749,13 @@
             class="px-3.5 py-1.5 rounded-full border-2 border-[#FEACEC] bg-[#9F133A] hover:opacity-95 text-xs font-extrabold text-white cursor-pointer transition inline-flex items-center gap-1.5 shadow-xs"
           >
             <span>←</span>
-            <span>Back to My Body</span>
+            <span data-mybody-i18n="Back to My Body">Back to My Body</span>
           </button>
           <div>
-            <h2 class="text-lg sm:text-xl font-black text-[#9F133A] leading-tight">
+            <h2 data-mybody-i18n="My Body Settings" class="text-lg sm:text-xl font-black text-[#9F133A] leading-tight">
               My Body Settings
             </h2>
-            <p class="text-[11px] font-semibold text-[#6e5d78]">
+            <p data-mybody-i18n="Canvas display preferences and custom organ controls" class="text-[11px] font-semibold text-[#6e5d78]">
               Canvas display preferences and custom organ controls
             </p>
           </div>
@@ -762,21 +764,21 @@
 
       <!-- Bubble 2: General My Body Display Settings -->
       <div class="bg-white border-2 border-[#F3C8DA] rounded-3xl p-4 sm:p-5 shadow-md space-y-3">
-        <div class="text-xs font-extrabold uppercase tracking-wider text-[#9F133A]">
+        <div data-mybody-i18n="General My Body Display Settings" class="text-xs font-extrabold uppercase tracking-wider text-[#9F133A]">
           General My Body Display Settings
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs font-semibold text-[#2B2235]">
           <label class="flex items-center gap-2 cursor-pointer p-2.5 rounded-xl bg-[#FFF6FA] border border-[#F3C8DA]/60">
             <input type="checkbox" id="settings-toggle-drag" checked class="rounded text-pink-600" onchange="document.getElementById('toggle-drag').checked = this.checked;" />
-            <span>Direct drag-to-move on canvas</span>
+            <span data-mybody-i18n="Direct drag-to-move on canvas">Direct drag-to-move on canvas</span>
           </label>
           <label class="flex items-center gap-2 cursor-pointer p-2.5 rounded-xl bg-[#FFF6FA] border border-[#F3C8DA]/60">
             <input type="checkbox" id="settings-toggle-checker" class="rounded text-pink-600" onchange="document.getElementById('toggle-checker').checked = this.checked; updateCanvasBg();" />
-            <span>Show transparency checkerboard</span>
+            <span data-mybody-i18n="Show transparency checkerboard">Show transparency checkerboard</span>
           </label>
           <label class="flex items-center gap-2 cursor-pointer p-2.5 rounded-xl bg-[#FFF6FA] border border-[#F3C8DA]/60">
             <input type="checkbox" id="settings-toggle-labels" checked class="rounded text-pink-600" onchange="document.getElementById('toggle-labels').checked = this.checked; renderAnatomy();" />
-            <span>Show floating organ callout pins</span>
+            <span data-mybody-i18n="Show floating organ callout pins">Show floating organ callout pins</span>
           </label>
         </div>
       </div>
@@ -847,7 +849,7 @@
                       title="Choose which organ to adjust"
                     ></select>
                   </div>
-                  <button onclick="resetSelectedOrgan()" class="px-3 py-1 rounded-lg border border-[#CF366C]/40 bg-[#FFF0F6] text-xs font-extrabold text-[#9F133A] hover:bg-[#FEACEC]/40 transition cursor-pointer">
+                  <button onclick="resetSelectedOrgan()" data-mybody-i18n="Reset Part" class="px-3 py-1 rounded-lg border border-[#CF366C]/40 bg-[#FFF0F6] text-xs font-extrabold text-[#9F133A] hover:bg-[#FEACEC]/40 transition cursor-pointer">
                     Reset Part
                   </button>
                 </div>
@@ -857,7 +859,7 @@
                   <div class="space-y-3">
                     <div>
                       <div class="flex justify-between font-semibold mb-1">
-                        <span>Horizontal Stretch (Scale X)</span>
+                        <span data-mybody-i18n="Horizontal Stretch (Scale X)">Horizontal Stretch (Scale X)</span>
                         <span id="val-scaleX">1.00x</span>
                       </div>
                       <input type="range" id="ctrl-scaleX" min="0.45" max="2.10" step="0.02" value="1.00" class="w-full" oninput="updateSelectedFromControls()" />
@@ -865,7 +867,7 @@
 
                     <div>
                       <div class="flex justify-between font-semibold mb-1">
-                        <span>Vertical Stretch (Scale Y)</span>
+                        <span data-mybody-i18n="Vertical Stretch (Scale Y)">Vertical Stretch (Scale Y)</span>
                         <span id="val-scaleY">1.00x</span>
                       </div>
                       <input type="range" id="ctrl-scaleY" min="0.45" max="2.10" step="0.02" value="1.00" class="w-full" oninput="updateSelectedFromControls()" />
@@ -884,14 +886,14 @@
                     <div class="grid grid-cols-2 gap-2">
                       <div>
                         <div class="flex justify-between font-semibold mb-1">
-                          <span>Move X</span>
+                          <span data-mybody-i18n="Move X">Move X</span>
                           <span id="val-dx">0px</span>
                         </div>
                         <input type="range" id="ctrl-dx" min="-120" max="120" step="1" value="0" class="w-full" oninput="updateSelectedFromControls()" />
                       </div>
                       <div>
                         <div class="flex justify-between font-semibold mb-1">
-                          <span>Move Y</span>
+                          <span data-mybody-i18n="Move Y">Move Y</span>
                           <span id="val-dy">0px</span>
                         </div>
                         <input type="range" id="ctrl-dy" min="-120" max="120" step="1" value="0" class="w-full" oninput="updateSelectedFromControls()" />
@@ -900,7 +902,7 @@
 
                     <div>
                       <div class="flex justify-between font-semibold mb-1">
-                        <span>Rotation</span>
+                        <span data-mybody-i18n="Rotation">Rotation</span>
                         <span id="val-rot">0°</span>
                       </div>
                       <input type="range" id="ctrl-rot" min="-45" max="45" step="1" value="0" class="w-full" oninput="updateSelectedFromControls()" />
@@ -908,12 +910,12 @@
 
                     <div class="pt-2 border-t border-[var(--border,#e5dce8)] grid grid-cols-2 gap-3 items-center">
                       <div>
-                        <label class="block font-semibold mb-1">Highlighter Color</label>
+                        <label data-mybody-i18n="Highlighter Color" class="block font-semibold mb-1">Highlighter Color</label>
                         <input type="color" id="ctrl-color" value="#d90429" class="w-full h-8 rounded cursor-pointer border border-[var(--border,#e5dce8)]" oninput="updateSelectedFromControls()" />
                       </div>
                       <div>
                         <div class="flex justify-between font-semibold mb-1">
-                          <span>Translucency</span>
+                          <span data-mybody-i18n="Translucency">Translucency</span>
                           <span id="val-opacity">54%</span>
                         </div>
                         <input type="range" id="ctrl-opacity" min="0.15" max="0.92" step="0.02" value="0.54" class="w-full" oninput="updateSelectedFromControls()" />
@@ -923,7 +925,7 @@
                 </div>
 
                 <div class="pt-2 border-t border-[var(--border,#e5dce8)]">
-                  <div class="text-xs font-semibold text-[var(--muted-foreground,#6e5d78)] mb-1">
+                  <div data-mybody-i18n="Programmatic JS Hook:" class="text-xs font-semibold text-[var(--muted-foreground,#6e5d78)] mb-1">
                     Programmatic JS Hook:
                   </div>
                   <code id="code-preview" class="block text-xs bg-black/5 p-2 rounded-lg font-mono break-all">
@@ -2283,6 +2285,49 @@
       }
     }
 
+    function formatUserBodyTabLabel(activeUser) {
+      const code = String(currentMyBodyLangCode || 'en').toLowerCase().trim();
+      const baseLang = code.split('-')[0];
+      const nameStr = activeUser === 'Anonymous' ? trMyBodyPhrase('Anonymous') : activeUser;
+      const templates = {
+        en: `${nameStr}’s Body!`,
+        hi: `${nameStr} का शरीर!`,
+        ru: `Тело ${nameStr}!`,
+        es: `¡El cuerpo de ${nameStr}!`,
+        ar: `جسم ${nameStr}!`,
+        fr: `Le corps de ${nameStr} !`,
+        ur: `${nameStr} کا جسم!`,
+        bn: `${nameStr}-এর शरीर!`.replace('शरीर', 'শরীর'),
+        sw: `Mwili wa ${nameStr}!`,
+        pt: `Corpo de ${nameStr}!`,
+        zh: `${nameStr} 的身体！`,
+        fa: `بدن ${nameStr}!`,
+        prs: `بدن ${nameStr}!`,
+        ps: `د ${nameStr} بدن!`,
+        am: `የ${nameStr} ሰውነት!`,
+        so: `Jidhka ${nameStr}!`,
+        tr: `${nameStr}’in Vücudu!`,
+        de: `${nameStr}s Körper!`,
+        it: `Il corpo di ${nameStr}!`,
+        pl: `Ciało ${nameStr}!`,
+        uk: `Тіло ${nameStr}!`,
+        nl: `Het lichaam van ${nameStr}!`,
+        id: `Tubuh ${nameStr}!`,
+        ht: `Kò ${nameStr}!`,
+        tpi: `Bodi bilong ${nameStr}!`,
+        ku: `Laşê ${nameStr}!`,
+        uz: `${nameStr} tanasi!`,
+        mn: `${nameStr}-ийн бие!`,
+        bal: `${nameStr} ءِ جان!`,
+        rhg: `${nameStr}-অর গা!`,
+        scl: `${nameStr}ئی وجود!`
+      };
+      if (templates[code]) return templates[code];
+      if (templates[baseLang]) return templates[baseLang];
+      const bodyWord = trMyBodyPhrase('My Body');
+      return bodyWord && bodyWord !== 'My Body' ? `${nameStr} (${bodyWord})!` : `${nameStr}’s Body!`;
+    }
+
     function syncMyBodyUsernameButtonLabel() {
       const labelEl = document.getElementById('preset-user-body-label');
       if (!labelEl) return;
@@ -2294,7 +2339,7 @@
           activeUser = String(window.UserNameChoiceInsert1).trim() || 'Anonymous';
         }
       } catch (e) {}
-      labelEl.textContent = `${activeUser}’s Body!`;
+      labelEl.textContent = formatUserBodyTabLabel(activeUser);
     }
     setInterval(syncMyBodyUsernameButtonLabel, 800);
     setTimeout(syncMyBodyUsernameButtonLabel, 50);
@@ -4145,7 +4190,7 @@
             <g class="cursor-pointer" onclick="selectOrgan('${p.id}', event)">
               <line x1="${p.x}" y1="${p.y}" x2="${p.tx}" y2="${p.ty}" stroke="#2B2235" stroke-opacity="${isSel ? '0.85' : '0.35'}" stroke-width="${isSel ? '2' : '1.2'}" stroke-dasharray="3,3" />
               <circle cx="${p.tx}" cy="${p.ty}" r="3.5" fill="${col}" stroke="#2B2235" stroke-width="1.2" />
-              <text x="${p.x + (p.x < 0 ? -6 : 6)}" y="${p.y + 4}" text-anchor="${p.x < 0 ? 'end' : 'start'}" font-size="12" font-weight="${isSel ? '700' : '600'}" fill="${isSel ? '#D90429' : '#2B2235'}">${p.label}</text>
+              <text x="${p.x + (p.x < 0 ? -6 : 6)}" y="${p.y + 4}" text-anchor="${p.x < 0 ? 'end' : 'start'}" font-size="12" font-weight="${isSel ? '700' : '600'}" fill="${isSel ? '#D90429' : '#2B2235'}">${trMyBodyPhrase(p.label)}</text>
             </g>
           `;
         }
@@ -4335,11 +4380,11 @@
       if (isOrganDropdownOpen) {
         body.classList.remove('hidden');
         if (chevron) chevron.textContent = '▲';
-        if (hint) hint.textContent = 'Click an organ below';
+        if (hint) hint.textContent = trMyBodyPhrase('Click an organ below');
       } else {
         body.classList.add('hidden');
         if (chevron) chevron.textContent = '▼';
-        if (hint) hint.textContent = 'Click to open organ list';
+        if (hint) hint.textContent = trMyBodyPhrase('Click to open organ list');
       }
     }
 
@@ -4366,7 +4411,9 @@
         }
       }
       if (btn) {
-        btn.textContent = isOrganButtonsExpanded ? '⇤ Compact' : 'Expand ⇥';
+        btn.textContent = isOrganButtonsExpanded
+          ? `⇤ ${trMyBodyPhrase('Compact')}`
+          : `${trMyBodyPhrase('Expand')} ⇥`;
       }
       if (extraControls) {
         if (isOrganButtonsExpanded) {
@@ -6869,7 +6916,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=379"
+              href="./assets/skin_symptoms/${assetFile}?v=380"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -8626,74 +8673,460 @@
       renderMyCharacterControlsAndAvatar();
     }
 
-    function applyMyBodyLanguage(langCode) {
-      const code = String(langCode || 'en').toLowerCase().trim();
-      currentMyBodyLangCode = code;
-      if (!code || code === 'en') {
-        myBodyTranslatedMap = {};
-        renderOrganPills();
-        renderConceptionPills();
-        renderPregnancyPills();
-        syncControlsToSelected();
-        syncFeelAndLookSectionTranslations();
-        renderFirstThreeSelectedChoicesSlots();
-        renderAnatomy();
-        return;
+    const MY_BODY_BUILTIN_UI_I18N = {
+      hi: {
+        'FemPowHer’s Interactive Female Reproductive System': 'फ़ेमपावर की इंटरैक्टिव महिला प्रजनन प्रणाली',
+        'Baseline': 'सामान्य आधार (Baseline)',
+        'Natural Cycles & Processes': 'प्राकृतिक चक्र और प्रक्रियाएं',
+        'Conditions & Injuries': 'स्वास्थ्य स्थितियां और चोटें',
+        'Anonymous': 'अनाम',
+        'My Body': 'मेरा शरीर',
+        'Cycles & Processes': 'चक्र और प्रक्रियाएं',
+        'Body Age': 'शरीर की आयु',
+        'My Body at': 'इस आयु में मेरा शरीर:',
+        'Ages': 'आयु',
+        'Drag the heart dial or swipe the carousel horizontally': 'हार्ट डायल खींचें या कैरोसेल को बाएं-दाएं स्वाइप करें',
+        'Active Filters': 'सक्रिय फ़िल्टर',
+        'Clear all ×': 'सभी हटाएं ×',
+        'Organ Buttons': 'अंग बटन (Organ Buttons)',
+        'Click to open organ list': 'अंगों की सूची खोलने के लिए क्लिक करें',
+        'Click an organ below': 'नीचे किसी अंग पर क्लिक करें',
+        'Expand': 'बड़ा करें',
+        'Compact': 'छोटा करें',
+        'Reset': 'रीसेट',
+        'Reset Part': 'अंग रीसेट करें',
+        'Outside': 'बाहर (Outside)',
+        'Inside': 'अंदर (Inside)',
+        'See Inside': 'अंदर देखें',
+        'Whole Body': 'पूरा शरीर',
+        'Up Close': 'करीब से देखें',
+        'You have selected': 'आपने चुना है',
+        '(up to 3 choices)': '(अधिकतम 3 विकल्प)',
+        'on my body.': 'मेरे शरीर पर।',
+        'in my body.': 'मेरे शरीर के अंदर।',
+        'on my vagina.': 'मेरी योनि पर।',
+        'on my lips.': 'मेरे होंठों पर।',
+        'on male anatomy.': 'पुरुष शरीर पर।',
+        'Breasts': 'स्तन (Breasts)',
+        'Areolas': 'एरिओला (Areolas)',
+        'Areolas & Nipples': 'एरिओला और निप्पल',
+        'Mammary Glands': 'स्तन ग्रंथियां (दूध ग्रंथियां)',
+        'Mammary Glands & Milk Ducts': 'स्तन ग्रंथियां और दूध नलिकाएं',
+        'Fallopian Tubes': 'फैलोपियन ट्यूब (अंडवाहिनी)',
+        'Fallopian Tubes & Fimbriae': 'फैलोपियन ट्यूब और फिम्ब्रिया',
+        'Ovaries & Follicles': 'अंडाशय और रोम (Ovaries)',
+        'Egg / Ovum': 'अंडाणु (Egg / Ovum)',
+        'Egg / Ovum (Oocyte)': 'अंडाणु (Oocyte)',
+        'Uterus': 'गर्भाशय (कोख / Uterus)',
+        'Uterine Lining': 'गर्भाशय की परत (Endometrium)',
+        'Cervix': 'गर्भाशय ग्रीवा (Cervix)',
+        'Cervix & Cervical Canal': 'गर्भाशय ग्रीवा और नाल',
+        'Vaginal Canal': 'योनि मार्ग (Vaginal Canal)',
+        'Clitoris': 'भगशेफ (Clitoris)',
+        'Outer Lips (Labia Majora)': 'बाहरी होंठ (लेबिया मेजोरा)',
+        'Inner Lips (Labia Minora)': 'भीतरी होंठ (लेबिया माइनोरा)',
+        'Outer Labia': 'बाहरी लेबिया',
+        'Inner Labia': 'भीतरी लेबिया',
+        'Vaginal Opening': 'योनि द्वार (Vaginal Opening)',
+        'Urethral Opening': 'मूत्रमार्ग द्वार',
+        'Unfertilized Egg': 'अनिषेचित अंडाणु',
+        'Uterine Lining Thickening': 'गर्भाशय की परत का मोटा होना',
+        'Uterine Lining Shedding': 'गर्भाशय की परत का झड़ना',
+        'Menstrual Blood': 'मासिक धर्म का रक्त',
+        'Puberty': 'यौवनारंभ (Puberty)',
+        'Period & Cycle': 'माहवारी और मासिक चक्र',
+        'Contraception': 'गर्भनिरोधक (परिवार नियोजन)',
+        'Conception & Pregnancy': 'गर्भधारण और गर्भावस्था',
+        'Conception': 'गर्भधारण (Conception)',
+        'Pregnancy': 'गर्भावस्था (Pregnancy)',
+        'Birth': 'प्रसव और जन्म (Birth)',
+        'Postpartum': 'प्रसवोत्तर अवस्था (Postpartum)',
+        'Breastfeeding & Weaning': 'स्तनपान और दूध छुड़ाना',
+        'Breastfeeding': 'स्तनपान',
+        'Perimenopause & Menopause': 'पेरिमेनोपॉज़ और रजोनिवृत्ति',
+        'Early Perimenopause': 'प्रारंभिक पेरिमेनोपॉज़',
+        'Perimenopause': 'पेरिमेनोपॉज़ (रजोनिवृत्ति से पहले का चरण)',
+        'Menopause': 'रजोनिवृत्ति (माहवारी का स्थायी विराम)',
+        'Post-Menopause': 'रजोनिवृत्ति के बाद का चरण',
+        'Breast growth': 'स्तनों का विकास',
+        'Vaginal discharge': 'योनि स्राव (प्राकृतिक सफ़ाई तरल)',
+        'First period': 'पहली माहवारी (रजोदर्शन)',
+        'Menstruation': 'मासिक धर्म (माहवारी)',
+        'Follicular': 'फॉलिक्यूलर चरण',
+        'Ovulation': 'ओव्यूलेशन (अंडोत्सर्ग)',
+        'Luteal': 'ल्यूटियल चरण',
+        'IUDs': 'आईयूडी (IUD / कॉपर-टी)',
+        'IUD Insertion': 'आईयूडी लगाना (IUD Insertion)',
+        'How an IUD Works Inside Me': 'मेरे शरीर के अंदर आईयूडी कैसे काम करता है',
+        'IUD Removal': 'आईयूडी निकालना (IUD Removal)',
+        'Arm implants': 'बांह का इम्प्लांट',
+        'The Pill': 'गर्भनिरोधक गोली (The Pill)',
+        'Depo': 'डेपो इंजेक्शन (Depo)',
+        'Tubes Tied': 'नसबंदी / ट्यूब बांधना (Tubes Tied)',
+        'Sterilization': 'स्थायी नसबंदी (Sterilization)',
+        'Options': 'विकल्प',
+        'Done ×': 'पूर्ण ×',
+        'Complications': 'जटिलताएं',
+        'Back to My Body': 'मेरा शरीर पर वापस जाएं',
+        'My Body Settings': 'मेरा शरीर सेटिंग्स',
+        'Anatomy Map Settings': 'शरीर मानचित्र सेटिंग्स',
+        'How it May Feel + Look Settings': 'यह कैसा महसूस हो सकता है और दिख सकता है सेटिंग्स',
+        'My Character': 'मेरा चरित्र (My Character)',
+        'My Vagina': 'मेरी योनि (My Vagina)'
+      },
+      ru: {
+        'FemPowHer’s Interactive Female Reproductive System': 'Интерактивная женская репродуктивная система FemPowHer',
+        'Baseline': 'Базовая анатомия',
+        'Natural Cycles & Processes': 'Естественные циклы и процессы',
+        'Conditions & Injuries': 'Состояния и травмы',
+        'Anonymous': 'Аноним',
+        'My Body': 'Моё тело',
+        'Cycles & Processes': 'Циклы и процессы',
+        'Body Age': 'Возраст тела',
+        'My Body at': 'Моё тело в возрасте',
+        'Ages': 'Возраст',
+        'Drag the heart dial or swipe the carousel horizontally': 'Перетащите сердечко на шкале или прокрутите карусель',
+        'Active Filters': 'Активные фильтры',
+        'Clear all ×': 'Очистить всё ×',
+        'Organ Buttons': 'Кнопки органов',
+        'Click to open organ list': 'Нажмите, чтобы открыть список органов',
+        'Click an organ below': 'Выберите орган ниже',
+        'Expand': 'Развернуть',
+        'Compact': 'Свернуть',
+        'Reset': 'Сбросить',
+        'Reset Part': 'Сбросить орган',
+        'Outside': 'Снаружи',
+        'Inside': 'Внутри',
+        'See Inside': 'Вид изнутри',
+        'Whole Body': 'Всё тело',
+        'Up Close': 'Крупным планом',
+        'You have selected': 'Вы выбрали',
+        '(up to 3 choices)': '(до 3 вариантов)',
+        'on my body.': 'на моём теле.',
+        'in my body.': 'в моём теле.',
+        'on my vagina.': 'на моей вульве.',
+        'on my lips.': 'на моих губах.',
+        'on male anatomy.': 'на мужской анатомии.',
+        'Breasts': 'Молочные железы (Грудь)',
+        'Areolas': 'Ареолы',
+        'Areolas & Nipples': 'Ареолы и соски',
+        'Mammary Glands': 'Молочные дольки и протоки',
+        'Mammary Glands & Milk Ducts': 'Молочные железы и млечные протоки',
+        'Fallopian Tubes': 'Маточные (фаллопиевы) трубы',
+        'Fallopian Tubes & Fimbriae': 'Маточные трубы и фимбрии',
+        'Ovaries & Follicles': 'Яичники и фолликулы',
+        'Egg / Ovum': 'Яйцеклетка',
+        'Egg / Ovum (Oocyte)': 'Яйцеклетка (ооцит)',
+        'Uterus': 'Матка',
+        'Uterine Lining': 'Эндометрий (слизистая матки)',
+        'Cervix': 'Шейка матки',
+        'Cervix & Cervical Canal': 'Шейка матки и цервикальный канал',
+        'Vaginal Canal': 'Влагалищный канал',
+        'Clitoris': 'Клитор',
+        'Outer Lips (Labia Majora)': 'Большие половые губы',
+        'Inner Lips (Labia Minora)': 'Малые половые губы',
+        'Outer Labia': 'Большие половые губы',
+        'Inner Labia': 'Малые половые губы',
+        'Vaginal Opening': 'Вход во влагалище',
+        'Urethral Opening': 'Отверстие уретры',
+        'Unfertilized Egg': 'Неоплодотворённая яйцеклетка',
+        'Uterine Lining Thickening': 'Утолщение слизистой оболочки матки',
+        'Uterine Lining Shedding': 'Отторжение слизистой оболочки матки',
+        'Menstrual Blood': 'Менструальная кровь',
+        'Puberty': 'Половое созревание',
+        'Period & Cycle': 'Менструация и цикл',
+        'Contraception': 'Контрацепция',
+        'Conception & Pregnancy': 'Зачатие и беременность',
+        'Conception': 'Зачатие',
+        'Pregnancy': 'Беременность',
+        'Birth': 'Роды',
+        'Postpartum': 'Послеродовой период',
+        'Breastfeeding & Weaning': 'Грудное вскармливание и завершение',
+        'Breastfeeding': 'Грудное вскармливание',
+        'Perimenopause & Menopause': 'Перименопауза и менопауза',
+        'Early Perimenopause': 'Ранняя перименопауза',
+        'Perimenopause': 'Перименопауза',
+        'Menopause': 'Менопауза',
+        'Post-Menopause': 'Постменопауза',
+        'Breast growth': 'Рост груди',
+        'Vaginal discharge': 'Выделения из влагалища',
+        'First period': 'Первая менструация (менархе)',
+        'Menstruation': 'Менструация',
+        'Follicular': 'Фолликулярная фаза',
+        'Ovulation': 'Овуляция',
+        'Luteal': 'Лютеиновая фаза',
+        'IUDs': 'ВМС (внутриматочные спирали)',
+        'IUD Insertion': 'Установка ВМС',
+        'How an IUD Works Inside Me': 'Как ВМС работает внутри меня',
+        'IUD Removal': 'Удаление ВМС',
+        'Arm implants': 'Подкожные импланты',
+        'The Pill': 'Противозачаточные таблетки',
+        'Depo': 'Инъекция Депо',
+        'Tubes Tied': 'Перевязка маточных труб',
+        'Sterilization': 'Хирургическая стерилизация',
+        'Options': 'Варианты',
+        'Done ×': 'Готово ×',
+        'Complications': 'Осложнения',
+        'Back to My Body': 'Назад к «Моё тело»',
+        'My Body Settings': 'Настройки «Моё тело»',
+        'Anatomy Map Settings': 'Настройки анатомической карты',
+        'How it May Feel + Look Settings': 'Настройки «Как это ощущается и выглядит»',
+        'My Character': 'Мой персонаж',
+        'My Vagina': 'Моя вульва'
+      },
+      es: {
+        'FemPowHer’s Interactive Female Reproductive System': 'Sistema Reproductivo Femenino Interactivo de FemPowHer',
+        'Baseline': 'Anatomía Base',
+        'Natural Cycles & Processes': 'Ciclos y Procesos Naturales',
+        'Conditions & Injuries': 'Afecciones y Lesiones',
+        'Cycles & Processes': 'Ciclos y Procesos',
+        'Body Age': 'Edad del Cuerpo',
+        'My Body at': 'Mi cuerpo a los',
+        'Ages': 'Edades',
+        'Organ Buttons': 'Botones de Órganos',
+        'Click to open organ list': 'Haz clic para abrir la lista de órganos',
+        'Click an organ below': 'Haz clic en un órgano abajo',
+        'Expand': 'Expandir',
+        'Compact': 'Compactar',
+        'Reset': 'Restablecer',
+        'Outside': 'Exterior',
+        'Inside': 'Interior',
+        'Whole Body': 'Cuerpo Completo',
+        'Up Close': 'De Cerca',
+        'You have selected': 'Has seleccionado',
+        '(up to 3 choices)': '(hasta 3 opciones)',
+        'Breasts': 'Senos',
+        'Areolas': 'Areolas',
+        'Mammary Glands': 'Glándulas Mamarias',
+        'Fallopian Tubes': 'Trompas de Falopio',
+        'Ovaries & Follicles': 'Ovarios y Folículos',
+        'Egg / Ovum': 'Óvulo',
+        'Uterus': 'Útero',
+        'Uterine Lining': 'Revestimiento Uterino (Endometrio)',
+        'Cervix': 'Cuello Uterino (Cérvix)',
+        'Vaginal Canal': 'Canal Vaginal',
+        'Clitoris': 'Clítoris',
+        'Outer Lips (Labia Majora)': 'Labios Externos (Labios Mayores)',
+        'Inner Lips (Labia Minora)': 'Labios Internos (Labios Menores)',
+        'Vaginal Opening': 'Abertura Vaginal',
+        'Unfertilized Egg': 'Óvulo no fecundado',
+        'Uterine Lining Thickening': 'Engrosamiento del revestimiento uterino',
+        'Uterine Lining Shedding': 'Desprendimiento del revestimiento uterino',
+        'Menstrual Blood': 'Sangre menstrual'
+      },
+      ar: {
+        'FemPowHer’s Interactive Female Reproductive System': 'الجهاز التناسلي الأنثوي التفاعلي من فيم باور',
+        'Baseline': 'التشريح الأساسي',
+        'Natural Cycles & Processes': 'الدورات والعمليات الطبيعية',
+        'Conditions & Injuries': 'الحالات الصحية والإصابات',
+        'Cycles & Processes': 'الدورات والعمليات',
+        'Body Age': 'عمر الجسم',
+        'My Body at': 'جسمي في عمر',
+        'Ages': 'الأعمار',
+        'Organ Buttons': 'أزرار الأعضاء',
+        'Click to open organ list': 'انقري لفتح قائمة الأعضاء',
+        'Click an organ below': 'انقري على عضو أدناه',
+        'Expand': 'توسيع',
+        'Compact': 'تصغير',
+        'Reset': 'إعادة ضبط',
+        'Outside': 'من الخارج',
+        'Inside': 'من الداخل',
+        'Whole Body': 'الجسم بالكامل',
+        'Up Close': 'عن قرب',
+        'You have selected': 'لقد اخترتِ',
+        '(up to 3 choices)': '(حتى 3 خيارات)',
+        'Breasts': 'الثديان',
+        'Areolas': 'الهالات',
+        'Mammary Glands': 'الغدد الثديية',
+        'Fallopian Tubes': 'قناتا فالوب',
+        'Ovaries & Follicles': 'المبيضان والجريبات',
+        'Egg / Ovum': 'البويضة',
+        'Uterus': 'الرحم',
+        'Uterine Lining': 'بطانة الرحم',
+        'Cervix': 'عنق الرحم',
+        'Vaginal Canal': 'القناة المهبلية',
+        'Clitoris': 'البظر',
+        'Outer Lips (Labia Majora)': 'الشفران الكبيران',
+        'Inner Lips (Labia Minora)': 'الشفران الصغيران',
+        'Vaginal Opening': 'فتحة المهبل',
+        'Unfertilized Egg': 'بويضة غير مخصبة',
+        'Uterine Lining Thickening': 'زيادة سماكة بطانة الرحم',
+        'Uterine Lining Shedding': 'انسلاخ بطانة الرحم',
+        'Menstrual Blood': 'دم الحيض'
+      },
+      fr: {
+        'FemPowHer’s Interactive Female Reproductive System': 'Système Reproducteur Féminin Interactif FemPowHer',
+        'Baseline': 'Anatomie de Base',
+        'Natural Cycles & Processes': 'Cycles et Processus Naturels',
+        'Conditions & Injuries': 'Affections et Blessures',
+        'Cycles & Processes': 'Cycles et Processus',
+        'Body Age': 'Âge du Corps',
+        'My Body at': 'Mon corps à',
+        'Ages': 'Âges',
+        'Organ Buttons': 'Boutons des Organes',
+        'Click to open organ list': 'Cliquez pour ouvrir la liste des organes',
+        'Click an organ below': 'Cliquez sur un organe ci-dessous',
+        'Expand': 'Agrandir',
+        'Compact': 'Réduire',
+        'Reset': 'Réinitialiser',
+        'Outside': 'Extérieur',
+        'Inside': 'Intérieur',
+        'Whole Body': 'Corps Entier',
+        'Up Close': 'De Près',
+        'You have selected': 'Vous avez sélectionné',
+        '(up to 3 choices)': '(jusqu’à 3 choix)',
+        'Breasts': 'Seins',
+        'Areolas': 'Aréoles',
+        'Mammary Glands': 'Glandes Mammaires',
+        'Fallopian Tubes': 'Trompes de Fallope',
+        'Ovaries & Follicles': 'Ovaires et Follicules',
+        'Egg / Ovum': 'Ovule',
+        'Uterus': 'Utérus',
+        'Uterine Lining': 'Muqueuse Utérine (Endomètre)',
+        'Cervix': 'Col de l’Utérus',
+        'Vaginal Canal': 'Canal Vaginal',
+        'Clitoris': 'Clitoris',
+        'Outer Lips (Labia Majora)': 'Grandes Lèvres',
+        'Inner Lips (Labia Minora)': 'Petites Lèvres',
+        'Vaginal Opening': 'Ouverture Vaginale',
+        'Unfertilized Egg': 'Ovule non fécondé',
+        'Uterine Lining Thickening': 'Épaississement de la muqueuse utérine',
+        'Uterine Lining Shedding': 'Desquamation de la muqueuse utérine',
+        'Menstrual Blood': 'Sang menstruel'
+      }
+    };
+
+    function syncAllMyBodyStaticDOMTranslations() {
+      const nodes = document.querySelectorAll('[data-mybody-i18n]');
+      nodes.forEach((el) => {
+        const key = el.getAttribute('data-mybody-i18n');
+        if (key) {
+          el.textContent = trMyBodyPhrase(key);
+        }
+      });
+
+      const hint = document.getElementById('organ-click-hint');
+      if (hint) {
+        hint.textContent = isOrganDropdownOpen
+          ? trMyBodyPhrase('Click an organ below')
+          : trMyBodyPhrase('Click to open organ list');
       }
 
-      const tlTarget = code === 'prs' ? 'fa' : code === 'rhg' ? 'bn' : code;
-      const cacheKey = `fempowher_mybody_organs_i18n_v358_${tlTarget}`;
-      try {
-        const cached = localStorage.getItem(cacheKey);
-        if (cached) {
-          myBodyTranslatedMap = JSON.parse(cached) || {};
-          renderOrganPills();
-          renderConceptionPills();
-          renderPregnancyPills();
-          syncControlsToSelected();
-          syncFeelAndLookSectionTranslations();
-          renderFirstThreeSelectedChoicesSlots();
-          renderAnatomy();
-          return;
-        }
-      } catch (e) {}
+      const expBtn = document.getElementById('toggle-organ-buttons-expand');
+      if (expBtn) {
+        expBtn.textContent = isOrganButtonsExpanded
+          ? `⇤ ${trMyBodyPhrase('Compact')}`
+          : `${trMyBodyPhrase('Expand')} ⇥`;
+      }
 
-      const phrases = [
+      const ageInfo = getAgeFromPercent(currentAgePercent);
+      const readout = document.getElementById('age-dial-readout');
+      if (readout && ageInfo) {
+        readout.textContent = `${trMyBodyPhrase('My Body at')} ${ageInfo.age}`;
+      }
+
+      syncMyBodyUsernameButtonLabel();
+    }
+
+    function refreshAllMyBodyTranslatedUI() {
+      syncAllMyBodyStaticDOMTranslations();
+      populateSettingsOrganDropdown();
+      renderOrganPills();
+      renderConceptionPills();
+      renderPregnancyPills();
+      renderBirthConditionsSideBox();
+      renderActiveAgeFilters();
+      renderAgeCarouselColumns();
+      if (typeof renderNaturalCyclesSplitPanel === 'function') {
+        renderNaturalCyclesSplitPanel();
+      }
+      syncControlsToSelected();
+      syncFeelAndLookSectionTranslations();
+      renderFirstThreeSelectedChoicesSlots();
+      renderAnatomy();
+    }
+
+    function collectAllMyBodyTranslatablePhrases() {
+      const set = new Set([
+        'FemPowHer’s Interactive Female Reproductive System',
+        'Baseline',
+        'Natural Cycles & Processes',
+        'Conditions & Injuries',
+        'Anonymous',
+        'My Body',
+        'Cycles & Processes',
+        'Body Age',
+        'My Body at',
+        'Ages',
+        'Drag the heart dial or swipe the carousel horizontally',
+        'Active Filters',
+        'Clear all ×',
         'Reset',
+        'Reset Part',
         'Organ Buttons',
         'Click to open organ list',
         'Click an organ below',
+        'Expand',
+        'Compact',
+        'Outside',
+        'Inside',
+        'See Inside',
         'You have selected',
         '(up to 3 choices)',
         'Whole Body',
         'Up Close',
+        'Anatomy Map Settings',
         'How it May Feel + Look Settings',
         'My Character',
         'My Vagina',
+        'Back to My Body',
+        'My Body Settings',
+        'Canvas display preferences and custom organ controls',
+        'General My Body Display Settings',
+        'Direct drag-to-move on canvas',
+        'Enable direct drag-to-move on canvas',
+        'Show transparency checkerboard',
+        'Show floating organ callout pins',
+        'Show subtle floating callout pins',
+        'Download Transparent SVG',
+        'Horizontal Stretch (Scale X)',
+        'Vertical Stretch (Scale Y)',
+        'Wilt / Blossom / Thickness',
+        'Move X',
+        'Move Y',
+        'Rotation',
+        'Highlighter Color',
+        'Translucency',
+        'Programmatic JS Hook:',
+        'Options',
+        'Done ×',
+        'Complications',
+        'Active',
+        'Off',
+        'Conception',
+        'Components & characters active during conception:',
+        'Pregnancy & Conditions',
+        'Pregnancy components active on your body image:',
+        'Pregnancy loss state active — click any stage, condition, or anatomy component to inspect or toggle:',
+        'Synced with the top dial carousel! Click a trimester or check a condition here or in the carousel:',
+        'Conditions / Complications',
+        'Stage / Trimester',
+        'Pregnancy Anatomy Layers',
+        '1st Tri',
+        '2nd Tri',
+        '3rd Tri',
+        'Birth & Complications',
+        'Birth Complications',
+        'Delivery Mode',
         'Skin Tone Meter Dial',
         'Body Fullness',
         'Body Type',
-        'Rectangle',
-        'Triangle',
-        'Hourglass',
-        'Pear',
-        'Circle',
         'Hair',
         'Hair Color Dial',
-        'Bob',
-        'Long Waves',
-        'Curly Afro',
-        'High Bun',
-        'Braids',
-        'Hijab',
-        'Niqab',
-        'Bindi',
-        'Pixie',
-        'No Hair',
         'Clothing',
-        'Blue Top & Office Pants',
-        'Naked Baseline',
         'Vagina Outer Skin Color Dial',
+        'on my body.',
+        'in my body.',
         'on my vagina.',
         'on my lips.',
         'on male anatomy.',
@@ -8728,59 +9161,216 @@
         'Uterine Lining Thickening',
         'Uterine Lining Shedding',
         'Menstrual Blood',
-        'Type I',
-        'Type II',
-        'Type III',
-        'Type IV',
-        'Type I (Clitoridectomy)',
-        'Type II (Excision)',
-        'Type III (Infibulation)',
-        'Type IV (Piercing / Non-Medical Procedures)',
-        'The partial or total removal of the clitoral glans and/or prepuce (shown with healed scar tissue where the clitoris was).',
-        'The partial or total removal of the clitoral glans and labia minora, which may include the labia majora (shown with healed scar lines along the clitoral area and excised inner labia).',
-        'The sealing of the vaginal opening by cutting and repositioning the labia, with or without clitoral removal (shown with a healed sewn midline seam sealing the upper opening and a small lower opening).',
-        'Any other harmful non-medical procedures, including piercing, scraping, cauterizing, or burning the female genitalia (shown with a vertical clitoral hood barbell piercing).'
-      ];
+        'Breasts',
+        'Areolas',
+        'Mammary Glands',
+        'Fallopian Tubes',
+        'Ovaries & Follicles',
+        'Egg / Ovum',
+        'Uterus',
+        'Uterine Lining',
+        'Cervix',
+        'Vaginal Canal',
+        'Clitoris',
+        'Outer Lips (Labia Majora)',
+        'Inner Lips (Labia Minora)',
+        'Vaginal Opening',
+        'Egg in Fallopian Tube',
+        'Sperm Meeting Egg',
+        'Egg Nestling in Uterus',
+        'Placenta',
+        'Umbilical Cord',
+        'Water Sac',
+        'Amniotic Fluid',
+        '1st Trimester Embryo Sac',
+        'Baby (2nd Trimester)',
+        'Baby (3rd Trimester)'
+      ]);
+
+      const add = (s) => {
+        if (s && typeof s === 'string' && s.trim()) set.add(s.trim());
+      };
+
+      document.querySelectorAll('[data-mybody-i18n]').forEach((el) => add(el.getAttribute('data-mybody-i18n')));
+
       for (const def of Object.values(ORGAN_DEFS)) {
-        if (def.name && !phrases.includes(def.name)) phrases.push(def.name);
-        if (def.shortName && !phrases.includes(def.shortName)) phrases.push(def.shortName);
-        if (def.desc && !phrases.includes(def.desc)) phrases.push(def.desc);
+        add(def.name);
+        add(def.shortName);
+        add(def.desc);
+        add(def.morphLabel);
       }
-      for (const b of AGE_BRACKETS) {
-        for (const btn of b.buttons) {
-          if (btn.label && !phrases.includes(btn.label)) phrases.push(btn.label);
+
+      for (const item of Object.values(BASELINE_ORGAN_EXPLORER_CATALOG)) {
+        add(item.lookTitle);
+        add(item.lookSubtitle);
+        add(item.lookRedLine);
+        add(item.lookExplanation);
+        add(item.feelSubtitle);
+        add(item.feelRedLine);
+        add(item.feelExplanation);
+      }
+
+      for (const cond of Object.values(HOW_IT_LOOKS_CONDITIONS_CATALOG)) {
+        add(cond.filterLabel);
+        for (const p of cond.pages || []) {
+          add(p.tabLabel);
+          add(p.subtitle);
+          add(p.calloutTitle);
+          add(p.calloutRedLine);
+          add(p.calloutExplanation);
+          for (const s of p.signs || []) {
+            add(s.title);
+            add(s.redLine);
+            add(s.explanation);
+          }
         }
       }
 
-      fetch(
-        `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=${encodeURIComponent(
-          tlTarget
-        )}&dt=t&q=${encodeURIComponent(phrases.join('\n'))}`
-      )
-        .then((r) => r.json())
-        .then((data) => {
-          if (!data || !Array.isArray(data[0])) return;
-          const fullTranslated = data[0].map((seg) => seg[0] || '').join('');
-          const lines = fullTranslated.split('\n');
-          const mapObj = {};
-          phrases.forEach((orig, idx) => {
-            if (lines[idx] && lines[idx].trim()) {
-              mapObj[orig] = lines[idx].trim();
-            }
-          });
-          myBodyTranslatedMap = mapObj;
-          try {
-            localStorage.setItem(cacheKey, JSON.stringify(mapObj));
-          } catch (e) {}
-          renderOrganPills();
-          renderConceptionPills();
-          renderPregnancyPills();
-          syncControlsToSelected();
-          syncFeelAndLookSectionTranslations();
-          renderFirstThreeSelectedChoicesSlots();
-          renderAnatomy();
-        })
-        .catch(() => {});
+      for (const tp of NATURAL_CYCLES_SPLIT_TOPICS) {
+        add(tp.label);
+        add(tp.subtitle);
+        for (const it of tp.items || []) {
+          add(it.title);
+          add(it.desc);
+          add(it.sectionTag);
+          for (const sub of it.subItems || []) {
+            add(sub.title);
+            add(sub.desc);
+          }
+        }
+      }
+
+      for (const cfg of Object.values(PARENT_CATEGORY_CONFIG)) {
+        add(cfg.label);
+        add(cfg.note);
+        add(cfg.col1Title);
+        add(cfg.col2Title);
+        if (cfg.label) {
+          add(`Full ${cfg.label}`);
+          add(`${cfg.label} Options`);
+        }
+      }
+
+      for (const b of AGE_BRACKETS) {
+        for (const btn of b.buttons || []) {
+          add(btn.label);
+          add(btn.note);
+          add(btn.sectionHeader);
+          add(btn.sectionHeaderNatOnly);
+          add(btn.subFlyoutTitle);
+          add(btn.subFlyoutSectionTitle);
+          for (const sub of btn.subFlyoutItems || []) {
+            add(sub.label);
+            add(sub.note);
+          }
+        }
+      }
+
+      for (const s of MY_CHAR_SKIN_STOPS) add(s.label);
+      for (const s of MY_CHAR_HAIR_COLOR_STOPS) add(s.label);
+      for (const s of MY_CHAR_BODY_TYPES) add(s.label);
+      for (const s of MY_CHAR_HAIR_STYLES) add(s.label);
+      for (const s of MY_CHAR_CLOTHING_OPTIONS) add(s.label);
+      for (const s of MY_VAGINA_SKIN_STOPS) add(s.label);
+      for (const v of MY_VAGINA_TYPES) {
+        add(v.shortBadge);
+        add(v.title);
+        add(v.desc);
+      }
+
+      return Array.from(set);
+    }
+
+    let myBodyLangFetchReqId = 0;
+
+    function applyMyBodyLanguage(langCode) {
+      const code = String(langCode || 'en').toLowerCase().trim();
+      const baseLang = code.split('-')[0];
+      currentMyBodyLangCode = code;
+      const reqId = ++myBodyLangFetchReqId;
+
+      if (!code || code === 'en') {
+        myBodyTranslatedMap = {};
+        refreshAllMyBodyTranslatedUI();
+        return;
+      }
+
+      const tlTarget =
+        code === 'prs' ? 'fa' :
+        code === 'rhg' ? 'bn' :
+        code === 'bal' ? 'ur' :
+        code === 'scl' ? 'ur' :
+        code === 'tpi' ? 'en' :
+        baseLang;
+
+      const cacheKey = `fempowher_mybody_full_i18n_v380_${code}`;
+      let loadedMap = {};
+      if (MY_BODY_BUILTIN_UI_I18N[baseLang]) {
+        Object.assign(loadedMap, MY_BODY_BUILTIN_UI_I18N[baseLang]);
+      }
+      if (MY_BODY_BUILTIN_UI_I18N[code]) {
+        Object.assign(loadedMap, MY_BODY_BUILTIN_UI_I18N[code]);
+      }
+      try {
+        const cached = localStorage.getItem(cacheKey);
+        if (cached) {
+          Object.assign(loadedMap, JSON.parse(cached) || {});
+        }
+      } catch (e) {}
+
+      myBodyTranslatedMap = loadedMap;
+      refreshAllMyBodyTranslatedUI();
+
+      if (tlTarget === 'en') return;
+
+      const allPhrases = collectAllMyBodyTranslatablePhrases();
+      const missingPhrases = allPhrases.filter((p) => !myBodyTranslatedMap[p]);
+      if (missingPhrases.length === 0) return;
+
+      // Chunk missing phrases into small batches (<= 10 phrases and <= 700 chars per batch)
+      // so translate.googleapis.com GET URLs never exceed length limits or fail with HTTP 400/414!
+      const batches = [];
+      let curBatch = [];
+      let curLen = 0;
+      for (const phrase of missingPhrases) {
+        if (curBatch.length >= 10 || (curLen + phrase.length > 680 && curBatch.length > 0)) {
+          batches.push(curBatch);
+          curBatch = [];
+          curLen = 0;
+        }
+        curBatch.push(phrase);
+        curLen += phrase.length + 1;
+      }
+      if (curBatch.length > 0) batches.push(curBatch);
+
+      Promise.all(
+        batches.map((batch) =>
+          fetch(
+            `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=${encodeURIComponent(
+              tlTarget
+            )}&dt=t&q=${encodeURIComponent(batch.join('\n'))}`
+          )
+            .then((r) => r.json())
+            .then((data) => {
+              if (reqId !== myBodyLangFetchReqId) return;
+              if (!data || !Array.isArray(data[0])) return;
+              const fullTranslated = data[0].map((seg) => seg[0] || '').join('');
+              const lines = fullTranslated.split('\n');
+              batch.forEach((orig, idx) => {
+                if (lines[idx] && lines[idx].trim()) {
+                  myBodyTranslatedMap[orig] = lines[idx].trim();
+                }
+              });
+            })
+            .catch(() => {})
+        )
+      ).then(() => {
+        if (reqId !== myBodyLangFetchReqId) return;
+        try {
+          localStorage.setItem(cacheKey, JSON.stringify(myBodyTranslatedMap));
+        } catch (e) {}
+        refreshAllMyBodyTranslatedUI();
+      });
     }
     window.applyMyBodyLanguage = applyMyBodyLanguage;
 
@@ -8853,9 +9443,9 @@
             >
               <span class="flex items-center gap-2 truncate">
                 <span class="w-3.5 h-3.5 rounded-full border border-black/40 shrink-0" style="background:${st.color}; opacity:${Math.min(1, st.opacity + 0.25)}"></span>
-                <span class="truncate">${def.name}</span>
+                <span class="truncate">${trMyBodyPhrase(def.name)}</span>
               </span>
-              <span class="text-[11px] opacity-70 ml-1">${isEnabled ? st.scaleX.toFixed(1) + 'x' : 'Off'}</span>
+              <span class="text-[11px] opacity-70 ml-1">${isEnabled ? st.scaleX.toFixed(1) + 'x' : trMyBodyPhrase('Off')}</span>
             </button>
           </div>
         `;
@@ -8880,9 +9470,9 @@
 
       if (subtitle) {
         if (hasActivePreset(['actively_losing_pregnancy', 'pregnancy_loss', 'after_pregnancy_loss']) && !hasActivePreset(['pregnancy', 'first_trimester', 'second_trimester', 'third_trimester', 'second_pregnancy', 'pregnancy_after_loss'])) {
-          subtitle.textContent = 'Pregnancy loss state active — click any stage, condition, or anatomy component to inspect or toggle:';
+          subtitle.textContent = trMyBodyPhrase('Pregnancy loss state active — click any stage, condition, or anatomy component to inspect or toggle:');
         } else {
-          subtitle.textContent = 'Synced with the top dial carousel! Click a trimester or check a condition here or in the carousel:';
+          subtitle.textContent = trMyBodyPhrase('Synced with the top dial carousel! Click a trimester or check a condition here or in the carousel:');
         }
       }
 
@@ -8917,7 +9507,7 @@
                   : 'bg-white border-[#F3C8DA] text-[#6e5d78] hover:bg-[#FFF0F6]'
               }"
             >
-              ${st.label}${isAct ? ' ✓' : ''}
+              ${trMyBodyPhrase(st.label)}${isAct ? ' ✓' : ''}
             </button>
           `;
         }).join('');
@@ -8940,8 +9530,8 @@
                 class="mt-0.5 rounded text-[#E11D48] pointer-events-none shrink-0"
               />
               <span class="flex flex-col leading-tight">
-                <span>${c.label}</span>
-                <span class="text-[9.5px] font-semibold opacity-75">${c.sub}</span>
+                <span>${trMyBodyPhrase(c.label)}</span>
+                <span class="text-[9.5px] font-semibold opacity-75">${trMyBodyPhrase(c.sub)}</span>
               </span>
             </label>
           `;
@@ -8951,19 +9541,19 @@
           ? ''
           : `
             <div>
-              <div class="text-[9.5px] font-extrabold uppercase tracking-wider text-[#9F133A] mb-1">Conditions / Complications</div>
+              <div class="text-[9.5px] font-extrabold uppercase tracking-wider text-[#9F133A] mb-1">${trMyBodyPhrase('Conditions / Complications')}</div>
               <div class="flex flex-col gap-1">${compRowsHtml}</div>
             </div>
           `;
 
         formatDContainer.innerHTML = `
           <div>
-            <div class="text-[9.5px] font-extrabold uppercase tracking-wider text-[#9F133A] mb-1">Stage / Trimester</div>
+            <div class="text-[9.5px] font-extrabold uppercase tracking-wider text-[#9F133A] mb-1">${trMyBodyPhrase('Stage / Trimester')}</div>
             <div class="flex gap-1">${stagePillsHtml}</div>
           </div>
           ${compSectionHtml}
           <div class="text-[9.5px] font-extrabold uppercase tracking-wider text-[#8A5A70] pt-1 border-t border-[#F3C8DA]">
-            Pregnancy Anatomy Layers
+            ${trMyBodyPhrase('Pregnancy Anatomy Layers')}
           </div>
         `;
       }
@@ -8980,7 +9570,7 @@
               type="checkbox"
               ${isEnabled ? 'checked' : ''}
               onchange="togglePregnancyComponent('${id}', event)"
-              title="Show or hide ${def.name} on MyBodyImage1"
+              title="Show or hide ${trMyBodyPhrase(def.name)} on MyBodyImage1"
               class="rounded text-[#CF366C] cursor-pointer shrink-0"
             />
             <button
@@ -8996,9 +9586,9 @@
             >
               <span class="flex items-center gap-2 truncate">
                 <span class="w-3.5 h-3.5 rounded-full border border-black/30 shrink-0" style="background:${st.color}; opacity:${Math.min(1, st.opacity + 0.25)}"></span>
-                <span class="truncate">${def.name}</span>
+                <span class="truncate">${trMyBodyPhrase(def.name)}</span>
               </span>
-              <span class="text-[11px] opacity-70 ml-1">${isEnabled ? st.scaleX.toFixed(1) + 'x' : 'Off'}</span>
+              <span class="text-[11px] opacity-70 ml-1">${isEnabled ? st.scaleX.toFixed(1) + 'x' : trMyBodyPhrase('Off')}</span>
             </button>
           </div>
         `;
@@ -9051,7 +9641,7 @@
                 : 'bg-white border-[#F3C8DA] text-[#6e5d78] hover:bg-[#FFF0F6]'
             }"
           >
-            ${m.label}${isAct ? ' ✓' : ''}
+            ${trMyBodyPhrase(m.label)}${isAct ? ' ✓' : ''}
           </button>
         `;
       }).join('');
@@ -9074,8 +9664,8 @@
               class="mt-0.5 rounded text-[#E11D48] pointer-events-none shrink-0"
             />
             <span class="flex flex-col leading-tight">
-              <span>${c.label}</span>
-              <span class="text-[9.5px] font-semibold opacity-75">${c.sub}</span>
+              <span>${trMyBodyPhrase(c.label)}</span>
+              <span class="text-[9.5px] font-semibold opacity-75">${trMyBodyPhrase(c.sub)}</span>
             </span>
           </label>
         `;
@@ -9085,14 +9675,14 @@
         ? ''
         : `
           <div>
-            <div class="text-[9.5px] font-extrabold uppercase tracking-wider text-[#9F133A] mb-1">Birth Complications</div>
+            <div class="text-[9.5px] font-extrabold uppercase tracking-wider text-[#9F133A] mb-1">${trMyBodyPhrase('Birth Complications')}</div>
             <div class="flex flex-col gap-1">${compRowsHtml}</div>
           </div>
         `;
 
       formatDContainer.innerHTML = `
         <div>
-          <div class="text-[9.5px] font-extrabold uppercase tracking-wider text-[#9F133A] mb-1">Delivery Mode</div>
+          <div class="text-[9.5px] font-extrabold uppercase tracking-wider text-[#9F133A] mb-1">${trMyBodyPhrase('Delivery Mode')}</div>
           <div class="flex gap-1">${modePillsHtml}</div>
         </div>
         ${compSectionHtml}
@@ -9157,7 +9747,7 @@
         }
         settingsSelect.value = settingsOrganId;
       }
-      document.getElementById('label-morph').textContent = sDef.morphLabel;
+      document.getElementById('label-morph').textContent = trMyBodyPhrase(sDef.morphLabel);
 
       document.getElementById('ctrl-scaleX').value = sSt.scaleX;
       document.getElementById('val-scaleX').textContent = sSt.scaleX.toFixed(2) + 'x';
@@ -9635,24 +10225,25 @@
 
       let html = `
         <span class="text-[10.5px] font-extrabold uppercase tracking-wider text-[#9F133A] mr-0.5 select-none">
-          Active Filters (${activeAgeFilters.length}):
+          ${trMyBodyPhrase('Active Filters')} (${activeAgeFilters.length}):
         </span>
       `;
 
       for (const f of activeAgeFilters) {
         const dotColor = getFilterDotColor(f);
+        const fLabelTr = trMyBodyPhrase(f.label);
         html += `
           <span
             id="active-filter-btn-${f.id}"
             onclick="removeAgeFilter('${f.id}', event)"
-            title="Click to remove ${f.label.replace(/"/g, '&quot;')} filter${f.note ? ' (' + f.note.replace(/"/g, '&quot;') + ')' : ''}"
+            title="Click to remove ${fLabelTr.replace(/"/g, '&quot;')} filter${f.note ? ' (' + trMyBodyPhrase(f.note).replace(/"/g, '&quot;') + ')' : ''}"
             class="group inline-flex items-center gap-2 py-0.5 text-xs font-bold text-[#2B2235] cursor-pointer select-none transition hover:text-[#9F133A]"
           >
             <span
               class="w-3 h-3 rounded-full border border-black/30 shrink-0 shadow-2xs"
               style="background:${dotColor};"
             ></span>
-            <span class="whitespace-nowrap tracking-tight">${f.label}</span>
+            <span class="whitespace-nowrap tracking-tight">${fLabelTr}</span>
             <span
               class="text-[13px] font-extrabold text-[#9F133A]/55 group-hover:text-[#9F133A] leading-none ml-0.5 transition"
               aria-label="Remove ${f.label.replace(/"/g, '&quot;')} filter"
@@ -10575,7 +11166,7 @@
                 const inlineHeaderHtml =
                   includeNaturalMilestonesInCarousel && stBtn.sectionHeaderNatOnly
                     ? `<div class="text-[10px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1 mt-1 first:mt-0">
-                         ${stBtn.sectionHeaderNatOnly}
+                         ${trMyBodyPhrase(stBtn.sectionHeaderNatOnly)}
                        </div>`
                     : '';
                 if (stBtn.isSubFlyoutTrigger) {
@@ -10586,18 +11177,18 @@
                       <div class="mt-1.5 p-2 rounded-xl bg-[#FFF9FC] border-2 border-[#9F133A] shadow-md flex flex-col gap-1.5">
                         <div class="flex items-center justify-between border-b border-[#F3C8DA] pb-1">
                           <span class="text-[9.5px] font-extrabold uppercase tracking-wider text-[#9F133A]">
-                            ${stBtn.subFlyoutTitle || (stBtn.label + ' Options')}
+                            ${trMyBodyPhrase(stBtn.subFlyoutTitle || (stBtn.label + ' Options'))}
                           </span>
                           <button
                             type="button"
                             onclick="toggleFormatASubFlyout('${stBtn.id}', event)"
                             class="text-[9.5px] font-extrabold text-[#9F133A] px-1 py-0.2 rounded bg-[#FFF0F6] hover:bg-[#FEACEC]/50"
                           >
-                            Done ×
+                            ${trMyBodyPhrase('Done ×')}
                           </button>
                         </div>
                         <div class="text-[9.5px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-0.5">
-                          ${stBtn.subFlyoutSectionTitle || '1. Options'}
+                          ${trMyBodyPhrase(stBtn.subFlyoutSectionTitle || '1. Options')}
                         </div>
                         ${(stBtn.subFlyoutItems || []).map(subItem => {
                           if (subItem.isPlaceholderOnly) {
@@ -10608,7 +11199,7 @@
                                 class="age-sketch-btn px-2.5 py-1.5 text-[11px] font-bold text-left flex items-center justify-between gap-1.5"
                                 style="background-color: ${subItem.bg || '#DBEAFE'}; color: ${subItem.textColor || '#1E3A8A'}; border-color: ${subItem.borderColor || '#2563EB'};"
                               >
-                                <span>${subItem.label}</span>
+                                <span>${trMyBodyPhrase(subItem.label)}</span>
                               </button>
                             `;
                           }
@@ -10622,13 +11213,13 @@
                               style="background-color: ${isSubAct ? '#FEACEC' : (subItem.bg || '#FFFFFF')};"
                             >
                               <span class="flex items-center justify-between gap-1.5 w-full">
-                                <span>${subItem.label}${isSubAct ? ' ✓' : ''}</span>
+                                <span>${trMyBodyPhrase(subItem.label)}${isSubAct ? ' ✓' : ''}</span>
                                 <span class="inline-flex items-center gap-1 shrink-0">
                                   ${subHasVid ? renderMiniVideoPlayBadgeSVG() : ''}
                                   <span class="text-[#9F133A] font-black text-xs">${isSubAct ? '✓' : '+'}</span>
                                 </span>
                               </span>
-                              ${subItem.note ? `<span class="text-[9px] font-semibold text-[#9F133A] leading-tight">${subItem.note}</span>` : ''}
+                              ${subItem.note ? `<span class="text-[9px] font-semibold text-[#9F133A] leading-tight">${trMyBodyPhrase(subItem.note)}</span>` : ''}
                             </button>
                           `;
                         }).join('')}
@@ -10647,7 +11238,7 @@
                           activeSubCount > 0 ? '#FFF0F6' : (isSubOpen ? '#FFF0F6' : (stBtn.bg || '#FFFFFF'))
                         }; ${isSubOpen || activeSubCount > 0 ? 'border-color:#9F133A;' : ''}"
                       >
-                        <span>${stBtn.label}${activeSubCount > 0 ? ` (${activeSubCount})` : ''}</span>
+                        <span>${trMyBodyPhrase(stBtn.label)}${activeSubCount > 0 ? ` (${activeSubCount})` : ''}</span>
                         <span class="text-[#9F133A] font-black text-xs leading-none">${isSubOpen ? '▾' : '▸'}</span>
                       </button>
                       ${subItemsHtml}
@@ -10656,7 +11247,7 @@
                 }
 
                 const isAct = isBtnActive(stBtn);
-                const displayLbl = stBtn.isParentDefault ? `Full ${cfg.label}` : stBtn.label;
+                const displayLbl = stBtn.isParentDefault ? trMyBodyPhrase(`Full ${cfg.label}`) : trMyBodyPhrase(stBtn.label);
                 const hasVid = isVideoCapableButton(stBtn);
                 return `
                   ${inlineHeaderHtml}
@@ -10673,7 +11264,7 @@
                         ${!isAct && stBtn.arrow ? '<span class="text-[#CF366C] font-extrabold text-xs">→</span>' : ''}
                       </span>
                     </span>
-                    ${stBtn.note ? `<span class="text-[9.5px] font-semibold text-[#9F133A] leading-tight">${stBtn.note}</span>` : ''}
+                    ${stBtn.note ? `<span class="text-[9.5px] font-semibold text-[#9F133A] leading-tight">${trMyBodyPhrase(stBtn.note)}</span>` : ''}
                   </button>
                 `;
               }).join('');
@@ -10690,10 +11281,10 @@
                       style="background-color: ${isAct ? '#FEACEC' : '#FFF5F8'};"
                     >
                       <span class="flex items-center justify-between w-full">
-                        <span>${cBtn.label}</span>
+                        <span>${trMyBodyPhrase(cBtn.label)}</span>
                         <span>${isAct ? '✓' : '+'}</span>
                       </span>
-                      ${cBtn.note ? `<span class="text-[9.5px] font-semibold text-[#9F133A] leading-tight mt-0.5">${cBtn.note}</span>` : ''}
+                      ${cBtn.note ? `<span class="text-[9.5px] font-semibold text-[#9F133A] leading-tight mt-0.5">${trMyBodyPhrase(cBtn.note)}</span>` : ''}
                     </button>
                   `;
                 }).join('');
@@ -10701,7 +11292,7 @@
                 compColHtml = `
                   <div class="flex flex-col gap-1.5 pl-2.5 border-l border-[#F3C8DA]">
                     <div class="text-[10px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1">
-                      ${cfg.col2Title}
+                      ${trMyBodyPhrase(cfg.col2Title)}
                     </div>
                     ${compListHtml}
                   </div>
@@ -10717,14 +11308,14 @@
                 >
                   <div class="flex items-center justify-between border-b border-[#F3C8DA] pb-1.5 mb-2">
                     <span class="text-[10.5px] font-extrabold uppercase tracking-wider text-[#9F133A]">
-                      ${cfg.label} Options
+                      ${trMyBodyPhrase(cfg.label)} ${trMyBodyPhrase('Options')}
                     </span>
                     <button
                       type="button"
                       onclick="toggleFormatAFlyoutGroup('${grpId}', event)"
                       class="text-[10px] font-extrabold text-[#9F133A] px-1.5 py-0.5 rounded bg-[#FFF0F6] hover:bg-[#FEACEC]/50"
                     >
-                      Done ×
+                      ${trMyBodyPhrase('Done ×')}
                     </button>
                   </div>
                   <div class="grid ${isSingleColNow ? 'grid-cols-1' : 'grid-cols-2'} gap-2.5">
@@ -10733,7 +11324,7 @@
                         hasCustomInlineSectionHeaders
                           ? ''
                           : `<div class="text-[10px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1">
-                               ${cfg.col1Title}
+                               ${trMyBodyPhrase(cfg.col1Title)}
                              </div>`
                       }
                       ${stageListHtml}
@@ -10752,11 +11343,11 @@
                 <button
                   type="button"
                   onclick="toggleAgeFilterById('${stBtn.id}', event)"
-                  title="Click to remove ${stBtn.label.replace(/"/g, '&quot;')}"
+                  title="Click to remove ${trMyBodyPhrase(stBtn.label).replace(/"/g, '&quot;')}"
                   class="age-sketch-btn active-age-btn px-2.5 py-1 text-[11px] font-bold text-[#2B2235] text-left flex items-center justify-between w-full gap-1.5"
                   style="background-color: #FEACEC;"
                 >
-                  <span>${stBtn.label} ✓</span>
+                  <span>${trMyBodyPhrase(stBtn.label)} ✓</span>
                   ${isVideoCapableButton(stBtn) ? renderMiniVideoPlayBadgeSVG() : ''}
                 </button>
               `).join('');
@@ -10771,11 +11362,11 @@
                     <button
                       type="button"
                       onclick="toggleAgeFilterById('${cBtn.id}', event)"
-                      title="${isAct ? 'Click to unselect ' : 'Click to select '}${cBtn.label.replace(/"/g, '&quot;')}"
+                      title="${isAct ? 'Click to unselect ' : 'Click to select '}${trMyBodyPhrase(cBtn.label).replace(/"/g, '&quot;')}"
                       class="age-sketch-btn ${isAct ? 'active-age-btn' : ''} px-2.5 py-1 text-[11px] font-bold text-[#2B2235] text-left flex items-center justify-between w-full"
                       style="background-color: ${isAct ? '#FFE5EC' : '#FFFFFF'};"
                     >
-                      <span>${cBtn.label}${isAct ? ' ✓' : ''}</span>
+                      <span>${trMyBodyPhrase(cBtn.label)}${isAct ? ' ✓' : ''}</span>
                     </button>
                   `;
                 }).join('');
@@ -10787,7 +11378,7 @@
                     class="age-sketch-btn px-2.5 py-1 text-[11px] font-extrabold text-[#9F133A] text-left flex items-center justify-between w-full"
                     style="background-color: #FFE5EC;"
                   >
-                    <span>+ Complications (${compButtons.length})</span>
+                    <span>+ ${trMyBodyPhrase('Complications')} (${compButtons.length})</span>
                     <span class="text-[10px] ml-1">${isCompDrawerOpen ? '▴' : '▾'}</span>
                   </button>
                   ${
@@ -10818,7 +11409,7 @@
                   style="background-color: ${parentBg}; ${parentBorderExtra}"
                 >
                   <span class="inline-flex items-center justify-between w-full gap-2">
-                    <span class="whitespace-nowrap">${cfg.label}</span>
+                    <span class="whitespace-nowrap">${trMyBodyPhrase(cfg.label)}</span>
                     <span class="inline-flex items-center gap-1">
                       ${
                         totalActiveInGroup > 0
@@ -10828,7 +11419,7 @@
                       <span class="text-[#9F133A] font-black text-xs leading-none">${isFlyoutOpen ? '▾' : '▸'}</span>
                     </span>
                   </span>
-                  ${cfg.note ? `<span class="block text-[10px] font-bold text-[#CF366C] leading-tight mt-0.5">${cfg.note}</span>` : ''}
+                  ${cfg.note ? `<span class="block text-[10px] font-bold text-[#CF366C] leading-tight mt-0.5">${trMyBodyPhrase(cfg.note)}</span>` : ''}
                 </button>
                 ${formatBNestedHtml}
                 ${flyoutHtml}
@@ -10850,7 +11441,7 @@
             ? `<span class="ml-1.5 text-[#CF366C] font-extrabold text-sm leading-none">→</span>`
             : '';
           const noteHtml = btn.note
-            ? `<span class="block text-[10px] font-bold text-[#CF366C] leading-tight mt-0.5">${btn.note}</span>`
+            ? `<span class="block text-[10px] font-bold text-[#CF366C] leading-tight mt-0.5">${trMyBodyPhrase(btn.note)}</span>`
             : '';
           btnsHtml += `
             <button
@@ -10861,7 +11452,7 @@
               style="background-color: ${isAct ? '#FEACEC' : (btn.bg || '#FFFFFF')};"
             >
               <span class="inline-flex items-center justify-between w-full whitespace-nowrap gap-1.5">
-                <span>${btn.label}${isAct ? ' ✓' : ''}</span>
+                <span>${trMyBodyPhrase(btn.label)}${isAct ? ' ✓' : ''}</span>
                 <span class="inline-flex items-center gap-1 shrink-0">
                   ${hasVid ? renderMiniVideoPlayBadgeSVG() : ''}
                   ${!isAct ? arrowHtml : ''}
@@ -10899,7 +11490,7 @@
           >
             <div class="flex items-center justify-between border-b border-[#e5dce8] pb-1 mb-0.5 min-h-[26px]">
               <span class="text-xs font-extrabold ${isCurrentBracket ? 'text-[#9F133A]' : 'text-[#6e5d78]'}">
-                Ages ${b.label}
+                ${trMyBodyPhrase('Ages')} ${b.label}
               </span>
               ${dialHeartHtml}
             </div>
@@ -10958,7 +11549,7 @@
 
       const readout = document.getElementById('age-dial-readout');
       if (readout) {
-        readout.textContent = `My Body at ${info.age}`;
+        readout.textContent = `${trMyBodyPhrase('My Body at')} ${info.age}`;
       }
 
       const attachedAgeLbl = document.getElementById('attached-age-label');
@@ -11150,6 +11741,13 @@
     syncFeelAndLookSectionTranslations();
     renderFirstThreeSelectedChoicesSlots();
     renderAnatomy();
+    (function initMyBodyLanguageFromParent() {
+      try {
+        if (window.parent && window.parent !== window && window.parent.UserLanguageChoice1 && window.parent.UserLanguageChoice1.code) {
+          applyMyBodyLanguage(window.parent.UserLanguageChoice1.code);
+        }
+      } catch (e) {}
+    })();
 
     // Notify parent MyBodyHomePage when scrolling so the top "My Body" title area shrinks when scrolling down
     (function setupScrollShrinkNotification() {

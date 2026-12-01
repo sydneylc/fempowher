@@ -1,6 +1,6 @@
 import React, { useRef, useState, useEffect } from 'https://esm.sh/react@18.3.1';
-import { renderSubpageBackButton } from './PregnancyHomePage.js?v=379';
-import { renderGearHeartIcon } from '../data/cycleCalendarData.js?v=379';
+import { renderSubpageBackButton } from './PregnancyHomePage.js?v=380';
+import { renderGearHeartIcon } from '../data/cycleCalendarData.js?v=380';
 
 const h = React.createElement;
 
@@ -49,7 +49,82 @@ export default function MyBodyHomePage({
     } catch (err) {}
   }, [activeLangCode]);
 
+  const MY_SETTINGS_BTN_I18N = {
+    en: 'My Settings',
+    hi: 'मेरी सेटिंग्स',
+    ru: 'Мои настройки',
+    es: 'Mis Ajustes',
+    ar: 'إعداداتي',
+    fr: 'Mes Réglages',
+    ur: 'میری ترتیبات',
+    bn: 'আমার সেটিংস',
+    sw: 'Mipangilio Yangu',
+    pt: 'Minhas Configurações',
+    zh: '我的设置',
+    fa: 'تنظیمات من',
+    prs: 'تنظیمات من',
+    ps: 'زما ترتیبات',
+    am: 'የእኔ ቅንብሮች',
+    so: 'Dejintayda',
+    tr: 'Ayarlarım',
+    de: 'Meine Einstellungen',
+    it: 'Le mie impostazioni',
+    pl: 'Moje ustawienia',
+    uk: 'Мої налаштування',
+    nl: 'Mijn instellingen',
+    id: 'Pengaturan Saya',
+    ht: 'Anviwònman Mwen',
+    tpi: 'Ol Seting Bilong Mi',
+    ku: 'Mîhengên Min',
+    uz: 'Mening sozlamalarim',
+    mn: 'Миний тохиргоо',
+    bal: 'منی ترتیبات',
+    rhg: 'আঁর সেটিংস',
+    scl: 'میئی ترتیبات'
+  };
+
+  const MY_BODY_SETTINGS_TITLE_I18N = {
+    en: 'My Body Settings',
+    hi: 'मेरा शरीर सेटिंग्स',
+    ru: 'Настройки «Моё тело»',
+    es: 'Ajustes de Mi Cuerpo',
+    ar: 'إعدادات جسمي',
+    fr: 'Réglages de Mon Corps',
+    ur: 'میرا جسم کی ترتیبات',
+    bn: 'আমার শরীর সেটিংস',
+    sw: 'Mipangilio ya Mwili Wangu',
+    pt: 'Configurações do Meu Corpo',
+    zh: '我的身体设置',
+    fa: 'تنظیمات بدن من',
+    prs: 'تنظیمات بدن من',
+    ps: 'زما د بدن ترتیبات',
+    am: 'የሰውነቴ ቅንብሮች',
+    so: 'Dejinta Jidhkayga',
+    tr: 'Vücudum Ayarları',
+    de: 'Mein Körper Einstellungen',
+    it: 'Impostazioni Il mio corpo',
+    pl: 'Ustawienia Moje ciało',
+    uk: 'Налаштування «Моє тіло»',
+    nl: 'Mijn lichaam instellingen',
+    id: 'Pengaturan Tubuh Saya',
+    ht: 'Anviwònman Kò Mwen',
+    tpi: 'Seting Bilong Bodi Bilong Mi',
+    ku: 'Mîhengên Laşê Min',
+    uz: 'Mening tanam sozlamalari',
+    mn: 'Миний биеийн тохиргоо',
+    bal: 'منی جان ءِ ترتیبات',
+    rhg: 'আঁর গা সেটিংস',
+    scl: 'میئی وجود ترتیبات'
+  };
+
   const tr = (key, fallback) => {
+    const baseCode = String(activeLangCode || 'en').toLowerCase().split('-')[0];
+    if (key === 'mySettingsBtn' && baseCode !== 'en' && (MY_SETTINGS_BTN_I18N[activeLangCode] || MY_SETTINGS_BTN_I18N[baseCode])) {
+      return MY_SETTINGS_BTN_I18N[activeLangCode] || MY_SETTINGS_BTN_I18N[baseCode];
+    }
+    if (key === 'myBodySettingsTitle' && baseCode !== 'en' && (MY_BODY_SETTINGS_TITLE_I18N[activeLangCode] || MY_BODY_SETTINGS_TITLE_I18N[baseCode])) {
+      return MY_BODY_SETTINGS_TITLE_I18N[activeLangCode] || MY_BODY_SETTINGS_TITLE_I18N[baseCode];
+    }
     if (UserLanguageChoice1 && typeof UserLanguageChoice1.translate === 'function') {
       return UserLanguageChoice1.translate(key, t[key] || fallback);
     }
@@ -157,7 +232,7 @@ export default function MyBodyHomePage({
     // Embedded MyBodyInteractiveHomePage1.html
     h('iframe', {
       ref: iframeRef,
-      src: './MyBodyInteractiveHomePage1.html?v=379&old=218',
+      src: './MyBodyInteractiveHomePage1.html?v=380&old=218',
       title: tr('eduBtnMyBody', 'My Body'),
       className: 'flex-1 w-full h-full border-0 bg-white',
       style: { backgroundColor: '#ffffff' },

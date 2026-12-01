@@ -1,6 +1,6 @@
 import React, { useRef, useState, useEffect } from 'https://esm.sh/react@18.3.1';
-import { renderSubpageBackButton } from './PregnancyHomePage.js?v=381';
-import { renderGearHeartIcon } from '../data/cycleCalendarData.js?v=381';
+import { renderSubpageBackButton } from './PregnancyHomePage.js?v=382';
+import { renderGearHeartIcon } from '../data/cycleCalendarData.js?v=382';
 
 const h = React.createElement;
 
@@ -232,7 +232,7 @@ export default function MyBodyHomePage({
     // Embedded MyBodyInteractiveHomePage1.html
     h('iframe', {
       ref: iframeRef,
-      src: './MyBodyInteractiveHomePage1.html?v=381&old=218',
+      src: './MyBodyInteractiveHomePage1.html?v=382&old=218',
       title: tr('eduBtnMyBody', 'My Body'),
       className: 'flex-1 w-full h-full border-0 bg-white',
       style: { backgroundColor: '#ffffff' },

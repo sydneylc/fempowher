@@ -2,10 +2,10 @@ import React, { useState } from 'https://esm.sh/react@18.3.1';
 import {
   MakingGifButtons1,
   renderSubpageBackButton
-} from './PregnancyHomePage.js?v=381';
-import { IamPregALHomePageStyle } from './PregnancyAfterLossHomePage.js?v=381';
-import { consumePendingEducationSubPage } from './SmartSearchBtn1.js?v=381';
-import AbortionMapHomePage1 from './AbortionMapHomePage1.js?v=381';
+} from './PregnancyHomePage.js?v=382';
+import { IamPregALHomePageStyle } from './PregnancyAfterLossHomePage.js?v=382';
+import { consumePendingEducationSubPage } from './SmartSearchBtn1.js?v=382';
+import AbortionMapHomePage1 from './AbortionMapHomePage1.js?v=382';
 
 const h = React.createElement;
 
@@ -220,7 +220,7 @@ export default function AbortionsHomePage1({
     {
       id: 'abortion-what-is',
       label: tr('abortionBtnWhatIs', 'What Is Maternal Autonomy?'),
-      gifSrc: './assets/abortion-what-is.gif?v=381',
+      gifSrc: './assets/abortion-what-is.gif?v=382',
       imgClassName:
         'h-[116%] sm:h-[124%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -240,8 +240,8 @@ export default function AbortionsHomePage1({
     {
       id: 'abortion-map',
       label: tr('abortionBtnMap', 'Maternal Autonomy Rights Map'),
-      gifSrc: './assets/abortion-map-earth.gif?v=381',
-      fallbackGifSrc: './assets/planet-earth-blowing-kiss.gif?v=381',
+      gifSrc: './assets/abortion-map-earth.gif?v=382',
+      fallbackGifSrc: './assets/planet-earth-blowing-kiss.gif?v=382',
       imgClassName:
         'h-[116%] sm:h-[124%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -261,7 +261,7 @@ export default function AbortionsHomePage1({
     {
       id: 'abortion-safe-and-unsafe',
       label: tr('abortionBtnSafeAndUnsafe', 'Safe and Unsafe Maternal Autonomy Care'),
-      gifSrc: './assets/abortion-safe-and-unsafe.gif?v=381',
+      gifSrc: './assets/abortion-safe-and-unsafe.gif?v=382',
       imgClassName:
         'h-[116%] sm:h-[124%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -281,8 +281,8 @@ export default function AbortionsHomePage1({
     {
       id: 'abortion-options',
       label: tr('abortionBtnOptions', 'What Are My Options?'),
-      gifSrc: './assets/abortion-options.gif?v=381',
-      fallbackGifSrc: './assets/abortion-what-is.gif?v=381',
+      gifSrc: './assets/abortion-options.gif?v=382',
+      fallbackGifSrc: './assets/abortion-what-is.gif?v=382',
       imgClassName:
         'h-[116%] sm:h-[124%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -302,7 +302,7 @@ export default function AbortionsHomePage1({
     {
       id: 'abortion-recovery',
       label: tr('abortionBtnRecovery', 'I Just Received Maternal Autonomy Care! What Is Happening to My Body?'),
-      gifSrc: './assets/abortion-recovery.gif?v=381',
+      gifSrc: './assets/abortion-recovery.gif?v=382',
       imgClassName:
         'h-[116%] sm:h-[124%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -322,7 +322,7 @@ export default function AbortionsHomePage1({
     {
       id: 'abortion-emergency-care',
       label: tr('abortionBtnEmergencyCare', 'Emergencies Post-Maternal Autonomy Care & Danger Signs'),
-      gifSrc: './assets/abortion-emergency-care.gif?v=381',
+      gifSrc: './assets/abortion-emergency-care.gif?v=382',
       imgClassName:
         'h-[116%] sm:h-[124%] w-auto max-w-none object-contain select-none pointer-events-none',
       imgStyle: {
@@ -342,14 +342,14 @@ export default function AbortionsHomePage1({
   ];
 
   // ============================================================================
-  // Big GIF Button List + Dedicated IamPregALHomePageStyle Homepages for Each Type of Abortion
-  // (Used both inside the "Types of Abortions" section of "What Is an Abortion?" and on the
-  //  dedicated "Types of Abortions" homepage button at the bottom!)
+  // Big GIF Button List + Dedicated IamPregALHomePageStyle Homepages for Each Type of Maternal Autonomy Care
+  // (Used both inside the "Types of Maternal Autonomy Care" section of "What Is Maternal Autonomy?" and on the
+  //  dedicated "Types of Maternal Autonomy Care" homepage button at the bottom!)
   // ============================================================================
   const abortionTypeHomepages = {
     'type-medication-abortion': {
       pageId: 'TypeMedicationAbortionHomePage1',
-      title: 'Medication Abortion (Medical Abortion With Pills)',
+      title: 'Medication Maternal Autonomy Care (With Pills)',
       palette: {
         pageBg: '#F8FAFF',
         headerDark: '#1E3A8A',
@@ -362,13 +362,13 @@ export default function AbortionsHomePage1({
         {
           id: 'med-type-what-it-is',
           keyLabel: 'What It Is',
-          heading: 'What Is a Medication (Medical) Abortion?',
+          heading: 'What Is Medication Maternal Autonomy Care?',
           gifSrc: null,
           cartoonRenderer: () => renderMedicationTabletsCartoonSvg('#DBEAFE', '#1E3A8A', '#2563EB'),
           paragraphs: [
-            'A medication abortion (also called a medical abortion) uses prescription tablets to end a pregnancy without any surgical instruments entering the womb. The gold-standard regimen uses two medicines: mifepristone (which blocks the hormone progesterone needed to sustain the pregnancy lining) followed 24 to 48 hours later by misoprostol (which softens the cervix and causes the womb muscle to cramp and empty). Where mifepristone is not available, repeated doses of misoprostol alone are used.',
+            'Medication maternal autonomy care uses prescription tablets to end a pregnancy without any surgical instruments entering the womb. The gold-standard regimen uses two medicines: mifepristone (which blocks the hormone progesterone needed to sustain the pregnancy lining) followed 24 to 48 hours later by misoprostol (which softens the cervix and causes the womb muscle to cramp and empty). Where mifepristone is not available, repeated doses of misoprostol alone are used.',
             'Under 12 weeks of pregnancy, 1 tablet of mifepristone (200 mg) is swallowed with water, followed 24 to 48 hours later by 4 tablets of misoprostol (800 micrograms total) held under the tongue, inside the cheek, or in the vagina for 30 minutes. It is 95% to 98% effective and feels like a heavy, crampy period or natural early miscarriage.',
-            'At or over 12 weeks of pregnancy, medication abortion is performed inside a clinic or hospital using mifepristone followed 24 to 48 hours later by smaller repeated doses of misoprostol (400 micrograms every 3 hours) until the womb contracts and delivers.'
+            'At or over 12 weeks of pregnancy, medication maternal autonomy care is performed inside a clinic or hospital using mifepristone followed 24 to 48 hours later by smaller repeated doses of misoprostol (400 micrograms every 3 hours) until the womb contracts and delivers.'
           ]
         }
       ]
@@ -392,7 +392,7 @@ export default function AbortionsHomePage1({
           gifSrc: null,
           cartoonRenderer: () => renderGentleClinicCareCartoonSvg('#CCFBF1', '#0F766E', '#0D9488'),
           paragraphs: [
-            'Vacuum aspiration is the recommended in-clinic procedural abortion method up to 12 to 14 weeks of pregnancy, and it is also used worldwide to treat an incomplete miscarriage. A trained doctor, midwife, or nurse numbs the cervix with local anesthetic (a paracervical block) and passes a thin, smooth, flexible plastic tube called a Karman cannula through the natural opening of the cervix into the womb.',
+            'Vacuum aspiration is the recommended in-clinic procedural maternal autonomy method up to 12 to 14 weeks of pregnancy, and it is also used worldwide to treat an incomplete miscarriage. A trained doctor, midwife, or nurse numbs the cervix with local anesthetic (a paracervical block) and passes a thin, smooth, flexible plastic tube called a Karman cannula through the natural opening of the cervix into the womb.',
             'The Karman cannula is connected either to a quiet hand-held suction syringe (Manual Vacuum Aspiration / MVA) or a gentle electric pump (Electric Vacuum Aspiration / EVA). Gentle suction empties the womb in 5 to 10 minutes with over 98% to 99% effectiveness.',
             'At 12 to 14 weeks of pregnancy, misoprostol tablets are often given 2 to 3 hours beforehand (cervical priming) so the cervix softens and opens easily for the Karman cannula.'
           ]
@@ -418,7 +418,7 @@ export default function AbortionsHomePage1({
           gifSrc: null,
           cartoonRenderer: () => renderSafeMedicalCareCartoonSvg('#F3E8FF', '#6B21A8', '#9333EA'),
           paragraphs: [
-            'Dilation and Evacuation (D&E) is the recommended in-clinic procedural abortion method when a pregnancy is past 12 to 14 weeks (in the second trimester). It is performed inside a clinic or hospital in two steps.',
+            'Dilation and Evacuation (D&E) is the recommended in-clinic procedural maternal autonomy method when a pregnancy is past 12 to 14 weeks (in the second trimester). It is performed inside a clinic or hospital in two steps.',
             'First, the cervix is slowly and gently softened and dilated over several hours or overnight using medicines (mifepristone or misoprostol) or tiny moisture-absorbing sticks called osmotic dilators (such as laminaria) placed in the cervical opening so the cervix is protected from tearing.',
             'Second, after local cervical numbing, pain medicine, and sedation if available, the clinician empties the womb in 15 to 30 minutes using vacuum suction with a wider cannula together with smooth medical forceps.'
           ]
@@ -453,7 +453,7 @@ export default function AbortionsHomePage1({
     },
     'type-induced-and-therapeutic': {
       pageId: 'TypeInducedAndTherapeuticHomePage1',
-      title: 'Induced, Elective & Therapeutic (Medically Indicated) Abortion',
+      title: 'Induced, Elective & Therapeutic (Medically Indicated) Maternal Autonomy Care',
       palette: {
         pageBg: '#FFF8F9',
         headerDark: '#9F1239',
@@ -466,20 +466,20 @@ export default function AbortionsHomePage1({
         {
           id: 'induced-therapeutic-what-it-is',
           keyLabel: 'Induced vs. Therapeutic',
-          heading: 'Induced (Elective / Voluntary) Abortion and Therapeutic (Life-Saving) Abortion',
+          heading: 'Induced (Elective / Voluntary) and Therapeutic (Life-Saving) Maternal Autonomy Care',
           gifSrc: null,
           cartoonRenderer: () => renderEmergencyCrossShieldCartoonSvg('#FFE4E6', '#9F1239', '#E11D48'),
           paragraphs: [
-            'An induced abortion is any abortion where medication tablets or a clinic procedure is used intentionally to end a pregnancy. When a woman chooses an induced abortion for personal, family, financial, or life-timing reasons, it is often called an elective or voluntary abortion.',
-            'When an induced abortion is performed to save the pregnant woman’s life, protect her physical or mental health from severe harm (such as severe preeclampsia or eclampsia, heart failure, kidney failure, cancer requiring urgent treatment, or severe womb infection after membranes rupture early), or because the fetus has a severe or fatal anomaly, it is called a therapeutic or medically indicated abortion.',
-            'Medically, both elective and therapeutic abortions use the exact same safe, evidence-based methods matched to how many weeks pregnant the woman is.'
+            'Induced maternal autonomy care is care where medication tablets or a clinic procedure is used intentionally to end a pregnancy. When a woman chooses this care for personal, family, financial, or life-timing reasons, it is often called elective or voluntary maternal autonomy care.',
+            'When maternal autonomy care is performed to save the pregnant woman’s life, protect her physical or mental health from severe harm (such as severe preeclampsia or eclampsia, heart failure, kidney failure, cancer requiring urgent treatment, or severe womb infection after membranes rupture early), or because the fetus has a severe or fatal anomaly, it is called therapeutic or medically indicated maternal autonomy care.',
+            'Medically, both elective and therapeutic maternal autonomy care use the exact same safe, evidence-based methods matched to how many weeks pregnant the woman is.'
           ]
         }
       ]
     },
     'type-spontaneous-miscarriage': {
       pageId: 'TypeSpontaneousAbortionHomePage1',
-      title: 'Spontaneous Abortion (Natural Miscarriage & Medical Sub-Types)',
+      title: 'Spontaneous Pregnancy Loss (Natural Miscarriage & Medical Sub-Types)',
       palette: {
         pageBg: '#FDFBFF',
         headerDark: '#6B21A8',
@@ -491,14 +491,14 @@ export default function AbortionsHomePage1({
       sections: [
         {
           id: 'spontaneous-subtypes-explained',
-          keyLabel: 'Spontaneous Abortion Types',
-          heading: 'Why Doctors Call Miscarriage a Spontaneous Abortion and What Each Sub-Type Means',
+          keyLabel: 'Spontaneous Loss Types',
+          heading: 'Understanding Natural Miscarriage and What Each Medical Sub-Type Means',
           gifSrc: null,
           cartoonRenderer: () => renderFertilityCycleCalendarCartoonSvg('#F3E8FF', '#6B21A8', '#9333EA'),
           paragraphs: [
-            'On hospital charts and ultrasound reports around the world, the medical word for a natural miscarriage is spontaneous abortion. Seeing the word "abortion" on a hospital chart after a miscarriage simply means the pregnancy ended before 20 weeks.',
-            'Clinicians group spontaneous abortion into specific sub-types based on what is happening in the womb: a threatened abortion means there is vaginal bleeding in early pregnancy while the cervix is still closed and the baby still has a heartbeat; an inevitable abortion means bleeding and cramping have opened the cervix so the miscarriage cannot be stopped; an incomplete abortion means some pregnancy tissue has passed but some remains inside the womb; a complete abortion means all pregnancy tissue has passed naturally and the womb is empty; and a missed abortion (silent miscarriage) means the embryo stopped growing inside the womb before bleeding or cramping started.',
-            'When an incomplete or missed miscarriage needs medical help to finish emptying safely so infection or heavy bleeding does not occur, doctors use the exact same gentle care: misoprostol tablets or vacuum aspiration with a soft Karman cannula.'
+            'On hospital charts and ultrasound reports around the world, doctors often record natural pregnancy loss before 20 weeks using clinical chart terms. Seeing medical loss terminology on a hospital chart after a miscarriage simply means the pregnancy ended naturally before 20 weeks.',
+            'Clinicians group natural pregnancy loss into specific sub-types based on what is happening in the womb: threatened loss means there is vaginal bleeding in early pregnancy while the cervix is still closed and the baby still has a heartbeat; inevitable loss means bleeding and cramping have opened the cervix so the miscarriage cannot be stopped; incomplete loss means some pregnancy tissue has passed but some remains inside the womb; complete loss means all pregnancy tissue has passed naturally and the womb is empty; and a missed miscarriage (silent miscarriage) means the embryo stopped growing inside the womb before bleeding or cramping started.',
+            'When an incomplete or missed miscarriage needs medical help to finish emptying safely so infection or heavy bleeding does not occur, doctors use the exact same gentle maternal autonomy care: misoprostol tablets or vacuum aspiration with a soft Karman cannula.'
           ]
         }
       ]
@@ -508,7 +508,7 @@ export default function AbortionsHomePage1({
   const abortionTypesBigGifButtons = [
     {
       id: 'type-medication-abortion',
-      label: tr('abortionTypeBtnMedication', 'Medication Abortion (Medical Abortion With Pills)'),
+      label: tr('abortionTypeBtnMedication', 'Medication Maternal Autonomy Care (With Pills)'),
       gifSrc: null,
       backgroundStyle: {
         backgroundColor: '#FFD6EB',
@@ -560,7 +560,7 @@ export default function AbortionsHomePage1({
     },
     {
       id: 'type-induced-and-therapeutic',
-      label: tr('abortionTypeBtnInducedTherapeutic', 'Induced, Elective & Therapeutic (Life-Saving) Abortion'),
+      label: tr('abortionTypeBtnInducedTherapeutic', 'Induced, Elective & Therapeutic (Life-Saving) Maternal Autonomy Care'),
       gifSrc: null,
       backgroundStyle: {
         backgroundColor: '#A81454',
@@ -573,7 +573,7 @@ export default function AbortionsHomePage1({
     },
     {
       id: 'type-spontaneous-miscarriage',
-      label: tr('abortionTypeBtnSpontaneous', 'Spontaneous Abortion (Natural Miscarriage & Sub-Types)'),
+      label: tr('abortionTypeBtnSpontaneous', 'Spontaneous Pregnancy Loss (Natural Miscarriage & Sub-Types)'),
       gifSrc: null,
       backgroundStyle: {
         backgroundColor: '#6B0832',
@@ -587,7 +587,7 @@ export default function AbortionsHomePage1({
   ];
 
   // ============================================================================
-  // 6 Distinct-Palette IamPregALHomePageStyle Configurations (WHO Abortion Care Guideline)
+  // 6 Distinct-Palette IamPregALHomePageStyle Configurations (WHO Maternal Autonomy Care Guideline)
   // ============================================================================
   const subPageConfigs = {
     'abortion-what-is': {
@@ -605,30 +605,30 @@ export default function AbortionsHomePage1({
       sections: [
         {
           id: 'what-is-an-abortion-definition',
-          keyLabel: 'What Is an Abortion',
-          heading: 'What Is an Abortion?',
+          keyLabel: 'What Is Maternal Autonomy',
+          heading: 'What Is Maternal Autonomy?',
           gifSrc: null,
           cartoonRenderer: () => renderSafeMedicalCareCartoonSvg('#FFE4F0', '#9F133A', '#CF366C'),
           paragraphs: [
-            'An abortion is a medical process or procedure that ends a pregnancy by emptying the embryo or fetus, placenta, and pregnancy lining from the womb (uterus) so that the pregnancy does not result in a birth.',
-            'Every year, about 73 million induced abortions take place around the world. About 6 out of every 10 unintended pregnancies (61%), and nearly 3 out of every 10 of all pregnancies worldwide (29%), end in an induced abortion.',
-            'Comprehensive abortion care is an essential healthcare service that includes three parts: accurate medical information, safe medical or procedural care to end a pregnancy or treat a pregnancy loss at any stage, and post-abortion care and contraception.'
+            'Maternal autonomy is a woman’s right and ability to make safe, informed decisions about her own body and pregnancy, including accessing a medical process or procedure that ends a pregnancy by emptying the embryo or fetus, placenta, and pregnancy lining from the womb (uterus) so that the pregnancy does not result in a birth.',
+            'Every year, about 73 million maternal autonomy procedures take place around the world. About 6 out of every 10 unintended pregnancies (61%), and nearly 3 out of every 10 of all pregnancies worldwide (29%), end through maternal autonomy care.',
+            'Comprehensive maternal autonomy care is an essential healthcare service that includes three parts: accurate medical information, safe medical or procedural care to end a pregnancy or treat a pregnancy loss at any stage, and post-maternal autonomy care and contraception.'
           ]
         },
         {
           id: 'stigma-and-barriers',
           keyLabel: 'Stigma & Health Complications',
-          heading: 'Stigma Around Abortion and Why Safe Care Matters',
+          heading: 'Stigma Around Maternal Autonomy and Why Safe Care Matters',
           gifSrc: null,
           cartoonRenderer: () => renderGentleClinicCareCartoonSvg('#FFE4F0', '#9F133A', '#CF366C'),
           paragraphs: [
-            'When an abortion is done using a modern medical method matched to how many weeks pregnant a woman is and supported by a trained health worker, it is one of the safest procedures in medicine. However, in many parts of the world, abortion is heavily stigmatized, shamed, or restricted.',
-            'Stigma, social judgment, high costs, mandatory waiting periods, and legal or clinic barriers do not reduce the number of women who need abortions. Instead, those barriers delay women past 12 weeks or force women to turn to dangerous, unsafe methods. Because of these barriers, about 45% of all abortions worldwide are unsafe, which can lead to serious but preventable medical complications.'
+            'When maternal autonomy care is done using a modern medical method matched to how many weeks pregnant a woman is and supported by a trained health worker, it is one of the safest procedures in medicine. However, in many parts of the world, maternal autonomy is heavily stigmatized, shamed, or restricted.',
+            'Stigma, social judgment, high costs, mandatory waiting periods, and legal or clinic barriers do not reduce the number of women who need maternal autonomy care. Instead, those barriers delay women past 12 weeks or force women to turn to dangerous, unsafe methods. Because of these barriers, about 45% of all maternal autonomy procedures worldwide are unsafe, which can lead to serious but preventable medical complications.'
           ],
           subCategoryTitle: 'Health Complications:',
           detailedBullets: [
             {
-              title: 'Retained Products of Conception (Incomplete Abortion):',
+              title: 'Retained Products of Conception (Incomplete Maternal Autonomy Care):',
               description:
                 'Parts of the fetus, placenta, or reproductive tissue that are not fully evacuated from the womb, which prevent the uterus from contracting shut and can lead to prolonged heavy bleeding or infection.'
             },
@@ -657,19 +657,19 @@ export default function AbortionsHomePage1({
         {
           id: 'how-an-abortion-works',
           keyLabel: 'How the Procedures Work',
-          heading: 'How Medication and Procedural Abortions Work in Your Body',
+          heading: 'How Medication and Procedural Maternal Autonomy Care Work in Your Body',
           gifSrc: null,
           cartoonRenderer: () => renderMedicationTabletsCartoonSvg('#FFE4F0', '#9F133A', '#CF366C'),
           paragraphs: [
-            'An abortion empties the womb in one of two ways: with prescription medication tablets or with an in-clinic procedure. The exact method depends on how many weeks pregnant you are, counted from the first day of your last menstrual period.',
-            'In a medication abortion, two medicines (mifepristone followed 24 to 48 hours later by misoprostol, or repeated doses of misoprostol alone) are used. Mifepristone blocks the hormone progesterone that holds the pregnancy lining inside the womb. Misoprostol softens and opens the cervix and causes the womb muscle to cramp and push out the pregnancy tissue through the vagina. Under 12 weeks, this requires one or two doses of misoprostol; at or over 12 weeks, smaller repeated doses of misoprostol are given every 3 hours inside a clinic or hospital until the womb delivers the fetus and placenta.',
-            'In a procedural (in-clinic) abortion up to 12 to 14 weeks, a trained midwife, nurse, or doctor numbs the cervix and performs vacuum aspiration by passing a thin, flexible plastic tube called a Karman cannula through the cervix to empty the womb with gentle suction from a hand-held syringe (Manual Vacuum Aspiration / MVA) or electric pump (EVA) in 5 to 10 minutes. Some hospitals still perform Dilation and Curettage (D&C), where the cervix is opened and a metal spoon-shaped instrument called a curette scrapes the womb wall, though modern global health guidelines recommend vacuum aspiration with a soft Karman cannula instead of sharp D&C. After 12 to 14 weeks, the in-clinic procedure is called Dilation and Evacuation (D&E), where the cervix is softened and opened ahead of time and the clinician uses suction and smooth forceps to empty the womb.'
+            'Maternal autonomy care empties the womb in one of two ways: with prescription medication tablets or with an in-clinic procedure. The exact method depends on how many weeks pregnant you are, counted from the first day of your last menstrual period.',
+            'In medication maternal autonomy care, two medicines (mifepristone followed 24 to 48 hours later by misoprostol, or repeated doses of misoprostol alone) are used. Mifepristone blocks the hormone progesterone that holds the pregnancy lining inside the womb. Misoprostol softens and opens the cervix and causes the womb muscle to cramp and push out the pregnancy tissue through the vagina. Under 12 weeks, this requires one or two doses of misoprostol; at or over 12 weeks, smaller repeated doses of misoprostol are given every 3 hours inside a clinic or hospital until the womb delivers the fetus and placenta.',
+            'In procedural (in-clinic) maternal autonomy care up to 12 to 14 weeks, a trained midwife, nurse, or doctor numbs the cervix and performs vacuum aspiration by passing a thin, flexible plastic tube called a Karman cannula through the cervix to empty the womb with gentle suction from a hand-held syringe (Manual Vacuum Aspiration / MVA) or electric pump (EVA) in 5 to 10 minutes. Some hospitals still perform Dilation and Curettage (D&C), where the cervix is opened and a metal spoon-shaped instrument called a curette scrapes the womb wall, though modern global health guidelines recommend vacuum aspiration with a soft Karman cannula instead of sharp D&C. After 12 to 14 weeks, the in-clinic procedure is called Dilation and Evacuation (D&E), where the cervix is softened and opened ahead of time and the clinician uses suction and smooth forceps to empty the womb.'
           ]
         },
         {
           id: 'when-an-abortion-can-happen',
           keyLabel: 'Different Times of Pregnancy',
-          heading: 'Abortion at Different Times of Pregnancy',
+          heading: 'Maternal Autonomy Care at Different Times of Pregnancy',
           gifSrc: null,
           cartoonRenderer: null,
           paragraphs: [
@@ -679,13 +679,13 @@ export default function AbortionsHomePage1({
             {
               heading: 'Up to 12 Weeks of Pregnancy (Early First Trimester)',
               paragraphs: [
-                'During the first 12 weeks of pregnancy, the embryo and pregnancy lining are very small. Most abortions take place during this stage. Care can be done safely with medication tablets (mifepristone followed 24 to 48 hours later by misoprostol, or misoprostol alone, taken at home or through a clinic) or with a 5-to-10-minute gentle vacuum aspiration procedure in a clinic using a soft plastic Karman cannula.'
+                'During the first 12 weeks of pregnancy, the embryo and pregnancy lining are very small. Most maternal autonomy care takes place during this stage. Care can be done safely with medication tablets (mifepristone followed 24 to 48 hours later by misoprostol, or misoprostol alone, taken at home or through a clinic) or with a 5-to-10-minute gentle vacuum aspiration procedure in a clinic using a soft plastic Karman cannula.'
               ]
             },
             {
               heading: '12 to 14 Weeks of Pregnancy (Late First Trimester to Early Second Trimester)',
               paragraphs: [
-                'Between 12 and 14 weeks of pregnancy, care takes place inside a clinic or hospital. A trained clinician can still perform vacuum aspiration using a slightly wider Karman cannula (often giving misoprostol tablets 2 to 3 hours beforehand to soften the cervix gently), or provide supervised medication abortion using mifepristone followed by repeated smaller doses of misoprostol every 3 hours.'
+                'Between 12 and 14 weeks of pregnancy, care takes place inside a clinic or hospital. A trained clinician can still perform vacuum aspiration using a slightly wider Karman cannula (often giving misoprostol tablets 2 to 3 hours beforehand to soften the cervix gently), or provide supervised medication maternal autonomy care using mifepristone followed by repeated smaller doses of misoprostol every 3 hours.'
               ]
             },
             {
@@ -697,19 +697,19 @@ export default function AbortionsHomePage1({
             {
               heading: 'After 20 Weeks of Pregnancy (Later Pregnancy Medical & Emergency Care)',
               paragraphs: [
-                'Abortions later in pregnancy take place inside a hospital when a mother’s life or physical health is in danger (such as from severe preeclampsia or eclampsia, heart failure, cancer, or a severe intrauterine infection after membranes rupture early), when a severe or fatal fetal anomaly is diagnosed on a second-trimester scan, or when severe barriers delayed earlier access. Care is provided by specialist clinical teams using inpatient medical induction of labor or specialized D&E with full pain relief and close monitoring.'
+                'Maternal autonomy care later in pregnancy takes place inside a hospital when a mother’s life or physical health is in danger (such as from severe preeclampsia or eclampsia, heart failure, cancer, or a severe intrauterine infection after membranes rupture early), when a severe or fatal fetal anomaly is diagnosed on a second-trimester scan, or when severe barriers delayed earlier access. Care is provided by specialist clinical teams using inpatient medical induction of labor or specialized D&E with full pain relief and close monitoring.'
               ]
             }
           ]
         },
         {
           id: 'types-of-abortions-titles',
-          keyLabel: 'Types of Abortions',
-          heading: 'Types of Abortions',
+          keyLabel: 'Types of Maternal Autonomy Care',
+          heading: 'Types of Maternal Autonomy Care',
           gifSrc: null,
           cartoonRenderer: null,
           paragraphs: [
-            'Select any type of abortion below to open its dedicated guide:'
+            'Select any type of maternal autonomy care below to open its dedicated guide:'
           ],
           customContentRenderer: ({ openSubPage }) =>
             h(
@@ -729,7 +729,7 @@ export default function AbortionsHomePage1({
       bottomSubPages: [
         {
           pageId: 'AbortionSelfCarePatientPacketHomePage1',
-          title: 'Open & Translate Patient Information Packet (Self-Care Medical Abortion Checklist)',
+          title: 'Open & Translate Patient Information Packet (Self-Care Maternal Autonomy Checklist)',
           subtitle: 'Step-by-step before, during, and after patient checklist with instant language translation and offline download',
           sourceSubtitle: 'From the World Health Organization (WHO)',
           showPacketLanguageBar: true,
@@ -745,13 +745,13 @@ export default function AbortionsHomePage1({
             {
               id: 'packet-part1-before-eligibility-checklist',
               keyLabel: 'Before: Eligibility Checklist',
-              heading: 'Before Taking Medication Abortion Pills: Self-Assessment Eligibility Checklist',
+              heading: 'Before Taking Maternal Autonomy Medication Pills: Self-Assessment Eligibility Checklist',
               gifSrc: null,
               cartoonRenderer: () => renderFertilityCycleCalendarCartoonSvg('#FFE4F0', '#9F133A', '#CF366C'),
               paragraphs: [
-                'Global self-care guidelines allow a woman in the first 12 weeks of pregnancy to safely self-manage a medication abortion at home when she checks four simple questions first. Count how many weeks pregnant you are starting from the first day of your last normal menstrual period (LMP). If it has been 12 weeks (84 days) or less since your last period started, check the four safety questions below:',
-                '1. Do you currently have an IUD (intrauterine device or coil) inside your womb? If yes, a nurse, midwife, or doctor must remove the IUD before you take abortion pills. 2. Do you have sharp, one-sided lower belly pain or unusual spotting that could be an ectopic pregnancy (a pregnancy growing in a Fallopian tube outside the womb)? If yes, get checked at a clinic first because pills do not empty a pregnancy outside the womb.',
-                '3. Do you have an inherited bleeding disorder, severe anemia, or take prescription blood-thinning medicine? 4. Do you have chronic adrenal gland failure, take long-term corticosteroid medicine, or have an allergy to mifepristone or misoprostol? If you answered NO to all four questions and you are under 12 weeks pregnant, medication abortion at home is medically safe for you. If you answered YES to any question or are 12 weeks pregnant or more, receive your care inside a clinic or hospital.'
+                'Global self-care guidelines allow a woman in the first 12 weeks of pregnancy to safely self-manage medication maternal autonomy care at home when she checks four simple questions first. Count how many weeks pregnant you are starting from the first day of your last normal menstrual period (LMP). If it has been 12 weeks (84 days) or less since your last period started, check the four safety questions below:',
+                '1. Do you currently have an IUD (intrauterine device or coil) inside your womb? If yes, a nurse, midwife, or doctor must remove the IUD before you take maternal autonomy pills. 2. Do you have sharp, one-sided lower belly pain or unusual spotting that could be an ectopic pregnancy (a pregnancy growing in a Fallopian tube outside the womb)? If yes, get checked at a clinic first because pills do not empty a pregnancy outside the womb.',
+                '3. Do you have an inherited bleeding disorder, severe anemia, or take prescription blood-thinning medicine? 4. Do you have chronic adrenal gland failure, take long-term corticosteroid medicine, or have an allergy to mifepristone or misoprostol? If you answered NO to all four questions and you are under 12 weeks pregnant, medication maternal autonomy care at home is medically safe for you. If you answered YES to any question or are 12 weeks pregnant or more, receive your care inside a clinic or hospital.'
               ]
             },
             {
@@ -781,13 +781,13 @@ export default function AbortionsHomePage1({
             {
               id: 'packet-part4-completeness-self-check',
               keyLabel: 'After: 4-Question Completeness Check',
-              heading: 'Self-Assessing That the Abortion Is Complete (4-Question Patient Checklist)',
+              heading: 'Self-Assessing That Maternal Autonomy Care Is Complete (4-Question Patient Checklist)',
               gifSrc: null,
               cartoonRenderer: () => renderSafeMedicalCareCartoonSvg('#FFE4F0', '#9F133A', '#CF366C'),
               paragraphs: [
-                'Global self-care guidelines confirm that you do not need a routine clinic ultrasound after an uncomplicated early medication abortion if you can answer YES to these four self-check questions:',
-                '1. Did you have bleeding as heavy as or heavier than a normal period along with cramps after taking misoprostol? 2. Have your bleeding and cramps slowed down since the heaviest hours passed? 3. Have your pregnancy symptoms (morning sickness, nausea, tender breasts) gone away within 1 to 2 weeks? 4. Is a home urine pregnancy test negative when taken 3 to 4 weeks after the abortion?',
-                'Remember that a standard home urine pregnancy test taken too early (only 1 or 2 weeks after an abortion) often shows a false positive because leftover pregnancy hormone takes 3 to 4 weeks to leave your urine. If you answered NO to any of the four questions above, visit a clinic or midwife to check if the pregnancy is still growing or if tissue remains in the womb.'
+                'Global self-care guidelines confirm that you do not need a routine clinic ultrasound after uncomplicated early medication maternal autonomy care if you can answer YES to these four self-check questions:',
+                '1. Did you have bleeding as heavy as or heavier than a normal period along with cramps after taking misoprostol? 2. Have your bleeding and cramps slowed down since the heaviest hours passed? 3. Have your pregnancy symptoms (morning sickness, nausea, tender breasts) gone away within 1 to 2 weeks? 4. Is a home urine pregnancy test negative when taken 3 to 4 weeks after maternal autonomy care?',
+                'Remember that a standard home urine pregnancy test taken too early (only 1 or 2 weeks after maternal autonomy care) often shows a false positive because leftover pregnancy hormone takes 3 to 4 weeks to leave your urine. If you answered NO to any of the four questions above, visit a clinic or midwife to check if the pregnancy is still growing or if tissue remains in the womb.'
               ]
             },
             {
@@ -797,16 +797,16 @@ export default function AbortionsHomePage1({
               gifSrc: null,
               cartoonRenderer: () => renderEmergencyCrossShieldCartoonSvg('#FFE4F0', '#9F133A', '#CF366C'),
               paragraphs: [
-                'Go to an emergency hospital or clinic on your FemPowHer map immediately if you have any of these four red-flag danger signs: 1. Heavy bleeding that completely soaks through 2 full-sized sanitary pads an hour for 2 hours in a row (4 soaked pads in 2 hours) or feeling dizzy and faint. 2. A fever of 100.4°F (38°C) or higher that lasts more than 24 hours after taking misoprostol, or any fever that starts in the days after your abortion. 3. Severe belly pain that does not get better after taking ibuprofen. 4. Bad-smelling or pus-like vaginal discharge.',
-                'Medical privacy fact at the hospital: A medication abortion taken by mouth or under the tongue looks 100% identical to a natural miscarriage on every ultrasound, physical exam, and blood or urine test, and receives the exact same treatment (Post-Abortion Care).',
-                'Return of ovulation and starting birth control: Your ovaries can release a new egg (ovulate) just 8 to 14 days after an abortion, before your next period comes in 4 to 6 weeks. You can start birth control pills, injections, the arm implant, patches, rings, or condoms on the very same day you take your abortion pills.'
+                'Go to an emergency hospital or clinic on your FemPowHer map immediately if you have any of these four red-flag danger signs: 1. Heavy bleeding that completely soaks through 2 full-sized sanitary pads an hour for 2 hours in a row (4 soaked pads in 2 hours) or feeling dizzy and faint. 2. A fever of 100.4°F (38°C) or higher that lasts more than 24 hours after taking misoprostol, or any fever that starts in the days after maternal autonomy care. 3. Severe belly pain that does not get better after taking ibuprofen. 4. Bad-smelling or pus-like vaginal discharge.',
+                'Medical privacy fact at the hospital: Medication maternal autonomy care taken by mouth or under the tongue looks 100% identical to a natural miscarriage on every ultrasound, physical exam, and blood or urine test, and receives the exact same treatment (Post-Maternal Autonomy Care).',
+                'Return of ovulation and starting birth control: Your ovaries can release a new egg (ovulate) just 8 to 14 days after maternal autonomy care, before your next period comes in 4 to 6 weeks. You can start birth control pills, injections, the arm implant, patches, rings, or condoms on the very same day you take your maternal autonomy pills.'
               ]
             }
           ]
         },
         {
           pageId: 'AbortionTypesDetailedGuideHomePage1',
-          title: 'Types of Abortions',
+          title: 'Types of Maternal Autonomy Care',
           subtitle: 'Induced, therapeutic, medication, Karman vacuum aspiration, D&E, D&C, and spontaneous types',
           customPageRenderer: ({ onBack: onBackFromTypesHub, openSubPage, trPhrase: trP }) =>
             h(
@@ -828,7 +828,7 @@ export default function AbortionsHomePage1({
                       className: 'text-2xl sm:text-3xl font-extrabold text-center mt-1',
                       style: { color: '#9F133A' }
                     },
-                    trP('Types of Abortions')
+                    trP('Types of Maternal Autonomy Care')
                   )
                 )
               ),

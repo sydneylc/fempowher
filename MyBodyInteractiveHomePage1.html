@@ -2236,7 +2236,20 @@
       const startState = JSON.parse(JSON.stringify(organState));
       if (animFrameId) cancelAnimationFrame(animFrameId);
       const t0 = performance.now();
-      const dur = 520;
+      const dur = 380;
+
+      // Update side pills & bottom Whole Body / Up Close widgets once upfront instead of 60x/sec during the transition!
+      for (const id of Object.keys(ORGAN_DEFS)) {
+        for (const k of ['scaleX', 'scaleY', 'morph', 'dx', 'dy', 'rot']) {
+          organState[id][k] = targetState[id][k];
+        }
+      }
+      syncControlsToSelected();
+      for (const id of Object.keys(ORGAN_DEFS)) {
+        for (const k of ['scaleX', 'scaleY', 'morph', 'dx', 'dy', 'rot']) {
+          organState[id][k] = startState[id][k];
+        }
+      }
 
       function step(now) {
         const p = Math.min(1, (now - t0) / dur);
@@ -2246,10 +2259,14 @@
             organState[id][k] = startState[id][k] + (targetState[id][k] - startState[id][k]) * ease;
           }
         }
-        renderAnatomy();
-        syncControlsToSelected();
+        const vidRunning = myBodyMapVideoState && myBodyMapVideoState.isPlaying && !myBodyMapVideoState.isPaused;
+        if (!vidRunning || p >= 1) {
+          renderAnatomy({ fastFrameOnly: p < 1 });
+        }
         if (p < 1) {
           animFrameId = requestAnimationFrame(step);
+        } else {
+          animFrameId = null;
         }
       }
       animFrameId = requestAnimationFrame(step);
@@ -2480,7 +2497,7 @@
         <!-- 4. Deeper Rim Highlighter Accent Along Outline -->
         <path d="${pathData}" fill="none" stroke="${rimCol}" stroke-width="${(strokeW * 2.3).toFixed(1)}" stroke-opacity="${Math.min(0.82, opacity * 0.56).toFixed(2)}" stroke-linecap="round" stroke-linejoin="round" />
         <!-- 5. Soft Cartoon Dark Charcoal-Black Outline -->
-        <path d="${pathData}" fill="none" stroke="${inkCol}" stroke-width="${(strokeW * 1.15).toFixed(1)}" stroke-opacity="0.92" stroke-linecap="round" stroke-linejoin="round" filter="url(#loose-pencil)" />
+        <path d="${pathData}" fill="none" stroke="${inkCol}" stroke-width="${(strokeW * 1.15).toFixed(1)}" stroke-opacity="0.92" stroke-linecap="round" stroke-linejoin="round" />
       `;
     }
 
@@ -2743,11 +2760,15 @@
       return Boolean(getAssignedVideoForChoiceButton(btnOrItem));
     }
 
-    function renderMiniVideoPlayBadgeSVG() {
+    function renderMiniVideoPlayBadgeSVG(choiceBtnId = '') {
+      const clickAttr = choiceBtnId
+        ? `onclick="handleMiniVideoPlayBadgeClick('${choiceBtnId}', event)"`
+        : `onclick="playMyBodyMapVideo(event)"`;
       return `
         <span
-          class="inline-flex items-center justify-center w-5 h-5 rounded-md border-[1.8px] border-[#9F133A] bg-white text-[#D81159] shrink-0 shadow-2xs"
-          title="Includes Interactive Video Learning on Anatomy Map"
+          ${clickAttr}
+          class="inline-flex items-center justify-center w-5 h-5 rounded-md border-[1.8px] border-[#9F133A] bg-white hover:bg-[#FFE5EC] text-[#D81159] shrink-0 shadow-2xs cursor-pointer transition-transform active:scale-90"
+          title="Play Interactive Video on Anatomy Map"
         >
           <svg viewBox="0 0 20 20" class="w-3 h-3" fill="none">
             <path d="M6.2 4.5 L15.2 10 L6.2 15.5 Z" fill="#D81159" stroke="#9F133A" stroke-width="1.4" stroke-linejoin="round" />
@@ -2755,6 +2776,20 @@
         </span>
       `;
     }
+
+    function handleMiniVideoPlayBadgeClick(btnId, ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      if (btnId) {
+        const found = typeof findAgeButtonById === 'function' ? findAgeButtonById(btnId) : null;
+        const canonicalId = (found && found.btn && found.btn.targetFilterId) ? found.btn.targetFilterId : btnId;
+        const isAlreadyActive = activeAgeFilters.some(f => f.id === canonicalId);
+        if (!isAlreadyActive && typeof toggleAgeFilterById === 'function') {
+          toggleAgeFilterById(btnId);
+        }
+      }
+      playMyBodyMapVideo();
+    }
+    window.handleMiniVideoPlayBadgeClick = handleMiniVideoPlayBadgeClick;
 
     let myBodyMapVideoState = {
       activeSequence: 'FullMenstrualCycle', // Dynamically set from PlugVideoIntoChoiceButton1
@@ -2834,7 +2869,7 @@
           renderAnatomy();
           return;
         }
-        renderAnatomy();
+        renderAnatomy({ fastFrameOnly: true });
       }
 
       myBodyMapVideoState.rafId = requestAnimationFrame(tickMyBodyMapVideo);
@@ -3009,7 +3044,7 @@
     // =========================================================================
     // MAIN PROCEDURAL CARTOON SVG ANATOMY GENERATOR
     // =========================================================================
-    function renderAnatomy() {
+    function renderAnatomy(options = {}) {
       const svg = document.getElementById('anatomy-svg');
       const showLabels = document.getElementById('toggle-labels').checked;
 
@@ -3025,10 +3060,29 @@
       const isChecker = document.getElementById('toggle-checker') && document.getElementById('toggle-checker').checked;
       let html = `
         <defs>
-          <!-- Soft organic cartoon line filter (userSpaceOnUse prevents straight-line bounding-box cutoff on Fallopian tubes & lower vulva!) -->
+          <!-- Hardware-accelerated pass-through for instant 60fps organ rendering without CPU turbulence stalls -->
           <filter id="loose-pencil" filterUnits="userSpaceOnUse" x="-520" y="-540" width="1040" height="1080">
-            <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" result="noise" seed="7" />
-            <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.15" xChannelSelector="R" yChannelSelector="G" />
+            <feMerge><feMergeNode in="SourceGraphic" /></feMerge>
+          </filter>
+          <!-- Gooey metaball liquid shader in userSpaceOnUse so narrow vertical streams & droplets never clip -->
+          <filter id="mybody-gooey-liquid-physics" filterUnits="userSpaceOnUse" x="-180" y="-160" width="360" height="680">
+            <feGaussianBlur in="SourceGraphic" stdDeviation="6.2" result="blur" />
+            <feColorMatrix
+              in="blur"
+              mode="matrix"
+              values="1 0 0 0 0
+                      0 1 0 0 0
+                      0 0 1 0 0
+                      0 0 0 21 -9"
+              result="goo"
+            />
+            <feMorphology in="goo" operator="dilate" radius="1.8" result="gooOuter" />
+            <feFlood flood-color="#2B2235" flood-opacity="0.92" result="inkCol" />
+            <feComposite in="inkCol" in2="gooOuter" operator="in" result="gooBorder" />
+            <feMerge>
+              <feMergeNode in="gooBorder" />
+              <feMergeNode in="goo" />
+            </feMerge>
           </filter>
         </defs>
         ${isChecker ? '' : '<rect x="-460" y="-510" width="920" height="1020" fill="#FFFFFF" />'}
@@ -3590,8 +3644,8 @@
         }
       }
 
-      // If Menstruation / First Period / Postpartum Period / Loss preset (and not currently playing the live FullMenstrualCycle animation), show static cartoon crimson droplets
-      if (!isMapVideoActive && hasActivePreset(['menstruation', 'first_period', 'first_period_after_birth', 'actively_losing_pregnancy', 'pregnancy_loss', 'after_pregnancy_loss'])) {
+      // If Postpartum Period / Loss preset (and not currently playing the live FullMenstrualCycle animation), show static cartoon crimson droplets
+      if (!isMapVideoActive && hasActivePreset(['first_period_after_birth', 'actively_losing_pregnancy', 'pregnancy_loss', 'after_pregnancy_loss'])) {
         endoMarkup += highlighterGroup('endometrium', `M -6 95 C -6 87, 0 82, 0 82 C 0 82, 6 87, 6 95 A 6 6 0 1 1 -6 95 Z`, { fill: '#D90429', rim: '#9E0B28', opacity: 0.90, strokeW: 1.8, whiteMix: 0.65 });
         endoMarkup += highlighterGroup('endometrium', `M -5 148 C -5 141, 0 136, 0 136 C 0 136, 5 141, 5 148 A 5 5 0 1 1 -5 148 Z`, { fill: '#D90429', rim: '#9E0B28', opacity: 0.90, strokeW: 1.8, whiteMix: 0.65 });
       }
@@ -3976,36 +4030,23 @@
             <clipPath id="mybody-cavity-goo-clip">
               <path d="${cavityPath}" />
             </clipPath>
-            <filter id="mybody-gooey-liquid-physics" x="-30%" y="-20%" width="160%" height="140%">
-              <feGaussianBlur in="SourceGraphic" stdDeviation="6.2" result="blur" />
-              <feColorMatrix
-                in="blur"
-                mode="matrix"
-                values="1 0 0 0 0
-                        0 1 0 0 0
-                        0 0 1 0 0
-                        0 0 0 21 -9"
-                result="goo"
-              />
-              <feMorphology in="goo" operator="dilate" radius="1.8" result="gooOuter" />
-              <feFlood flood-color="#2B2235" flood-opacity="0.92" result="inkCol" />
-              <feComposite in="inkCol" in2="gooOuter" operator="in" result="gooBorder" />
-              <feMerge>
-                <feMergeNode in="gooBorder" />
-                <feMergeNode in="goo" />
-              </feMerge>
-            </filter>
           </defs>
-
-          <g clip-path="url(#mybody-cavity-goo-clip)" transform="${organTransformAttr('endometrium', 0, (utTopY + utBotY) * 0.5)}">
-            <g filter="url(#mybody-gooey-liquid-physics)">
-              ${cavityGooBlobs}
-            </g>
-          </g>
-
-          <g opacity="${streamAlpha}" filter="url(#mybody-gooey-liquid-physics)">
-            ${canalGooBlobs}
-          </g>
+          ${
+            cavityGooBlobs
+              ? `<g clip-path="url(#mybody-cavity-goo-clip)" transform="${organTransformAttr('endometrium', 0, (utTopY + utBotY) * 0.5)}">
+                   <g filter="url(#mybody-gooey-liquid-physics)">
+                     ${cavityGooBlobs}
+                   </g>
+                 </g>`
+              : ''
+          }
+          ${
+            canalGooBlobs
+              ? `<g opacity="${streamAlpha}" filter="url(#mybody-gooey-liquid-physics)">
+                   ${canalGooBlobs}
+                 </g>`
+              : ''
+          }
         `;
 
         // 4) Traveling Unfertilized Egg (in FullMenstrualCycle) + VidspecificLabel("Unfertilized Egg")
@@ -4201,11 +4242,13 @@
       }
 
       svg.innerHTML = html;
-      syncMyBodyVideoControlsUI();
-      renderOrganPills();
-      renderConceptionPills();
-      renderPregnancyPills();
-      renderBirthConditionsSideBox();
+      if (!options || !options.fastFrameOnly) {
+        syncMyBodyVideoControlsUI();
+        renderOrganPills();
+        renderConceptionPills();
+        renderPregnancyPills();
+        renderBirthConditionsSideBox();
+      }
     }
 
     // =========================================================================
@@ -6916,7 +6959,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=380"
+              href="./assets/skin_symptoms/${assetFile}?v=381"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -8629,6 +8672,7 @@
           `;
         }
         renderHowItMayLookWidget();
+        renderMyCharacterControlsAndAvatar();
         return;
       }
 
@@ -9775,7 +9819,6 @@
         `ReproductiveModel.setOrgan('${settingsOrganId}', { scaleX: ${sSt.scaleX.toFixed(2)}, scaleY: ${sSt.scaleY.toFixed(2)}, morph: ${Math.round(sSt.morph)}, dx: ${Math.round(sSt.dx)}, dy: ${Math.round(sSt.dy)} })`;
 
       if (typeof renderFirstThreeSelectedChoicesSlots === 'function') renderFirstThreeSelectedChoicesSlots();
-      if (typeof renderMyCharacterControlsAndAvatar === 'function') renderMyCharacterControlsAndAvatar();
     }
 
     function updateSelectedFromControls() {
@@ -10973,7 +11016,7 @@
                           ${trMyBodyPhrase(sub.title)}${isSubAct ? ' ✓' : ''}
                         </span>
                         <span class="inline-flex items-center gap-1.5 shrink-0">
-                          ${subHasVid ? renderMiniVideoPlayBadgeSVG() : ''}
+                          ${subHasVid ? renderMiniVideoPlayBadgeSVG(sub.id) : ''}
                           <span class="text-xs font-black text-[#9F133A] shrink-0">${isSubAct ? '✓' : '+'}</span>
                         </span>
                       </div>
@@ -11037,7 +11080,7 @@
                 ${trMyBodyPhrase(it.title)}${isAct ? ' ✓' : ''}
               </span>
               <span class="inline-flex items-center gap-1.5 shrink-0">
-                ${hasVid ? renderMiniVideoPlayBadgeSVG() : ''}
+                ${hasVid ? renderMiniVideoPlayBadgeSVG(it.id) : ''}
                 <span class="text-xs font-black text-[#9F133A] shrink-0">${isAct ? '✓' : '+'}</span>
               </span>
             </div>
@@ -11215,7 +11258,7 @@
                               <span class="flex items-center justify-between gap-1.5 w-full">
                                 <span>${trMyBodyPhrase(subItem.label)}${isSubAct ? ' ✓' : ''}</span>
                                 <span class="inline-flex items-center gap-1 shrink-0">
-                                  ${subHasVid ? renderMiniVideoPlayBadgeSVG() : ''}
+                                  ${subHasVid ? renderMiniVideoPlayBadgeSVG(subItem.id) : ''}
                                   <span class="text-[#9F133A] font-black text-xs">${isSubAct ? '✓' : '+'}</span>
                                 </span>
                               </span>
@@ -11260,7 +11303,7 @@
                     <span class="flex items-center justify-between gap-1.5 w-full">
                       <span>${displayLbl}${isAct ? ' ✓' : ''}</span>
                       <span class="inline-flex items-center gap-1 shrink-0">
-                        ${hasVid ? renderMiniVideoPlayBadgeSVG() : ''}
+                        ${hasVid ? renderMiniVideoPlayBadgeSVG(stBtn.id) : ''}
                         ${!isAct && stBtn.arrow ? '<span class="text-[#CF366C] font-extrabold text-xs">→</span>' : ''}
                       </span>
                     </span>
@@ -11348,7 +11391,7 @@
                   style="background-color: #FEACEC;"
                 >
                   <span>${trMyBodyPhrase(stBtn.label)} ✓</span>
-                  ${isVideoCapableButton(stBtn) ? renderMiniVideoPlayBadgeSVG() : ''}
+                  ${isVideoCapableButton(stBtn) ? renderMiniVideoPlayBadgeSVG(stBtn.id) : ''}
                 </button>
               `).join('');
 
@@ -11454,7 +11497,7 @@
               <span class="inline-flex items-center justify-between w-full whitespace-nowrap gap-1.5">
                 <span>${trMyBodyPhrase(btn.label)}${isAct ? ' ✓' : ''}</span>
                 <span class="inline-flex items-center gap-1 shrink-0">
-                  ${hasVid ? renderMiniVideoPlayBadgeSVG() : ''}
+                  ${hasVid ? renderMiniVideoPlayBadgeSVG(btn.id) : ''}
                   ${!isAct ? arrowHtml : ''}
                 </span>
               </span>
@@ -11618,6 +11661,9 @@
       }
       applyCombinedAgeFilters();
       updateAttachedBadge();
+      if (PlugVideoIntoChoiceButton1[btnId] || (presetName && PlugVideoIntoChoiceButton1[presetName])) {
+        playMyBodyMapVideo();
+      }
     }
 
     function removeAgeFilter(btnId, ev) {

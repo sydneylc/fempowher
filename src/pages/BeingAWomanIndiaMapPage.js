@@ -1,9 +1,9 @@
 import React, { useState, useEffect, useMemo } from 'https://esm.sh/react@18.3.1';
-import { renderSubpageBackButton } from './PregnancyHomePage.js?v=389';
+import { renderSubpageBackButton } from './PregnancyHomePage.js?v=390';
 import {
   INDIA_MAP_VIEWBOX,
   INDIA_STATES_SVG_DATA
-} from '../data/indiaStatesMapSvgData.js?v=389';
+} from '../data/indiaStatesMapSvgData.js?v=390';
 
 const h = React.createElement;
 
@@ -144,6 +144,25 @@ export const INDIA_POSITIVE_STORIES = [
   }
 ];
 
+export const INDIA_TRADITIONAL_STORIES = [
+  {
+    id: 'ladakh-traditional-birth-amchi',
+    title: 'Traditional Birth & Amchi Care in Ladakh',
+    topic: 'Traditional Childbirth & Midwifery',
+    color: '#0891B2', // Himalayan Turquoise
+    stateIds: ['INLA'],
+    regionNote: 'Ladakh (Zangskar & Leh)',
+    subtitleCredit:
+      'Adapted for general readers from ethnographic fieldwork by Laurent Pordié and Pascale Hancart Petitet (Duke University Press, 2022).',
+    fieldworkNote:
+      'This research was conducted in 1998-2003 (practices and healthcare access may have changed since then).',
+    fullCitation:
+      'Pordié, Laurent, and Pascale Hancart Petitet. "The Amchi at the Margins: Notes on Childbirth Practices in Ladakh." In Healing at the Periphery: Ethnographies of Tibetan Medicine in India, edited by Laurent Pordié and Stephan Kloos. Durham, NC: Duke University Press, 2022.',
+    sourceUrl: 'https://hal.science/hal-03970045v1',
+    sourceUrlLabel: 'Open-access manuscript via HAL Open Science'
+  }
+];
+
 const TOPIC_SECTION_ORDER = [
   'Reproductive Health Procedures',
   'Reproductive Health Diseases',
@@ -152,7 +171,8 @@ const TOPIC_SECTION_ORDER = [
   'Sexual Violence & Safety',
   'Menstrual Health',
   'Workplace & Labor Rights',
-  "Women's Autonomy"
+  "Women's Autonomy",
+  'Traditional Childbirth & Midwifery'
 ];
 
 // Top 3 Languages of India (shown directly as checkboxes in top-left box)
@@ -276,6 +296,8 @@ const INDIA_BUILTIN_I18N = {
     'By Topic': 'विषय के अनुसार',
     'By State': 'राज्य के अनुसार',
     'All of India': 'संपूर्ण भारत',
+    'Traditional Birth & Amchi Care in Ladakh': 'लद्दाख में पारंपरिक प्रसव और आमची देखभाल',
+    'Traditional Childbirth & Midwifery': 'पारंपरिक प्रसव और दाई देखभाल',
     'All India': 'संपूर्ण भारत',
     'Hover a story to outline its states. Click to open its page.': 'राज्यों को देखने के लिए माउस ले जाएं। पेज खोलने के लिए क्लिक करें।',
     'Rajasthan': 'राजस्थान',
@@ -403,6 +425,8 @@ const INDIA_BUILTIN_I18N = {
     'By Topic': 'विषयानुसार',
     'By State': 'राज्यानुसार',
     'All of India': 'संपूर्ण भारत',
+    'Traditional Birth & Amchi Care in Ladakh': 'लद्दाख में पारंपरिक प्रसव और आमची देखभाल',
+    'Traditional Childbirth & Midwifery': 'पारंपरिक प्रसव और दाई देखभाल',
     'All India': 'संपूर्ण भारत',
     'Rajasthan': 'राजस्थान',
     'Maharashtra': 'महाराष्ट्र',
@@ -425,10 +449,10 @@ const INDIA_BUILTIN_I18N = {
 
 // The 4 curated India GIF lady characters standing together at bottom-left of the map
 const INDIA_FOUR_GIF_LADIES = [
-  { id: 'outlook', src: './assets/bw-india-outlook.gif?v=389', alt: 'Indian woman character 1' },
-  { id: 'health', src: './assets/bw-india-health.gif?v=389', alt: 'Indian woman character 2' },
-  { id: 'rolemodels', src: './assets/bw-india-rolemodels.gif?v=389', alt: 'Indian woman character 3' },
-  { id: 'alerts', src: './assets/bw-india-alerts.gif?v=389', alt: 'Indian woman character 4' }
+  { id: 'outlook', src: './assets/bw-india-outlook.gif?v=390', alt: 'Indian woman character 1' },
+  { id: 'health', src: './assets/bw-india-health.gif?v=390', alt: 'Indian woman character 2' },
+  { id: 'rolemodels', src: './assets/bw-india-rolemodels.gif?v=390', alt: 'Indian woman character 3' },
+  { id: 'alerts', src: './assets/bw-india-alerts.gif?v=390', alt: 'Indian woman character 4' }
 ];
 
 export default function BeingAWomanIndiaMapPage({
@@ -499,6 +523,7 @@ export default function BeingAWomanIndiaMapPage({
       ...TOPIC_SECTION_ORDER,
       ...INDIA_REALITIES_STORIES.map((s) => s.title),
       ...INDIA_POSITIVE_STORIES.map((s) => s.title),
+      ...INDIA_TRADITIONAL_STORIES.map((s) => s.title),
       ...INDIA_STATES_SVG_DATA.map((st) => st.name),
       ...INDIA_STATES_SVG_DATA.map((st) => st.shortLabel)
     ];
@@ -554,7 +579,8 @@ export default function BeingAWomanIndiaMapPage({
   const activeStories = useMemo(() => {
     if (activeLatchTab === 'realities') return INDIA_REALITIES_STORIES;
     if (activeLatchTab === 'positive') return INDIA_POSITIVE_STORIES;
-    return []; // 'traditional' & 'notes' = clean map without story add-ons yet
+    if (activeLatchTab === 'traditional') return INDIA_TRADITIONAL_STORIES;
+    return []; // 'notes' = clean map without story add-ons
   }, [activeLatchTab]);
 
   // Build lookup: stateId -> array of active stories in that state
@@ -658,24 +684,79 @@ export default function BeingAWomanIndiaMapPage({
           ),
           h(
             'div',
-            { className: 'flex items-center justify-center gap-2.5 px-2 sm:px-28 mt-1 sm:mt-0' },
-            activeSubPage.color &&
-              h('span', {
-                className: 'w-4 h-4 rounded-full border-2 border-[#2B2235] shrink-0',
-                style: { backgroundColor: activeSubPage.color }
-              }),
+            { className: 'flex flex-col items-center justify-center px-2 sm:px-28 mt-1 sm:mt-0 text-center' },
             h(
-              'h1',
-              {
-                className: 'text-xl sm:text-3xl font-extrabold text-center tracking-tight',
-                style: { color: '#9F133A' }
-              },
-              tr(activeSubPage.title)
-            )
+              'div',
+              { className: 'flex items-center justify-center gap-2.5' },
+              activeSubPage.color &&
+                h('span', {
+                  className: 'w-4 h-4 rounded-full border-2 border-[#2B2235] shrink-0',
+                  style: { backgroundColor: activeSubPage.color }
+                }),
+              h(
+                'h1',
+                {
+                  className: 'text-xl sm:text-3xl font-extrabold text-center tracking-tight',
+                  style: { color: '#9F133A' }
+                },
+                tr(activeSubPage.title)
+              )
+            ),
+            activeSubPage.subtitleCredit &&
+              h(
+                'p',
+                {
+                  className: 'mt-2 max-w-2xl text-xs sm:text-sm font-bold leading-snug text-[#4A0E24]'
+                },
+                activeSubPage.subtitleCredit
+              ),
+            activeSubPage.fieldworkNote &&
+              h(
+                'div',
+                {
+                  className: 'mt-2 inline-flex items-center px-3 py-1 rounded-full bg-[#FFF5FA] border border-[#FEACEC] text-[11px] sm:text-xs font-extrabold text-[#9F133A]'
+                },
+                activeSubPage.fieldworkNote
+              )
           )
         ),
         // Intentionally blank canvas ready for future story or media directory content
-        h('div', { className: 'flex-1 min-h-[420px] w-full bg-white' })
+        h('div', { className: 'flex-1 min-h-[340px] w-full bg-white' }),
+        // Optional Research Citation Footer (shown when the entry has an academic/ethnographic citation)
+        activeSubPage.fullCitation &&
+          h(
+            'div',
+            {
+              id: 'IndiaStoryCitationBox1',
+              className: 'mt-6 pt-4 border-t-2 border-[#FEACEC] bg-[#FFFBFD] rounded-2xl p-4 sm:p-5 border border-[#F3C8DA] space-y-1.5'
+            },
+            h(
+              'div',
+              { className: 'text-[11px] font-black uppercase tracking-wider text-[#9F133A]' },
+              'Full Citation'
+            ),
+            h(
+              'p',
+              { className: 'text-xs sm:text-sm font-semibold leading-relaxed text-[#2B2235]' },
+              activeSubPage.fullCitation
+            ),
+            activeSubPage.sourceUrl &&
+              h(
+                'div',
+                { className: 'pt-1 text-xs font-bold text-[#6E0926]' },
+                `${activeSubPage.sourceUrlLabel || 'Source'}: `,
+                h(
+                  'a',
+                  {
+                    href: activeSubPage.sourceUrl,
+                    target: '_blank',
+                    rel: 'noopener noreferrer',
+                    className: 'underline text-[#CF366C] hover:opacity-80 break-all'
+                  },
+                  activeSubPage.sourceUrl
+                )
+              )
+          )
       )
     );
   }
@@ -691,7 +772,7 @@ export default function BeingAWomanIndiaMapPage({
     return mapLang === 'en' ? 'English' : mapLang.toUpperCase();
   })();
 
-  const isNotesTab = activeLatchTab === 'notes' || activeLatchTab === 'traditional';
+  const isNotesTab = activeLatchTab === 'notes';
 
   return h(
     'div',
@@ -1030,9 +1111,7 @@ export default function BeingAWomanIndiaMapPage({
                     if (stateStories.length === 1) {
                       setActiveSubPage({
                         type: 'story',
-                        id: stateStories[0].id,
-                        title: stateStories[0].title,
-                        color: stateStories[0].color
+                        ...stateStories[0]
                       });
                     } else if (stateStories.length > 1) {
                       // Highlight first story or let user see both in the side card
@@ -1180,7 +1259,9 @@ export default function BeingAWomanIndiaMapPage({
                 },
                 activeLatchTab === 'realities'
                   ? tr('FemPowHer Health Concerns')
-                  : tr('FemPowHer Health Wins')
+                  : activeLatchTab === 'positive'
+                  ? tr('FemPowHer Health Wins')
+                  : tr('Traditional Female Reproductive Health')
               ),
               h(
                 'div',
@@ -1248,9 +1329,7 @@ export default function BeingAWomanIndiaMapPage({
                           onClick: () =>
                             setActiveSubPage({
                               type: 'story',
-                              id: story.id,
-                              title: story.title,
-                              color: story.color
+                              ...story
                             }),
                           className: `w-full text-left px-2.5 py-2 rounded-2xl border-2 flex items-center gap-2 transition cursor-pointer ${
                             isHov ? 'shadow-md' : 'shadow-2xs hover:bg-[#FFF8FB]'

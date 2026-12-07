@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from 'https://esm.sh/react@18.3.1';
+import { isRtlLanguage, cleanBackLabel } from '../data/translations.js?v=393';
 
 const h = React.createElement;
 
@@ -58,224 +59,23 @@ const CULTURAL_TERMS_KEY = [
 const BACKGROUND_LADAKH_PHOTOS = [
   {
     id: 'ladakh-1981',
-    src: './assets/tibet-ladakh/ladakh-bg-1981.jpg?v=392',
+    src: './assets/tibet-ladakh/ladakh-bg-1981.jpg?v=393',
     alt: 'Two Ladakhi women in traditional embroidered shawls and hats (1981)',
     pos: 'center 22%'
   },
   {
     id: 'leh-family-2011',
-    src: './assets/tibet-ladakh/ladakh-bg-leh-2011.jpg?v=392',
+    src: './assets/tibet-ladakh/ladakh-bg-leh-2011.jpg?v=393',
     alt: 'Ladakhi grandmother, mother, and child inside a traditional wooden home in Leh (2011)',
     pos: 'center 26%'
   },
   {
     id: 'ladakh-elder',
-    src: './assets/tibet-ladakh/ladakh-bg-valley.jpg?v=392',
+    src: './assets/tibet-ladakh/ladakh-bg-valley.jpg?v=393',
     alt: 'Ladakhi elder woman wearing turquoise beads and holding a prayer wheel',
     pos: 'center 24%'
   }
 ];
-
-function renderGyushiStagesArt() {
-  return h(
-    'div',
-    {
-      className:
-        'float-right ml-5 mb-3 w-24 h-24 sm:w-28 sm:h-28 overflow-hidden shrink-0 shadow-lg bg-[#FFF3E0]/95'
-    },
-    h(
-      'svg',
-      { viewBox: '0 0 140 140', className: 'w-full h-full block', xmlns: 'http://www.w3.org/2000/svg' },
-      h('rect', { width: '140', height: '140', fill: '#FFF3E0' }),
-      h('circle', {
-        cx: '70',
-        cy: '66',
-        r: '48',
-        fill: 'none',
-        stroke: '#0891B2',
-        strokeWidth: '2',
-        strokeDasharray: '5 4'
-      }),
-      h(
-        'g',
-        { transform: 'translate(70, 36)' },
-        h('ellipse', { cx: '-2', cy: '0', rx: '16', ry: '9', fill: '#0891B2' }),
-        h('polygon', { points: '12,0 24,-9 24,9', fill: '#0891B2' }),
-        h('circle', { cx: '-10', cy: '-2', r: '2', fill: '#FFFFFF' })
-      ),
-      h(
-        'g',
-        { transform: 'translate(46, 82)' },
-        h('path', { d: 'M-16,6 A16,14 0 0,1 16,6 Z', fill: '#10B981' }),
-        h('rect', { x: '-18', y: '6', width: '36', height: '4', rx: '2', fill: '#047857' }),
-        h('circle', { cx: '19', cy: '4', r: '4.5', fill: '#10B981' })
-      ),
-      h(
-        'g',
-        { transform: 'translate(96, 82)' },
-        h('ellipse', { cx: '0', cy: '2', rx: '14', ry: '10', fill: '#EC4899' }),
-        h('ellipse', { cx: '14', cy: '2', rx: '4.5', ry: '3.5', fill: '#F472B6' }),
-        h('circle', { cx: '7', cy: '-2', r: '1.8', fill: '#2B1721' })
-      ),
-      h(
-        'text',
-        { x: '70', y: '126', textAnchor: 'middle', fontSize: '10', fontWeight: 'bold', fill: '#9F133A' },
-        'Gyüshi Stages'
-      )
-    )
-  );
-}
-
-function renderBlanketWomanArt() {
-  return h(
-    'div',
-    {
-      className:
-        'float-left mr-5 mb-3 w-24 h-24 sm:w-28 sm:h-28 overflow-hidden shrink-0 shadow-lg bg-[#FFEAF3]/95'
-    },
-    h(
-      'svg',
-      { viewBox: '0 0 140 140', className: 'w-full h-full block', xmlns: 'http://www.w3.org/2000/svg' },
-      h('rect', { width: '140', height: '140', fill: '#FFEAF3' }),
-      h('path', {
-        d: 'M108,24 L111,30 L117,33 L111,36 L108,42 L105,36 L99,33 L105,30 Z',
-        fill: '#F59E0B'
-      }),
-      h('path', {
-        d: 'M70,20 C46,20 34,40 30,66 L16,124 C42,132 98,132 124,124 L110,66 C106,40 94,20 70,20 Z',
-        fill: '#C81E52'
-      }),
-      h('path', {
-        d: 'M70,26 C52,26 43,43 41,63 C39,81 45,104 60,122 L70,124 L80,122 C95,104 101,81 99,63 C97,43 88,26 70,26 Z',
-        fill: '#FDE8EF'
-      }),
-      h('path', {
-        d: 'M48,72 C56,88 70,104 94,118 L116,116 L104,68 C90,70 68,76 48,72 Z',
-        fill: '#A61442'
-      }),
-      h('path', {
-        d: 'M44,70 C58,90 78,108 100,120',
-        fill: 'none',
-        stroke: '#FDE8EF',
-        strokeWidth: '5.5',
-        strokeLinecap: 'round'
-      }),
-      h('ellipse', { cx: '70', cy: '54', rx: '18', ry: '19', fill: '#C98A63' }),
-      h('path', { d: 'M52,50 C52,34 88,34 88,50 C82,43 58,43 52,50 Z', fill: '#2A1D1A' }),
-      h('path', {
-        d: 'M59,54 Q63,57 67,54',
-        fill: 'none',
-        stroke: '#2A1D1A',
-        strokeWidth: '2',
-        strokeLinecap: 'round'
-      }),
-      h('path', {
-        d: 'M73,54 Q77,57 81,54',
-        fill: 'none',
-        stroke: '#2A1D1A',
-        strokeWidth: '2',
-        strokeLinecap: 'round'
-      }),
-      h('circle', { cx: '57', cy: '60', r: '3', fill: '#E87A90', opacity: '0.65' }),
-      h('circle', { cx: '83', cy: '60', r: '3', fill: '#E87A90', opacity: '0.65' }),
-      h('path', {
-        d: 'M66,64 Q70,67 74,64',
-        fill: 'none',
-        stroke: '#5A2A27',
-        strokeWidth: '1.8',
-        strokeLinecap: 'round'
-      }),
-      h('ellipse', { cx: '72', cy: '82', rx: '8', ry: '6', fill: '#C98A63' }),
-      h('path', {
-        d: 'M70,104 C70,104 61,98 61,93 C61,90 64,88 67,90 C68.5,91 70,93 70,93 C70,93 71.5,91 73,90 C76,88 79,90 79,93 C79,98 70,104 70,104 Z',
-        fill: '#FEACEC'
-      })
-    )
-  );
-}
-
-function renderButterFishArt() {
-  return h(
-    'div',
-    {
-      className:
-        'float-right ml-5 mb-3 w-24 h-24 sm:w-28 sm:h-28 overflow-hidden shrink-0 shadow-lg bg-[#E6F7FA]/95'
-    },
-    h(
-      'svg',
-      { viewBox: '0 0 140 140', className: 'w-full h-full block', xmlns: 'http://www.w3.org/2000/svg' },
-      h('rect', { width: '140', height: '140', fill: '#E6F7FA' }),
-      h('path', {
-        d: 'M10,96 Q35,84 60,96 T110,96 T140,96 L140,140 L10,140 Z',
-        fill: '#0891B2',
-        opacity: '0.22'
-      }),
-      h('path', {
-        d: 'M0,108 Q30,98 60,108 T120,108 T140,108 L140,140 L0,140 Z',
-        fill: '#0891B2',
-        opacity: '0.35'
-      }),
-      h(
-        'g',
-        { transform: 'translate(68, 66) rotate(-8)' },
-        h('path', {
-          d: 'M-34,0 C-22,-22 14,-22 26,0 C14,22 -22,22 -34,0 Z',
-          fill: '#F59E0B',
-          stroke: '#B45309',
-          strokeWidth: '2.5'
-        }),
-        h('polygon', {
-          points: '24,0 44,-16 38,0 44,16',
-          fill: '#FBBF24',
-          stroke: '#B45309',
-          strokeWidth: '2.2'
-        }),
-        h('circle', { cx: '-18', cy: '-4', r: '3.5', fill: '#78350F' }),
-        h('path', {
-          d: 'M-4,-8 Q4,0 -4,8',
-          fill: 'none',
-          stroke: '#FFFBEB',
-          strokeWidth: '2.5',
-          strokeLinecap: 'round'
-        })
-      ),
-      h('circle', { cx: '38', cy: '34', r: '3', fill: '#D97706' }),
-      h('circle', { cx: '96', cy: '32', r: '2.5', fill: '#0891B2' })
-    )
-  );
-}
-
-function renderFemaleAmchiArt() {
-  return h(
-    'div',
-    {
-      className:
-        'float-left mr-5 mb-3 w-24 h-24 sm:w-28 sm:h-28 overflow-hidden shrink-0 shadow-lg bg-[#FFF0F6]/95'
-    },
-    h(
-      'svg',
-      { viewBox: '0 0 140 140', className: 'w-full h-full block', xmlns: 'http://www.w3.org/2000/svg' },
-      h('rect', { width: '140', height: '140', fill: '#FFF0F6' }),
-      h('path', { d: 'M36,138 L46,84 C54,76 86,76 94,84 L104,138 Z', fill: '#9F133A' }),
-      h('path', { d: 'M48,84 L70,118 L92,84', fill: 'none', stroke: '#F59E0B', strokeWidth: '4' }),
-      h('circle', { cx: '70', cy: '54', r: '22', fill: '#C98A63' }),
-      h('path', { d: 'M48,50 C48,30 92,30 92,50 C84,41 56,41 48,50 Z', fill: '#1F1A1A' }),
-      h('ellipse', { cx: '70', cy: '34', rx: '11', ry: '4.5', fill: '#0891B2', stroke: '#F59E0B', strokeWidth: '1.5' }),
-      h('circle', { cx: '62', cy: '54', r: '2.3', fill: '#1F1A1A' }),
-      h('circle', { cx: '78', cy: '54', r: '2.3', fill: '#1F1A1A' }),
-      h('path', {
-        d: 'M63,63 Q70,69 77,63',
-        fill: 'none',
-        stroke: '#5A2A27',
-        strokeWidth: '2',
-        strokeLinecap: 'round'
-      }),
-      h('path', { d: 'M56,84 C56,104 84,104 84,84', fill: 'none', stroke: '#1E293B', strokeWidth: '3' }),
-      h('circle', { cx: '70', cy: '103', r: '5', fill: '#E2E8F0', stroke: '#1E293B', strokeWidth: '2' }),
-      h('path', { d: 'M106,92 C116,84 122,94 112,104 C104,102 102,96 106,92 Z', fill: '#10B981' })
-    )
-  );
-}
 
 export default function LadakhTraditionalBirthPage1({
   onBack,
@@ -291,8 +91,9 @@ export default function LadakhTraditionalBirthPage1({
   const [translatedMap, setTranslatedMap] = useState({});
 
   const activeLang = mapLang || lang || 'en';
+  const isRtl = isRtlLanguage(activeLang);
 
-  // Exact fempowherMagCulturalBase1 smooth photo cross-fade + subtle slow parallax drift on scroll
+  // Smooth staggered photo cross-fade + gentle parallax drift on scroll
   useEffect(() => {
     const rootEl = pageRef.current;
     if (!rootEl) return;
@@ -353,7 +154,7 @@ export default function LadakhTraditionalBirthPage1({
       setTranslatedMap({});
       return;
     }
-    const cacheKey = `fempowher_ladakh_traditional_i18n_v2_${code}`;
+    const cacheKey = `fempowher_ladakh_traditional_i18n_v3_${code}`;
     try {
       const cached = localStorage.getItem(cacheKey);
       if (cached) {
@@ -365,9 +166,10 @@ export default function LadakhTraditionalBirthPage1({
     const phrases = [
       'Traditional Birth & Amchi Care in Ladakh',
       'Adapted for general readers from ethnographic fieldwork by Laurent Pordié and Pascale Hancart Petitet (Duke University Press, 2022).',
-      'This research was conducted in 1998-2003 (practices and healthcare access may have changed since then).',
+      'This research was conducted in 1998-2003',
+      '(practices and healthcare access may have changed since then).',
       'What is Amchi?',
-      'Traditional anatomy drawings and herbal manuscripts of the region',
+      'Traditional anatomy drawings and herbal manuscripts of the region.',
       'Amchi Involvement in Pregnancy',
       'Birth',
       'Difficult Birth',
@@ -410,22 +212,20 @@ export default function LadakhTraditionalBirthPage1({
     fontFamily: '"Iowan Old Style", "Palatino Linotype", Georgia, "Times New Roman", serif'
   };
 
-  // Exact fempowherMagCulturalBase1 luminous white ink over cream margin + staggered photography
+  // Crisp bright white ink over deep dark-red FemPowHer editorial photography
   const whiteOverPhotoStyle = {
     ...editorialFont,
     color: '#FFFFFF',
-    textShadow: '0 1px 2px rgba(20, 17, 15, 0.72), 0 2px 16px rgba(20, 17, 15, 0.52)'
+    textShadow: '0 1px 2px rgba(28, 4, 12, 0.82), 0 2px 16px rgba(28, 4, 12, 0.62)'
   };
 
   const leadInHeadingStyle = {
     ...editorialFont,
-    color: '#FFFFFF',
-    textShadow: '0 1px 3px rgba(20, 17, 15, 0.80), 0 3px 18px rgba(20, 17, 15, 0.56)',
+    color: '#FFE4F0',
+    textShadow: '0 1px 3px rgba(24, 3, 10, 0.88), 0 3px 18px rgba(24, 3, 10, 0.65)',
     letterSpacing: '-0.015em',
     lineHeight: '1.08'
   };
-
-  const cleanBackText = String((t && t.backBtn) || 'Back').replace(/^[←→]\s*/, '');
 
   return h(
     'div',
@@ -433,15 +233,15 @@ export default function LadakhTraditionalBirthPage1({
       ref: pageRef,
       id: 'LadakhTraditionalBirthPage1',
       className: 'relative w-full min-h-full shrink-0 select-text overflow-x-clip',
-      style: { backgroundColor: '#DFCEB2' }
+      style: { backgroundColor: '#4A0A1E' }
     },
     // =========================================================================
-    // ACT 1: EXACT fempowherMagCulturalBase1 STAGGERED STICKY PHOTOGRAPHY STAGE
-    // Warm cream left margin (#DFCEB2) + Huge right-bleed hard-corner photo!
+    // ACT 1: STAGGERED STICKY PHOTOGRAPHY STAGE IN FEMPOWHER DARK RED THEME
+    // Deep crimson left margin (#4A0A1E) + Huge right-bleed hard-corner photo!
     // =========================================================================
     h(
       'section',
-      { className: 'relative w-full', style: { backgroundColor: '#DFCEB2' } },
+      { className: 'relative w-full', style: { backgroundColor: '#4A0A1E' } },
       // Sticky Staggered Photograph Backdrop
       h(
         'div',
@@ -452,31 +252,32 @@ export default function LadakhTraditionalBirthPage1({
           'div',
           {
             className: 'relative w-full h-[100vh] min-h-[720px] overflow-hidden',
-            style: { backgroundColor: '#DFCEB2' }
+            style: { backgroundColor: '#4A0A1E' }
           },
-          // Warm Cream Left Margin with subtle SCROLL ↓ spine indicator (matching fempowherMagCulturalBase1)
+          // Dark Red Left Margin with SCROLL ↓ spine indicator
           h(
             'div',
             {
               className:
                 'absolute left-0 top-0 bottom-0 w-[13%] sm:w-[15%] lg:w-[16%] flex flex-col items-center justify-end pb-14 z-10',
-              style: { backgroundColor: '#DFCEB2' }
+              style: { backgroundColor: '#4A0A1E' }
             },
             h(
               'span',
               {
                 className: 'text-[10px] font-bold tracking-widest uppercase',
-                style: { color: '#5A4A38' }
+                style: { color: '#FFD6EA' }
               },
               'SCROLL ↓'
             )
           ),
-          // Huge Right-Bleed Staggered Hard-Corner Photograph Frame (Zero Bubbles!)
+          // Huge Right-Bleed Staggered Hard-Corner Photograph Frame
           h(
             'div',
             {
               className:
-                'absolute top-[16px] bottom-[24px] left-[14%] sm:left-[16%] lg:left-[17%] right-0 overflow-hidden bg-stone-900 shadow-lg'
+                'absolute top-[16px] bottom-[24px] left-[14%] sm:left-[16%] lg:left-[17%] right-0 overflow-hidden shadow-lg',
+              style: { backgroundColor: '#2A0510' }
             },
             BACKGROUND_LADAKH_PHOTOS.map((photo, idx) =>
               h('img', {
@@ -491,12 +292,12 @@ export default function LadakhTraditionalBirthPage1({
                 }
               })
             ),
-            // Balanced Editorial Dark Gradient Scrim (matching fempowherMagCulturalBase1)
+            // Deep Dark-Red Crimson Editorial Wash so Ladakh photos shine through cleanly
             h('div', {
               className: 'absolute inset-0',
               style: {
                 background:
-                  'linear-gradient(180deg, rgba(16, 12, 10, 0.44) 0%, rgba(16, 12, 10, 0.36) 48%, rgba(16, 12, 10, 0.56) 100%)'
+                  'linear-gradient(180deg, rgba(64, 10, 28, 0.56) 0%, rgba(54, 10, 26, 0.48) 48%, rgba(44, 6, 20, 0.70) 100%)'
               }
             })
           )
@@ -504,7 +305,7 @@ export default function LadakhTraditionalBirthPage1({
       ),
 
       // =======================================================================
-      // SCROLLING DIRECT EDITORIAL CONTENT (Zero Bubbles, Zero Bullets, Zero Left Line!)
+      // SCROLLING DIRECT EDITORIAL CONTENT (Zero Bubbles, Zero Bullets, Zero Emoticons!)
       // =======================================================================
       h(
         'div',
@@ -512,7 +313,7 @@ export default function LadakhTraditionalBirthPage1({
           className:
             'relative z-10 pl-4 sm:pl-10 lg:pl-14 pr-5 sm:pr-12 lg:pr-20 pt-5 pb-20 max-w-[1040px] space-y-14'
         },
-        // Clean Architectural Back Button (No Bubble!)
+        // Standard FemPowHer Back Button (matching PregnancyHomePage.js renderSubpageBackButton)
         h(
           'div',
           { className: 'flex items-center justify-start' },
@@ -522,22 +323,18 @@ export default function LadakhTraditionalBirthPage1({
               type: 'button',
               onClick: onBack,
               className:
-                'inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs sm:text-sm font-bold uppercase tracking-wider transition cursor-pointer hover:opacity-85',
-              style: {
-                backgroundColor: '#161413',
-                color: '#FFFFFF',
-                border: '1px solid rgba(255,255,255,0.45)'
-              }
+                'inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition shadow-sm cursor-pointer hover:opacity-95',
+              style: { backgroundColor: '#9F133A', color: '#FFFFFF', border: '2px solid #FEACEC' }
             },
-            h('span', { 'aria-hidden': 'true' }, '←'),
-            h('span', null, cleanBackText)
+            h('span', { 'aria-hidden': 'true' }, isRtl ? '→' : '←'),
+            h('bdi', null, cleanBackLabel(t.backBtn, activeLang))
           )
         ),
 
-        // Monumental Magazine Header Directly Over the Cream Margin & Staggered Photo
+        // Monumental Magazine Header Directly Over the Dark Red Margin & Staggered Photo
         h(
           'header',
-          { className: 'pt-2 pb-4 max-w-[900px] space-y-3' },
+          { className: 'pt-1 pb-4 max-w-[900px] space-y-3' },
           h(
             'h1',
             {
@@ -550,7 +347,11 @@ export default function LadakhTraditionalBirthPage1({
             'p',
             {
               className: 'text-sm sm:text-base font-bold leading-snug max-w-2xl',
-              style: whiteOverPhotoStyle
+              style: {
+                ...editorialFont,
+                color: '#FFD6EA',
+                textShadow: '0 1px 4px rgba(24, 3, 10, 0.90), 0 2px 14px rgba(24, 3, 10, 0.72)'
+              }
             },
             tr(
               'Adapted for general readers from ethnographic fieldwork by Laurent Pordié and Pascale Hancart Petitet (Duke University Press, 2022).'
@@ -559,21 +360,34 @@ export default function LadakhTraditionalBirthPage1({
           h(
             'p',
             {
-              className: 'text-xs sm:text-sm italic font-semibold tracking-wide',
+              className: 'leading-snug max-w-2xl',
               style: {
                 ...editorialFont,
-                color: '#F5E7CF',
-                textShadow: '0 1px 6px rgba(16, 12, 10, 0.8)'
+                textShadow: '0 1px 4px rgba(24, 3, 10, 0.95), 0 2px 14px rgba(24, 3, 10, 0.80)'
               }
             },
-            tr(
-              'This research was conducted in 1998-2003 (practices and healthcare access may have changed since then).'
+            h(
+              'span',
+              {
+                className: 'text-sm sm:text-base font-extrabold',
+                style: { color: '#FFFFFF' }
+              },
+              tr('This research was conducted in 1998-2003')
+            ),
+            ' ',
+            h(
+              'span',
+              {
+                className: 'text-[11px] sm:text-xs font-semibold italic',
+                style: { color: '#FFE4F0' }
+              },
+              tr('(practices and healthcare access may have changed since then).')
             )
           )
         ),
 
         // =====================================================================
-        // SECTION 1: WHAT IS AMCHI? + TRADITIONAL ANATOMY DRAWINGS GALLERY
+        // SECTION 1: WHAT IS AMCHI? + NATURAL-PROPORTION 2-OVER-1 ANATOMY GALLERY
         // =====================================================================
         h(
           'article',
@@ -611,46 +425,50 @@ export default function LadakhTraditionalBirthPage1({
             )
           ),
 
-          // Hard-Corner Traditional Anatomy & Herbal Drawings Row Directly Under "What is Amchi?"
+          // Natural-Shape Hard-Corner Gallery: 2 Vertical Portrait Anatomy Charts on Top + Wide Horizontal Herbal Manuscript Below
           h(
             'figure',
-            { id: 'LadakhAnatomyDrawingsStrip1', className: 'pt-4 space-y-2.5 max-w-[920px]' },
+            { id: 'LadakhAnatomyDrawingsStrip1', className: 'pt-4 space-y-3 max-w-[780px]' },
+            // Top Row: Both Vertical Portrait Anatomy Drawings Uncropped & Matched in Height
             h(
               'div',
-              { className: 'grid grid-cols-1 sm:grid-cols-3 gap-3' },
-              [
-                {
-                  src: './assets/tibet-ladakh/anatomy-mentsekhang.jpg?v=392',
-                  alt: 'Classical Tibetan anatomical channel chart from Mentsekhang'
-                },
-                {
-                  src: './assets/tibet-ladakh/anatomy-poster.jpg?v=392',
-                  alt: 'Ancient Tibetan medicine anatomical poster'
-                },
-                {
-                  src: './assets/tibet-ladakh/amchi-materia-medica.jpg?v=392',
-                  alt: 'Traditional Tibetan materia medica herbal healing illustrations'
-                }
-              ].map((art, idx) =>
+              { className: 'flex flex-col sm:flex-row gap-3 items-stretch' },
+              h(
+                'div',
+                { style: { flex: 0.74985 }, className: 'min-w-0' },
                 h('img', {
-                  key: idx,
-                  src: art.src,
-                  alt: art.alt,
-                  className: 'w-full h-56 sm:h-64 object-cover object-center block shadow-xl border border-white/30'
+                  src: './assets/tibet-ladakh/anatomy-mentsekhang.jpg?v=393',
+                  alt: 'Classical Tibetan anatomical channel chart from Mentsekhang',
+                  className: 'w-full h-auto block shadow-xl border border-[#FEACEC]/35'
+                })
+              ),
+              h(
+                'div',
+                { style: { flex: 0.78528 }, className: 'min-w-0' },
+                h('img', {
+                  src: './assets/tibet-ladakh/anatomy-poster.jpg?v=393',
+                  alt: 'Ancient Tibetan medicine anatomical poster',
+                  className: 'w-full h-auto block shadow-xl border border-[#FEACEC]/35'
                 })
               )
             ),
+            // Bottom Row: Wide Horizontal ("Hamburger Way") Notes on Medicines from Roots & Nature
+            h('img', {
+              src: './assets/tibet-ladakh/amchi-materia-medica.jpg?v=393',
+              alt: 'Traditional Tibetan materia medica herbal healing manuscript showing medicinal roots and plants',
+              className: 'w-full h-auto block shadow-xl border border-[#FEACEC]/35'
+            }),
             h(
               'figcaption',
               {
-                className: 'text-xs sm:text-sm font-bold tracking-wide',
+                className: 'text-xs sm:text-sm italic font-bold tracking-wide',
                 style: {
                   ...editorialFont,
-                  color: '#FAF3E7',
-                  textShadow: '0 1px 6px rgba(16, 12, 10, 0.85)'
+                  color: '#FFE4F0',
+                  textShadow: '0 1px 6px rgba(24, 3, 10, 0.90)'
                 }
               },
-              tr('Traditional anatomy drawings and herbal manuscripts of the region')
+              tr('Traditional anatomy drawings and herbal manuscripts of the region.')
             )
           )
         ),
@@ -669,10 +487,9 @@ export default function LadakhTraditionalBirthPage1({
           h(
             'div',
             {
-              className: 'text-base sm:text-lg lg:text-[20px] font-bold leading-[1.68] space-y-4 clearfix',
+              className: 'text-base sm:text-lg lg:text-[20px] font-bold leading-[1.68] space-y-4',
               style: whiteOverPhotoStyle
             },
-            renderGyushiStagesArt(),
             h(
               'p',
               null,
@@ -699,7 +516,7 @@ export default function LadakhTraditionalBirthPage1({
         ),
 
         // =====================================================================
-        // SECTION 3: BIRTH (Hard-Corner Larger Vertical 3-Photo Column, Zero Bubble, Zero Label!)
+        // SECTION 3: BIRTH (Clean Cropped Hard-Corner Vertical 3-Photo Column, Zero White Border!)
         // =====================================================================
         h(
           'article',
@@ -718,7 +535,6 @@ export default function LadakhTraditionalBirthPage1({
                 className: 'flex-1 min-w-0 text-base sm:text-lg lg:text-[20px] font-bold leading-[1.68] space-y-4',
                 style: whiteOverPhotoStyle
               },
-              renderBlanketWomanArt(),
               h(
                 'p',
                 null,
@@ -745,7 +561,7 @@ export default function LadakhTraditionalBirthPage1({
                 ') for the household.'
               )
             ),
-            // Vertical Column of 3 Archival Motherhood Photos: Hard Corners, No Outer Bubble, No Bottom Label, Slightly Larger!
+            // Vertical Column of 3 Archival Motherhood Photos: Cleanly Cropped, Hard Corners, Zero Bubble, Zero Label!
             h(
               'div',
               {
@@ -754,15 +570,15 @@ export default function LadakhTraditionalBirthPage1({
               },
               [
                 {
-                  src: './assets/tibet-ladakh/family-1-infant.jpg?v=392',
+                  src: './assets/tibet-ladakh/family-1-infant.jpg?v=393',
                   alt: 'Mother nursing infant'
                 },
                 {
-                  src: './assets/tibet-ladakh/family-2-children.jpg?v=392',
+                  src: './assets/tibet-ladakh/family-2-children.jpg?v=393',
                   alt: 'Mother holding two young children'
                 },
                 {
-                  src: './assets/tibet-ladakh/family-3-churning.jpg?v=392',
+                  src: './assets/tibet-ladakh/family-3-churning.jpg?v=393',
                   alt: 'Mother churning butter surrounded by children'
                 }
               ].map((imgObj, idx) =>
@@ -791,10 +607,9 @@ export default function LadakhTraditionalBirthPage1({
           h(
             'div',
             {
-              className: 'text-base sm:text-lg lg:text-[20px] font-bold leading-[1.68] space-y-4 clearfix',
+              className: 'text-base sm:text-lg lg:text-[20px] font-bold leading-[1.68] space-y-4',
               style: whiteOverPhotoStyle
             },
-            renderButterFishArt(),
             h(
               'p',
               null,
@@ -834,10 +649,9 @@ export default function LadakhTraditionalBirthPage1({
           h(
             'div',
             {
-              className: 'text-base sm:text-lg lg:text-[20px] font-bold leading-[1.68] space-y-4 clearfix',
+              className: 'text-base sm:text-lg lg:text-[20px] font-bold leading-[1.68] space-y-4',
               style: whiteOverPhotoStyle
             },
-            renderFemaleAmchiArt(),
             h(
               'p',
               null,
@@ -869,14 +683,14 @@ export default function LadakhTraditionalBirthPage1({
     ),
 
     // =========================================================================
-    // CLOSING EDITORIAL SECTION (Matching fempowherMagCulturalBase1 #FAF6EE Band)
+    // CLOSING EDITORIAL SECTION (FemPowHer Dark Red & Soft Rose-Ivory Band)
     // Hard architectural lines, ZERO bubbles: Cultural Terms Key + Full Citation!
     // =========================================================================
     h(
       'section',
       {
-        className: 'relative z-20 w-full border-t border-stone-300 px-6 sm:px-12 lg:px-16 py-12 space-y-10',
-        style: { backgroundColor: '#FAF6EE', color: '#161413' }
+        className: 'relative z-20 w-full border-t-2 border-[#9F133A] px-6 sm:px-12 lg:px-16 py-12 space-y-10',
+        style: { backgroundColor: '#FFF5F8', color: '#2B111A' }
       },
       // Cultural & Medical Terms Key (Zero Bubbles, Clean Editorial Grid)
       h(
@@ -902,7 +716,7 @@ export default function LadakhTraditionalBirthPage1({
               'div',
               {
                 key: item.term,
-                className: 'border-t border-stone-300 pt-2.5 space-y-1'
+                className: 'border-t border-[#E6B8C7] pt-2.5 space-y-1'
               },
               h(
                 'div',
@@ -915,8 +729,8 @@ export default function LadakhTraditionalBirthPage1({
               h(
                 'p',
                 {
-                  className: 'text-xs sm:text-sm leading-relaxed text-stone-800 font-medium',
-                  style: editorialFont
+                  className: 'text-xs sm:text-sm leading-relaxed font-medium',
+                  style: { ...editorialFont, color: '#3A1824' }
                 },
                 tr(item.meaning)
               )
@@ -930,7 +744,7 @@ export default function LadakhTraditionalBirthPage1({
         'div',
         {
           id: 'IndiaStoryCitationBox1',
-          className: 'max-w-5xl border-t-2 border-stone-400 pt-6 space-y-2'
+          className: 'max-w-5xl border-t-2 border-[#9F133A]/50 pt-6 space-y-2'
         },
         h(
           'div',
@@ -939,14 +753,17 @@ export default function LadakhTraditionalBirthPage1({
         ),
         h(
           'p',
-          { className: 'text-xs sm:text-sm font-semibold leading-relaxed text-stone-900', style: editorialFont },
+          {
+            className: 'text-xs sm:text-sm font-semibold leading-relaxed',
+            style: { ...editorialFont, color: '#2B111A' }
+          },
           'Pordié, Laurent, and Pascale Hancart Petitet. "The Amchi at the Margins: Notes on Childbirth Practices in Ladakh." In ',
           h('em', null, 'Healing at the Periphery: Ethnographies of Tibetan Medicine in India'),
           ', edited by Laurent Pordié and Stephan Kloos. Durham, NC: Duke University Press, 2022.'
         ),
         h(
           'div',
-          { className: 'text-xs font-bold text-stone-800' },
+          { className: 'text-xs font-bold', style: { color: '#3A1824' } },
           'Open-access manuscript via HAL Open Science: ',
           h(
             'a',
@@ -961,7 +778,7 @@ export default function LadakhTraditionalBirthPage1({
         ),
         h(
           'div',
-          { className: 'pt-2 text-[11px] text-stone-600 leading-relaxed' },
+          { className: 'pt-2 text-[11px] leading-relaxed', style: { color: '#6E3B4B' } },
           h('strong', null, 'Photography & Archival Plates (Wikimedia Commons): '),
           'Ladakh1981-317.jpg (CC BY 3.0), Leh_2011_IMG_9982_(6889660749).jpg (CC BY 2.0), Ladakh_(96257923).jpg (CC BY 2.0), Tibetan Medical Anatomy Chart (Tibet06Mentsekhang005.jpg, CC BY 2.0), Ancient Tibetan Medicine Poster (CC BY-SA 3.0), Wellcome Collection Tibetan Materia Medica (L0038345, CC BY 4.0), and Bundesarchiv archival photographs (135-KB-12-088, 135-S-06-14-20, 135-S-04-16-34, CC BY-SA 3.0 DE).'
         )

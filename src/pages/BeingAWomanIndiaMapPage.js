@@ -1,9 +1,9 @@
 import React, { useState, useEffect, useMemo } from 'https://esm.sh/react@18.3.1';
-import { renderSubpageBackButton } from './PregnancyHomePage.js?v=385';
+import { renderSubpageBackButton } from './PregnancyHomePage.js?v=386';
 import {
   INDIA_MAP_VIEWBOX,
   INDIA_STATES_SVG_DATA
-} from '../data/indiaStatesMapSvgData.js?v=385';
+} from '../data/indiaStatesMapSvgData.js?v=386';
 
 const h = React.createElement;
 
@@ -237,10 +237,10 @@ const INDIA_BUILTIN_I18N = {
 
 // The 4 curated India GIF lady characters standing together at bottom-left of the map
 const INDIA_FOUR_GIF_LADIES = [
-  { id: 'outlook', src: './assets/bw-india-outlook.gif?v=385', alt: 'Indian woman character 1' },
-  { id: 'health', src: './assets/bw-india-health.gif?v=385', alt: 'Indian woman character 2' },
-  { id: 'rolemodels', src: './assets/bw-india-rolemodels.gif?v=385', alt: 'Indian woman character 3' },
-  { id: 'alerts', src: './assets/bw-india-alerts.gif?v=385', alt: 'Indian woman character 4' }
+  { id: 'outlook', src: './assets/bw-india-outlook.gif?v=386', alt: 'Indian woman character 1' },
+  { id: 'health', src: './assets/bw-india-health.gif?v=386', alt: 'Indian woman character 2' },
+  { id: 'rolemodels', src: './assets/bw-india-rolemodels.gif?v=386', alt: 'Indian woman character 3' },
+  { id: 'alerts', src: './assets/bw-india-alerts.gif?v=386', alt: 'Indian woman character 4' }
 ];
 
 export default function BeingAWomanIndiaMapPage({
@@ -677,7 +677,7 @@ export default function BeingAWomanIndiaMapPage({
       h(
         'div',
         {
-          className: 'relative w-full bg-white rounded-3xl border-2 border-[#F3C8DA] shadow-sm p-3 sm:p-4 grid grid-cols-1 md:grid-cols-12 gap-3 items-stretch'
+          className: 'relative w-full bg-white rounded-3xl border-2 border-[#F3C8DA] shadow-sm p-3 sm:p-4 pb-12 sm:pb-11 grid grid-cols-1 md:grid-cols-12 gap-3 items-stretch'
         },
 
         // ====================================================================
@@ -689,7 +689,7 @@ export default function BeingAWomanIndiaMapPage({
           {
             className: `${
               isNotesTab ? 'md:col-span-12' : 'md:col-span-8'
-            } relative flex flex-col items-center justify-center min-h-[450px] sm:min-h-[500px]`
+            } relative flex flex-col items-center justify-center min-h-[410px] sm:min-h-[450px]`
           },
           // Floating state hover readout pill
           hoveredStateObj &&
@@ -723,7 +723,7 @@ export default function BeingAWomanIndiaMapPage({
             {
               id: 'IndiaInteractiveStatesSvg1',
               viewBox: INDIA_MAP_VIEWBOX,
-              className: 'w-full h-auto max-h-[530px] select-none md:pl-10 lg:pl-16',
+              className: 'w-full h-auto max-h-[470px] select-none',
               xmlns: 'http://www.w3.org/2000/svg'
             },
             // Layer 1: Base State Fills & Default Crisp Borders
@@ -889,34 +889,7 @@ export default function BeingAWomanIndiaMapPage({
             )
           ),
 
-          // Bottom-Left Corner of Map: All 4 India GIF Lady Characters standing side-by-side!
-          h(
-            'div',
-            {
-              id: 'IndiaFourGifLadiesCorner1',
-              className: 'w-full sm:w-44 md:w-44 lg:w-56 sm:absolute sm:left-1 sm:bottom-1 z-20 mt-2 sm:mt-0'
-            },
-            h(
-              'div',
-              {
-                className: 'w-full h-22 sm:h-24 lg:h-28 rounded-2xl border-2 border-[#FEACEC] bg-[#FFF8FB]/95 px-1 flex items-end justify-center overflow-hidden shadow-xs'
-              },
-              INDIA_FOUR_GIF_LADIES.map((lady) =>
-                h(
-                  'div',
-                  {
-                    key: lady.id,
-                    className: 'w-1/4 h-full flex items-end justify-center overflow-visible'
-                  },
-                  h('img', {
-                    src: lady.src,
-                    alt: lady.alt,
-                    className: 'h-[155%] w-auto max-w-none object-contain select-none pointer-events-none translate-y-[14%]'
-                  })
-                )
-              )
-            )
-          )
+          // (4 India GIF ladies are placed cleanly in the bottom-left corner of the outer map card below!)
         ),
 
         // ====================================================================
@@ -1008,7 +981,37 @@ export default function BeingAWomanIndiaMapPage({
               },
               tr('Media Directory')
             )
+          ),
+
+        // Bottom-Left Corner (under Lakshadweep, visible across ALL 3 latch tabs):
+        // Small, clean, borderless row of the 4 India GIF ladies!
+        h(
+          'div',
+          {
+            id: 'IndiaFourGifLadiesCorner1',
+            className: 'absolute left-3.5 bottom-2 z-20 pointer-events-none flex items-end'
+          },
+          h(
+            'div',
+            {
+              className: 'w-[144px] sm:w-[164px] h-[46px] sm:h-[52px] flex items-end justify-start overflow-hidden'
+            },
+            INDIA_FOUR_GIF_LADIES.map((lady) =>
+              h(
+                'div',
+                {
+                  key: lady.id,
+                  className: 'w-1/4 h-full flex items-end justify-center overflow-visible'
+                },
+                h('img', {
+                  src: lady.src,
+                  alt: lady.alt,
+                  className: 'h-[155%] w-auto max-w-none object-contain select-none pointer-events-none translate-y-[14%]'
+                })
+              )
+            )
           )
+        )
       )
     )
   );

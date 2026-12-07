@@ -578,6 +578,75 @@ export default function DatabasePage1({
           )
         )
       )
+    ),
+
+    // Bottom Section: "Map Citations"
+    h(
+      'div',
+      {
+        id: 'DatabaseMapCitationsSection1',
+        className: 'w-full max-w-4xl mt-16 pt-12 border-t-2 flex flex-col items-center space-y-6',
+        style: { borderColor: '#CF366C' }
+      },
+      h(
+        'h2',
+        {
+          className: 'text-2xl sm:text-3xl font-bold text-center tracking-tight',
+          style: { color: '#6E0926' }
+        },
+        'Map Citations'
+      ),
+      h(
+        'div',
+        { className: 'w-full space-y-4' },
+        [
+          {
+            name: 'SimpleMaps.com: India States & Union Territories SVG Map',
+            url: 'https://simplemaps.com/svg/country/in',
+            description:
+              'Base vector map of India’s states and union territories used in FemPowHer’s Being A Woman In India interactive stories map. Provided by SimpleMaps.com (Free for Commercial Use).'
+          }
+        ].map((cit) =>
+          h(
+            'div',
+            {
+              key: cit.url,
+              className: 'w-full rounded-2xl border-2 p-5 sm:p-6 bg-white shadow-sm space-y-2',
+              style: { borderColor: '#CF366C' }
+            },
+            h(
+              'a',
+              {
+                href: cit.url,
+                target: '_blank',
+                rel: 'noopener noreferrer',
+                className: 'text-lg sm:text-xl font-bold underline block hover:opacity-80',
+                style: { color: '#9F133A' }
+              },
+              cit.name
+            ),
+            h(
+              'p',
+              {
+                className: 'text-xs sm:text-sm leading-relaxed font-semibold',
+                style: { color: '#6E0926' }
+              },
+              cit.description
+            ),
+            h(
+              'a',
+              {
+                href: cit.url,
+                target: '_blank',
+                rel: 'noopener noreferrer',
+                className: 'text-xs font-bold underline inline-block pt-1 hover:opacity-80',
+                style: { color: '#CF366C' }
+              },
+              cit.url
+            )
+          )
+        )
+      )
     )
   );
 }

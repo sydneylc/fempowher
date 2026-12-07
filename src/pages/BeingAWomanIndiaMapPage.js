@@ -1,9 +1,9 @@
 import React, { useState, useEffect, useMemo } from 'https://esm.sh/react@18.3.1';
-import { renderSubpageBackButton } from './PregnancyHomePage.js?v=387';
+import { renderSubpageBackButton } from './PregnancyHomePage.js?v=388';
 import {
   INDIA_MAP_VIEWBOX,
   INDIA_STATES_SVG_DATA
-} from '../data/indiaStatesMapSvgData.js?v=387';
+} from '../data/indiaStatesMapSvgData.js?v=388';
 
 const h = React.createElement;
 
@@ -209,15 +209,20 @@ const INDIA_BUILTIN_I18N = {
   hi: {
     'Female Reproductive Care Stories in': 'महिला प्रजनन स्वास्थ्य कहानियां:',
     'INDIA': 'भारत',
-    'Health Realities & Risks': 'स्वास्थ्य वास्तविकताएं और जोखिम',
-    'Positive Stories': 'सकारात्मक कहानियां',
+    'FemPowHer': 'फ़ेमपावर',
+    'Health Concerns': 'स्वास्थ्य चिंताएं',
+    'Health Wins': 'स्वास्थ्य सफलताएं',
+    'Traditional Female': 'पारंपरिक महिला',
+    'Reproductive Health': 'प्रजनन स्वास्थ्य',
+    'Notes': 'नोट्स',
+    'FemPowHer Health Concerns': 'फ़ेमपावर स्वास्थ्य चिंताएं',
+    'FemPowHer Health Wins': 'फ़ेमपावर स्वास्थ्य सफलताएं',
+    'Traditional Female Reproductive Health': 'पारंपरिक महिला प्रजनन स्वास्थ्य',
     'FemPowHer Notes': 'फ़ेमपावर नोट्स',
     'Languages': 'भाषाएं',
     'of map & stories': 'मानचित्र और कहानियां',
     'Top 3 Languages of India': 'भारत की शीर्ष 3 भाषाएं',
     'Other': 'अन्य',
-    'Health Realities & Stories': 'स्वास्थ्य वास्तविकताएं और कहानियां',
-    "Positive Women's Health Stories": 'सकारात्मक महिला स्वास्थ्य कहानियां',
     'Media Directory': 'मीडिया निर्देशिका',
     'Uterus Scams & Coerced Hysterectomies': 'गर्भाशय सर्जरी घोटाले और जबरन हिस्टेरेक्टॉमी',
     'Female Infanticide': 'कन्या शिशु हत्या',
@@ -264,15 +269,20 @@ const INDIA_BUILTIN_I18N = {
   bn: {
     'Female Reproductive Care Stories in': 'নারী প্রজনন স্বাস্থ্য গল্প:',
     'INDIA': 'ভারত',
-    'Health Realities & Risks': 'স্বাস্থ্য বাস্তবতা ও ঝুঁকি',
-    'Positive Stories': 'ইতিবাচক গল্প',
+    'FemPowHer': 'ফেমপাওয়ার',
+    'Health Concerns': 'স্বাস্থ্য উদ্বেগ',
+    'Health Wins': 'স্বাস্থ্য সাফল্য',
+    'Traditional Female': 'ঐতিহ্যবাহী নারী',
+    'Reproductive Health': 'প্রজনন স্বাস্থ্য',
+    'Notes': 'নোটস',
+    'FemPowHer Health Concerns': 'ফেমপাওয়ার স্বাস্থ্য উদ্বেগ',
+    'FemPowHer Health Wins': 'ফেমপাওয়ার স্বাস্থ্য সাফল্য',
+    'Traditional Female Reproductive Health': 'ঐতিহ্যবাহী নারী প্রজনন স্বাস্থ্য',
     'FemPowHer Notes': 'ফেমপাওয়ার নোটস',
     'Languages': 'ভাষাসমূহ',
     'of map & stories': 'মানচিত্র ও গল্পের জন্য',
     'Top 3 Languages of India': 'ভারতের শীর্ষ ৩টি ভাষা',
     'Other': 'অন্যান্য',
-    'Health Realities & Stories': 'স্বাস্থ্য বাস্তবতা ও গল্প',
-    "Positive Women's Health Stories": 'ইতিবাচক নারী স্বাস্থ্য গল্প',
     'Media Directory': 'মিডিয়া ডিরেক্টরি',
     'Uterus Scams & Coerced Hysterectomies': 'জরায়ু অস্ত্রোপচার প্রতারণা ও জোরপূর্বক হিস্টেরেকটমি',
     'Female Infanticide': 'কন্যাশিশু হত্যা',
@@ -310,15 +320,20 @@ const INDIA_BUILTIN_I18N = {
   mr: {
     'Female Reproductive Care Stories in': 'महिला प्रजनन आरोग्य कथा:',
     'INDIA': 'भारत',
-    'Health Realities & Risks': 'आरोग्य वास्तव आणि धोके',
-    'Positive Stories': 'सकारात्मक कथा',
+    'FemPowHer': 'फेमपावर',
+    'Health Concerns': 'आरोग्य चिंता',
+    'Health Wins': 'आरोग्य यश',
+    'Traditional Female': 'पारंपारिक महिला',
+    'Reproductive Health': 'प्रजनन आरोग्य',
+    'Notes': 'नोट्स',
+    'FemPowHer Health Concerns': 'फेमपावर आरोग्य चिंता',
+    'FemPowHer Health Wins': 'फेमपावर आरोग्य यश',
+    'Traditional Female Reproductive Health': 'पारंपारिक महिला प्रजनन आरोग्य',
     'FemPowHer Notes': 'फेमपावर नोट्स',
     'Languages': 'भाषा',
     'of map & stories': 'नकाशा आणि कथांसाठी',
     'Top 3 Languages of India': 'भारतातील प्रमुख ३ भाषा',
     'Other': 'इतर',
-    'Health Realities & Stories': 'आरोग्य वास्तव आणि कथा',
-    "Positive Women's Health Stories": 'सकारात्मक महिला आरोग्य कथा',
     'Media Directory': 'मीडिया निर्देशिका',
     'Uterus Scams & Coerced Hysterectomies': 'गर्भाशय शस्त्रक्रिया फसवणूक आणि सक्तीची हिस्टेरेक्टॉमी',
     'Female Infanticide': 'स्त्री अर्भकहत्या',
@@ -357,10 +372,10 @@ const INDIA_BUILTIN_I18N = {
 
 // The 4 curated India GIF lady characters standing together at bottom-left of the map
 const INDIA_FOUR_GIF_LADIES = [
-  { id: 'outlook', src: './assets/bw-india-outlook.gif?v=387', alt: 'Indian woman character 1' },
-  { id: 'health', src: './assets/bw-india-health.gif?v=387', alt: 'Indian woman character 2' },
-  { id: 'rolemodels', src: './assets/bw-india-rolemodels.gif?v=387', alt: 'Indian woman character 3' },
-  { id: 'alerts', src: './assets/bw-india-alerts.gif?v=387', alt: 'Indian woman character 4' }
+  { id: 'outlook', src: './assets/bw-india-outlook.gif?v=388', alt: 'Indian woman character 1' },
+  { id: 'health', src: './assets/bw-india-health.gif?v=388', alt: 'Indian woman character 2' },
+  { id: 'rolemodels', src: './assets/bw-india-rolemodels.gif?v=388', alt: 'Indian woman character 3' },
+  { id: 'alerts', src: './assets/bw-india-alerts.gif?v=388', alt: 'Indian woman character 4' }
 ];
 
 export default function BeingAWomanIndiaMapPage({
@@ -407,16 +422,22 @@ export default function BeingAWomanIndiaMapPage({
     const allPhrases = [
       'Female Reproductive Care Stories in',
       'INDIA',
-      'Health Realities & Risks',
-      'Positive Stories',
+      'FemPowHer',
+      'Health Concerns',
+      'Health Wins',
+      'Traditional Female',
+      'Reproductive Health',
+      'Notes',
+      'FemPowHer Health Concerns',
+      'FemPowHer Health Wins',
+      'Traditional Female Reproductive Health',
       'FemPowHer Notes',
       'Languages',
       'of map & stories',
       'Top 3 Languages of India',
       'Other',
-      'Health Realities & Stories',
-      "Positive Women's Health Stories",
       'Media Directory',
+      'All India',
       'Hover a story to outline its states. Click to open its page.',
       ...INDIA_REALITIES_STORIES.map((s) => s.title),
       ...INDIA_POSITIVE_STORIES.map((s) => s.title),
@@ -470,11 +491,11 @@ export default function BeingAWomanIndiaMapPage({
     return translatedDict[text] || text;
   };
 
-  // Active stories list depending on 3-way latch
+  // Active stories list depending on 4-way latch
   const activeStories = useMemo(() => {
     if (activeLatchTab === 'realities') return INDIA_REALITIES_STORIES;
     if (activeLatchTab === 'positive') return INDIA_POSITIVE_STORIES;
-    return []; // 'notes' = clean map without add-ons
+    return []; // 'traditional' & 'notes' = clean map without story add-ons yet
   }, [activeLatchTab]);
 
   // Build lookup: stateId -> array of active stories in that state
@@ -556,7 +577,7 @@ export default function BeingAWomanIndiaMapPage({
     return mapLang === 'en' ? 'English' : mapLang.toUpperCase();
   })();
 
-  const isNotesTab = activeLatchTab === 'notes';
+  const isNotesTab = activeLatchTab === 'notes' || activeLatchTab === 'traditional';
 
   return h(
     'div',
@@ -733,7 +754,7 @@ export default function BeingAWomanIndiaMapPage({
           )
         ),
 
-        // 3-Way Toggle Latch directly below the condensed Languages bar
+        // 4-Way Double-Line Toggle Latch (same compact pill footprint as before!)
         h(
           'div',
           { className: 'mt-2 flex justify-center' },
@@ -741,24 +762,34 @@ export default function BeingAWomanIndiaMapPage({
             'div',
             {
               id: 'IndiaStories3WayLatch1',
-              className: 'inline-flex flex-wrap sm:flex-nowrap items-center p-1 rounded-full border-2 border-[#2B2235] bg-[#FFF5FA] shadow-sm gap-1'
+              className: 'inline-grid grid-cols-2 sm:grid-cols-4 items-stretch p-1 rounded-2xl sm:rounded-full border-2 border-[#2B2235] bg-[#FFF5FA] shadow-sm gap-1 max-w-[540px] w-full'
             },
             [
               {
                 id: 'realities',
-                label: tr('Health Realities & Risks'),
+                line1: tr('FemPowHer'),
+                line2: tr('Health Concerns'),
                 activeBg: '#FDE047',
                 activeText: '#2B2235'
               },
               {
                 id: 'positive',
-                label: tr('Positive Stories'),
+                line1: tr('FemPowHer'),
+                line2: tr('Health Wins'),
                 activeBg: '#9F133A',
                 activeText: '#FFFFFF'
               },
               {
+                id: 'traditional',
+                line1: tr('Traditional Female'),
+                line2: tr('Reproductive Health'),
+                activeBg: '#B81D58',
+                activeText: '#FFFFFF'
+              },
+              {
                 id: 'notes',
-                label: tr('FemPowHer Notes'),
+                line1: tr('FemPowHer'),
+                line2: tr('Notes'),
                 activeBg: '#CF366C',
                 activeText: '#FFFFFF'
               }
@@ -773,14 +804,15 @@ export default function BeingAWomanIndiaMapPage({
                     setActiveLatchTab(tab.id);
                     setHoveredStoryId(null);
                   },
-                  className: `px-3.5 sm:px-5 py-1.5 rounded-full text-xs sm:text-sm font-extrabold transition cursor-pointer ${
+                  className: `px-2.5 sm:px-3 py-1 rounded-xl sm:rounded-full text-[10.5px] sm:text-[11.5px] leading-[1.15] font-extrabold transition cursor-pointer flex flex-col items-center justify-center text-center ${
                     isAct ? 'shadow-xs border border-[#2B2235]' : 'hover:bg-[#FFE4F0]'
                   }`,
                   style: isAct
                     ? { backgroundColor: tab.activeBg, color: tab.activeText }
                     : { backgroundColor: 'transparent', color: '#4A0E24' }
                 },
-                tab.label
+                h('span', { className: 'whitespace-nowrap' }, tab.line1),
+                h('span', { className: 'whitespace-nowrap' }, tab.line2)
               );
             })
           )
@@ -1033,8 +1065,8 @@ export default function BeingAWomanIndiaMapPage({
                   className: 'text-base sm:text-lg font-black text-[#2B2235] leading-snug border-b-2 border-[#2B2235] pb-2 text-center'
                 },
                 activeLatchTab === 'realities'
-                  ? tr('Health Realities & Stories')
-                  : tr("Positive Women's Health Stories")
+                  ? tr('FemPowHer Health Concerns')
+                  : tr('FemPowHer Health Wins')
               ),
               h(
                 'p',

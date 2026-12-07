@@ -1,9 +1,9 @@
 import React, { useState, useEffect, useMemo } from 'https://esm.sh/react@18.3.1';
-import { renderSubpageBackButton } from './PregnancyHomePage.js?v=388';
+import { renderSubpageBackButton } from './PregnancyHomePage.js?v=389';
 import {
   INDIA_MAP_VIEWBOX,
   INDIA_STATES_SVG_DATA
-} from '../data/indiaStatesMapSvgData.js?v=388';
+} from '../data/indiaStatesMapSvgData.js?v=389';
 
 const h = React.createElement;
 
@@ -16,87 +16,99 @@ const h = React.createElement;
 export const INDIA_REALITIES_STORIES = [
   {
     id: 'uterus-scams',
-    title: 'Uterus Scams & Coerced Hysterectomies',
+    title: 'The Issue of Hysterectomy Scamming',
+    topic: 'Reproductive Health Procedures',
     color: '#F97316', // Orange
     stateIds: ['INRJ', 'INMH', 'INAP', 'INBR', 'INCT'],
     regionNote: 'Bihar, Chhattisgarh, Rajasthan, Maharashtra & Andhra Pradesh'
   },
   {
-    id: 'female-infanticide',
-    title: 'Female Infanticide',
-    color: '#14B8A6', // Teal
-    stateIds: ['INBR'],
-    regionNote: 'Bihar (Kosi region / Katihar)'
-  },
-  {
-    id: 'sex-selective-abortion',
-    title: 'Sex-Selective Abortion (Female Foeticide)',
-    color: '#E11D48', // Crimson
-    stateIds: ['INPB', 'INHR', 'INDL'],
-    regionNote: 'North India (Punjab, Haryana, Delhi)'
-  },
-  {
-    id: 'bride-trafficking',
-    title: 'Bride Trafficking & Forced Marriage',
-    color: '#9333EA', // Purple
-    stateIds: ['INHR', 'INAS', 'INWB', 'INBR', 'INJH'],
-    regionNote: 'Haryana (trafficked from Assam, West Bengal, Bihar, Jharkhand)'
-  },
-  {
-    id: 'child-marriage',
-    title: 'Child Marriage & Early Pregnancy Risks',
-    color: '#EC4899', // Magenta Pink
-    stateIds: ['INWB', 'INRJ'],
-    regionNote: 'West Bengal, Rajasthan & National'
-  },
-  {
-    id: 'devadasi-system',
-    title: 'Devadasi System & Child Exploitation',
-    color: '#4F46E5', // Indigo
-    stateIds: ['INKA', 'INMH'],
-    regionNote: 'Karnataka & Maharashtra'
-  },
-  {
-    id: 'caste-sex-work',
-    title: 'Caste-Based Sex Work & Exploitation',
-    color: '#CA8A04', // Amber Gold
-    stateIds: ['INUP', 'INMP', 'INRJ'],
-    regionNote: 'Uttar Pradesh, Madhya Pradesh & Rajasthan'
-  },
-  {
-    id: 'sexual-violence-safety',
-    title: "Sexual Violence & Women's Safety",
-    color: '#0284C7', // Sky Blue
-    stateIds: ['INDL'],
-    regionNote: 'Delhi & National'
-  },
-  {
-    id: 'adolescent-consent-rights',
-    title: 'Adolescent Consent & Sexual Rights',
-    color: '#0D9488', // Deep Teal
-    stateIds: [],
-    isNational: true,
-    regionNote: 'India (National)'
-  },
-  {
     id: 'maternal-genital-tb',
-    title: 'Maternal & Female Genital Tuberculosis (TB)',
+    title: 'Genital & Maternal Tuberculosis (TB)',
+    topic: 'Reproductive Health Diseases',
     color: '#B91C1C', // Deep Red
     stateIds: [],
     isNational: true,
     regionNote: 'India (National / Rural & Urban)'
   },
   {
+    id: 'female-infanticide',
+    title: 'Female Infanticide',
+    topic: 'Child & Girl-Child Exploitation',
+    color: '#14B8A6', // Teal
+    stateIds: ['INBR'],
+    regionNote: 'Bihar (Kosi region / Katihar)'
+  },
+  {
+    id: 'sex-selective-abortion',
+    title: 'Female Foeticide',
+    topic: 'Child & Girl-Child Exploitation',
+    color: '#E11D48', // Crimson
+    stateIds: ['INPB', 'INHR', 'INDL'],
+    regionNote: 'North India (Punjab, Haryana, Delhi)'
+  },
+  {
+    id: 'child-marriage',
+    title: 'Child Marriage & Early Childbearing',
+    topic: 'Child & Girl-Child Exploitation',
+    color: '#EC4899', // Magenta Pink
+    stateIds: ['INWB', 'INRJ'],
+    regionNote: 'West Bengal, Rajasthan & National'
+  },
+  {
+    id: 'bride-trafficking',
+    title: 'Bride Trafficking',
+    topic: 'Child & Girl-Child Exploitation',
+    color: '#9333EA', // Purple
+    stateIds: ['INHR', 'INAS', 'INWB', 'INBR', 'INJH'],
+    regionNote: 'Haryana (trafficked from Assam, West Bengal, Bihar, Jharkhand)'
+  },
+  {
+    id: 'devadasi-system',
+    title: 'Exploitation within Devadasi System',
+    topic: 'Child & Girl-Child Exploitation',
+    color: '#4F46E5', // Indigo
+    stateIds: ['INKA', 'INMH'],
+    regionNote: 'Karnataka & Maharashtra'
+  },
+  {
+    id: 'adolescent-consent-rights',
+    title: 'Age of Consent & Teen Rights',
+    topic: 'Child & Girl-Child Exploitation',
+    color: '#0D9488', // Deep Teal
+    stateIds: [],
+    isNational: true,
+    regionNote: 'India (National)'
+  },
+  {
     id: 'caste-healthcare-discrimination',
-    title: 'Caste-Based Healthcare Discrimination',
+    title: 'Female Reproductive Care Caste Discrimination',
+    topic: 'Caste-Related Issues',
     color: '#7C3AED', // Violet
     stateIds: [],
     isNational: true,
     regionNote: 'India (National)'
   },
   {
+    id: 'caste-sex-work',
+    title: 'Caste-Based Sex Work',
+    topic: 'Caste-Related Issues',
+    color: '#CA8A04', // Amber Gold
+    stateIds: ['INUP', 'INMP', 'INRJ'],
+    regionNote: 'Uttar Pradesh, Madhya Pradesh & Rajasthan'
+  },
+  {
+    id: 'sexual-violence-safety',
+    title: 'Sexual Violence & Rape Justice',
+    topic: 'Sexual Violence & Safety',
+    color: '#0284C7', // Sky Blue
+    stateIds: ['INDL'],
+    regionNote: 'Delhi & National'
+  },
+  {
     id: 'digital-sexual-violence',
-    title: 'Digital Sexual Violence & Cyber Safety',
+    title: 'Online Sexual Abuse & Image Coercion',
+    topic: 'Sexual Violence & Safety',
     color: '#334155', // Slate
     stateIds: [],
     isNational: true,
@@ -108,6 +120,7 @@ export const INDIA_POSITIVE_STORIES = [
   {
     id: 'period-end-of-sentence',
     title: 'Period. End of Sentence. (Menstrual Health)',
+    topic: 'Menstrual Health',
     color: '#10B981', // Emerald Green
     stateIds: ['INUP'],
     regionNote: 'Uttar Pradesh (Hapur)'
@@ -115,6 +128,7 @@ export const INDIA_POSITIVE_STORIES = [
   {
     id: 'tamil-nadu-seamstresses-advocacy',
     title: "Fighting for Tamil Nadu's Seamstresses",
+    topic: 'Workplace & Labor Rights',
     color: '#9333EA', // Purple
     stateIds: ['INTN'],
     regionNote: 'Tamil Nadu (Garment Sector)'
@@ -122,11 +136,23 @@ export const INDIA_POSITIVE_STORIES = [
   {
     id: 'freedom-to-be-single',
     title: "Freedom to Be Single & Women's Autonomy",
+    topic: "Women's Autonomy",
     color: '#E11D48', // Rose Red
     stateIds: [],
     isNational: true,
     regionNote: 'India (National)'
   }
+];
+
+const TOPIC_SECTION_ORDER = [
+  'Reproductive Health Procedures',
+  'Reproductive Health Diseases',
+  'Child & Girl-Child Exploitation',
+  'Caste-Related Issues',
+  'Sexual Violence & Safety',
+  'Menstrual Health',
+  'Workplace & Labor Rights',
+  "Women's Autonomy"
 ];
 
 // Top 3 Languages of India (shown directly as checkboxes in top-left box)
@@ -224,21 +250,32 @@ const INDIA_BUILTIN_I18N = {
     'Top 3 Languages of India': 'भारत की शीर्ष 3 भाषाएं',
     'Other': 'अन्य',
     'Media Directory': 'मीडिया निर्देशिका',
-    'Uterus Scams & Coerced Hysterectomies': 'गर्भाशय सर्जरी घोटाले और जबरन हिस्टेरेक्टॉमी',
+    'The Issue of Hysterectomy Scamming': 'हिस्टेरेक्टॉमी घोटाले की समस्या',
     'Female Infanticide': 'कन्या शिशु हत्या',
-    'Sex-Selective Abortion (Female Foeticide)': 'लिंग-आधारित गर्भपात (कन्या भ्रूण हत्या)',
-    'Bride Trafficking & Forced Marriage': 'दुल्हन तस्करी और जबरन विवाह',
-    'Child Marriage & Early Pregnancy Risks': 'बाल विवाह और कम उम्र में गर्भावस्था के जोखिम',
-    'Devadasi System & Child Exploitation': 'देवदासी प्रथा और बाल शोषण',
-    'Caste-Based Sex Work & Exploitation': 'जाति-आधारित यौन कार्य और शोषण',
-    "Sexual Violence & Women's Safety": 'यौन हिंसा और महिला सुरक्षा',
-    'Adolescent Consent & Sexual Rights': 'किशोर सहमति और यौन अधिकार',
-    'Maternal & Female Genital Tuberculosis (TB)': 'मातृ और महिला जननांग टीबी (क्षय रोग)',
-    'Caste-Based Healthcare Discrimination': 'जाति-आधारित स्वास्थ्य भेदभाव',
-    'Digital Sexual Violence & Cyber Safety': 'डिजिटल यौन हिंसा और साइबर सुरक्षा',
+    'Female Foeticide': 'कन्या भ्रूण हत्या',
+    'Bride Trafficking': 'दुल्हन तस्करी',
+    'Child Marriage & Early Childbearing': 'बाल विवाह और कम उम्र में मातृत्व',
+    'Exploitation within Devadasi System': 'देवदासी प्रथा में शोषण',
+    'Caste-Based Sex Work': 'जाति-आधारित यौन कार्य',
+    'Sexual Violence & Rape Justice': 'यौन हिंसा और बलात्कार न्याय',
+    'Age of Consent & Teen Rights': 'सहमति की उम्र और किशोर अधिकार',
+    'Genital & Maternal Tuberculosis (TB)': 'जननांग और मातृ टीबी (क्षय रोग)',
+    'Female Reproductive Care Caste Discrimination': 'महिला प्रजनन स्वास्थ्य में जातिगत भेदभाव',
+    'Online Sexual Abuse & Image Coercion': 'ऑनलाइन यौन शोषण और तस्वीर दबाव',
     'Period. End of Sentence. (Menstrual Health)': 'पीरियड. एंड ऑफ सेंटेंस. (माहवारी स्वास्थ्य)',
     "Fighting for Tamil Nadu's Seamstresses": 'तमिलनाडु की महिला दर्जी कर्मियों के लिए संघर्ष',
     "Freedom to Be Single & Women's Autonomy": 'अविवाहित रहने की आज़ादी और महिला स्वायत्तता',
+    'Reproductive Health Procedures': 'प्रजनन स्वास्थ्य प्रक्रियाएं',
+    'Reproductive Health Diseases': 'प्रजनन स्वास्थ्य रोग',
+    'Child & Girl-Child Exploitation': 'बाल एवं बालिका शोषण',
+    'Caste-Related Issues': 'जाति से जुड़े मुद्दे',
+    'Sexual Violence & Safety': 'यौन हिंसा और सुरक्षा',
+    'Menstrual Health': 'माहवारी स्वास्थ्य',
+    'Workplace & Labor Rights': 'कार्यस्थल और श्रम अधिकार',
+    "Women's Autonomy": 'महिला स्वायत्तता',
+    'By Topic': 'विषय के अनुसार',
+    'By State': 'राज्य के अनुसार',
+    'All of India': 'संपूर्ण भारत',
     'All India': 'संपूर्ण भारत',
     'Hover a story to outline its states. Click to open its page.': 'राज्यों को देखने के लिए माउस ले जाएं। पेज खोलने के लिए क्लिक करें।',
     'Rajasthan': 'राजस्थान',
@@ -284,21 +321,29 @@ const INDIA_BUILTIN_I18N = {
     'Top 3 Languages of India': 'ভারতের শীর্ষ ৩টি ভাষা',
     'Other': 'অন্যান্য',
     'Media Directory': 'মিডিয়া ডিরেক্টরি',
-    'Uterus Scams & Coerced Hysterectomies': 'জরায়ু অস্ত্রোপচার প্রতারণা ও জোরপূর্বক হিস্টেরেকটমি',
+    'The Issue of Hysterectomy Scamming': 'হিস্টেরেকটমি প্রতারণার সমস্যা',
     'Female Infanticide': 'কন্যাশিশু হত্যা',
-    'Sex-Selective Abortion (Female Foeticide)': 'লিঙ্গভিত্তিক গর্ভপাত (কন্যাভ্রূণ হত্যা)',
-    'Bride Trafficking & Forced Marriage': 'বধূ পাচার ও জোরপূর্বক বিবাহ',
-    'Child Marriage & Early Pregnancy Risks': 'বাল্যবিবাহ ও অল্প বয়সে গর্ভধারণের ঝুঁকি',
-    'Devadasi System & Child Exploitation': 'দেবদাসী প্রথা ও শিশু শোষণ',
-    'Caste-Based Sex Work & Exploitation': 'জাতিভিত্তিক যৌন কাজ ও শোষণ',
-    "Sexual Violence & Women's Safety": 'যৌন সহিংসতা ও নারীর নিরাপত্তা',
-    'Adolescent Consent & Sexual Rights': 'কিশোরী সম্মতি ও যৌন অধিকার',
-    'Maternal & Female Genital Tuberculosis (TB)': 'মাতৃ ও নারী জননাঙ্গের যক্ষ্মা (টিবি)',
-    'Caste-Based Healthcare Discrimination': 'জাতিভিত্তিক স্বাস্থ্যসেবা বৈষম্য',
-    'Digital Sexual Violence & Cyber Safety': 'ডিজিটাল যৌন সহিংসতা ও সাইবার নিরাপত্তা',
+    'Female Foeticide': 'কন্যাভ্রূণ হত্যা',
+    'Bride Trafficking': 'বধূ পাচার',
+    'Child Marriage & Early Childbearing': 'বাল্যবিবাহ ও অল্প বয়সে মাতৃত্ব',
+    'Exploitation within Devadasi System': 'দেবদাসী প্রথায় শোষণ',
+    'Caste-Based Sex Work': 'জাতিভিত্তিক যৌন কাজ',
+    'Sexual Violence & Rape Justice': 'যৌন সহিংসতা ও ধর্ষণ বিচার',
+    'Age of Consent & Teen Rights': 'সম্মতির বয়স ও কিশোরী অধিকার',
+    'Genital & Maternal Tuberculosis (TB)': 'জননাঙ্গ ও মাতৃ যক্ষ্মা (টিবি)',
+    'Female Reproductive Care Caste Discrimination': 'নারী প্রজনন স্বাস্থ্যে জাতিগত বৈষম্য',
+    'Online Sexual Abuse & Image Coercion': 'অনলাইন যৌন নির্যাতন ও ছবি জবরদস্তি',
     'Period. End of Sentence. (Menstrual Health)': 'পিরিয়ড. এন্ড অফ সেন্টেন্স. (মাসিক স্বাস্থ্য)',
     "Fighting for Tamil Nadu's Seamstresses": 'তামিলনাড়ুর নারী পোশাককর্মীদের জন্য লড়াই',
     "Freedom to Be Single & Women's Autonomy": 'অবিবাহিত থাকার স্বাধীনতা ও নারীর স্বায়ত্তশাসন',
+    'Reproductive Health Procedures': 'প্রজনন স্বাস্থ্য প্রক্রিয়া',
+    'Reproductive Health Diseases': 'প্রজনন স্বাস্থ্য রোগ',
+    'Child & Girl-Child Exploitation': 'শিশু ও কন্যাশিশু শোষণ',
+    'Caste-Related Issues': 'জাতি সংক্রান্ত বিষয়',
+    'Sexual Violence & Safety': 'যৌন সহিংসতা ও নিরাপত্তা',
+    'By Topic': 'বিষয় অনুযায়ী',
+    'By State': 'রাজ্য অনুযায়ী',
+    'All of India': 'সমগ্র ভারত',
     'All India': 'সমগ্র ভারত',
     'Rajasthan': 'রাজস্থান',
     'Maharashtra': 'মহারাষ্ট্র',
@@ -335,21 +380,29 @@ const INDIA_BUILTIN_I18N = {
     'Top 3 Languages of India': 'भारतातील प्रमुख ३ भाषा',
     'Other': 'इतर',
     'Media Directory': 'मीडिया निर्देशिका',
-    'Uterus Scams & Coerced Hysterectomies': 'गर्भाशय शस्त्रक्रिया फसवणूक आणि सक्तीची हिस्टेरेक्टॉमी',
+    'The Issue of Hysterectomy Scamming': 'हिस्टेरेक्टॉमी फसवणुकीचा प्रश्न',
     'Female Infanticide': 'स्त्री अर्भकहत्या',
-    'Sex-Selective Abortion (Female Foeticide)': 'लिंग-निवड गर्भपात (स्त्री भ्रूणहत्या)',
-    'Bride Trafficking & Forced Marriage': 'वधू तस्करी आणि सक्तीचा विवाह',
-    'Child Marriage & Early Pregnancy Risks': 'बालविवाह आणि लवकर गर्भधारणेचे धोके',
-    'Devadasi System & Child Exploitation': 'देवदासी प्रथा आणि बालशोषण',
-    'Caste-Based Sex Work & Exploitation': 'जातीआधारित लैंगिक काम आणि शोषण',
-    "Sexual Violence & Women's Safety": 'लैंगिक हिंसाचार आणि महिला सुरक्षा',
-    'Adolescent Consent & Sexual Rights': 'किशोरवयीन संमती आणि लैंगिक हक्क',
-    'Maternal & Female Genital Tuberculosis (TB)': 'मातृ आणि महिला जननेंद्रियाचा क्षयरोग (टीबी)',
-    'Caste-Based Healthcare Discrimination': 'जातीआधारित आरोग्य भेदभाव',
-    'Digital Sexual Violence & Cyber Safety': 'डिजिटल लैंगिक हिंसाचार आणि सायबर सुरक्षा',
+    'Female Foeticide': 'स्त्री भ्रूणहत्या',
+    'Bride Trafficking': 'वधू तस्करी',
+    'Child Marriage & Early Childbearing': 'बालविवाह आणि लवकर मातृत्व',
+    'Exploitation within Devadasi System': 'देवदासी प्रथेतील शोषण',
+    'Caste-Based Sex Work': 'जातीआधारित लैंगिक काम',
+    'Sexual Violence & Rape Justice': 'लैंगिक हिंसाचार आणि बलात्कार न्याय',
+    'Age of Consent & Teen Rights': 'संमतीचे वय आणि किशोरवयीन हक्क',
+    'Genital & Maternal Tuberculosis (TB)': 'जननेंद्रिय आणि मातृ क्षयरोग (टीबी)',
+    'Female Reproductive Care Caste Discrimination': 'महिला प्रजनन आरोग्यातील जातीय भेदभाव',
+    'Online Sexual Abuse & Image Coercion': 'ऑनलाइन लैंगिक शोषण आणि फोटो दबाव',
     'Period. End of Sentence. (Menstrual Health)': 'पिरियड. एंड ऑफ सेन्टेन्स. (मासिक पाळी आरोग्य)',
     "Fighting for Tamil Nadu's Seamstresses": 'तामिळनाडूतील महिला कामगारांसाठी लढा',
     "Freedom to Be Single & Women's Autonomy": 'अविवाहित राहण्याचे स्वातंत्र्य आणि महिला स्वायत्तता',
+    'Reproductive Health Procedures': 'प्रजनन आरोग्य प्रक्रिया',
+    'Reproductive Health Diseases': 'प्रजनन आरोग्य आजार',
+    'Child & Girl-Child Exploitation': 'बाल व मुलगी शोषण',
+    'Caste-Related Issues': 'जातीशी संबंधित मुद्दे',
+    'Sexual Violence & Safety': 'लैंगिक हिंसाचार आणि सुरक्षा',
+    'By Topic': 'विषयानुसार',
+    'By State': 'राज्यानुसार',
+    'All of India': 'संपूर्ण भारत',
     'All India': 'संपूर्ण भारत',
     'Rajasthan': 'राजस्थान',
     'Maharashtra': 'महाराष्ट्र',
@@ -372,10 +425,10 @@ const INDIA_BUILTIN_I18N = {
 
 // The 4 curated India GIF lady characters standing together at bottom-left of the map
 const INDIA_FOUR_GIF_LADIES = [
-  { id: 'outlook', src: './assets/bw-india-outlook.gif?v=388', alt: 'Indian woman character 1' },
-  { id: 'health', src: './assets/bw-india-health.gif?v=388', alt: 'Indian woman character 2' },
-  { id: 'rolemodels', src: './assets/bw-india-rolemodels.gif?v=388', alt: 'Indian woman character 3' },
-  { id: 'alerts', src: './assets/bw-india-alerts.gif?v=388', alt: 'Indian woman character 4' }
+  { id: 'outlook', src: './assets/bw-india-outlook.gif?v=389', alt: 'Indian woman character 1' },
+  { id: 'health', src: './assets/bw-india-health.gif?v=389', alt: 'Indian woman character 2' },
+  { id: 'rolemodels', src: './assets/bw-india-rolemodels.gif?v=389', alt: 'Indian woman character 3' },
+  { id: 'alerts', src: './assets/bw-india-alerts.gif?v=389', alt: 'Indian woman character 4' }
 ];
 
 export default function BeingAWomanIndiaMapPage({
@@ -391,7 +444,8 @@ export default function BeingAWomanIndiaMapPage({
   const [isOtherLangOpen, setIsOtherLangOpen] = useState(false);
   const [translatedDict, setTranslatedDict] = useState({});
 
-  // Hover & Subpage navigation state
+  // Hover, Story Organization Mode ('topic' = default, 'state' = by state + All of India at end), & Subpage navigation
+  const [storyGroupMode, setStoryGroupMode] = useState('topic');
   const [hoveredStoryId, setHoveredStoryId] = useState(null);
   const [hoveredStateId, setHoveredStateId] = useState(null);
   const [activeSubPage, setActiveSubPage] = useState(null); // { type: 'story' | 'media-directory', title, color? }
@@ -437,10 +491,15 @@ export default function BeingAWomanIndiaMapPage({
       'Top 3 Languages of India',
       'Other',
       'Media Directory',
+      'By Topic',
+      'By State',
+      'All of India',
       'All India',
       'Hover a story to outline its states. Click to open its page.',
+      ...TOPIC_SECTION_ORDER,
       ...INDIA_REALITIES_STORIES.map((s) => s.title),
       ...INDIA_POSITIVE_STORIES.map((s) => s.title),
+      ...INDIA_STATES_SVG_DATA.map((st) => st.name),
       ...INDIA_STATES_SVG_DATA.map((st) => st.shortLabel)
     ];
 
@@ -519,6 +578,61 @@ export default function BeingAWomanIndiaMapPage({
     () => INDIA_STATES_SVG_DATA.find((st) => st.id === hoveredStateId) || null,
     [hoveredStateId]
   );
+
+  // Organize stories into subsections either By Topic (default) OR By State (+ "All of India" at the end)
+  const groupedStorySections = useMemo(() => {
+    if (storyGroupMode === 'state') {
+      const stateNameById = {};
+      for (const st of INDIA_STATES_SVG_DATA) {
+        stateNameById[st.id] = st.name;
+      }
+      const byStateMap = {};
+      const nationalStories = [];
+      for (const story of activeStories) {
+        if (story.isNational || !story.stateIds || story.stateIds.length === 0) {
+          nationalStories.push(story);
+        } else {
+          for (const sid of story.stateIds) {
+            const stName = stateNameById[sid] || sid;
+            if (!byStateMap[stName]) byStateMap[stName] = [];
+            byStateMap[stName].push(story);
+          }
+        }
+      }
+      const sections = Object.keys(byStateMap)
+        .sort((a, b) => a.localeCompare(b))
+        .map((stName) => ({
+          sectionKey: `state-${stName}`,
+          sectionTitle: stName,
+          stories: byStateMap[stName]
+        }));
+      if (nationalStories.length > 0) {
+        sections.push({
+          sectionKey: 'state-all-of-india',
+          sectionTitle: 'All of India',
+          stories: nationalStories
+        });
+      }
+      return sections;
+    }
+
+    // Default ('topic'): Group by curated topic subsections in clean order
+    const byTopicMap = {};
+    for (const story of activeStories) {
+      const topic = story.topic || 'Other Issues';
+      if (!byTopicMap[topic]) byTopicMap[topic] = [];
+      byTopicMap[topic].push(story);
+    }
+    const orderedTopics = [
+      ...TOPIC_SECTION_ORDER.filter((tp) => byTopicMap[tp] && byTopicMap[tp].length > 0),
+      ...Object.keys(byTopicMap).filter((tp) => !TOPIC_SECTION_ORDER.includes(tp))
+    ];
+    return orderedTopics.map((tp) => ({
+      sectionKey: `topic-${tp}`,
+      sectionTitle: tp,
+      stories: byTopicMap[tp]
+    }));
+  }, [activeStories, storyGroupMode]);
 
   // ============================================================================
   // BLANK SUBPAGE VIEW (When a story like "Uterus Scams" or "Media Directory" is clicked)
@@ -1069,62 +1183,110 @@ export default function BeingAWomanIndiaMapPage({
                   : tr('FemPowHer Health Wins')
               ),
               h(
-                'p',
-                { className: 'text-[10.5px] font-bold text-[#6e5d78] leading-snug text-center' },
-                tr('Hover a story to outline its states. Click to open its page.')
+                'div',
+                { className: 'flex items-center justify-between gap-2 pt-0.5' },
+                h(
+                  'p',
+                  { className: 'text-[10px] font-bold text-[#6e5d78] leading-snug text-left flex-1' },
+                  tr('Hover a story to outline its states. Click to open its page.')
+                ),
+                // Exact Top-Right Organize Toggle ("By Topic" default vs "By State")!
+                h(
+                  'div',
+                  {
+                    id: 'IndiaStorySortToggle1',
+                    className: 'inline-flex items-center p-0.5 rounded-lg border border-[#2B2235] bg-[#FFF5FA] shrink-0'
+                  },
+                  [
+                    { id: 'topic', label: tr('By Topic') },
+                    { id: 'state', label: tr('By State') }
+                  ].map((mode) => {
+                    const activeMode = storyGroupMode === mode.id;
+                    return h(
+                      'button',
+                      {
+                        key: mode.id,
+                        type: 'button',
+                        id: `india-sort-${mode.id}-btn`,
+                        onClick: () => setStoryGroupMode(mode.id),
+                        className: `px-2 py-0.5 rounded-md text-[10px] font-black transition cursor-pointer whitespace-nowrap ${
+                          activeMode
+                            ? 'bg-[#2B2235] text-white shadow-2xs'
+                            : 'text-[#4A0E24] hover:bg-[#FFE4F0]'
+                        }`
+                      },
+                      mode.label
+                    );
+                  })
+                )
               ),
               h(
                 'div',
-                { className: 'flex flex-col gap-1.5 max-h-[340px] overflow-y-auto pr-1' },
-                activeStories.map((story) => {
-                  const isHov = hoveredStoryId === story.id;
-                  return h(
-                    'button',
-                    {
-                      key: story.id,
-                      type: 'button',
-                      id: `india-story-btn-${story.id}`,
-                      onMouseEnter: () => setHoveredStoryId(story.id),
-                      onMouseLeave: () => setHoveredStoryId((prev) => (prev === story.id ? null : prev)),
-                      onClick: () =>
-                        setActiveSubPage({
-                          type: 'story',
-                          id: story.id,
-                          title: story.title,
-                          color: story.color
-                        }),
-                      className: `w-full text-left px-2.5 py-2 rounded-2xl border-2 flex items-center gap-2 transition cursor-pointer ${
-                        isHov ? 'shadow-md' : 'shadow-2xs hover:bg-[#FFF8FB]'
-                      }`,
-                      style: {
-                        borderColor: isHov ? story.color : '#2B2235',
-                        backgroundColor: isHov ? `${story.color}18` : '#FFFFFF'
-                      }
-                    },
-                    h('span', {
-                      className: 'w-3.5 h-3.5 rounded-full shrink-0 border border-black/25 shadow-2xs',
-                      style: { backgroundColor: story.color }
-                    }),
+                { className: 'flex flex-col gap-2.5 max-h-[340px] overflow-y-auto pr-1' },
+                groupedStorySections.map((sec) =>
+                  h(
+                    'div',
+                    { key: sec.sectionKey, className: 'flex flex-col gap-1.5' },
+                    // Small, clean subsection heading organizing the issues
                     h(
                       'div',
-                      { className: 'flex-1 min-w-0' },
-                      h(
-                        'div',
-                        { className: 'text-xs font-extrabold text-[#2B2235] leading-snug' },
-                        tr(story.title)
-                      ),
-                      story.isNational &&
-                        h(
-                          'span',
-                          {
-                            className: 'inline-block mt-0.5 px-1.5 py-0.2 rounded-full text-[9.5px] font-black bg-[#FFF0F6] text-[#9F133A] border border-[#FEACEC]'
-                          },
-                          tr('All India')
-                        )
+                      {
+                        className: 'text-[10px] font-black uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-0.5 px-0.5'
+                      },
+                      tr(sec.sectionTitle)
                     ),
-                    h('span', { className: 'text-xs font-black text-[#9F133A] shrink-0' }, '→')
-                  );
-                })
+                    sec.stories.map((story) => {
+                      const isHov = hoveredStoryId === story.id;
+                      return h(
+                        'button',
+                        {
+                          key: `${sec.sectionKey}-${story.id}`,
+                          type: 'button',
+                          id: `india-story-btn-${story.id}`,
+                          onMouseEnter: () => setHoveredStoryId(story.id),
+                          onMouseLeave: () => setHoveredStoryId((prev) => (prev === story.id ? null : prev)),
+                          onClick: () =>
+                            setActiveSubPage({
+                              type: 'story',
+                              id: story.id,
+                              title: story.title,
+                              color: story.color
+                            }),
+                          className: `w-full text-left px-2.5 py-2 rounded-2xl border-2 flex items-center gap-2 transition cursor-pointer ${
+                            isHov ? 'shadow-md' : 'shadow-2xs hover:bg-[#FFF8FB]'
+                          }`,
+                          style: {
+                            borderColor: isHov ? story.color : '#2B2235',
+                            backgroundColor: isHov ? `${story.color}18` : '#FFFFFF'
+                          }
+                        },
+                        h('span', {
+                          className: 'w-3.5 h-3.5 rounded-full shrink-0 border border-black/25 shadow-2xs',
+                          style: { backgroundColor: story.color }
+                        }),
+                        h(
+                          'div',
+                          { className: 'flex-1 min-w-0' },
+                          h(
+                            'div',
+                            { className: 'text-xs font-extrabold text-[#2B2235] leading-snug' },
+                            tr(story.title)
+                          ),
+                          story.isNational &&
+                            storyGroupMode !== 'state' &&
+                            h(
+                              'span',
+                              {
+                                className: 'inline-block mt-0.5 px-1.5 py-0.2 rounded-full text-[9.5px] font-black bg-[#FFF0F6] text-[#9F133A] border border-[#FEACEC]'
+                              },
+                              tr('All India')
+                            )
+                        ),
+                        h('span', { className: 'text-xs font-black text-[#9F133A] shrink-0' }, '→')
+                      );
+                    })
+                  )
+                )
               )
             ),
 

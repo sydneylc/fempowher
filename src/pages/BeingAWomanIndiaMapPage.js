@@ -1,9 +1,9 @@
 import React, { useState, useEffect, useMemo } from 'https://esm.sh/react@18.3.1';
-import { renderSubpageBackButton } from './PregnancyHomePage.js?v=383';
+import { renderSubpageBackButton } from './PregnancyHomePage.js?v=384';
 import {
   INDIA_MAP_VIEWBOX,
   INDIA_STATES_SVG_DATA
-} from '../data/indiaStatesMapSvgData.js?v=383';
+} from '../data/indiaStatesMapSvgData.js?v=384';
 
 const h = React.createElement;
 
@@ -237,10 +237,10 @@ const INDIA_BUILTIN_I18N = {
 
 // The 4 curated India GIF lady characters standing together at bottom-left of the map
 const INDIA_FOUR_GIF_LADIES = [
-  { id: 'outlook', src: './assets/bw-india-outlook.gif?v=383', alt: 'Indian woman character 1' },
-  { id: 'health', src: './assets/bw-india-health.gif?v=383', alt: 'Indian woman character 2' },
-  { id: 'rolemodels', src: './assets/bw-india-rolemodels.gif?v=383', alt: 'Indian woman character 3' },
-  { id: 'alerts', src: './assets/bw-india-alerts.gif?v=383', alt: 'Indian woman character 4' }
+  { id: 'outlook', src: './assets/bw-india-outlook.gif?v=384', alt: 'Indian woman character 1' },
+  { id: 'health', src: './assets/bw-india-health.gif?v=384', alt: 'Indian woman character 2' },
+  { id: 'rolemodels', src: './assets/bw-india-rolemodels.gif?v=384', alt: 'Indian woman character 3' },
+  { id: 'alerts', src: './assets/bw-india-alerts.gif?v=384', alt: 'Indian woman character 4' }
 ];
 
 export default function BeingAWomanIndiaMapPage({
@@ -485,10 +485,138 @@ export default function BeingAWomanIndiaMapPage({
           )
         ),
 
-        // 3-Way Toggle Latch centered above the map
+        // ====================================================================
+        // CONDENSED HORIZONTAL LANGUAGES STRIP (directly ABOVE the 3-way latch!)
+        // ====================================================================
         h(
           'div',
-          { className: 'mt-2.5 flex justify-center' },
+          { className: 'mt-2 flex justify-center relative z-30' },
+          h(
+            'div',
+            {
+              id: 'IndiaMapLanguagesBox1',
+              className: 'inline-flex flex-wrap items-center justify-center gap-1.5 px-2.5 py-1 rounded-2xl sm:rounded-full border border-[#2B2235] bg-[#FFFBFD] shadow-2xs'
+            },
+            h(
+              'span',
+              { className: 'text-[11px] font-black text-[#9F133A] tracking-tight pr-0.5 whitespace-nowrap' },
+              `${tr('Languages')}:`
+            ),
+            INDIA_TOP_3_LANGUAGES.map((lItem) => {
+              const checked = mapLang === lItem.code;
+              return h(
+                'label',
+                {
+                  key: lItem.code,
+                  onClick: (e) => {
+                    e.preventDefault();
+                    setMapLang(checked ? 'en' : lItem.code);
+                    setIsOtherLangOpen(false);
+                  },
+                  className: `inline-flex items-center gap-1 px-2 py-0.5 rounded-full border text-[11px] font-extrabold cursor-pointer transition whitespace-nowrap ${
+                    checked
+                      ? 'bg-[#FFE4F0] border-[#9F133A] text-[#9F133A]'
+                      : 'bg-white border-[#E5DCE8] text-[#2B2235] hover:bg-[#FFF5FA]'
+                  }`
+                },
+                h('input', {
+                  type: 'checkbox',
+                  checked,
+                  readOnly: true,
+                  className: 'w-3 h-3 accent-[#9F133A] pointer-events-none shrink-0'
+                }),
+                h('span', null, lItem.label)
+              );
+            }),
+            // Compact "Other" dropdown button opening Indian -> South Asian & English -> All Other World Languages
+            h(
+              'div',
+              { className: 'relative' },
+              h(
+                'button',
+                {
+                  type: 'button',
+                  id: 'IndiaMapOtherLangBtn1',
+                  onClick: () => setIsOtherLangOpen((v) => !v),
+                  className: `inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full border text-[11px] font-extrabold cursor-pointer transition whitespace-nowrap ${
+                    !['en', 'hi', 'bn', 'mr'].includes(mapLang)
+                      ? 'bg-[#9F133A] border-[#9F133A] text-white'
+                      : 'bg-white border-[#2B2235] text-[#2B2235] hover:bg-[#FFF0F6]'
+                  }`
+                },
+                h(
+                  'span',
+                  null,
+                  !['en', 'hi', 'bn', 'mr'].includes(mapLang) ? currentLangDisplay : tr('Other')
+                ),
+                h(
+                  'span',
+                  {
+                    className: `text-[9px] ${
+                      !['en', 'hi', 'bn', 'mr'].includes(mapLang) ? 'text-[#FEACEC]' : 'text-[#9F133A]'
+                    }`
+                  },
+                  isOtherLangOpen ? '▲' : '▼'
+                )
+              ),
+              isOtherLangOpen &&
+                h(
+                  'div',
+                  {
+                    id: 'IndiaMapOtherLangMenu1',
+                    className: 'absolute right-0 sm:left-1/2 sm:-translate-x-1/2 top-full mt-1.5 w-64 max-h-72 overflow-y-auto rounded-2xl border-2 border-[#9F133A] bg-white shadow-2xl p-2 space-y-2 z-50 text-left'
+                  },
+                  INDIA_OTHER_LANGUAGE_GROUPS.map((grp) =>
+                    h(
+                      'div',
+                      { key: grp.groupTitle, className: 'space-y-1' },
+                      h(
+                        'div',
+                        {
+                          className: 'text-[10px] font-black uppercase tracking-wider px-2 py-1 rounded-lg bg-[#FFF0F6] text-[#9F133A]'
+                        },
+                        grp.groupTitle
+                      ),
+                      h(
+                        'div',
+                        { className: 'flex flex-col gap-0.5' },
+                        grp.items.map((opt) => {
+                          const isSel = mapLang === opt.code;
+                          return h(
+                            'button',
+                            {
+                              key: `${grp.groupTitle}-${opt.code}`,
+                              type: 'button',
+                              onClick: () => {
+                                setMapLang(opt.code);
+                                setIsOtherLangOpen(false);
+                              },
+                              className: `w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-bold flex items-center justify-between gap-2 cursor-pointer transition ${
+                                isSel
+                                  ? 'bg-[#9F133A] text-white'
+                                  : 'text-[#2B2235] hover:bg-[#FFF0F6]'
+                              }`
+                            },
+                            h('span', null, opt.label),
+                            h(
+                              'span',
+                              { className: `text-[10.5px] ${isSel ? 'text-[#FEACEC]' : 'text-[#6e5d78]'}` },
+                              opt.native
+                            )
+                          );
+                        })
+                      )
+                    )
+                  )
+                )
+            )
+          )
+        ),
+
+        // 3-Way Toggle Latch directly below the condensed Languages bar
+        h(
+          'div',
+          { className: 'mt-2 flex justify-center' },
           h(
             'div',
             {
@@ -540,9 +668,8 @@ export default function BeingAWomanIndiaMapPage({
       )
     ),
 
-    // Main 3-Column Interactive Map Stage:
-    // Left Column: Languages box (top-left) + 4 India GIF Ladies (bottom-left)
-    // Center Column: Crisp SimpleMaps India SVG with multi-color split state borders & matching dots under state names
+    // Main Interactive Map Stage:
+    // Left/Center: Crisp SimpleMaps India SVG + 4 India GIF Ladies in the bottom-left corner of the map
     // Right Column: Story List Box + Media Directory button (shown on Realities & Positive tabs; hidden on FemPowHer Notes!)
     h(
       'div',
@@ -550,179 +677,19 @@ export default function BeingAWomanIndiaMapPage({
       h(
         'div',
         {
-          className: 'relative w-full bg-white rounded-3xl border-2 border-[#F3C8DA] shadow-sm p-3 sm:p-4 grid grid-cols-1 lg:grid-cols-12 gap-3 items-stretch'
+          className: 'relative w-full bg-white rounded-3xl border-2 border-[#F3C8DA] shadow-sm p-3 sm:p-4 grid grid-cols-1 md:grid-cols-12 gap-3 items-stretch'
         },
 
         // ====================================================================
-        // LEFT COLUMN (lg:col-span-3): Top-Left Languages Selector + Bottom-Left 4 India GIF Ladies
-        // ====================================================================
-        h(
-          'div',
-          { className: 'lg:col-span-3 flex flex-col justify-between gap-4 z-20' },
-          // Top-Left: Languages Box (Top 3 Languages of India + Other Dropdown)
-          h(
-            'div',
-            {
-              id: 'IndiaMapLanguagesBox1',
-              className: 'rounded-2xl border-2 border-[#2B2235] bg-[#FFFBFD] p-3.5 shadow-xs space-y-2.5'
-            },
-            h(
-              'div',
-              null,
-              h(
-                'div',
-                { className: 'text-sm font-extrabold text-[#2B2235] leading-tight' },
-                tr('Languages')
-              ),
-              h(
-                'div',
-                { className: 'text-[10.5px] font-bold text-[#9F133A]' },
-                `${tr('of map & stories')} (${currentLangDisplay})`
-              )
-            ),
-            h(
-              'div',
-              { className: 'text-[10px] font-extrabold uppercase tracking-wider text-[#6e5d78] border-b border-[#F3C8DA] pb-1' },
-              tr('Top 3 Languages of India')
-            ),
-            h(
-              'div',
-              { className: 'flex flex-col gap-1.5' },
-              INDIA_TOP_3_LANGUAGES.map((lItem) => {
-                const checked = mapLang === lItem.code;
-                return h(
-                  'label',
-                  {
-                    key: lItem.code,
-                    onClick: (e) => {
-                      e.preventDefault();
-                      setMapLang(checked ? 'en' : lItem.code);
-                      setIsOtherLangOpen(false);
-                    },
-                    className: `flex items-center gap-2 px-2.5 py-1.5 rounded-xl border text-xs font-extrabold cursor-pointer transition ${
-                      checked
-                        ? 'bg-[#FFE4F0] border-[#9F133A] text-[#9F133A]'
-                        : 'bg-white border-[#E5DCE8] text-[#2B2235] hover:bg-[#FFF5FA]'
-                    }`
-                  },
-                  h('input', {
-                    type: 'checkbox',
-                    checked,
-                    readOnly: true,
-                    className: 'w-4 h-4 accent-[#9F133A] pointer-events-none shrink-0'
-                  }),
-                  h('span', { className: 'flex-1' }, lItem.label),
-                  h('span', { className: 'text-[11px] opacity-75' }, lItem.native)
-                );
-              })
-            ),
-            // "Other" button opening Indian -> South Asian & English -> All Other World Languages
-            h(
-              'div',
-              { className: 'relative pt-0.5' },
-              h(
-                'button',
-                {
-                  type: 'button',
-                  id: 'IndiaMapOtherLangBtn1',
-                  onClick: () => setIsOtherLangOpen((v) => !v),
-                  className: 'w-full px-3 py-1.5 rounded-xl border-2 border-[#2B2235] bg-white hover:bg-[#FFF0F6] text-xs font-extrabold text-[#2B2235] flex items-center justify-between cursor-pointer transition'
-                },
-                h('span', null, tr('Other')),
-                h('span', { className: 'text-[10px] text-[#9F133A]' }, isOtherLangOpen ? '▲' : '▼')
-              ),
-              isOtherLangOpen &&
-                h(
-                  'div',
-                  {
-                    id: 'IndiaMapOtherLangMenu1',
-                    className: 'absolute left-0 right-0 top-full mt-1.5 max-h-72 overflow-y-auto rounded-2xl border-2 border-[#9F133A] bg-white shadow-2xl p-2 space-y-2.5 z-50'
-                  },
-                  INDIA_OTHER_LANGUAGE_GROUPS.map((grp) =>
-                    h(
-                      'div',
-                      { key: grp.groupTitle, className: 'space-y-1' },
-                      h(
-                        'div',
-                        {
-                          className: 'text-[10px] font-black uppercase tracking-wider px-2 py-1 rounded-lg bg-[#FFF0F6] text-[#9F133A]'
-                        },
-                        grp.groupTitle
-                      ),
-                      h(
-                        'div',
-                        { className: 'flex flex-col gap-0.5' },
-                        grp.items.map((opt) => {
-                          const isSel = mapLang === opt.code;
-                          return h(
-                            'button',
-                            {
-                              key: `${grp.groupTitle}-${opt.code}`,
-                              type: 'button',
-                              onClick: () => {
-                                setMapLang(opt.code);
-                                setIsOtherLangOpen(false);
-                              },
-                              className: `w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-bold flex items-center justify-between gap-2 cursor-pointer transition ${
-                                isSel
-                                  ? 'bg-[#9F133A] text-white'
-                                  : 'text-[#2B2235] hover:bg-[#FFF0F6]'
-                              }`
-                            },
-                            h('span', null, opt.label),
-                            h(
-                              'span',
-                              { className: `text-[10.5px] ${isSel ? 'text-[#FEACEC]' : 'text-[#6e5d78]'}` },
-                              opt.native
-                            )
-                          );
-                        })
-                      )
-                    )
-                  )
-                )
-            )
-          ),
-
-          // Bottom-Left Corner of Map: All 4 India GIF Lady Characters standing proud side-by-side!
-          h(
-            'div',
-            {
-              id: 'IndiaFourGifLadiesCorner1',
-              className: 'mt-auto pt-2 flex flex-col items-center lg:items-start'
-            },
-            h(
-              'div',
-              {
-                className: 'w-full h-36 sm:h-40 rounded-2xl border-2 border-[#FEACEC] bg-[#FFF8FB] px-1 flex items-end justify-center overflow-hidden shadow-xs'
-              },
-              INDIA_FOUR_GIF_LADIES.map((lady) =>
-                h(
-                  'div',
-                  {
-                    key: lady.id,
-                    className: 'w-1/4 h-full flex items-end justify-center overflow-visible'
-                  },
-                  h('img', {
-                    src: lady.src,
-                    alt: lady.alt,
-                    className: 'h-[155%] w-auto max-w-none object-contain select-none pointer-events-none translate-y-[14%]'
-                  })
-                )
-              )
-            )
-          )
-        ),
-
-        // ====================================================================
-        // CENTER COLUMN (lg:col-span-6 or col-span-9 on Notes): Interactive SimpleMaps India SVG
+        // MAP STAGE (md:col-span-8 on Realities/Positive, md:col-span-12 on Notes)
+        // Includes Interactive SimpleMaps India SVG + Bottom-Left 4 India GIF Ladies!
         // ====================================================================
         h(
           'div',
           {
             className: `${
-              isNotesTab ? 'lg:col-span-9' : 'lg:col-span-6'
-            } relative flex flex-col items-center justify-center min-h-[460px] sm:min-h-[500px]`
+              isNotesTab ? 'md:col-span-12' : 'md:col-span-8'
+            } relative flex flex-col items-center justify-center min-h-[450px] sm:min-h-[500px]`
           },
           // Floating state hover readout pill
           hoveredStateObj &&
@@ -756,7 +723,7 @@ export default function BeingAWomanIndiaMapPage({
             {
               id: 'IndiaInteractiveStatesSvg1',
               viewBox: INDIA_MAP_VIEWBOX,
-              className: 'w-full h-auto max-h-[530px] select-none',
+              className: 'w-full h-auto max-h-[530px] select-none md:pl-10 lg:pl-16',
               xmlns: 'http://www.w3.org/2000/svg'
             },
             // Layer 1: Base State Fills & Default Crisp Borders
@@ -922,6 +889,35 @@ export default function BeingAWomanIndiaMapPage({
             )
           ),
 
+          // Bottom-Left Corner of Map: All 4 India GIF Lady Characters standing side-by-side!
+          h(
+            'div',
+            {
+              id: 'IndiaFourGifLadiesCorner1',
+              className: 'w-full sm:w-44 md:w-44 lg:w-56 sm:absolute sm:left-1 sm:bottom-1 z-20 mt-2 sm:mt-0'
+            },
+            h(
+              'div',
+              {
+                className: 'w-full h-22 sm:h-24 lg:h-28 rounded-2xl border-2 border-[#FEACEC] bg-[#FFF8FB]/95 px-1 flex items-end justify-center overflow-hidden shadow-xs'
+              },
+              INDIA_FOUR_GIF_LADIES.map((lady) =>
+                h(
+                  'div',
+                  {
+                    key: lady.id,
+                    className: 'w-1/4 h-full flex items-end justify-center overflow-visible'
+                  },
+                  h('img', {
+                    src: lady.src,
+                    alt: lady.alt,
+                    className: 'h-[155%] w-auto max-w-none object-contain select-none pointer-events-none translate-y-[14%]'
+                  })
+                )
+              )
+            )
+          ),
+
           h(
             'div',
             { className: 'w-full text-right text-[10px] font-semibold text-[#94A3B8] pr-1 mt-1' },
@@ -930,13 +926,13 @@ export default function BeingAWomanIndiaMapPage({
         ),
 
         // ====================================================================
-        // RIGHT COLUMN (lg:col-span-3): Story List Bubble + Media Directory Button
+        // RIGHT COLUMN (md:col-span-4): Story List Bubble + Media Directory Button
         // Hidden completely on Tab 3 ("FemPowHer Notes") per user sketch!
         // ====================================================================
         !isNotesTab &&
           h(
             'div',
-            { className: 'lg:col-span-3 flex flex-col justify-center gap-4 z-20' },
+            { className: 'md:col-span-4 flex flex-col justify-center gap-3.5 z-20' },
             // Story List Bubble
             h(
               'div',

@@ -2,7 +2,8 @@ import React, { useState, useEffect, useRef } from 'https://esm.sh/react@18.3.1'
 import {
   MakingGifButtons1,
   renderSubpageBackButton
-} from './PregnancyHomePage.js?v=382';
+} from './PregnancyHomePage.js?v=383';
+import BeingAWomanIndiaMapPage from './BeingAWomanIndiaMapPage.js?v=383';
 
 const h = React.createElement;
 
@@ -504,11 +505,23 @@ export default function BeingAWomanInHomePage({
     nationOutfitSlug === 'worldview' ||
     String(userNationVariable1 || '').toLowerCase() === 'worldview';
 
+  // India-only interactive map homepage (all other countries remain in the 4-button GIF layout!)
+  const normalizedNation = String(userNationVariable1 || '').trim().toLowerCase();
+  const isIndiaMapShowcase =
+    !isWorldview &&
+    (normalizedNation === 'india' ||
+      normalizedNation === 'republic of india' ||
+      normalizedNation === 'bharat');
+
+  if (isIndiaMapShowcase) {
+    return h(BeingAWomanIndiaMapPage, { onBack, lang, t });
+  }
+
   const beingAWomanButtons = [
     {
       id: 'gender-outlook',
       label: isWorldview ? 'Gender Outlook in Worldview' : 'Gender Outlook',
-      gifSrc: `./assets/bw-${nationOutfitSlug}-outlook.gif?v=382`,
+      gifSrc: `./assets/bw-${nationOutfitSlug}-outlook.gif?v=383`,
       imgClassName: isWorldview
         ? 'h-[106%] sm:h-[116%] w-auto max-w-none object-contain select-none pointer-events-none'
         : 'h-[118%] sm:h-[126%] w-auto max-w-none object-contain select-none pointer-events-none',
@@ -527,7 +540,7 @@ export default function BeingAWomanInHomePage({
     {
       id: 'traditional-health',
       label: `Female Health in ${userNationVariable1}`,
-      gifSrc: `./assets/bw-${nationOutfitSlug}-health.gif?v=382`,
+      gifSrc: `./assets/bw-${nationOutfitSlug}-health.gif?v=383`,
       imgClassName: isWorldview
         ? 'h-[106%] sm:h-[116%] w-auto max-w-none object-contain select-none pointer-events-none'
         : 'h-[118%] sm:h-[126%] w-auto max-w-none object-contain select-none pointer-events-none',
@@ -546,7 +559,7 @@ export default function BeingAWomanInHomePage({
     {
       id: 'role-models',
       label: `Female Role Models from ${userNationVariable1}`,
-      gifSrc: `./assets/bw-${nationOutfitSlug}-rolemodels.gif?v=382`,
+      gifSrc: `./assets/bw-${nationOutfitSlug}-rolemodels.gif?v=383`,
       imgClassName: isWorldview
         ? 'h-[106%] sm:h-[116%] w-auto max-w-none object-contain select-none pointer-events-none'
         : 'h-[118%] sm:h-[126%] w-auto max-w-none object-contain select-none pointer-events-none',
@@ -565,7 +578,7 @@ export default function BeingAWomanInHomePage({
     {
       id: 'health-alerts',
       label: `Women’s Health Alerts in ${userNationVariable1}`,
-      gifSrc: `./assets/bw-${nationOutfitSlug}-alerts.gif?v=382`,
+      gifSrc: `./assets/bw-${nationOutfitSlug}-alerts.gif?v=383`,
       imgClassName: isWorldview
         ? 'h-[106%] sm:h-[116%] w-auto max-w-none object-contain select-none pointer-events-none'
         : 'h-[118%] sm:h-[126%] w-auto max-w-none object-contain select-none pointer-events-none',

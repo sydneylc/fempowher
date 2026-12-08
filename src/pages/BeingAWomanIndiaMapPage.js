@@ -1,11 +1,11 @@
 import React, { useState, useEffect, useMemo } from 'https://esm.sh/react@18.3.1';
-import { renderSubpageBackButton } from './PregnancyHomePage.js?v=394';
-import LadakhTraditionalBirthPage1 from './LadakhTraditionalBirthPage1.js?v=394';
-import HimachalGaddiTraditionalPregnancyPage1 from './HimachalGaddiTraditionalPregnancyPage1.js?v=394';
+import { renderSubpageBackButton } from './PregnancyHomePage.js?v=395';
+import LadakhTraditionalBirthPage1 from './LadakhTraditionalBirthPage1.js?v=395';
+import HimachalGaddiTraditionalPregnancyPage1 from './HimachalGaddiTraditionalPregnancyPage1.js?v=395';
 import {
   INDIA_MAP_VIEWBOX,
   INDIA_STATES_SVG_DATA
-} from '../data/indiaStatesMapSvgData.js?v=394';
+} from '../data/indiaStatesMapSvgData.js?v=395';
 
 const h = React.createElement;
 
@@ -167,11 +167,11 @@ export const INDIA_TRADITIONAL_STORIES = [
     id: 'himachal-gaddi-traditional-pregnancy-diet',
     title: 'Traditional Pregnancy Diet & Herbal Care Among the Gaddi People',
     topic: 'Traditional Pregnancy Diet & Herbal Care',
-    color: '#059669', // Himalayan Forest Green
+    color: '#EA580C', // Warm Saffron Orange
     stateIds: ['INHP'],
     regionNote: 'Himachal Pradesh (Kangra District)',
     subtitleCredit:
-      'Adapted for general readers from field research by Bindia Dutt and Snehlata Maheshwari (International Journal of Social Sciences Review, October 2023).',
+      'Summarized for general readers from field research by Bindia Dutt and Snehlata Maheshwari (International Journal of Social Sciences Review, October 2023).',
     fieldworkNote:
       'This study interviewed 100 Gaddi women aged 40 and above in Kangra District, Himachal Pradesh (published October 2023).',
     fullCitation:
@@ -466,10 +466,10 @@ const INDIA_BUILTIN_I18N = {
 
 // The 4 curated India GIF lady characters standing together at bottom-left of the map
 const INDIA_FOUR_GIF_LADIES = [
-  { id: 'outlook', src: './assets/bw-india-outlook.gif?v=394', alt: 'Indian woman character 1' },
-  { id: 'health', src: './assets/bw-india-health.gif?v=394', alt: 'Indian woman character 2' },
-  { id: 'rolemodels', src: './assets/bw-india-rolemodels.gif?v=394', alt: 'Indian woman character 3' },
-  { id: 'alerts', src: './assets/bw-india-alerts.gif?v=394', alt: 'Indian woman character 4' }
+  { id: 'outlook', src: './assets/bw-india-outlook.gif?v=395', alt: 'Indian woman character 1' },
+  { id: 'health', src: './assets/bw-india-health.gif?v=395', alt: 'Indian woman character 2' },
+  { id: 'rolemodels', src: './assets/bw-india-rolemodels.gif?v=395', alt: 'Indian woman character 3' },
+  { id: 'alerts', src: './assets/bw-india-alerts.gif?v=395', alt: 'Indian woman character 4' }
 ];
 
 export default function BeingAWomanIndiaMapPage({

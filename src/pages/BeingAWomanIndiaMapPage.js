@@ -1,10 +1,11 @@
 import React, { useState, useEffect, useMemo } from 'https://esm.sh/react@18.3.1';
-import { renderSubpageBackButton } from './PregnancyHomePage.js?v=393';
-import LadakhTraditionalBirthPage1 from './LadakhTraditionalBirthPage1.js?v=393';
+import { renderSubpageBackButton } from './PregnancyHomePage.js?v=394';
+import LadakhTraditionalBirthPage1 from './LadakhTraditionalBirthPage1.js?v=394';
+import HimachalGaddiTraditionalPregnancyPage1 from './HimachalGaddiTraditionalPregnancyPage1.js?v=394';
 import {
   INDIA_MAP_VIEWBOX,
   INDIA_STATES_SVG_DATA
-} from '../data/indiaStatesMapSvgData.js?v=393';
+} from '../data/indiaStatesMapSvgData.js?v=394';
 
 const h = React.createElement;
 
@@ -161,6 +162,20 @@ export const INDIA_TRADITIONAL_STORIES = [
       'Pordié, Laurent, and Pascale Hancart Petitet. "The Amchi at the Margins: Notes on Childbirth Practices in Ladakh." In Healing at the Periphery: Ethnographies of Tibetan Medicine in India, edited by Laurent Pordié and Stephan Kloos. Durham, NC: Duke University Press, 2022.',
     sourceUrl: 'https://hal.science/hal-03970045v1',
     sourceUrlLabel: 'Open-access manuscript via HAL Open Science'
+  },
+  {
+    id: 'himachal-gaddi-traditional-pregnancy-diet',
+    title: 'Traditional Pregnancy Diet & Herbal Care Among the Gaddi People',
+    topic: 'Traditional Pregnancy Diet & Herbal Care',
+    color: '#059669', // Himalayan Forest Green
+    stateIds: ['INHP'],
+    regionNote: 'Himachal Pradesh (Kangra District)',
+    subtitleCredit:
+      'Adapted for general readers from field research by Bindia Dutt and Snehlata Maheshwari (International Journal of Social Sciences Review, October 2023).',
+    fieldworkNote:
+      'This study interviewed 100 Gaddi women aged 40 and above in Kangra District, Himachal Pradesh (published October 2023).',
+    fullCitation:
+      'Dutt, Bindia, and Snehlata Maheshwari. "Traditional Dietary Practices Followed by Gaddi Tribe of Himachal Pradesh To Manage Major Discomforts and Complications Associated with Pregnancy." International Journal of Social Sciences Review 4, no. 2 (October 2023): 43-54.'
   }
 ];
 
@@ -173,7 +188,8 @@ const TOPIC_SECTION_ORDER = [
   'Menstrual Health',
   'Workplace & Labor Rights',
   "Women's Autonomy",
-  'Traditional Childbirth & Midwifery'
+  'Traditional Childbirth & Midwifery',
+  'Traditional Pregnancy Diet & Herbal Care'
 ];
 
 // Top 3 Languages of India (shown directly as checkboxes in top-left box)
@@ -450,10 +466,10 @@ const INDIA_BUILTIN_I18N = {
 
 // The 4 curated India GIF lady characters standing together at bottom-left of the map
 const INDIA_FOUR_GIF_LADIES = [
-  { id: 'outlook', src: './assets/bw-india-outlook.gif?v=393', alt: 'Indian woman character 1' },
-  { id: 'health', src: './assets/bw-india-health.gif?v=393', alt: 'Indian woman character 2' },
-  { id: 'rolemodels', src: './assets/bw-india-rolemodels.gif?v=393', alt: 'Indian woman character 3' },
-  { id: 'alerts', src: './assets/bw-india-alerts.gif?v=393', alt: 'Indian woman character 4' }
+  { id: 'outlook', src: './assets/bw-india-outlook.gif?v=394', alt: 'Indian woman character 1' },
+  { id: 'health', src: './assets/bw-india-health.gif?v=394', alt: 'Indian woman character 2' },
+  { id: 'rolemodels', src: './assets/bw-india-rolemodels.gif?v=394', alt: 'Indian woman character 3' },
+  { id: 'alerts', src: './assets/bw-india-alerts.gif?v=394', alt: 'Indian woman character 4' }
 ];
 
 export default function BeingAWomanIndiaMapPage({
@@ -668,6 +684,14 @@ export default function BeingAWomanIndiaMapPage({
   if (activeSubPage) {
     if (activeSubPage.id === 'ladakh-traditional-birth-amchi') {
       return h(LadakhTraditionalBirthPage1, {
+        onBack: () => setActiveSubPage(null),
+        lang,
+        mapLang,
+        t
+      });
+    }
+    if (activeSubPage.id === 'himachal-gaddi-traditional-pregnancy-diet') {
+      return h(HimachalGaddiTraditionalPregnancyPage1, {
         onBack: () => setActiveSubPage(null),
         lang,
         mapLang,

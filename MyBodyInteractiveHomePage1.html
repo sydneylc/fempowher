@@ -2717,9 +2717,28 @@
       menstruation_age: 'FullMenstrualCycle',
       menstruation: 'FullMenstrualCycle',
       std_genital_herpes: 'GenitalHerpesVideo',
-      std_herpes: 'GenitalHerpesVideo'
+      std_herpes: 'GenitalHerpesVideo',
+      std_trichomonas: 'TrichomonasVideo',
+      std_hpv: 'HPVVideo',
+      std_chlamydia: 'ChlamydiaVideo',
+      std_gonorrhea: 'GonorrheaVideo',
+      std_hepatitis_b: 'HepatitisBVideo',
+      std_hiv: 'HIVVideo',
+      std_syphilis: 'SyphilisVideo'
     };
     window.PlugVideoIntoChoiceButton1 = PlugVideoIntoChoiceButton1;
+
+    const STD_VIDEO_META = {
+      GenitalHerpesVideo: { label: 'Genital Herpes', durationSec: 8.8 },
+      TrichomonasVideo:   { label: 'Trichomonas',    durationSec: 9.6 },
+      HPVVideo:           { label: 'HPV',            durationSec: 9.6 },
+      ChlamydiaVideo:     { label: 'Chlamydia',      durationSec: 10.8 },
+      GonorrheaVideo:     { label: 'Gonorrhea',      durationSec: 10.8 },
+      HepatitisBVideo:    { label: 'Hepatitis B',    durationSec: 8.8 },
+      HIVVideo:           { label: 'HIV',            durationSec: 9.6 },
+      SyphilisVideo:      { label: 'Syphilis',       durationSec: 9.6 }
+    };
+    window.STD_VIDEO_META = STD_VIDEO_META;
 
     function registerPlugVideoIntoChoiceButton1(choiceIdOrList, videoSequenceName) {
       const ids = Array.isArray(choiceIdOrList) ? choiceIdOrList : [choiceIdOrList];
@@ -2781,15 +2800,21 @@
 
     function handleMiniVideoPlayBadgeClick(btnId, ev) {
       if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      let forcedSeq = null;
       if (btnId) {
         const found = typeof findAgeButtonById === 'function' ? findAgeButtonById(btnId) : null;
         const canonicalId = (found && found.btn && found.btn.targetFilterId) ? found.btn.targetFilterId : btnId;
-        const isAlreadyActive = activeAgeFilters.some(f => f.id === canonicalId);
-        if (!isAlreadyActive && typeof toggleAgeFilterById === 'function') {
+        forcedSeq = PlugVideoIntoChoiceButton1[btnId] || PlugVideoIntoChoiceButton1[canonicalId] || null;
+        const existingIdx = activeAgeFilters.findIndex(f => f.id === canonicalId);
+        if (existingIdx === -1 && typeof toggleAgeFilterById === 'function') {
           toggleAgeFilterById(btnId);
+        } else if (existingIdx >= 0 && existingIdx < activeAgeFilters.length - 1) {
+          // Move clicked video-capable filter to top priority so its sequence plays immediately
+          const [item] = activeAgeFilters.splice(existingIdx, 1);
+          activeAgeFilters.push(item);
         }
       }
-      playMyBodyMapVideo();
+      playMyBodyMapVideo(null, forcedSeq);
     }
     window.handleMiniVideoPlayBadgeClick = handleMiniVideoPlayBadgeClick;
 
@@ -2831,8 +2856,9 @@
       if (playBtn) {
         const isCurrentlyRunning = myBodyMapVideoState.isPlaying && !myBodyMapVideoState.isPaused;
         const activeVidName = getActivePluggedVideoSequenceName();
-        const playLabel = activeVidName === 'GenitalHerpesVideo'
-          ? 'Play Genital Herpes Video on Anatomy Map'
+        const stdMeta = activeVidName && STD_VIDEO_META[activeVidName];
+        const playLabel = stdMeta
+          ? `Play ${stdMeta.label} Video on Anatomy Map`
           : 'Play Full Menstrual Cycle Video on Anatomy Map';
         playBtn.title = playLabel;
         playBtn.setAttribute('aria-label', playLabel);
@@ -2863,12 +2889,12 @@
       myBodyMapVideoState.lastTickTime = now;
 
       if (!myBodyMapVideoState.isPaused) {
-        const baseDurationSec =
-          myBodyMapVideoState.activeSequence === 'GenitalHerpesVideo'
-            ? 8.8
-            : myBodyMapVideoState.activeSequence === 'FullMensesCycle'
-              ? 9.2
-              : 12.2;
+        const stdMeta = STD_VIDEO_META[myBodyMapVideoState.activeSequence];
+        const baseDurationSec = stdMeta
+          ? stdMeta.durationSec
+          : myBodyMapVideoState.activeSequence === 'FullMensesCycle'
+            ? 9.2
+            : 12.2;
         const speedMult = myBodyMapVideoState.isSlowHalfSpeed ? 0.5 : 1.0;
         myBodyMapVideoState.progress += (dt * speedMult) / baseDurationSec;
 
@@ -2888,9 +2914,9 @@
       myBodyMapVideoState.rafId = requestAnimationFrame(tickMyBodyMapVideo);
     }
 
-    function playMyBodyMapVideo(ev) {
+    function playMyBodyMapVideo(ev, forcedSeq = null) {
       if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
-      const assignedSeq = getActivePluggedVideoSequenceName();
+      const assignedSeq = forcedSeq || getActivePluggedVideoSequenceName();
       if (!assignedSeq) return;
 
       if (myBodyMapVideoState.isPlaying && myBodyMapVideoState.isPaused && myBodyMapVideoState.activeSequence === assignedSeq) {
@@ -3535,7 +3561,9 @@
         myBodyMapVideoState.activeSequence === 'FullMenstrualCycle' ||
         myBodyMapVideoState.activeSequence === 'FullMensesCycle'
       );
-      const isHerpesVideoActive = isMapVideoActive && myBodyMapVideoState.activeSequence === 'GenitalHerpesVideo';
+      const activeStdVideoSeq = isMapVideoActive && STD_VIDEO_META[myBodyMapVideoState.activeSequence]
+        ? myBodyMapVideoState.activeSequence
+        : null;
       let videoLiningBandOverride = null;
       let vidPThicken = 0, vidPPeel = 0, vidPFill = 0, vidPDrain = 0, vidPFadeOut = 0, vidPEggTravel = 0, vidPEggDisintegrate = 0, vidShowEggPhase = false;
       if (isMenstrualVideoActive) {
@@ -4194,113 +4222,294 @@
         }
       }
 
-      if (isHerpesVideoActive) {
+      if (activeStdVideoSeq) {
         const clamp01 = (v) => Math.max(0, Math.min(1, v));
         const easeOutCubic = (v) => 1 - Math.pow(1 - clamp01(v), 3);
+        const easeInOutSine = (v) => 0.5 - 0.5 * Math.cos(Math.PI * clamp01(v));
         const normT = myBodyMapVideoState.progress;
         const fadeOutAlpha = 1 - clamp01((normT - 0.88) / 0.12);
-        const vulvaRingAlpha = Math.min(1, normT * 5) * fadeOutAlpha;
-
-        // Soft animated boundary halo around the outer lips (labia_majora) circle to show where Genital Herpes stays
+        const zoneAlpha = Math.min(1, normT * 5) * fadeOutAlpha;
         const ringPulse = 1 + Math.sin(normT * Math.PI * 10) * 0.025;
-        html += `
-          <g class="pointer-events-none" opacity="${(vulvaRingAlpha * 0.88).toFixed(2)}">
-            <ellipse
-              cx="0"
-              cy="${vulvaCY}"
-              rx="${(66 * ringPulse).toFixed(1)}"
-              ry="${(79 * ringPulse).toFixed(1)}"
-              fill="#22D3EE"
-              fill-opacity="0.11"
-              stroke="#0891B2"
-              stroke-width="2.4"
-              stroke-dasharray="6,4"
-            />
-          </g>
-        `;
 
-        // Five cute transparent Genital Herpes cartoon characters entering via the vaginal opening
-        // and swimming lazily inside the circle of the outer lips and its contents (labia majora/minora/opening)
-        const herpesSprites = [
-          { delay: 0.00, size: 34, homeX:   0, homeY: vulvaCY + 10, ampX: 16, ampY: 18, freqX: 2.0, freqY: 3.0, phase: 0.2, tilt: 12 },
-          { delay: 0.04, size: 28, homeX: -24, homeY: vulvaCY - 18, ampX: 14, ampY: 20, freqX: 2.5, freqY: 2.0, phase: 1.4, tilt: 14 },
-          { delay: 0.07, size: 30, homeX:  24, homeY: vulvaCY - 12, ampX: 15, ampY: 22, freqX: 2.0, freqY: 2.5, phase: 2.6, tilt: 11 },
-          { delay: 0.10, size: 25, homeX: -20, homeY: vulvaCY + 28, ampX: 14, ampY: 14, freqX: 3.0, freqY: 2.0, phase: 3.9, tilt: 15 },
-          { delay: 0.13, size: 26, homeX:  21, homeY: vulvaCY + 26, ampX: 13, ampY: 16, freqX: 2.5, freqY: 3.0, phase: 5.1, tilt: 13 }
-        ];
+        // Shared anatomical landmarks dynamically tied to organ transforms
+        const cervMidY = (cervTopY + cervBotY) * 0.5;
+        const canalMidY = (innerCanalTopY + innerCanalBotY) * 0.5;
+        const utMidY = (cavTopY + cavBotY) * 0.5 + utSt.dy;
+        const tubePoint = (side, frac) => {
+          // Smooth centerline inside each Fallopian tube arch from uterine horn (0) -> ampulla peak (0.6) -> fimbriae bend (1)
+          const p0 = [side * (utHalfW * 0.64) + utSt.dx, utTopY + 12 + utSt.dy];
+          const p1 = [side * (utHalfW + 30) + utSt.dx, utTopY - 22 + tubeDroop * 0.25 + utSt.dy];
+          const p2 = [side * (utHalfW + 90) + utSt.dx, utTopY - 30 + tubeDroop * 0.45 + utSt.dy];
+          const p3 = [side * (utHalfW + 144) + utSt.dx, utTopY - 4 + tubeDroop * 0.72 + utSt.dy];
+          const u = clamp01(frac);
+          const mu = 1 - u;
+          const x = mu*mu*mu*p0[0] + 3*mu*mu*u*p1[0] + 3*mu*u*u*p2[0] + u*u*u*p3[0];
+          const y = mu*mu*mu*p0[1] + 3*mu*mu*u*p1[1] + 3*mu*u*u*p2[1] + u*u*u*p3[1];
+          return [x, y];
+        };
 
-        html += `<g class="pointer-events-none" opacity="${fadeOutAlpha.toFixed(2)}">`;
-        for (let si = 0; si < herpesSprites.length; si++) {
-          const sp = herpesSprites[si];
-          const localT = normT - sp.delay;
-          if (localT <= 0) continue;
+        const evalPath = (pts, uRaw) => {
+          if (pts.length === 1) return pts[0];
+          const u = clamp01(uRaw);
+          const segLens = [];
+          let totalLen = 0;
+          for (let i = 0; i < pts.length - 1; i++) {
+            const d = Math.hypot(pts[i + 1][0] - pts[i][0], pts[i + 1][1] - pts[i][1]);
+            segLens.push(d);
+            totalLen += d;
+          }
+          if (totalLen <= 0.001) return pts[pts.length - 1];
+          let targetDist = u * totalLen;
+          for (let i = 0; i < segLens.length; i++) {
+            if (targetDist <= segLens[i] || i === segLens.length - 1) {
+              const segT = segLens[i] > 0.001 ? clamp01(targetDist / segLens[i]) : 1;
+              return [
+                pts[i][0] + (pts[i + 1][0] - pts[i][0]) * segT,
+                pts[i][1] + (pts[i + 1][1] - pts[i][1]) * segT
+              ];
+            }
+            targetDist -= segLens[i];
+          }
+          return pts[pts.length - 1];
+        };
 
-          const entryDur = 0.20;
-          const spreadDur = 0.14;
-          const entryP = easeOutCubic(clamp01(localT / entryDur));
-          const spreadP = easeOutCubic(clamp01((localT - entryDur) / spreadDur));
-          const swimTime = Math.max(0, localT - entryDur);
+        // Medically accurate anatomical zone configurations for all 8 STDs
+        const STD_CONFIGS = {
+          GenitalHerpesVideo: {
+            label: 'Genital Herpes',
+            haloFill: '#22D3EE', haloStroke: '#0891B2',
+            zones: ['vulva'],
+            labelPos: { x: -185, y: 438, align: 'end', startTarget: [-6, voY + 4], endTarget: [-36, vulvaCY + 4] },
+            sprites: [
+              { img: './assets/cute_herpes_single_sprite.png?v=398', w: 34, h: 34, delay: 0.00, travelDur: 0.24, pts: [[-12, 468], [0, voY], [  0, vulvaCY + 10]], ampX: 15, ampY: 16, fX: 2.0, fY: 3.0, ph: 0.2, tilt: 12, clamp: 'vulva' },
+              { img: './assets/cute_herpes_single_sprite.png?v=398', w: 28, h: 28, delay: 0.04, travelDur: 0.24, pts: [[-6,  468], [0, voY], [-24, vulvaCY - 18]], ampX: 13, ampY: 18, fX: 2.5, fY: 2.0, ph: 1.4, tilt: 14, clamp: 'vulva' },
+              { img: './assets/cute_herpes_single_sprite.png?v=398', w: 30, h: 30, delay: 0.07, travelDur: 0.24, pts: [[ 4,  468], [0, voY], [ 24, vulvaCY - 12]], ampX: 14, ampY: 19, fX: 2.0, fY: 2.5, ph: 2.6, tilt: 11, clamp: 'vulva' },
+              { img: './assets/cute_herpes_single_sprite.png?v=398', w: 25, h: 25, delay: 0.10, travelDur: 0.24, pts: [[12,  468], [0, voY], [-20, vulvaCY + 26]], ampX: 13, ampY: 13, fX: 3.0, fY: 2.0, ph: 3.9, tilt: 15, clamp: 'vulva' },
+              { img: './assets/cute_herpes_single_sprite.png?v=398', w: 26, h: 26, delay: 0.13, travelDur: 0.24, pts: [[ 0,  468], [0, voY], [ 21, vulvaCY + 24]], ampX: 12, ampY: 15, fX: 2.5, fY: 3.0, ph: 5.1, tilt: 13, clamp: 'vulva' }
+            ]
+          },
+          HepatitisBVideo: {
+            // Transmitted across vaginal/vulvar mucosa before entering bloodstream to the liver (outside diagram);
+            // hangs out and swims in the vulva/outer lips circle similarly to Genital Herpes.
+            label: 'Hepatitis B',
+            haloFill: '#FB7185', haloStroke: '#DC2626',
+            zones: ['vulva'],
+            labelPos: { x: -185, y: 438, align: 'end', startTarget: [-6, voY + 4], endTarget: [-36, vulvaCY + 4] },
+            sprites: [
+              { img: './assets/std_sprites/hepatitis_b.png?v=398',     w: 34, h: 34, delay: 0.00, travelDur: 0.24, pts: [[-10, 468], [0, voY], [  2, vulvaCY + 8]],  ampX: 15, ampY: 16, fX: 2.0, fY: 2.8, ph: 0.4, tilt: 12, clamp: 'vulva' },
+              { img: './assets/std_sprites/hepatitis_b_alt.png?v=398', w: 28, h: 28, delay: 0.04, travelDur: 0.24, pts: [[ -4, 468], [0, voY], [-24, vulvaCY - 16]], ampX: 13, ampY: 18, fX: 2.4, fY: 2.1, ph: 1.7, tilt: 14, clamp: 'vulva' },
+              { img: './assets/std_sprites/hepatitis_b.png?v=398',     w: 30, h: 30, delay: 0.07, travelDur: 0.24, pts: [[  6, 468], [0, voY], [ 23, vulvaCY - 12]], ampX: 14, ampY: 18, fX: 2.1, fY: 2.6, ph: 2.9, tilt: 11, clamp: 'vulva' },
+              { img: './assets/std_sprites/hepatitis_b_alt.png?v=398', w: 26, h: 26, delay: 0.10, travelDur: 0.24, pts: [[ 12, 468], [0, voY], [-19, vulvaCY + 26]], ampX: 13, ampY: 13, fX: 2.8, fY: 2.0, ph: 4.1, tilt: 15, clamp: 'vulva' },
+              { img: './assets/std_sprites/hepatitis_b.png?v=398',     w: 27, h: 27, delay: 0.13, travelDur: 0.24, pts: [[  0, 468], [0, voY], [ 20, vulvaCY + 24]], ampX: 12, ampY: 14, fX: 2.4, fY: 2.9, ph: 5.3, tilt: 13, clamp: 'vulva' }
+            ]
+          },
+          TrichomonasVideo: {
+            // Flagellated protozoan swimming actively through the vulva, vaginal canal, and up to the lower cervix surface
+            label: 'Trichomonas',
+            haloFill: '#C084FC', haloStroke: '#7E22CE',
+            zones: ['vulva', 'vaginal_canal'],
+            labelPos: { x: -195, y: 262, align: 'end', startTarget: [-6, voY], endTarget: [-26, canalMidY + 8] },
+            sprites: [
+              { img: './assets/std_sprites/trichomonas.png?v=398',     w: 44, h: 17, delay: 0.00, travelDur: 0.34, pts: [[-10, 468], [0, voY], [0, 290], [-10, 240], [  4, cervBotY + 18]], ampX: 14, ampY: 10, fX: 3.2, fY: 2.4, ph: 0.3, tilt: 18, clamp: 'canal' },
+              { img: './assets/std_sprites/trichomonas_alt.png?v=398', w: 38, h: 14, delay: 0.04, travelDur: 0.32, pts: [[  8, 468], [0, voY], [0, 290], [ 12, 250], [-11, canalMidY - 8]], ampX: 13, ampY: 14, fX: 3.0, fY: 2.8, ph: 1.5, tilt: 20, clamp: 'canal' },
+              { img: './assets/std_sprites/trichomonas.png?v=398',     w: 42, h: 16, delay: 0.08, travelDur: 0.30, pts: [[ -4, 468], [0, voY], [0, 290], [ -8, canalMidY + 24]], ampX: 14, ampY: 14, fX: 2.8, fY: 3.1, ph: 2.7, tilt: 16, clamp: 'canal' },
+              { img: './assets/std_sprites/trichomonas_alt.png?v=398', w: 38, h: 14, delay: 0.11, travelDur: 0.28, pts: [[ 10, 468], [0, voY], [0, 286], [ 12, innerCanalBotY - 16]], ampX: 12, ampY: 11, fX: 3.3, fY: 2.3, ph: 3.8, tilt: 18, clamp: 'canal' },
+              { img: './assets/std_sprites/trichomonas.png?v=398',     w: 40, h: 15, delay: 0.14, travelDur: 0.22, pts: [[-12, 468], [0, voY], [-18, vulvaCY - 6]], ampX: 15, ampY: 16, fX: 2.6, fY: 2.2, ph: 4.9, tilt: 15, clamp: 'vulva' },
+              { img: './assets/std_sprites/trichomonas_alt.png?v=398', w: 36, h: 13, delay: 0.17, travelDur: 0.22, pts: [[  4, 468], [0, voY], [ 18, vulvaCY + 16]], ampX: 14, ampY: 14, fX: 2.9, fY: 2.6, ph: 5.8, tilt: 16, clamp: 'vulva' }
+            ]
+          },
+          HPVVideo: {
+            // Infects epithelial cells of BOTH the vulva/outer lips (warts) and the cervix (primary high-risk HPV target)
+            label: 'HPV',
+            haloFill: '#F43F5E', haloStroke: '#BE123C',
+            zones: ['vulva', 'cervix'],
+            labelPos: { x: 192, y: 182, align: 'start', startTarget: [6, voY], endTarget: [24, cervMidY + 4] },
+            sprites: [
+              { img: './assets/std_sprites/hpv.png?v=398', w: 40, h: 27, delay: 0.00, travelDur: 0.36, pts: [[ -8, 468], [0, voY], [0, 285], [-4, 215], [  0, cervMidY + 4]],  ampX: 8,  ampY: 7,  fX: 2.0, fY: 2.4, ph: 0.2, tilt: 10, clamp: 'cervix' },
+              { img: './assets/std_sprites/hpv.png?v=398', w: 34, h: 23, delay: 0.05, travelDur: 0.36, pts: [[  8, 468], [0, voY], [0, 285], [ 6, 215], [-16, cervMidY - 10]], ampX: 7,  ampY: 7,  fX: 2.2, fY: 2.0, ph: 1.6, tilt: 12, clamp: 'cervix' },
+              { img: './assets/std_sprites/hpv.png?v=398', w: 34, h: 23, delay: 0.09, travelDur: 0.36, pts: [[  0, 468], [0, voY], [0, 285], [-3, 215], [ 16, cervMidY - 6]],  ampX: 7,  ampY: 8,  fX: 2.1, fY: 2.3, ph: 2.9, tilt: 11, clamp: 'cervix' },
+              { img: './assets/std_sprites/hpv.png?v=398', w: 36, h: 24, delay: 0.12, travelDur: 0.22, pts: [[-10, 468], [0, voY], [-21, vulvaCY - 10]], ampX: 11, ampY: 14, fX: 2.0, fY: 2.2, ph: 4.1, tilt: 10, clamp: 'vulva' },
+              { img: './assets/std_sprites/hpv.png?v=398', w: 34, h: 23, delay: 0.15, travelDur: 0.22, pts: [[ 10, 468], [0, voY], [ 20, vulvaCY + 16]], ampX: 11, ampY: 13, fX: 2.3, fY: 1.9, ph: 5.3, tilt: 11, clamp: 'vulva' }
+            ]
+          },
+          ChlamydiaVideo: {
+            // Enters vaginal opening -> infects cervix -> ascends through uterus into BOTH Fallopian tubes (PID pathway)
+            label: 'Chlamydia',
+            haloFill: '#EC4899', haloStroke: '#BE185D',
+            zones: ['cervix', 'uterus', 'tubes'],
+            labelPos: { x: -175, y: 102, align: 'end', startTarget: [-6, voY], endTarget: [-44, utMidY + 6] },
+            sprites: [
+              // Left Fallopian tube (outer ampulla & mid-isthmus)
+              { img: './assets/std_sprites/chlamydia.png?v=398', w: 36, h: 24, delay: 0.00, travelDur: 0.50, pts: [[-10, 468], [0, voY], [0, 250], [0, cervMidY], [-12, utMidY + 12], [-34, utTopY + 26], tubePoint(-1, 0.25), tubePoint(-1, 0.62), tubePoint(-1, 0.85)], ampX: 7, ampY: 6, fX: 2.2, fY: 2.5, ph: 0.3, tilt: 12 },
+              { img: './assets/std_sprites/chlamydia.png?v=398', w: 32, h: 22, delay: 0.05, travelDur: 0.46, pts: [[ -4, 468], [0, voY], [0, 250], [0, cervMidY], [-10, utMidY + 10], [-32, utTopY + 24], tubePoint(-1, 0.22), tubePoint(-1, 0.44)], ampX: 7, ampY: 6, fX: 2.5, fY: 2.1, ph: 1.4, tilt: 11 },
+              // Right Fallopian tube (outer ampulla & mid-isthmus)
+              { img: './assets/std_sprites/chlamydia.png?v=398', w: 36, h: 24, delay: 0.03, travelDur: 0.50, pts: [[ 10, 468], [0, voY], [0, 250], [0, cervMidY], [ 12, utMidY + 12], [ 34, utTopY + 26], tubePoint( 1, 0.25), tubePoint( 1, 0.62), tubePoint( 1, 0.85)], ampX: 7, ampY: 6, fX: 2.3, fY: 2.4, ph: 2.6, tilt: 12 },
+              { img: './assets/std_sprites/chlamydia.png?v=398', w: 32, h: 22, delay: 0.08, travelDur: 0.46, pts: [[  4, 468], [0, voY], [0, 250], [0, cervMidY], [ 10, utMidY + 10], [ 32, utTopY + 24], tubePoint( 1, 0.22), tubePoint( 1, 0.44)], ampX: 7, ampY: 6, fX: 2.1, fY: 2.6, ph: 3.7, tilt: 11 },
+              // Uterine cavity & Cervix
+              { img: './assets/std_sprites/chlamydia.png?v=398', w: 34, h: 23, delay: 0.11, travelDur: 0.36, pts: [[ -6, 468], [0, voY], [0, 250], [0, cervMidY], [  0, utMidY + 4]], ampX: 14, ampY: 14, fX: 2.0, fY: 2.4, ph: 4.8, tilt: 10 },
+              { img: './assets/std_sprites/chlamydia.png?v=398', w: 32, h: 22, delay: 0.14, travelDur: 0.30, pts: [[  6, 468], [0, voY], [0, 250], [  0, cervMidY + 4]], ampX: 10, ampY: 9, fX: 2.4, fY: 2.2, ph: 5.6, tilt: 11, clamp: 'cervix' }
+            ]
+          },
+          GonorrheaVideo: {
+            // Paired diplococci ascending from vaginal opening -> cervix -> uterus -> BOTH Fallopian tubes (PID pathway)
+            label: 'Gonorrhea',
+            haloFill: '#A855F7', haloStroke: '#6B21A8',
+            zones: ['cervix', 'uterus', 'tubes'],
+            labelPos: { x: -175, y: 102, align: 'end', startTarget: [-6, voY], endTarget: [-44, utMidY + 6] },
+            sprites: [
+              // Left Fallopian tube
+              { img: './assets/std_sprites/gonorrhea.png?v=398',     w: 32, h: 32, delay: 0.00, travelDur: 0.50, pts: [[-10, 468], [0, voY], [0, 250], [0, cervMidY], [-12, utMidY + 12], [-34, utTopY + 26], tubePoint(-1, 0.25), tubePoint(-1, 0.62), tubePoint(-1, 0.85)], ampX: 7, ampY: 6, fX: 2.4, fY: 2.6, ph: 0.2, tilt: 14 },
+              { img: './assets/std_sprites/gonorrhea_alt.png?v=398', w: 28, h: 28, delay: 0.05, travelDur: 0.46, pts: [[ -4, 468], [0, voY], [0, 250], [0, cervMidY], [-10, utMidY + 10], [-32, utTopY + 24], tubePoint(-1, 0.22), tubePoint(-1, 0.44)], ampX: 7, ampY: 6, fX: 2.6, fY: 2.2, ph: 1.5, tilt: 13 },
+              // Right Fallopian tube
+              { img: './assets/std_sprites/gonorrhea.png?v=398',     w: 32, h: 32, delay: 0.03, travelDur: 0.50, pts: [[ 10, 468], [0, voY], [0, 250], [0, cervMidY], [ 12, utMidY + 12], [ 34, utTopY + 26], tubePoint( 1, 0.25), tubePoint( 1, 0.62), tubePoint( 1, 0.85)], ampX: 7, ampY: 6, fX: 2.3, fY: 2.5, ph: 2.7, tilt: 14 },
+              { img: './assets/std_sprites/gonorrhea_alt.png?v=398', w: 28, h: 28, delay: 0.08, travelDur: 0.46, pts: [[  4, 468], [0, voY], [0, 250], [0, cervMidY], [ 10, utMidY + 10], [ 32, utTopY + 24], tubePoint( 1, 0.22), tubePoint( 1, 0.44)], ampX: 7, ampY: 6, fX: 2.2, fY: 2.7, ph: 3.9, tilt: 13 },
+              // Uterine cavity & Cervix
+              { img: './assets/std_sprites/gonorrhea.png?v=398',     w: 31, h: 31, delay: 0.11, travelDur: 0.36, pts: [[ -6, 468], [0, voY], [0, 250], [0, cervMidY], [  0, utMidY + 4]], ampX: 14, ampY: 14, fX: 2.1, fY: 2.4, ph: 4.9, tilt: 12 },
+              { img: './assets/std_sprites/gonorrhea_alt.png?v=398', w: 28, h: 28, delay: 0.14, travelDur: 0.30, pts: [[  6, 468], [0, voY], [0, 250], [  0, cervMidY + 4]], ampX: 10, ampY: 9, fX: 2.5, fY: 2.1, ph: 5.8, tilt: 12, clamp: 'cervix' }
+            ]
+          },
+          SyphilisVideo: {
+            // Corkscrew spirochetes entering through the vulva, vaginal canal, and cervix (primary chancre sites)
+            label: 'Syphilis',
+            haloFill: '#F59E0B', haloStroke: '#B45309',
+            zones: ['vulva', 'vaginal_canal', 'cervix'],
+            labelPos: { x: -195, y: 262, align: 'end', startTarget: [-6, voY], endTarget: [-26, canalMidY + 4] },
+            sprites: [
+              { img: './assets/std_sprites/syphilis.png?v=398',     w: 54, h: 16, delay: 0.00, travelDur: 0.36, pts: [[ -8, 468], [0, voY], [0, 290], [0, 225], [  0, cervMidY + 12]], ampX: 10, ampY: 8,  fX: 2.8, fY: 2.2, ph: 0.2, tilt: 18, clamp: 'cervix' },
+              { img: './assets/std_sprites/syphilis_alt.png?v=398', w: 50, h: 15, delay: 0.05, travelDur: 0.32, pts: [[  8, 468], [0, voY], [0, 290], [-6, canalMidY - 12]], ampX: 11, ampY: 12, fX: 3.1, fY: 2.5, ph: 1.5, tilt: 20, clamp: 'canal' },
+              { img: './assets/std_sprites/syphilis.png?v=398',     w: 52, h: 16, delay: 0.09, travelDur: 0.28, pts: [[ -4, 468], [0, voY], [0, 286], [ 8, canalMidY + 26]], ampX: 11, ampY: 11, fX: 2.7, fY: 2.9, ph: 2.8, tilt: 18, clamp: 'canal' },
+              { img: './assets/std_sprites/syphilis_alt.png?v=398', w: 50, h: 15, delay: 0.13, travelDur: 0.22, pts: [[-10, 468], [0, voY], [-16, vulvaCY - 12]], ampX: 13, ampY: 14, fX: 2.5, fY: 2.3, ph: 4.1, tilt: 16, clamp: 'vulva' },
+              { img: './assets/std_sprites/syphilis.png?v=398',     w: 52, h: 16, delay: 0.16, travelDur: 0.22, pts: [[ 10, 468], [0, voY], [ 16, vulvaCY + 20]], ampX: 13, ampY: 12, fX: 2.8, fY: 2.1, ph: 5.3, tilt: 16, clamp: 'vulva' }
+            ]
+          },
+          HIVVideo: {
+            // Enters across mucosal tissue of the vulva/vaginal opening, vaginal canal, and cervix before entering the bloodstream
+            label: 'HIV',
+            haloFill: '#D946EF', haloStroke: '#86198F',
+            zones: ['vulva', 'vaginal_canal', 'cervix'],
+            labelPos: { x: -195, y: 262, align: 'end', startTarget: [-6, voY], endTarget: [-26, canalMidY + 6] },
+            sprites: [
+              { img: './assets/std_sprites/hiv.png?v=398',     w: 31, h: 31, delay: 0.00, travelDur: 0.36, pts: [[ -8, 468], [0, voY], [0, 288], [0, 220], [  0, cervMidY + 10]], ampX: 10, ampY: 8,  fX: 2.1, fY: 2.4, ph: 0.3, tilt: 12, clamp: 'cervix' },
+              { img: './assets/std_sprites/hiv_alt.png?v=398', w: 26, h: 26, delay: 0.04, travelDur: 0.32, pts: [[  8, 468], [0, voY], [0, 288], [-10, canalMidY - 12]], ampX: 11, ampY: 13, fX: 2.4, fY: 2.1, ph: 1.5, tilt: 14, clamp: 'canal' },
+              { img: './assets/std_sprites/hiv.png?v=398',     w: 29, h: 29, delay: 0.08, travelDur: 0.28, pts: [[  0, 468], [0, voY], [0, 288], [ 11, canalMidY + 26]], ampX: 11, ampY: 12, fX: 2.2, fY: 2.6, ph: 2.8, tilt: 12, clamp: 'canal' },
+              { img: './assets/std_sprites/hiv_alt.png?v=398', w: 26, h: 26, delay: 0.11, travelDur: 0.22, pts: [[-10, 468], [0, voY], [-22, vulvaCY - 14]], ampX: 13, ampY: 16, fX: 2.3, fY: 2.0, ph: 3.9, tilt: 13, clamp: 'vulva' },
+              { img: './assets/std_sprites/hiv.png?v=398',     w: 30, h: 30, delay: 0.14, travelDur: 0.22, pts: [[ 10, 468], [0, voY], [ 22, vulvaCY - 8]],  ampX: 13, ampY: 16, fX: 2.0, fY: 2.5, ph: 5.0, tilt: 11, clamp: 'vulva' },
+              { img: './assets/std_sprites/hiv_alt.png?v=398', w: 25, h: 25, delay: 0.17, travelDur: 0.22, pts: [[  2, 468], [0, voY], [  0, vulvaCY + 24]], ampX: 14, ampY: 12, fX: 2.5, fY: 2.3, ph: 5.9, tilt: 14, clamp: 'vulva' }
+            ]
+          }
+        };
 
-          // Entry path: swims upward from below the vulva straight into the vaginal opening (0, voY)
-          const startX = (si - 2) * 9;
-          const startY = 468;
-          const wiggleX = Math.sin(entryP * Math.PI * 3 + sp.phase) * 7 * (1 - entryP * 0.6);
-          const enterX = startX * (1 - entryP) + wiggleX;
-          const enterY = startY + (voY - startY) * entryP;
-
-          // Swimming path strictly inside the outer lips ellipse (labia majora & contents)
-          const orbitX = sp.homeX + Math.sin(swimTime * Math.PI * 2 * sp.freqX + sp.phase) * sp.ampX;
-          const orbitY = sp.homeY + Math.cos(swimTime * Math.PI * 2 * sp.freqY + sp.phase * 0.7) * sp.ampY;
-
-          // Softly keep inside outer lips ellipse so sprites never drift outside the vulva circle
-          let sx = enterX * (1 - spreadP) + orbitX * spreadP;
-          let sy = enterY * (1 - spreadP) + orbitY * spreadP;
-          if (spreadP > 0.05) {
-            const dxNorm = sx / 42;
-            const dyNorm = (sy - vulvaCY) / 54;
-            const distSq = dxNorm * dxNorm + dyNorm * dyNorm;
-            if (distSq > 1) {
-              const inv = 1 / Math.sqrt(distSq);
-              sx = sx * inv;
-              sy = vulvaCY + (sy - vulvaCY) * inv;
+        const cfg = STD_CONFIGS[activeStdVideoSeq];
+        if (cfg) {
+          // 1) Render soft pulsing dashed boundary halo(s) highlighting the exact anatomical region(s) affected
+          html += `<g class="pointer-events-none" opacity="${(zoneAlpha * 0.86).toFixed(2)}">`;
+          if (cfg.zones.includes('vulva')) {
+            html += `<ellipse cx="0" cy="${vulvaCY}" rx="${(66 * ringPulse).toFixed(1)}" ry="${(79 * ringPulse).toFixed(1)}" fill="${cfg.haloFill}" fill-opacity="0.11" stroke="${cfg.haloStroke}" stroke-width="2.4" stroke-dasharray="6,4" />`;
+          }
+          if (cfg.zones.includes('vaginal_canal')) {
+            const canalRx = 35 * ringPulse;
+            const canalRy = Math.max(54, (innerCanalBotY - innerCanalTopY) * 0.56) * ringPulse;
+            html += `<ellipse cx="0" cy="${canalMidY.toFixed(1)}" rx="${canalRx.toFixed(1)}" ry="${canalRy.toFixed(1)}" fill="${cfg.haloFill}" fill-opacity="0.10" stroke="${cfg.haloStroke}" stroke-width="2.3" stroke-dasharray="6,4" />`;
+          }
+          if (cfg.zones.includes('cervix')) {
+            html += `<ellipse cx="0" cy="${cervMidY.toFixed(1)}" rx="${(39 * ringPulse).toFixed(1)}" ry="${(34 * ringPulse).toFixed(1)}" fill="${cfg.haloFill}" fill-opacity="0.12" stroke="${cfg.haloStroke}" stroke-width="2.3" stroke-dasharray="5,4" />`;
+          }
+          if (cfg.zones.includes('uterus')) {
+            html += `<ellipse cx="${utSt.dx.toFixed(1)}" cy="${utMidY.toFixed(1)}" rx="${(62 * ringPulse).toFixed(1)}" ry="${(66 * ringPulse).toFixed(1)}" fill="${cfg.haloFill}" fill-opacity="0.09" stroke="${cfg.haloStroke}" stroke-width="2.3" stroke-dasharray="6,4" />`;
+          }
+          if (cfg.zones.includes('tubes')) {
+            for (const side of [-1, 1]) {
+              const t0 = tubePoint(side, 0.0);
+              const t1 = tubePoint(side, 0.35);
+              const t2 = tubePoint(side, 0.72);
+              const t3 = tubePoint(side, 0.96);
+              html += `<path d="M ${t0[0].toFixed(1)} ${t0[1].toFixed(1)} C ${t1[0].toFixed(1)} ${t1[1].toFixed(1)}, ${t2[0].toFixed(1)} ${t2[1].toFixed(1)}, ${t3[0].toFixed(1)} ${t3[1].toFixed(1)}" fill="none" stroke="${cfg.haloStroke}" stroke-opacity="0.58" stroke-width="2.6" stroke-dasharray="6,5" stroke-linecap="round" />`;
             }
           }
+          html += `</g>`;
 
-          const spriteAlpha = clamp01(localT / 0.06);
-          const rotDeg = Math.sin(normT * Math.PI * 10 + sp.phase) * sp.tilt;
-          const bobScale = 0.78 + 0.22 * entryP + Math.sin(normT * Math.PI * 8 + sp.phase) * 0.05;
-          const half = sp.size / 2;
+          // 2) Render each animated transparent STD cartoon sprite traveling smoothly into its target region & swimming playfully
+          html += `<g class="pointer-events-none" opacity="${fadeOutAlpha.toFixed(2)}">`;
+          for (let si = 0; si < cfg.sprites.length; si++) {
+            const sp = cfg.sprites[si];
+            const localT = normT - sp.delay;
+            if (localT <= 0) continue;
 
-          html += `
-            <g transform="translate(${sx.toFixed(1)}, ${sy.toFixed(1)}) rotate(${rotDeg.toFixed(1)}) scale(${bobScale.toFixed(3)})" opacity="${spriteAlpha.toFixed(2)}">
-              <image
-                href="./assets/cute_herpes_single_sprite.png?v=397"
-                x="${(-half).toFixed(1)}"
-                y="${(-half).toFixed(1)}"
-                width="${sp.size}"
-                height="${sp.size}"
-                preserveAspectRatio="xMidYMid meet"
-              />
-            </g>
-          `;
-        }
-        html += `</g>`;
+            const travelP = easeInOutSine(clamp01(localT / sp.travelDur));
+            const swimBlend = easeOutCubic(clamp01((localT - sp.travelDur * 0.78) / 0.14));
+            const swimTime = Math.max(0, localT - sp.travelDur * 0.75);
 
-        // Single clean temporary VidspecificLabel ("Genital Herpes") tracking smoothly from entry into the vulva area
-        const herpesLabelAlpha = clamp01(normT / 0.08) * fadeOutAlpha;
-        if (herpesLabelAlpha > 0.04) {
-          const shiftP = easeOutCubic(clamp01((normT - 0.18) / 0.18));
-          const lblTargetX = -6 + (-36 - -6) * shiftP;
-          const lblTargetY = (voY + 4) + ((vulvaCY + 4) - (voY + 4)) * shiftP;
-          activeVidspecificLabelsMarkup += renderVidspecificLabel({
-            labelX: -185,
-            labelY: 438,
-            targetX: lblTargetX,
-            targetY: lblTargetY,
-            text: 'Genital Herpes',
-            alpha: herpesLabelAlpha,
-            align: 'end'
-          });
+            const [baseX, baseY] = evalPath(sp.pts, travelP);
+            // Gentle wiggle while traveling + playful looping swim once settled in target zone
+            const travelWiggleX = Math.sin(travelP * Math.PI * 5 + sp.ph) * 6 * (1 - swimBlend);
+            const orbitDX = Math.sin(swimTime * Math.PI * 2 * sp.fX + sp.ph) * sp.ampX * swimBlend;
+            const orbitDY = Math.cos(swimTime * Math.PI * 2 * sp.fY + sp.ph * 0.7) * sp.ampY * swimBlend;
+
+            let sx = baseX + travelWiggleX + orbitDX;
+            let sy = baseY + orbitDY;
+
+            // Keep settled sprites neatly inside their home anatomical boundary
+            if (swimBlend > 0.15) {
+              if (sp.clamp === 'vulva') {
+                const dxN = sx / 42;
+                const dyN = (sy - vulvaCY) / 54;
+                const d2 = dxN * dxN + dyN * dyN;
+                if (d2 > 1) {
+                  const inv = 1 / Math.sqrt(d2);
+                  sx *= inv;
+                  sy = vulvaCY + (sy - vulvaCY) * inv;
+                }
+              } else if (sp.clamp === 'canal') {
+                sx = Math.max(-24, Math.min(24, sx));
+                sy = Math.max(innerCanalTopY + 4, Math.min(innerCanalBotY - 6, sy));
+              } else if (sp.clamp === 'cervix') {
+                const dxN = sx / 26;
+                const dyN = (sy - cervMidY) / 22;
+                const d2 = dxN * dxN + dyN * dyN;
+                if (d2 > 1) {
+                  const inv = 1 / Math.sqrt(d2);
+                  sx *= inv;
+                  sy = cervMidY + (sy - cervMidY) * inv;
+                }
+              }
+            }
+
+            const spriteAlpha = clamp01(localT / 0.06);
+            const rotDeg = Math.sin(normT * Math.PI * 10 + sp.ph) * sp.tilt;
+            const bobScale = 0.80 + 0.20 * Math.min(1, travelP * 1.4) + Math.sin(normT * Math.PI * 8 + sp.ph) * 0.05;
+
+            html += `
+              <g transform="translate(${sx.toFixed(1)}, ${sy.toFixed(1)}) rotate(${rotDeg.toFixed(1)}) scale(${bobScale.toFixed(3)})" opacity="${spriteAlpha.toFixed(2)}">
+                <image
+                  href="${sp.img}"
+                  x="${(-sp.w / 2).toFixed(1)}"
+                  y="${(-sp.h / 2).toFixed(1)}"
+                  width="${sp.w}"
+                  height="${sp.h}"
+                  preserveAspectRatio="xMidYMid meet"
+                />
+              </g>
+            `;
+          }
+          html += `</g>`;
+
+          // 3) Single clean temporary crimson VidspecificLabel showing just the STD's name
+          const stdLabelAlpha = clamp01(normT / 0.08) * fadeOutAlpha;
+          if (stdLabelAlpha > 0.04) {
+            const shiftP = easeOutCubic(clamp01((normT - 0.16) / 0.24));
+            const lp = cfg.labelPos;
+            const lblTargetX = lp.startTarget[0] + (lp.endTarget[0] - lp.startTarget[0]) * shiftP;
+            const lblTargetY = lp.startTarget[1] + (lp.endTarget[1] - lp.startTarget[1]) * shiftP;
+            activeVidspecificLabelsMarkup += renderVidspecificLabel({
+              labelX: lp.x,
+              labelY: lp.y,
+              targetX: lblTargetX,
+              targetY: lblTargetY,
+              text: cfg.label,
+              alpha: stdLabelAlpha,
+              align: lp.align
+            });
+          }
         }
       }
 
@@ -7087,7 +7296,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=397"
+              href="./assets/skin_symptoms/${assetFile}?v=398"
               x="-8.6"
               y="-8.6"
               width="17.2"

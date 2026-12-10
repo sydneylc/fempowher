@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'https://esm.sh/react@18.3.1';
-import { isRtlLanguage, cleanBackLabel } from '../data/translations.js?v=397';
+import { isRtlLanguage, cleanBackLabel } from '../data/translations.js?v=398';
 
 const h = React.createElement;
 
@@ -59,19 +59,19 @@ const CULTURAL_TERMS_KEY = [
 const BACKGROUND_LADAKH_PHOTOS = [
   {
     id: 'ladakh-1981',
-    src: './assets/tibet-ladakh/ladakh-bg-1981.jpg?v=397',
+    src: './assets/tibet-ladakh/ladakh-bg-1981.jpg?v=398',
     alt: 'Two Ladakhi women in traditional embroidered shawls and hats (1981)',
     pos: 'center 22%'
   },
   {
     id: 'leh-family-2011',
-    src: './assets/tibet-ladakh/ladakh-bg-leh-2011.jpg?v=397',
+    src: './assets/tibet-ladakh/ladakh-bg-leh-2011.jpg?v=398',
     alt: 'Ladakhi grandmother, mother, and child inside a traditional wooden home in Leh (2011)',
     pos: 'center 26%'
   },
   {
     id: 'ladakh-elder',
-    src: './assets/tibet-ladakh/ladakh-bg-valley.jpg?v=397',
+    src: './assets/tibet-ladakh/ladakh-bg-valley.jpg?v=398',
     alt: 'Ladakhi elder woman wearing turquoise beads and holding a prayer wheel',
     pos: 'center 24%'
   }
@@ -437,7 +437,7 @@ export default function LadakhTraditionalBirthPage1({
                 'div',
                 { style: { flex: 0.74985 }, className: 'min-w-0' },
                 h('img', {
-                  src: './assets/tibet-ladakh/anatomy-mentsekhang.jpg?v=397',
+                  src: './assets/tibet-ladakh/anatomy-mentsekhang.jpg?v=398',
                   alt: 'Classical Tibetan anatomical channel chart from Mentsekhang',
                   className: 'w-full h-auto block shadow-xl border border-[#FEACEC]/35'
                 })
@@ -446,7 +446,7 @@ export default function LadakhTraditionalBirthPage1({
                 'div',
                 { style: { flex: 0.78528 }, className: 'min-w-0' },
                 h('img', {
-                  src: './assets/tibet-ladakh/anatomy-poster.jpg?v=397',
+                  src: './assets/tibet-ladakh/anatomy-poster.jpg?v=398',
                   alt: 'Ancient Tibetan medicine anatomical poster',
                   className: 'w-full h-auto block shadow-xl border border-[#FEACEC]/35'
                 })
@@ -454,7 +454,7 @@ export default function LadakhTraditionalBirthPage1({
             ),
             // Bottom Row: Wide Horizontal ("Hamburger Way") Notes on Medicines from Roots & Nature
             h('img', {
-              src: './assets/tibet-ladakh/amchi-materia-medica.jpg?v=397',
+              src: './assets/tibet-ladakh/amchi-materia-medica.jpg?v=398',
               alt: 'Traditional Tibetan materia medica herbal healing manuscript showing medicinal roots and plants',
               className: 'w-full h-auto block shadow-xl border border-[#FEACEC]/35'
             }),
@@ -570,15 +570,15 @@ export default function LadakhTraditionalBirthPage1({
               },
               [
                 {
-                  src: './assets/tibet-ladakh/family-1-infant.jpg?v=397',
+                  src: './assets/tibet-ladakh/family-1-infant.jpg?v=398',
                   alt: 'Mother nursing infant'
                 },
                 {
-                  src: './assets/tibet-ladakh/family-2-children.jpg?v=397',
+                  src: './assets/tibet-ladakh/family-2-children.jpg?v=398',
                   alt: 'Mother holding two young children'
                 },
                 {
-                  src: './assets/tibet-ladakh/family-3-churning.jpg?v=397',
+                  src: './assets/tibet-ladakh/family-3-churning.jpg?v=398',
                   alt: 'Mother churning butter surrounded by children'
                 }
               ].map((imgObj, idx) =>

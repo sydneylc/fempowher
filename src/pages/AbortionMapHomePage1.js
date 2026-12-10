@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect, useMemo } from 'https://esm.sh/react@18.3.1';
-import { renderSubpageBackButton } from './PregnancyHomePage.js?v=399';
-import { isRtlLanguage } from '../data/translations.js?v=399';
+import { renderSubpageBackButton } from './PregnancyHomePage.js?v=400';
+import { isRtlLanguage } from '../data/translations.js?v=400';
 import {
   ABORTION_MAP_CANVAS_WIDTH,
   ABORTION_MAP_CANVAS_HEIGHT,
@@ -16,11 +16,11 @@ import {
   US_STATE_SVG_POLYGONS,
   CANADA_PROVINCE_SVG_POLYGONS,
   AUSTRALIA_STATE_SVG_POLYGONS
-} from '../data/abortionMapWorldData.js?v=399';
+} from '../data/abortionMapWorldData.js?v=400';
 import {
   UseWikiStateMap1,
   loadNaturalEarthVectorAtlas
-} from '../data/naturalEarthVectorLoader.js?v=399';
+} from '../data/naturalEarthVectorLoader.js?v=400';
 
 const h = React.createElement;
 

@@ -4274,7 +4274,7 @@
           html += `
             <g transform="translate(${sx.toFixed(1)}, ${sy.toFixed(1)}) rotate(${rotDeg.toFixed(1)}) scale(${bobScale.toFixed(3)})" opacity="${spriteAlpha.toFixed(2)}">
               <image
-                href="./assets/cute_herpes_single_sprite.png?v=396"
+                href="./assets/cute_herpes_single_sprite.png?v=397"
                 x="${(-half).toFixed(1)}"
                 y="${(-half).toFixed(1)}"
                 width="${sp.size}"
@@ -4286,29 +4286,19 @@
         }
         html += `</g>`;
 
-        // Temporary VidspecificLabels for Genital Herpes animation
-        const enterLabelAlpha = clamp01(normT / 0.08) * (1 - clamp01((normT - 0.24) / 0.10));
-        if (enterLabelAlpha > 0.04) {
+        // Single clean temporary VidspecificLabel ("Genital Herpes") tracking smoothly from entry into the vulva area
+        const herpesLabelAlpha = clamp01(normT / 0.08) * fadeOutAlpha;
+        if (herpesLabelAlpha > 0.04) {
+          const shiftP = easeOutCubic(clamp01((normT - 0.18) / 0.18));
+          const lblTargetX = -6 + (-36 - -6) * shiftP;
+          const lblTargetY = (voY + 4) + ((vulvaCY + 4) - (voY + 4)) * shiftP;
           activeVidspecificLabelsMarkup += renderVidspecificLabel({
             labelX: -185,
             labelY: 438,
-            targetX: -6,
-            targetY: voY + 4,
-            text: 'Enters at Vaginal Opening',
-            alpha: enterLabelAlpha,
-            align: 'end'
-          });
-        }
-
-        const hangOutLabelAlpha = clamp01((normT - 0.30) / 0.10) * fadeOutAlpha;
-        if (hangOutLabelAlpha > 0.04) {
-          activeVidspecificLabelsMarkup += renderVidspecificLabel({
-            labelX: -185,
-            labelY: 438,
-            targetX: -36,
-            targetY: vulvaCY + 4,
-            text: 'Stays in Vulva & Vaginal Area',
-            alpha: hangOutLabelAlpha,
+            targetX: lblTargetX,
+            targetY: lblTargetY,
+            text: 'Genital Herpes',
+            alpha: herpesLabelAlpha,
             align: 'end'
           });
         }
@@ -7097,7 +7087,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=396"
+              href="./assets/skin_symptoms/${assetFile}?v=397"
               x="-8.6"
               y="-8.6"
               width="17.2"

@@ -1,11 +1,11 @@
 import React from 'https://esm.sh/react@18.3.1';
-import { FlyerSTDstyleCartoonCaller1 } from './TrichomonasHomePage1.js?v=398';
+import { FlyerSTDstyleCartoonCaller1 } from './TrichomonasHomePage1.js?v=399';
 import {
   renderCleanWaterHydrationCartoonSvg,
   renderFistulaHealingRepairCartoonSvg,
   renderMaleBladderUrethraCartoonSvg,
   renderPregnantLadyHeadingIcon
-} from './FlyerCartoonIllustrations.js?v=398';
+} from './FlyerCartoonIllustrations.js?v=399';
 
 export default function FistulasHomePage1({
   onBack,
@@ -77,7 +77,7 @@ export default function FistulasHomePage1({
   return FlyerSTDstyleCartoonCaller1({
     pageId: 'FistulasHomePage1',
     title: tr('eduBtnFistulas', 'Fistulas'),
-    gifSrc: './assets/diseases-fistulas.gif?v=398',
+    gifSrc: './assets/diseases-fistulas.gif?v=399',
     bgGradient: 'linear-gradient(180deg, #ED2762 0%, #C7144A 100%)',
     bgColor: '#D91E55',
     titleTintColor: '#FFC7DC',

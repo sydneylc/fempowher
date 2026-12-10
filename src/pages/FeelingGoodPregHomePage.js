@@ -1,5 +1,5 @@
 import React, { useState } from 'https://esm.sh/react@18.3.1';
-import { renderSubpageBackButton, renderEducationIssueCards } from './PregnancyHomePage.js?v=395';
+import { renderSubpageBackButton, renderEducationIssueCards } from './PregnancyHomePage.js?v=396';
 
 const h = React.createElement;
 

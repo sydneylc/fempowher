@@ -1,7 +1,7 @@
 import React, { useState, useRef, useEffect } from 'https://esm.sh/react@18.3.1';
-import { renderSubpageBackButton } from './PregnancyHomePage.js?v=395';
-import { isRtlLanguage } from '../data/translations.js?v=395';
-import { InteractiveCycleFertilityWheel1 } from './FertilityAndMyCycleHomePage1.js?v=395';
+import { renderSubpageBackButton } from './PregnancyHomePage.js?v=396';
+import { isRtlLanguage } from '../data/translations.js?v=396';
+import { InteractiveCycleFertilityWheel1 } from './FertilityAndMyCycleHomePage1.js?v=396';
 import {
   CYCLE_PHASE_DEFINITIONS,
   FERTILITY_GREEN_OVERLAY_DEFINITION,
@@ -11,7 +11,7 @@ import {
   loadUserCycleCalendarState,
   saveUserCycleCalendarState,
   renderGearHeartIcon
-} from '../data/cycleCalendarData.js?v=395';
+} from '../data/cycleCalendarData.js?v=396';
 
 const h = React.createElement;
 

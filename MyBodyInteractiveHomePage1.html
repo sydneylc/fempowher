@@ -2715,7 +2715,9 @@
       first_period: 'FullMenstrualCycle',
       first_period_cycle_link: 'FullMenstrualCycle',
       menstruation_age: 'FullMenstrualCycle',
-      menstruation: 'FullMenstrualCycle'
+      menstruation: 'FullMenstrualCycle',
+      std_genital_herpes: 'GenitalHerpesVideo',
+      std_herpes: 'GenitalHerpesVideo'
     };
     window.PlugVideoIntoChoiceButton1 = PlugVideoIntoChoiceButton1;
 
@@ -2828,6 +2830,12 @@
 
       if (playBtn) {
         const isCurrentlyRunning = myBodyMapVideoState.isPlaying && !myBodyMapVideoState.isPaused;
+        const activeVidName = getActivePluggedVideoSequenceName();
+        const playLabel = activeVidName === 'GenitalHerpesVideo'
+          ? 'Play Genital Herpes Video on Anatomy Map'
+          : 'Play Full Menstrual Cycle Video on Anatomy Map';
+        playBtn.title = playLabel;
+        playBtn.setAttribute('aria-label', playLabel);
         playBtn.style.backgroundColor = isCurrentlyRunning ? '#FFE5EC' : 'rgba(255,255,255,0.95)';
         playBtn.style.boxShadow = isCurrentlyRunning ? '0 0 0 2px #9F133A' : '';
       }
@@ -2855,7 +2863,12 @@
       myBodyMapVideoState.lastTickTime = now;
 
       if (!myBodyMapVideoState.isPaused) {
-        const baseDurationSec = myBodyMapVideoState.activeSequence === 'FullMensesCycle' ? 9.2 : 12.2;
+        const baseDurationSec =
+          myBodyMapVideoState.activeSequence === 'GenitalHerpesVideo'
+            ? 8.8
+            : myBodyMapVideoState.activeSequence === 'FullMensesCycle'
+              ? 9.2
+              : 12.2;
         const speedMult = myBodyMapVideoState.isSlowHalfSpeed ? 0.5 : 1.0;
         myBodyMapVideoState.progress += (dt * speedMult) / baseDurationSec;
 
@@ -3518,9 +3531,14 @@
       // Inner uterine cavity enclosed by the extra-wide pillowy scalloped Option 2 Uterine Lining
       // If FullMenstrualCycle or FullMensesCycle video is actively playing, dynamically animate the uterine lining thickness across thickening -> peeling -> shedding!
       const isMapVideoActive = myBodyMapVideoState && myBodyMapVideoState.isPlaying;
+      const isMenstrualVideoActive = isMapVideoActive && (
+        myBodyMapVideoState.activeSequence === 'FullMenstrualCycle' ||
+        myBodyMapVideoState.activeSequence === 'FullMensesCycle'
+      );
+      const isHerpesVideoActive = isMapVideoActive && myBodyMapVideoState.activeSequence === 'GenitalHerpesVideo';
       let videoLiningBandOverride = null;
       let vidPThicken = 0, vidPPeel = 0, vidPFill = 0, vidPDrain = 0, vidPFadeOut = 0, vidPEggTravel = 0, vidPEggDisintegrate = 0, vidShowEggPhase = false;
-      if (isMapVideoActive) {
+      if (isMenstrualVideoActive) {
         const clamp01 = (v) => Math.max(0, Math.min(1, v));
         const normT = myBodyMapVideoState.progress;
         if (myBodyMapVideoState.activeSequence === 'FullMenstrualCycle') {
@@ -3933,12 +3951,12 @@
 
       // -----------------------------------------------------------------------
       // 13. LIVE INTERACTIVE ANATOMY MAP VIDEO LAYER:
-      //     FullMenstrualCycle (7-Part) & FullMensesCycle (5-Part)
-      //     Organic Surface-Tension Peeling Flaps + Gooey Metaball Liquid +
-      //     Unfertilized Egg Travel & Non-Latch Disintegration + VidspecificLabel Callouts
+      //     A) FullMenstrualCycle (7-Part) & FullMensesCycle (5-Part)
+      //     B) GenitalHerpesVideo: Cute transparent Genital Herpes sprites enter
+      //        at the vaginal opening and swim around inside the outer lips circle!
       // -----------------------------------------------------------------------
       let activeVidspecificLabelsMarkup = '';
-      if (isMapVideoActive) {
+      if (isMenstrualVideoActive) {
         const clamp01 = (v) => Math.max(0, Math.min(1, v));
         const normT = myBodyMapVideoState.progress;
         let cavityGooBlobs = '';
@@ -4173,6 +4191,126 @@
               align: 'start'
             });
           }
+        }
+      }
+
+      if (isHerpesVideoActive) {
+        const clamp01 = (v) => Math.max(0, Math.min(1, v));
+        const easeOutCubic = (v) => 1 - Math.pow(1 - clamp01(v), 3);
+        const normT = myBodyMapVideoState.progress;
+        const fadeOutAlpha = 1 - clamp01((normT - 0.88) / 0.12);
+        const vulvaRingAlpha = Math.min(1, normT * 5) * fadeOutAlpha;
+
+        // Soft animated boundary halo around the outer lips (labia_majora) circle to show where Genital Herpes stays
+        const ringPulse = 1 + Math.sin(normT * Math.PI * 10) * 0.025;
+        html += `
+          <g class="pointer-events-none" opacity="${(vulvaRingAlpha * 0.88).toFixed(2)}">
+            <ellipse
+              cx="0"
+              cy="${vulvaCY}"
+              rx="${(66 * ringPulse).toFixed(1)}"
+              ry="${(79 * ringPulse).toFixed(1)}"
+              fill="#22D3EE"
+              fill-opacity="0.11"
+              stroke="#0891B2"
+              stroke-width="2.4"
+              stroke-dasharray="6,4"
+            />
+          </g>
+        `;
+
+        // Five cute transparent Genital Herpes cartoon characters entering via the vaginal opening
+        // and swimming lazily inside the circle of the outer lips and its contents (labia majora/minora/opening)
+        const herpesSprites = [
+          { delay: 0.00, size: 34, homeX:   0, homeY: vulvaCY + 10, ampX: 16, ampY: 18, freqX: 2.0, freqY: 3.0, phase: 0.2, tilt: 12 },
+          { delay: 0.04, size: 28, homeX: -24, homeY: vulvaCY - 18, ampX: 14, ampY: 20, freqX: 2.5, freqY: 2.0, phase: 1.4, tilt: 14 },
+          { delay: 0.07, size: 30, homeX:  24, homeY: vulvaCY - 12, ampX: 15, ampY: 22, freqX: 2.0, freqY: 2.5, phase: 2.6, tilt: 11 },
+          { delay: 0.10, size: 25, homeX: -20, homeY: vulvaCY + 28, ampX: 14, ampY: 14, freqX: 3.0, freqY: 2.0, phase: 3.9, tilt: 15 },
+          { delay: 0.13, size: 26, homeX:  21, homeY: vulvaCY + 26, ampX: 13, ampY: 16, freqX: 2.5, freqY: 3.0, phase: 5.1, tilt: 13 }
+        ];
+
+        html += `<g class="pointer-events-none" opacity="${fadeOutAlpha.toFixed(2)}">`;
+        for (let si = 0; si < herpesSprites.length; si++) {
+          const sp = herpesSprites[si];
+          const localT = normT - sp.delay;
+          if (localT <= 0) continue;
+
+          const entryDur = 0.20;
+          const spreadDur = 0.14;
+          const entryP = easeOutCubic(clamp01(localT / entryDur));
+          const spreadP = easeOutCubic(clamp01((localT - entryDur) / spreadDur));
+          const swimTime = Math.max(0, localT - entryDur);
+
+          // Entry path: swims upward from below the vulva straight into the vaginal opening (0, voY)
+          const startX = (si - 2) * 9;
+          const startY = 468;
+          const wiggleX = Math.sin(entryP * Math.PI * 3 + sp.phase) * 7 * (1 - entryP * 0.6);
+          const enterX = startX * (1 - entryP) + wiggleX;
+          const enterY = startY + (voY - startY) * entryP;
+
+          // Swimming path strictly inside the outer lips ellipse (labia majora & contents)
+          const orbitX = sp.homeX + Math.sin(swimTime * Math.PI * 2 * sp.freqX + sp.phase) * sp.ampX;
+          const orbitY = sp.homeY + Math.cos(swimTime * Math.PI * 2 * sp.freqY + sp.phase * 0.7) * sp.ampY;
+
+          // Softly keep inside outer lips ellipse so sprites never drift outside the vulva circle
+          let sx = enterX * (1 - spreadP) + orbitX * spreadP;
+          let sy = enterY * (1 - spreadP) + orbitY * spreadP;
+          if (spreadP > 0.05) {
+            const dxNorm = sx / 42;
+            const dyNorm = (sy - vulvaCY) / 54;
+            const distSq = dxNorm * dxNorm + dyNorm * dyNorm;
+            if (distSq > 1) {
+              const inv = 1 / Math.sqrt(distSq);
+              sx = sx * inv;
+              sy = vulvaCY + (sy - vulvaCY) * inv;
+            }
+          }
+
+          const spriteAlpha = clamp01(localT / 0.06);
+          const rotDeg = Math.sin(normT * Math.PI * 10 + sp.phase) * sp.tilt;
+          const bobScale = 0.78 + 0.22 * entryP + Math.sin(normT * Math.PI * 8 + sp.phase) * 0.05;
+          const half = sp.size / 2;
+
+          html += `
+            <g transform="translate(${sx.toFixed(1)}, ${sy.toFixed(1)}) rotate(${rotDeg.toFixed(1)}) scale(${bobScale.toFixed(3)})" opacity="${spriteAlpha.toFixed(2)}">
+              <image
+                href="./assets/cute_herpes_single_sprite.png?v=396"
+                x="${(-half).toFixed(1)}"
+                y="${(-half).toFixed(1)}"
+                width="${sp.size}"
+                height="${sp.size}"
+                preserveAspectRatio="xMidYMid meet"
+              />
+            </g>
+          `;
+        }
+        html += `</g>`;
+
+        // Temporary VidspecificLabels for Genital Herpes animation
+        const enterLabelAlpha = clamp01(normT / 0.08) * (1 - clamp01((normT - 0.24) / 0.10));
+        if (enterLabelAlpha > 0.04) {
+          activeVidspecificLabelsMarkup += renderVidspecificLabel({
+            labelX: -185,
+            labelY: 438,
+            targetX: -6,
+            targetY: voY + 4,
+            text: 'Enters at Vaginal Opening',
+            alpha: enterLabelAlpha,
+            align: 'end'
+          });
+        }
+
+        const hangOutLabelAlpha = clamp01((normT - 0.30) / 0.10) * fadeOutAlpha;
+        if (hangOutLabelAlpha > 0.04) {
+          activeVidspecificLabelsMarkup += renderVidspecificLabel({
+            labelX: -185,
+            labelY: 438,
+            targetX: -36,
+            targetY: vulvaCY + 4,
+            text: 'Stays in Vulva & Vaginal Area',
+            alpha: hangOutLabelAlpha,
+            align: 'end'
+          });
         }
       }
 
@@ -6959,7 +7097,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=395"
+              href="./assets/skin_symptoms/${assetFile}?v=396"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -11323,9 +11461,12 @@
                       class="age-sketch-btn ${isAct ? 'active-age-btn' : ''} px-2.5 py-1.5 text-[11px] font-bold text-[#2B2235] text-left flex flex-col justify-center"
                       style="background-color: ${isAct ? '#FEACEC' : '#FFF5F8'};"
                     >
-                      <span class="flex items-center justify-between w-full">
+                      <span class="flex items-center justify-between gap-1.5 w-full">
                         <span>${trMyBodyPhrase(cBtn.label)}</span>
-                        <span>${isAct ? '✓' : '+'}</span>
+                        <span class="inline-flex items-center gap-1 shrink-0">
+                          ${isVideoCapableButton(cBtn) ? renderMiniVideoPlayBadgeSVG(cBtn.id) : ''}
+                          <span>${isAct ? '✓' : '+'}</span>
+                        </span>
                       </span>
                       ${cBtn.note ? `<span class="text-[9.5px] font-semibold text-[#9F133A] leading-tight mt-0.5">${trMyBodyPhrase(cBtn.note)}</span>` : ''}
                     </button>

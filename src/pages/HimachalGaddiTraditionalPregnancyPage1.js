@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'https://esm.sh/react@18.3.1';
-import { isRtlLanguage, cleanBackLabel } from '../data/translations.js?v=405';
+import { isRtlLanguage, cleanBackLabel } from '../data/translations.js?v=406';
 
 const h = React.createElement;
 
@@ -69,13 +69,13 @@ const CULTURAL_HERBAL_TERMS_KEY = [
 const BACKGROUND_GADDI_PHOTOS = [
   {
     id: 'mcleod-ganj-mother-child',
-    src: './assets/himachal-gaddi/gaddi-bg-1-mcleod-ganj.jpg?v=405',
+    src: './assets/himachal-gaddi/gaddi-bg-1-mcleod-ganj.jpg?v=406',
     alt: 'Woman and young child outside McLeod Ganj in Himachal Pradesh, India',
     pos: 'center 22%'
   },
   {
     id: 'dharamsala-gaddi-people',
-    src: './assets/himachal-gaddi/gaddi-bg-2-dharamsala.jpg?v=405',
+    src: './assets/himachal-gaddi/gaddi-bg-2-dharamsala.jpg?v=406',
     alt: 'Gaddi people in Dharamsala, Himachal Pradesh carrying woven baskets of mountain greens',
     pos: 'center 34%'
   }
@@ -738,7 +738,7 @@ export default function HimachalGaddiTraditionalPregnancyPage1({
                 className: 'w-full md:w-[310px] lg:w-[345px] shrink-0'
               },
               h('img', {
-                src: './assets/himachal-gaddi/gaddi-side-family.jpg?v=405',
+                src: './assets/himachal-gaddi/gaddi-side-family.jpg?v=406',
                 alt: 'Gaddi woman in traditional wool dress and blue headscarf standing on a Himachal Pradesh hillside path with children and a white mountain dog',
                 className: 'w-full h-auto block shadow-2xl border border-[#FDBA74]/45'
               })
@@ -938,7 +938,7 @@ export default function HimachalGaddiTraditionalPregnancyPage1({
             'figure',
             { id: 'GaddiAyurvedicHerbsPhoto1', className: 'pt-3 space-y-2.5 max-w-[740px]' },
             h('img', {
-              src: './assets/himachal-gaddi/ayurvedic-herbs.jpg?v=405',
+              src: './assets/himachal-gaddi/ayurvedic-herbs.jpg?v=406',
               alt: 'Metal bowls filled with dried Ayurvedic herbs, harad fruits, roots, seeds, and spices',
               className: 'w-full h-auto block shadow-2xl border border-[#FDBA74]/45'
             }),

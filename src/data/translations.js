@@ -588,6 +588,9 @@ export function inferLanguageNameFromNationAndRegion(nationInput = '', regionInp
   if (combined.includes('nepal') || combined.includes('kathmandu')) {
     return { displayName: 'Nepali (नेपाली)', uiCode: 'hi'};
   }
+  if (combined.includes('timor') || combined.includes('dili')) {
+    return { displayName: 'Tetum (Tetun)', uiCode: 'en' };
+  }
   if (combined.includes('myanmar') || combined.includes('burma') || combined.includes('yangon') || combined.includes('mandalay')) {
     return { displayName: 'Burmese (မြန်မာဘာသာ)', uiCode: 'en'};
   }
@@ -607,51 +610,61 @@ export function inferLanguageNameFromNationAndRegion(nationInput = '', regionInp
   return { displayName: 'English', uiCode: 'en'};
 }
 
-// Map any written/custom language string back to the closest UI translation code
+// Map a written language string to a built-in static UI_TEXT code ONLY when it is actually that language
+// (Never substitute a colonial or neighboring language like Portuguese for Tetum, Russian for Ukrainian,
+// Hindi for Marathi/Nepali, etc. — let real native translation handle those via mapWrittenLanguageToTranslateTarget!)
 export function mapWrittenLanguageToUiCode(writtenLang = '') {
   const s = writtenLang.toLowerCase().trim();
   if (!s || s === 'english' || s.startsWith('english ')) return 'en';
-  if (s.includes('chin') || s.includes('mandarin') || s.includes('manderin') || s.includes('canton') || s.includes('中文') || s.includes('汉语') || s.includes('粵語') || s.includes('hokkien') || s.includes('hakka') || s.includes('tibet')) return 'zh';
-  if (/\bdari\b/.test(s) || s.includes('دری') || s.includes('hazaragi') || s.includes('هزارگی') || s.includes('aimaq')) return 'prs';
-  if (s.includes('persian') || s.includes('farsi') || s.includes('فارسی') || s.includes('tajik') || s.includes('тоҷик') || /\btat\b/.test(s) || s.includes('luri') || s.includes('gilaki') || s.includes('mazanderani')) return 'fa';
-  if (s.includes('hindi') || s.includes('हिन्दी') || s.includes('हिंदी') || s.includes('garhwal') || s.includes('kumaon') || s.includes('bhojpuri') || s.includes('maithili') || s.includes('magahi') || s.includes('chhattisgarhi') || s.includes('rajasthani') || s.includes('marwari') || s.includes('awadhi') || s.includes('bundeli') || s.includes('dogri') || s.includes('pahari') || s.includes('nepal') || s.includes('marathi') || s.includes('gujarat') || s.includes('konkani') || s.includes('sanskrit')) return 'hi';
+  if (s.includes('mandarin') || s.includes('manderin') || s.includes('canton') || s.includes('中文') || s.includes('汉语') || s.includes('粵語') || s.startsWith('chinese')) return 'zh';
+  if (/\bdari\b/.test(s) || s.includes('دری')) return 'prs';
+  if (s.includes('persian') || s.includes('farsi') || s.includes('فارسی')) return 'fa';
+  if (s.includes('hindi') || s.includes('हिन्दी') || s.includes('हिंदी')) return 'hi';
   if (s.includes('rohingya') || s.includes('ruáingga') || s.includes('𐴌𐴗')) return 'rhg';
-  if (s.includes('bangla') || s.includes('bengal') || s.includes('বাংলা') || s.includes('sylhet') || s.includes('chittagon') || s.includes('chakma') || s.includes('assam')) return 'bn';
-  if (s.includes('somal') || s.includes('maay')) return 'so';
-  if (s.includes('arab') || s.includes('عرب') || s.includes('darija') || s.includes('hassaniya')) return 'ar';
-  if (s.includes('baloch') || s.includes('بلوچ') || s.includes('brahui')) return 'bal';
-  if (s.includes('pasht') || s.includes('پښتو') || s.includes('pakhtun') || s.includes('pamiri') || s.includes('wakhi') || s.includes('nuristani') || s.includes('pashayi')) return 'ps';
-  if (s.includes('urdu') || s.includes('اردو') || s.includes('punjab') || s.includes('sindh') || s.includes('saraiki') || s.includes('kashmir') || s.includes('hindko') || s.includes('shina') || s.includes('balti') || s.includes('khowar') || s.includes('burushaski')) return 'ur';
-  if (s.includes('span') || s.includes('español') || s.includes('quechua') || s.includes('maya') || s.includes('zapotec') || s.includes('nahuatl') || s.includes('guarani') || s.includes('aymara') || s.includes('catalan') || s.includes('galician')) return 'es';
-  if (s.includes('french') || s.includes('français') || s.includes('creole') || s.includes('kreyòl') || s.includes('wolof') || s.includes('bambara') || s.includes('dioula') || s.includes('moore') || s.includes('fon') || s.includes('lingala') || s.includes('fula') || s.includes('peul')) return 'fr';
-  if (s.includes('portug') || s.includes('português') || s.includes('umbundu') || s.includes('kimbundu') || s.includes('kikongo') || s.includes('chokwe') || s.includes('tetum')) return 'pt';
-  if (s.includes('russ') || s.includes('русск') || s.includes('belarus') || s.includes('ukrain') || s.includes('kazakh') || s.includes('kyrgyz') || s.includes('yakut') || s.includes('buryat') || s.includes('tuvan') || s.includes('chechen')) return 'ru';
-  if (s.includes('uzbek') || s.includes('oʻzbek') || s.includes("o'zbek") || s.includes('ўзбек') || s.includes('karakalpak')) return 'uz';
-  if (s.includes('turk') || s.includes('türkçe') || s.includes('azeri') || s.includes('azərbaycan')) return 'tr';
+  if (s.includes('bangla') || s.includes('bengal') || s.includes('বাংলা')) return 'bn';
+  if (s.includes('somal')) return 'so';
+  if (s.includes('arab') || s.includes('عرب')) return 'ar';
+  if (s.includes('baloch') || s.includes('بلوچ')) return 'bal';
+  if (s.includes('pasht') || s.includes('پښتو')) return 'ps';
+  if (s.includes('urdu') || s.includes('اردو')) return 'ur';
+  if (s.includes('span') || s.includes('español')) return 'es';
+  if (s.includes('french') || s.includes('français')) return 'fr';
+  if (s.includes('portug') || s.includes('português')) return 'pt';
+  if (s.includes('russ') || s.includes('русск')) return 'ru';
+  if (s.includes('uzbek') || s.includes('oʻzbek') || s.includes("o'zbek") || s.includes('ўзбек')) return 'uz';
+  if (s.includes('turk') || s.includes('türkçe')) return 'tr';
   if (s.includes('mongol') || s.includes('монгол')) return 'mn';
   if (s.includes('kurd') || s.includes('کورد') || s.includes('kurmanji') || s.includes('sorani')) return 'ku';
-  if (s.includes('amhar') || s.includes('tigrin') || s.includes('ትግርኛ') || s.includes('oromo') || s.includes('afar') || s.includes('አማርኛ')) return 'am';
-  if (s.includes('swahili') || s.includes('kiswahili') || s.includes('luganda') || s.includes('kinyarwanda') || s.includes('kirundi') || s.includes('shona') || s.includes('zulu') || s.includes('xhosa') || s.includes('setswana') || s.includes('chichewa') || s.includes('hausa') || s.includes('yoruba') || s.includes('igbo')) return 'sw';
+  if (s.includes('amhar') || s.includes('አማርኛ')) return 'am';
+  if (s.includes('swahili') || s.includes('kiswahili')) return 'sw';
   return 'en';
 }
 
-// Maps any written language name to a Google Neural Translate target code for live translation of any of the 250+ world languages
+// Maps any written language name to its real native Google Neural Translate target code (never substituting an unrelated colonial/neighbor language)
 export function mapWrittenLanguageToTranslateTarget(writtenLang = '') {
   const s = writtenLang.toLowerCase().trim();
   if (!s || s === 'english' || s.startsWith('english')) return 'en';
+  if (s.includes('tetum') || s.includes('tetun')) return 'tet';
+  if (s.includes('tibet') || s.includes('བོད་')) return 'bo';
   if (s.includes('canton') || s.includes('粵語') || s.includes('traditional')) return 'zh-TW';
   if (s.includes('chin') || s.includes('mandarin') || s.includes('manderin') || s.includes('中文') || s.includes('汉语')) return 'zh-CN';
   if (/\bdari\b/.test(s) || s.includes('دری') || s.includes('hazaragi') || s.includes('persian') || s.includes('farsi') || s.includes('فارسی')) return 'fa';
   if (s.includes('pasht') || s.includes('پښتو')) return 'ps';
-  if (s.includes('hindi') || s.includes('हिन्दी') || s.includes('garhwal') || s.includes('kumaon')) return 'hi';
+  if (s.includes('hindi') || s.includes('हिन्दी') || s.includes('हिंदी')) return 'hi';
   if (s.includes('bhojpuri')) return 'bho';
   if (s.includes('maithili')) return 'mai';
+  if (s.includes('awadhi')) return 'awa';
+  if (s.includes('marwari') || s.includes('rajasthani')) return 'mwr';
+  if (s.includes('dogri')) return 'doi';
+  if (s.includes('konkani')) return 'gom';
+  if (s.includes('sanskrit')) return 'sa';
   if (s.includes('marathi') || s.includes('मराठी')) return 'mr';
   if (s.includes('gujarat') || s.includes('ગુજરાતી')) return 'gu';
   if (s.includes('punjab') || s.includes('پنجابی') || s.includes('ਪੰਜਾਬੀ')) return 'pa';
   if (s.includes('sindh') || s.includes('سنڌي')) return 'sd';
-  if (s.includes('urdu') || s.includes('اردو') || s.includes('baloch') || s.includes('saraiki') || s.includes('kashmir')) return 'ur';
-  if (s.includes('bangla') || s.includes('bengal') || s.includes('বাংলা') || s.includes('sylhet') || s.includes('rohingya')) return 'bn';
+  if (s.includes('baloch') || s.includes('بلوچ')) return 'bal';
+  if (s.includes('urdu') || s.includes('اردو')) return 'ur';
+  if (s.includes('bangla') || s.includes('bengal') || s.includes('বাংলা') || s.includes('rohingya')) return 'bn';
   if (s.includes('assam') || s.includes('অসমীয়া')) return 'as';
   if (s.includes('odia') || s.includes('ଓଡ଼ିଆ')) return 'or';
   if (s.includes('tamil') || s.includes('தமிழ்')) return 'ta';
@@ -665,11 +678,28 @@ export function mapWrittenLanguageToTranslateTarget(writtenLang = '') {
   if (s.includes('lao') || s.includes('ລາວ')) return 'lo';
   if (s.includes('thai') || s.includes('ไทย')) return 'th';
   if (s.includes('viet') || s.includes('tiếng việt')) return 'vi';
-  if (s.includes('indones') || s.includes('bahasa indonesia') || s.includes('javan')) return 'id';
+  if (s.includes('javan') || s.includes('basa jawa')) return 'jv';
+  if (s.includes('sundan') || s.includes('basa sunda')) return 'su';
+  if (s.includes('madurese')) return 'mad';
+  if (s.includes('minangkabau')) return 'min';
+  if (s.includes('balinese')) return 'ban';
+  if (s.includes('acehnese') || s.includes('acèh')) return 'ace';
+  if (s.includes('batak')) return 'bbc';
+  if (s.includes('indones') || s.includes('bahasa indonesia')) return 'id';
   if (s.includes('malay') || s.includes('melayu')) return 'ms';
-  if (s.includes('tagalog') || s.includes('filipino') || s.includes('cebuano') || s.includes('ilocano')) return 'tl';
-  if (s.includes('canton') || s.includes('粵語') || s.includes('traditional')) return 'zh-TW';
-  if (s.includes('chin') || s.includes('mandarin') || s.includes('中文') || s.includes('汉语')) return 'zh-CN';
+  if (s.includes('cebuano') || s.includes('bisaya')) return 'ceb';
+  if (s.includes('ilocano')) return 'ilo';
+  if (s.includes('hiligaynon') || s.includes('ilonggo')) return 'hil';
+  if (s.includes('waray')) return 'war';
+  if (s.includes('kapampangan')) return 'pam';
+  if (s.includes('bikol')) return 'bcl';
+  if (s.includes('tagalog') || s.includes('filipino')) return 'tl';
+  if (s.includes('tok pisin')) return 'tpi';
+  if (s.includes('hawaiian') || s.includes('ʻōlelo hawaiʻi')) return 'haw';
+  if (s.includes('māori') || s.includes('maori')) return 'mi';
+  if (s.includes('samoan')) return 'sm';
+  if (s.includes('tongan')) return 'to';
+  if (s.includes('fijian')) return 'fj';
   if (s.includes('uyghur') || s.includes('ئۇيغۇر')) return 'ug';
   if (s.includes('korean') || s.includes('한국어')) return 'ko';
   if (s.includes('japan') || s.includes('日本語')) return 'ja';
@@ -690,17 +720,39 @@ export function mapWrittenLanguageToTranslateTarget(writtenLang = '') {
   if (s.includes('amhar') || s.includes('አማርኛ')) return 'am';
   if (s.includes('tigrin') || s.includes('ትግርኛ')) return 'ti';
   if (s.includes('oromo')) return 'om';
+  if (s.includes('afar')) return 'aa';
   if (s.includes('somal') || s.includes('maay')) return 'so';
   if (s.includes('swahili') || s.includes('kiswahili')) return 'sw';
+  if (s.includes('luganda')) return 'lg';
+  if (s.includes('kinyarwanda')) return 'rw';
+  if (s.includes('kirundi')) return 'rn';
   if (s.includes('hausa')) return 'ha';
   if (s.includes('yoruba')) return 'yo';
   if (s.includes('igbo')) return 'ig';
   if (s.includes('zulu')) return 'zu';
   if (s.includes('xhosa')) return 'xh';
   if (s.includes('shona')) return 'sn';
+  if (s.includes('setswana')) return 'tn';
   if (s.includes('chichewa') || s.includes('nyanja')) return 'ny';
-  if (s.includes('kinyarwanda')) return 'rw';
   if (s.includes('malagasy')) return 'mg';
+  if (s.includes('wolof')) return 'wo';
+  if (s.includes('bambara')) return 'bm';
+  if (s.includes('lingala')) return 'ln';
+  if (s.includes('fon')) return 'fon';
+  if (s.includes('fula') || s.includes('peul')) return 'ff';
+  if (s.includes('quechua')) return 'qu';
+  if (s.includes('guarani')) return 'gn';
+  if (s.includes('aymara')) return 'ay';
+  if (s.includes('nahuatl')) return 'nhe';
+  if (s.includes('maya')) return 'yua';
+  if (s.includes('catalan')) return 'ca';
+  if (s.includes('galician')) return 'gl';
+  if (s.includes('belarus')) return 'be';
+  if (s.includes('tatar')) return 'tt';
+  if (s.includes('tuvan')) return 'tyv';
+  if (s.includes('buryat')) return 'bua';
+  if (s.includes('chechen')) return 'ce';
+  if (s.includes('yakut')) return 'sah';
   if (s.includes('russ') || s.includes('русск')) return 'ru';
   if (s.includes('ukrain') || s.includes('україн')) return 'uk';
   if (s.includes('pol') || s.includes('polski')) return 'pl';

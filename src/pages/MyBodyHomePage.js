@@ -1,6 +1,6 @@
 import React, { useRef, useState, useEffect } from 'https://esm.sh/react@18.3.1';
-import { renderSubpageBackButton } from './PregnancyHomePage.js?v=406';
-import { renderGearHeartIcon } from '../data/cycleCalendarData.js?v=406';
+import { renderSubpageBackButton } from './PregnancyHomePage.js?v=407';
+import { renderGearHeartIcon } from '../data/cycleCalendarData.js?v=407';
 
 const h = React.createElement;
 
@@ -34,7 +34,7 @@ export default function MyBodyHomePage({
   }, []);
 
   const activeLangCode =
-    (UserLanguageChoice1 && typeof UserLanguageChoice1 === 'object' && UserLanguageChoice1.code) ||
+    (UserLanguageChoice1 && typeof UserLanguageChoice1 === 'object' && (UserLanguageChoice1.translateTarget || UserLanguageChoice1.code)) ||
     lang ||
     'en';
 
@@ -73,6 +73,7 @@ export default function MyBodyHomePage({
     uk: 'Мої налаштування',
     nl: 'Mijn instellingen',
     id: 'Pengaturan Saya',
+    tet: 'Ha’u-nia Konfigurasaun',
     ht: 'Anviwònman Mwen',
     tpi: 'Ol Seting Bilong Mi',
     ku: 'Mîhengên Min',
@@ -232,7 +233,7 @@ export default function MyBodyHomePage({
     // Embedded MyBodyInteractiveHomePage1.html
     h('iframe', {
       ref: iframeRef,
-      src: './MyBodyInteractiveHomePage1.html?v=406&old=218',
+      src: './MyBodyInteractiveHomePage1.html?v=407&old=218',
       title: tr('eduBtnMyBody', 'My Body'),
       className: 'flex-1 w-full h-full border-0 bg-white',
       style: { backgroundColor: '#ffffff' },

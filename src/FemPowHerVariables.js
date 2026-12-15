@@ -13,47 +13,47 @@ import {
   renderSmallScreenIconSvg,
   renderSubpageBackButton,
   renderEducationIssueCards
-} from './pages/PregnancyHomePage.js?v=411';
+} from './pages/PregnancyHomePage.js?v=412';
 
 import {
   IamPregALHomePageStyle
-} from './pages/PregnancyAfterLossHomePage.js?v=411';
+} from './pages/PregnancyAfterLossHomePage.js?v=412';
 
 import {
   FlyerSTDstyleCartoonCaller1
-} from './pages/TrichomonasHomePage1.js?v=411';
+} from './pages/TrichomonasHomePage1.js?v=412';
 
 import {
   UseWikiStateMap1,
   loadWorldAndSubdivisionsSvgData
-} from './data/naturalEarthVectorLoader.js?v=411';
+} from './data/naturalEarthVectorLoader.js?v=412';
 
 import {
   SmartSearchBtn1,
   findClosestGeoPlace,
   consumePendingEducationSubPage
-} from './pages/SmartSearchBtn1.js?v=411';
+} from './pages/SmartSearchBtn1.js?v=412';
 
 import {
   MyFutureHomePageButtons1
-} from './pages/FamilyPlanningHomePage1.js?v=411';
+} from './pages/FamilyPlanningHomePage1.js?v=412';
 
 import {
   renderFavoriteStarIcon,
   renderNeonPinkHeartLockIcon,
   loadProfileFavoritesState,
   saveProfileFavoritesState
-} from './pages/YourProfileHomePage1.js?v=411';
+} from './pages/YourProfileHomePage1.js?v=412';
 
 import {
   renderGearHeartIcon
-} from './data/cycleCalendarData.js?v=411';
+} from './data/cycleCalendarData.js?v=412';
 
 import {
   resolveUserNationVariables,
   getBeingAWomanContent,
   NATION_TO_DEMONYM_MAP
-} from './data/beingAWomanData.js?v=411';
+} from './data/beingAWomanData.js?v=412';
 
 // ============================================================================
 // MASTER CATALOG OF NAMED FEMPOWHER VARIABLES (For Reference & Prompting)

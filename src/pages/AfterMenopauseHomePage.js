@@ -1,5 +1,5 @@
 import React from 'https://esm.sh/react@18.3.1';
-import { renderEducationIssueCards, renderSubpageBackButton } from './PregnancyHomePage.js?v=416';
+import { renderEducationIssueCards, renderSubpageBackButton } from './PregnancyHomePage.js?v=417';
 
 const h = React.createElement;
 

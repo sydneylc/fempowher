@@ -152,6 +152,76 @@
         font-size: 11px !important;
       }
     }
+
+    /* Animated Cervix Period Blood Flow (Up Close -> CERVIX tab Play/Pause animation) */
+    @keyframes fpwCervixBloodDrop1 {
+      0% { transform: translateY(-10px) scaleY(0.85); opacity: 0; }
+      18% { opacity: 0.96; }
+      78% { transform: translateY(20px) scaleY(1.18); opacity: 0.96; }
+      100% { transform: translateY(27px) scale(1.28, 0.72); opacity: 0; }
+    }
+    @keyframes fpwCervixBloodDrop2 {
+      0% { transform: translateY(-8px) scale(0.8); opacity: 0; }
+      20% { opacity: 0.95; }
+      82% { transform: translateY(21px) scale(1.08, 1.15); opacity: 0.95; }
+      100% { transform: translateY(26px) scale(1.22, 0.76); opacity: 0; }
+    }
+    @keyframes fpwCervixStreamPulse {
+      0%, 100% { transform: scaleX(0.92); opacity: 0.94; }
+      50% { transform: scaleX(1.14); opacity: 1; }
+    }
+    @keyframes fpwCervixPoolRipple {
+      0%, 100% { transform: scale(0.96, 0.95); }
+      50% { transform: scale(1.07, 1.06); }
+    }
+    @keyframes fpwCervixLipLeftOpen {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-1.35px); }
+    }
+    @keyframes fpwCervixLipRightOpen {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(1.35px); }
+    }
+    .fpw-cervix-drop-1 {
+      animation: fpwCervixBloodDrop1 1.85s ease-in infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation-play-state: paused;
+    }
+    .fpw-cervix-drop-2 {
+      animation: fpwCervixBloodDrop2 1.85s ease-in infinite 0.92s;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation-play-state: paused;
+    }
+    .fpw-cervix-stream-pulse {
+      animation: fpwCervixStreamPulse 1.85s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation-play-state: paused;
+    }
+    .fpw-cervix-pool-ripple {
+      animation: fpwCervixPoolRipple 1.85s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation-play-state: paused;
+    }
+    .fpw-cervix-lip-left {
+      animation: fpwCervixLipLeftOpen 1.85s ease-in-out infinite;
+      animation-play-state: paused;
+    }
+    .fpw-cervix-lip-right {
+      animation: fpwCervixLipRightOpen 1.85s ease-in-out infinite;
+      animation-play-state: paused;
+    }
+    .cervix-flow-playing .fpw-cervix-drop-1,
+    .cervix-flow-playing .fpw-cervix-drop-2,
+    .cervix-flow-playing .fpw-cervix-stream-pulse,
+    .cervix-flow-playing .fpw-cervix-pool-ripple,
+    .cervix-flow-playing .fpw-cervix-lip-left,
+    .cervix-flow-playing .fpw-cervix-lip-right {
+      animation-play-state: running;
+    }
   </style>
 </head>
 <body class="bg-white text-[var(--foreground,#2b2235)] antialiased p-4 md:p-6">
@@ -5129,11 +5199,11 @@
             zones: ['vulva'],
             labelPos: { x: -185, y: 438, align: 'end', startTarget: [-6, voY + 4], endTarget: [-36, vulvaCY + 4] },
             sprites: [
-              { img: './assets/cute_herpes_single_sprite.png?v=413', w: 34, h: 34, delay: 0.00, travelDur: 0.24, pts: [[-12, 468], [0, voY], [  0, vulvaCY + 10]], ampX: 15, ampY: 16, fX: 2.0, fY: 3.0, ph: 0.2, tilt: 12, clamp: 'vulva' },
-              { img: './assets/cute_herpes_single_sprite.png?v=413', w: 28, h: 28, delay: 0.04, travelDur: 0.24, pts: [[-6,  468], [0, voY], [-24, vulvaCY - 18]], ampX: 13, ampY: 18, fX: 2.5, fY: 2.0, ph: 1.4, tilt: 14, clamp: 'vulva' },
-              { img: './assets/cute_herpes_single_sprite.png?v=413', w: 30, h: 30, delay: 0.07, travelDur: 0.24, pts: [[ 4,  468], [0, voY], [ 24, vulvaCY - 12]], ampX: 14, ampY: 19, fX: 2.0, fY: 2.5, ph: 2.6, tilt: 11, clamp: 'vulva' },
-              { img: './assets/cute_herpes_single_sprite.png?v=413', w: 25, h: 25, delay: 0.10, travelDur: 0.24, pts: [[12,  468], [0, voY], [-20, vulvaCY + 26]], ampX: 13, ampY: 13, fX: 3.0, fY: 2.0, ph: 3.9, tilt: 15, clamp: 'vulva' },
-              { img: './assets/cute_herpes_single_sprite.png?v=413', w: 26, h: 26, delay: 0.13, travelDur: 0.24, pts: [[ 0,  468], [0, voY], [ 21, vulvaCY + 24]], ampX: 12, ampY: 15, fX: 2.5, fY: 3.0, ph: 5.1, tilt: 13, clamp: 'vulva' }
+              { img: './assets/cute_herpes_single_sprite.png?v=414', w: 34, h: 34, delay: 0.00, travelDur: 0.24, pts: [[-12, 468], [0, voY], [  0, vulvaCY + 10]], ampX: 15, ampY: 16, fX: 2.0, fY: 3.0, ph: 0.2, tilt: 12, clamp: 'vulva' },
+              { img: './assets/cute_herpes_single_sprite.png?v=414', w: 28, h: 28, delay: 0.04, travelDur: 0.24, pts: [[-6,  468], [0, voY], [-24, vulvaCY - 18]], ampX: 13, ampY: 18, fX: 2.5, fY: 2.0, ph: 1.4, tilt: 14, clamp: 'vulva' },
+              { img: './assets/cute_herpes_single_sprite.png?v=414', w: 30, h: 30, delay: 0.07, travelDur: 0.24, pts: [[ 4,  468], [0, voY], [ 24, vulvaCY - 12]], ampX: 14, ampY: 19, fX: 2.0, fY: 2.5, ph: 2.6, tilt: 11, clamp: 'vulva' },
+              { img: './assets/cute_herpes_single_sprite.png?v=414', w: 25, h: 25, delay: 0.10, travelDur: 0.24, pts: [[12,  468], [0, voY], [-20, vulvaCY + 26]], ampX: 13, ampY: 13, fX: 3.0, fY: 2.0, ph: 3.9, tilt: 15, clamp: 'vulva' },
+              { img: './assets/cute_herpes_single_sprite.png?v=414', w: 26, h: 26, delay: 0.13, travelDur: 0.24, pts: [[ 0,  468], [0, voY], [ 21, vulvaCY + 24]], ampX: 12, ampY: 15, fX: 2.5, fY: 3.0, ph: 5.1, tilt: 13, clamp: 'vulva' }
             ]
           },
           HepatitisBVideo: {
@@ -5144,11 +5214,11 @@
             zones: ['vulva'],
             labelPos: { x: -185, y: 438, align: 'end', startTarget: [-6, voY + 4], endTarget: [-36, vulvaCY + 4] },
             sprites: [
-              { img: './assets/std_sprites/hepatitis_b.png?v=413',     w: 34, h: 34, delay: 0.00, travelDur: 0.24, pts: [[-10, 468], [0, voY], [  2, vulvaCY + 8]],  ampX: 15, ampY: 16, fX: 2.0, fY: 2.8, ph: 0.4, tilt: 12, clamp: 'vulva' },
-              { img: './assets/std_sprites/hepatitis_b_alt.png?v=413', w: 28, h: 28, delay: 0.04, travelDur: 0.24, pts: [[ -4, 468], [0, voY], [-24, vulvaCY - 16]], ampX: 13, ampY: 18, fX: 2.4, fY: 2.1, ph: 1.7, tilt: 14, clamp: 'vulva' },
-              { img: './assets/std_sprites/hepatitis_b.png?v=413',     w: 30, h: 30, delay: 0.07, travelDur: 0.24, pts: [[  6, 468], [0, voY], [ 23, vulvaCY - 12]], ampX: 14, ampY: 18, fX: 2.1, fY: 2.6, ph: 2.9, tilt: 11, clamp: 'vulva' },
-              { img: './assets/std_sprites/hepatitis_b_alt.png?v=413', w: 26, h: 26, delay: 0.10, travelDur: 0.24, pts: [[ 12, 468], [0, voY], [-19, vulvaCY + 26]], ampX: 13, ampY: 13, fX: 2.8, fY: 2.0, ph: 4.1, tilt: 15, clamp: 'vulva' },
-              { img: './assets/std_sprites/hepatitis_b.png?v=413',     w: 27, h: 27, delay: 0.13, travelDur: 0.24, pts: [[  0, 468], [0, voY], [ 20, vulvaCY + 24]], ampX: 12, ampY: 14, fX: 2.4, fY: 2.9, ph: 5.3, tilt: 13, clamp: 'vulva' }
+              { img: './assets/std_sprites/hepatitis_b.png?v=414',     w: 34, h: 34, delay: 0.00, travelDur: 0.24, pts: [[-10, 468], [0, voY], [  2, vulvaCY + 8]],  ampX: 15, ampY: 16, fX: 2.0, fY: 2.8, ph: 0.4, tilt: 12, clamp: 'vulva' },
+              { img: './assets/std_sprites/hepatitis_b_alt.png?v=414', w: 28, h: 28, delay: 0.04, travelDur: 0.24, pts: [[ -4, 468], [0, voY], [-24, vulvaCY - 16]], ampX: 13, ampY: 18, fX: 2.4, fY: 2.1, ph: 1.7, tilt: 14, clamp: 'vulva' },
+              { img: './assets/std_sprites/hepatitis_b.png?v=414',     w: 30, h: 30, delay: 0.07, travelDur: 0.24, pts: [[  6, 468], [0, voY], [ 23, vulvaCY - 12]], ampX: 14, ampY: 18, fX: 2.1, fY: 2.6, ph: 2.9, tilt: 11, clamp: 'vulva' },
+              { img: './assets/std_sprites/hepatitis_b_alt.png?v=414', w: 26, h: 26, delay: 0.10, travelDur: 0.24, pts: [[ 12, 468], [0, voY], [-19, vulvaCY + 26]], ampX: 13, ampY: 13, fX: 2.8, fY: 2.0, ph: 4.1, tilt: 15, clamp: 'vulva' },
+              { img: './assets/std_sprites/hepatitis_b.png?v=414',     w: 27, h: 27, delay: 0.13, travelDur: 0.24, pts: [[  0, 468], [0, voY], [ 20, vulvaCY + 24]], ampX: 12, ampY: 14, fX: 2.4, fY: 2.9, ph: 5.3, tilt: 13, clamp: 'vulva' }
             ]
           },
           TrichomonasVideo: {
@@ -5158,12 +5228,12 @@
             zones: ['vulva', 'vaginal_canal'],
             labelPos: { x: -195, y: 262, align: 'end', startTarget: [-6, voY], endTarget: [-26, canalMidY + 8] },
             sprites: [
-              { img: './assets/std_sprites/trichomonas.png?v=413',     w: 44, h: 17, delay: 0.00, travelDur: 0.34, pts: [[-10, 468], [0, voY], [0, 290], [-10, 240], [  4, cervBotY + 18]], ampX: 14, ampY: 10, fX: 3.2, fY: 2.4, ph: 0.3, tilt: 18, clamp: 'canal' },
-              { img: './assets/std_sprites/trichomonas_alt.png?v=413', w: 38, h: 14, delay: 0.04, travelDur: 0.32, pts: [[  8, 468], [0, voY], [0, 290], [ 12, 250], [-11, canalMidY - 8]], ampX: 13, ampY: 14, fX: 3.0, fY: 2.8, ph: 1.5, tilt: 20, clamp: 'canal' },
-              { img: './assets/std_sprites/trichomonas.png?v=413',     w: 42, h: 16, delay: 0.08, travelDur: 0.30, pts: [[ -4, 468], [0, voY], [0, 290], [ -8, canalMidY + 24]], ampX: 14, ampY: 14, fX: 2.8, fY: 3.1, ph: 2.7, tilt: 16, clamp: 'canal' },
-              { img: './assets/std_sprites/trichomonas_alt.png?v=413', w: 38, h: 14, delay: 0.11, travelDur: 0.28, pts: [[ 10, 468], [0, voY], [0, 286], [ 12, innerCanalBotY - 16]], ampX: 12, ampY: 11, fX: 3.3, fY: 2.3, ph: 3.8, tilt: 18, clamp: 'canal' },
-              { img: './assets/std_sprites/trichomonas.png?v=413',     w: 40, h: 15, delay: 0.14, travelDur: 0.22, pts: [[-12, 468], [0, voY], [-18, vulvaCY - 6]], ampX: 15, ampY: 16, fX: 2.6, fY: 2.2, ph: 4.9, tilt: 15, clamp: 'vulva' },
-              { img: './assets/std_sprites/trichomonas_alt.png?v=413', w: 36, h: 13, delay: 0.17, travelDur: 0.22, pts: [[  4, 468], [0, voY], [ 18, vulvaCY + 16]], ampX: 14, ampY: 14, fX: 2.9, fY: 2.6, ph: 5.8, tilt: 16, clamp: 'vulva' }
+              { img: './assets/std_sprites/trichomonas.png?v=414',     w: 44, h: 17, delay: 0.00, travelDur: 0.34, pts: [[-10, 468], [0, voY], [0, 290], [-10, 240], [  4, cervBotY + 18]], ampX: 14, ampY: 10, fX: 3.2, fY: 2.4, ph: 0.3, tilt: 18, clamp: 'canal' },
+              { img: './assets/std_sprites/trichomonas_alt.png?v=414', w: 38, h: 14, delay: 0.04, travelDur: 0.32, pts: [[  8, 468], [0, voY], [0, 290], [ 12, 250], [-11, canalMidY - 8]], ampX: 13, ampY: 14, fX: 3.0, fY: 2.8, ph: 1.5, tilt: 20, clamp: 'canal' },
+              { img: './assets/std_sprites/trichomonas.png?v=414',     w: 42, h: 16, delay: 0.08, travelDur: 0.30, pts: [[ -4, 468], [0, voY], [0, 290], [ -8, canalMidY + 24]], ampX: 14, ampY: 14, fX: 2.8, fY: 3.1, ph: 2.7, tilt: 16, clamp: 'canal' },
+              { img: './assets/std_sprites/trichomonas_alt.png?v=414', w: 38, h: 14, delay: 0.11, travelDur: 0.28, pts: [[ 10, 468], [0, voY], [0, 286], [ 12, innerCanalBotY - 16]], ampX: 12, ampY: 11, fX: 3.3, fY: 2.3, ph: 3.8, tilt: 18, clamp: 'canal' },
+              { img: './assets/std_sprites/trichomonas.png?v=414',     w: 40, h: 15, delay: 0.14, travelDur: 0.22, pts: [[-12, 468], [0, voY], [-18, vulvaCY - 6]], ampX: 15, ampY: 16, fX: 2.6, fY: 2.2, ph: 4.9, tilt: 15, clamp: 'vulva' },
+              { img: './assets/std_sprites/trichomonas_alt.png?v=414', w: 36, h: 13, delay: 0.17, travelDur: 0.22, pts: [[  4, 468], [0, voY], [ 18, vulvaCY + 16]], ampX: 14, ampY: 14, fX: 2.9, fY: 2.6, ph: 5.8, tilt: 16, clamp: 'vulva' }
             ]
           },
           HPVVideo: {
@@ -5173,11 +5243,11 @@
             zones: ['vulva', 'cervix'],
             labelPos: { x: 192, y: 182, align: 'start', startTarget: [6, voY], endTarget: [24, cervMidY + 4] },
             sprites: [
-              { img: './assets/std_sprites/hpv.png?v=413', w: 40, h: 27, delay: 0.00, travelDur: 0.36, pts: [[ -8, 468], [0, voY], [0, 285], [-4, 215], [  0, cervMidY + 4]],  ampX: 8,  ampY: 7,  fX: 2.0, fY: 2.4, ph: 0.2, tilt: 10, clamp: 'cervix' },
-              { img: './assets/std_sprites/hpv.png?v=413', w: 34, h: 23, delay: 0.05, travelDur: 0.36, pts: [[  8, 468], [0, voY], [0, 285], [ 6, 215], [-16, cervMidY - 10]], ampX: 7,  ampY: 7,  fX: 2.2, fY: 2.0, ph: 1.6, tilt: 12, clamp: 'cervix' },
-              { img: './assets/std_sprites/hpv.png?v=413', w: 34, h: 23, delay: 0.09, travelDur: 0.36, pts: [[  0, 468], [0, voY], [0, 285], [-3, 215], [ 16, cervMidY - 6]],  ampX: 7,  ampY: 8,  fX: 2.1, fY: 2.3, ph: 2.9, tilt: 11, clamp: 'cervix' },
-              { img: './assets/std_sprites/hpv.png?v=413', w: 36, h: 24, delay: 0.12, travelDur: 0.22, pts: [[-10, 468], [0, voY], [-21, vulvaCY - 10]], ampX: 11, ampY: 14, fX: 2.0, fY: 2.2, ph: 4.1, tilt: 10, clamp: 'vulva' },
-              { img: './assets/std_sprites/hpv.png?v=413', w: 34, h: 23, delay: 0.15, travelDur: 0.22, pts: [[ 10, 468], [0, voY], [ 20, vulvaCY + 16]], ampX: 11, ampY: 13, fX: 2.3, fY: 1.9, ph: 5.3, tilt: 11, clamp: 'vulva' }
+              { img: './assets/std_sprites/hpv.png?v=414', w: 40, h: 27, delay: 0.00, travelDur: 0.36, pts: [[ -8, 468], [0, voY], [0, 285], [-4, 215], [  0, cervMidY + 4]],  ampX: 8,  ampY: 7,  fX: 2.0, fY: 2.4, ph: 0.2, tilt: 10, clamp: 'cervix' },
+              { img: './assets/std_sprites/hpv.png?v=414', w: 34, h: 23, delay: 0.05, travelDur: 0.36, pts: [[  8, 468], [0, voY], [0, 285], [ 6, 215], [-16, cervMidY - 10]], ampX: 7,  ampY: 7,  fX: 2.2, fY: 2.0, ph: 1.6, tilt: 12, clamp: 'cervix' },
+              { img: './assets/std_sprites/hpv.png?v=414', w: 34, h: 23, delay: 0.09, travelDur: 0.36, pts: [[  0, 468], [0, voY], [0, 285], [-3, 215], [ 16, cervMidY - 6]],  ampX: 7,  ampY: 8,  fX: 2.1, fY: 2.3, ph: 2.9, tilt: 11, clamp: 'cervix' },
+              { img: './assets/std_sprites/hpv.png?v=414', w: 36, h: 24, delay: 0.12, travelDur: 0.22, pts: [[-10, 468], [0, voY], [-21, vulvaCY - 10]], ampX: 11, ampY: 14, fX: 2.0, fY: 2.2, ph: 4.1, tilt: 10, clamp: 'vulva' },
+              { img: './assets/std_sprites/hpv.png?v=414', w: 34, h: 23, delay: 0.15, travelDur: 0.22, pts: [[ 10, 468], [0, voY], [ 20, vulvaCY + 16]], ampX: 11, ampY: 13, fX: 2.3, fY: 1.9, ph: 5.3, tilt: 11, clamp: 'vulva' }
             ]
           },
           ChlamydiaVideo: {
@@ -5188,14 +5258,14 @@
             labelPos: { x: -175, y: 102, align: 'end', startTarget: [-6, voY], endTarget: [-44, utMidY + 6] },
             sprites: [
               // Left Fallopian tube (outer ampulla & mid-isthmus)
-              { img: './assets/std_sprites/chlamydia.png?v=413', w: 36, h: 24, delay: 0.00, travelDur: 0.50, pts: [[-10, 468], [0, voY], [0, 250], [0, cervMidY], [-12, utMidY + 12], [-34, utTopY + 26], tubePoint(-1, 0.25), tubePoint(-1, 0.62), tubePoint(-1, 0.85)], ampX: 7, ampY: 6, fX: 2.2, fY: 2.5, ph: 0.3, tilt: 12 },
-              { img: './assets/std_sprites/chlamydia.png?v=413', w: 32, h: 22, delay: 0.05, travelDur: 0.46, pts: [[ -4, 468], [0, voY], [0, 250], [0, cervMidY], [-10, utMidY + 10], [-32, utTopY + 24], tubePoint(-1, 0.22), tubePoint(-1, 0.44)], ampX: 7, ampY: 6, fX: 2.5, fY: 2.1, ph: 1.4, tilt: 11 },
+              { img: './assets/std_sprites/chlamydia.png?v=414', w: 36, h: 24, delay: 0.00, travelDur: 0.50, pts: [[-10, 468], [0, voY], [0, 250], [0, cervMidY], [-12, utMidY + 12], [-34, utTopY + 26], tubePoint(-1, 0.25), tubePoint(-1, 0.62), tubePoint(-1, 0.85)], ampX: 7, ampY: 6, fX: 2.2, fY: 2.5, ph: 0.3, tilt: 12 },
+              { img: './assets/std_sprites/chlamydia.png?v=414', w: 32, h: 22, delay: 0.05, travelDur: 0.46, pts: [[ -4, 468], [0, voY], [0, 250], [0, cervMidY], [-10, utMidY + 10], [-32, utTopY + 24], tubePoint(-1, 0.22), tubePoint(-1, 0.44)], ampX: 7, ampY: 6, fX: 2.5, fY: 2.1, ph: 1.4, tilt: 11 },
               // Right Fallopian tube (outer ampulla & mid-isthmus)
-              { img: './assets/std_sprites/chlamydia.png?v=413', w: 36, h: 24, delay: 0.03, travelDur: 0.50, pts: [[ 10, 468], [0, voY], [0, 250], [0, cervMidY], [ 12, utMidY + 12], [ 34, utTopY + 26], tubePoint( 1, 0.25), tubePoint( 1, 0.62), tubePoint( 1, 0.85)], ampX: 7, ampY: 6, fX: 2.3, fY: 2.4, ph: 2.6, tilt: 12 },
-              { img: './assets/std_sprites/chlamydia.png?v=413', w: 32, h: 22, delay: 0.08, travelDur: 0.46, pts: [[  4, 468], [0, voY], [0, 250], [0, cervMidY], [ 10, utMidY + 10], [ 32, utTopY + 24], tubePoint( 1, 0.22), tubePoint( 1, 0.44)], ampX: 7, ampY: 6, fX: 2.1, fY: 2.6, ph: 3.7, tilt: 11 },
+              { img: './assets/std_sprites/chlamydia.png?v=414', w: 36, h: 24, delay: 0.03, travelDur: 0.50, pts: [[ 10, 468], [0, voY], [0, 250], [0, cervMidY], [ 12, utMidY + 12], [ 34, utTopY + 26], tubePoint( 1, 0.25), tubePoint( 1, 0.62), tubePoint( 1, 0.85)], ampX: 7, ampY: 6, fX: 2.3, fY: 2.4, ph: 2.6, tilt: 12 },
+              { img: './assets/std_sprites/chlamydia.png?v=414', w: 32, h: 22, delay: 0.08, travelDur: 0.46, pts: [[  4, 468], [0, voY], [0, 250], [0, cervMidY], [ 10, utMidY + 10], [ 32, utTopY + 24], tubePoint( 1, 0.22), tubePoint( 1, 0.44)], ampX: 7, ampY: 6, fX: 2.1, fY: 2.6, ph: 3.7, tilt: 11 },
               // Uterine cavity & Cervix
-              { img: './assets/std_sprites/chlamydia.png?v=413', w: 34, h: 23, delay: 0.11, travelDur: 0.36, pts: [[ -6, 468], [0, voY], [0, 250], [0, cervMidY], [  0, utMidY + 4]], ampX: 14, ampY: 14, fX: 2.0, fY: 2.4, ph: 4.8, tilt: 10 },
-              { img: './assets/std_sprites/chlamydia.png?v=413', w: 32, h: 22, delay: 0.14, travelDur: 0.30, pts: [[  6, 468], [0, voY], [0, 250], [  0, cervMidY + 4]], ampX: 10, ampY: 9, fX: 2.4, fY: 2.2, ph: 5.6, tilt: 11, clamp: 'cervix' }
+              { img: './assets/std_sprites/chlamydia.png?v=414', w: 34, h: 23, delay: 0.11, travelDur: 0.36, pts: [[ -6, 468], [0, voY], [0, 250], [0, cervMidY], [  0, utMidY + 4]], ampX: 14, ampY: 14, fX: 2.0, fY: 2.4, ph: 4.8, tilt: 10 },
+              { img: './assets/std_sprites/chlamydia.png?v=414', w: 32, h: 22, delay: 0.14, travelDur: 0.30, pts: [[  6, 468], [0, voY], [0, 250], [  0, cervMidY + 4]], ampX: 10, ampY: 9, fX: 2.4, fY: 2.2, ph: 5.6, tilt: 11, clamp: 'cervix' }
             ]
           },
           GonorrheaVideo: {
@@ -5206,14 +5276,14 @@
             labelPos: { x: -175, y: 102, align: 'end', startTarget: [-6, voY], endTarget: [-44, utMidY + 6] },
             sprites: [
               // Left Fallopian tube
-              { img: './assets/std_sprites/gonorrhea.png?v=413',     w: 32, h: 32, delay: 0.00, travelDur: 0.50, pts: [[-10, 468], [0, voY], [0, 250], [0, cervMidY], [-12, utMidY + 12], [-34, utTopY + 26], tubePoint(-1, 0.25), tubePoint(-1, 0.62), tubePoint(-1, 0.85)], ampX: 7, ampY: 6, fX: 2.4, fY: 2.6, ph: 0.2, tilt: 14 },
-              { img: './assets/std_sprites/gonorrhea_alt.png?v=413', w: 28, h: 28, delay: 0.05, travelDur: 0.46, pts: [[ -4, 468], [0, voY], [0, 250], [0, cervMidY], [-10, utMidY + 10], [-32, utTopY + 24], tubePoint(-1, 0.22), tubePoint(-1, 0.44)], ampX: 7, ampY: 6, fX: 2.6, fY: 2.2, ph: 1.5, tilt: 13 },
+              { img: './assets/std_sprites/gonorrhea.png?v=414',     w: 32, h: 32, delay: 0.00, travelDur: 0.50, pts: [[-10, 468], [0, voY], [0, 250], [0, cervMidY], [-12, utMidY + 12], [-34, utTopY + 26], tubePoint(-1, 0.25), tubePoint(-1, 0.62), tubePoint(-1, 0.85)], ampX: 7, ampY: 6, fX: 2.4, fY: 2.6, ph: 0.2, tilt: 14 },
+              { img: './assets/std_sprites/gonorrhea_alt.png?v=414', w: 28, h: 28, delay: 0.05, travelDur: 0.46, pts: [[ -4, 468], [0, voY], [0, 250], [0, cervMidY], [-10, utMidY + 10], [-32, utTopY + 24], tubePoint(-1, 0.22), tubePoint(-1, 0.44)], ampX: 7, ampY: 6, fX: 2.6, fY: 2.2, ph: 1.5, tilt: 13 },
               // Right Fallopian tube
-              { img: './assets/std_sprites/gonorrhea.png?v=413',     w: 32, h: 32, delay: 0.03, travelDur: 0.50, pts: [[ 10, 468], [0, voY], [0, 250], [0, cervMidY], [ 12, utMidY + 12], [ 34, utTopY + 26], tubePoint( 1, 0.25), tubePoint( 1, 0.62), tubePoint( 1, 0.85)], ampX: 7, ampY: 6, fX: 2.3, fY: 2.5, ph: 2.7, tilt: 14 },
-              { img: './assets/std_sprites/gonorrhea_alt.png?v=413', w: 28, h: 28, delay: 0.08, travelDur: 0.46, pts: [[  4, 468], [0, voY], [0, 250], [0, cervMidY], [ 10, utMidY + 10], [ 32, utTopY + 24], tubePoint( 1, 0.22), tubePoint( 1, 0.44)], ampX: 7, ampY: 6, fX: 2.2, fY: 2.7, ph: 3.9, tilt: 13 },
+              { img: './assets/std_sprites/gonorrhea.png?v=414',     w: 32, h: 32, delay: 0.03, travelDur: 0.50, pts: [[ 10, 468], [0, voY], [0, 250], [0, cervMidY], [ 12, utMidY + 12], [ 34, utTopY + 26], tubePoint( 1, 0.25), tubePoint( 1, 0.62), tubePoint( 1, 0.85)], ampX: 7, ampY: 6, fX: 2.3, fY: 2.5, ph: 2.7, tilt: 14 },
+              { img: './assets/std_sprites/gonorrhea_alt.png?v=414', w: 28, h: 28, delay: 0.08, travelDur: 0.46, pts: [[  4, 468], [0, voY], [0, 250], [0, cervMidY], [ 10, utMidY + 10], [ 32, utTopY + 24], tubePoint( 1, 0.22), tubePoint( 1, 0.44)], ampX: 7, ampY: 6, fX: 2.2, fY: 2.7, ph: 3.9, tilt: 13 },
               // Uterine cavity & Cervix
-              { img: './assets/std_sprites/gonorrhea.png?v=413',     w: 31, h: 31, delay: 0.11, travelDur: 0.36, pts: [[ -6, 468], [0, voY], [0, 250], [0, cervMidY], [  0, utMidY + 4]], ampX: 14, ampY: 14, fX: 2.1, fY: 2.4, ph: 4.9, tilt: 12 },
-              { img: './assets/std_sprites/gonorrhea_alt.png?v=413', w: 28, h: 28, delay: 0.14, travelDur: 0.30, pts: [[  6, 468], [0, voY], [0, 250], [  0, cervMidY + 4]], ampX: 10, ampY: 9, fX: 2.5, fY: 2.1, ph: 5.8, tilt: 12, clamp: 'cervix' }
+              { img: './assets/std_sprites/gonorrhea.png?v=414',     w: 31, h: 31, delay: 0.11, travelDur: 0.36, pts: [[ -6, 468], [0, voY], [0, 250], [0, cervMidY], [  0, utMidY + 4]], ampX: 14, ampY: 14, fX: 2.1, fY: 2.4, ph: 4.9, tilt: 12 },
+              { img: './assets/std_sprites/gonorrhea_alt.png?v=414', w: 28, h: 28, delay: 0.14, travelDur: 0.30, pts: [[  6, 468], [0, voY], [0, 250], [  0, cervMidY + 4]], ampX: 10, ampY: 9, fX: 2.5, fY: 2.1, ph: 5.8, tilt: 12, clamp: 'cervix' }
             ]
           },
           SyphilisVideo: {
@@ -5223,11 +5293,11 @@
             zones: ['vulva', 'vaginal_canal', 'cervix'],
             labelPos: { x: -195, y: 262, align: 'end', startTarget: [-6, voY], endTarget: [-26, canalMidY + 4] },
             sprites: [
-              { img: './assets/std_sprites/syphilis.png?v=413',     w: 54, h: 16, delay: 0.00, travelDur: 0.36, pts: [[ -8, 468], [0, voY], [0, 290], [0, 225], [  0, cervMidY + 12]], ampX: 10, ampY: 8,  fX: 2.8, fY: 2.2, ph: 0.2, tilt: 18, clamp: 'cervix' },
-              { img: './assets/std_sprites/syphilis_alt.png?v=413', w: 50, h: 15, delay: 0.05, travelDur: 0.32, pts: [[  8, 468], [0, voY], [0, 290], [-6, canalMidY - 12]], ampX: 11, ampY: 12, fX: 3.1, fY: 2.5, ph: 1.5, tilt: 20, clamp: 'canal' },
-              { img: './assets/std_sprites/syphilis.png?v=413',     w: 52, h: 16, delay: 0.09, travelDur: 0.28, pts: [[ -4, 468], [0, voY], [0, 286], [ 8, canalMidY + 26]], ampX: 11, ampY: 11, fX: 2.7, fY: 2.9, ph: 2.8, tilt: 18, clamp: 'canal' },
-              { img: './assets/std_sprites/syphilis_alt.png?v=413', w: 50, h: 15, delay: 0.13, travelDur: 0.22, pts: [[-10, 468], [0, voY], [-16, vulvaCY - 12]], ampX: 13, ampY: 14, fX: 2.5, fY: 2.3, ph: 4.1, tilt: 16, clamp: 'vulva' },
-              { img: './assets/std_sprites/syphilis.png?v=413',     w: 52, h: 16, delay: 0.16, travelDur: 0.22, pts: [[ 10, 468], [0, voY], [ 16, vulvaCY + 20]], ampX: 13, ampY: 12, fX: 2.8, fY: 2.1, ph: 5.3, tilt: 16, clamp: 'vulva' }
+              { img: './assets/std_sprites/syphilis.png?v=414',     w: 54, h: 16, delay: 0.00, travelDur: 0.36, pts: [[ -8, 468], [0, voY], [0, 290], [0, 225], [  0, cervMidY + 12]], ampX: 10, ampY: 8,  fX: 2.8, fY: 2.2, ph: 0.2, tilt: 18, clamp: 'cervix' },
+              { img: './assets/std_sprites/syphilis_alt.png?v=414', w: 50, h: 15, delay: 0.05, travelDur: 0.32, pts: [[  8, 468], [0, voY], [0, 290], [-6, canalMidY - 12]], ampX: 11, ampY: 12, fX: 3.1, fY: 2.5, ph: 1.5, tilt: 20, clamp: 'canal' },
+              { img: './assets/std_sprites/syphilis.png?v=414',     w: 52, h: 16, delay: 0.09, travelDur: 0.28, pts: [[ -4, 468], [0, voY], [0, 286], [ 8, canalMidY + 26]], ampX: 11, ampY: 11, fX: 2.7, fY: 2.9, ph: 2.8, tilt: 18, clamp: 'canal' },
+              { img: './assets/std_sprites/syphilis_alt.png?v=414', w: 50, h: 15, delay: 0.13, travelDur: 0.22, pts: [[-10, 468], [0, voY], [-16, vulvaCY - 12]], ampX: 13, ampY: 14, fX: 2.5, fY: 2.3, ph: 4.1, tilt: 16, clamp: 'vulva' },
+              { img: './assets/std_sprites/syphilis.png?v=414',     w: 52, h: 16, delay: 0.16, travelDur: 0.22, pts: [[ 10, 468], [0, voY], [ 16, vulvaCY + 20]], ampX: 13, ampY: 12, fX: 2.8, fY: 2.1, ph: 5.3, tilt: 16, clamp: 'vulva' }
             ]
           },
           HIVVideo: {
@@ -5237,12 +5307,12 @@
             zones: ['vulva', 'vaginal_canal', 'cervix'],
             labelPos: { x: -195, y: 262, align: 'end', startTarget: [-6, voY], endTarget: [-26, canalMidY + 6] },
             sprites: [
-              { img: './assets/std_sprites/hiv.png?v=413',     w: 31, h: 31, delay: 0.00, travelDur: 0.36, pts: [[ -8, 468], [0, voY], [0, 288], [0, 220], [  0, cervMidY + 10]], ampX: 10, ampY: 8,  fX: 2.1, fY: 2.4, ph: 0.3, tilt: 12, clamp: 'cervix' },
-              { img: './assets/std_sprites/hiv_alt.png?v=413', w: 26, h: 26, delay: 0.04, travelDur: 0.32, pts: [[  8, 468], [0, voY], [0, 288], [-10, canalMidY - 12]], ampX: 11, ampY: 13, fX: 2.4, fY: 2.1, ph: 1.5, tilt: 14, clamp: 'canal' },
-              { img: './assets/std_sprites/hiv.png?v=413',     w: 29, h: 29, delay: 0.08, travelDur: 0.28, pts: [[  0, 468], [0, voY], [0, 288], [ 11, canalMidY + 26]], ampX: 11, ampY: 12, fX: 2.2, fY: 2.6, ph: 2.8, tilt: 12, clamp: 'canal' },
-              { img: './assets/std_sprites/hiv_alt.png?v=413', w: 26, h: 26, delay: 0.11, travelDur: 0.22, pts: [[-10, 468], [0, voY], [-22, vulvaCY - 14]], ampX: 13, ampY: 16, fX: 2.3, fY: 2.0, ph: 3.9, tilt: 13, clamp: 'vulva' },
-              { img: './assets/std_sprites/hiv.png?v=413',     w: 30, h: 30, delay: 0.14, travelDur: 0.22, pts: [[ 10, 468], [0, voY], [ 22, vulvaCY - 8]],  ampX: 13, ampY: 16, fX: 2.0, fY: 2.5, ph: 5.0, tilt: 11, clamp: 'vulva' },
-              { img: './assets/std_sprites/hiv_alt.png?v=413', w: 25, h: 25, delay: 0.17, travelDur: 0.22, pts: [[  2, 468], [0, voY], [  0, vulvaCY + 24]], ampX: 14, ampY: 12, fX: 2.5, fY: 2.3, ph: 5.9, tilt: 14, clamp: 'vulva' }
+              { img: './assets/std_sprites/hiv.png?v=414',     w: 31, h: 31, delay: 0.00, travelDur: 0.36, pts: [[ -8, 468], [0, voY], [0, 288], [0, 220], [  0, cervMidY + 10]], ampX: 10, ampY: 8,  fX: 2.1, fY: 2.4, ph: 0.3, tilt: 12, clamp: 'cervix' },
+              { img: './assets/std_sprites/hiv_alt.png?v=414', w: 26, h: 26, delay: 0.04, travelDur: 0.32, pts: [[  8, 468], [0, voY], [0, 288], [-10, canalMidY - 12]], ampX: 11, ampY: 13, fX: 2.4, fY: 2.1, ph: 1.5, tilt: 14, clamp: 'canal' },
+              { img: './assets/std_sprites/hiv.png?v=414',     w: 29, h: 29, delay: 0.08, travelDur: 0.28, pts: [[  0, 468], [0, voY], [0, 288], [ 11, canalMidY + 26]], ampX: 11, ampY: 12, fX: 2.2, fY: 2.6, ph: 2.8, tilt: 12, clamp: 'canal' },
+              { img: './assets/std_sprites/hiv_alt.png?v=414', w: 26, h: 26, delay: 0.11, travelDur: 0.22, pts: [[-10, 468], [0, voY], [-22, vulvaCY - 14]], ampX: 13, ampY: 16, fX: 2.3, fY: 2.0, ph: 3.9, tilt: 13, clamp: 'vulva' },
+              { img: './assets/std_sprites/hiv.png?v=414',     w: 30, h: 30, delay: 0.14, travelDur: 0.22, pts: [[ 10, 468], [0, voY], [ 22, vulvaCY - 8]],  ampX: 13, ampY: 16, fX: 2.0, fY: 2.5, ph: 5.0, tilt: 11, clamp: 'vulva' },
+              { img: './assets/std_sprites/hiv_alt.png?v=414', w: 25, h: 25, delay: 0.17, travelDur: 0.22, pts: [[  2, 468], [0, voY], [  0, vulvaCY + 24]], ampX: 14, ampY: 12, fX: 2.5, fY: 2.3, ph: 5.9, tilt: 14, clamp: 'vulva' }
             ]
           }
         };
@@ -8638,23 +8708,26 @@
           },
           {
             id: 'underwear',
-            tabLabel: 'UNDERWEAR & PAD',
+            tabLabel: 'UNDERWEAR',
             subtitle: 'on my underwear.',
             color: '#9F133A',
             dotColor: '#FFCCE7',
-            calloutTitle: 'Normal Flow Color Shades',
-            calloutRedLine: 'Bright red, dark red, maroon & rusty brown are all healthy',
-            calloutExplanation: 'Seeing bright red on heavier days and darker red, maroon, or brownish shades at the start or end of your period is completely healthy. Blood simply turns darker the longer it takes to leave the uterus.',
+            calloutTitle: 'Period Blood',
+            calloutRedLine: 'Bright red, dark red, maroon & small soft clumps are normal',
+            calloutExplanation: 'Seeing bright red on heavier days, darker red or maroon at the start or end of your period, and small soft dark-maroon jelly clumps (clots smaller than a coin) on your underwear is completely healthy.',
             signs: [
               {
-                id: `${id}_underwear_pad`,
-                title: 'Normal Flow Color Shades',
-                redLine: 'Bright red, dark red, maroon & rusty brown are all healthy',
-                explanation: 'Seeing bright red on heavier days and darker red, maroon, or brownish shades at the start or end of your period is completely healthy. Blood simply turns darker the longer it takes to leave the uterus.',
+                id: `${id}_underwear_blood`,
+                title: 'Period Blood',
+                redLine: 'Bright red, dark red, maroon & small soft clumps are normal',
+                explanation: 'Seeing bright red on heavier days, darker red or maroon at the start or end of your period, and small soft dark-maroon jelly clumps (clots smaller than a coin) on your underwear is completely healthy.',
                 dotColor: '#FFCCE7',
                 dotBorderColor: '#D90429',
-                dotX: 34.5,
-                dotY: 34.0,
+                dotX: 27.6,
+                dotY: 45.2,
+                extraDots: [
+                  { dotX: 36.6, dotY: 30.8 }
+                ],
                 calloutX: 56.4,
                 calloutY: 18.2
               }
@@ -8666,19 +8739,19 @@
             subtitle: 'in my body.',
             color: '#7A0B2B',
             dotColor: '#FFCCE7',
-            calloutTitle: 'Cervix Letting Flow Pass',
-            calloutRedLine: 'Cervix softens and opens slightly so blood & lining glide out',
-            calloutExplanation: 'During your period, your cervix naturally softens and opens just a few millimeters so menstrual blood and tiny soft pieces of shed uterine lining can pass easily out of the uterus.',
+            calloutTitle: 'Cervix Opens Slightly',
+            calloutRedLine: 'Opens just a tiny bit so period blood flows into the vaginal canal',
+            calloutExplanation: 'During your period, your cervix softens and opens by just a few millimeters (a tiny bit) so period blood and shed uterine lining can glide out of the uterus and fall down into the vaginal canal.',
             signs: [
               {
                 id: `${id}_cervix_flow`,
-                title: 'Cervix Letting Flow Pass',
-                redLine: 'Cervix softens and opens slightly so blood & lining glide out',
-                explanation: 'During your period, your cervix naturally softens and opens just a few millimeters so menstrual blood and tiny soft pieces of shed uterine lining can pass easily out of the uterus.',
+                title: 'Cervix Opens Slightly',
+                redLine: 'Opens just a tiny bit so period blood flows into the vaginal canal',
+                explanation: 'During your period, your cervix softens and opens by just a few millimeters (a tiny bit) so period blood and shed uterine lining can glide out of the uterus and fall down into the vaginal canal.',
                 dotColor: '#FFCCE7',
                 dotBorderColor: '#D90429',
-                dotX: 34.0,
-                dotY: 35.5,
+                dotX: 32.0,
+                dotY: 27.5,
                 calloutX: 56.4,
                 calloutY: 18.2
               }
@@ -8699,8 +8772,16 @@
       isCalloutDropdownOpen: false,
       openSignIds: {},
       isFullScreen: false,
+      isCervixFlowPlaying: false,
       herpesVaginaStage: 'late' // 'early' | 'late' | 'healing'
     };
+
+    function toggleHowItLooksCervixFlowPlay(ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      howItLooksWidgetState.isCervixFlowPlaying = !howItLooksWidgetState.isCervixFlowPlaying;
+      renderHowItMayLookWidget();
+    }
+    window.toggleHowItLooksCervixFlowPlay = toggleHowItLooksCervixFlowPlay;
 
     function setHerpesVaginaStageLatch(stageKey, ev) {
       if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
@@ -8946,7 +9027,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=413"
+              href="./assets/skin_symptoms/${assetFile}?v=414"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -9011,6 +9092,39 @@
       `;
     }
 
+    function buildHowItLooksCervixPlayBtnHTML() {
+      const isPlaying = !!howItLooksWidgetState.isCervixFlowPlaying;
+      const btnTitle = trMyBodyPhrase(isPlaying ? 'Pause Cervix Blood Flow Animation' : 'Play Cervix Blood Flow Animation');
+      return `
+        <button
+          type="button"
+          id="HowItLooksCervixPlayButton1"
+          data-piece-name="HowItLooksCervixPlayButton1"
+          onclick="toggleHowItLooksCervixFlowPlay(event)"
+          title="${btnTitle}"
+          aria-label="${btnTitle}"
+          class="absolute top-3 right-14 sm:right-15 z-30 w-9 h-9 sm:w-10 sm:h-10 rounded-2xl border-2 border-[#D81159] ${
+            isPlaying ? 'bg-[#FFF0F6]' : 'bg-white/95 hover:bg-[#FFF0F6]'
+          } shadow-sm flex items-center justify-center cursor-pointer transition-transform active:scale-90"
+        >
+          ${
+            !isPlaying
+              ? `
+                <svg viewBox="0 0 100 100" class="w-5 h-5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <polygon points="34,22 78,50 34,78" fill="#D81159" stroke="#D81159" stroke-width="5" stroke-linejoin="round" />
+                </svg>
+              `
+              : `
+                <svg viewBox="0 0 100 100" class="w-5 h-5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="28" y="22" width="15" height="56" rx="4" fill="#D81159" />
+                  <rect x="57" y="22" width="15" height="56" rx="4" fill="#D81159" />
+                </svg>
+              `
+          }
+        </button>
+      `;
+    }
+
     function buildHowItLooksAnatomyStageSVG(condConfig, pageObj, selVaginaType, activeOuterHex, activeShadeHex, signsList) {
       // Every sign on the anatomy uses its condition's indicator circle color (Light Blue #DBEAFE with #64748B border for Genital Herpes across VAGINA, LIPS, and MALE ANATOMY!)
       const resolvedSigns = Array.isArray(signsList) && signsList.length
@@ -9020,15 +9134,14 @@
       const signMarkersAndLinesSvg = resolvedSigns.map(s => {
         const dotFill   = s.dotColor || condConfig.filterDotColor || '#DBEAFE';
         const dotBorder = s.dotBorderColor || condConfig.filterDotBorderColor || '#64748B';
-        const dx1 = s.dotX;
-        const dy1 = s.dotY;
         const dx2 = s.calloutX || 56.4;
         const dy2 = s.calloutY || 18.2;
-        return `
+        const allDots = [{ dotX: s.dotX, dotY: s.dotY }].concat(Array.isArray(s.extraDots) ? s.extraDots : []);
+        return allDots.map((d) => `
           <!-- Translucent Dotted Leader Line Pointing Directly to the Left Edge of the Sign Callout Box -->
           <line
-            x1="${dx1}"
-            y1="${dy1}"
+            x1="${d.dotX}"
+            y1="${d.dotY}"
             x2="${dx2}"
             y2="${dy2}"
             stroke="#141118"
@@ -9037,16 +9150,16 @@
             stroke-dasharray="1.4,1.6"
             stroke-linecap="round"
           />
-          <!-- Smaller Light-Blue Symptom Indication Circle Matching the Condition Filter Pill Dot -->
+          <!-- Symptom Indication Circle Matching the Condition Filter Pill Dot -->
           <circle
-            cx="${dx1}"
-            cy="${dy1}"
+            cx="${d.dotX}"
+            cy="${d.dotY}"
             r="1.15"
             fill="${dotFill}"
             stroke="${dotBorder}"
             stroke-width="0.48"
           />
-        `;
+        `).join('');
       }).join('');
 
       // Unified coordinate stage viewBox="0 0 100 66":
@@ -9212,20 +9325,100 @@
             <ellipse cx="-1.5" cy="-1.2" rx="1.2" ry="2.6" fill="#FFFFFF" fill-opacity="0.82" />
           `;
         } else if (['first_period', 'menstruation_age', 'menstruation', 'first_period_after_birth'].includes(condId)) {
-          // Menstruation / First Period: Soft sanitary pad inside underwear showing multicolored healthy blood shades (bright red, dark red, deep maroon, plus a small normal clot)
-          dischargeArt = `
-            <!-- Soft white winged sanitary pad resting on the underwear gusset -->
-            <path d="M -8 -16 C -8 -19, 8 -19, 8 -16 L 8 -4 C 13 -3, 14 4, 8 6 L 8 18 C 8 21, -8 21, -8 18 L -8 6 C -14 4, -13 -3, -8 -4 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="0.95" />
-            <ellipse cx="0" cy="1" rx="5.8" ry="15.2" fill="none" stroke="#E2E8F0" stroke-width="0.75" stroke-dasharray="2.2,1.6" />
-            <!-- Deep maroon outer slower-flow edge -->
-            <path d="M 0 -10.5 C 5.5 -9.5, 7 -1, 6.2 7.5 C 5.4 14.5, 2.8 17.5, -0.5 17.2 C -4.4 16.8, -6.4 10.5, -5.8 2.5 C -5.2 -4.8, -4.4 -10.5, 0 -10.5 Z" fill="#6B1228" fill-opacity="0.88" />
-            <!-- Dark red mid-flow layer -->
-            <path d="M -0.4 -8.2 C 4.2 -7.2, 5.2 -0.5, 4.6 6.8 C 4.0 12.2, 1.8 14.5, -0.6 14.2 C -3.4 13.8, -4.6 8.8, -4.2 2.2 C -3.8 -3.6, -3.2 -8.4, -0.4 -8.2 Z" fill="#A4161A" fill-opacity="0.92" />
-            <!-- Bright red fresh center -->
-            <path d="M 0.2 -5.0 C 2.8 -4.4, 3.4 0.5, 3.0 5.4 C 2.5 9.2, 1.0 10.6, -0.5 10.2 C -2.2 9.8, -3.0 6.2, -2.6 1.8 C -2.2 -2.2, -1.8 -5.2, 0.2 -5.0 Z" fill="#EF233C" fill-opacity="0.96" />
-            <!-- Small normal dark maroon clot -->
-            <ellipse cx="1.2" cy="4.2" rx="1.6" ry="1.15" transform="rotate(-18 1.2 4.2)" fill="#4A081A" />
-            <circle cx="-0.8" cy="-1.2" r="0.9" fill="#FFFFFF" fill-opacity="0.65" />
+          // Menstruation / First Period: ONE pair of flowery cotton underwear (NO pad!) matching the discharge floral brief,
+          // with layered multicolored period blood smear + a small dark chunky slug/snail-like blood clump on the right side of the smear!
+          return `
+            <svg viewBox="0 0 100 66" class="w-full h-full select-none overflow-visible block">
+              <defs>
+                <clipPath id="period-floral-uw-clip">
+                  <path d="M -21 -27 Q 0 -22.5 21 -27 C 15 -10, 9.5 -0.5, 9.5 1.5 C 9.5 13, 15.5 21, 22 27.5 Q 0 31.5 -22 27.5 C -15.5 21, -9.5 13, -9.5 1.5 C -9.5 -0.5, -15 -10, -21 -27 Z" />
+                </clipPath>
+                <pattern id="period-floral-uw-pattern" width="13" height="13" patternUnits="userSpaceOnUse">
+                  <rect width="13" height="13" fill="#FFF7EE" />
+                  <!-- Tiny coral-pink flower -->
+                  <g transform="translate(3.6, 3.6)">
+                    <ellipse cx="-2.0" cy="1.3" rx="1.4" ry="0.7" transform="rotate(-25 -2.0 1.3)" fill="#86C596" />
+                    <ellipse cx="2.0" cy="1.3" rx="1.3" ry="0.65" transform="rotate(28 2.0 1.3)" fill="#86C596" />
+                    <circle cx="0" cy="-1.4" r="1.15" fill="#F48FB1" />
+                    <circle cx="1.35" cy="-0.4" r="1.15" fill="#F48FB1" />
+                    <circle cx="0.85" cy="1.2" r="1.15" fill="#F48FB1" />
+                    <circle cx="-0.85" cy="1.2" r="1.15" fill="#F48FB1" />
+                    <circle cx="-1.35" cy="-0.4" r="1.15" fill="#F48FB1" />
+                    <circle cx="0" cy="0" r="0.85" fill="#FBBF24" />
+                  </g>
+                  <!-- Tiny soft lavender flower -->
+                  <g transform="translate(9.8, 9.4)">
+                    <ellipse cx="-1.8" cy="-1.1" rx="1.2" ry="0.6" transform="rotate(30 -1.8 -1.1)" fill="#7AB88B" />
+                    <circle cx="0" cy="-1.2" r="1.0" fill="#C4B5FD" />
+                    <circle cx="1.15" cy="-0.3" r="1.0" fill="#C4B5FD" />
+                    <circle cx="0.7" cy="1.0" r="1.0" fill="#C4B5FD" />
+                    <circle cx="-0.7" cy="1.0" r="1.0" fill="#C4B5FD" />
+                    <circle cx="-1.15" cy="-0.3" r="1.0" fill="#C4B5FD" />
+                    <circle cx="0" cy="0" r="0.75" fill="#FB923C" />
+                  </g>
+                  <circle cx="10.2" cy="2.6" r="0.6" fill="#F9A8D4" />
+                  <circle cx="2.6" cy="10.4" r="0.6" fill="#FDBA74" />
+                </pattern>
+              </defs>
+              <g transform="translate(31, 33) scale(0.98)">
+                <!-- Flowery cotton underwear silhouette (matches the discharge floral brief; NO pad!) -->
+                <path
+                  d="M -21 -27 Q 0 -22.5 21 -27 C 15 -10, 9.5 -0.5, 9.5 1.5 C 9.5 13, 15.5 21, 22 27.5 Q 0 31.5 -22 27.5 C -15.5 21, -9.5 13, -9.5 1.5 C -9.5 -0.5, -15 -10, -21 -27 Z"
+                  fill="url(#period-floral-uw-pattern)"
+                />
+                <g clip-path="url(#period-floral-uw-clip)">
+                  <!-- Soft inner cream gusset panel & pink dashed seams -->
+                  <rect x="-15" y="-12.5" width="30" height="27.5" fill="#FFFDF9" fill-opacity="0.72" />
+                  <path d="M -16 -12.5 Q 0 -11 16 -12.5" fill="none" stroke="#EC89A9" stroke-width="0.9" stroke-dasharray="2.2,1.6" />
+                  <path d="M -16 15 Q 0 13.5 16 15" fill="none" stroke="#EC89A9" stroke-width="0.9" stroke-dasharray="2.2,1.6" />
+                  <!-- Pastel pink leg trim -->
+                  <path d="M -20 -26 C -14 -10, -8.5 -0.5, -8.5 1.5 C -8.5 13, -14.5 21, -21 27" fill="none" stroke="#F9A8D4" stroke-width="1.6" />
+                  <path d="M 20 -26 C 14 -10, 8.5 -0.5, 8.5 1.5 C 8.5 13, 14.5 21, 21 27" fill="none" stroke="#F9A8D4" stroke-width="1.6" />
+                </g>
+                <!-- Crisp outer dark outline -->
+                <path
+                  d="M -21 -27 Q 0 -22.5 21 -27 C 15 -10, 9.5 -0.5, 9.5 1.5 C 9.5 13, 15.5 21, 22 27.5 Q 0 31.5 -22 27.5 C -15.5 21, -9.5 13, -9.5 1.5 C -9.5 -0.5, -15 -10, -21 -27 Z"
+                  fill="none"
+                  stroke="#2B2235"
+                  stroke-width="1.25"
+                  stroke-linejoin="round"
+                />
+
+                <!-- Layered Period Blood Smear directly on the floral cotton gusset -->
+                <g transform="translate(-0.8, 1.8)">
+                  <!-- Deep maroon outer slower-flow smear -->
+                  <path d="M -0.4 -11.5 C 4.2 -10.4, 5.8 -2.2, 5.2 5.8 C 4.6 12.2, 2.2 15.2, -1.0 14.8 C -4.6 14.4, -6.2 8.4, -5.6 1.2 C -5.0 -5.6, -4.0 -11.6, -0.4 -11.5 Z" fill="#6B1228" fill-opacity="0.88" />
+                  <!-- Dark red mid-flow smear -->
+                  <path d="M -0.8 -8.8 C 2.8 -7.8, 4.0 -1.2, 3.5 5.2 C 3.0 10.2, 1.0 12.2, -1.2 11.8 C -3.6 11.4, -4.6 6.8, -4.2 0.8 C -3.8 -4.4, -3.2 -9.0, -0.8 -8.8 Z" fill="#A4161A" fill-opacity="0.93" />
+                  <!-- Bright red fresh center smear -->
+                  <path d="M -0.6 -5.2 C 1.8 -4.6, 2.4 0.2, 2.0 4.6 C 1.6 7.8, 0.4 9.0, -1.0 8.6 C -2.4 8.2, -3.0 4.8, -2.6 1.0 C -2.2 -2.4, -2.0 -5.4, -0.6 -5.2 Z" fill="#EF233C" fill-opacity="0.96" />
+                  <ellipse cx="-1.2" cy="-1.2" rx="0.7" ry="1.6" fill="#FFFFFF" fill-opacity="0.45" />
+                </g>
+
+                <!-- Small Dark Chunky Blood Clump / Tiny Slug-Snail Shape on the Right Side of the Blood Smear -->
+                <g transform="translate(5.5, -2.2)">
+                  <!-- Dark maroon chunky jelly blood clump base (slug-like rounded body) -->
+                  <path
+                    d="M -2.2 1.8 C -2.6 -0.2, -1.2 -2.2, 0.8 -2.4 C 2.4 -2.5, 3.4 -1.0, 2.8 0.8 C 2.3 2.4, 0.4 3.4, -1.2 3.0 C -2.0 2.8, -2.1 2.4, -2.2 1.8 Z"
+                    fill="#3B0714"
+                    stroke="#22030A"
+                    stroke-width="0.55"
+                  />
+                  <!-- Coiled darker jelly-clot snail-swirl ridge on top -->
+                  <path
+                    d="M -0.8 1.2 C -1.2 -0.2, 0.0 -1.4, 1.2 -1.0 C 2.0 -0.7, 2.0 0.6, 1.1 1.2 C 0.3 1.7, -0.4 1.1, 0.2 0.3 C 0.6 -0.2, 1.1 0.1, 0.9 0.5"
+                    fill="none"
+                    stroke="#7F1D1D"
+                    stroke-width="0.65"
+                    stroke-linecap="round"
+                  />
+                  <!-- Glossy wet highlight sheen on the chunky clot -->
+                  <ellipse cx="-0.4" cy="-0.8" rx="0.75" ry="0.42" transform="rotate(-24 -0.4 -0.8)" fill="#FDA4AF" fill-opacity="0.78" />
+                  <circle cx="1.5" cy="0.6" r="0.38" fill="#FFE4E6" fill-opacity="0.65" />
+                </g>
+              </g>
+              ${signMarkersAndLinesSvg}
+            </svg>
           `;
         } else {
           // std_gonorrhea: thicker, heavier creamy yellow-green mucopurulent discharge
@@ -9286,15 +9479,144 @@
             <circle cx="5.2" cy="-6.2" r="1.1" fill="#E11D48" />
           `;
         } else if (['first_period', 'menstruation_age', 'menstruation', 'first_period_after_birth'].includes(condId)) {
-          // Cervix gently softened & slightly open letting bright red, dark red & maroon menstrual flow glide out
-          cervixDetail = `
-            <ellipse cx="0" cy="0" rx="6.4" ry="3.6" fill="#6B1228" stroke="#4A081A" stroke-width="0.8" />
-            <!-- Multicolored blood drops gliding from cervical opening -->
-            <path d="M -3.4 0.8 C -5.4 6.8, -3.2 14.6, 0.4 15.8 C 4.2 14.8, 5.4 7.0, 3.4 0.8 Z" fill="#A4161A" fill-opacity="0.92" stroke="#590D22" stroke-width="0.7" />
-            <path d="M -1.6 1.5 C -2.6 5.6, -1.4 10.8, 0.4 11.4 C 2.2 10.8, 2.8 5.8, 1.6 1.5 Z" fill="#EF233C" fill-opacity="0.94" />
-            <circle cx="-4.8" cy="14.2" r="1.9" fill="#EF233C" stroke="#9F1239" stroke-width="0.5" />
-            <circle cx="4.6" cy="15.0" r="2.1" fill="#6B1228" stroke="#3B0714" stroke-width="0.5" />
-            <ellipse cx="0.6" cy="8.2" rx="1.4" ry="0.95" fill="#4A081A" />
+          // Zoomed-in Cross-Section matching both the Anatomy Map Cervix+Canal cutaway AND the 3D bleeding cervix screenshot:
+          // Clearly color-coded Lower Uterus (soft pink) -> Cervix Lips opening a tiny bit (deeper cherry-pink) -> Vaginal Canal with rugae (warm coral-peach)
+          // + Animated glossy crimson blood flowing down through the slightly open cervix and falling into the vaginal canal!
+          const playCls = howItLooksWidgetState.isCervixFlowPlaying ? 'cervix-flow-playing' : '';
+          return `
+            <svg viewBox="0 0 100 66" class="w-full h-full select-none overflow-visible block ${playCls}">
+              <defs>
+                <linearGradient id="cervix-blood-grad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#880D1E" />
+                  <stop offset="45%" stop-color="#D90429" />
+                  <stop offset="100%" stop-color="#7A0B20" />
+                </linearGradient>
+                <linearGradient id="cervix-canal-depth" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#C96F66" />
+                  <stop offset="50%" stop-color="#E8A298" />
+                  <stop offset="100%" stop-color="#C96F66" />
+                </linearGradient>
+                <clipPath id="cervix-cross-clip">
+                  <rect x="6" y="2" width="48" height="62" rx="6" />
+                </clipPath>
+              </defs>
+
+              <g clip-path="url(#cervix-cross-clip)">
+                <!-- Recessed Vaginal Canal Interior with Soft Horizontal Rugae Folds (warm rose-coral) -->
+                <rect x="14" y="25" width="32" height="39" fill="url(#cervix-canal-depth)" />
+                <g stroke="#B8564F" stroke-width="1.15" fill="none" stroke-opacity="0.55" stroke-linecap="round">
+                  <path d="M 16 36 Q 30 39 44 36" />
+                  <path d="M 16 42 Q 30 45 44 42" />
+                  <path d="M 16 48 Q 30 51 44 48" />
+                  <path d="M 16 54 Q 30 57 44 54" />
+                  <path d="M 16 60 Q 30 63 44 60" />
+                </g>
+
+                <!-- Left & Right Vaginal Canal Outer Cutaway Walls (Warm Coral-Peach, matching Anatomy Map!) -->
+                <path
+                  d="M 8 24 C 10 34, 11 49, 10 64 L 18 64 C 19 52, 18.5 39, 17 28 C 16 25, 13 24, 8 24 Z"
+                  fill="#F7A072"
+                  stroke="#590D22"
+                  stroke-width="1.35"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M 52 24 C 50 34, 49 49, 50 64 L 42 64 C 41 52, 41.5 39, 43 28 C 44 25, 47 24, 52 24 Z"
+                  fill="#F7A072"
+                  stroke="#590D22"
+                  stroke-width="1.35"
+                  stroke-linejoin="round"
+                />
+
+                <!-- Lower Uterus Cavity Pool at Top (Soft Blush Pink inside, crimson blood pooling down through cervical canal so widening never reveals white gap) -->
+                <path d="M 18 2 L 42 2 L 35 13 L 25 13 Z" fill="#FFE3EC" />
+                <path d="M 22 4 Q 30 6.5 38 4 L 35 30 L 25 30 Z" fill="url(#cervix-blood-grad)" />
+
+                <!-- Left Lower Uterus + Rounded Protruding Cervix Lip (soft pink uterus grading into deeper cherry-pink cervix!) -->
+                <g class="fpw-cervix-lip-left">
+                  <path
+                    d="M 8 2 L 22 2 C 25 9, 27.2 15, 27.6 22 C 27.8 25.5, 27.2 28.5, 26.5 30.8 C 22.5 32.8, 17.5 29.8, 15.8 25.2 C 13.8 21.8, 11.2 22.2, 8 24 Z"
+                    fill="#F2849E"
+                    stroke="#590D22"
+                    stroke-width="1.4"
+                    stroke-linejoin="round"
+                  />
+                  <!-- Deeper Cherry-Pink Cervix Lip Shading so Cervix stands out clearly from Uterus & Vaginal Canal -->
+                  <path
+                    d="M 16.2 24.5 C 18.2 29.2, 22.5 31.6, 26.2 30.2 C 26.9 27.5, 27.2 23.8, 26.8 19.5 C 23.2 19.8, 19.2 21.4, 16.2 24.5 Z"
+                    fill="#D84A70"
+                    fill-opacity="0.62"
+                  />
+                </g>
+
+                <!-- Right Lower Uterus + Rounded Protruding Cervix Lip -->
+                <g class="fpw-cervix-lip-right">
+                  <path
+                    d="M 52 2 L 38 2 C 35 9, 32.8 15, 32.4 22 C 32.2 25.5, 32.8 28.5, 33.5 30.8 C 37.5 32.8, 42.5 29.8, 44.2 25.2 C 46.2 21.8, 48.8 22.2, 52 24 Z"
+                    fill="#F2849E"
+                    stroke="#590D22"
+                    stroke-width="1.4"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M 43.8 24.5 C 41.8 29.2, 37.5 31.6, 33.8 30.2 C 33.1 27.5, 32.8 23.8, 33.2 19.5 C 36.8 19.8, 40.8 21.4, 43.8 24.5 Z"
+                    fill="#D84A70"
+                    fill-opacity="0.62"
+                  />
+                </g>
+
+                <!-- Slightly Opened Cervical Canal + Glossy Flowing Menstrual Blood Ribbon Pouring into Vaginal Canal -->
+                <g>
+                  <!-- Continuous glossy blood stream from lower uterus through slightly opened cervix into vaginal canal -->
+                  <path
+                    class="fpw-cervix-stream-pulse"
+                    d="M 27.2 11 C 27.8 17, 27.8 24, 27.4 30.5 C 28.2 37, 28.8 45, 28.8 54 L 31.2 54 C 31.2 45, 31.8 37, 32.6 30.5 C 32.2 24, 32.2 17, 32.8 11 Z"
+                    fill="url(#cervix-blood-grad)"
+                  />
+                  <!-- Glossy wet reflection streak inside the blood ribbon (like the 3D screenshot!) -->
+                  <path
+                    d="M 29.4 13 C 29.5 21, 29.4 31, 29.6 46"
+                    fill="none"
+                    stroke="#FFB3C1"
+                    stroke-width="0.95"
+                    stroke-linecap="round"
+                    stroke-opacity="0.62"
+                  />
+                  <!-- Animated falling glossy blood droplets detaching and falling into the vaginal canal -->
+                  <path
+                    class="fpw-cervix-drop-1"
+                    d="M 30.0 29 C 28.1 32.2, 28.0 35.6, 30.0 36.4 C 32.0 35.6, 31.9 32.2, 30.0 29 Z"
+                    fill="#D90429"
+                    stroke="#6B1228"
+                    stroke-width="0.45"
+                  />
+                  <path
+                    class="fpw-cervix-drop-2"
+                    d="M 30.0 28 C 28.4 30.8, 28.3 33.8, 30.0 34.4 C 31.7 33.8, 31.6 30.8, 30.0 28 Z"
+                    fill="#A4161A"
+                    stroke="#4A081A"
+                    stroke-width="0.4"
+                  />
+                  <!-- Glossy crimson menstrual blood gathering & flowing at the bottom of the vaginal canal -->
+                  <path
+                    class="fpw-cervix-pool-ripple"
+                    d="M 23.5 64 C 23.8 56.5, 26.2 52.0, 30.0 51.8 C 33.8 52.0, 36.2 56.5, 36.5 64 Z"
+                    fill="url(#cervix-blood-grad)"
+                    stroke="#590D22"
+                    stroke-width="0.6"
+                  />
+                  <ellipse cx="28.6" cy="57.2" rx="1.1" ry="2.4" fill="#FFB3C1" fill-opacity="0.52" />
+                </g>
+
+                <!-- Tiny subtle clean anatomy clarity tags -->
+                <text x="9.6" y="10.5" font-size="3.1" font-weight="800" fill="#590D22" opacity="0.90">${trMyBodyPhrase('Uterus')}</text>
+                <text x="30.0" y="45.0" text-anchor="middle" font-size="2.8" font-weight="800" fill="#590D22" paint-order="stroke" stroke="#FFE8E5" stroke-width="1.0" opacity="0.92">${trMyBodyPhrase('Vaginal Canal')}</text>
+              </g>
+
+              <!-- Soft frame border around the zoomed cutaway -->
+              <rect x="6" y="2" width="48" height="62" rx="6" fill="none" stroke="#9F133A" stroke-width="0.95" stroke-opacity="0.45" />
+              ${signMarkersAndLinesSvg}
+            </svg>
           `;
         } else {
           // std_gonorrhea
@@ -11647,33 +11969,33 @@
         const leftPct = (sign.calloutX + 0.3).toFixed(2);
         return `
           <div
-            class="absolute z-20 inline-flex flex-col items-start"
-            style="left: ${leftPct}%; top: ${topPct}%; transform: translateY(-10px);"
+            class="absolute z-20 inline-flex flex-col items-start min-w-0"
+            style="left: ${leftPct}%; right: 2%; top: ${topPct}%; transform: translateY(-10px);"
           >
             <button
               type="button"
               onclick="toggleHowItLooksCalloutDropdown('${sign.id}', event)"
-              class="inline-flex items-center gap-1.5 whitespace-nowrap text-left font-extrabold text-xs sm:text-[14px] text-[#141118] hover:text-[#3B36A8] cursor-pointer select-none border-b-2 border-[#141118] pb-0.5 leading-tight bg-transparent"
+              class="inline-flex items-center gap-1 max-w-full text-left font-extrabold text-[11.5px] sm:text-[13.5px] text-[#141118] hover:text-[#3B36A8] cursor-pointer select-none border-b-2 border-[#141118] pb-0.5 leading-tight bg-transparent"
             >
-              <span>${trMyBodyPhrase(sign.title)}</span>
+              <span class="break-words">${trMyBodyPhrase(sign.title)}</span>
               <span class="text-[11px] font-black shrink-0">${isSignOpen ? '▾' : '▸'}</span>
             </button>
 
             ${
               isSignOpen
                 ? `<p
-                     class="mt-1 text-[11px] font-bold text-[#2B2235] leading-snug px-1 py-0.5 rounded-xs"
-                     style="width: 0; min-width: max(100%, 156px); background-color: rgba(255, 255, 255, 0.96);"
+                     class="mt-1 text-[10.5px] sm:text-[11px] font-bold text-[#2B2235] leading-snug px-1 py-0.5 rounded-xs w-full max-w-full break-words"
+                     style="background-color: rgba(255, 255, 255, 0.96);"
                    >
                      ${trMyBodyPhrase(sign.explanation)}
                    </p>`
                 : ''
             }
 
-            <!-- ALWAYS PRESENT Bold Bright Red Sub-Text Line: ONLY this red text has a clean white background, and it wraps strictly to the exact width of "Grouped Blisters ▸" above it (or at least 156px for short 1-word titles)! -->
+            <!-- ALWAYS PRESENT Bold Bright Red Sub-Text Line wrapping cleanly inside the card bounds with zero right-edge clipping -->
             <p
-              class="mt-1 text-[11px] sm:text-xs font-extrabold leading-snug px-0.5 rounded-xs"
-              style="color: #D90429; width: 0; min-width: max(100%, 156px); background-color: rgba(255, 255, 255, 0.96);"
+              class="mt-1 text-[10.5px] sm:text-xs font-extrabold leading-snug px-0.5 rounded-xs w-full max-w-full break-words"
+              style="color: #D90429; background-color: rgba(255, 255, 255, 0.96);"
             >
               ${trMyBodyPhrase(sign.redLine)}
             </p>
@@ -11710,7 +12032,13 @@
         `;
       }).join('');
 
+      const isPeriodCervixTab =
+        ['first_period', 'menstruation_age', 'menstruation', 'first_period_after_birth'].includes(condConfig.id) &&
+        activePage.id === 'cervix';
+      const cervixPlayBtnHtml = isPeriodCervixTab ? buildHowItLooksCervixPlayBtnHTML() : '';
+
       lookWidget.innerHTML = `
+        ${cervixPlayBtnHtml}
         ${fullscreenBtnHtml}
         <div class="w-full h-full flex flex-col justify-between pt-2.5">
           <!-- Top Connected Ombre Stepper Dots -->
@@ -12745,6 +13073,8 @@
       }
       add('Normal');
       add('Dark Tea');
+      add('Play Cervix Blood Flow Animation');
+      add('Pause Cervix Blood Flow Animation');
 
       for (const tp of NATURAL_CYCLES_SPLIT_TOPICS) {
         add(tp.label);
@@ -12817,7 +13147,7 @@
 
       const tlTarget = resolveMyBodyTranslateTarget(code);
 
-      const cacheKey = `fempowher_mybody_full_i18n_v413_${code}`;
+      const cacheKey = `fempowher_mybody_full_i18n_v414_${code}`;
       let loadedMap = {};
       if (MY_BODY_BUILTIN_UI_I18N[baseLang]) {
         Object.assign(loadedMap, MY_BODY_BUILTIN_UI_I18N[baseLang]);

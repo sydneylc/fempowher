@@ -1,8 +1,8 @@
 import React, { useState } from 'https://esm.sh/react@18.3.1';
-import { renderSubpageBackButton } from './PregnancyHomePage.js?v=419';
-import { isRtlLanguage } from '../data/translations.js?v=419';
-import { IamPregALHomePageStyle } from './PregnancyAfterLossHomePage.js?v=419';
-import { consumePendingEducationSubPage } from './SmartSearchBtn1.js?v=419';
+import { renderSubpageBackButton } from './PregnancyHomePage.js?v=420';
+import { isRtlLanguage } from '../data/translations.js?v=420';
+import { IamPregALHomePageStyle } from './PregnancyAfterLossHomePage.js?v=420';
+import { consumePendingEducationSubPage } from './SmartSearchBtn1.js?v=420';
 
 const h = React.createElement;
 

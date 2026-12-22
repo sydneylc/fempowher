@@ -1,11 +1,11 @@
 import React, { useState, useEffect, useMemo } from 'https://esm.sh/react@18.3.1';
-import { renderSubpageBackButton } from './PregnancyHomePage.js?v=420';
-import LadakhTraditionalBirthPage1 from './LadakhTraditionalBirthPage1.js?v=420';
-import HimachalGaddiTraditionalPregnancyPage1 from './HimachalGaddiTraditionalPregnancyPage1.js?v=420';
+import { renderSubpageBackButton } from './PregnancyHomePage.js?v=421';
+import LadakhTraditionalBirthPage1 from './LadakhTraditionalBirthPage1.js?v=421';
+import HimachalGaddiTraditionalPregnancyPage1 from './HimachalGaddiTraditionalPregnancyPage1.js?v=421';
 import {
   INDIA_MAP_VIEWBOX,
   INDIA_STATES_SVG_DATA
-} from '../data/indiaStatesMapSvgData.js?v=420';
+} from '../data/indiaStatesMapSvgData.js?v=421';
 
 const h = React.createElement;
 
@@ -466,10 +466,10 @@ const INDIA_BUILTIN_I18N = {
 
 // The 4 curated India GIF lady characters standing together at bottom-left of the map
 const INDIA_FOUR_GIF_LADIES = [
-  { id: 'outlook', src: './assets/bw-india-outlook.gif?v=420', alt: 'Indian woman character 1' },
-  { id: 'health', src: './assets/bw-india-health.gif?v=420', alt: 'Indian woman character 2' },
-  { id: 'rolemodels', src: './assets/bw-india-rolemodels.gif?v=420', alt: 'Indian woman character 3' },
-  { id: 'alerts', src: './assets/bw-india-alerts.gif?v=420', alt: 'Indian woman character 4' }
+  { id: 'outlook', src: './assets/bw-india-outlook.gif?v=421', alt: 'Indian woman character 1' },
+  { id: 'health', src: './assets/bw-india-health.gif?v=421', alt: 'Indian woman character 2' },
+  { id: 'rolemodels', src: './assets/bw-india-rolemodels.gif?v=421', alt: 'Indian woman character 3' },
+  { id: 'alerts', src: './assets/bw-india-alerts.gif?v=421', alt: 'Indian woman character 4' }
 ];
 
 export default function BeingAWomanIndiaMapPage({

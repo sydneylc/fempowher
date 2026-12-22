@@ -1571,7 +1571,6 @@
       'preeclampsia',
       'gestational_diabetes',
       'placenta_previa',
-      'ectopic_pregnancy',
       'placental_abruption',
       'hyperemesis'
     ];
@@ -1630,6 +1629,7 @@
     }
 
     function isPregnancyContextActive() {
+      if (hasActivePreset('ectopic_pregnancy')) return false;
       return hasActivePreset(PREGNANCY_PRESET_NAMES);
     }
 
@@ -2212,9 +2212,9 @@
         cervix:          { scaleX: 1.08, scaleY: 0.94, morph: -25, dx: 0, dy: 0 }
       },
       ectopic_pregnancy: {
-        fallopian_tubes: { scaleX: 1.24, scaleY: 1.22, morph: 85,  dx: 0, dy: 0 },
-        uterus:          { scaleX: 1.06, scaleY: 1.06, morph: 25,  dx: 0, dy: 0 },
-        endometrium:     { scaleX: 1.08, scaleY: 1.08, morph: 50,  dx: 0, dy: 0 }
+        fallopian_tubes: { scaleX: 1.00, scaleY: 1.00, morph: 10,  dx: 0, dy: 0 },
+        uterus:          { scaleX: 1.00, scaleY: 1.00, morph: 10,  dx: 0, dy: 0 },
+        endometrium:     { scaleX: 1.00, scaleY: 1.00, morph: 22,  dx: 0, dy: 0 }
       },
       placental_abruption: {
         uterus:          { scaleX: 1.48, scaleY: 1.44, morph: 88,  dx: 0, dy: 10 },
@@ -3460,6 +3460,8 @@
       // -----------------------------------------------------------------------
       const tSt = organState.fallopian_tubes;
       const tubeDroop = -(tSt.morph / 100) * 28;
+      const isEctopicActive = hasActivePreset('ectopic_pregnancy');
+      let ectopicPinCoords = null;
       let tubesMarkup = '';
       for (const side of [-1, 1]) {
         const startX = side * (utHalfW * 0.82) + utSt.dx;
@@ -3522,6 +3524,41 @@
               </g>
             `;
           }
+        }
+
+        // If Ectopic Pregnancy ('ectopic_pregnancy') is active: render a stretched, dangerous bubble bulge on the RIGHT Fallopian tube with the implanted fertilized egg embedded inside (while the uterus remains completely EMPTY!)
+        if (isEctopicActive && side === 1) {
+          const ectX = peakX - 6;
+          const ectY = peakY - 10;
+          ectopicPinCoords = {
+            x: ectX + tSt.dx,
+            y: utTopY + (ectY - utTopY) * tSt.scaleY + tSt.dy
+          };
+          tubesMarkup += `
+            <g class="ectopic-fallopian-bulge" transform="translate(${ectX.toFixed(1)}, ${ectY.toFixed(1)})">
+              <!-- Outer pulsing crimson danger halo showing high-risk stretching & rupture danger -->
+              <ellipse cx="0" cy="0" rx="34" ry="30" fill="#DC2626" fill-opacity="0.16" stroke="#DC2626" stroke-width="2.2" stroke-dasharray="5,4" />
+              <!-- Tension stress arcs radiating around the dangerously stretched tube wall -->
+              <path d="M -26 -24 Q -14 -34 0 -34 Q 14 -34 26 -24" fill="none" stroke="#DC2626" stroke-width="2.2" stroke-linecap="round" stroke-opacity="0.82" />
+              <path d="M -22 25 Q 0 33 22 25" fill="none" stroke="#DC2626" stroke-width="2.0" stroke-linecap="round" stroke-opacity="0.72" />
+              <!-- Stretched bulging Fallopian tube bubble seamlessly ballooning out from the narrow tube -->
+              <ellipse cx="0" cy="0" rx="25" ry="22" fill="#F43F5E" fill-opacity="0.78" stroke="#590D22" stroke-width="3.0" />
+              <ellipse cx="0" cy="0" rx="21.5" ry="18.5" fill="#FDA4AF" fill-opacity="0.72" />
+              <!-- Translucent inner stretched lumen pocket -->
+              <ellipse cx="0" cy="1" rx="16.5" ry="13.8" fill="#FFF1F2" fill-opacity="0.90" stroke="#BE123C" stroke-width="1.4" />
+              <!-- Implantation pocket where fertilized egg embeds into the thin stretched Fallopian tube wall -->
+              <ellipse cx="1.5" cy="-3.5" rx="12.0" ry="10.2" fill="#FB7185" fill-opacity="0.48" />
+              <!-- Fertilized Egg / Early Embryo Cluster embedded inside the stretched bubble -->
+              <circle cx="1.5" cy="-2.2" r="9.8" fill="#EA580C" fill-opacity="0.28" />
+              <circle cx="1.5" cy="-2.2" r="7.4" fill="#F97316" stroke="#9A3412" stroke-width="1.8" />
+              <circle cx="-0.6" cy="-4.0" r="2.6" fill="#FDE047" stroke="#C2410C" stroke-width="0.7" />
+              <circle cx="3.2" cy="-3.2" r="2.3" fill="#FEF08A" stroke="#C2410C" stroke-width="0.7" />
+              <circle cx="1.6" cy="0.4" r="2.4" fill="#FDBA74" stroke="#C2410C" stroke-width="0.7" />
+              <circle cx="-1.5" cy="0.2" r="1.8" fill="#FDE047" />
+              <!-- Subtle glossy stretch highlight on top-left of the ballooned tube wall -->
+              <path d="M -16 -10 Q -8 -17 4 -16" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-opacity="0.78" />
+            </g>
+          `;
         }
       }
       html += `<g class="organ-btn ${selectedOrgan === 'fallopian_tubes' ? 'selected-organ' : ''}" data-organ="fallopian_tubes" onclick="selectOrgan('fallopian_tubes', event)" transform="${organTransformAttr('fallopian_tubes', 0, utTopY)}">${tubesMarkup}</g>`;
@@ -5199,11 +5236,11 @@
             zones: ['vulva'],
             labelPos: { x: -185, y: 438, align: 'end', startTarget: [-6, voY + 4], endTarget: [-36, vulvaCY + 4] },
             sprites: [
-              { img: './assets/cute_herpes_single_sprite.png?v=425', w: 34, h: 34, delay: 0.00, travelDur: 0.24, pts: [[-12, 468], [0, voY], [  0, vulvaCY + 10]], ampX: 15, ampY: 16, fX: 2.0, fY: 3.0, ph: 0.2, tilt: 12, clamp: 'vulva' },
-              { img: './assets/cute_herpes_single_sprite.png?v=425', w: 28, h: 28, delay: 0.04, travelDur: 0.24, pts: [[-6,  468], [0, voY], [-24, vulvaCY - 18]], ampX: 13, ampY: 18, fX: 2.5, fY: 2.0, ph: 1.4, tilt: 14, clamp: 'vulva' },
-              { img: './assets/cute_herpes_single_sprite.png?v=425', w: 30, h: 30, delay: 0.07, travelDur: 0.24, pts: [[ 4,  468], [0, voY], [ 24, vulvaCY - 12]], ampX: 14, ampY: 19, fX: 2.0, fY: 2.5, ph: 2.6, tilt: 11, clamp: 'vulva' },
-              { img: './assets/cute_herpes_single_sprite.png?v=425', w: 25, h: 25, delay: 0.10, travelDur: 0.24, pts: [[12,  468], [0, voY], [-20, vulvaCY + 26]], ampX: 13, ampY: 13, fX: 3.0, fY: 2.0, ph: 3.9, tilt: 15, clamp: 'vulva' },
-              { img: './assets/cute_herpes_single_sprite.png?v=425', w: 26, h: 26, delay: 0.13, travelDur: 0.24, pts: [[ 0,  468], [0, voY], [ 21, vulvaCY + 24]], ampX: 12, ampY: 15, fX: 2.5, fY: 3.0, ph: 5.1, tilt: 13, clamp: 'vulva' }
+              { img: './assets/cute_herpes_single_sprite.png?v=426', w: 34, h: 34, delay: 0.00, travelDur: 0.24, pts: [[-12, 468], [0, voY], [  0, vulvaCY + 10]], ampX: 15, ampY: 16, fX: 2.0, fY: 3.0, ph: 0.2, tilt: 12, clamp: 'vulva' },
+              { img: './assets/cute_herpes_single_sprite.png?v=426', w: 28, h: 28, delay: 0.04, travelDur: 0.24, pts: [[-6,  468], [0, voY], [-24, vulvaCY - 18]], ampX: 13, ampY: 18, fX: 2.5, fY: 2.0, ph: 1.4, tilt: 14, clamp: 'vulva' },
+              { img: './assets/cute_herpes_single_sprite.png?v=426', w: 30, h: 30, delay: 0.07, travelDur: 0.24, pts: [[ 4,  468], [0, voY], [ 24, vulvaCY - 12]], ampX: 14, ampY: 19, fX: 2.0, fY: 2.5, ph: 2.6, tilt: 11, clamp: 'vulva' },
+              { img: './assets/cute_herpes_single_sprite.png?v=426', w: 25, h: 25, delay: 0.10, travelDur: 0.24, pts: [[12,  468], [0, voY], [-20, vulvaCY + 26]], ampX: 13, ampY: 13, fX: 3.0, fY: 2.0, ph: 3.9, tilt: 15, clamp: 'vulva' },
+              { img: './assets/cute_herpes_single_sprite.png?v=426', w: 26, h: 26, delay: 0.13, travelDur: 0.24, pts: [[ 0,  468], [0, voY], [ 21, vulvaCY + 24]], ampX: 12, ampY: 15, fX: 2.5, fY: 3.0, ph: 5.1, tilt: 13, clamp: 'vulva' }
             ]
           },
           HepatitisBVideo: {
@@ -5214,11 +5251,11 @@
             zones: ['vulva'],
             labelPos: { x: -185, y: 438, align: 'end', startTarget: [-6, voY + 4], endTarget: [-36, vulvaCY + 4] },
             sprites: [
-              { img: './assets/std_sprites/hepatitis_b.png?v=425',     w: 34, h: 34, delay: 0.00, travelDur: 0.24, pts: [[-10, 468], [0, voY], [  2, vulvaCY + 8]],  ampX: 15, ampY: 16, fX: 2.0, fY: 2.8, ph: 0.4, tilt: 12, clamp: 'vulva' },
-              { img: './assets/std_sprites/hepatitis_b_alt.png?v=425', w: 28, h: 28, delay: 0.04, travelDur: 0.24, pts: [[ -4, 468], [0, voY], [-24, vulvaCY - 16]], ampX: 13, ampY: 18, fX: 2.4, fY: 2.1, ph: 1.7, tilt: 14, clamp: 'vulva' },
-              { img: './assets/std_sprites/hepatitis_b.png?v=425',     w: 30, h: 30, delay: 0.07, travelDur: 0.24, pts: [[  6, 468], [0, voY], [ 23, vulvaCY - 12]], ampX: 14, ampY: 18, fX: 2.1, fY: 2.6, ph: 2.9, tilt: 11, clamp: 'vulva' },
-              { img: './assets/std_sprites/hepatitis_b_alt.png?v=425', w: 26, h: 26, delay: 0.10, travelDur: 0.24, pts: [[ 12, 468], [0, voY], [-19, vulvaCY + 26]], ampX: 13, ampY: 13, fX: 2.8, fY: 2.0, ph: 4.1, tilt: 15, clamp: 'vulva' },
-              { img: './assets/std_sprites/hepatitis_b.png?v=425',     w: 27, h: 27, delay: 0.13, travelDur: 0.24, pts: [[  0, 468], [0, voY], [ 20, vulvaCY + 24]], ampX: 12, ampY: 14, fX: 2.4, fY: 2.9, ph: 5.3, tilt: 13, clamp: 'vulva' }
+              { img: './assets/std_sprites/hepatitis_b.png?v=426',     w: 34, h: 34, delay: 0.00, travelDur: 0.24, pts: [[-10, 468], [0, voY], [  2, vulvaCY + 8]],  ampX: 15, ampY: 16, fX: 2.0, fY: 2.8, ph: 0.4, tilt: 12, clamp: 'vulva' },
+              { img: './assets/std_sprites/hepatitis_b_alt.png?v=426', w: 28, h: 28, delay: 0.04, travelDur: 0.24, pts: [[ -4, 468], [0, voY], [-24, vulvaCY - 16]], ampX: 13, ampY: 18, fX: 2.4, fY: 2.1, ph: 1.7, tilt: 14, clamp: 'vulva' },
+              { img: './assets/std_sprites/hepatitis_b.png?v=426',     w: 30, h: 30, delay: 0.07, travelDur: 0.24, pts: [[  6, 468], [0, voY], [ 23, vulvaCY - 12]], ampX: 14, ampY: 18, fX: 2.1, fY: 2.6, ph: 2.9, tilt: 11, clamp: 'vulva' },
+              { img: './assets/std_sprites/hepatitis_b_alt.png?v=426', w: 26, h: 26, delay: 0.10, travelDur: 0.24, pts: [[ 12, 468], [0, voY], [-19, vulvaCY + 26]], ampX: 13, ampY: 13, fX: 2.8, fY: 2.0, ph: 4.1, tilt: 15, clamp: 'vulva' },
+              { img: './assets/std_sprites/hepatitis_b.png?v=426',     w: 27, h: 27, delay: 0.13, travelDur: 0.24, pts: [[  0, 468], [0, voY], [ 20, vulvaCY + 24]], ampX: 12, ampY: 14, fX: 2.4, fY: 2.9, ph: 5.3, tilt: 13, clamp: 'vulva' }
             ]
           },
           TrichomonasVideo: {
@@ -5228,12 +5265,12 @@
             zones: ['vulva', 'vaginal_canal'],
             labelPos: { x: -195, y: 262, align: 'end', startTarget: [-6, voY], endTarget: [-26, canalMidY + 8] },
             sprites: [
-              { img: './assets/std_sprites/trichomonas.png?v=425',     w: 44, h: 17, delay: 0.00, travelDur: 0.34, pts: [[-10, 468], [0, voY], [0, 290], [-10, 240], [  4, cervBotY + 18]], ampX: 14, ampY: 10, fX: 3.2, fY: 2.4, ph: 0.3, tilt: 18, clamp: 'canal' },
-              { img: './assets/std_sprites/trichomonas_alt.png?v=425', w: 38, h: 14, delay: 0.04, travelDur: 0.32, pts: [[  8, 468], [0, voY], [0, 290], [ 12, 250], [-11, canalMidY - 8]], ampX: 13, ampY: 14, fX: 3.0, fY: 2.8, ph: 1.5, tilt: 20, clamp: 'canal' },
-              { img: './assets/std_sprites/trichomonas.png?v=425',     w: 42, h: 16, delay: 0.08, travelDur: 0.30, pts: [[ -4, 468], [0, voY], [0, 290], [ -8, canalMidY + 24]], ampX: 14, ampY: 14, fX: 2.8, fY: 3.1, ph: 2.7, tilt: 16, clamp: 'canal' },
-              { img: './assets/std_sprites/trichomonas_alt.png?v=425', w: 38, h: 14, delay: 0.11, travelDur: 0.28, pts: [[ 10, 468], [0, voY], [0, 286], [ 12, innerCanalBotY - 16]], ampX: 12, ampY: 11, fX: 3.3, fY: 2.3, ph: 3.8, tilt: 18, clamp: 'canal' },
-              { img: './assets/std_sprites/trichomonas.png?v=425',     w: 40, h: 15, delay: 0.14, travelDur: 0.22, pts: [[-12, 468], [0, voY], [-18, vulvaCY - 6]], ampX: 15, ampY: 16, fX: 2.6, fY: 2.2, ph: 4.9, tilt: 15, clamp: 'vulva' },
-              { img: './assets/std_sprites/trichomonas_alt.png?v=425', w: 36, h: 13, delay: 0.17, travelDur: 0.22, pts: [[  4, 468], [0, voY], [ 18, vulvaCY + 16]], ampX: 14, ampY: 14, fX: 2.9, fY: 2.6, ph: 5.8, tilt: 16, clamp: 'vulva' }
+              { img: './assets/std_sprites/trichomonas.png?v=426',     w: 44, h: 17, delay: 0.00, travelDur: 0.34, pts: [[-10, 468], [0, voY], [0, 290], [-10, 240], [  4, cervBotY + 18]], ampX: 14, ampY: 10, fX: 3.2, fY: 2.4, ph: 0.3, tilt: 18, clamp: 'canal' },
+              { img: './assets/std_sprites/trichomonas_alt.png?v=426', w: 38, h: 14, delay: 0.04, travelDur: 0.32, pts: [[  8, 468], [0, voY], [0, 290], [ 12, 250], [-11, canalMidY - 8]], ampX: 13, ampY: 14, fX: 3.0, fY: 2.8, ph: 1.5, tilt: 20, clamp: 'canal' },
+              { img: './assets/std_sprites/trichomonas.png?v=426',     w: 42, h: 16, delay: 0.08, travelDur: 0.30, pts: [[ -4, 468], [0, voY], [0, 290], [ -8, canalMidY + 24]], ampX: 14, ampY: 14, fX: 2.8, fY: 3.1, ph: 2.7, tilt: 16, clamp: 'canal' },
+              { img: './assets/std_sprites/trichomonas_alt.png?v=426', w: 38, h: 14, delay: 0.11, travelDur: 0.28, pts: [[ 10, 468], [0, voY], [0, 286], [ 12, innerCanalBotY - 16]], ampX: 12, ampY: 11, fX: 3.3, fY: 2.3, ph: 3.8, tilt: 18, clamp: 'canal' },
+              { img: './assets/std_sprites/trichomonas.png?v=426',     w: 40, h: 15, delay: 0.14, travelDur: 0.22, pts: [[-12, 468], [0, voY], [-18, vulvaCY - 6]], ampX: 15, ampY: 16, fX: 2.6, fY: 2.2, ph: 4.9, tilt: 15, clamp: 'vulva' },
+              { img: './assets/std_sprites/trichomonas_alt.png?v=426', w: 36, h: 13, delay: 0.17, travelDur: 0.22, pts: [[  4, 468], [0, voY], [ 18, vulvaCY + 16]], ampX: 14, ampY: 14, fX: 2.9, fY: 2.6, ph: 5.8, tilt: 16, clamp: 'vulva' }
             ]
           },
           HPVVideo: {
@@ -5243,11 +5280,11 @@
             zones: ['vulva', 'cervix'],
             labelPos: { x: 192, y: 182, align: 'start', startTarget: [6, voY], endTarget: [24, cervMidY + 4] },
             sprites: [
-              { img: './assets/std_sprites/hpv.png?v=425', w: 40, h: 27, delay: 0.00, travelDur: 0.36, pts: [[ -8, 468], [0, voY], [0, 285], [-4, 215], [  0, cervMidY + 4]],  ampX: 8,  ampY: 7,  fX: 2.0, fY: 2.4, ph: 0.2, tilt: 10, clamp: 'cervix' },
-              { img: './assets/std_sprites/hpv.png?v=425', w: 34, h: 23, delay: 0.05, travelDur: 0.36, pts: [[  8, 468], [0, voY], [0, 285], [ 6, 215], [-16, cervMidY - 10]], ampX: 7,  ampY: 7,  fX: 2.2, fY: 2.0, ph: 1.6, tilt: 12, clamp: 'cervix' },
-              { img: './assets/std_sprites/hpv.png?v=425', w: 34, h: 23, delay: 0.09, travelDur: 0.36, pts: [[  0, 468], [0, voY], [0, 285], [-3, 215], [ 16, cervMidY - 6]],  ampX: 7,  ampY: 8,  fX: 2.1, fY: 2.3, ph: 2.9, tilt: 11, clamp: 'cervix' },
-              { img: './assets/std_sprites/hpv.png?v=425', w: 36, h: 24, delay: 0.12, travelDur: 0.22, pts: [[-10, 468], [0, voY], [-21, vulvaCY - 10]], ampX: 11, ampY: 14, fX: 2.0, fY: 2.2, ph: 4.1, tilt: 10, clamp: 'vulva' },
-              { img: './assets/std_sprites/hpv.png?v=425', w: 34, h: 23, delay: 0.15, travelDur: 0.22, pts: [[ 10, 468], [0, voY], [ 20, vulvaCY + 16]], ampX: 11, ampY: 13, fX: 2.3, fY: 1.9, ph: 5.3, tilt: 11, clamp: 'vulva' }
+              { img: './assets/std_sprites/hpv.png?v=426', w: 40, h: 27, delay: 0.00, travelDur: 0.36, pts: [[ -8, 468], [0, voY], [0, 285], [-4, 215], [  0, cervMidY + 4]],  ampX: 8,  ampY: 7,  fX: 2.0, fY: 2.4, ph: 0.2, tilt: 10, clamp: 'cervix' },
+              { img: './assets/std_sprites/hpv.png?v=426', w: 34, h: 23, delay: 0.05, travelDur: 0.36, pts: [[  8, 468], [0, voY], [0, 285], [ 6, 215], [-16, cervMidY - 10]], ampX: 7,  ampY: 7,  fX: 2.2, fY: 2.0, ph: 1.6, tilt: 12, clamp: 'cervix' },
+              { img: './assets/std_sprites/hpv.png?v=426', w: 34, h: 23, delay: 0.09, travelDur: 0.36, pts: [[  0, 468], [0, voY], [0, 285], [-3, 215], [ 16, cervMidY - 6]],  ampX: 7,  ampY: 8,  fX: 2.1, fY: 2.3, ph: 2.9, tilt: 11, clamp: 'cervix' },
+              { img: './assets/std_sprites/hpv.png?v=426', w: 36, h: 24, delay: 0.12, travelDur: 0.22, pts: [[-10, 468], [0, voY], [-21, vulvaCY - 10]], ampX: 11, ampY: 14, fX: 2.0, fY: 2.2, ph: 4.1, tilt: 10, clamp: 'vulva' },
+              { img: './assets/std_sprites/hpv.png?v=426', w: 34, h: 23, delay: 0.15, travelDur: 0.22, pts: [[ 10, 468], [0, voY], [ 20, vulvaCY + 16]], ampX: 11, ampY: 13, fX: 2.3, fY: 1.9, ph: 5.3, tilt: 11, clamp: 'vulva' }
             ]
           },
           ChlamydiaVideo: {
@@ -5258,14 +5295,14 @@
             labelPos: { x: -175, y: 102, align: 'end', startTarget: [-6, voY], endTarget: [-44, utMidY + 6] },
             sprites: [
               // Left Fallopian tube (outer ampulla & mid-isthmus)
-              { img: './assets/std_sprites/chlamydia.png?v=425', w: 36, h: 24, delay: 0.00, travelDur: 0.50, pts: [[-10, 468], [0, voY], [0, 250], [0, cervMidY], [-12, utMidY + 12], [-34, utTopY + 26], tubePoint(-1, 0.25), tubePoint(-1, 0.62), tubePoint(-1, 0.85)], ampX: 7, ampY: 6, fX: 2.2, fY: 2.5, ph: 0.3, tilt: 12 },
-              { img: './assets/std_sprites/chlamydia.png?v=425', w: 32, h: 22, delay: 0.05, travelDur: 0.46, pts: [[ -4, 468], [0, voY], [0, 250], [0, cervMidY], [-10, utMidY + 10], [-32, utTopY + 24], tubePoint(-1, 0.22), tubePoint(-1, 0.44)], ampX: 7, ampY: 6, fX: 2.5, fY: 2.1, ph: 1.4, tilt: 11 },
+              { img: './assets/std_sprites/chlamydia.png?v=426', w: 36, h: 24, delay: 0.00, travelDur: 0.50, pts: [[-10, 468], [0, voY], [0, 250], [0, cervMidY], [-12, utMidY + 12], [-34, utTopY + 26], tubePoint(-1, 0.25), tubePoint(-1, 0.62), tubePoint(-1, 0.85)], ampX: 7, ampY: 6, fX: 2.2, fY: 2.5, ph: 0.3, tilt: 12 },
+              { img: './assets/std_sprites/chlamydia.png?v=426', w: 32, h: 22, delay: 0.05, travelDur: 0.46, pts: [[ -4, 468], [0, voY], [0, 250], [0, cervMidY], [-10, utMidY + 10], [-32, utTopY + 24], tubePoint(-1, 0.22), tubePoint(-1, 0.44)], ampX: 7, ampY: 6, fX: 2.5, fY: 2.1, ph: 1.4, tilt: 11 },
               // Right Fallopian tube (outer ampulla & mid-isthmus)
-              { img: './assets/std_sprites/chlamydia.png?v=425', w: 36, h: 24, delay: 0.03, travelDur: 0.50, pts: [[ 10, 468], [0, voY], [0, 250], [0, cervMidY], [ 12, utMidY + 12], [ 34, utTopY + 26], tubePoint( 1, 0.25), tubePoint( 1, 0.62), tubePoint( 1, 0.85)], ampX: 7, ampY: 6, fX: 2.3, fY: 2.4, ph: 2.6, tilt: 12 },
-              { img: './assets/std_sprites/chlamydia.png?v=425', w: 32, h: 22, delay: 0.08, travelDur: 0.46, pts: [[  4, 468], [0, voY], [0, 250], [0, cervMidY], [ 10, utMidY + 10], [ 32, utTopY + 24], tubePoint( 1, 0.22), tubePoint( 1, 0.44)], ampX: 7, ampY: 6, fX: 2.1, fY: 2.6, ph: 3.7, tilt: 11 },
+              { img: './assets/std_sprites/chlamydia.png?v=426', w: 36, h: 24, delay: 0.03, travelDur: 0.50, pts: [[ 10, 468], [0, voY], [0, 250], [0, cervMidY], [ 12, utMidY + 12], [ 34, utTopY + 26], tubePoint( 1, 0.25), tubePoint( 1, 0.62), tubePoint( 1, 0.85)], ampX: 7, ampY: 6, fX: 2.3, fY: 2.4, ph: 2.6, tilt: 12 },
+              { img: './assets/std_sprites/chlamydia.png?v=426', w: 32, h: 22, delay: 0.08, travelDur: 0.46, pts: [[  4, 468], [0, voY], [0, 250], [0, cervMidY], [ 10, utMidY + 10], [ 32, utTopY + 24], tubePoint( 1, 0.22), tubePoint( 1, 0.44)], ampX: 7, ampY: 6, fX: 2.1, fY: 2.6, ph: 3.7, tilt: 11 },
               // Uterine cavity & Cervix
-              { img: './assets/std_sprites/chlamydia.png?v=425', w: 34, h: 23, delay: 0.11, travelDur: 0.36, pts: [[ -6, 468], [0, voY], [0, 250], [0, cervMidY], [  0, utMidY + 4]], ampX: 14, ampY: 14, fX: 2.0, fY: 2.4, ph: 4.8, tilt: 10 },
-              { img: './assets/std_sprites/chlamydia.png?v=425', w: 32, h: 22, delay: 0.14, travelDur: 0.30, pts: [[  6, 468], [0, voY], [0, 250], [  0, cervMidY + 4]], ampX: 10, ampY: 9, fX: 2.4, fY: 2.2, ph: 5.6, tilt: 11, clamp: 'cervix' }
+              { img: './assets/std_sprites/chlamydia.png?v=426', w: 34, h: 23, delay: 0.11, travelDur: 0.36, pts: [[ -6, 468], [0, voY], [0, 250], [0, cervMidY], [  0, utMidY + 4]], ampX: 14, ampY: 14, fX: 2.0, fY: 2.4, ph: 4.8, tilt: 10 },
+              { img: './assets/std_sprites/chlamydia.png?v=426', w: 32, h: 22, delay: 0.14, travelDur: 0.30, pts: [[  6, 468], [0, voY], [0, 250], [  0, cervMidY + 4]], ampX: 10, ampY: 9, fX: 2.4, fY: 2.2, ph: 5.6, tilt: 11, clamp: 'cervix' }
             ]
           },
           GonorrheaVideo: {
@@ -5276,14 +5313,14 @@
             labelPos: { x: -175, y: 102, align: 'end', startTarget: [-6, voY], endTarget: [-44, utMidY + 6] },
             sprites: [
               // Left Fallopian tube
-              { img: './assets/std_sprites/gonorrhea.png?v=425',     w: 32, h: 32, delay: 0.00, travelDur: 0.50, pts: [[-10, 468], [0, voY], [0, 250], [0, cervMidY], [-12, utMidY + 12], [-34, utTopY + 26], tubePoint(-1, 0.25), tubePoint(-1, 0.62), tubePoint(-1, 0.85)], ampX: 7, ampY: 6, fX: 2.4, fY: 2.6, ph: 0.2, tilt: 14 },
-              { img: './assets/std_sprites/gonorrhea_alt.png?v=425', w: 28, h: 28, delay: 0.05, travelDur: 0.46, pts: [[ -4, 468], [0, voY], [0, 250], [0, cervMidY], [-10, utMidY + 10], [-32, utTopY + 24], tubePoint(-1, 0.22), tubePoint(-1, 0.44)], ampX: 7, ampY: 6, fX: 2.6, fY: 2.2, ph: 1.5, tilt: 13 },
+              { img: './assets/std_sprites/gonorrhea.png?v=426',     w: 32, h: 32, delay: 0.00, travelDur: 0.50, pts: [[-10, 468], [0, voY], [0, 250], [0, cervMidY], [-12, utMidY + 12], [-34, utTopY + 26], tubePoint(-1, 0.25), tubePoint(-1, 0.62), tubePoint(-1, 0.85)], ampX: 7, ampY: 6, fX: 2.4, fY: 2.6, ph: 0.2, tilt: 14 },
+              { img: './assets/std_sprites/gonorrhea_alt.png?v=426', w: 28, h: 28, delay: 0.05, travelDur: 0.46, pts: [[ -4, 468], [0, voY], [0, 250], [0, cervMidY], [-10, utMidY + 10], [-32, utTopY + 24], tubePoint(-1, 0.22), tubePoint(-1, 0.44)], ampX: 7, ampY: 6, fX: 2.6, fY: 2.2, ph: 1.5, tilt: 13 },
               // Right Fallopian tube
-              { img: './assets/std_sprites/gonorrhea.png?v=425',     w: 32, h: 32, delay: 0.03, travelDur: 0.50, pts: [[ 10, 468], [0, voY], [0, 250], [0, cervMidY], [ 12, utMidY + 12], [ 34, utTopY + 26], tubePoint( 1, 0.25), tubePoint( 1, 0.62), tubePoint( 1, 0.85)], ampX: 7, ampY: 6, fX: 2.3, fY: 2.5, ph: 2.7, tilt: 14 },
-              { img: './assets/std_sprites/gonorrhea_alt.png?v=425', w: 28, h: 28, delay: 0.08, travelDur: 0.46, pts: [[  4, 468], [0, voY], [0, 250], [0, cervMidY], [ 10, utMidY + 10], [ 32, utTopY + 24], tubePoint( 1, 0.22), tubePoint( 1, 0.44)], ampX: 7, ampY: 6, fX: 2.2, fY: 2.7, ph: 3.9, tilt: 13 },
+              { img: './assets/std_sprites/gonorrhea.png?v=426',     w: 32, h: 32, delay: 0.03, travelDur: 0.50, pts: [[ 10, 468], [0, voY], [0, 250], [0, cervMidY], [ 12, utMidY + 12], [ 34, utTopY + 26], tubePoint( 1, 0.25), tubePoint( 1, 0.62), tubePoint( 1, 0.85)], ampX: 7, ampY: 6, fX: 2.3, fY: 2.5, ph: 2.7, tilt: 14 },
+              { img: './assets/std_sprites/gonorrhea_alt.png?v=426', w: 28, h: 28, delay: 0.08, travelDur: 0.46, pts: [[  4, 468], [0, voY], [0, 250], [0, cervMidY], [ 10, utMidY + 10], [ 32, utTopY + 24], tubePoint( 1, 0.22), tubePoint( 1, 0.44)], ampX: 7, ampY: 6, fX: 2.2, fY: 2.7, ph: 3.9, tilt: 13 },
               // Uterine cavity & Cervix
-              { img: './assets/std_sprites/gonorrhea.png?v=425',     w: 31, h: 31, delay: 0.11, travelDur: 0.36, pts: [[ -6, 468], [0, voY], [0, 250], [0, cervMidY], [  0, utMidY + 4]], ampX: 14, ampY: 14, fX: 2.1, fY: 2.4, ph: 4.9, tilt: 12 },
-              { img: './assets/std_sprites/gonorrhea_alt.png?v=425', w: 28, h: 28, delay: 0.14, travelDur: 0.30, pts: [[  6, 468], [0, voY], [0, 250], [  0, cervMidY + 4]], ampX: 10, ampY: 9, fX: 2.5, fY: 2.1, ph: 5.8, tilt: 12, clamp: 'cervix' }
+              { img: './assets/std_sprites/gonorrhea.png?v=426',     w: 31, h: 31, delay: 0.11, travelDur: 0.36, pts: [[ -6, 468], [0, voY], [0, 250], [0, cervMidY], [  0, utMidY + 4]], ampX: 14, ampY: 14, fX: 2.1, fY: 2.4, ph: 4.9, tilt: 12 },
+              { img: './assets/std_sprites/gonorrhea_alt.png?v=426', w: 28, h: 28, delay: 0.14, travelDur: 0.30, pts: [[  6, 468], [0, voY], [0, 250], [  0, cervMidY + 4]], ampX: 10, ampY: 9, fX: 2.5, fY: 2.1, ph: 5.8, tilt: 12, clamp: 'cervix' }
             ]
           },
           SyphilisVideo: {
@@ -5293,11 +5330,11 @@
             zones: ['vulva', 'vaginal_canal', 'cervix'],
             labelPos: { x: -195, y: 262, align: 'end', startTarget: [-6, voY], endTarget: [-26, canalMidY + 4] },
             sprites: [
-              { img: './assets/std_sprites/syphilis.png?v=425',     w: 54, h: 16, delay: 0.00, travelDur: 0.36, pts: [[ -8, 468], [0, voY], [0, 290], [0, 225], [  0, cervMidY + 12]], ampX: 10, ampY: 8,  fX: 2.8, fY: 2.2, ph: 0.2, tilt: 18, clamp: 'cervix' },
-              { img: './assets/std_sprites/syphilis_alt.png?v=425', w: 50, h: 15, delay: 0.05, travelDur: 0.32, pts: [[  8, 468], [0, voY], [0, 290], [-6, canalMidY - 12]], ampX: 11, ampY: 12, fX: 3.1, fY: 2.5, ph: 1.5, tilt: 20, clamp: 'canal' },
-              { img: './assets/std_sprites/syphilis.png?v=425',     w: 52, h: 16, delay: 0.09, travelDur: 0.28, pts: [[ -4, 468], [0, voY], [0, 286], [ 8, canalMidY + 26]], ampX: 11, ampY: 11, fX: 2.7, fY: 2.9, ph: 2.8, tilt: 18, clamp: 'canal' },
-              { img: './assets/std_sprites/syphilis_alt.png?v=425', w: 50, h: 15, delay: 0.13, travelDur: 0.22, pts: [[-10, 468], [0, voY], [-16, vulvaCY - 12]], ampX: 13, ampY: 14, fX: 2.5, fY: 2.3, ph: 4.1, tilt: 16, clamp: 'vulva' },
-              { img: './assets/std_sprites/syphilis.png?v=425',     w: 52, h: 16, delay: 0.16, travelDur: 0.22, pts: [[ 10, 468], [0, voY], [ 16, vulvaCY + 20]], ampX: 13, ampY: 12, fX: 2.8, fY: 2.1, ph: 5.3, tilt: 16, clamp: 'vulva' }
+              { img: './assets/std_sprites/syphilis.png?v=426',     w: 54, h: 16, delay: 0.00, travelDur: 0.36, pts: [[ -8, 468], [0, voY], [0, 290], [0, 225], [  0, cervMidY + 12]], ampX: 10, ampY: 8,  fX: 2.8, fY: 2.2, ph: 0.2, tilt: 18, clamp: 'cervix' },
+              { img: './assets/std_sprites/syphilis_alt.png?v=426', w: 50, h: 15, delay: 0.05, travelDur: 0.32, pts: [[  8, 468], [0, voY], [0, 290], [-6, canalMidY - 12]], ampX: 11, ampY: 12, fX: 3.1, fY: 2.5, ph: 1.5, tilt: 20, clamp: 'canal' },
+              { img: './assets/std_sprites/syphilis.png?v=426',     w: 52, h: 16, delay: 0.09, travelDur: 0.28, pts: [[ -4, 468], [0, voY], [0, 286], [ 8, canalMidY + 26]], ampX: 11, ampY: 11, fX: 2.7, fY: 2.9, ph: 2.8, tilt: 18, clamp: 'canal' },
+              { img: './assets/std_sprites/syphilis_alt.png?v=426', w: 50, h: 15, delay: 0.13, travelDur: 0.22, pts: [[-10, 468], [0, voY], [-16, vulvaCY - 12]], ampX: 13, ampY: 14, fX: 2.5, fY: 2.3, ph: 4.1, tilt: 16, clamp: 'vulva' },
+              { img: './assets/std_sprites/syphilis.png?v=426',     w: 52, h: 16, delay: 0.16, travelDur: 0.22, pts: [[ 10, 468], [0, voY], [ 16, vulvaCY + 20]], ampX: 13, ampY: 12, fX: 2.8, fY: 2.1, ph: 5.3, tilt: 16, clamp: 'vulva' }
             ]
           },
           HIVVideo: {
@@ -5307,12 +5344,12 @@
             zones: ['vulva', 'vaginal_canal', 'cervix'],
             labelPos: { x: -195, y: 262, align: 'end', startTarget: [-6, voY], endTarget: [-26, canalMidY + 6] },
             sprites: [
-              { img: './assets/std_sprites/hiv.png?v=425',     w: 31, h: 31, delay: 0.00, travelDur: 0.36, pts: [[ -8, 468], [0, voY], [0, 288], [0, 220], [  0, cervMidY + 10]], ampX: 10, ampY: 8,  fX: 2.1, fY: 2.4, ph: 0.3, tilt: 12, clamp: 'cervix' },
-              { img: './assets/std_sprites/hiv_alt.png?v=425', w: 26, h: 26, delay: 0.04, travelDur: 0.32, pts: [[  8, 468], [0, voY], [0, 288], [-10, canalMidY - 12]], ampX: 11, ampY: 13, fX: 2.4, fY: 2.1, ph: 1.5, tilt: 14, clamp: 'canal' },
-              { img: './assets/std_sprites/hiv.png?v=425',     w: 29, h: 29, delay: 0.08, travelDur: 0.28, pts: [[  0, 468], [0, voY], [0, 288], [ 11, canalMidY + 26]], ampX: 11, ampY: 12, fX: 2.2, fY: 2.6, ph: 2.8, tilt: 12, clamp: 'canal' },
-              { img: './assets/std_sprites/hiv_alt.png?v=425', w: 26, h: 26, delay: 0.11, travelDur: 0.22, pts: [[-10, 468], [0, voY], [-22, vulvaCY - 14]], ampX: 13, ampY: 16, fX: 2.3, fY: 2.0, ph: 3.9, tilt: 13, clamp: 'vulva' },
-              { img: './assets/std_sprites/hiv.png?v=425',     w: 30, h: 30, delay: 0.14, travelDur: 0.22, pts: [[ 10, 468], [0, voY], [ 22, vulvaCY - 8]],  ampX: 13, ampY: 16, fX: 2.0, fY: 2.5, ph: 5.0, tilt: 11, clamp: 'vulva' },
-              { img: './assets/std_sprites/hiv_alt.png?v=425', w: 25, h: 25, delay: 0.17, travelDur: 0.22, pts: [[  2, 468], [0, voY], [  0, vulvaCY + 24]], ampX: 14, ampY: 12, fX: 2.5, fY: 2.3, ph: 5.9, tilt: 14, clamp: 'vulva' }
+              { img: './assets/std_sprites/hiv.png?v=426',     w: 31, h: 31, delay: 0.00, travelDur: 0.36, pts: [[ -8, 468], [0, voY], [0, 288], [0, 220], [  0, cervMidY + 10]], ampX: 10, ampY: 8,  fX: 2.1, fY: 2.4, ph: 0.3, tilt: 12, clamp: 'cervix' },
+              { img: './assets/std_sprites/hiv_alt.png?v=426', w: 26, h: 26, delay: 0.04, travelDur: 0.32, pts: [[  8, 468], [0, voY], [0, 288], [-10, canalMidY - 12]], ampX: 11, ampY: 13, fX: 2.4, fY: 2.1, ph: 1.5, tilt: 14, clamp: 'canal' },
+              { img: './assets/std_sprites/hiv.png?v=426',     w: 29, h: 29, delay: 0.08, travelDur: 0.28, pts: [[  0, 468], [0, voY], [0, 288], [ 11, canalMidY + 26]], ampX: 11, ampY: 12, fX: 2.2, fY: 2.6, ph: 2.8, tilt: 12, clamp: 'canal' },
+              { img: './assets/std_sprites/hiv_alt.png?v=426', w: 26, h: 26, delay: 0.11, travelDur: 0.22, pts: [[-10, 468], [0, voY], [-22, vulvaCY - 14]], ampX: 13, ampY: 16, fX: 2.3, fY: 2.0, ph: 3.9, tilt: 13, clamp: 'vulva' },
+              { img: './assets/std_sprites/hiv.png?v=426',     w: 30, h: 30, delay: 0.14, travelDur: 0.22, pts: [[ 10, 468], [0, voY], [ 22, vulvaCY - 8]],  ampX: 13, ampY: 16, fX: 2.0, fY: 2.5, ph: 5.0, tilt: 11, clamp: 'vulva' },
+              { img: './assets/std_sprites/hiv_alt.png?v=426', w: 25, h: 25, delay: 0.17, travelDur: 0.22, pts: [[  2, 468], [0, voY], [  0, vulvaCY + 24]], ampX: 14, ampY: 12, fX: 2.5, fY: 2.3, ph: 5.9, tilt: 14, clamp: 'vulva' }
             ]
           }
         };
@@ -5577,6 +5614,21 @@
               <line x1="${pp.x}" y1="${pp.y}" x2="${pp.tx}" y2="${pp.ty}" stroke="${pp.color}" stroke-opacity="0.82" stroke-width="1.9" stroke-dasharray="4,3" />
               <circle cx="${pp.tx}" cy="${pp.ty}" r="4.2" fill="${pp.color}" stroke="#FFFFFF" stroke-width="1.4" />
               <text x="${pp.x + (pp.x < 0 ? -6 : 6)}" y="${pp.y + 4}" text-anchor="${pp.x < 0 ? 'end' : 'start'}" font-size="12.5" font-weight="800" fill="${pp.color}">${trMyBodyPhrase(pp.label)}</text>
+            </g>
+          `;
+        }
+        if (isEctopicActive && ectopicPinCoords) {
+          const ex = ectopicPinCoords.x;
+          const ey = ectopicPinCoords.y;
+          const lx = 216;
+          const ly = -212;
+          html += `
+            <g pointer-events="none">
+              <line x1="${lx}" y1="${ly}" x2="${ex.toFixed(1)}" y2="${ey.toFixed(1)}" stroke="#DC2626" stroke-opacity="0.88" stroke-width="2.0" stroke-dasharray="4,3" />
+              <circle cx="${ex.toFixed(1)}" cy="${ey.toFixed(1)}" r="4.6" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5" />
+              <text x="${lx + 6}" y="${ly - 2}" text-anchor="start" font-size="12.2" font-weight="800" fill="#B91C1C">${trMyBodyPhrase('Fertilized Egg Implanted')}</text>
+              <text x="${lx + 6}" y="${ly + 13}" text-anchor="start" font-size="12.2" font-weight="800" fill="#B91C1C">${trMyBodyPhrase('in Fallopian Tube')}</text>
+              <text x="${lx + 6}" y="${ly + 28}" text-anchor="start" font-size="10.8" font-weight="700" fill="#DC2626">${trMyBodyPhrase('Dangerous stretching of tube')}</text>
             </g>
           `;
         }
@@ -9088,7 +9140,7 @@
           <!-- User's Exact Uploaded Lesion Illustration Contorted Over the 3D Slugs & Pinched Into the Inter-Slug Crease -->
           <g transform="skewX(${skewXDeg}) scale(${scaleX}, ${scaleY})">
             <image
-              href="./assets/skin_symptoms/${assetFile}?v=425"
+              href="./assets/skin_symptoms/${assetFile}?v=426"
               x="-8.6"
               y="-8.6"
               width="17.2"
@@ -13342,6 +13394,9 @@
       }
       add('Normal');
       add('Dark Tea');
+      add('Fertilized Egg Implanted');
+      add('in Fallopian Tube');
+      add('Dangerous stretching of tube');
       add('Play Cervix Blood Flow Animation');
       add('Pause Cervix Blood Flow Animation');
 
@@ -14449,6 +14504,10 @@
         removeAgeFilter(canonicalId);
       } else {
         const canonicalFound = findAgeButtonById(canonicalId) || found;
+        if (canonicalId === 'ectopic_pregnancy') {
+          const intrauterineIds = new Set(['pregnancy', 'first_trimester', 'second_trimester', 'third_trimester', 'second_pregnancy', 'pregnancy_after_loss']);
+          activeAgeFilters = activeAgeFilters.filter(f => !intrauterineIds.has(f.id) && !intrauterineIds.has(f.preset));
+        }
         if (canonicalFound && canonicalFound.btn) {
           handleAgeButtonClick(
             canonicalId,

@@ -1,10 +1,10 @@
-import { FlyerSTDstyleCartoonCaller1 } from './TrichomonasHomePage1.js?v=425';
+import { FlyerSTDstyleCartoonCaller1 } from './TrichomonasHomePage1.js?v=426';
 import {
   renderCervixPapScreenCartoonSvg,
   renderCleanWaterHydrationCartoonSvg,
   renderPartnerPillsCartoonSvg,
   renderPregnantLadyHeadingIcon
-} from './FlyerCartoonIllustrations.js?v=425';
+} from './FlyerCartoonIllustrations.js?v=426';
 
 export default function ForALovedOneHomePage({
   onBack,
@@ -25,7 +25,7 @@ export default function ForALovedOneHomePage({
   return FlyerSTDstyleCartoonCaller1({
     pageId: 'ForALovedOneHomePage',
     title: tr('eduBtnForLovedOne', 'For a Loved One (Supporting a Partner, Sister, or Friend)'),
-    gifSrc: './assets/fp-for-loved-one-card.gif?v=425',
+    gifSrc: './assets/fp-for-loved-one-card.gif?v=426',
     bgGradient: 'linear-gradient(180deg, #6E0926 0%, #52051B 100%)',
     bgColor: '#6E0926',
     titleTintColor: '#FFD6E6',

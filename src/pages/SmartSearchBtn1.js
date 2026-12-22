@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useMemo } from 'https://esm.sh/react@18.3.1';
-import { ALL_NATIONS_ON_EARTH } from './DatabasePage1.js?v=418';
-import { isRtlLanguage } from '../data/translations.js?v=418';
+import { ALL_NATIONS_ON_EARTH } from './DatabasePage1.js?v=419';
+import { isRtlLanguage } from '../data/translations.js?v=419';
 
 const h = React.createElement;
 
@@ -1070,18 +1070,18 @@ export const MY_BODY_HEALTH_3TIER_INDEX = [
     id: 'tier3-abortion-what-is-writing',
     tier: 3,
     title: 'How Medication Pills, Karman Vacuum Aspiration, D&C, and D&E Work (<12 Weeks & ≥12 Weeks)',
-    parentTitle: 'Abortions → What Is an Abortion?',
+    parentTitle: 'Maternal Autonomy → What Is Maternal Autonomy?',
     page: 'AbortionsHomePage1',
     subPage: 'abortion-what-is',
     snippet:
-      'Around 73 million induced abortions take place worldwide each year. Explains medication tablets (mifepristone + misoprostol under 12 weeks and clinical induction over 12 weeks), Karman cannula vacuum aspiration, D&C, D&E, and includes the translatable Self-Care Patient Information Packet.',
+      'Around 73 million maternal autonomy procedures take place worldwide each year. Explains medication tablets (mifepristone + misoprostol under 12 weeks and clinical induction over 12 weeks), Karman cannula vacuum aspiration, D&C, D&E, and includes the translatable Self-Care Patient Information Packet.',
     keywords: 'what is an abortion 73 million mifepristone misoprostol karman cannula manual vacuum aspiration mva eva d&c dilation and curettage d&e dilation and evacuation laminaria types of abortions patient packet'
   },
   {
     id: 'tier3-abortion-self-care-checklist-writing',
     tier: 3,
-    title: 'Self-Care Medical Abortion Patient Checklist (Before, During & 4-Question Completeness Check)',
-    parentTitle: 'Abortions → Patient Information Packet & Safe Care',
+    title: 'Self-Care Maternal Autonomy Patient Checklist (Before, During & 4-Question Completeness Check)',
+    parentTitle: 'Maternal Autonomy → Patient Information Packet & Safe Care',
     page: 'AbortionsHomePage1',
     subPage: 'abortion-what-is',
     snippet:
@@ -1091,8 +1091,8 @@ export const MY_BODY_HEALTH_3TIER_INDEX = [
   {
     id: 'tier3-abortion-emergency-pac-writing',
     tier: 3,
-    title: 'Emergency Red Flags (2 Pads/Hour Rule) & Why Medication Abortion Looks Identical to Miscarriage',
-    parentTitle: 'Abortions → Emergency Post-Abortion Care',
+    title: 'Emergency Red Flags (2 Pads/Hour Rule) & Why Medication Care Looks Identical to Miscarriage',
+    parentTitle: 'Maternal Autonomy → Emergencies Post-Maternal Autonomy Care',
     page: 'AbortionsHomePage1',
     subPage: 'abortion-emergency-care',
     snippet:

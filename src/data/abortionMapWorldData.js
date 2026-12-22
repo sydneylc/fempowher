@@ -74,7 +74,7 @@ export const ABORTION_ACCESS_LEVELS = [
     "borderHex": "#0F5E2C",
     "shortLabel": "Level 1: Full Decriminalized Care",
     "defaultTitle": "Level 1: Fully Decriminalized & Standard Healthcare",
-    "defaultDescription": "Abortion is decriminalized and treated as standard healthcare on request with broad protection and no early federal gestational cutoffs (for example, Canada and Colombia)."
+    "defaultDescription": "Maternal autonomy care is decriminalized and treated as standard healthcare on request with broad protection and no early federal gestational cutoffs (for example, Canada and Colombia)."
   },
   {
     "level": 2,
@@ -82,7 +82,7 @@ export const ABORTION_ACCESS_LEVELS = [
     "borderHex": "#1E7A40",
     "shortLabel": "Level 2: On Request (20 to 24 Wks)",
     "defaultTitle": "Level 2: Broad Access on Request (Up to 20 to 24 Weeks)",
-    "defaultDescription": "Abortion is legal on a woman's request or broad social grounds through the first 20 to 24 weeks of pregnancy (for example, the Netherlands, Australia, New Zealand, Singapore, Sweden, Iceland, and the United Kingdom)."
+    "defaultDescription": "Maternal autonomy care is legal on a woman's request or broad social grounds through the first 20 to 24 weeks of pregnancy (for example, the Netherlands, Australia, New Zealand, Singapore, Sweden, Iceland, and the United Kingdom)."
   },
   {
     "level": 3,
@@ -90,7 +90,7 @@ export const ABORTION_ACCESS_LEVELS = [
     "borderHex": "#3E8E2C",
     "shortLabel": "Level 3: On Request (1st Trimester)",
     "defaultTitle": "Level 3: Legal on Request in First Trimester (10 to 16 Weeks)",
-    "defaultDescription": "Abortion is legal on a woman's request during the first trimester (typically 12 to 14 weeks) and permitted later for health, life, or specific exceptions (for example, Argentina, France, Spain, South Africa, Uruguay, Mexico, Germany, Italy, Tunisia, Nepal, Thailand, and Kazakhstan)."
+    "defaultDescription": "Maternal autonomy care is legal on a woman's request during the first trimester (typically 12 to 14 weeks) and permitted later for health, life, or specific exceptions (for example, Argentina, France, Spain, South Africa, Uruguay, Mexico, Germany, Italy, Tunisia, Nepal, Thailand, and Kazakhstan)."
   },
   {
     "level": 4,
@@ -98,7 +98,7 @@ export const ABORTION_ACCESS_LEVELS = [
     "borderHex": "#688E19",
     "shortLabel": "Level 4: Broad / State-by-State",
     "defaultTitle": "Level 4: Broad Socio-Economic Grounds or State-by-State Access",
-    "defaultDescription": "Abortion is available either on broad socio-economic and health grounds or varies strongly by state or sub-region (for example, the United States, Finland, Cyprus, Bosnia and Herzegovina, and Barbados)."
+    "defaultDescription": "Maternal autonomy care is available either on broad socio-economic and health grounds or varies strongly by state or sub-region (for example, the United States, Finland, Cyprus, Bosnia and Herzegovina, and Barbados)."
   },
   {
     "level": 5,
@@ -106,7 +106,7 @@ export const ABORTION_ACCESS_LEVELS = [
     "borderHex": "#B45309",
     "shortLabel": "Level 5: Broad Medical & Social Grounds",
     "defaultTitle": "Level 5: Broad Medical & Social Grounds with Provider Approval",
-    "defaultDescription": "Abortion is permitted across broad health, economic, contraceptive-failure, or humanitarian categories up to 20 to 24 weeks, subject to doctor authorization and gestational rules (for example, India, Zambia, Japan, and Fiji)."
+    "defaultDescription": "Maternal autonomy care is permitted across broad health, economic, contraceptive-failure, or humanitarian categories up to 20 to 24 weeks, subject to doctor authorization and gestational rules (for example, India, Zambia, Japan, and Fiji)."
   },
   {
     "level": 6,
@@ -114,7 +114,7 @@ export const ABORTION_ACCESS_LEVELS = [
     "borderHex": "#92400E",
     "shortLabel": "Level 6: Physical & Mental Health Grounds",
     "defaultTitle": "Level 6: Allowed Under Specific Physical & Mental Health Circumstances",
-    "defaultDescription": "Abortion is permitted when pregnancy risks the woman's life, physical or mental health, or results from rape, incest, or severe fetal condition (for example, Ghana, Rwanda, Ethiopia, Botswana, Namibia, and Israel)."
+    "defaultDescription": "Maternal autonomy care is permitted when pregnancy risks the woman's life, physical or mental health, or results from rape, incest, or severe fetal condition (for example, Ghana, Rwanda, Ethiopia, Botswana, Namibia, and Israel)."
   },
   {
     "level": 7,
@@ -122,7 +122,7 @@ export const ABORTION_ACCESS_LEVELS = [
     "borderHex": "#9A3412",
     "shortLabel": "Level 7: Restricted (Life, Health, Rape)",
     "defaultTitle": "Level 7: Restricted (Allowed for Life, Health, Rape, or Fetal Risk)",
-    "defaultDescription": "Abortion is generally restricted by law, with exceptions for risk to life or health, rape, or severe fetal abnormalities (for example, Brazil, Chile, Bolivia, Ecuador, Peru, Kenya, Morocco, Algeria, Pakistan, Malaysia, and Indonesia)."
+    "defaultDescription": "Maternal autonomy care is generally restricted by law, with exceptions for risk to life or health, rape, or severe fetal abnormalities (for example, Brazil, Chile, Bolivia, Ecuador, Peru, Kenya, Morocco, Algeria, Pakistan, Malaysia, and Indonesia)."
   },
   {
     "level": 8,
@@ -130,7 +130,7 @@ export const ABORTION_ACCESS_LEVELS = [
     "borderHex": "#991B1B",
     "shortLabel": "Level 8: Strict (Life Threat / Criminal Act)",
     "defaultTitle": "Level 8: Strict with Narrow Allowances (Life Threat or Rape Only)",
-    "defaultDescription": "Abortion is heavily restricted, permitted primarily only when the pregnancy threatens the woman's life or health or results from a criminal act such as rape or incest (for example, Poland, Panama, Mali, Niger, Sudan, and Iran)."
+    "defaultDescription": "Maternal autonomy care is heavily restricted, permitted primarily only when the pregnancy threatens the woman's life or health or results from a criminal act such as rape or incest (for example, Poland, Panama, Mali, Niger, Sudan, and Iran)."
   },
   {
     "level": 9,
@@ -138,7 +138,7 @@ export const ABORTION_ACCESS_LEVELS = [
     "borderHex": "#7F1D1D",
     "shortLabel": "Level 9: Very Strict (To Save Life Only)",
     "defaultTitle": "Level 9: Very Strict (Permitted Strictly Only to Save Life)",
-    "defaultDescription": "Abortion is prohibited except when strictly indispensable to save the life of the pregnant woman (for example, Nigeria, Uganda, Tanzania, Malawi, Afghanistan, Egypt, Lebanon, Yemen, Myanmar, Sri Lanka, Guatemala, Paraguay, and Venezuela)."
+    "defaultDescription": "Maternal autonomy care is prohibited except when strictly indispensable to save the life of the pregnant woman (for example, Nigeria, Uganda, Tanzania, Malawi, Afghanistan, Egypt, Lebanon, Yemen, Myanmar, Sri Lanka, Guatemala, Paraguay, and Venezuela)."
   },
   {
     "level": 10,
@@ -146,7 +146,7 @@ export const ABORTION_ACCESS_LEVELS = [
     "borderHex": "#450A0A",
     "shortLabel": "Level 10: Total Ban / Criminalized",
     "defaultTitle": "Level 10: Total Ban & Criminalized Under All Circumstances",
-    "defaultDescription": "Abortion is prohibited and criminalized under all circumstances with no explicit legal exceptions for health, rape, or saving life (for example, El Salvador, Nicaragua, the Philippines, Honduras, Dominican Republic, Haiti, Andorra, Malta, Madagascar, and Senegal)."
+    "defaultDescription": "Maternal autonomy care is prohibited and criminalized under all circumstances with no explicit legal exceptions for health, rape, or saving life (for example, El Salvador, Nicaragua, the Philippines, Honduras, Dominican Republic, Haiti, Andorra, Malta, Madagascar, and Senegal)."
   }
 ];
 
@@ -156,7 +156,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Afghanistan",
     "whoRegion": "Eastern Mediterranean Region",
     "level": 9,
-    "summary": "Abortion is prohibited except when strictly necessary to save the pregnant woman's life.",
+    "summary": "Maternal autonomy care is prohibited except when strictly necessary to save the pregnant woman's life.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -211,7 +211,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Albania",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -266,7 +266,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Algeria",
     "whoRegion": "African Region",
     "level": 7,
-    "summary": "Abortion is permitted when necessary to save the woman's life or preserve her physiological and mental balance.",
+    "summary": "Maternal autonomy care is permitted when necessary to save the woman's life or preserve her physiological and mental balance.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -321,7 +321,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Andorra",
     "whoRegion": "European Region",
     "level": 10,
-    "summary": "Abortion is prohibited under all circumstances in the Penal Code.",
+    "summary": "Maternal autonomy care is prohibited under all circumstances in the Penal Code.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": false,
@@ -376,7 +376,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Angola",
     "whoRegion": "African Region",
     "level": 7,
-    "summary": "Abortion is permitted to save life or health, in cases of rape, or fetal non-viability.",
+    "summary": "Maternal autonomy care is permitted to save life or health, in cases of rape, or fetal non-viability.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -431,7 +431,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Antigua & Barbuda",
     "whoRegion": "Region of the Americas",
     "level": 9,
-    "summary": "Abortion is permitted strictly only to save the life of the pregnant woman.",
+    "summary": "Maternal autonomy care is permitted strictly only to save the life of the pregnant woman.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -486,7 +486,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Argentina",
     "whoRegion": "Region of the Americas",
     "level": 3,
-    "summary": "Abortion is legal on request up to 14 weeks of gestation (and later under specific exceptions such as rape or risk to life or health).",
+    "summary": "Maternal autonomy care is legal on request up to 14 weeks of gestation (and later under specific exceptions such as rape or risk to life or health).",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -541,7 +541,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Armenia",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -596,7 +596,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Australia",
     "whoRegion": "Western Pacific Region",
     "level": 2,
-    "summary": "Abortion is decriminalized and available on request across all states and territories (typically up to 22 to 24 weeks, and later with medical approval).",
+    "summary": "Maternal autonomy care is decriminalized and available on request across all states and territories (typically up to 22 to 24 weeks, and later with medical approval).",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -812,7 +812,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Austria",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request during the first 3 months (12 to 16 weeks) of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request during the first 3 months (12 to 16 weeks) of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -867,7 +867,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Azerbaijan",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -922,7 +922,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Bahamas",
     "whoRegion": "Region of the Americas",
     "level": 7,
-    "summary": "Abortion is permitted to preserve the life or physical and mental health of the woman.",
+    "summary": "Maternal autonomy care is permitted to preserve the life or physical and mental health of the woman.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -977,7 +977,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Bahrain",
     "whoRegion": "Eastern Mediterranean Region",
     "level": 6,
-    "summary": "Abortion is permitted on medical and health grounds with specialist approval.",
+    "summary": "Maternal autonomy care is permitted on medical and health grounds with specialist approval.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -1032,7 +1032,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Bangladesh",
     "whoRegion": "South-East Asia Region",
     "level": 9,
-    "summary": "Abortion is permitted under the Penal Code only to save the woman's life, though Menstrual Regulation (MR) is provided as an official family planning service up to 10 to 12 weeks.",
+    "summary": "Maternal autonomy care is permitted under the Penal Code only to save the woman's life, though Menstrual Regulation (MR) is provided as an official family planning service up to 10 to 12 weeks.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -1087,7 +1087,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Barbados",
     "whoRegion": "Region of the Americas",
     "level": 4,
-    "summary": "Abortion is permitted on broad health, physical, mental, and socio-economic grounds.",
+    "summary": "Maternal autonomy care is permitted on broad health, physical, mental, and socio-economic grounds.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -1142,7 +1142,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Belarus",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -1197,7 +1197,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Belgium",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks after conception (14 weeks LMP).",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks after conception (14 weeks LMP).",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -1252,7 +1252,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Belize",
     "whoRegion": "Region of the Americas",
     "level": 4,
-    "summary": "Abortion is permitted on medical, health, fetal, and socio-economic grounds with physician approval.",
+    "summary": "Maternal autonomy care is permitted on medical, health, fetal, and socio-economic grounds with physician approval.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -1307,7 +1307,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Benin",
     "whoRegion": "African Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy when pregnancy causes material, educational, professional, or moral distress.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy when pregnancy causes material, educational, professional, or moral distress.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -1362,7 +1362,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Bhutan",
     "whoRegion": "South-East Asia Region",
     "level": 7,
-    "summary": "Abortion is permitted to save the woman's life, when pregnancy results from rape or incest, or when the woman is of unsound mind.",
+    "summary": "Maternal autonomy care is permitted to save the woman's life, when pregnancy results from rape or incest, or when the woman is of unsound mind.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -1417,7 +1417,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Bolivia",
     "whoRegion": "Region of the Americas",
     "level": 7,
-    "summary": "Abortion is permitted when pregnancy results from rape or incest, or to protect the life or health of the pregnant woman.",
+    "summary": "Maternal autonomy care is permitted when pregnancy results from rape or incest, or to protect the life or health of the pregnant woman.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -1472,7 +1472,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Bosnia & Herz.",
     "whoRegion": "European Region",
     "level": 4,
-    "summary": "Abortion is legal on request up to 10 weeks of pregnancy in both entities.",
+    "summary": "Maternal autonomy care is legal on request up to 10 weeks of pregnancy in both entities.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -1568,7 +1568,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Botswana",
     "whoRegion": "African Region",
     "level": 6,
-    "summary": "Abortion is permitted within the first 16 weeks in cases of rape, incest, risk to life or physical/mental health, or severe fetal abnormality.",
+    "summary": "Maternal autonomy care is permitted within the first 16 weeks in cases of rape, incest, risk to life or physical/mental health, or severe fetal abnormality.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -1623,7 +1623,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Brazil",
     "whoRegion": "Region of the Americas",
     "level": 7,
-    "summary": "Abortion is generally illegal, except in cases of rape, risk to the pregnant person's life, or severe fetal abnormalities (such as anencephaly).",
+    "summary": "Maternal autonomy care is generally illegal, except in cases of rape, risk to the pregnant person's life, or severe fetal abnormalities (such as anencephaly).",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -1678,7 +1678,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Brunei",
     "whoRegion": "Western Pacific Region",
     "level": 9,
-    "summary": "Abortion is prohibited except in good faith for the purpose of saving the life of the pregnant woman.",
+    "summary": "Maternal autonomy care is prohibited except in good faith for the purpose of saving the life of the pregnant woman.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -1733,7 +1733,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Bulgaria",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -1788,7 +1788,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Burkina Faso",
     "whoRegion": "African Region",
     "level": 6,
-    "summary": "Abortion is permitted to save life, preserve health, or in cases of rape, incest, or severe fetal condition.",
+    "summary": "Maternal autonomy care is permitted to save life, preserve health, or in cases of rape, incest, or severe fetal condition.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -1843,7 +1843,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Burundi",
     "whoRegion": "African Region",
     "level": 9,
-    "summary": "Abortion is prohibited except for therapeutic necessity to save life.",
+    "summary": "Maternal autonomy care is prohibited except for therapeutic necessity to save life.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -1898,7 +1898,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Cabo Verde",
     "whoRegion": "African Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -1953,7 +1953,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Cambodia",
     "whoRegion": "Western Pacific Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -2008,7 +2008,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Cameroon",
     "whoRegion": "African Region",
     "level": 7,
-    "summary": "Abortion is permitted when necessary to save the woman's life or in cases of pregnancy resulting from rape.",
+    "summary": "Maternal autonomy care is permitted when necessary to save the woman's life or in cases of pregnancy resulting from rape.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -2063,7 +2063,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Canada",
     "whoRegion": "Region of the Americas",
     "level": 1,
-    "summary": "Abortion is decriminalized and regulated as standard healthcare with no gestational limits under federal law.",
+    "summary": "Maternal autonomy care is decriminalized and regulated as standard healthcare with no gestational limits under federal law.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -2379,7 +2379,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Central African Rep.",
     "whoRegion": "African Region",
     "level": 6,
-    "summary": "Abortion is permitted to save life or health, in cases of rape or incest, or for minors in distress.",
+    "summary": "Maternal autonomy care is permitted to save life or health, in cases of rape or incest, or for minors in distress.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -2434,7 +2434,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Chad",
     "whoRegion": "African Region",
     "level": 6,
-    "summary": "Abortion is permitted to save life, preserve health, or in cases of rape, incest, or fetal impairment.",
+    "summary": "Maternal autonomy care is permitted to save life, preserve health, or in cases of rape, incest, or fetal impairment.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -2489,7 +2489,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Chile",
     "whoRegion": "Region of the Americas",
     "level": 7,
-    "summary": "Abortion is permitted only on three grounds: risk to the woman's life, lethal fetal abnormality, or rape (up to 12 weeks, or 14 weeks for girls under 14).",
+    "summary": "Maternal autonomy care is permitted only on three grounds: risk to the woman's life, lethal fetal abnormality, or rape (up to 12 weeks, or 14 weeks for girls under 14).",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -2544,7 +2544,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "China",
     "whoRegion": "Western Pacific Region",
     "level": 3,
-    "summary": "Abortion is legal on request as part of reproductive health services (non-medical sex-selective abortion is prohibited).",
+    "summary": "Maternal autonomy care is legal on request as part of reproductive health services (non-medical sex-selective procedures are prohibited).",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -2620,7 +2620,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Colombia",
     "whoRegion": "Region of the Americas",
     "level": 1,
-    "summary": "Abortion is decriminalized on request up to 24 weeks of pregnancy, and permitted later for health, life, or fetal conditions.",
+    "summary": "Maternal autonomy care is decriminalized on request up to 24 weeks of pregnancy, and permitted later for health, life, or fetal conditions.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -2675,7 +2675,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Comoros",
     "whoRegion": "African Region",
     "level": 7,
-    "summary": "Abortion is permitted for serious medical reasons certified by physicians to protect life or health.",
+    "summary": "Maternal autonomy care is permitted for serious medical reasons certified by physicians to protect life or health.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -2730,7 +2730,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Congo",
     "whoRegion": "African Region",
     "level": 10,
-    "summary": "Abortion is prohibited under the Penal Code with no explicit statutory exceptions.",
+    "summary": "Maternal autonomy care is prohibited under the Penal Code with no explicit statutory exceptions.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": false,
@@ -2785,7 +2785,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Cook Islands",
     "whoRegion": "Western Pacific Region",
     "level": 7,
-    "summary": "Abortion is permitted to preserve the woman's life or physical/mental health.",
+    "summary": "Maternal autonomy care is permitted to preserve the woman's life or physical/mental health.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -2840,7 +2840,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Costa Rica",
     "whoRegion": "Region of the Americas",
     "level": 7,
-    "summary": "Abortion is permitted only when necessary to preserve the life or health of the pregnant woman.",
+    "summary": "Maternal autonomy care is permitted only when necessary to preserve the life or health of the pregnant woman.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -2895,7 +2895,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Croatia",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 10 weeks after conception.",
+    "summary": "Maternal autonomy care is legal on request up to 10 weeks after conception.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -2950,7 +2950,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Cuba",
     "whoRegion": "Region of the Americas",
     "level": 3,
-    "summary": "Abortion is legal on request in the public health system during the first trimester.",
+    "summary": "Maternal autonomy care is legal on request in the public health system during the first trimester.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -3005,7 +3005,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Cyprus",
     "whoRegion": "European Region",
     "level": 4,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy (and up to 19 weeks in cases of rape).",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy (and up to 19 weeks in cases of rape).",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -3060,7 +3060,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Czechia",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -3115,7 +3115,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "C\u00f4te d'Ivoire",
     "whoRegion": "African Region",
     "level": 7,
-    "summary": "Abortion is permitted to save the life of the pregnant woman or in cases of rape.",
+    "summary": "Maternal autonomy care is permitted to save the life of the pregnant woman or in cases of rape.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -3170,7 +3170,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "North Korea",
     "whoRegion": "South-East Asia Region",
     "level": 3,
-    "summary": "Abortion is permitted on request and medical grounds in state health facilities.",
+    "summary": "Maternal autonomy care is permitted on request and medical grounds in state health facilities.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -3225,7 +3225,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "DR Congo",
     "whoRegion": "African Region",
     "level": 6,
-    "summary": "Under the Maputo Protocol implementation, abortion is permitted in cases of sexual assault, rape, incest, and when pregnancy endangers mental or physical health or life.",
+    "summary": "Under the Maputo Protocol implementation, maternal autonomy care is permitted in cases of sexual assault, rape, incest, and when pregnancy endangers mental or physical health or life.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -3280,7 +3280,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Denmark",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy (expanding to 18 weeks), and later with regional permit.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy (expanding to 18 weeks), and later with regional permit.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -3335,7 +3335,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Djibouti",
     "whoRegion": "Eastern Mediterranean Region",
     "level": 7,
-    "summary": "Abortion is permitted for therapeutic medical necessity to protect the woman's life or health.",
+    "summary": "Maternal autonomy care is permitted for therapeutic medical necessity to protect the woman's life or health.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -3390,7 +3390,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Dominica",
     "whoRegion": "Region of the Americas",
     "level": 9,
-    "summary": "Abortion is permitted strictly only to save the life of the pregnant woman.",
+    "summary": "Maternal autonomy care is permitted strictly only to save the life of the pregnant woman.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -3445,7 +3445,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Dominican Rep.",
     "whoRegion": "Region of the Americas",
     "level": 10,
-    "summary": "Abortion is prohibited under all circumstances in the Penal Code with no explicit exceptions.",
+    "summary": "Maternal autonomy care is prohibited under all circumstances in the Penal Code with no explicit exceptions.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": false,
@@ -3500,7 +3500,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Ecuador",
     "whoRegion": "Region of the Americas",
     "level": 7,
-    "summary": "Abortion is permitted when the woman's life or health is in danger, or in cases of rape.",
+    "summary": "Maternal autonomy care is permitted when the woman's life or health is in danger, or in cases of rape.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -3555,7 +3555,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Egypt",
     "whoRegion": "Eastern Mediterranean Region",
     "level": 9,
-    "summary": "Abortion is prohibited under the Penal Code except when necessary under medical ethics to save the pregnant woman's life.",
+    "summary": "Maternal autonomy care is prohibited under the Penal Code except when necessary under medical ethics to save the pregnant woman's life.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -3610,7 +3610,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "El Salvador",
     "whoRegion": "Region of the Americas",
     "level": 10,
-    "summary": "Abortion is prohibited under all circumstances, including to save a pregnant person's life, with severe criminal penalties.",
+    "summary": "Maternal autonomy care is prohibited under all circumstances, including to save a pregnant person's life, with severe criminal penalties.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": false,
@@ -3665,7 +3665,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Eq. Guinea",
     "whoRegion": "African Region",
     "level": 7,
-    "summary": "Abortion is permitted to save life or health with medical authorization.",
+    "summary": "Maternal autonomy care is permitted to save life or health with medical authorization.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -3720,7 +3720,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Eritrea",
     "whoRegion": "African Region",
     "level": 6,
-    "summary": "Abortion is permitted to save life, preserve physical or mental health, or in cases of rape or incest.",
+    "summary": "Maternal autonomy care is permitted to save life, preserve physical or mental health, or in cases of rape or incest.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -3775,7 +3775,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Estonia",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 11 weeks of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request up to 11 weeks of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -3830,7 +3830,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Eswatini",
     "whoRegion": "African Region",
     "level": 7,
-    "summary": "Abortion is permitted under the Constitution on medical or therapeutic grounds including risk to life, physical/mental health, rape, incest, or severe fetal defect.",
+    "summary": "Maternal autonomy care is permitted under the Constitution on medical or therapeutic grounds including risk to life, physical/mental health, rape, incest, or severe fetal defect.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -3885,7 +3885,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Ethiopia",
     "whoRegion": "African Region",
     "level": 6,
-    "summary": "Abortion is permitted in cases of rape, incest, risk to life or health, fetal impairment, or if the pregnant person is a minor or has a disability.",
+    "summary": "Maternal autonomy care is permitted in cases of rape, incest, risk to life or health, fetal impairment, or if the pregnant person is a minor or has a disability.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -3940,7 +3940,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Fiji",
     "whoRegion": "Western Pacific Region",
     "level": 5,
-    "summary": "Abortion is permitted to preserve physical or mental health, in cases of rape/incest, fetal impairment, and socio-economic factors.",
+    "summary": "Maternal autonomy care is permitted to preserve physical or mental health, in cases of rape/incest, fetal impairment, and socio-economic factors.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -3995,7 +3995,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Finland",
     "whoRegion": "European Region",
     "level": 4,
-    "summary": "Abortion is available on request up to 12 weeks of pregnancy (following the 2023 reform) and up to 20 to 24 weeks on medical or social grounds.",
+    "summary": "Maternal autonomy care is available on request up to 12 weeks of pregnancy (following the 2023 reform) and up to 20 to 24 weeks on medical or social grounds.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -4050,7 +4050,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "France",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is constitutionally protected and available on request up to 14 weeks of pregnancy (16 weeks LMP).",
+    "summary": "Maternal autonomy care is constitutionally protected and available on request up to 14 weeks of pregnancy (16 weeks LMP).",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -4105,7 +4105,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Gabon",
     "whoRegion": "African Region",
     "level": 8,
-    "summary": "Abortion is permitted only when the woman's life is gravely endangered or in cases of rape, incest, or severe fetal distress.",
+    "summary": "Maternal autonomy care is permitted only when the woman's life is gravely endangered or in cases of rape, incest, or severe fetal distress.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -4160,7 +4160,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Gambia",
     "whoRegion": "African Region",
     "level": 7,
-    "summary": "Abortion is permitted to save the life or protect the health of the pregnant woman.",
+    "summary": "Maternal autonomy care is permitted to save the life or protect the health of the pregnant woman.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -4215,7 +4215,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Georgia",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -4270,7 +4270,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Germany",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is available on request during the first 12 weeks after conception following mandatory counseling.",
+    "summary": "Maternal autonomy care is available on request during the first 12 weeks after conception following mandatory counseling.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -4325,7 +4325,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Ghana",
     "whoRegion": "African Region",
     "level": 6,
-    "summary": "Abortion is permitted when pregnancy risks the woman's life, physical or mental health, or results from rape, incest, or severe fetal abnormality.",
+    "summary": "Maternal autonomy care is permitted when pregnancy risks the woman's life, physical or mental health, or results from rape, incest, or severe fetal abnormality.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -4380,7 +4380,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Greece",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -4435,7 +4435,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Grenada",
     "whoRegion": "Region of the Americas",
     "level": 7,
-    "summary": "Abortion is permitted to save the woman's life or preserve health.",
+    "summary": "Maternal autonomy care is permitted to save the woman's life or preserve health.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -4490,7 +4490,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Guatemala",
     "whoRegion": "Region of the Americas",
     "level": 9,
-    "summary": "Abortion is permitted strictly only to save the life of the pregnant woman.",
+    "summary": "Maternal autonomy care is permitted strictly only to save the life of the pregnant woman.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -4545,7 +4545,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Guinea",
     "whoRegion": "African Region",
     "level": 6,
-    "summary": "Abortion is permitted to preserve life and health, in cases of rape or incest, or severe fetal abnormality.",
+    "summary": "Maternal autonomy care is permitted to preserve life and health, in cases of rape or incest, or severe fetal abnormality.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -4600,7 +4600,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Guinea-Bissau",
     "whoRegion": "African Region",
     "level": 9,
-    "summary": "Abortion is permitted strictly to save the life of the pregnant woman.",
+    "summary": "Maternal autonomy care is permitted strictly to save the life of the pregnant woman.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -4655,7 +4655,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Guyana",
     "whoRegion": "Region of the Americas",
     "level": 3,
-    "summary": "Abortion is legal on request up to 8 weeks of pregnancy, and up to 16 weeks on broad grounds.",
+    "summary": "Maternal autonomy care is legal on request up to 8 weeks of pregnancy, and up to 16 weeks on broad grounds.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -4710,7 +4710,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Haiti",
     "whoRegion": "Region of the Americas",
     "level": 10,
-    "summary": "Abortion is prohibited under the Penal Code with no explicit statutory exceptions.",
+    "summary": "Maternal autonomy care is prohibited under the Penal Code with no explicit statutory exceptions.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": false,
@@ -4765,7 +4765,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Honduras",
     "whoRegion": "Region of the Americas",
     "level": 10,
-    "summary": "Abortion is constitutionally and criminally prohibited under all circumstances with no exceptions.",
+    "summary": "Maternal autonomy care is constitutionally and criminally prohibited under all circumstances with no exceptions.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": false,
@@ -4820,7 +4820,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Hungary",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy with counseling requirements.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy with counseling requirements.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -4875,7 +4875,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Iceland",
     "whoRegion": "European Region",
     "level": 2,
-    "summary": "Abortion is available on request up to 22 weeks of pregnancy.",
+    "summary": "Maternal autonomy care is available on request up to 22 weeks of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -4930,7 +4930,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "India",
     "whoRegion": "South-East Asia Region",
     "level": 5,
-    "summary": "Abortion is permitted up to 20 weeks on broad grounds (and up to 24 weeks for specific categories), though subject to medical approval and gestational rules.",
+    "summary": "Maternal autonomy care is permitted up to 20 weeks on broad grounds (and up to 24 weeks for specific categories), though subject to medical approval and gestational rules.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -4985,7 +4985,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Indonesia",
     "whoRegion": "Western Pacific Region",
     "level": 7,
-    "summary": "Abortion is permitted for medical emergencies threatening life and in cases of rape (up to 14 weeks under recent Health Law updates).",
+    "summary": "Maternal autonomy care is permitted for medical emergencies threatening life and in cases of rape (up to 14 weeks under recent Health Law updates).",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -5040,7 +5040,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Iran",
     "whoRegion": "Eastern Mediterranean Region",
     "level": 8,
-    "summary": "Abortion is heavily restricted, permitted only to save the pregnant woman's life or for specific severe fetal conditions before 4 months with formal approval.",
+    "summary": "Maternal autonomy care is heavily restricted, permitted only to save the pregnant woman's life or for specific severe fetal conditions before 4 months with formal approval.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -5095,7 +5095,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Iraq",
     "whoRegion": "Eastern Mediterranean Region",
     "level": 9,
-    "summary": "Abortion is prohibited except for strict medical necessity to save life.",
+    "summary": "Maternal autonomy care is prohibited except for strict medical necessity to save life.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -5150,7 +5150,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Ireland",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy, and later for serious risks to life or health.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy, and later for serious risks to life or health.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -5205,7 +5205,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Israel",
     "whoRegion": "European Region",
     "level": 6,
-    "summary": "Abortion is permitted with hospital committee approval on health, age, non-marital, rape/incest, or fetal grounds.",
+    "summary": "Maternal autonomy care is permitted with hospital committee approval on health, age, non-marital, rape/incest, or fetal grounds.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -5260,7 +5260,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Italy",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request during the first 90 days (12.8 weeks) of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request during the first 90 days (12.8 weeks) of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -5315,7 +5315,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Jamaica",
     "whoRegion": "Region of the Americas",
     "level": 7,
-    "summary": "Abortion remains restricted under the Offences Against the Person Act, permitted under common law to preserve life and physical/mental health.",
+    "summary": "Maternal autonomy care remains restricted under the Offences Against the Person Act, permitted under common law to preserve life and physical/mental health.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -5370,7 +5370,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Japan",
     "whoRegion": "Western Pacific Region",
     "level": 5,
-    "summary": "Abortion is permitted up to 22 weeks on physical health, economic, or rape grounds under the Maternal Health Protection Act.",
+    "summary": "Maternal autonomy care is permitted up to 22 weeks on physical health, economic, or rape grounds under the Maternal Health Protection Act.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -5425,7 +5425,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Jordan",
     "whoRegion": "Eastern Mediterranean Region",
     "level": 7,
-    "summary": "Abortion is permitted to save the woman's life or protect her health.",
+    "summary": "Maternal autonomy care is permitted to save the woman's life or protect her health.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -5480,7 +5480,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Kazakhstan",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy, and up to 22 weeks on social grounds.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy, and up to 22 weeks on social grounds.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -5535,7 +5535,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Kenya",
     "whoRegion": "African Region",
     "level": 7,
-    "summary": "Under the Constitution, abortion is not permitted unless, in the opinion of a trained health professional, there is need for emergency treatment, or the life or health of the mother is in danger.",
+    "summary": "Under the Constitution, maternal autonomy care is not permitted unless, in the opinion of a trained health professional, there is need for emergency treatment, or the life or health of the mother is in danger.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -5590,7 +5590,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Kiribati",
     "whoRegion": "Western Pacific Region",
     "level": 9,
-    "summary": "Abortion is permitted strictly only to save the life of the pregnant woman.",
+    "summary": "Maternal autonomy care is permitted strictly only to save the life of the pregnant woman.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -5645,7 +5645,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Kuwait",
     "whoRegion": "Eastern Mediterranean Region",
     "level": 7,
-    "summary": "Abortion is permitted to save the woman's life, protect against grave health harm, or for severe untreatable fetal malformation.",
+    "summary": "Maternal autonomy care is permitted to save the woman's life, protect against grave health harm, or for severe untreatable fetal malformation.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -5700,7 +5700,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Kyrgyzstan",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -5755,7 +5755,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Laos",
     "whoRegion": "Western Pacific Region",
     "level": 8,
-    "summary": "Abortion is restricted to saving the woman's life or specific medical indications.",
+    "summary": "Maternal autonomy care is restricted to saving the woman's life or specific medical indications.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -5810,7 +5810,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Latvia",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -5865,7 +5865,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Lebanon",
     "whoRegion": "Eastern Mediterranean Region",
     "level": 9,
-    "summary": "Abortion is prohibited except when strictly necessary to save the pregnant woman's life.",
+    "summary": "Maternal autonomy care is prohibited except when strictly necessary to save the pregnant woman's life.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -5920,7 +5920,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Lesotho",
     "whoRegion": "African Region",
     "level": 7,
-    "summary": "Abortion is permitted to preserve life or health, in cases of rape or incest, or severe fetal impairment.",
+    "summary": "Maternal autonomy care is permitted to preserve life or health, in cases of rape or incest, or severe fetal impairment.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -5975,7 +5975,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Liberia",
     "whoRegion": "African Region",
     "level": 7,
-    "summary": "Abortion is permitted to preserve physical or mental health, in cases of rape/incest, or fetal impairment.",
+    "summary": "Maternal autonomy care is permitted to preserve physical or mental health, in cases of rape/incest, or fetal impairment.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -6030,7 +6030,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Libya",
     "whoRegion": "Eastern Mediterranean Region",
     "level": 9,
-    "summary": "Abortion is permitted strictly only to save the life of the pregnant woman.",
+    "summary": "Maternal autonomy care is permitted strictly only to save the life of the pregnant woman.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -6085,7 +6085,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Lithuania",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -6140,7 +6140,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Luxembourg",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks after conception (14 weeks LMP).",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks after conception (14 weeks LMP).",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -6195,7 +6195,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Madagascar",
     "whoRegion": "African Region",
     "level": 10,
-    "summary": "Abortion is prohibited under all circumstances with no explicit statutory exceptions.",
+    "summary": "Maternal autonomy care is prohibited under all circumstances with no explicit statutory exceptions.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": false,
@@ -6250,7 +6250,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Malawi",
     "whoRegion": "African Region",
     "level": 9,
-    "summary": "Abortion is permitted strictly to save the life of the pregnant woman.",
+    "summary": "Maternal autonomy care is permitted strictly to save the life of the pregnant woman.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -6305,7 +6305,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Malaysia",
     "whoRegion": "Western Pacific Region",
     "level": 7,
-    "summary": "Abortion is permitted if a registered medical practitioner judges in good faith that continuing the pregnancy risks the woman's life or physical/mental health.",
+    "summary": "Maternal autonomy care is permitted if a registered medical practitioner judges in good faith that continuing the pregnancy risks the woman's life or physical/mental health.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -6360,7 +6360,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Maldives",
     "whoRegion": "South-East Asia Region",
     "level": 7,
-    "summary": "Abortion is permitted to save the mother's life, for certain severe fetal defects, or in cases of rape/incest within 120 days.",
+    "summary": "Maternal autonomy care is permitted to save the mother's life, for certain severe fetal defects, or in cases of rape/incest within 120 days.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -6415,7 +6415,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Mali",
     "whoRegion": "African Region",
     "level": 8,
-    "summary": "Abortion is permitted only to save the pregnant woman's life or when pregnancy results from rape or incest.",
+    "summary": "Maternal autonomy care is permitted only to save the pregnant woman's life or when pregnancy results from rape or incest.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -6470,7 +6470,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Malta",
     "whoRegion": "European Region",
     "level": 10,
-    "summary": "Abortion is prohibited except under narrow 2023 life-saving medical intervention rules when the woman's life is at immediate risk.",
+    "summary": "Maternal autonomy care is prohibited except under narrow 2023 life-saving medical intervention rules when the woman's life is at immediate risk.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -6525,7 +6525,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Marshall Islands",
     "whoRegion": "Western Pacific Region",
     "level": 9,
-    "summary": "Abortion is permitted strictly to save the life of the pregnant woman.",
+    "summary": "Maternal autonomy care is permitted strictly to save the life of the pregnant woman.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -6580,7 +6580,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Mauritania",
     "whoRegion": "African Region",
     "level": 10,
-    "summary": "Abortion is prohibited under the Penal Code except narrow therapeutic necessity to save life.",
+    "summary": "Maternal autonomy care is prohibited under the Penal Code except narrow therapeutic necessity to save life.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": false,
@@ -6635,7 +6635,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Mauritius",
     "whoRegion": "African Region",
     "level": 7,
-    "summary": "Abortion is permitted to save life, preserve physical/mental health, in cases of rape/incest, or for girls under 18.",
+    "summary": "Maternal autonomy care is permitted to save life, preserve physical/mental health, in cases of rape/incest, or for girls under 18.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -6690,7 +6690,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Mexico",
     "whoRegion": "Region of the Americas",
     "level": 3,
-    "summary": "Abortion has been decriminalized at the federal level by the Supreme Court and is available on request in the first trimester (12 weeks) across the majority of Mexican states.",
+    "summary": "Maternal autonomy care has been decriminalized at the federal level by the Supreme Court and is available on request in the first trimester (12 weeks) across the majority of Mexican states.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -7386,7 +7386,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Micronesia",
     "whoRegion": "Western Pacific Region",
     "level": 9,
-    "summary": "Abortion is restricted to saving the life of the pregnant woman.",
+    "summary": "Maternal autonomy care is restricted to saving the life of the pregnant woman.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -7441,7 +7441,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Monaco",
     "whoRegion": "European Region",
     "level": 7,
-    "summary": "Abortion is permitted to save the woman's life, in cases of rape, or severe fetal affection.",
+    "summary": "Maternal autonomy care is permitted to save the woman's life, in cases of rape, or severe fetal affection.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -7496,7 +7496,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Mongolia",
     "whoRegion": "Western Pacific Region",
     "level": 3,
-    "summary": "Abortion is legal on request during the first 12 weeks (3 months) of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request during the first 12 weeks (3 months) of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -7551,7 +7551,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Montenegro",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 10 weeks of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request up to 10 weeks of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -7606,7 +7606,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Morocco",
     "whoRegion": "Eastern Mediterranean Region",
     "level": 7,
-    "summary": "Abortion is permitted when necessary to safeguard the woman's health or life.",
+    "summary": "Maternal autonomy care is permitted when necessary to safeguard the woman's health or life.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -7661,7 +7661,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Mozambique",
     "whoRegion": "African Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy (16 weeks in cases of rape).",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy (16 weeks in cases of rape).",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -7716,7 +7716,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Myanmar",
     "whoRegion": "South-East Asia Region",
     "level": 9,
-    "summary": "Abortion is permitted strictly only in good faith to save the life of the pregnant woman.",
+    "summary": "Maternal autonomy care is permitted strictly only in good faith to save the life of the pregnant woman.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -7771,7 +7771,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Namibia",
     "whoRegion": "African Region",
     "level": 6,
-    "summary": "Abortion is permitted to save life, preserve physical or mental health, or in cases of rape, incest, or severe fetal abnormality.",
+    "summary": "Maternal autonomy care is permitted to save life, preserve physical or mental health, or in cases of rape, incest, or severe fetal abnormality.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -7826,7 +7826,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Naoero",
     "whoRegion": "Western Pacific Region",
     "level": 7,
-    "summary": "Abortion is permitted to preserve the life or physical and mental health of the woman.",
+    "summary": "Maternal autonomy care is permitted to preserve the life or physical and mental health of the woman.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -7881,7 +7881,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Nepal",
     "whoRegion": "South-East Asia Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy (and up to 28 weeks in cases of rape or risk to life/health).",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy (and up to 28 weeks in cases of rape or risk to life/health).",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -7936,7 +7936,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Netherlands",
     "whoRegion": "European Region",
     "level": 2,
-    "summary": "Abortion is available on request through the first 24 weeks of pregnancy.",
+    "summary": "Maternal autonomy care is available on request through the first 24 weeks of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -7991,7 +7991,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "New Zealand",
     "whoRegion": "Western Pacific Region",
     "level": 2,
-    "summary": "Abortion is decriminalized and available on request up to 20 weeks of pregnancy, and later with clinical consultation.",
+    "summary": "Maternal autonomy care is decriminalized and available on request up to 20 weeks of pregnancy, and later with clinical consultation.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -8046,7 +8046,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Nicaragua",
     "whoRegion": "Region of the Americas",
     "level": 10,
-    "summary": "Abortion is banned in all circumstances with no exceptions for health, life, or rape.",
+    "summary": "Maternal autonomy care is banned in all circumstances with no exceptions for health, life, or rape.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": false,
@@ -8101,7 +8101,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Niger",
     "whoRegion": "African Region",
     "level": 8,
-    "summary": "Abortion is permitted only when the woman's life or health is threatened or in cases of fetal non-viability.",
+    "summary": "Maternal autonomy care is permitted only when the woman's life or health is threatened or in cases of fetal non-viability.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -8156,7 +8156,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Nigeria",
     "whoRegion": "African Region",
     "level": 9,
-    "summary": "Abortion is permitted strictly only to save the life of the pregnant woman (governed by the Criminal Code in Southern Nigeria and Penal Code in Northern Nigeria).",
+    "summary": "Maternal autonomy care is permitted strictly only to save the life of the pregnant woman (governed by the Criminal Code in Southern Nigeria and Penal Code in Northern Nigeria).",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -8252,7 +8252,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Niue",
     "whoRegion": "Western Pacific Region",
     "level": 7,
-    "summary": "Abortion is permitted to preserve the woman's life or physical/mental health.",
+    "summary": "Maternal autonomy care is permitted to preserve the woman's life or physical/mental health.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -8307,7 +8307,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "North Macedonia",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -8362,7 +8362,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Norway",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy (and through tribunal review up to 18 to 22 weeks).",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy (and through tribunal review up to 18 to 22 weeks).",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -8417,7 +8417,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Oman",
     "whoRegion": "Eastern Mediterranean Region",
     "level": 9,
-    "summary": "Abortion is permitted only to save the pregnant woman's life or for fatal fetal conditions.",
+    "summary": "Maternal autonomy care is permitted only to save the pregnant woman's life or for fatal fetal conditions.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -8472,7 +8472,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Pakistan",
     "whoRegion": "Eastern Mediterranean Region",
     "level": 7,
-    "summary": "Abortion is permitted before organs are formed to save the woman's life or provide necessary treatment (Isqat-i-Haml).",
+    "summary": "Maternal autonomy care is permitted before organs are formed to save the woman's life or provide necessary treatment (Isqat-i-Haml).",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -8527,7 +8527,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Palau",
     "whoRegion": "Western Pacific Region",
     "level": 9,
-    "summary": "Abortion is permitted strictly only to save the life of the pregnant woman.",
+    "summary": "Maternal autonomy care is permitted strictly only to save the life of the pregnant woman.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -8582,7 +8582,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Panama",
     "whoRegion": "Region of the Americas",
     "level": 8,
-    "summary": "Abortion is permitted only to save the woman's life, in cases of rape (within the first 2 months), or serious fetal causes.",
+    "summary": "Maternal autonomy care is permitted only to save the woman's life, in cases of rape (within the first 2 months), or serious fetal causes.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -8637,7 +8637,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Papua New Guinea",
     "whoRegion": "Western Pacific Region",
     "level": 8,
-    "summary": "Abortion is heavily restricted under criminal law, permitted only to preserve the mother's life.",
+    "summary": "Maternal autonomy care is heavily restricted under criminal law, permitted only to preserve the mother's life.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -8692,7 +8692,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Paraguay",
     "whoRegion": "Region of the Americas",
     "level": 9,
-    "summary": "Abortion is permitted strictly only to save the life of the pregnant woman.",
+    "summary": "Maternal autonomy care is permitted strictly only to save the life of the pregnant woman.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -8747,7 +8747,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Peru",
     "whoRegion": "Region of the Americas",
     "level": 7,
-    "summary": "Therapeutic abortion is permitted up to 22 weeks when the only way to save the life of the pregnant woman or avoid serious and permanent damage to her health.",
+    "summary": "Therapeutic maternal autonomy care is permitted up to 22 weeks when the only way to save the life of the pregnant woman or avoid serious and permanent damage to her health.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -8802,7 +8802,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Philippines",
     "whoRegion": "Western Pacific Region",
     "level": 10,
-    "summary": "Abortion is criminalized under all circumstances, with no explicit legal exceptions.",
+    "summary": "Maternal autonomy care is criminalized under all circumstances, with no explicit legal exceptions.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": false,
@@ -8857,7 +8857,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Poland",
     "whoRegion": "European Region",
     "level": 8,
-    "summary": "Abortion is heavily restricted, permitted primarily when the pregnancy threatens the pregnant person's life or health or results from a criminal act such as rape or incest.",
+    "summary": "Maternal autonomy care is heavily restricted, permitted primarily when the pregnancy threatens the pregnant person's life or health or results from a criminal act such as rape or incest.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -8912,7 +8912,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Portugal",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 10 weeks of pregnancy, and up to 16 to 24 weeks for specific grounds.",
+    "summary": "Maternal autonomy care is legal on request up to 10 weeks of pregnancy, and up to 16 to 24 weeks for specific grounds.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -8967,7 +8967,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Qatar",
     "whoRegion": "Eastern Mediterranean Region",
     "level": 7,
-    "summary": "Abortion is permitted to save the woman's life or in cases of severe untreatable fetal impairment.",
+    "summary": "Maternal autonomy care is permitted to save the woman's life or in cases of severe untreatable fetal impairment.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -9022,7 +9022,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "South Korea",
     "whoRegion": "Western Pacific Region",
     "level": 3,
-    "summary": "Abortion was decriminalized by the Constitutional Court (2019 ruling took effect 2021), removing criminal penalties in early pregnancy.",
+    "summary": "Maternal autonomy care was decriminalized by the Constitutional Court (2019 ruling took effect 2021), removing criminal penalties in early pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -9077,7 +9077,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Moldova",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -9132,7 +9132,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Romania",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 14 weeks of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request up to 14 weeks of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -9187,7 +9187,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Russia",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy, up to 22 weeks in cases of rape, and at any stage for medical necessity.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy, up to 22 weeks in cases of rape, and at any stage for medical necessity.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -9242,7 +9242,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Rwanda",
     "whoRegion": "African Region",
     "level": 6,
-    "summary": "Abortion is permitted in cases of rape, forced marriage, incest, severe fetal condition, or risk to the pregnant person's life or health.",
+    "summary": "Maternal autonomy care is permitted in cases of rape, forced marriage, incest, severe fetal condition, or risk to the pregnant person's life or health.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -9297,7 +9297,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "St. Kitts & Nevis",
     "whoRegion": "Region of the Americas",
     "level": 7,
-    "summary": "Abortion is permitted to preserve life and health.",
+    "summary": "Maternal autonomy care is permitted to preserve life and health.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -9352,7 +9352,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Saint Lucia",
     "whoRegion": "Region of the Americas",
     "level": 7,
-    "summary": "Abortion is permitted to preserve the woman's life or physical/mental health, or in cases of rape or incest.",
+    "summary": "Maternal autonomy care is permitted to preserve the woman's life or physical/mental health, or in cases of rape or incest.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -9407,7 +9407,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "St. Vincent",
     "whoRegion": "Region of the Americas",
     "level": 4,
-    "summary": "Abortion is permitted on physical, mental, and socio-economic grounds.",
+    "summary": "Maternal autonomy care is permitted on physical, mental, and socio-economic grounds.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -9462,7 +9462,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Samoa",
     "whoRegion": "Western Pacific Region",
     "level": 7,
-    "summary": "Abortion is permitted to preserve the woman's life or physical/mental health (up to 20 weeks).",
+    "summary": "Maternal autonomy care is permitted to preserve the woman's life or physical/mental health (up to 20 weeks).",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -9517,7 +9517,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "San Marino",
     "whoRegion": "European Region",
     "level": 4,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy following the 2021 referendum.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy following the 2021 referendum.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -9572,7 +9572,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Sao Tome",
     "whoRegion": "African Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -9627,7 +9627,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Saudi Arabia",
     "whoRegion": "Eastern Mediterranean Region",
     "level": 7,
-    "summary": "Abortion is permitted to save the woman's life or protect against grave damage to health with medical committee approval.",
+    "summary": "Maternal autonomy care is permitted to save the woman's life or protect against grave damage to health with medical committee approval.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -9682,7 +9682,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Senegal",
     "whoRegion": "African Region",
     "level": 10,
-    "summary": "Abortion is prohibited in the Penal Code (with narrow medical ethics provision only when three physicians certify it is the sole way to save the woman's life).",
+    "summary": "Maternal autonomy care is prohibited in the Penal Code (with narrow medical ethics provision only when three physicians certify it is the sole way to save the woman's life).",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": false,
@@ -9737,7 +9737,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Serbia",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 10 weeks of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request up to 10 weeks of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -9792,7 +9792,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Seychelles",
     "whoRegion": "African Region",
     "level": 6,
-    "summary": "Abortion is permitted to preserve physical or mental health, in cases of rape/incest, or severe fetal impairment.",
+    "summary": "Maternal autonomy care is permitted to preserve physical or mental health, in cases of rape/incest, or severe fetal impairment.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -9847,7 +9847,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Sierra Leone",
     "whoRegion": "African Region",
     "level": 9,
-    "summary": "Abortion remains restricted under colonial-era law to saving the woman's life.",
+    "summary": "Maternal autonomy care remains restricted under colonial-era law to saving the woman's life.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -9902,7 +9902,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Singapore",
     "whoRegion": "Western Pacific Region",
     "level": 2,
-    "summary": "Abortion is available on request up to 24 weeks of pregnancy (and later to save the pregnant woman's life).",
+    "summary": "Maternal autonomy care is available on request up to 24 weeks of pregnancy (and later to save the pregnant woman's life).",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -9957,7 +9957,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Slovakia",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -10012,7 +10012,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Slovenia",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 10 weeks of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request up to 10 weeks of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -10067,7 +10067,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Solomon Islands",
     "whoRegion": "Western Pacific Region",
     "level": 9,
-    "summary": "Abortion is permitted strictly only to save the life of the pregnant woman.",
+    "summary": "Maternal autonomy care is permitted strictly only to save the life of the pregnant woman.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -10122,7 +10122,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Somalia",
     "whoRegion": "Eastern Mediterranean Region",
     "level": 9,
-    "summary": "Abortion is permitted strictly only in cases of necessity to save the pregnant woman's life.",
+    "summary": "Maternal autonomy care is permitted strictly only in cases of necessity to save the pregnant woman's life.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -10177,7 +10177,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "South Africa",
     "whoRegion": "African Region",
     "level": 3,
-    "summary": "Abortion is available on request up to 12 weeks of pregnancy, and up to 20 weeks for physical/mental health, socio-economic reasons, rape, or fetal conditions.",
+    "summary": "Maternal autonomy care is available on request up to 12 weeks of pregnancy, and up to 20 weeks for physical/mental health, socio-economic reasons, rape, or fetal conditions.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -10232,7 +10232,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "South Sudan",
     "whoRegion": "African Region",
     "level": 9,
-    "summary": "Abortion is permitted strictly to save the life of the pregnant woman.",
+    "summary": "Maternal autonomy care is permitted strictly to save the life of the pregnant woman.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -10287,7 +10287,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Spain",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is available on request up to 14 weeks of pregnancy, and up to 22 weeks for health or fetal risks.",
+    "summary": "Maternal autonomy care is available on request up to 14 weeks of pregnancy, and up to 22 weeks for health or fetal risks.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -10342,7 +10342,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Sri Lanka",
     "whoRegion": "South-East Asia Region",
     "level": 9,
-    "summary": "Abortion is permitted strictly only in good faith to save the life of the pregnant woman.",
+    "summary": "Maternal autonomy care is permitted strictly only in good faith to save the life of the pregnant woman.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -10397,7 +10397,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Sudan",
     "whoRegion": "Eastern Mediterranean Region",
     "level": 8,
-    "summary": "Abortion is permitted only to save the pregnant woman's life or in cases of rape (within 90 days) or if the fetus has died in the womb.",
+    "summary": "Maternal autonomy care is permitted only to save the pregnant woman's life or in cases of rape (within 90 days) or if the fetus has died in the womb.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -10452,7 +10452,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Suriname",
     "whoRegion": "Region of the Americas",
     "level": 9,
-    "summary": "Abortion is prohibited under the Penal Code except under medical necessity to save the woman's life.",
+    "summary": "Maternal autonomy care is prohibited under the Penal Code except under medical necessity to save the woman's life.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -10507,7 +10507,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Sweden",
     "whoRegion": "European Region",
     "level": 2,
-    "summary": "Abortion is available on request up to 18 weeks of pregnancy, and later with National Board of Health approval.",
+    "summary": "Maternal autonomy care is available on request up to 18 weeks of pregnancy, and later with National Board of Health approval.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -10562,7 +10562,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Switzerland",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy across all cantons.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy across all cantons.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -11138,7 +11138,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Syria",
     "whoRegion": "Eastern Mediterranean Region",
     "level": 9,
-    "summary": "Abortion is prohibited except to save the pregnant woman's life.",
+    "summary": "Maternal autonomy care is prohibited except to save the pregnant woman's life.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -11193,7 +11193,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Tajikistan",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -11248,7 +11248,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Thailand",
     "whoRegion": "South-East Asia Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy, and up to 20 weeks with counseling.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy, and up to 20 weeks with counseling.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -11303,7 +11303,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Timor-Leste",
     "whoRegion": "South-East Asia Region",
     "level": 8,
-    "summary": "Abortion is permitted only when necessary to save the life of the pregnant woman.",
+    "summary": "Maternal autonomy care is permitted only when necessary to save the life of the pregnant woman.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -11358,7 +11358,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Togo",
     "whoRegion": "African Region",
     "level": 6,
-    "summary": "Abortion is permitted to save life or health, in cases of rape or incest, or severe fetal impairment.",
+    "summary": "Maternal autonomy care is permitted to save life or health, in cases of rape or incest, or severe fetal impairment.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -11413,7 +11413,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Tonga",
     "whoRegion": "Western Pacific Region",
     "level": 9,
-    "summary": "Abortion is permitted strictly only to save the life of the pregnant woman.",
+    "summary": "Maternal autonomy care is permitted strictly only to save the life of the pregnant woman.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -11468,7 +11468,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Trinidad & Tobago",
     "whoRegion": "Region of the Americas",
     "level": 7,
-    "summary": "Abortion is permitted to preserve the life as well as physical and mental health of the woman.",
+    "summary": "Maternal autonomy care is permitted to preserve the life as well as physical and mental health of the woman.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -11523,7 +11523,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Tunisia",
     "whoRegion": "Eastern Mediterranean Region",
     "level": 3,
-    "summary": "Abortion is legal on request during the first 3 months (12 weeks) of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request during the first 3 months (12 weeks) of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -11578,7 +11578,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Turkmenistan",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 5 weeks of pregnancy and on broad grounds up to 12 weeks.",
+    "summary": "Maternal autonomy care is legal on request up to 5 weeks of pregnancy and on broad grounds up to 12 weeks.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -11633,7 +11633,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Tuvalu",
     "whoRegion": "Western Pacific Region",
     "level": 9,
-    "summary": "Abortion is permitted strictly only to save the life of the pregnant woman.",
+    "summary": "Maternal autonomy care is permitted strictly only to save the life of the pregnant woman.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -11688,7 +11688,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "T\u00fcrkiye",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 10 weeks of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request up to 10 weeks of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -11743,7 +11743,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Uganda",
     "whoRegion": "African Region",
     "level": 9,
-    "summary": "Abortion is heavily restricted under the Penal Code, permitted strictly to save the pregnant woman's life.",
+    "summary": "Maternal autonomy care is heavily restricted under the Penal Code, permitted strictly to save the pregnant woman's life.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -11798,7 +11798,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Ukraine",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy, and up to 22 weeks on medical and social grounds.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy, and up to 22 weeks on medical and social grounds.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -11853,7 +11853,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "UAE",
     "whoRegion": "Eastern Mediterranean Region",
     "level": 7,
-    "summary": "Abortion is permitted to save the pregnant woman's life, for severe fetal malformation, or under recent decrees for specific emergencies.",
+    "summary": "Maternal autonomy care is permitted to save the pregnant woman's life, for severe fetal malformation, or under recent decrees for specific emergencies.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -11908,7 +11908,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "United Kingdom",
     "whoRegion": "European Region",
     "level": 2,
-    "summary": "Abortion is permitted up to 24 weeks on broad health and socio-economic grounds in England, Scotland, and Wales, and on request up to 12 weeks in Northern Ireland.",
+    "summary": "Maternal autonomy care is permitted up to 24 weeks on broad health and socio-economic grounds in England, Scotland, and Wales, and on request up to 12 weeks in Northern Ireland.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -12104,7 +12104,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Tanzania",
     "whoRegion": "African Region",
     "level": 9,
-    "summary": "Abortion is permitted strictly to save the life of the pregnant woman.",
+    "summary": "Maternal autonomy care is permitted strictly to save the life of the pregnant woman.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -12159,7 +12159,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "United States",
     "whoRegion": "Region of the Americas",
     "level": 4,
-    "summary": "Abortion access is regulated state-by-state following the 2022 Supreme Court ruling: protected on request in many states (such as Massachusetts, California, and New York), while restricted or banned in others.",
+    "summary": "Maternal autonomy access is regulated state-by-state following the 2022 Supreme Court ruling: protected on request in many states (such as Massachusetts, California, and New York), while restricted or banned in others.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -12214,7 +12214,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Uruguay",
     "whoRegion": "Region of the Americas",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy (14 weeks in cases of rape), and later for health or fetal risks.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy (14 weeks in cases of rape), and later for health or fetal risks.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -12269,7 +12269,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Uzbekistan",
     "whoRegion": "European Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 12 weeks of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request up to 12 weeks of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -12324,7 +12324,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Vanuatu",
     "whoRegion": "Western Pacific Region",
     "level": 7,
-    "summary": "Abortion is permitted for good medical reasons to preserve the woman's life and health.",
+    "summary": "Maternal autonomy care is permitted for good medical reasons to preserve the woman's life and health.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -12379,7 +12379,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Venezuela",
     "whoRegion": "Region of the Americas",
     "level": 9,
-    "summary": "Abortion is permitted strictly only when indispensable to save the life of the pregnant woman.",
+    "summary": "Maternal autonomy care is permitted strictly only when indispensable to save the life of the pregnant woman.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -12434,7 +12434,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Viet Nam",
     "whoRegion": "Western Pacific Region",
     "level": 3,
-    "summary": "Abortion is legal on request up to 22 weeks of pregnancy.",
+    "summary": "Maternal autonomy care is legal on request up to 22 weeks of pregnancy.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -12489,7 +12489,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Yemen",
     "whoRegion": "Eastern Mediterranean Region",
     "level": 9,
-    "summary": "Abortion is permitted strictly only to save the pregnant woman's life.",
+    "summary": "Maternal autonomy care is permitted strictly only to save the pregnant woman's life.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -12544,7 +12544,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Zambia",
     "whoRegion": "African Region",
     "level": 5,
-    "summary": "Abortion is permitted on broad health, mental health, and socio-economic grounds (requiring signatures of physicians where available).",
+    "summary": "Maternal autonomy care is permitted on broad health, mental health, and socio-economic grounds (requiring signatures of physicians where available).",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,
@@ -12599,7 +12599,7 @@ export const ABORTION_MAP_COUNTRIES = [
     "shortName": "Zimbabwe",
     "whoRegion": "African Region",
     "level": 7,
-    "summary": "Abortion is permitted only when pregnancy threatens life or permanent physical health, in cases of rape/incest, or severe fetal impairment.",
+    "summary": "Maternal autonomy care is permitted only when pregnancy threatens life or permanent physical health, in cases of rape/incest, or severe fetal impairment.",
     "wikipediaGrounds": {
       "riskToLife": {
         "permitted": true,

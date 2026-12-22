@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect, useMemo } from 'https://esm.sh/react@18.3.1';
-import { renderSubpageBackButton } from './PregnancyHomePage.js?v=418';
-import { isRtlLanguage } from '../data/translations.js?v=418';
+import { renderSubpageBackButton } from './PregnancyHomePage.js?v=419';
+import { isRtlLanguage } from '../data/translations.js?v=419';
 import {
   ABORTION_MAP_CANVAS_WIDTH,
   ABORTION_MAP_CANVAS_HEIGHT,
@@ -16,11 +16,11 @@ import {
   US_STATE_SVG_POLYGONS,
   CANADA_PROVINCE_SVG_POLYGONS,
   AUSTRALIA_STATE_SVG_POLYGONS
-} from '../data/abortionMapWorldData.js?v=418';
+} from '../data/abortionMapWorldData.js?v=419';
 import {
   UseWikiStateMap1,
   loadNaturalEarthVectorAtlas
-} from '../data/naturalEarthVectorLoader.js?v=418';
+} from '../data/naturalEarthVectorLoader.js?v=419';
 
 const h = React.createElement;
 
@@ -65,10 +65,10 @@ const PATIENT_FRIENDLY_WHO_COLUMNS = [
   {
     rawCol: 'EML / Registered List',
     polarity: 'positive_when_yes',
-    titleKey: 'abortionMapSimpleColPillsApproved',
-    defaultTitle: 'Abortion Pills Approved',
-    subKey: 'abortionMapSimpleColPillsApprovedSub',
-    defaultSub: 'Yes = Good (safe abortion medicines are on the national approved list)',
+    titleKey: 'abortionMapSimpleColPillsApprovedMaternal',
+    defaultTitle: 'Maternal Autonomy Pills Approved',
+    subKey: 'abortionMapSimpleColPillsApprovedSubMaternal',
+    defaultSub: 'Yes = Good (safe maternal autonomy medicines are on the national approved list)',
     yesBadgeKey: 'abortionMapPillsYesBadge',
     defaultYesBadge: 'Yes (Pills Approved)',
     noBadgeKey: 'abortionMapPillsNoBadge',
@@ -101,10 +101,10 @@ const PATIENT_FRIENDLY_WHO_COLUMNS = [
   {
     rawCol: 'Abortion Specific Law',
     polarity: 'positive_when_yes',
-    titleKey: 'abortionMapSimpleColDedicatedLaw',
-    defaultTitle: 'Clear Abortion Care Law',
-    subKey: 'abortionMapSimpleColDedicatedLawSub',
-    defaultSub: 'Yes = Good (dedicated law explains when and how abortion care is provided)',
+    titleKey: 'abortionMapSimpleColDedicatedLawMaternal',
+    defaultTitle: 'Clear Maternal Autonomy Care Law',
+    subKey: 'abortionMapSimpleColDedicatedLawSubMaternal',
+    defaultSub: 'Yes = Good (dedicated law explains when and how maternal autonomy care is provided)',
     yesBadgeKey: 'abortionMapDedicatedYesBadge',
     defaultYesBadge: 'Yes (Clear Care Law)',
     noBadgeKey: 'abortionMapDedicatedNoBadge',
@@ -245,7 +245,7 @@ export default function AbortionMapHomePage1({
   const translateCountrySummary = (countryObj) => {
     if (!countryObj) return '';
     const slug = countryObj.name.replace(/[^a-zA-Z0-9]/g, '_');
-    return tr(`abortionMapCountrySummary_${slug}`, countryObj.summary);
+    return tr(`abortionMapCountrySummaryMaternal_${slug}`, countryObj.summary);
   };
 
   const translateWhoRegion = (whoRegion) => {
@@ -266,7 +266,7 @@ export default function AbortionMapHomePage1({
 
   const translateLevelDescription = (lvlObj) => {
     if (!lvlObj) return '';
-    return tr(`abortionMapLevelDesc_${lvlObj.level}`, lvlObj.defaultDescription);
+    return tr(`abortionMapLevelDescMaternal_${lvlObj.level}`, lvlObj.defaultDescription);
   };
 
   const translateLegalColumn = (colName) => {
@@ -877,8 +877,8 @@ export default function AbortionMapHomePage1({
                 'text-[11px] sm:text-xs font-bold text-black/75 mt-0.5 leading-snug'
             },
             tr(
-              'abortionMapWhoAndWikiThankYouCredit',
-              'Thank You to World Health Organization (Global Abortion Policies Database) & Wikipedia / UN Global Abortion Law Summary Table'
+              'abortionMapWhoAndWikiThankYouCreditMaternal',
+              'Thank You to World Health Organization (WHO Global Policies Database) & Wikipedia / UN Global Maternal Autonomy Law Summary Table'
             )
           )
         ),
@@ -1785,22 +1785,22 @@ export default function AbortionMapHomePage1({
               const sectionHeading =
                 activeRegionalSubMap === 'us'
                   ? tr(
-                      'abortionSubMapUSHeadingPlain',
-                      'Status of Elective Abortion in the United States'
+                      'abortionSubMapUSHeadingMaternal',
+                      'Status of Maternal Autonomy in the United States'
                     )
                   : activeRegionalSubMap === 'canada'
                   ? tr(
-                      'abortionSubMapCanadaHeadingPlain',
-                      'Availability of Abortion in Canada by Province & Territory'
+                      'abortionSubMapCanadaHeadingMaternal',
+                      'Availability of Maternal Autonomy in Canada by Province & Territory'
                     )
                   : activeRegionalSubMap === 'australia'
                   ? tr(
-                      'abortionSubMapAustraliaHeadingPlain',
-                      'Accessibility of Abortion in Australia by State & Territory'
+                      'abortionSubMapAustraliaHeadingMaternal',
+                      'Accessibility of Maternal Autonomy in Australia by State & Territory'
                     )
                   : tr(
-                      'abortionSubMapEuropeHeadingPlain',
-                      'Term Limits of Elective Abortion in Europe'
+                      'abortionSubMapEuropeHeadingMaternal',
+                      'Term Limits for Maternal Autonomy in Europe'
                     );
 
               return h(
@@ -1950,8 +1950,8 @@ export default function AbortionMapHomePage1({
                   'div',
                   { className: 'text-xs font-black text-[#9F133A] uppercase tracking-wide' },
                   tr(
-                    'abortionMapWikiGroundsSectionHeader',
-                    'When Is Abortion Legal in This Nation? (6 Legal Grounds Chart • Green = Permitted • Red = Prohibited):'
+                    'abortionMapWikiGroundsSectionHeaderMaternal',
+                    'When Is Maternal Autonomy Permitted in This Nation? (6 Legal Grounds Chart • Green = Permitted • Red = Prohibited):'
                   )
                 ),
                 h(
@@ -2113,8 +2113,8 @@ export default function AbortionMapHomePage1({
                         'Legal Grounds for Access to Maternal Autonomy in All UN Member States (194 Nations)'
                       )
                     : tr(
-                        'abortionMapModalTitlePatient',
-                        'What Patients Need to Know: Global Abortion Care & Law Guide (194 Nations)'
+                        'abortionMapModalTitlePatientMaternal',
+                        'What Patients Need to Know: Global Maternal Autonomy Care & Law Guide (194 Nations)'
                       )
                 ),
                 h(
@@ -2122,12 +2122,12 @@ export default function AbortionMapHomePage1({
                   { className: 'text-xs font-bold text-black/80 mt-0.5' },
                   datasetTableTab === 'wikipedia_grounds'
                     ? tr(
-                        'abortionMapModalSubtitleWikiGrounds',
-                        'Summarizes when abortion is Permitted (Green) or Prohibited (Light Red) across the 6 core legal grounds: Risk to Life, Risk to Health, Rape, Fetal Impairment, Economic or Social, and On Request.'
+                        'abortionMapModalSubtitleWikiGroundsMaternal',
+                        'Summarizes when maternal autonomy care is Permitted (Green) or Prohibited (Light Red) across the 6 core legal grounds: Risk to Life, Risk to Health, Rape, Fetal Impairment, Economic or Social, and On Request.'
                       )
                     : tr(
-                        'abortionMapModalSubtitlePatient',
-                        'Green means helpful for abortion rights and safe care (even when the answer is "No" for Criminal Law!). Light Red means restrictive or missing support.'
+                        'abortionMapModalSubtitlePatientMaternal',
+                        'Green means helpful for maternal autonomy rights and safe care (even when the answer is "No" for Criminal Law!). Light Red means restrictive or missing support.'
                       )
                 )
               ),
@@ -2219,7 +2219,7 @@ export default function AbortionMapHomePage1({
                 },
                 datasetTableTab === 'wikipedia_grounds'
                   ? tr('abortionMapGreenPermittedLegend', 'Green = Permitted')
-                  : tr('abortionMapGreenGoodLegend', 'Green = Good for Abortion Access')
+                  : tr('abortionMapGreenGoodLegendMaternal', 'Green = Good for Maternal Autonomy Access')
               ),
               h(
                 'span',

@@ -1,6 +1,6 @@
 import React, { useRef, useState, useEffect } from 'https://esm.sh/react@18.3.1';
-import { renderSubpageBackButton } from './PregnancyHomePage.js?v=423';
-import { renderGearHeartIcon } from '../data/cycleCalendarData.js?v=423';
+import { renderSubpageBackButton } from './PregnancyHomePage.js?v=424';
+import { renderGearHeartIcon } from '../data/cycleCalendarData.js?v=424';
 
 const h = React.createElement;
 
@@ -28,10 +28,19 @@ export default function MyBodyHomePage({
       if (event && event.data && event.data.type === 'MY_BODY_FULLSCREEN_STATE') {
         setIsFullScreenMap(Boolean(event.data.isFullScreen));
       }
+      if (
+        event &&
+        event.data &&
+        event.data.type === 'MY_BODY_NAVIGATE_PAGE' &&
+        typeof event.data.page === 'string' &&
+        typeof onNavigateEducationPage === 'function'
+      ) {
+        onNavigateEducationPage(event.data.page);
+      }
     };
     window.addEventListener('message', handleMessage);
     return () => window.removeEventListener('message', handleMessage);
-  }, []);
+  }, [onNavigateEducationPage]);
 
   const activeLangCode =
     (UserLanguageChoice1 && typeof UserLanguageChoice1 === 'object' && (UserLanguageChoice1.translateTarget || UserLanguageChoice1.code)) ||
@@ -233,7 +242,7 @@ export default function MyBodyHomePage({
     // Embedded MyBodyInteractiveHomePage1.html
     h('iframe', {
       ref: iframeRef,
-      src: './MyBodyInteractiveHomePage1.html?v=423&old=218',
+      src: './MyBodyInteractiveHomePage1.html?v=424&old=218',
       title: tr('eduBtnMyBody', 'My Body'),
       className: 'flex-1 w-full h-full border-0 bg-white',
       style: { backgroundColor: '#ffffff' },

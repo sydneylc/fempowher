@@ -10,93 +10,94 @@ import {
   resolveUserLanguageChoice1,
   isRtlLanguage,
   cleanBackLabel
-} from './data/translations.js?v=423';
-import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=423';
-import { AGE_SPECIFIC_ISSUES, getEducationTopicIssues } from './data/healthContent.js?v=423';
-import { fetchLiveCentersNearPoint, isInvalidFacilityName } from './data/liveOverpassDiscovery.js?v=423';
-import { getImmediateCrisisInfoForArea } from './data/emergencyHotlinesByArea.js?v=423';
+} from './data/translations.js?v=424';
+import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=424';
+import { AGE_SPECIFIC_ISSUES, getEducationTopicIssues } from './data/healthContent.js?v=424';
+import { fetchLiveCentersNearPoint, isInvalidFacilityName } from './data/liveOverpassDiscovery.js?v=424';
+import { getImmediateCrisisInfoForArea } from './data/emergencyHotlinesByArea.js?v=424';
 import {
   resolveUserNationVariables,
   getBeingAWomanContent,
   NATION_TO_DEMONYM_MAP
-} from './data/beingAWomanData.js?v=423';
+} from './data/beingAWomanData.js?v=424';
 
 // Import individual Page Components from src/pages/
-import FemPowHerPreloader from './pages/FemPowHerPreloader.js?v=423';
-import FemPowHerPreBoardingAPage from './pages/FemPowHerPreBoardingAPage.js?v=423';
-import NewUserPage from './pages/NewUserPage.js?v=423';
-import SignInPage from './pages/SignInPage.js?v=423';
-import AnonPage1 from './pages/AnonPage1.js?v=423';
-import TOTAL_ANON_CONFIG from './pages/TotalAnon.js?v=423';
-import FemPowHerPreBoardingBPage from './pages/FemPowHerPreBoardingBPage.js?v=423';
-import MapLegend1 from './pages/MapLegend1.js?v=423';
-import DatabasePage1 from './pages/DatabasePage1.js?v=423';
-import MyBodyandHealthHomePage1 from './pages/MyBodyandHealthHomePage1.js?v=423';
-import { findClosestGeoPlace } from './pages/SmartSearchBtn1.js?v=423';
-import MyBodyHomePage from './pages/MyBodyHomePage.js?v=423';
-import FamilyPlanningHomePage1 from './pages/FamilyPlanningHomePage1.js?v=423';
-import PregnancyAndBirthHomePage from './pages/PregnancyAndBirthHomePage.js?v=423';
-import PregnancyHomePage from './pages/PregnancyHomePage.js?v=423';
-import PreConceptionHomePage from './pages/PreConceptionHomePage.js?v=423';
-import ThinkingAboutBabyHomePage from './pages/ThinkingAboutBabyHomePage.js?v=423';
-import TryingToHaveBabyHomePage from './pages/TryingToHaveBabyHomePage.js?v=423';
-import HardTimeGettingPregnantHomePage from './pages/HardTimeGettingPregnantHomePage.js?v=423';
-import FeelingGoodPregHomePage from './pages/FeelingGoodPregHomePage.js?v=423';
-import QuestionsPregHomePage from './pages/QuestionsPregHomePage.js?v=423';
-import HardTimePregHomePage from './pages/HardTimePregHomePage.js?v=423';
-import ChildbirthHomePage from './pages/ChildbirthHomePage.js?v=423';
-import PostpartumHomePage from './pages/PostpartumHomePage.js?v=423';
-import MiscarriageHomePage from './pages/MiscarriageHomePage.js?v=423';
-import LossOfAChildHomePage from './pages/LossOfAChildHomePage.js?v=423';
-import PregnancyAfterLossHomePage from './pages/PregnancyAfterLossHomePage.js?v=423';
-import MenopauseHomePage from './pages/MenopauseHomePage.js?v=423';
-import WhatIsMenopauseHomePage from './pages/WhatIsMenopauseHomePage.js?v=423';
-import StartingMenopauseHomePage from './pages/StartingMenopauseHomePage.js?v=423';
-import HardTimeMenopauseHomePage from './pages/HardTimeMenopauseHomePage.js?v=423';
-import AfterMenopauseHomePage from './pages/AfterMenopauseHomePage.js?v=423';
-import MenstrualCycleHomePage from './pages/MenstrualCycleHomePage.js?v=423';
-import FirstPeriodHomePage from './pages/FirstPeriodHomePage.js?v=423';
-import MyCycleSubHomePage from './pages/MyCycleSubHomePage.js?v=423';
-import FertilityAndMyCycleHomePage1 from './pages/FertilityAndMyCycleHomePage1.js?v=423';
-import InteractiveCalendarHomePage1 from './pages/InteractiveCalendarHomePage1.js?v=423';
-import CalendarSettingsHomePage1 from './pages/CalendarSettingsHomePage1.js?v=423';
+import FemPowHerPreloader from './pages/FemPowHerPreloader.js?v=424';
+import FemPowHerPreBoardingAPage from './pages/FemPowHerPreBoardingAPage.js?v=424';
+import NewUserPage from './pages/NewUserPage.js?v=424';
+import SignInPage from './pages/SignInPage.js?v=424';
+import AnonPage1 from './pages/AnonPage1.js?v=424';
+import TOTAL_ANON_CONFIG from './pages/TotalAnon.js?v=424';
+import FemPowHerPreBoardingBPage from './pages/FemPowHerPreBoardingBPage.js?v=424';
+import MapLegend1 from './pages/MapLegend1.js?v=424';
+import DatabasePage1 from './pages/DatabasePage1.js?v=424';
+import MyBodyandHealthHomePage1 from './pages/MyBodyandHealthHomePage1.js?v=424';
+import { findClosestGeoPlace } from './pages/SmartSearchBtn1.js?v=424';
+import MyBodyHomePage from './pages/MyBodyHomePage.js?v=424';
+import FamilyPlanningHomePage1 from './pages/FamilyPlanningHomePage1.js?v=424';
+import PregnancyAndBirthHomePage from './pages/PregnancyAndBirthHomePage.js?v=424';
+import PregnancyHomePage from './pages/PregnancyHomePage.js?v=424';
+import PreConceptionHomePage from './pages/PreConceptionHomePage.js?v=424';
+import ThinkingAboutBabyHomePage from './pages/ThinkingAboutBabyHomePage.js?v=424';
+import TryingToHaveBabyHomePage from './pages/TryingToHaveBabyHomePage.js?v=424';
+import HardTimeGettingPregnantHomePage from './pages/HardTimeGettingPregnantHomePage.js?v=424';
+import FeelingGoodPregHomePage from './pages/FeelingGoodPregHomePage.js?v=424';
+import QuestionsPregHomePage from './pages/QuestionsPregHomePage.js?v=424';
+import HardTimePregHomePage from './pages/HardTimePregHomePage.js?v=424';
+import ChildbirthHomePage from './pages/ChildbirthHomePage.js?v=424';
+import PostpartumHomePage from './pages/PostpartumHomePage.js?v=424';
+import MiscarriageHomePage from './pages/MiscarriageHomePage.js?v=424';
+import LossOfAChildHomePage from './pages/LossOfAChildHomePage.js?v=424';
+import PregnancyAfterLossHomePage from './pages/PregnancyAfterLossHomePage.js?v=424';
+import MenopauseHomePage from './pages/MenopauseHomePage.js?v=424';
+import WhatIsMenopauseHomePage from './pages/WhatIsMenopauseHomePage.js?v=424';
+import StartingMenopauseHomePage from './pages/StartingMenopauseHomePage.js?v=424';
+import HardTimeMenopauseHomePage from './pages/HardTimeMenopauseHomePage.js?v=424';
+import AfterMenopauseHomePage from './pages/AfterMenopauseHomePage.js?v=424';
+import MenstrualCycleHomePage from './pages/MenstrualCycleHomePage.js?v=424';
+import FirstPeriodHomePage from './pages/FirstPeriodHomePage.js?v=424';
+import MyCycleSubHomePage from './pages/MyCycleSubHomePage.js?v=424';
+import FertilityAndMyCycleHomePage1 from './pages/FertilityAndMyCycleHomePage1.js?v=424';
+import InteractiveCalendarHomePage1 from './pages/InteractiveCalendarHomePage1.js?v=424';
+import CalendarSettingsHomePage1 from './pages/CalendarSettingsHomePage1.js?v=424';
 import {
   loadUserCycleCalendarState,
   setAuthenticatedCycleUserPassword,
   clearAnonymousCycleSession,
   createBlankCycleCalendarState,
   hashAccountCredential
-} from './data/cycleCalendarData.js?v=423';
-import PainfulPeriodsHomePage from './pages/PainfulPeriodsHomePage.js?v=423';
-import PeriodStoppedHomePage from './pages/PeriodStoppedHomePage.js?v=423';
-import SexualHealthHomePage from './pages/SexualHealthHomePage.js?v=423';
-import STDMenuHomePage from './pages/STDMenuHomePage.js?v=423';
-import WhatAreSTDsHomePage1 from './pages/WhatAreSTDsHomePage1.js?v=423';
-import ThinkIHaveSTDHomePage1 from './pages/ThinkIHaveSTDHomePage1.js?v=423';
-import JustDiagnosedSTDHomePage1 from './pages/JustDiagnosedSTDHomePage1.js?v=423';
-import TypesOfSTDsHomePage1 from './pages/TypesOfSTDsHomePage1.js?v=423';
-import STDsAndPregnancyHomePage1 from './pages/STDsAndPregnancyHomePage1.js?v=423';
-import TrichomonasHomePage1 from './pages/TrichomonasHomePage1.js?v=423';
-import HPVHomePage1 from './pages/HPVHomePage1.js?v=423';
-import ChlamydiaHomePage1 from './pages/ChlamydiaHomePage1.js?v=423';
-import GonorrheaHomePage1 from './pages/GonorrheaHomePage1.js?v=423';
-import HepatitisBHomePage1 from './pages/HepatitisBHomePage1.js?v=423';
-import GenitalHerpesHomePage1 from './pages/GenitalHerpesHomePage1.js?v=423';
-import HIVHomePage1 from './pages/HIVHomePage1.js?v=423';
-import SyphilisHomePage1 from './pages/SyphilisHomePage1.js?v=423';
-import FistulasHomePage1 from './pages/FistulasHomePage1.js?v=423';
-import FibroidsHomePage1 from './pages/FibroidsHomePage1.js?v=423';
-import ProlapseHomePage1 from './pages/ProlapseHomePage1.js?v=423';
-import FGMHomePage1 from './pages/FGMHomePage1.js?v=423';
-import AbortionsHomePage1 from './pages/AbortionsHomePage1.js?v=423';
-import StigmasInWomensHealthHomePage1 from './pages/StigmasInWomensHealthHomePage1.js?v=423';
-import ForALovedOneHomePage from './pages/ForALovedOneHomePage.js?v=423';
-import ForMeHomePage from './pages/ForMeHomePage.js?v=423';
-import DiseasesAndInjuriesHomePage from './pages/DiseasesAndInjuriesHomePage.js?v=423';
-import WorldviewHomePage from './pages/WorldviewHomePage.js?v=423';
-import BeingAWomanInHomePage from './pages/BeingAWomanInHomePage.js?v=423';
-import AnonBeingAWomanWorldViewPage from './pages/AnonBeingAWomanWorldViewPage.js?v=423';
-import YourProfileHomePage1 from './pages/YourProfileHomePage1.js?v=423';
+} from './data/cycleCalendarData.js?v=424';
+import PainfulPeriodsHomePage from './pages/PainfulPeriodsHomePage.js?v=424';
+import PeriodStoppedHomePage from './pages/PeriodStoppedHomePage.js?v=424';
+import SexualHealthHomePage from './pages/SexualHealthHomePage.js?v=424';
+import STDMenuHomePage from './pages/STDMenuHomePage.js?v=424';
+import WhatAreSTDsHomePage1 from './pages/WhatAreSTDsHomePage1.js?v=424';
+import ThinkIHaveSTDHomePage1 from './pages/ThinkIHaveSTDHomePage1.js?v=424';
+import JustDiagnosedSTDHomePage1 from './pages/JustDiagnosedSTDHomePage1.js?v=424';
+import TypesOfSTDsHomePage1 from './pages/TypesOfSTDsHomePage1.js?v=424';
+import STDsAndPregnancyHomePage1 from './pages/STDsAndPregnancyHomePage1.js?v=424';
+import TrichomonasHomePage1 from './pages/TrichomonasHomePage1.js?v=424';
+import HPVHomePage1 from './pages/HPVHomePage1.js?v=424';
+import ChlamydiaHomePage1 from './pages/ChlamydiaHomePage1.js?v=424';
+import GonorrheaHomePage1 from './pages/GonorrheaHomePage1.js?v=424';
+import HepatitisBHomePage1 from './pages/HepatitisBHomePage1.js?v=424';
+import GenitalHerpesHomePage1 from './pages/GenitalHerpesHomePage1.js?v=424';
+import HIVHomePage1 from './pages/HIVHomePage1.js?v=424';
+import SyphilisHomePage1 from './pages/SyphilisHomePage1.js?v=424';
+import FistulasHomePage1 from './pages/FistulasHomePage1.js?v=424';
+import FibroidsHomePage1 from './pages/FibroidsHomePage1.js?v=424';
+import ProlapseHomePage1 from './pages/ProlapseHomePage1.js?v=424';
+import PapSmearHomePage1 from './pages/PapSmearHomePage1.js?v=424';
+import FGMHomePage1 from './pages/FGMHomePage1.js?v=424';
+import AbortionsHomePage1 from './pages/AbortionsHomePage1.js?v=424';
+import StigmasInWomensHealthHomePage1 from './pages/StigmasInWomensHealthHomePage1.js?v=424';
+import ForALovedOneHomePage from './pages/ForALovedOneHomePage.js?v=424';
+import ForMeHomePage from './pages/ForMeHomePage.js?v=424';
+import DiseasesAndInjuriesHomePage from './pages/DiseasesAndInjuriesHomePage.js?v=424';
+import WorldviewHomePage from './pages/WorldviewHomePage.js?v=424';
+import BeingAWomanInHomePage from './pages/BeingAWomanInHomePage.js?v=424';
+import AnonBeingAWomanWorldViewPage from './pages/AnonBeingAWomanWorldViewPage.js?v=424';
+import YourProfileHomePage1 from './pages/YourProfileHomePage1.js?v=424';
 
 const h = React.createElement;
 
@@ -246,8 +247,18 @@ function getDistanceKm(lat1, lon1, lat2, lon2) {
 export default function App() {
   const detectedLang = detectDeviceLanguage();
 
-  const [isLoading, setIsLoading] = useState(true);
-  const [currentPage, setCurrentPage] = useState('FemPowHerPreBoardingAPage');
+  const initialUrlPage = (() => {
+    try {
+      return new URLSearchParams(window.location.search).get('page') || '';
+    } catch (e) {
+      return '';
+    }
+  })();
+
+  const [isLoading, setIsLoading] = useState(!initialUrlPage);
+  const [currentPage, setCurrentPage] = useState(
+    initialUrlPage ? 'MainApp' : 'FemPowHerPreBoardingAPage'
+  );
 
   const [username, setUsername] = useState('');
   const [password, setPassword] = useState('');
@@ -268,9 +279,9 @@ export default function App() {
   };
 
   // Navigation & Map states inside MainApp
-  const [activeTab, setActiveTab] = useState('map');
+  const [activeTab, setActiveTab] = useState(initialUrlPage ? 'issues' : 'map');
   const [educationSelection, setEducationSelection] = useState(null);
-  const [educationPage, setEducationPage] = useState(null);
+  const [educationPage, setEducationPage] = useState(initialUrlPage || null);
   const [stdMenuOriginPage, setStdMenuOriginPage] = useState('SexualHealthHomePage');
   const [calendarOriginPage, setCalendarOriginPage] = useState('MyCycleSubHomePage');
   const [lossOriginPage, setLossOriginPage] = useState('LossOfAChildHomePage');
@@ -3648,6 +3659,12 @@ export default function App() {
             return h(ProlapseHomePage1, {
               ...commonEduPageProps,
               onBack: () => setEducationPage('DiseasesAndInjuriesHomePage')
+            });
+          }
+          if (educationPage === 'PapSmearHomePage1') {
+            return h(PapSmearHomePage1, {
+              ...commonEduPageProps,
+              onBack: () => setEducationPage('MyBodyHomePage')
             });
           }
           if (educationPage === 'AbortionsHomePage1') {

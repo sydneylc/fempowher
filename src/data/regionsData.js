@@ -1,10 +1,10 @@
 /**
  * FemPowHer
- * Copyright (c) 2026 FemPowHer / Sydney Losikoff Carey
+ * Copyright (c) 2026 FemPowHer / Sydney Losikoff Carey. All Rights Reserved.
  *
- * Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
- * SPDX-License-Identifier: CC-BY-4.0
- * https://creativecommons.org/licenses/by/4.0/
+ * Proprietary and confidential. Unauthorized copying, cloning, redistribution,
+ * modification, or reuse of this code or the FemPowHer name without prior
+ * written permission is strictly prohibited.
  */
 
 // Regions, Upazila District Polygons (matching the Cox's Bazar sketch), Women's Safe Havens, OB/GYN Clinics, Emergency Contacts & Public Health News

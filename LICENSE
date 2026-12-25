@@ -1,69 +1,50 @@
-Creative Commons Attribution 4.0 International (CC BY 4.0)
+PROPRIETARY LICENSE (ALL RIGHTS RESERVED)
 
-Copyright (c) 2026 FemPowHer / Sydney Losikoff Carey
-
-SPDX-License-Identifier: CC-BY-4.0
-License URL: https://creativecommons.org/licenses/by/4.0/
-Full Legal Code: https://creativecommons.org/licenses/by/4.0/legalcode
+Copyright (c) 2026 FemPowHer / Sydney Losikoff Carey. All Rights Reserved.
 
 ================================================================================
-Scope of Original FemPowHer Works Covered Under CC BY 4.0
+Ownership & Scope
 ================================================================================
 
-Unless explicitly noted otherwise for third-party open data or attributed
-photographs (such as OpenStreetMap tiles, Natural Earth map vectors, or
-credited Wikimedia Commons images), this CC BY 4.0 license covers the entire
-FemPowHer application and all original creative, educational, visual, and
-technical components authored by Sydney Losikoff Carey / FemPowHer, including:
+All original works in the FemPowHer project and application are the exclusive
+property of Sydney Losikoff Carey / FemPowHer, including without limitation:
 
-1. Application & Source Code:
-   - The complete FemPowHer Progressive Web App (PWA), architecture, layouts,
-     custom UI components, buttons, navigation, and code.
-
-2. Original Artwork, Characters & Visual Assets:
-   - All original GIF artwork, PNG/JPG/SVG illustrations, custom icons,
-     button graphics, inclusive avatars, anatomy drawings, and STD/condition
-     character animations.
-
-3. Interactive Anatomy ("My Body"), Animations & Widgets:
-   - The My Body interactive female reproductive anatomy system, Outside/Inside
-     x-ray view toggle, Whole Body and Up Close educational widgets, inclusive
-     My Body Settings avatar and anatomy customization, and all original
-     educational animation videos and multilingual red video labels (including
-     Conception, Menstruation, First Period, Follicular, Ovulation, Luteal,
-     Vaginal Discharge, Pap Smear, STDs, Prolapse, and Ectopic Pregnancy).
-
-4. Age Dial, Menstrual Cycle ("My Cycle") & Synced Fertility Wheel:
-   - The Age Dial life-stage navigation design, the four-phase Menstrual Cycle
-     calendar design and phase explanations, customizable cycle settings, and
-     the synchronized Interactive Fertility Wheel.
-
-5. Humanitarian Maps, Emergency Tools & Maternal Autonomy Framing:
-   - Original FemPowHer map interfaces, custom pins, filters, Emergency
-     Contacts Near You, Global Care Directory Database UI, and the Maternal
-     Autonomy section and Global Rights Map design, including FemPowHer's
-     original presentation and framing of "Maternal Autonomy" as safe,
-     stigma-free, accessible reproductive health terminology.
-
-6. Educational Content, Medical Anthropology & Media:
-   - Original educational writing, clinical summaries, medical anthropology
-     modules (including Ladakh Amchi and Himachal Gaddi guides), translation
-     glossaries, walkthrough videos, presentations, and PDFs.
+- The FemPowHer brand, trademarks, and names (including "FemPowHer",
+  "FemPowHer Interactive Reproductive Map", and related feature names)
+- The complete FemPowHer web/PWA application, source code, UI layouts,
+  custom buttons, navigation architecture, and Age Dial design
+- All original GIF artwork, PNG/JPG/SVG illustrations, custom icons, inclusive
+  avatars, anatomy visuals, and STD/condition character animations
+- The My Body interactive reproductive anatomy system, Outside/Inside x-ray
+  toggle, Whole Body and Up Close widgets, My Body Settings, and all custom
+  educational animation videos and multilingual red labels
+- The four-phase My Cycle menstrual calendar and synchronized Interactive
+  Fertility Wheel
+- Original Global Care Map interfaces, custom pins/overlays, Emergency Contacts
+  Near You, Global Directory Database UI, and the Maternal Autonomy section,
+  rights map design, and terminology framing
+- Original educational writing, summaries, medical anthropology compilations,
+  walkthrough videos, presentations, and PDFs
 
 ================================================================================
-How to Give Attribution
+Restrictions
 ================================================================================
 
-You are free to Share (copy and redistribute) and Adapt (remix, transform, and
-build upon) the licensed material for any purpose, provided you give
-appropriate credit:
+No part of this codebase, application, artwork, animation, media, or branding
+may be copied, reproduced, redistributed, modified, cloned, used to create
+derivative applications or parodies, or used commercially without prior express
+written permission from Sydney Losikoff Carey / FemPowHer.
 
-  Credit: "FemPowHer by Sydney Losikoff Carey"
-  License: "Licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)"
-  Changes: Indicate if changes were made, without implying endorsement.
+Viewing this repository or the live FemPowHer website does not grant any
+license or right to reuse the software, assets, or brand names.
 
-Note on Brand Name / Trademark (CC BY 4.0 Section 2(b)(2)):
-Creative Commons licenses copyright and similar rights in the creative work
-and do not license away trademark rights. Use of the "FemPowHer" name must be
-for truthful attribution only and not in a way that implies endorsement or
-official affiliation.
+================================================================================
+Third-Party Open Data & Attributions
+================================================================================
+
+Certain third-party map data, base geographic vectors, openly licensed
+photographs, and published academic or public-health references displayed or
+cited within FemPowHer (such as OpenStreetMap contributors, Natural Earth,
+credited Wikimedia Commons photographs, WHO/UN/clinical references, and cited
+ethnographic studies) remain under their respective third-party licenses and
+are credited within the application and Database section.

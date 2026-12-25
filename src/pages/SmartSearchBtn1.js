@@ -8,7 +8,7 @@
  */
 
 import React, { useState, useEffect, useMemo } from 'https://esm.sh/react@18.3.1';
-import { ALL_NATIONS_ON_EARTH } from './DatabasePage1.js?v=429';
+import { ALL_NATIONS_ON_EARTH } from './DatabasePage1.js?v=434';
 import { isRtlLanguage } from '../data/translations.js?v=429';
 
 const h = React.createElement;
@@ -38,8 +38,13 @@ function normalizePhonetic(word = '') {
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
     .replace(/[^a-z0-9]/g, '')
+    .replace(/cks|cs|ks|x/g, 'x')
     .replace(/ph/g, 'f')
+    .replace(/gh/g, 'g')
+    .replace(/qu|ck|k/g, 'c')
     .replace(/shun|tion|sion/g, 'tn')
+    .replace(/z/g, 's')
+    .replace(/y/g, 'i')
     .replace(/([a-z])\1+/g, '$1');
 }
 
@@ -167,19 +172,185 @@ const GEO_DICTIONARY = (() => {
   return Array.from(set);
 })();
 
+// Official, native-language, and multilingual nation aliases (so searching
+// "Estados Unidos Mexicanos", "Deutschland", "المكسيك", "भारत", etc. resolves directly!)
+export const MULTILINGUAL_NATION_ALIASES = {
+  'estados unidos mexicanos': 'Mexico',
+  'méxico': 'Mexico',
+  'mexique': 'Mexico',
+  'mexiko': 'Mexico',
+  'المكسيك': 'Mexico',
+  'мексика': 'Mexico',
+  'deutschland': 'Germany',
+  'bundesrepublik deutschland': 'Germany',
+  'allemagne': 'Germany',
+  'alemania': 'Germany',
+  'germania': 'Germany',
+  'ألمانيا': 'Germany',
+  'германия': 'Germany',
+  'españa': 'Spain',
+  'reino de españa': 'Spain',
+  'espagne': 'Spain',
+  'spanien': 'Spain',
+  'إسبانيا': 'Spain',
+  'bharat': 'India',
+  'भारत': 'India',
+  'हिंदुस्तान': 'India',
+  'hindustan': 'India',
+  'inde': 'India',
+  'indien': 'India',
+  'الهند': 'India',
+  'индия': 'India',
+  'brasil': 'Brazil',
+  'república federativa do brasil': 'Brazil',
+  'brésil': 'Brazil',
+  'brasilien': 'Brazil',
+  'البرازيل': 'Brazil',
+  'estados unidos': 'United States',
+  'estados unidos de américa': 'United States',
+  'états-unis': 'United States',
+  'etats-unis': 'United States',
+  'vereinigte staaten': 'United States',
+  'الولايات المتحدة': 'United States',
+  'reino unido': 'United Kingdom',
+  'royaume-uni': 'United Kingdom',
+  'vereinigtes königreich': 'United Kingdom',
+  'المملكة المتحدة': 'United Kingdom',
+  'république française': 'France',
+  'frankreich': 'France',
+  'francia': 'France',
+  'فرنسا': 'France',
+  'italia': 'Italy',
+  'italie': 'Italy',
+  'italien': 'Italy',
+  'إيطاليا': 'Italy',
+  'misr': 'Egypt',
+  'مصر': 'Egypt',
+  'égypte': 'Egypt',
+  'egypte': 'Egypt',
+  'ägypten': 'Egypt',
+  'egipto': 'Egypt',
+  'al-maghrib': 'Morocco',
+  'المغرب': 'Morocco',
+  'maroc': 'Morocco',
+  'marruecos': 'Morocco',
+  'marokko': 'Morocco',
+  'algérie': 'Algeria',
+  'algerie': 'Algeria',
+  'argelia': 'Algeria',
+  'الجزائر': 'Algeria',
+  'türkiye': 'Turkey',
+  'turquie': 'Turkey',
+  'turquía': 'Turkey',
+  'türkei': 'Turkey',
+  'تركيا': 'Turkey',
+  'ellada': 'Greece',
+  'ελλάδα': 'Greece',
+  'grèce': 'Greece',
+  'grecia': 'Greece',
+  'griechenland': 'Greece',
+  'suomi': 'Finland',
+  'sverige': 'Sweden',
+  'norge': 'Norway',
+  'danmark': 'Denmark',
+  'polska': 'Poland',
+  'nederland': 'Netherlands',
+  'belgië': 'Belgium',
+  'belgique': 'Belgium',
+  'schweiz': 'Switzerland',
+  'suisse': 'Switzerland',
+  'österreich': 'Austria',
+  'россия': 'Russia',
+  'україна': 'Ukraine',
+  '中国': 'China',
+  'zhongguo': 'China',
+  'chine': 'China',
+  'الصين': 'China',
+  '日本': 'Japan',
+  'nippon': 'Japan',
+  'nihon': 'Japan',
+  'japon': 'Japan',
+  'japón': 'Japan',
+  'اليابان': 'Japan',
+  '대한민국': 'South Korea',
+  '한국': 'South Korea',
+  'corée du sud': 'South Korea',
+  'corea del sur': 'South Korea',
+  'druk yul': 'Bhutan',
+  'འབྲུག་ཡུལ': 'Bhutan',
+  'bhoutan': 'Bhutan',
+  'bután': 'Bhutan',
+  'أفغانستان': 'Afghanistan',
+  'افغانستان': 'Afghanistan',
+  'باكستان': 'Pakistan',
+  'پاکستان': 'Pakistan',
+  'السودان': 'Sudan',
+  'سودان': 'Sudan',
+  'اليمن': 'Yemen',
+  'سوريا': 'Syria',
+  'العراق': 'Iraq',
+  'إيران': 'Iran',
+  'ایران': 'Iran',
+  'فلسطين': 'Palestine',
+  'الأردن': 'Jordan',
+  'لبنان': 'Lebanon',
+  'السعودية': 'Saudi Arabia',
+  'تونس': 'Tunisia',
+  'ليبيا': 'Libya',
+  'الصومال': 'Somalia',
+  'نيجيريا': 'Nigeria',
+  'إثيوبيا': 'Ethiopia',
+  'كينيا': 'Kenya',
+  'république démocratique du congo': 'Democratic Republic of the Congo',
+  'rd congo': 'Democratic Republic of the Congo',
+  'rdc': 'Democratic Republic of the Congo',
+  'república dominicana': 'Dominican Republic',
+  'colombie': 'Colombia',
+  'pérou': 'Peru',
+  'perú': 'Peru',
+  'argentine': 'Argentina',
+  'chili': 'Chile',
+  'équateur': 'Ecuador',
+  'filipinas': 'Philippines',
+  'viet nam': 'Vietnam',
+  'việt nam': 'Vietnam'
+};
+
+export function resolveMultilingualAlias(rawQuery = '') {
+  const qLower = String(rawQuery || '').trim().toLowerCase();
+  if (!qLower) return null;
+  if (MULTILINGUAL_NATION_ALIASES[qLower]) {
+    return MULTILINGUAL_NATION_ALIASES[qLower];
+  }
+  const stripped = qLower.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  for (const [k, v] of Object.entries(MULTILINGUAL_NATION_ALIASES)) {
+    const kStripped = k.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    if (kStripped === stripped) return v;
+  }
+  return null;
+}
+
 export function findClosestGeoPlace(rawQuery = '') {
   const q = String(rawQuery || '').trim();
   if (q.length < 3) return null;
+  // Never hijack multi-part queries like "Laluri, India" or street addresses
+  if (q.includes(',') || /\d/.test(q)) return null;
+
   const qLower = q.toLowerCase();
   const qPhonetic = normalizePhonetic(q);
 
-  // If already an exact match, no need for "Did you mean"
+  // If already an exact match (or exact official/native-language nation name), no "Did you mean" needed!
+  const aliasMatch = resolveMultilingualAlias(q);
+  if (aliasMatch) {
+    return { exact: true, suggestion: aliasMatch };
+  }
   for (const place of GEO_DICTIONARY) {
     if (place.toLowerCase() === qLower) {
       return { exact: true, suggestion: place };
     }
   }
 
+  // Only suggest close phonetic/spelling typos (not unrelated villages like "laluri" -> "Malawi"!)
   let bestPlace = null;
   let bestScore = Infinity;
 
@@ -187,8 +358,13 @@ export function findClosestGeoPlace(rawQuery = '') {
     const pLower = place.toLowerCase();
     const pPhonetic = normalizePhonetic(place);
 
-    // Check prefix match on longer queries (e.g. "uzbek" -> "Uzbekistan")
-    if (qLower.length >= 4 && pLower.startsWith(qLower)) {
+    // Exact phonetic match (e.g., "Mecsico" -> "Mexico", "Meksico" -> "Mexico", "Egipt" -> "Egypt")
+    if (qPhonetic.length >= 4 && pPhonetic === qPhonetic) {
+      return { exact: false, suggestion: place };
+    }
+
+    // Prefix match on longer queries (e.g., "uzbek" -> "Uzbekistan")
+    if (qLower.length >= 5 && pLower.startsWith(qLower)) {
       const diff = (pLower.length - qLower.length) * 0.25;
       if (diff < bestScore) {
         bestScore = diff;
@@ -197,26 +373,23 @@ export function findClosestGeoPlace(rawQuery = '') {
       continue;
     }
 
+    // Require similar word length so unrelated villages don't match countries
+    if (Math.abs(qLower.length - pLower.length) > 2) {
+      continue;
+    }
+
     const distRaw = levenshteinDistance(qLower, pLower);
     const distPhon = levenshteinDistance(qPhonetic, pPhonetic);
     const dist = Math.min(distRaw, distPhon);
 
-    // Also compare against individual words in multi-word country names
-    const words = pLower.split(/\s+/);
-    let wordDist = dist;
-    if (words.length > 1) {
-      for (const w of words) {
-        if (w.length >= 4) {
-          wordDist = Math.min(wordDist, levenshteinDistance(qLower, w) + 0.5);
-        }
-      }
+    // Strict typo threshold: 1 edit for <=5 chars, 2 edits for 6..10 chars (with matching first letter if 2 edits on 6-letter words!), 3 for >10 chars
+    let maxAllowed = qLower.length <= 5 ? 1 : qLower.length <= 10 ? 2 : 3;
+    if (qLower.length <= 7 && dist === 2 && qPhonetic[0] !== pPhonetic[0]) {
+      continue;
     }
 
-    const effectiveDist = Math.min(dist, wordDist);
-    const maxAllowed = qLower.length <= 5 ? 2 : qLower.length <= 8 ? 3 : 4;
-
-    if (effectiveDist <= maxAllowed && effectiveDist < bestScore) {
-      bestScore = effectiveDist;
+    if (dist <= maxAllowed && dist < bestScore) {
+      bestScore = dist;
       bestPlace = place;
     }
   }

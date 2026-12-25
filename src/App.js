@@ -41,7 +41,7 @@ import FemPowHerPreBoardingBPage from './pages/FemPowHerPreBoardingBPage.js?v=42
 import MapLegend1 from './pages/MapLegend1.js?v=429';
 import DatabasePage1 from './pages/DatabasePage1.js?v=434';
 import MyBodyandHealthHomePage1 from './pages/MyBodyandHealthHomePage1.js?v=429';
-import { findClosestGeoPlace } from './pages/SmartSearchBtn1.js?v=429';
+import { findClosestGeoPlace, resolveMultilingualAlias } from './pages/SmartSearchBtn1.js?v=435';
 import MyBodyHomePage from './pages/MyBodyHomePage.js?v=429';
 import FamilyPlanningHomePage1 from './pages/FamilyPlanningHomePage1.js?v=429';
 import PregnancyAndBirthHomePage from './pages/PregnancyAndBirthHomePage.js?v=429';
@@ -370,11 +370,11 @@ export default function App() {
     e.preventDefault();
     const q = mapRuralQuery.trim();
     if (!q) return;
-    const closestGeo = findClosestGeoPlace(q);
-    const effectiveQuery = closestGeo && !closestGeo.exact ? closestGeo.suggestion : q;
-    if (effectiveQuery !== q) {
-      setMapRuralQuery(effectiveQuery);
-    }
+    // NEVER hijack or autocorrect the user's typed query on Enter/Find!
+    // Only normalize exact official/native-language aliases (e.g. "Estados Unidos Mexicanos" -> "Mexico", "Deutschland" -> "Germany");
+    // "Did you mean?" suggestions are strictly optional and click-only.
+    const exactAlias = resolveMultilingualAlias(q);
+    const effectiveQuery = exactAlias || q;
     setIsScanningLive(true);
     await resolveLocationAndSetRegion({ rawQuery: effectiveQuery, chosenLang: lang });
     setIsScanningLive(false);

@@ -6921,22 +6921,27 @@
       const headRy = 33.0 + wNorm * 2.0;
       const neckW = 12.0 + wNorm * 5.5;
 
-      const shoulderW = Math.max(30, 38 + wNorm * 22 + shMod);
-      const armpitW   = Math.max(22, 26 + wNorm * 20 + shMod * 0.55);
       const waistW    = Math.max(15.5, 19 + wNorm * 40 + waistMod + bellyMod);
       const hipW      = Math.max(25, 31 + wNorm * 37 + hipMod);
+      const hemW      = waistW + (hipW - waistW) * 0.58;
+      // Keep armpits & shoulders naturally proportional to fuller midsections so torso never cuts across arms
+      const armpitW   = Math.max(22, 26 + wNorm * 20 + shMod * 0.55, waistW * 0.76);
+      const shoulderW = Math.max(30, 38 + wNorm * 22 + shMod, armpitW + 10);
       const midThighW = Math.max(21, 26 + wNorm * 31 + hipMod * 0.65);
       const kneeOutW  = Math.max(16, 19 + wNorm * 15);
       const calfOutW  = Math.max(15.5, 18.5 + wNorm * 16.5);
       const ankleOutW = Math.max(12.5, 13.8 + wNorm * 6.5);
 
       const armThick  = 7.2 + wNorm * 9.5;
-      const armOutTop = shoulderW + 5 + wNorm * 5;
-      const armOutMid = shoulderW + 13 + wNorm * 13;
-      const armOutWrist = shoulderW + 18 + wNorm * 14;
-      const armInTop  = armpitW + 1.5;
-      const armInMid  = armOutMid - armThick;
-      const armInWrist = armOutWrist - Math.max(5.5, armThick * 0.62);
+      // Guarantee inner arm / sleeve edge always clears the torso, waist, hem, and hips cleanly at every weight & body shape!
+      const baseOutMid   = shoulderW + 13 + wNorm * 13;
+      const baseOutWrist = shoulderW + 18 + wNorm * 14;
+      const armInTop     = Math.max(armpitW + 4.5, waistW * 0.96 + 4.0);
+      const armInMid     = Math.max(baseOutMid - armThick, waistW + 7.0, hemW + 6.5, hipW + 4.5);
+      const armInWrist   = Math.max(baseOutWrist - Math.max(5.5, armThick * 0.62), hipW + 6.0, hemW + 5.5, waistW + 5.5);
+      const armOutTop    = Math.max(shoulderW + 5 + wNorm * 5, armInTop + armThick * 0.95);
+      const armOutMid    = Math.max(baseOutMid, armInMid + armThick);
+      const armOutWrist  = Math.max(baseOutWrist, armInWrist + Math.max(6.2, armThick * 0.66));
 
       // Inner leg gap narrows as thighs become fuller
       const crotchInW = Math.max(0.8, 4.2 - wNorm * 3.4);
@@ -6975,16 +6980,15 @@
         const pantsCrease = '#343442';
         const shoeFill = '#111116';
 
-        // Bell-sleeve wide cuff coordinates at the wrists
+        // Bell-sleeve wide cuff coordinates at the wrists (always clears waist/hem/hips cleanly!)
         const cuffOutX = armOutWrist + 7.5 + wNorm * 2.5;
-        const cuffInX  = Math.max(hipW + 2.5, armInWrist - 5.5);
+        const cuffInX  = Math.max(hipW + 4.5, hemW + 4.5, waistW + 4.5, armInWrist - 4.0);
         const cuffTopY = 224;
         const cuffBotY = 236;
 
         // Top hem sits smoothly across the upper hips
         const hemSideY = 197 + wNorm * 3;
         const hemCenterY = 205 + wNorm * 4;
-        const hemW = waistW + (hipW - waistW) * 0.58;
 
         const dressedScratchOnceArmSvg = scratchOnce
           ? `
@@ -7075,11 +7079,11 @@
                 C ${(armOutMid).toFixed(1)} 134, ${elbowOutX.toFixed(1)} ${(elbowY - 6)}, ${elbowOutX.toFixed(1)} ${elbowY}
                 L ${elbowInX.toFixed(1)} ${elbowY}
                 C ${(armInTop + 2).toFixed(1)} 136, ${(armpitW + 1).toFixed(1)} 124, ${(armpitW).toFixed(1)} 116
-                C ${(armpitW - 2).toFixed(1)} 152, ${(waistW + 2).toFixed(1)} 162, ${(waistW).toFixed(1)} 169
-                C ${(waistW + 1).toFixed(1)} 180, ${(hemW - 1).toFixed(1)} 188, ${(hemW).toFixed(1)} ${hemSideY.toFixed(1)}
+                C ${(armpitW + (waistW - armpitW) * 0.35).toFixed(1)} 136, ${(waistW - 0.5).toFixed(1)} 154, ${(waistW).toFixed(1)} 169
+                C ${(waistW + 0.5).toFixed(1)} 180, ${(hemW - 0.5).toFixed(1)} 188, ${(hemW).toFixed(1)} ${hemSideY.toFixed(1)}
                 Q 0 ${(hemCenterY + 5).toFixed(1)} ${(-hemW).toFixed(1)} ${hemSideY.toFixed(1)}
-                C ${(-hemW + 1).toFixed(1)} 188, ${(-waistW - 1).toFixed(1)} 180, ${(-waistW).toFixed(1)} 169
-                C ${(-waistW - 2).toFixed(1)} 162, ${(-armpitW + 2).toFixed(1)} 152, ${(-armpitW).toFixed(1)} 116
+                C ${(-hemW + 0.5).toFixed(1)} 188, ${(-waistW - 0.5).toFixed(1)} 180, ${(-waistW).toFixed(1)} 169
+                C ${(-waistW + 0.5).toFixed(1)} 154, ${(-(armpitW + (waistW - armpitW) * 0.35)).toFixed(1)} 136, ${(-armpitW).toFixed(1)} 116
                 C ${(-armInTop - 2).toFixed(1)} 148, ${(-armInMid + 1).toFixed(1)} 194, ${(-cuffInX).toFixed(1)} ${cuffBotY}
                 Q ${((-cuffOutX - cuffInX) / 2).toFixed(1)} ${(cuffBotY + 4)} ${(-cuffOutX).toFixed(1)} ${cuffTopY}
                 C ${(-armOutMid - 2).toFixed(1)} 192, ${(-armOutMid).toFixed(1)} 155, ${(-armOutTop - 2).toFixed(1)} 110
@@ -7122,11 +7126,11 @@
                 C ${(armOutMid).toFixed(1)} 155, ${(armOutMid + 2).toFixed(1)} 192, ${(cuffOutX).toFixed(1)} ${cuffTopY}
                 Q ${((cuffOutX + cuffInX) / 2).toFixed(1)} ${(cuffBotY + 4)} ${(cuffInX).toFixed(1)} ${cuffBotY}
                 C ${(armInMid - 1).toFixed(1)} 194, ${(armInTop + 2).toFixed(1)} 148, ${(armpitW).toFixed(1)} 116
-                C ${(armpitW - 2).toFixed(1)} 152, ${(waistW + 2).toFixed(1)} 162, ${(waistW).toFixed(1)} 169
-                C ${(waistW + 1).toFixed(1)} 180, ${(hemW - 1).toFixed(1)} 188, ${(hemW).toFixed(1)} ${hemSideY.toFixed(1)}
+                C ${(armpitW + (waistW - armpitW) * 0.35).toFixed(1)} 136, ${(waistW - 0.5).toFixed(1)} 154, ${(waistW).toFixed(1)} 169
+                C ${(waistW + 0.5).toFixed(1)} 180, ${(hemW - 0.5).toFixed(1)} 188, ${(hemW).toFixed(1)} ${hemSideY.toFixed(1)}
                 Q 0 ${(hemCenterY + 5).toFixed(1)} ${(-hemW).toFixed(1)} ${hemSideY.toFixed(1)}
-                C ${(-hemW + 1).toFixed(1)} 188, ${(-waistW - 1).toFixed(1)} 180, ${(-waistW).toFixed(1)} 169
-                C ${(-waistW - 2).toFixed(1)} 162, ${(-armpitW + 2).toFixed(1)} 152, ${(-armpitW).toFixed(1)} 116
+                C ${(-hemW + 0.5).toFixed(1)} 188, ${(-waistW - 0.5).toFixed(1)} 180, ${(-waistW).toFixed(1)} 169
+                C ${(-waistW + 0.5).toFixed(1)} 154, ${(-(armpitW + (waistW - armpitW) * 0.35)).toFixed(1)} 136, ${(-armpitW).toFixed(1)} 116
                 C ${(-armInTop - 2).toFixed(1)} 148, ${(-armInMid + 1).toFixed(1)} 194, ${(-cuffInX).toFixed(1)} ${cuffBotY}
                 Q ${((-cuffOutX - cuffInX) / 2).toFixed(1)} ${(cuffBotY + 4)} ${(-cuffOutX).toFixed(1)} ${cuffTopY}
                 C ${(-armOutMid - 2).toFixed(1)} 192, ${(-armOutMid).toFixed(1)} 155, ${(-armOutTop - 2).toFixed(1)} 110
@@ -7372,14 +7376,14 @@
 
       const nakedRightArmSilhouetteSegment = scratchOnce
         ? `
-          C ${(armpitW - 2).toFixed(1)} 152, ${(armpitW + 1).toFixed(1)} 135, ${(armpitW).toFixed(1)} 116
+          C ${(waistW - 0.5).toFixed(1)} 154, ${(armpitW + (waistW - armpitW) * 0.35).toFixed(1)} 136, ${(armpitW).toFixed(1)} 116
           C ${(armInTop + 2).toFixed(1)} 134, ${elbowInX.toFixed(1)} ${(elbowY - 6)}, ${elbowInX.toFixed(1)} ${elbowY}
           L ${elbowOutX.toFixed(1)} ${elbowY}
           C ${elbowOutX.toFixed(1)} ${(elbowY - 10)}, ${(armOutTop + 3).toFixed(1)} 128, ${(armOutTop + 2).toFixed(1)} 110
           C ${(armOutTop).toFixed(1)} 92, ${(shoulderW + 2).toFixed(1)} 84, ${(shoulderW - 8).toFixed(1)} 82
         `
         : `
-          C ${(armpitW - 2).toFixed(1)} 152, ${(armpitW + 1).toFixed(1)} 135, ${(armpitW).toFixed(1)} 116
+          C ${(waistW - 0.5).toFixed(1)} 154, ${(armpitW + (waistW - armpitW) * 0.35).toFixed(1)} 136, ${(armpitW).toFixed(1)} 116
           C ${(armInTop + 2).toFixed(1)} 148, ${(armInMid).toFixed(1)} 192, ${(armInWrist).toFixed(1)} 226
           C ${(armInWrist - 1).toFixed(1)} 240, ${(armInWrist - 2).toFixed(1)} 253, ${(armOutWrist - 3.5).toFixed(1)} 253
           C ${(armOutWrist + 1).toFixed(1)} 253, ${(armOutWrist + 3).toFixed(1)} 242, ${(armOutWrist).toFixed(1)} 228
@@ -7408,8 +7412,8 @@
                 C ${(-armOutWrist - 3).toFixed(1)} 242, ${(-armOutWrist - 1).toFixed(1)} 253, ${(-armOutWrist + 3.5).toFixed(1)} 253
                 C ${(-armInWrist + 2).toFixed(1)} 253, ${(-armInWrist + 1).toFixed(1)} 240, ${(-armInWrist).toFixed(1)} 226
                 C ${(-armInMid).toFixed(1)} 192, ${(-armInTop - 2).toFixed(1)} 148, ${(-armpitW).toFixed(1)} 116
-                C ${(-armpitW - 1).toFixed(1)} 135, ${(-armpitW + 2).toFixed(1)} 152, ${(-waistW).toFixed(1)} 169
-                C ${(-waistW - 2).toFixed(1)} 182, ${(-hipW + 2).toFixed(1)} 195, ${(-hipW).toFixed(1)} 222
+                C ${(-(armpitW + (waistW - armpitW) * 0.35)).toFixed(1)} 136, ${(-waistW + 0.5).toFixed(1)} 154, ${(-waistW).toFixed(1)} 169
+                C ${(-waistW - 1.5).toFixed(1)} 182, ${(-hipW + 1.5).toFixed(1)} 195, ${(-hipW).toFixed(1)} 222
                 C ${(-hipW - 1.5).toFixed(1)} 248, ${(-midThighW).toFixed(1)} 285, ${(-kneeOutW).toFixed(1)} 325
                 C ${(-calfOutW).toFixed(1)} 350, ${(-ankleOutW - 1).toFixed(1)} 378, ${(-ankleOutW).toFixed(1)} 394
                 C ${(-ankleOutW - 3).toFixed(1)} 406, ${(-ankleOutW - 2).toFixed(1)} 414, ${(-ankleOutW + 4).toFixed(1)} 415
@@ -7422,7 +7426,7 @@
                 C ${(ankleOutW + 2).toFixed(1)} 414, ${(ankleOutW + 3).toFixed(1)} 406, ${(ankleOutW).toFixed(1)} 394
                 C ${(ankleOutW + 1).toFixed(1)} 378, ${(calfOutW).toFixed(1)} 350, ${(kneeOutW).toFixed(1)} 325
                 C ${(midThighW).toFixed(1)} 285, ${(hipW + 1.5).toFixed(1)} 248, ${(hipW).toFixed(1)} 222
-                C ${(hipW - 2).toFixed(1)} 195, ${(waistW + 2).toFixed(1)} 182, ${(waistW).toFixed(1)} 169
+                C ${(hipW - 1.5).toFixed(1)} 195, ${(waistW + 1.5).toFixed(1)} 182, ${(waistW).toFixed(1)} 169
                 ${nakedRightArmSilhouetteSegment}
                 C ${(neckW + 4).toFixed(1)} 80, ${neckW.toFixed(1)} 75, ${neckW.toFixed(1)} 63
                 Z

@@ -1371,76 +1371,157 @@ export default function App() {
       return { regionId: 'custom', customRegion: sudanReg };
     }
 
-    // 5. Try OpenStreetMap Nominatim Geocoding (trying combinedQuery, then cleanRegion, then cleanNation)
+    // 5. Multi-Provider Global Geocoding (Photon -> Open-Meteo -> Nominatim) so small rural villages
+    //    like "Laluri" and every town/nation on Earth resolve fast even if Nominatim rate-limits!
     const matchedDictEntry = Object.entries(NATION_TO_DEMONYM_MAP)
       .sort((a, b) => b[0].length - a[0].length)
       .find(([k]) => lower.includes(k))?.[1];
 
-    const candidateQueries = [combinedQuery, cleanRegion, cleanNation].filter(Boolean);
-    for (const qTry of candidateQueries) {
+    const geocodePlace = async (qTry) => {
+      // 5a. Photon (OpenStreetMap-backed, CORS-friendly, handles villages & multilingual queries cleanly)
+      try {
+        const res = await fetch(`https://photon.komoot.io/api/?q=${encodeURIComponent(qTry)}&limit=1`);
+        if (res.ok) {
+          const data = await res.json();
+          const feat = data?.features?.[0];
+          if (feat && Array.isArray(feat.geometry?.coordinates) && feat.geometry.coordinates.length >= 2) {
+            const lon = parseFloat(feat.geometry.coordinates[0]);
+            const lat = parseFloat(feat.geometry.coordinates[1]);
+            const props = feat.properties || {};
+            let maxSpan = null;
+            if (Array.isArray(props.extent) && props.extent.length === 4) {
+              const lonSpan = Math.abs(props.extent[2] - props.extent[0]);
+              const latSpan = Math.abs(props.extent[1] - props.extent[3]);
+              maxSpan = Math.max(latSpan, lonSpan);
+            }
+            const displayParts = [props.name, props.city || props.county, props.state, props.country].filter(Boolean);
+            return {
+              lat,
+              lon,
+              maxSpan,
+              placeType: props.type || props.osm_value || '',
+              country: props.country || '',
+              shortName: props.name || qTry,
+              displayName: displayParts.join(', ') || qTry
+            };
+          }
+        }
+      } catch (err) {}
+
+      // 5b. Open-Meteo Global Geocoding (millions of rural villages & towns, CORS-friendly, no rate limits)
+      try {
+        const res = await fetch(
+          `https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(qTry)}&count=1&language=en&format=json`
+        );
+        if (res.ok) {
+          const data = await res.json();
+          const place = data?.results?.[0];
+          if (place && typeof place.latitude === 'number' && typeof place.longitude === 'number') {
+            const displayParts = [place.name, place.admin2, place.admin1, place.country].filter(Boolean);
+            return {
+              lat: place.latitude,
+              lon: place.longitude,
+              maxSpan: place.feature_code === 'PCLI' ? 12 : place.feature_code === 'ADM1' ? 4 : 0.25,
+              placeType: place.feature_code || '',
+              country: place.country || '',
+              shortName: place.name || qTry,
+              displayName: displayParts.join(', ') || qTry
+            };
+          }
+        }
+      } catch (err) {}
+
+      // 5c. OpenStreetMap Nominatim (tertiary backup)
       try {
         const res = await fetch(
           `https://nominatim.openstreetmap.org/search?format=json&accept-language=en&q=${encodeURIComponent(qTry)}&limit=1`
         );
-        const data = await res.json();
-        if (data && data.length > 0) {
-          const place = data[0];
-          const lat = parseFloat(place.lat);
-          const lon = parseFloat(place.lon);
-          let targetZoom = cleanRegion ? 9 : 6;
-          if (Array.isArray(place.boundingbox) && place.boundingbox.length === 4) {
-            const latSpan = Math.abs(parseFloat(place.boundingbox[1]) - parseFloat(place.boundingbox[0]));
-            const lonSpan = Math.abs(parseFloat(place.boundingbox[3]) - parseFloat(place.boundingbox[2]));
-            const maxSpan = Math.max(latSpan, lonSpan);
-            if (maxSpan > 18) targetZoom = 5;
-            else if (maxSpan > 8) targetZoom = 6;
-            else if (maxSpan > 3.5) targetZoom = 7;
-            else if (maxSpan > 1.5) targetZoom = 8;
-            else if (maxSpan > 0.5) targetZoom = 9;
-            else targetZoom = 11;
+        if (res.ok) {
+          const data = await res.json();
+          if (data && data.length > 0) {
+            const place = data[0];
+            let maxSpan = null;
+            if (Array.isArray(place.boundingbox) && place.boundingbox.length === 4) {
+              const latSpan = Math.abs(parseFloat(place.boundingbox[1]) - parseFloat(place.boundingbox[0]));
+              const lonSpan = Math.abs(parseFloat(place.boundingbox[3]) - parseFloat(place.boundingbox[2]));
+              maxSpan = Math.max(latSpan, lonSpan);
+            }
+            const parts = String(place.display_name || '').split(',').map((s) => s.trim()).filter(Boolean);
+            return {
+              lat: parseFloat(place.lat),
+              lon: parseFloat(place.lon),
+              maxSpan,
+              placeType: place.type || '',
+              country: parts[parts.length - 1] || '',
+              shortName: parts[0] || qTry,
+              displayName: place.display_name || qTry
+            };
           }
-          const resolvedCountryName =
-            cleanNation ||
-            (matchedDictEntry ? matchedDictEntry.nation : place.display_name.split(',').pop().trim());
-          const labelShort =
-            cleanRegion ||
-            cleanNation ||
-            (matchedDictEntry && lower === matchedDictEntry.nation.toLowerCase()
-              ? matchedDictEntry.nation
-              : place.display_name.split(',')[0].trim());
-          const newReg = {
-            id: 'custom',
-            nameEn: matchedDictEntry && !cleanRegion ? matchedDictEntry.nation : combinedQuery,
-            nameLocal: labelShort,
-            country: resolvedCountryName,
-            defaultLang: chosenLang,
-            secondaryLang: 'en',
-            center: [lat, lon],
-            zoom: targetZoom,
-            userLocation: [lat, lon],
-            userLocationLabel: {
-              en: labelShort,
-              rhg: labelShort,
-              bn: labelShort,
-              so: labelShort
-            }
-          };
-          setCustomRegion(newReg);
-          setRegionId('custom');
-          setMapCenterCoords([lat, lon]);
-          setMapZoom(targetZoom);
-          fetchLiveCentersNearPoint(lat, lon, 35000, labelShort).then((liveList) => {
-            if (liveList.length > 0) {
-              setLiveDiscoveredClinics((prev) => {
-                const existingIds = new Set(prev.map((item) => item.id));
-                const added = liveList.filter((item) => !existingIds.has(item.id));
-                return added.length > 0 ? [...prev, ...added] : prev;
-              });
-            }
-          });
-          return { regionId: 'custom', customRegion: newReg };
         }
       } catch (err) {}
+
+      return null;
+    };
+
+    const candidateQueries = [combinedQuery, cleanRegion, cleanNation].filter(Boolean);
+    for (const qTry of candidateQueries) {
+      const geo = await geocodePlace(qTry);
+      if (geo && Number.isFinite(geo.lat) && Number.isFinite(geo.lon)) {
+        const { lat, lon } = geo;
+        let targetZoom = cleanRegion ? 9 : 11;
+        if (geo.maxSpan !== null && Number.isFinite(geo.maxSpan)) {
+          if (geo.maxSpan > 18) targetZoom = 5;
+          else if (geo.maxSpan > 8) targetZoom = 6;
+          else if (geo.maxSpan > 3.5) targetZoom = 7;
+          else if (geo.maxSpan > 1.5) targetZoom = 8;
+          else if (geo.maxSpan > 0.5) targetZoom = 9;
+          else targetZoom = 11;
+        } else if (geo.placeType === 'country') {
+          targetZoom = 5;
+        } else if (geo.placeType === 'state') {
+          targetZoom = 7;
+        }
+        const resolvedCountryName =
+          cleanNation ||
+          (matchedDictEntry ? matchedDictEntry.nation : geo.country || geo.shortName);
+        const labelShort =
+          cleanRegion ||
+          cleanNation ||
+          (matchedDictEntry && lower === matchedDictEntry.nation.toLowerCase()
+            ? matchedDictEntry.nation
+            : geo.shortName);
+        const newReg = {
+          id: 'custom',
+          nameEn: matchedDictEntry && !cleanRegion ? matchedDictEntry.nation : geo.displayName || combinedQuery,
+          nameLocal: labelShort,
+          country: resolvedCountryName,
+          defaultLang: chosenLang,
+          secondaryLang: 'en',
+          center: [lat, lon],
+          zoom: targetZoom,
+          userLocation: [lat, lon],
+          userLocationLabel: {
+            en: labelShort,
+            rhg: labelShort,
+            bn: labelShort,
+            so: labelShort
+          }
+        };
+        setCustomRegion(newReg);
+        setRegionId('custom');
+        setMapCenterCoords([lat, lon]);
+        setMapZoom(targetZoom);
+        fetchLiveCentersNearPoint(lat, lon, 35000, labelShort).then((liveList) => {
+          if (liveList.length > 0) {
+            setLiveDiscoveredClinics((prev) => {
+              const existingIds = new Set(prev.map((item) => item.id));
+              const added = liveList.filter((item) => !existingIds.has(item.id));
+              return added.length > 0 ? [...prev, ...added] : prev;
+            });
+          }
+        });
+        return { regionId: 'custom', customRegion: newReg };
+      }
     }
 
     // 5b. Direct Nation Dictionary Match (instant offline fallback for any nation in NATION_TO_DEMONYM_MAP, e.g. Bhutan!)

@@ -8,7 +8,7 @@
  */
 
 // Regions, Upazila District Polygons (matching the Cox's Bazar sketch), Women's Safe Havens, OB/GYN Clinics, Emergency Contacts & Public Health News
-import { WORLD_CENTERS_DIRECTORY } from './worldCentersDirectory.js?v=429';
+import { WORLD_CENTERS_DIRECTORY } from './worldCentersDirectory.js?v=434';
 
 export const FEATURED_REGIONS = [
   {
@@ -396,7 +396,7 @@ export const CLINICS_BY_REGION = {
       categoryBadge: {
         en: '24/7 NHS Maternity & Emergency Gynaecology Hospital'
       },
-      phone: '+44-20-3456-7890',
+      phone: '',
       emergencyHotline: '999 / National DV Helpline 0808-2000-247',
       address: {
         en: '25 Grafton Way, London WC1E 6DB, UK'
@@ -871,7 +871,7 @@ export const CLINICS_BY_REGION = {
         rhg: 'Daktor meyeá & Dhatri',
         bn: 'গাইনি ও মিডওয়াইফ কেন্দ্র',
         so: 'Rugta Umulisada & Haweenka'},
-      phone: '+880-1730-324501',
+      phone: '',
       emergencyHotline: '16263',
       address: {
         en: 'Gorakghata Jetty Road, Maheshkhali Upazila, Cox’s Bazar',
@@ -906,7 +906,7 @@ export const CLINICS_BY_REGION = {
         rhg: 'Ma o Meyeá Haspatal',
         bn: 'মা ও শিশু হাসপাতাল',
         so: 'Isbitaalka Hooyada'},
-      phone: '+880-1730-324505',
+      phone: '',
       emergencyHotline: '999',
       address: {
         en: 'Chiringa Highway Crossing, Chakaria, Cox’s Bazar',
@@ -941,7 +941,7 @@ export const CLINICS_BY_REGION = {
         rhg: 'Meyeá Hifazot Ghor',
         bn: 'নারী নিরাপদ আশ্রয় ও ক্লিনিক',
         so: 'Goobta Badbaadada Haweenka'},
-      phone: '+880-1730-324508',
+      phone: '',
       emergencyHotline: '109',
       address: {
         en: 'Pekua Bazar Main Road, Pekua, Cox’s Bazar',
@@ -976,7 +976,7 @@ export const CLINICS_BY_REGION = {
         rhg: 'Dwip Daktor meyeá',
         bn: 'দ্বীপ গাইনি সেবা ও সি-অ্যাম্বুলেন্স',
         so: 'Rugta Caafimaadka & Ambalaasta Badda'},
-      phone: '+880-1730-324512',
+      phone: '',
       emergencyHotline: '16263',
       address: {
         en: 'Baraghop Bazar, Kutubdia Island, Cox’s Bazar',

@@ -1004,3 +1004,52 @@ export function getImmediateCrisisInfoForArea(currentRegion, closestHospitals = 
     crisisItems: []
   };
 }
+
+export function getRegionalEmergencyNumberForClinic(clinic, fallbackRegion = null) {
+  const clinicText = [
+    clinic?.regionDistrict || '',
+    typeof clinic?.address === 'string' ? clinic.address : clinic?.address?.en || '',
+    clinic?.country || ''
+  ]
+    .join(' ')
+    .toLowerCase();
+
+  const regionText = [
+    fallbackRegion?.nameEn || '',
+    fallbackRegion?.nameLocal || '',
+    fallbackRegion?.country || ''
+  ]
+    .join(' ')
+    .toLowerCase();
+
+  const matchesWord = (haystack, needle) => {
+    if (!haystack || !needle) return false;
+    const escaped = needle.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    return new RegExp(`(^|[^a-z0-9])${escaped}($|[^a-z0-9])`, 'i').test(haystack);
+  };
+
+  const resolveFromPool = (pool) => {
+    if (!pool.trim()) return null;
+    for (const override of REGIONAL_CRISIS_OVERRIDES) {
+      if (override.match.some((kw) => matchesWord(pool, kw))) {
+        return override.nationalNumber || extractCleanNationalNumber(override.emergencyNumber);
+      }
+    }
+    for (const [countryKey, info] of Object.entries(NATIONAL_CRISIS_DIRECTORY)) {
+      if (matchesWord(pool, countryKey)) {
+        return info.nationalNumber || extractCleanNationalNumber(info.emergencyNumber);
+      }
+    }
+    return null;
+  };
+
+  // Prefer the clinic's own region/address first, then fallback to the active map region
+  const resolved = resolveFromPool(clinicText) || resolveFromPool(regionText);
+  if (resolved) return resolved;
+
+  const rawHotline = String(clinic?.emergencyHotline || '').trim();
+  if (rawHotline && !/112 \/ 911|Local Emergency/i.test(rawHotline)) {
+    return extractCleanNationalNumber(rawHotline);
+  }
+  return '112 / 911';
+}

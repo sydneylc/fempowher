@@ -8,6 +8,7 @@
  */
 
 import React, { useState } from 'https://esm.sh/react@18.3.1';
+import { getRegionalEmergencyNumberForClinic as defaultGetRegionalEmergency } from '../data/emergencyHotlinesByArea.js?v=434';
 
 const h = React.createElement;
 
@@ -258,7 +259,8 @@ export default function DatabasePage1({
   enrichedAddressById = {},
   enrichedPhoneById = {},
   extractContactLines,
-  extractOpenHours
+  extractOpenHours,
+  getRegionalEmergencyNumberForClinic
 }) {
   const [openSection, setOpenSection] = useState({});
 
@@ -277,6 +279,10 @@ export default function DatabasePage1({
 
   const renderFacilityCard = (clinic) => {
     const contactLines = extractContactLines ? extractContactLines(clinic) : [];
+    const hasPhoneLine = contactLines.some((l) => l.label === 'Phone');
+    const resolveEmerg = getRegionalEmergencyNumberForClinic || defaultGetRegionalEmergency;
+    const regEmergNum = resolveEmerg(clinic);
+    const firstEmergDial = String(regEmergNum).split('/')[0].trim();
     const openHoursText = extractOpenHours ? extractOpenHours(clinic) : clinic.openHours || '';
     const exactAddr = enrichedAddressById[clinic.id] || clinic.address?.en || clinic.regionDistrict || '';
     return h(
@@ -311,6 +317,30 @@ export default function DatabasePage1({
             },
             'Contact'
           ),
+          !hasPhoneLine &&
+            h(
+              'div',
+              { className: 'space-y-0.5' },
+              h(
+                'div',
+                { className: 'text-xs sm:text-sm font-bold', style: { color: '#7A1634' } },
+                'No Phone Number Listed'
+              ),
+              h(
+                'div',
+                { className: 'text-xs sm:text-sm font-bold', style: { color: '#CF366C' } },
+                "Region's Emergency Number: ",
+                h(
+                  'a',
+                  {
+                    href: `tel:${firstEmergDial}`,
+                    className: 'underline font-extrabold hover:opacity-80',
+                    style: { color: '#E30B52' }
+                  },
+                  regEmergNum
+                )
+              )
+            ),
           contactLines.map((line, idx) =>
             h(
               'div',

@@ -20,10 +20,10 @@ import {
   isRtlLanguage,
   cleanBackLabel
 } from './data/translations.js?v=429';
-import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=429';
+import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=434';
 import { AGE_SPECIFIC_ISSUES, getEducationTopicIssues } from './data/healthContent.js?v=429';
 import { fetchLiveCentersNearPoint, isInvalidFacilityName } from './data/liveOverpassDiscovery.js?v=429';
-import { getImmediateCrisisInfoForArea } from './data/emergencyHotlinesByArea.js?v=429';
+import { getImmediateCrisisInfoForArea, getRegionalEmergencyNumberForClinic } from './data/emergencyHotlinesByArea.js?v=434';
 import {
   resolveUserNationVariables,
   getBeingAWomanContent,
@@ -39,7 +39,7 @@ import AnonPage1 from './pages/AnonPage1.js?v=429';
 import TOTAL_ANON_CONFIG from './pages/TotalAnon.js?v=429';
 import FemPowHerPreBoardingBPage from './pages/FemPowHerPreBoardingBPage.js?v=429';
 import MapLegend1 from './pages/MapLegend1.js?v=429';
-import DatabasePage1 from './pages/DatabasePage1.js?v=429';
+import DatabasePage1 from './pages/DatabasePage1.js?v=434';
 import MyBodyandHealthHomePage1 from './pages/MyBodyandHealthHomePage1.js?v=429';
 import { findClosestGeoPlace } from './pages/SmartSearchBtn1.js?v=429';
 import MyBodyHomePage from './pages/MyBodyHomePage.js?v=429';
@@ -2576,7 +2576,9 @@ export default function App() {
                 cleanPhone,
                 cleanHotline
               } = getHospitalMainTitleAndPertinentCenters(selectedClinic);
-              const dialTarget = cleanPhone || cleanHotline || selectedClinic.phone || '';
+              const regEmergNum = getRegionalEmergencyNumberForClinic(selectedClinic, currentRegion);
+              const firstEmergDial = String(regEmergNum).split('/')[0].trim();
+              const dialTarget = cleanPhone ? cleanPhone.split('/')[0].trim() : firstEmergDial;
               return h(
                 'div',
                 {
@@ -2653,14 +2655,37 @@ export default function App() {
                     ),
                     ` ${t.distanceAway})`
                   ),
-                  (cleanPhone || cleanHotline) &&
-                    h(
-                      'div',
-                      { className: 'font-bold', style: { color: '#CF366C'} },
-                      cleanPhone && h('bdi', null, cleanPhone),
-                      cleanPhone && cleanHotline ? ` • ${t.hotlineLabel || 'Hotline:'} ` : !cleanPhone && cleanHotline ? `${t.hotlineLabel || 'Hotline:'} ` : '',
-                      cleanHotline && h('bdi', null, cleanHotline)
-                    )
+                  cleanPhone
+                    ? h(
+                        'div',
+                        { className: 'font-bold', style: { color: '#CF366C'} },
+                        h('bdi', null, cleanPhone),
+                        cleanHotline ? ` • ${t.hotlineLabel || 'Hotline:'} ` : '',
+                        cleanHotline && h('bdi', null, cleanHotline)
+                      )
+                    : h(
+                        'div',
+                        { className: 'space-y-0.5 pt-0.5' },
+                        h(
+                          'div',
+                          { className: 'font-bold', style: { color: '#7A1634' } },
+                          t.noPhoneNumberListed || 'No Phone Number Listed'
+                        ),
+                        h(
+                          'div',
+                          { className: 'font-bold', style: { color: '#CF366C' } },
+                          `${t.regionsEmergencyNumberLabel || "Region's Emergency Number:"} `,
+                          h(
+                            'a',
+                            {
+                              href: `tel:${firstEmergDial}`,
+                              className: 'underline font-extrabold',
+                              style: { color: '#E30B52' }
+                            },
+                            h('bdi', null, regEmergNum)
+                          )
+                        )
+                      )
                 ),
                 h(
                   'div',
@@ -2709,7 +2734,7 @@ export default function App() {
                       className: 'py-2.5 px-3 rounded-xl text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow-sm text-center',
                       style: { backgroundColor: '#CF366C'}
                     },
-                    t.callClinicBtn
+                    cleanPhone ? t.callClinicBtn : `${t.callEmergencyBtn || 'Call Emergency'} (${firstEmergDial})`
                   )
                 ),
                 h(
@@ -2838,6 +2863,9 @@ export default function App() {
               { className: 'flex flex-col items-center space-y-4'},
               closestHospitals.slice(0, visibleHospitalsCount).map((clinic) => {
                 const contactLines = extractContactLines(clinic);
+                const hasPhoneLine = contactLines.some((l) => l.label === 'Phone');
+                const regEmergNum = getRegionalEmergencyNumberForClinic(clinic, currentRegion);
+                const firstEmergDial = String(regEmergNum).split('/')[0].trim();
                 const openHoursText = extractOpenHours(clinic);
                 const exactAddr =
                   (!clinic.pertinentCenters && enrichedAddressById[clinic.id]) ||
@@ -2900,27 +2928,49 @@ export default function App() {
                         },
                         t.contactColumnLabel || 'CONTACT'
                       ),
-                      contactLines.length > 0
-                        ? contactLines.map((line, idx) =>
+                      !hasPhoneLine &&
+                        h(
+                          'div',
+                          { className: 'space-y-0.5' },
+                          h(
+                            'div',
+                            { className: 'text-xs sm:text-sm font-bold', style: { color: '#7A1634' } },
+                            t.noPhoneNumberListed || 'No Phone Number Listed'
+                          ),
+                          h(
+                            'div',
+                            { className: 'text-xs sm:text-sm font-bold', style: { color: '#CF366C' } },
+                            `${t.regionsEmergencyNumberLabel || "Region's Emergency Number:"} `,
                             h(
-                              'div',
-                              { key: idx, className: 'text-xs sm:text-sm font-bold break-words', style: { color: '#CF366C'} },
-                              line.href
-                                ? h(
-                                    'a',
-                                    {
-                                      href: line.href,
-                                      target: line.label === 'Website' ? '_blank' : undefined,
-                                      rel: line.label === 'Website' ? 'noopener noreferrer' : undefined,
-                                      className: 'underline hover:opacity-80',
-                                      style: { color: '#CF366C'}
-                                    },
-                                    h('bdi', null, line.value)
-                                  )
-                                : h('bdi', null, line.value)
+                              'a',
+                              {
+                                href: `tel:${firstEmergDial}`,
+                                className: 'underline font-extrabold hover:opacity-80',
+                                style: { color: '#E30B52' }
+                              },
+                              h('bdi', null, regEmergNum)
                             )
                           )
-                        : h('div', { className: 'text-xs sm:text-sm font-bold', style: { color: '#CF366C'} }, h('bdi', null, 'Local Emergency / 112'))
+                        ),
+                      contactLines.map((line, idx) =>
+                        h(
+                          'div',
+                          { key: idx, className: 'text-xs sm:text-sm font-bold break-words', style: { color: '#CF366C'} },
+                          line.href
+                            ? h(
+                                'a',
+                                {
+                                  href: line.href,
+                                  target: line.label === 'Website' ? '_blank' : undefined,
+                                  rel: line.label === 'Website' ? 'noopener noreferrer' : undefined,
+                                  className: 'underline hover:opacity-80',
+                                  style: { color: '#CF366C'}
+                                },
+                                h('bdi', null, line.value)
+                              )
+                            : h('bdi', null, line.value)
+                        )
+                      )
                     ),
                     // End Side: Exact Address (in line with Contact info)
                     h(
@@ -2987,6 +3037,9 @@ export default function App() {
               { className: 'flex flex-col items-center space-y-4'},
               closestShelters.slice(0, visibleSheltersCount).map((clinic) => {
                 const contactLines = extractContactLines(clinic);
+                const hasPhoneLine = contactLines.some((l) => l.label === 'Phone');
+                const regEmergNum = getRegionalEmergencyNumberForClinic(clinic, currentRegion);
+                const firstEmergDial = String(regEmergNum).split('/')[0].trim();
                 const openHoursText = extractOpenHours(clinic);
                 const exactAddr =
                   enrichedAddressById[clinic.id] ||
@@ -3029,27 +3082,49 @@ export default function App() {
                         },
                         t.contactColumnLabel || 'CONTACT'
                       ),
-                      contactLines.length > 0
-                        ? contactLines.map((line, idx) =>
+                      !hasPhoneLine &&
+                        h(
+                          'div',
+                          { className: 'space-y-0.5' },
+                          h(
+                            'div',
+                            { className: 'text-xs sm:text-sm font-bold', style: { color: '#7A1634' } },
+                            t.noPhoneNumberListed || 'No Phone Number Listed'
+                          ),
+                          h(
+                            'div',
+                            { className: 'text-xs sm:text-sm font-bold', style: { color: '#CF366C' } },
+                            `${t.regionsEmergencyNumberLabel || "Region's Emergency Number:"} `,
                             h(
-                              'div',
-                              { key: idx, className: 'text-xs sm:text-sm font-bold break-words', style: { color: '#CF366C'} },
-                              line.href
-                                ? h(
-                                    'a',
-                                    {
-                                      href: line.href,
-                                      target: line.label === 'Website' ? '_blank' : undefined,
-                                      rel: line.label === 'Website' ? 'noopener noreferrer' : undefined,
-                                      className: 'underline hover:opacity-80',
-                                      style: { color: '#CF366C'}
-                                    },
-                                    h('bdi', null, line.value)
-                                  )
-                                : h('bdi', null, line.value)
+                              'a',
+                              {
+                                href: `tel:${firstEmergDial}`,
+                                className: 'underline font-extrabold hover:opacity-80',
+                                style: { color: '#E30B52' }
+                              },
+                              h('bdi', null, regEmergNum)
                             )
                           )
-                        : h('div', { className: 'text-xs sm:text-sm font-bold', style: { color: '#CF366C'} }, h('bdi', null, 'Local Emergency / 112'))
+                        ),
+                      contactLines.map((line, idx) =>
+                        h(
+                          'div',
+                          { key: idx, className: 'text-xs sm:text-sm font-bold break-words', style: { color: '#CF366C'} },
+                          line.href
+                            ? h(
+                                'a',
+                                {
+                                  href: line.href,
+                                  target: line.label === 'Website' ? '_blank' : undefined,
+                                  rel: line.label === 'Website' ? 'noopener noreferrer' : undefined,
+                                  className: 'underline hover:opacity-80',
+                                  style: { color: '#CF366C'}
+                                },
+                                h('bdi', null, line.value)
+                              )
+                            : h('bdi', null, line.value)
+                        )
+                      )
                     ),
                     // End Side: Exact Address (in line with Contact info)
                     h(
@@ -3785,7 +3860,8 @@ export default function App() {
           enrichedAddressById,
           enrichedPhoneById,
           extractContactLines,
-          extractOpenHours
+          extractOpenHours,
+          getRegionalEmergencyNumberForClinic
         })
     ),
 

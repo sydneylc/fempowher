@@ -1,3 +1,11 @@
+<!--
+  FemPowHer
+  Copyright (c) 2026 FemPowHer / Sydney Losikoff Carey
+  Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)
+  SPDX-License-Identifier: CC-BY-4.0
+  https://creativecommons.org/licenses/by/4.0/
+-->
+
 # FemPowHer — Future Releases (Later)
 
 Features and components parked out of the main v1 experience so the core site stays clear, uncluttered, and faster to ship. Everything here is preserved and ready to re-enable when the time is right.

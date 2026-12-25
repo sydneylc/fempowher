@@ -1,3 +1,12 @@
+/**
+ * FemPowHer
+ * Copyright (c) 2026 FemPowHer / Sydney Losikoff Carey
+ *
+ * Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+ * SPDX-License-Identifier: CC-BY-4.0
+ * https://creativecommons.org/licenses/by/4.0/
+ */
+
 // ============================================================================
 // Being A Woman In [userNationVariable1] & Traditional [userNationVariable2] Female Health
 // Provides:

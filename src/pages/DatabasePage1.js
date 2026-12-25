@@ -1,3 +1,12 @@
+/**
+ * FemPowHer
+ * Copyright (c) 2026 FemPowHer / Sydney Losikoff Carey
+ *
+ * Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+ * SPDX-License-Identifier: CC-BY-4.0
+ * https://creativecommons.org/licenses/by/4.0/
+ */
+
 import React, { useState } from 'https://esm.sh/react@18.3.1';
 
 const h = React.createElement;
@@ -645,6 +654,43 @@ export default function DatabasePage1({
               cit.url
             )
           )
+        )
+      ),
+
+      // FemPowHer Creative Commons Attribution 4.0 (CC BY 4.0) License & Copyright Notice
+      h(
+        'div',
+        {
+          className: 'mt-8 pt-6 border-t-2 text-center space-y-2',
+          style: { borderColor: '#FCE4F4' }
+        },
+        h(
+          'div',
+          {
+            className: 'text-sm sm:text-base font-extrabold',
+            style: { color: '#9F133A' }
+          },
+          'FemPowHer License & Attribution (CC BY 4.0)'
+        ),
+        h(
+          'p',
+          {
+            className: 'text-xs sm:text-sm leading-relaxed font-semibold max-w-2xl mx-auto',
+            style: { color: '#6E0926' }
+          },
+          'Copyright (c) 2026 FemPowHer / Sydney Losikoff Carey. The FemPowHer application, source code, original GIF art, illustrations, buttons, interactive anatomy & widgets, animation videos and labels, Age Dial, synced My Cycle calendar & fertility wheel, Maternal Autonomy framing, and original educational content are licensed under the ',
+          h(
+            'a',
+            {
+              href: 'https://creativecommons.org/licenses/by/4.0/',
+              target: '_blank',
+              rel: 'license noopener noreferrer',
+              className: 'underline font-bold hover:opacity-80',
+              style: { color: '#9F133A' }
+            },
+            'Creative Commons Attribution 4.0 International License (CC BY 4.0)'
+          ),
+          '.'
         )
       )
     )

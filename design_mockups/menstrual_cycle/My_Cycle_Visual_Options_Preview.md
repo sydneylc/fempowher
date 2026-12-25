@@ -1,3 +1,11 @@
+<!--
+  FemPowHer
+  Copyright (c) 2026 FemPowHer / Sydney Losikoff Carey
+  Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)
+  SPDX-License-Identifier: CC-BY-4.0
+  https://creativecommons.org/licenses/by/4.0/
+-->
+
 # `My Cycle!` Homepage — 4 Visual Options for First-Time Menstruators & General Menstruation Info
 
 All 4 options keep your **`CycleCalendarWidget1`** and the **`You are in...`** square on the right side (with the dark outline only around today's date, and all wording at an easy 5th-grade reading level).

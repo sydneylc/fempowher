@@ -1,3 +1,12 @@
+/**
+ * FemPowHer
+ * Copyright (c) 2026 FemPowHer / Sydney Losikoff Carey
+ *
+ * Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+ * SPDX-License-Identifier: CC-BY-4.0
+ * https://creativecommons.org/licenses/by/4.0/
+ */
+
 // Global Women's Safe Havens, Maternity & OB/GYN Hospitals Directory
 // Total Verified Individual Global & Rural Centers: 5265
 export const WORLD_CENTERS_DIRECTORY = [

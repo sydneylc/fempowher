@@ -1,3 +1,12 @@
+/**
+ * FemPowHer
+ * Copyright (c) 2026 FemPowHer / Sydney Losikoff Carey
+ *
+ * Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+ * SPDX-License-Identifier: CC-BY-4.0
+ * https://creativecommons.org/licenses/by/4.0/
+ */
+
 import React, { useRef, useState, useEffect } from 'https://esm.sh/react@18.3.1';
 import { renderSubpageBackButton } from './PregnancyHomePage.js?v=429';
 import { renderGearHeartIcon } from '../data/cycleCalendarData.js?v=429';
@@ -242,7 +251,7 @@ export default function MyBodyHomePage({
     // Embedded MyBodyInteractiveHomePage1.html
     h('iframe', {
       ref: iframeRef,
-      src: './MyBodyInteractiveHomePage1.html?v=429&old=218',
+      src: './MyBodyInteractiveHomePage1.html?v=432&old=218',
       title: tr('eduBtnMyBody', 'My Body'),
       className: 'flex-1 w-full h-full border-0 bg-white',
       style: { backgroundColor: '#ffffff' },

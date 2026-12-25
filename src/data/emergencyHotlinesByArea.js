@@ -1,3 +1,12 @@
+/**
+ * FemPowHer
+ * Copyright (c) 2026 FemPowHer / Sydney Losikoff Carey
+ *
+ * Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+ * SPDX-License-Identifier: CC-BY-4.0
+ * https://creativecommons.org/licenses/by/4.0/
+ */
+
 // ============================================================================
 // Emergency & Crisis Hotlines by Region and Nation across Earth
 // Used at the top of the "Emergency contacts near you!" tab above Hospitals.

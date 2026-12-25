@@ -1,3 +1,12 @@
+/**
+ * FemPowHer
+ * Copyright (c) 2026 FemPowHer / Sydney Losikoff Carey
+ *
+ * Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+ * SPDX-License-Identifier: CC-BY-4.0
+ * https://creativecommons.org/licenses/by/4.0/
+ */
+
 // Auto-generated Global Abortion Law (Wikipedia 6 Grounds Chart + WHO Global Abortion Policies Database) & Gapless Realistic World Map Dataset
 // Watershed-traced from media_1795399855717_45730ec0.jpg (1024x598) and coastline-locked state grids from media_1795399871183_d294983c.jpg
 

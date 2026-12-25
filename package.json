@@ -2,6 +2,8 @@
   "name": "fempowher",
   "version": "0.1.0",
   "private": true,
+  "license": "CC-BY-4.0",
+  "author": "Sydney Losikoff Carey (FemPowHer)",
   "description": "FemPowHer - Global Female Reproductive Care, Safe Haven Map & Age-Specific Health Agency PWA",
   "scripts": {
     "start": "python3 -m http.server 8080",

@@ -1,3 +1,12 @@
+/**
+ * FemPowHer
+ * Copyright (c) 2026 FemPowHer / Sydney Losikoff Carey
+ *
+ * Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+ * SPDX-License-Identifier: CC-BY-4.0
+ * https://creativecommons.org/licenses/by/4.0/
+ */
+
 // Authentic India States & Union Territories SVG Map Data
 // Source: SimpleMaps.com (Free for Commercial Use — https://simplemaps.com/svg/country/in)
 export const INDIA_MAP_VIEWBOX = '75 20 845 940';

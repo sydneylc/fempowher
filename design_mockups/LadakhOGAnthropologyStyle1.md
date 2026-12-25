@@ -1,3 +1,11 @@
+<!--
+  FemPowHer
+  Copyright (c) 2026 FemPowHer / Sydney Losikoff Carey
+  Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)
+  SPDX-License-Identifier: CC-BY-4.0
+  https://creativecommons.org/licenses/by/4.0/
+-->
+
 # LadakhOGAnthropologyStyle1
 
 **Canonical Reference Implementation:** `src/pages/LadakhTraditionalBirthPage1.js` (git commit `e38a69d`, `v393`)  

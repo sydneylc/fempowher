@@ -1,3 +1,11 @@
+<!--
+  FemPowHer
+  Copyright (c) 2026 FemPowHer / Sydney Losikoff Carey
+  Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)
+  SPDX-License-Identifier: CC-BY-4.0
+  https://creativecommons.org/licenses/by/4.0/
+-->
+
 # FemPowHerLangReviewDB1: Two-Part Per-Language Translation & Destigmatization Review Databases
 
 Every language FemPowHer translates into has its own dedicated two-part CSV file in this folder (`<Language>_<code>_ReviewDB.csv`) so Sydney can track every meaningful wording change and hand a single clean spreadsheet directly to a native female speaker, clinician, or midwife for that language to review.

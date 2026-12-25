@@ -1,3 +1,12 @@
+/**
+ * FemPowHer
+ * Copyright (c) 2026 FemPowHer / Sydney Losikoff Carey
+ *
+ * Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+ * SPDX-License-Identifier: CC-BY-4.0
+ * https://creativecommons.org/licenses/by/4.0/
+ */
+
 import React, { useState, useRef, useEffect, useMemo } from 'https://esm.sh/react@18.3.1';
 import { renderSubpageBackButton } from './PregnancyHomePage.js?v=429';
 import { isRtlLanguage } from '../data/translations.js?v=429';
@@ -1390,6 +1399,7 @@ export default function AbortionMapHomePage1({
 
                 return h('path', {
                   key: `poly-${poly.id}`,
+                  'data-country': poly.country,
                   d: poly.d,
                   fill: isLevelVisible ? lvlObj.colorHex : '#D1D5DB',
                   fillOpacity: isLevelVisible ? 1 : 0.45,
@@ -1428,6 +1438,7 @@ export default function AbortionMapHomePage1({
 
                 return h('path', {
                   key: `us-state-poly-${stPoly.code}`,
+                  'data-state-code': stPoly.code,
                   d: stPoly.d,
                   fill: isLevelVisible ? lvlObj.colorHex : '#D1D5DB',
                   fillOpacity: isLevelVisible ? 1 : 0.45,

@@ -1,3 +1,11 @@
+<!--
+  FemPowHer
+  Copyright (c) 2026 FemPowHer / Sydney Losikoff Carey
+  Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)
+  SPDX-License-Identifier: CC-BY-4.0
+  https://creativecommons.org/licenses/by/4.0/
+-->
+
 # Saved Wikimedia Commons Image Library (Tibet & Ladakh)
 
 All 9 images are saved locally inside `assets/tibet-ladakh/` for Ladakh and future Tibet pages in FemPowHer.

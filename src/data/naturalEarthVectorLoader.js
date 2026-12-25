@@ -1,3 +1,12 @@
+/**
+ * FemPowHer
+ * Copyright (c) 2026 FemPowHer / Sydney Losikoff Carey
+ *
+ * Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+ * SPDX-License-Identifier: CC-BY-4.0
+ * https://creativecommons.org/licenses/by/4.0/
+ */
+
 // Public Domain Natural Earth (CC0) Vector Atlas Loader & Robinson Projection Engine
 // Fetches official TopoJSON/GeoJSON boundaries for World Countries (50m), US States (10m),
 // Canada Provinces, and Australia States in the browser and projects them onto the 1024x598 Robinson SVG canvas.

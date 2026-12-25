@@ -1,3 +1,11 @@
+<!--
+  FemPowHer
+  Copyright (c) 2026 FemPowHer / Sydney Losikoff Carey
+  Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)
+  SPDX-License-Identifier: CC-BY-4.0
+  https://creativecommons.org/licenses/by/4.0/
+-->
+
 # FemPowHer — Global Reproductive Health, Anatomy & Care Navigation
 **Clinical Mission, Current Capabilities & Roadmap Overview (Prepared for OB/GYN & Medical Colleagues)**
 

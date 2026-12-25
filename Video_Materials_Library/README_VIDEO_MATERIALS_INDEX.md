@@ -1,3 +1,11 @@
+<!--
+  FemPowHer
+  Copyright (c) 2026 FemPowHer / Sydney Losikoff Carey
+  Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)
+  SPDX-License-Identifier: CC-BY-4.0
+  https://creativecommons.org/licenses/by/4.0/
+-->
+
 # FemPowHer Anatomy Map Video Materials Library (`Video_Materials_Library`)
 
 This folder contains all saved interactive anatomy map video animations, their individual step-by-step part animations, and the reusable code components (`VidspecificLabel` and `PlugVideoIntoChoiceButton1`).

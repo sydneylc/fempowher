@@ -20,10 +20,10 @@ import {
   isRtlLanguage,
   cleanBackLabel
 } from './data/translations.js?v=429';
-import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=434';
+import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=437';
 import { AGE_SPECIFIC_ISSUES, getEducationTopicIssues } from './data/healthContent.js?v=429';
 import { fetchLiveCentersNearPoint, isInvalidFacilityName } from './data/liveOverpassDiscovery.js?v=429';
-import { getImmediateCrisisInfoForArea, getRegionalEmergencyNumberForClinic } from './data/emergencyHotlinesByArea.js?v=434';
+import { getImmediateCrisisInfoForArea, getRegionalEmergencyNumberForClinic } from './data/emergencyHotlinesByArea.js?v=437';
 import {
   resolveUserNationVariables,
   getBeingAWomanContent,
@@ -1371,11 +1371,43 @@ export default function App() {
       return { regionId: 'custom', customRegion: sudanReg };
     }
 
-    // 5. Multi-Provider Global Geocoding (Photon -> Open-Meteo -> Nominatim) so small rural villages
-    //    like "Laluri" and every town/nation on Earth resolve fast even if Nominatim rate-limits!
+    // 5. Exact Nation Match (instant, 100% accurate center & country-wide zoom — e.g. "Türkiye", "Mexico", "Germany")
     const matchedDictEntry = Object.entries(NATION_TO_DEMONYM_MAP)
       .sort((a, b) => b[0].length - a[0].length)
       .find(([k]) => lower.includes(k))?.[1];
+
+    if (
+      matchedDictEntry &&
+      !cleanRegion &&
+      (lower === matchedDictEntry.nation.toLowerCase() ||
+        Object.entries(NATION_TO_DEMONYM_MAP).some(([k, v]) => v === matchedDictEntry && lower === k))
+    ) {
+      const dictReg = {
+        id: 'custom',
+        nameEn: matchedDictEntry.nation,
+        nameLocal: matchedDictEntry.nation,
+        country: matchedDictEntry.nation,
+        defaultLang: chosenLang,
+        secondaryLang: 'en',
+        center: matchedDictEntry.center,
+        zoom: matchedDictEntry.zoom || 6,
+        userLocation: matchedDictEntry.center,
+        userLocationLabel: {
+          en: matchedDictEntry.nation,
+          rhg: matchedDictEntry.nation,
+          bn: matchedDictEntry.nation,
+          so: matchedDictEntry.nation
+        }
+      };
+      setCustomRegion(dictReg);
+      setRegionId('custom');
+      setMapCenterCoords(matchedDictEntry.center);
+      setMapZoom(matchedDictEntry.zoom || 6);
+      return { regionId: 'custom', customRegion: dictReg };
+    }
+
+    // 5b. Multi-Provider Global Geocoding (Photon -> Open-Meteo -> Nominatim) so small rural villages
+    //     like "Laluri" and every town/city on Earth resolve fast even if Nominatim rate-limits!
 
     const geocodePlace = async (qTry) => {
       // 5a. Photon (OpenStreetMap-backed, CORS-friendly, handles villages & multilingual queries cleanly)

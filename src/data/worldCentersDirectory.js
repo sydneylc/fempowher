@@ -8,7 +8,7 @@
  */
 
 // Global Women's Safe Havens, Maternity & OB/GYN Hospitals Directory
-// Total Verified Individual Global & Rural Centers: 5265
+// Total Verified Individual Global & Rural Centers: 5602
 export const WORLD_CENTERS_DIRECTORY = [
   {
     "id": "world-hosp-1",
@@ -70825,10 +70825,10 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "lila-hosp-1796-u2",
-    "regionDistrict": "Istanbul, Ankara & Izmir, Turkey",
+    "regionDistrict": "Etlik, Keçiören, Ankara, Türkiye",
     "type": "hospital",
-    "lat": 41.0181,
-    "lng": 29.0289,
+    "lat": 39.9693,
+    "lng": 32.839,
     "name": {
       "en": "Etlik Zübeyde Hanım Women’s Hospital"
     },
@@ -70838,7 +70838,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "",
     "emergencyHotline": "183 (Alo 183 24/7 Social Support) / +90 212 292 52 31 (Mor Çatı) / +90 212 656 96 96 (TKDF)",
     "address": {
-      "en": "Istanbul, Ankara & Izmir, Turkey"
+      "en": "Etlik, Keçiören, Ankara, Türkiye"
     },
     "services": {
       "en": [
@@ -150855,5 +150855,7661 @@ export const WORLD_CENTERS_DIRECTORY = [
         "EVMS Maternal-Fetal Medicine & Obstetrics/Gynecology"
       ]
     }
+  },
+  {
+    "id": "turkey-wiki-hosp-1",
+    "regionDistrict": "Adana, Türkiye",
+    "type": "hospital",
+    "lat": 37.0,
+    "lng": 35.3213,
+    "name": {
+      "en": "Özel Avicenna Ataşehir Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Adana, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Avicenna Ataşehir Hastanesi located in Adana, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-2",
+    "regionDistrict": "Adana, Türkiye",
+    "type": "hospital",
+    "lat": 36.99549,
+    "lng": 35.3145,
+    "name": {
+      "en": "Özel Acıbadem Adana Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Cumhuriyet Caddesi 66, Seyhan, Adana, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Acıbadem Adana Hastanesi located in Cumhuriyet Caddesi 66, Seyhan, Adana, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-3",
+    "regionDistrict": "Adana, Türkiye",
+    "type": "hospital",
+    "lat": 37.01964,
+    "lng": 35.32203,
+    "name": {
+      "en": "Özel Adana Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 322 321 57 52",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Adana, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Adana Hastanesi located in Adana, Türkiye. Tel: +90 322 321 57 52."
+    },
+    "website": "http://www.adanadh.gov.tr"
+  },
+  {
+    "id": "turkey-wiki-hosp-4",
+    "regionDistrict": "Adana, Türkiye",
+    "type": "hospital",
+    "lat": 37.02796,
+    "lng": 35.34984,
+    "name": {
+      "en": "Özel Adana Metro Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Adana, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Adana Metro Hastanesi located in Adana, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-5",
+    "regionDistrict": "Adana, Türkiye",
+    "type": "hospital",
+    "lat": 36.98987,
+    "lng": 35.34451,
+    "name": {
+      "en": "Özel Algomed Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 322 333 00 99",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Adana, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Algomed Hastanesi located in Adana, Türkiye. Tel: +90 322 333 00 99."
+    },
+    "website": "https://algomed.com.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-6",
+    "regionDistrict": "Adana, Türkiye",
+    "type": "hospital",
+    "lat": 37.03555,
+    "lng": 35.30659,
+    "name": {
+      "en": "Özel Avrupa Hospital Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 322 232 24 25",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Kenan Evren Bulvarı 43, Çukurova/Adana, Adana, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Avrupa Hospital Hastanesi located in Kenan Evren Bulvarı 43, Çukurova/Adana, Adana, Türkiye. Tel: +90 322 232 24 25."
+    },
+    "website": "http://adana.avrupahospital.com/"
+  },
+  {
+    "id": "turkey-wiki-hosp-7",
+    "regionDistrict": "Adana, Türkiye",
+    "type": "hospital",
+    "lat": 37.04788,
+    "lng": 35.25034,
+    "name": {
+      "en": "Özel Epc Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Adana, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Epc Hastanesi located in Adana, Türkiye."
+    },
+    "website": "https://www.epc.com.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-8",
+    "regionDistrict": "Adana, Türkiye",
+    "type": "hospital",
+    "lat": 36.97029,
+    "lng": 35.30851,
+    "name": {
+      "en": "Özel Güney Adana Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Adana, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Güney Adana Hastanesi located in Adana, Türkiye."
+    },
+    "website": "https://www.guneyadanahastanesi.com/"
+  },
+  {
+    "id": "turkey-wiki-hosp-9",
+    "regionDistrict": "Adana, Türkiye",
+    "type": "hospital",
+    "lat": 37.05385,
+    "lng": 35.2547,
+    "name": {
+      "en": "Özel Medline Adana Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 322 455 25 50",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Adana, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Medline Adana Hastanesi located in Adana, Türkiye. Tel: +90 322 455 25 50."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-10",
+    "regionDistrict": "Adana, Türkiye",
+    "type": "hospital",
+    "lat": 37.01403,
+    "lng": 35.32556,
+    "name": {
+      "en": "Özel Ortadoğu Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+903224000101",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "67055 1, Seyhan, Adana, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Ortadoğu Hastanesi located in 67055 1, Seyhan, Adana, Türkiye. Tel: +903224000101."
+    },
+    "website": "https://ortadoguhastanesi.com.tr"
+  },
+  {
+    "id": "turkey-wiki-hosp-11",
+    "regionDistrict": "Adana, Türkiye",
+    "type": "hospital",
+    "lat": 37.03887,
+    "lng": 35.81547,
+    "name": {
+      "en": "Özel Ceyhan Çınar Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Adana, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Ceyhan Çınar Hastanesi located in Adana, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-12",
+    "regionDistrict": "Adana, Türkiye",
+    "type": "hospital",
+    "lat": 37.46419,
+    "lng": 35.8221,
+    "name": {
+      "en": "Özel Kozan Sevgi Can Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Kozan, Adana, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Kozan Sevgi Can Hastanesi located in Kozan, Adana, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-13",
+    "regionDistrict": "Adana, Türkiye",
+    "type": "hospital",
+    "lat": 37.44959,
+    "lng": 35.80734,
+    "name": {
+      "en": "Özel Kozan Kalepark Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Adana, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Kozan Kalepark Hastanesi located in Adana, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-14",
+    "regionDistrict": "Adana, Türkiye",
+    "type": "hospital",
+    "lat": 37.05633,
+    "lng": 35.36214,
+    "name": {
+      "en": "Çukurova Üniversitesi Tıp Fakültesi Balcalı Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+903223386060",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Adana, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Çukurova Üniversitesi Tıp Fakültesi Balcalı Hastanesi located in Adana, Türkiye. Tel: +903223386060."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-15",
+    "regionDistrict": "Adana, Türkiye",
+    "type": "hospital",
+    "lat": 37.00783,
+    "lng": 35.3236,
+    "name": {
+      "en": "Başkent Üniversitesi Adana Uygulama ve Araştırma Merkezi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Adana, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Başkent Üniversitesi Adana Uygulama ve Araştırma Merkezi located in Adana, Türkiye."
+    },
+    "website": "http://www.baskent-adn.edu.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-16",
+    "regionDistrict": "Adana, Türkiye",
+    "type": "hospital",
+    "lat": 37.0,
+    "lng": 35.3213,
+    "name": {
+      "en": "Avicenna International Hospital"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Adana, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Avicenna International Hospital located in Adana, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-17",
+    "regionDistrict": "Adana, Türkiye",
+    "type": "hospital",
+    "lat": 36.9939,
+    "lng": 35.32432,
+    "name": {
+      "en": "Adana Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Adana, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Adana Devlet Hastanesi located in Adana, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-18",
+    "regionDistrict": "Adana, Türkiye",
+    "type": "hospital",
+    "lat": 37.01962,
+    "lng": 35.32183,
+    "name": {
+      "en": "Adana Numune Eğitim ve Araştırma Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+903223550000",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Adana, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Adana Numune Eğitim ve Araştırma Hastanesi located in Adana, Türkiye. Tel: +903223550000."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-19",
+    "regionDistrict": "Adana, Türkiye",
+    "type": "obgyn",
+    "lat": 36.98697,
+    "lng": 35.31557,
+    "name": {
+      "en": "Adana Kadın Doğum ve Çocuk Hastalıkları Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Women’s, Maternity & OB/GYN Hospital"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Seyhan/Adana, Adana, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Obstetrics, Gynecology & Maternity Care",
+        "Prenatal, Childbirth & Postpartum Support",
+        "Women’s & Newborn Hospital Care"
+      ]
+    },
+    "directionsText": {
+      "en": "Adana Kadın Doğum ve Çocuk Hastalıkları Hastanesi located in Seyhan/Adana, Adana, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-20",
+    "regionDistrict": "Adana, Türkiye",
+    "type": "hospital",
+    "lat": 37.0183,
+    "lng": 35.83728,
+    "name": {
+      "en": "Ceyhan Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Prof. Dr. Kemal Dal Cd. 87, Cumhuriyet Mahallesi, Adana, 01940, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Ceyhan Devlet Hastanesi located in Prof. Dr. Kemal Dal Cd. 87, Cumhuriyet Mahallesi, Adana, 01940, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-21",
+    "regionDistrict": "Adana, Türkiye",
+    "type": "hospital",
+    "lat": 37.25403,
+    "lng": 35.06111,
+    "name": {
+      "en": "Karaisalı Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Karaisalı, Adana, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Karaisalı Devlet Hastanesi located in Karaisalı, Adana, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-22",
+    "regionDistrict": "Adana, Türkiye",
+    "type": "hospital",
+    "lat": 37.46501,
+    "lng": 35.82503,
+    "name": {
+      "en": "Kozan Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 322 515 83 06",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Feke Caddesi 1/150, Karacaoğlan Mah., Kozan, Adana, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Kozan Devlet Hastanesi located in Feke Caddesi 1/150, Karacaoğlan Mah., Kozan, Adana, Türkiye. Tel: +90 322 515 83 06."
+    },
+    "website": "https://kozandh.saglik.gov.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-23",
+    "regionDistrict": "Adana, Türkiye",
+    "type": "hospital",
+    "lat": 37.0,
+    "lng": 35.3213,
+    "name": {
+      "en": "İmamoğlu Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Adana, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "İmamoğlu Devlet Hastanesi located in Adana, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-24",
+    "regionDistrict": "Adana, Türkiye",
+    "type": "hospital",
+    "lat": 37.46034,
+    "lng": 34.87328,
+    "name": {
+      "en": "Pozantı Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+903225813955",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Hastane Caddesi, Pozantı, Adana, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Pozantı Devlet Hastanesi located in Hastane Caddesi, Pozantı, Adana, Türkiye. Tel: +903225813955."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-25",
+    "regionDistrict": "Adana, Türkiye",
+    "type": "hospital",
+    "lat": 37.0,
+    "lng": 35.3213,
+    "name": {
+      "en": "Tufanbeyli Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Adana, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Tufanbeyli Devlet Hastanesi located in Adana, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-26",
+    "regionDistrict": "Antalya, Türkiye",
+    "type": "hospital",
+    "lat": 36.54691,
+    "lng": 31.99445,
+    "name": {
+      "en": "Başkent Üniversitesi Alanya Uygulama ve Araştırma Merkezi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Alanya/Antalya, Antalya, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Başkent Üniversitesi Alanya Uygulama ve Araştırma Merkezi located in Alanya/Antalya, Antalya, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-27",
+    "regionDistrict": "Antalya, Türkiye",
+    "type": "hospital",
+    "lat": 36.91771,
+    "lng": 30.69347,
+    "name": {
+      "en": "Memorial Antalya Hospital"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 242 314 66 66",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Yıldırım Beyazıt Caddesi 91, Zafer Mah., Kepez, Antalya, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Memorial Antalya Hospital located in Yıldırım Beyazıt Caddesi 91, Zafer Mah., Kepez, Antalya, Türkiye. Tel: +90 242 314 66 66."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-28",
+    "regionDistrict": "Çanakkale, Türkiye",
+    "type": "hospital",
+    "lat": 40.14931,
+    "lng": 26.40797,
+    "name": {
+      "en": "Çanakkale Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Çanakkale, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Çanakkale Devlet Hastanesi located in Çanakkale, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-29",
+    "regionDistrict": "Denizli, Türkiye",
+    "type": "hospital",
+    "lat": 37.77415,
+    "lng": 29.04471,
+    "name": {
+      "en": "Denizli Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 258 264 44 11",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "3007. Sokak 23, Merkezefendi/Denizli, Denizli, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Denizli Devlet Hastanesi located in 3007. Sokak 23, Merkezefendi/Denizli, Denizli, Türkiye. Tel: +90 258 264 44 11."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-30",
+    "regionDistrict": "Diyarbakır, Türkiye",
+    "type": "hospital",
+    "lat": 37.93613,
+    "lng": 40.18778,
+    "name": {
+      "en": "Diyarbakır Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Kayapınar/Diyarbakır, Diyarbakır, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Diyarbakır Devlet Hastanesi located in Kayapınar/Diyarbakır, Diyarbakır, Türkiye."
+    },
+    "website": "https://www.memorial.com.tr/diyarbakir_hastanesi/"
+  },
+  {
+    "id": "turkey-wiki-hosp-31",
+    "regionDistrict": "Erzurum, Türkiye",
+    "type": "hospital",
+    "lat": 39.88761,
+    "lng": 41.23661,
+    "name": {
+      "en": "Erzurum Bölge Eğitim Araştırma Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Erzurum, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Erzurum Bölge Eğitim Araştırma Hastanesi located in Erzurum, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-32",
+    "regionDistrict": "Erzincan, Türkiye",
+    "type": "hospital",
+    "lat": 39.74886,
+    "lng": 39.46902,
+    "name": {
+      "en": "Erzincan Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Erzincan, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Erzincan Devlet Hastanesi located in Erzincan, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-33",
+    "regionDistrict": "Erzincan, Türkiye",
+    "type": "hospital",
+    "lat": 39.75,
+    "lng": 39.5,
+    "name": {
+      "en": "13 Şubat Devlet (SSK) Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Erzincan, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "13 Şubat Devlet (SSK) Hastanesi located in Erzincan, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-34",
+    "regionDistrict": "Eskişehir, Türkiye",
+    "type": "hospital",
+    "lat": 39.78568,
+    "lng": 30.48901,
+    "name": {
+      "en": "Eskisehir Yunusemre Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 222 211 9595",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Fevzi Çakmak Caddesi 1, Eskişehir, 26190, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Eskisehir Yunusemre Devlet Hastanesi located in Fevzi Çakmak Caddesi 1, Eskişehir, 26190, Türkiye. Tel: +90 222 211 9595."
+    },
+    "website": "https://yunusemredh.saglik.gov.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-35",
+    "regionDistrict": "Eskişehir, Türkiye",
+    "type": "hospital",
+    "lat": 39.7513,
+    "lng": 30.49051,
+    "name": {
+      "en": "Osmangazi Universitesi Arastirma Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Eskişehir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Osmangazi Universitesi Arastirma Hastanesi located in Eskişehir, Türkiye."
+    },
+    "website": "https://hastane.ogu.edu.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-36",
+    "regionDistrict": "Eskişehir, Türkiye",
+    "type": "hospital",
+    "lat": 39.7767,
+    "lng": 30.5206,
+    "name": {
+      "en": "Anadolu Universitesi Mavi Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Eskişehir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Anadolu Universitesi Mavi Hastanesi located in Eskişehir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-37",
+    "regionDistrict": "Eskişehir, Türkiye",
+    "type": "hospital",
+    "lat": 39.7767,
+    "lng": 30.5206,
+    "name": {
+      "en": "Acıbadem Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Eskişehir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Acıbadem Hastanesi located in Eskişehir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-38",
+    "regionDistrict": "Eskişehir, Türkiye",
+    "type": "hospital",
+    "lat": 39.78995,
+    "lng": 30.47064,
+    "name": {
+      "en": "Ozel Umit Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Eskişehir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Ozel Umit Hastanesi located in Eskişehir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-39",
+    "regionDistrict": "Istanbul, Türkiye",
+    "type": "hospital",
+    "lat": 40.92379,
+    "lng": 29.28887,
+    "name": {
+      "en": "Emsey Hospital, Pendik"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Istanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Emsey Hospital, Pendik located in Istanbul, Türkiye."
+    },
+    "website": "https://www.emseyhospital.com.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-40",
+    "regionDistrict": "Istanbul, Türkiye",
+    "type": "hospital",
+    "lat": 40.9996,
+    "lng": 28.91754,
+    "name": {
+      "en": "Balıklı Greek Hospital"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Zeytinburnu, Istanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Balıklı Greek Hospital located in Zeytinburnu, Istanbul, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-41",
+    "regionDistrict": "Istanbul, Türkiye",
+    "type": "hospital",
+    "lat": 41.10453,
+    "lng": 28.77643,
+    "name": {
+      "en": "Başakşehir Çam and Sakura City Hospital"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 212 909 60 00",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Başakşehir, Istanbul, 34480, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Başakşehir Çam and Sakura City Hospital located in Başakşehir, Istanbul, 34480, Türkiye. Tel: +90 212 909 60 00."
+    },
+    "website": "https://camsakurasehir.saglik.gov.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-42",
+    "regionDistrict": "Istanbul, Türkiye",
+    "type": "hospital",
+    "lat": 41.06956,
+    "lng": 28.98398,
+    "name": {
+      "en": "İstanbul Florence Nightingale Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90216 450 03 03",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Abide-i Hürriyet Caddesi, Hürriyet Mahallesi, Istanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "İstanbul Florence Nightingale Hastanesi located in Abide-i Hürriyet Caddesi, Hürriyet Mahallesi, Istanbul, Türkiye. Tel: +90216 450 03 03."
+    },
+    "website": "https://www.florence.com.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-43",
+    "regionDistrict": "Istanbul, Türkiye",
+    "type": "hospital",
+    "lat": 40.95061,
+    "lng": 29.13826,
+    "name": {
+      "en": "Marmara University Prof. Dr. Asaf Ataseven Hospital"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Istanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Marmara University Prof. Dr. Asaf Ataseven Hospital located in Istanbul, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-44",
+    "regionDistrict": "Istanbul, Türkiye",
+    "type": "hospital",
+    "lat": 41.06165,
+    "lng": 28.97273,
+    "name": {
+      "en": "Memorial Şişli Hospital"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 212 314 66 66",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Piyalepaşa Blv. 4, Kaptanpaşa, Şişli, Istanbul, 34385, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Memorial Şişli Hospital located in Piyalepaşa Blv. 4, Kaptanpaşa, Şişli, Istanbul, 34385, Türkiye. Tel: +90 212 314 66 66."
+    },
+    "website": "https://www.memorial.com.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-45",
+    "regionDistrict": "Istanbul, Türkiye",
+    "type": "hospital",
+    "lat": 41.00021,
+    "lng": 29.21059,
+    "name": {
+      "en": "Sancaktepe Prof. Dr. Feriha Öz Emergency Hospital"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Istanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Sancaktepe Prof. Dr. Feriha Öz Emergency Hospital located in Istanbul, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-46",
+    "regionDistrict": "Istanbul, Türkiye",
+    "type": "hospital",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "name": {
+      "en": "Surp Agop Hospital"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Istanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Surp Agop Hospital located in Istanbul, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-47",
+    "regionDistrict": "Istanbul, Türkiye",
+    "type": "hospital",
+    "lat": 41.03309,
+    "lng": 28.98313,
+    "name": {
+      "en": "Taksim German Hospital"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Sıraselviler Cad. 48, Katip Mustafa Çelebi Mahallesi, Beyoğlu, Istanbul, 34433, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Taksim German Hospital located in Sıraselviler Cad. 48, Katip Mustafa Çelebi Mahallesi, Beyoğlu, Istanbul, 34433, Türkiye."
+    },
+    "website": "https://taksimeah.saglik.gov.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-48",
+    "regionDistrict": "Istanbul, Türkiye",
+    "type": "hospital",
+    "lat": 40.97024,
+    "lng": 28.80816,
+    "name": {
+      "en": "Yeşilköy Prof. Dr. Murat Dilmener Emergency Hospital"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Istanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Yeşilköy Prof. Dr. Murat Dilmener Emergency Hospital located in Istanbul, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-50",
+    "regionDistrict": "Istanbul, Türkiye",
+    "type": "hospital",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "name": {
+      "en": "Arnavutköy Government Hospital, Arnavutköy"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Istanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Arnavutköy Government Hospital, Arnavutköy located in Istanbul, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-51",
+    "regionDistrict": "Istanbul, Türkiye",
+    "type": "hospital",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "name": {
+      "en": "Batı Bahat Hastanesi, İkitelli"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Istanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Batı Bahat Hastanesi, İkitelli located in Istanbul, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-52",
+    "regionDistrict": "Istanbul, Türkiye",
+    "type": "hospital",
+    "lat": 40.99723,
+    "lng": 28.87263,
+    "name": {
+      "en": "Ethica Hospital"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 212 414 37 37",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İstanbul, Istanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Ethica Hospital located in İstanbul, Istanbul, Türkiye. Tel: +90 212 414 37 37."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-53",
+    "regionDistrict": "Istanbul, Türkiye",
+    "type": "hospital",
+    "lat": 41.06321,
+    "lng": 29.00424,
+    "name": {
+      "en": "Gayrettepe Florence Nightingale Hastanesi, Gayrettepe"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Cemil Aslan Güder Sokağı 8, Gayrettepe, Beşiktaş, Istanbul, 34349, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Gayrettepe Florence Nightingale Hastanesi, Gayrettepe located in Cemil Aslan Güder Sokağı 8, Gayrettepe, Beşiktaş, Istanbul, 34349, Türkiye."
+    },
+    "website": "https://www.florence.com.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-54",
+    "regionDistrict": "Istanbul, Türkiye",
+    "type": "hospital",
+    "lat": 41.06321,
+    "lng": 29.00424,
+    "name": {
+      "en": "Göktürk Florence Nightingale Tıp Merkezi, Göktürk"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Cemil Aslan Güder Sokağı 8, Gayrettepe, Beşiktaş, Istanbul, 34349, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Göktürk Florence Nightingale Tıp Merkezi, Göktürk located in Cemil Aslan Güder Sokağı 8, Gayrettepe, Beşiktaş, Istanbul, 34349, Türkiye."
+    },
+    "website": "https://www.florence.com.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-55",
+    "regionDistrict": "Istanbul, Türkiye",
+    "type": "hospital",
+    "lat": 40.98099,
+    "lng": 29.04241,
+    "name": {
+      "en": "Kadıköy Florence Nightingale Hastanesi, Kadıköy"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bağdat Caddesi 69, Feneryolu Mahallesi, Kadıköy, Istanbul, 34724, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Kadıköy Florence Nightingale Hastanesi, Kadıköy located in Bağdat Caddesi 69, Feneryolu Mahallesi, Kadıköy, Istanbul, 34724, Türkiye."
+    },
+    "website": "https://www.florence.com.tr/kadikoy-florence-nightingale-tip-merkezi"
+  },
+  {
+    "id": "turkey-wiki-hosp-56",
+    "regionDistrict": "Istanbul, Türkiye",
+    "type": "obgyn",
+    "lat": 41.02431,
+    "lng": 29.08255,
+    "name": {
+      "en": "Medicana tüp bebek merkezi istanbul"
+    },
+    "categoryBadge": {
+      "en": "24/7 Women’s, Maternity & OB/GYN Hospital"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Istanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Obstetrics, Gynecology & Maternity Care",
+        "Prenatal, Childbirth & Postpartum Support",
+        "Women’s & Newborn Hospital Care"
+      ]
+    },
+    "directionsText": {
+      "en": "Medicana tüp bebek merkezi istanbul located in Istanbul, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-57",
+    "regionDistrict": "Istanbul, Türkiye",
+    "type": "hospital",
+    "lat": 40.98423,
+    "lng": 29.10705,
+    "name": {
+      "en": "Memorial Ataşehir Hospital"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Istanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Memorial Ataşehir Hospital located in Istanbul, Türkiye."
+    },
+    "website": "https://www.memorial.com.tr/hastaneler-ve-tip-merkezleri/atasehir"
+  },
+  {
+    "id": "turkey-wiki-hosp-58",
+    "regionDistrict": "Istanbul, Türkiye",
+    "type": "hospital",
+    "lat": 40.99082,
+    "lng": 29.07986,
+    "name": {
+      "en": "Memorial HIZMET Hospital, Istanbul"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Istanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Memorial HIZMET Hospital, Istanbul located in Istanbul, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-59",
+    "regionDistrict": "Istanbul, Türkiye",
+    "type": "hospital",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "name": {
+      "en": "St Peters Hospital Bakırköy, Istanbul"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Istanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "St Peters Hospital Bakırköy, Istanbul located in Istanbul, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-60",
+    "regionDistrict": "Istanbul, Türkiye",
+    "type": "hospital",
+    "lat": 40.97766,
+    "lng": 28.87306,
+    "name": {
+      "en": "Yaşar Hospital, Bakırköy"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Istanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Yaşar Hospital, Bakırköy located in Istanbul, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-61",
+    "regionDistrict": "Kocaeli, Türkiye",
+    "type": "hospital",
+    "lat": 40.79067,
+    "lng": 29.42053,
+    "name": {
+      "en": "Gebze Fatih Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Kocaeli, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Gebze Fatih Devlet Hastanesi located in Kocaeli, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-62",
+    "regionDistrict": "Kocaeli, Türkiye",
+    "type": "hospital",
+    "lat": 40.79337,
+    "lng": 29.43339,
+    "name": {
+      "en": "Gebze Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Kocaeli, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Gebze Devlet Hastanesi located in Kocaeli, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-63",
+    "regionDistrict": "Kocaeli, Türkiye",
+    "type": "hospital",
+    "lat": 40.80102,
+    "lng": 29.43173,
+    "name": {
+      "en": "Özel Gebze Merkez Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Yeni Bağdat Caddesi 583, Kocaeli, 41400, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Gebze Merkez Hastanesi located in Yeni Bağdat Caddesi 583, Kocaeli, 41400, Türkiye."
+    },
+    "website": "http://www.merkezhastanesi.com.tr"
+  },
+  {
+    "id": "turkey-wiki-hosp-64",
+    "regionDistrict": "Kocaeli, Türkiye",
+    "type": "hospital",
+    "lat": 40.76727,
+    "lng": 29.93892,
+    "name": {
+      "en": "Kocaeli Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Kocaeli, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Kocaeli Devlet Hastanesi located in Kocaeli, Türkiye."
+    },
+    "website": "http://www.kocaelidh.gov.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-65",
+    "regionDistrict": "Kocaeli, Türkiye",
+    "type": "hospital",
+    "lat": 40.82476,
+    "lng": 29.919,
+    "name": {
+      "en": "Kocaeli Üniversitesi Tıp fakültesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 262 303 75 75",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "KOU Umuttepe Yerleşkesi Eski İstanbul Yolu 10. km, İzmit, Kocaeli, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Kocaeli Üniversitesi Tıp fakültesi located in KOU Umuttepe Yerleşkesi Eski İstanbul Yolu 10. km, İzmit, Kocaeli, Türkiye. Tel: +90 262 303 75 75."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-66",
+    "regionDistrict": "Kocaeli, Türkiye",
+    "type": "hospital",
+    "lat": 40.87925,
+    "lng": 29.2613,
+    "name": {
+      "en": "özel Yeni yüzyıl hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 216 397 5900",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Tevfik İleri Caddesi 105, Fevzi Çakmak Mahallesi, Pendik, Kocaeli, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "özel Yeni yüzyıl hastanesi located in Tevfik İleri Caddesi 105, Fevzi Çakmak Mahallesi, Pendik, Kocaeli, Türkiye. Tel: +90 216 397 5900."
+    },
+    "website": "https://www.yuzyilhastanesi.com/"
+  },
+  {
+    "id": "turkey-wiki-hosp-67",
+    "regionDistrict": "Kocaeli, Türkiye",
+    "type": "hospital",
+    "lat": 40.75951,
+    "lng": 29.97581,
+    "name": {
+      "en": "Özel Akademi hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Kocaeli, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Akademi hastanesi located in Kocaeli, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-68",
+    "regionDistrict": "Konya, Türkiye",
+    "type": "obgyn",
+    "lat": 37.15807,
+    "lng": 33.2575,
+    "name": {
+      "en": "SSK Konya Doğumevi ve Çocuk Hastalıkları Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Women’s, Maternity & OB/GYN Hospital"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Karaman, Konya, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Obstetrics, Gynecology & Maternity Care",
+        "Prenatal, Childbirth & Postpartum Support",
+        "Women’s & Newborn Hospital Care"
+      ]
+    },
+    "directionsText": {
+      "en": "SSK Konya Doğumevi ve Çocuk Hastalıkları Hastanesi located in Karaman, Konya, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-69",
+    "regionDistrict": "Konya, Türkiye",
+    "type": "hospital",
+    "lat": 37.85824,
+    "lng": 32.54979,
+    "name": {
+      "en": "Konya Başkent Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 332 310 50 00",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Karatay, Konya, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Konya Başkent Hastanesi located in Karatay, Konya, Türkiye. Tel: +90 332 310 50 00."
+    },
+    "website": "https://konyasehir.saglik.gov.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-70",
+    "regionDistrict": "Konya, Türkiye",
+    "type": "hospital",
+    "lat": 37.88042,
+    "lng": 32.49107,
+    "name": {
+      "en": "Konya Numune Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ulaşbaba Caddesi, Ferhuniye Mahallesi, Konya, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Konya Numune Hastanesi located in Ulaşbaba Caddesi, Ferhuniye Mahallesi, Konya, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-71",
+    "regionDistrict": "Konya, Türkiye",
+    "type": "hospital",
+    "lat": 38.02074,
+    "lng": 32.51203,
+    "name": {
+      "en": "Konya Meram Tıp Fakültesi Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Konya, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Konya Meram Tıp Fakültesi Hastanesi located in Konya, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-72",
+    "regionDistrict": "Mersin, Türkiye",
+    "type": "hospital",
+    "lat": 36.78535,
+    "lng": 34.53658,
+    "name": {
+      "en": "Mersin University Hospital"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Çiftlikköy, Yenişehir, Mersin, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Mersin University Hospital located in Çiftlikköy, Yenişehir, Mersin, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-73",
+    "regionDistrict": "Mersin, Türkiye",
+    "type": "hospital",
+    "lat": 36.80624,
+    "lng": 34.63438,
+    "name": {
+      "en": "Mersin state Hospital"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Mersin, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Mersin state Hospital located in Mersin, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-74",
+    "regionDistrict": "Mersin, Türkiye",
+    "type": "hospital",
+    "lat": 36.79433,
+    "lng": 34.61587,
+    "name": {
+      "en": "Private IMC Hospital"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İstiklal Caddesi 196, Turgutreis, Akdeniz, Mersin, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Private IMC Hospital located in İstiklal Caddesi 196, Turgutreis, Akdeniz, Mersin, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-75",
+    "regionDistrict": "Mersin, Türkiye",
+    "type": "hospital",
+    "lat": 36.8121,
+    "lng": 34.6415,
+    "name": {
+      "en": "Private Sistem Tıp Hospital"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Mersin, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Private Sistem Tıp Hospital located in Mersin, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-76",
+    "regionDistrict": "Mersin, Türkiye",
+    "type": "hospital",
+    "lat": 36.8121,
+    "lng": 34.6415,
+    "name": {
+      "en": "Private Doğuş Tanrıöver Hospital"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Mersin, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Private Doğuş Tanrıöver Hospital located in Mersin, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-77",
+    "regionDistrict": "Mersin, Türkiye",
+    "type": "hospital",
+    "lat": 37.01619,
+    "lng": 35.32047,
+    "name": {
+      "en": "Private Toros Hospital"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+903222310202",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Adana, Mersin, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Private Toros Hospital located in Adana, Mersin, Türkiye. Tel: +903222310202."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-78",
+    "regionDistrict": "Mersin, Türkiye",
+    "type": "hospital",
+    "lat": 36.783,
+    "lng": 34.59202,
+    "name": {
+      "en": "Private Yenişehir Hospital"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Mersin, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Private Yenişehir Hospital located in Mersin, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-79",
+    "regionDistrict": "Muğla, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Muğla Eğitim Araştırma Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Muğla, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Muğla Eğitim Araştırma Hastanesi located in Muğla, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-80",
+    "regionDistrict": "Muğla, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Fethiye Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Muğla, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Fethiye Devlet Hastanesi located in Muğla, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-81",
+    "regionDistrict": "Muğla, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Milas Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Muğla, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Milas Devlet Hastanesi located in Muğla, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-82",
+    "regionDistrict": "Muğla, Türkiye",
+    "type": "hospital",
+    "lat": 37.05757,
+    "lng": 27.36648,
+    "name": {
+      "en": "Bodrum Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 252 313 14 20",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bodrum, Muğla, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Bodrum Devlet Hastanesi located in Bodrum, Muğla, Türkiye. Tel: +90 252 313 14 20."
+    },
+    "website": "https://bodrumdh.saglik.gov.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-83",
+    "regionDistrict": "Muğla, Türkiye",
+    "type": "hospital",
+    "lat": 36.85136,
+    "lng": 28.25706,
+    "name": {
+      "en": "Marmaris Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+902524136000",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İnönü Caddesi 30, Marmaris, Muğla, 48700, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Marmaris Devlet Hastanesi located in İnönü Caddesi 30, Marmaris, Muğla, 48700, Türkiye. Tel: +902524136000."
+    },
+    "website": "https://www.omh.com.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-84",
+    "regionDistrict": "Muğla, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Yatağan Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Muğla, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Yatağan Devlet Hastanesi located in Muğla, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-85",
+    "regionDistrict": "Muğla, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Köyceğiz Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Muğla, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Köyceğiz Devlet Hastanesi located in Muğla, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-86",
+    "regionDistrict": "Muğla, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Dalaman Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Muğla, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Dalaman Devlet Hastanesi located in Muğla, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-87",
+    "regionDistrict": "Muğla, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Ortaca Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Muğla, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Ortaca Devlet Hastanesi located in Muğla, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-88",
+    "regionDistrict": "Muğla, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Datça Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Muğla, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Datça Devlet Hastanesi located in Muğla, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-89",
+    "regionDistrict": "Şırnak, Türkiye",
+    "type": "hospital",
+    "lat": 37.5173,
+    "lng": 42.44138,
+    "name": {
+      "en": "Şırnak State Hospital"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Şırnak, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Şırnak State Hospital located in Şırnak, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-90",
+    "regionDistrict": "Aydın, Türkiye",
+    "type": "hospital",
+    "lat": 37.92053,
+    "lng": 28.33829,
+    "name": {
+      "en": "SSK Nazilli Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Yeşil Mah., Nazilli, Aydın, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "SSK Nazilli Hastanesi located in Yeşil Mah., Nazilli, Aydın, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-91",
+    "regionDistrict": "Zonguldak, Türkiye",
+    "type": "hospital",
+    "lat": 41.28098,
+    "lng": 31.49207,
+    "name": {
+      "en": "Karadeniz Ereğli Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Zonguldak, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Karadeniz Ereğli Devlet Hastanesi located in Zonguldak, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-92",
+    "regionDistrict": "Zonguldak, Türkiye",
+    "type": "hospital",
+    "lat": 41.27554,
+    "lng": 31.43055,
+    "name": {
+      "en": "Özel Anadolu Hastanesi Karadeniz Ereğli"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Erdemir Caddesi 52, Zonguldak, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Anadolu Hastanesi Karadeniz Ereğli located in Erdemir Caddesi 52, Zonguldak, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-93",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "obgyn",
+    "lat": 39.93242,
+    "lng": 32.86877,
+    "name": {
+      "en": "Dr. Zekai Tahir Burak Kadın Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Women’s, Maternity & OB/GYN Hospital"
+    },
+    "phone": "+90 312 306 50 00",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Obstetrics, Gynecology & Maternity Care",
+        "Prenatal, Childbirth & Postpartum Support",
+        "Women’s & Newborn Hospital Care"
+      ]
+    },
+    "directionsText": {
+      "en": "Dr. Zekai Tahir Burak Kadın Hastanesi located in Ankara, Türkiye. Tel: +90 312 306 50 00."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-94",
+    "regionDistrict": "Istanbul, Türkiye",
+    "type": "hospital",
+    "lat": 41.06321,
+    "lng": 29.00424,
+    "name": {
+      "en": "Florence Nightingale Avrupa Hospital, Şişli"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Cemil Aslan Güder Sokağı 8, Gayrettepe, Beşiktaş, Istanbul, 34349, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Florence Nightingale Avrupa Hospital, Şişli located in Cemil Aslan Güder Sokağı 8, Gayrettepe, Beşiktaş, Istanbul, 34349, Türkiye."
+    },
+    "website": "https://www.florence.com.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-95",
+    "regionDistrict": "Istanbul, Türkiye",
+    "type": "hospital",
+    "lat": 41.06321,
+    "lng": 29.00424,
+    "name": {
+      "en": "Florence Nightingale Hospital, Çağlayan"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Cemil Aslan Güder Sokağı 8, Gayrettepe, Beşiktaş, Istanbul, 34349, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Florence Nightingale Hospital, Çağlayan located in Cemil Aslan Güder Sokağı 8, Gayrettepe, Beşiktaş, Istanbul, 34349, Türkiye."
+    },
+    "website": "https://www.florence.com.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-96",
+    "regionDistrict": "Istanbul, Türkiye",
+    "type": "hospital",
+    "lat": 41.06321,
+    "lng": 29.00424,
+    "name": {
+      "en": "Florence Nightingale Metropolitan Hospital, Gayrettepe"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Cemil Aslan Güder Sokağı 8, Gayrettepe, Beşiktaş, Istanbul, 34349, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Florence Nightingale Metropolitan Hospital, Gayrettepe located in Cemil Aslan Güder Sokağı 8, Gayrettepe, Beşiktaş, Istanbul, 34349, Türkiye."
+    },
+    "website": "https://www.florence.com.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-97",
+    "regionDistrict": "Istanbul, Türkiye",
+    "type": "hospital",
+    "lat": 41.06321,
+    "lng": 29.00424,
+    "name": {
+      "en": "Florence Nightingale Hospital, Göktürk"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Cemil Aslan Güder Sokağı 8, Gayrettepe, Beşiktaş, Istanbul, 34349, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Florence Nightingale Hospital, Göktürk located in Cemil Aslan Güder Sokağı 8, Gayrettepe, Beşiktaş, Istanbul, 34349, Türkiye."
+    },
+    "website": "https://www.florence.com.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-98",
+    "regionDistrict": "Erzurum, Türkiye",
+    "type": "hospital",
+    "lat": 39.9043,
+    "lng": 41.2679,
+    "name": {
+      "en": "Oltu Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Erzurum, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Oltu Devlet Hastanesi located in Erzurum, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-99",
+    "regionDistrict": "Istanbul, Türkiye",
+    "type": "hospital",
+    "lat": 41.04373,
+    "lng": 28.87967,
+    "name": {
+      "en": "Özel Güneş Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Istanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Güneş Hastanesi located in Istanbul, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-100",
+    "regionDistrict": "Sakarya, Türkiye",
+    "type": "hospital",
+    "lat": 40.84945,
+    "lng": 30.34575,
+    "name": {
+      "en": "Yenikent State Hospital"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 264 221 35 00",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Adapazarı, Sakarya, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Yenikent State Hospital located in Adapazarı, Sakarya, Türkiye. Tel: +90 264 221 35 00."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-101",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.93688,
+    "lng": 32.87583,
+    "name": {
+      "en": "Ankara Egitim Ve Arastirma Hastanesi (Ankara Training and Research Hospital)"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ulucanlar Caddesi 89, Altındağ/Ankara, Ankara, 06340, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Ankara Egitim Ve Arastirma Hastanesi (Ankara Training and Research Hospital) located in Ulucanlar Caddesi 89, Altındağ/Ankara, Ankara, 06340, Türkiye."
+    },
+    "website": "https://ankaraeah.saglik.gov.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-102",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.95727,
+    "lng": 32.89533,
+    "name": {
+      "en": "Ankara Numune Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Ankara Numune Hastanesi located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-103",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.9334,
+    "lng": 32.8597,
+    "name": {
+      "en": "Atatürk Araştırma Hastanesi (eski adiyla Trafik Hastanesi)"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Atatürk Araştırma Hastanesi (eski adiyla Trafik Hastanesi) located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-104",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.9334,
+    "lng": 32.8597,
+    "name": {
+      "en": "Büyükşehir Belediye Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Büyükşehir Belediye Hastanesi located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-105",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.9672,
+    "lng": 32.83068,
+    "name": {
+      "en": "Deri Ve Zührevi Hastalıkları Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Deri Ve Zührevi Hastalıkları Hastanesi located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-106",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "obgyn",
+    "lat": 39.96406,
+    "lng": 32.82905,
+    "name": {
+      "en": "Dr. M. Ülker Acil Yardım Ve Travmatoloji Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Women’s, Maternity & OB/GYN Hospital"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Obstetrics, Gynecology & Maternity Care",
+        "Prenatal, Childbirth & Postpartum Support",
+        "Women’s & Newborn Hospital Care"
+      ]
+    },
+    "directionsText": {
+      "en": "Dr. M. Ülker Acil Yardım Ve Travmatoloji Hastanesi located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-107",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.96498,
+    "lng": 32.82841,
+    "name": {
+      "en": "Dr. Sami Ulus Çocuk Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Dr. Sami Ulus Çocuk Hastanesi located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-108",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.94915,
+    "lng": 32.65977,
+    "name": {
+      "en": "Etimesgut Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Etimesgut Devlet Hastanesi located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-109",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.9334,
+    "lng": 32.8597,
+    "name": {
+      "en": "Muhittin Ülker Acil Yardım Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Muhittin Ülker Acil Yardım Hastanesi located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-110",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.93688,
+    "lng": 32.87583,
+    "name": {
+      "en": "S.B. Ankara Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ulucanlar Caddesi 89, Altındağ/Ankara, Ankara, 06340, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "S.B. Ankara Hastanesi located in Ulucanlar Caddesi 89, Altındağ/Ankara, Ankara, 06340, Türkiye."
+    },
+    "website": "https://ankaraeah.saglik.gov.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-111",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.86214,
+    "lng": 33.48178,
+    "name": {
+      "en": "Türkiye Yüksek İhtisas Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Türkiye Yüksek İhtisas Hastanesi located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-112",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.9334,
+    "lng": 32.8597,
+    "name": {
+      "en": "TC Ziraat Bankası Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "TC Ziraat Bankası Hastanesi located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-113",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.9334,
+    "lng": 32.8597,
+    "name": {
+      "en": "TCDD Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "TCDD Hastanesi located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-114",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 40.0079,
+    "lng": 32.86111,
+    "name": {
+      "en": "Ankara Meslek Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 312 580 8395",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Atlılar Sokak, Keçiören/Ankara, Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Ankara Meslek Hastanesi located in Atlılar Sokak, Keçiören/Ankara, Ankara, Türkiye. Tel: +90 312 580 8395."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-115",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.9334,
+    "lng": 32.8597,
+    "name": {
+      "en": "SSK Ankara Eğitim Hastanesi, Dışkapı"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "SSK Ankara Eğitim Hastanesi, Dışkapı located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-116",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.96498,
+    "lng": 32.82841,
+    "name": {
+      "en": "SSK Ankara Çocuk Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "SSK Ankara Çocuk Hastanesi located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-117",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.86214,
+    "lng": 33.48178,
+    "name": {
+      "en": "SSK İhtisas Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "SSK İhtisas Hastanesi located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-118",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.95385,
+    "lng": 32.85305,
+    "name": {
+      "en": "SSK Ulus Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "SSK Ulus Hastanesi located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-119",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "obgyn",
+    "lat": 39.9334,
+    "lng": 32.8597,
+    "name": {
+      "en": "SSK Etlik Doğumevi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Women’s, Maternity & OB/GYN Hospital"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Obstetrics, Gynecology & Maternity Care",
+        "Prenatal, Childbirth & Postpartum Support",
+        "Women’s & Newborn Hospital Care"
+      ]
+    },
+    "directionsText": {
+      "en": "SSK Etlik Doğumevi located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-120",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "obgyn",
+    "lat": 39.9644,
+    "lng": 32.83967,
+    "name": {
+      "en": "Zübeyde Hanım Doğumevi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Women’s, Maternity & OB/GYN Hospital"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Obstetrics, Gynecology & Maternity Care",
+        "Prenatal, Childbirth & Postpartum Support",
+        "Women’s & Newborn Hospital Care"
+      ]
+    },
+    "directionsText": {
+      "en": "Zübeyde Hanım Doğumevi located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-121",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.93333,
+    "lng": 32.88369,
+    "name": {
+      "en": "Ankara Üniversitesi Tıp Fakültesi Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Tıp Fakültesi Caddesi No:1/4, Balkiraz Mahallesi, Mamak, Ankara, 06620, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Ankara Üniversitesi Tıp Fakültesi Hastanesi located in Tıp Fakültesi Caddesi No:1/4, Balkiraz Mahallesi, Mamak, Ankara, 06620, Türkiye."
+    },
+    "website": "http://ankaratiphastaneleri.medicine.ankara.edu.tr"
+  },
+  {
+    "id": "turkey-wiki-hosp-122",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.93333,
+    "lng": 32.88369,
+    "name": {
+      "en": "Ankara Üniversitesi Tıp Fakültesi Cebeci Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Tıp Fakültesi Caddesi No:1/4, Balkiraz Mahallesi, Mamak, Ankara, 06620, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Ankara Üniversitesi Tıp Fakültesi Cebeci Hastanesi located in Tıp Fakültesi Caddesi No:1/4, Balkiraz Mahallesi, Mamak, Ankara, 06620, Türkiye."
+    },
+    "website": "http://ankaratiphastaneleri.medicine.ankara.edu.tr"
+  },
+  {
+    "id": "turkey-wiki-hosp-123",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.93333,
+    "lng": 32.88369,
+    "name": {
+      "en": "Ankara Üniversitesi Tıp Fakültesi İbni Sina Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Tıp Fakültesi Caddesi No:1/4, Balkiraz Mahallesi, Mamak, Ankara, 06620, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Ankara Üniversitesi Tıp Fakültesi İbni Sina Hastanesi located in Tıp Fakültesi Caddesi No:1/4, Balkiraz Mahallesi, Mamak, Ankara, 06620, Türkiye."
+    },
+    "website": "http://ankaratiphastaneleri.medicine.ankara.edu.tr"
+  },
+  {
+    "id": "turkey-wiki-hosp-124",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.9255,
+    "lng": 32.83188,
+    "name": {
+      "en": "Başkent Üniversitesi Hastanesi(private)"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Şehit H. Temel Kuğuoğlu Caddesi 45, Yukarı Bahçelievler, Çankaya, Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Başkent Üniversitesi Hastanesi(private) located in Şehit H. Temel Kuğuoğlu Caddesi 45, Yukarı Bahçelievler, Çankaya, Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-125",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.93333,
+    "lng": 32.88369,
+    "name": {
+      "en": "Fatih Üniversitesi Tıp Fakültesi Hastanesi(private)"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Tıp Fakültesi Caddesi No:1/4, Balkiraz Mahallesi, Mamak, Ankara, 06620, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Fatih Üniversitesi Tıp Fakültesi Hastanesi(private) located in Tıp Fakültesi Caddesi No:1/4, Balkiraz Mahallesi, Mamak, Ankara, 06620, Türkiye."
+    },
+    "website": "http://ankaratiphastaneleri.medicine.ankara.edu.tr"
+  },
+  {
+    "id": "turkey-wiki-hosp-126",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.93333,
+    "lng": 32.88369,
+    "name": {
+      "en": "Gazi Üniversitesi Tıp Fakültesi Hastanesi(state)"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Tıp Fakültesi Caddesi No:1/4, Balkiraz Mahallesi, Mamak, Ankara, 06620, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Gazi Üniversitesi Tıp Fakültesi Hastanesi(state) located in Tıp Fakültesi Caddesi No:1/4, Balkiraz Mahallesi, Mamak, Ankara, 06620, Türkiye."
+    },
+    "website": "http://ankaratiphastaneleri.medicine.ankara.edu.tr"
+  },
+  {
+    "id": "turkey-wiki-hosp-127",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.93333,
+    "lng": 32.88369,
+    "name": {
+      "en": "Gazi Üniversitesi Tıp Fakültesi Gölbaşı Hastanesi(state)"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Tıp Fakültesi Caddesi No:1/4, Balkiraz Mahallesi, Mamak, Ankara, 06620, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Gazi Üniversitesi Tıp Fakültesi Gölbaşı Hastanesi(state) located in Tıp Fakültesi Caddesi No:1/4, Balkiraz Mahallesi, Mamak, Ankara, 06620, Türkiye."
+    },
+    "website": "http://ankaratiphastaneleri.medicine.ankara.edu.tr"
+  },
+  {
+    "id": "turkey-wiki-hosp-128",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.93333,
+    "lng": 32.88369,
+    "name": {
+      "en": "Hacettepe Üniversitesi Tıp Fakültesi Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Tıp Fakültesi Caddesi No:1/4, Balkiraz Mahallesi, Mamak, Ankara, 06620, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Hacettepe Üniversitesi Tıp Fakültesi Hastanesi located in Tıp Fakültesi Caddesi No:1/4, Balkiraz Mahallesi, Mamak, Ankara, 06620, Türkiye."
+    },
+    "website": "http://ankaratiphastaneleri.medicine.ankara.edu.tr"
+  },
+  {
+    "id": "turkey-wiki-hosp-129",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.91257,
+    "lng": 32.85775,
+    "name": {
+      "en": "LOKMAN HEKİM HAST."
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Büklüm Caddesi 4, Kavaklıdere, Çankaya, Ankara, 06700, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "LOKMAN HEKİM HAST. located in Büklüm Caddesi 4, Kavaklıdere, Çankaya, Ankara, 06700, Türkiye."
+    },
+    "website": "https://lokmanhekim.com.tr/hastane/lokman-hekim-akay-hastanesi/"
+  },
+  {
+    "id": "turkey-wiki-hosp-130",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.9048,
+    "lng": 32.86332,
+    "name": {
+      "en": "ÇANKAYA HASTANESİ"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "ÇANKAYA HASTANESİ located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-131",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.9048,
+    "lng": 32.86332,
+    "name": {
+      "en": "ÖZEL AKAY HASTANESİ"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "ÖZEL AKAY HASTANESİ located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-132",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.9334,
+    "lng": 32.8597,
+    "name": {
+      "en": "ÖZEL AKROPOL HASTANESİ"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "ÖZEL AKROPOL HASTANESİ located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-133",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.9045,
+    "lng": 32.85457,
+    "name": {
+      "en": "ÖZEL ANKARA GÜVEN HASTANESİ"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Şimşek Cd. 29, Remzi Oğuz Arık Mahallesi, Çankaya, Ankara, 06540, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "ÖZEL ANKARA GÜVEN HASTANESİ located in Şimşek Cd. 29, Remzi Oğuz Arık Mahallesi, Çankaya, Ankara, 06540, Türkiye."
+    },
+    "website": "https://www.guven.com.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-134",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.96656,
+    "lng": 32.7095,
+    "name": {
+      "en": "ÖZEL ANKARA MEDICAL PARK HASTANESİ"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "ÖZEL ANKARA MEDICAL PARK HASTANESİ located in Ankara, Türkiye."
+    },
+    "website": "https://www.medicalpark.com.tr"
+  },
+  {
+    "id": "turkey-wiki-hosp-135",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.90364,
+    "lng": 32.81519,
+    "name": {
+      "en": "ÖZEL ANKARA MEMORIAL HASTANESI"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Mevlana Bulvarı 4, Ankara, 06520, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "ÖZEL ANKARA MEMORIAL HASTANESI located in Mevlana Bulvarı 4, Ankara, 06520, Türkiye."
+    },
+    "website": "https://www.memorial.com.tr/hastaneler-ve-tip-merkezleri/ankara"
+  },
+  {
+    "id": "turkey-wiki-hosp-136",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.93688,
+    "lng": 32.87583,
+    "name": {
+      "en": "ÖZEL ANKARA UMUT HASTANESİ"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ulucanlar Caddesi 89, Altındağ/Ankara, Ankara, 06340, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "ÖZEL ANKARA UMUT HASTANESİ located in Ulucanlar Caddesi 89, Altındağ/Ankara, Ankara, 06340, Türkiye."
+    },
+    "website": "https://ankaraeah.saglik.gov.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-137",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.91066,
+    "lng": 32.81123,
+    "name": {
+      "en": "ÖZEL BAYINDIR HASTANESİ"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "ÖZEL BAYINDIR HASTANESİ located in Ankara, Türkiye."
+    },
+    "website": "https://www.bayindirhastanesi.com.tr/hastaneler-ve-servisler-detay/sogutozu-hastanesi-1"
+  },
+  {
+    "id": "turkey-wiki-hosp-138",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.95032,
+    "lng": 32.71616,
+    "name": {
+      "en": "ÖZEL BİLGİ HASTANESİ"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 312 278 37 37",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Batı Bulvarı 99, İnönü, Yenimahalle, Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "ÖZEL BİLGİ HASTANESİ located in Batı Bulvarı 99, İnönü, Yenimahalle, Ankara, Türkiye. Tel: +90 312 278 37 37."
+    },
+    "website": "https://www.bilgihastanesi.com.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-139",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.97181,
+    "lng": 32.65244,
+    "name": {
+      "en": "ÖZEL ERYAMAN HASTANESİ"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "ÖZEL ERYAMAN HASTANESİ located in Ankara, Türkiye."
+    },
+    "website": "https://www.eryamanhastanesi.com.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-140",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.95376,
+    "lng": 32.62816,
+    "name": {
+      "en": "ÖZEL ETİMED HASTANESI"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Etimesgut/Ankara, Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "ÖZEL ETİMED HASTANESI located in Etimesgut/Ankara, Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-141",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.9334,
+    "lng": 32.8597,
+    "name": {
+      "en": "ÖZEL KEÇİÖREN HASTANESİ"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "ÖZEL KEÇİÖREN HASTANESİ located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-142",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.93688,
+    "lng": 32.87583,
+    "name": {
+      "en": "ÖZEL KORU ANKARA HASTANESİ"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ulucanlar Caddesi 89, Altındağ/Ankara, Ankara, 06340, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "ÖZEL KORU ANKARA HASTANESİ located in Ulucanlar Caddesi 89, Altındağ/Ankara, Ankara, 06340, Türkiye."
+    },
+    "website": "https://ankaraeah.saglik.gov.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-143",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.9824,
+    "lng": 32.57237,
+    "name": {
+      "en": "ÖZEL KORU SİNCAN HASTANESİ"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 312 272 62 40",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "250. Cadde 2/A, Gökçek, Sincan, Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "ÖZEL KORU SİNCAN HASTANESİ located in 250. Cadde 2/A, Gökçek, Sincan, Ankara, Türkiye. Tel: +90 312 272 62 40."
+    },
+    "website": "https://sincaneah.saglik.gov.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-144",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.92987,
+    "lng": 32.84509,
+    "name": {
+      "en": "ÖZEL KUDRET İNTERNATIONAL HOSPITAL"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "ÖZEL KUDRET İNTERNATIONAL HOSPITAL located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-145",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.95642,
+    "lng": 32.58334,
+    "name": {
+      "en": "ÖZEL LOKMAN HEKİM ANKARA HASTANESİ"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İdil Sokak 44, Andiçen Mahallesi, Sincan, Ankara, 06930, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "ÖZEL LOKMAN HEKİM ANKARA HASTANESİ located in İdil Sokak 44, Andiçen Mahallesi, Sincan, Ankara, 06930, Türkiye."
+    },
+    "website": "https://lokmanhekim.com.tr/hastane/lokman-hekim-universitesi-ankara-hastanesi/"
+  },
+  {
+    "id": "turkey-wiki-hosp-146",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.9334,
+    "lng": 32.8597,
+    "name": {
+      "en": "ÖZEL LÖSANTE LÖSEMİLİ ÇOCUKLAR HASTANESİ"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "ÖZEL LÖSANTE LÖSEMİLİ ÇOCUKLAR HASTANESİ located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-147",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.91191,
+    "lng": 32.85668,
+    "name": {
+      "en": "ÖZEL LİV HOSPITAL ANKARA"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "ÖZEL LİV HOSPITAL ANKARA located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-148",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.91013,
+    "lng": 32.79964,
+    "name": {
+      "en": "ÖZEL MEDİCANA İNTERNATİONAL ANKARA HASTANESİ"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Çankaya/Ankara, Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "ÖZEL MEDİCANA İNTERNATİONAL ANKARA HASTANESİ located in Çankaya/Ankara, Ankara, Türkiye."
+    },
+    "website": "https://www.medicanainternational.com/en/international-ankara"
+  },
+  {
+    "id": "turkey-wiki-hosp-149",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.9334,
+    "lng": 32.8597,
+    "name": {
+      "en": "ÖZEL NATOMED HASTANESİ"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "ÖZEL NATOMED HASTANESİ located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-150",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.87527,
+    "lng": 32.84064,
+    "name": {
+      "en": "ÖZEL ORTADOĞU 19 MAYIS HASTANESİ"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 312 478 2828",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "761. Sokak, Çankaya/Ankara, Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "ÖZEL ORTADOĞU 19 MAYIS HASTANESİ located in 761. Sokak, Çankaya/Ankara, Ankara, Türkiye. Tel: +90 312 478 2828."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-151",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.57882,
+    "lng": 32.14975,
+    "name": {
+      "en": "ÖZEL POLATLI CAN HASTANESİ"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Polatlı, Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "ÖZEL POLATLI CAN HASTANESİ located in Polatlı, Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-152",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.91308,
+    "lng": 32.80625,
+    "name": {
+      "en": "ÖZEL TOBB ETÜ HASTANESİ"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "ÖZEL TOBB ETÜ HASTANESİ located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-153",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.89195,
+    "lng": 32.81028,
+    "name": {
+      "en": "ÖZEL YÜZÜNCÜYIL HASTANESİ"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "ÖZEL YÜZÜNCÜYIL HASTANESİ located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-154",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.9048,
+    "lng": 32.86332,
+    "name": {
+      "en": "ÖZEL ÇANKAYA YAŞAM HASTANESİ"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "ÖZEL ÇANKAYA YAŞAM HASTANESİ located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-155",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.95376,
+    "lng": 32.62817,
+    "name": {
+      "en": "ÖZEL A LİFE ANKARA HASTANESİ"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "ÖZEL A LİFE ANKARA HASTANESİ located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-156",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.95376,
+    "lng": 32.62817,
+    "name": {
+      "en": "ÖZEL A LİFE PURSAKLAR HASTANESİ"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "ÖZEL A LİFE PURSAKLAR HASTANESİ located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-157",
+    "regionDistrict": "Balıkesir, Türkiye",
+    "type": "hospital",
+    "lat": 39.32118,
+    "lng": 26.70805,
+    "name": {
+      "en": "Ayvalık Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ayvalık, Balıkesir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Ayvalık Devlet Hastanesi located in Ayvalık, Balıkesir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-158",
+    "regionDistrict": "Balıkesir, Türkiye",
+    "type": "hospital",
+    "lat": 39.645,
+    "lng": 27.87533,
+    "name": {
+      "en": "Balıkesir Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ali Hikmet Paşa Caddesi, Dinkçiler Mahallesi, Karesi, Balıkesir, 10010, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Balıkesir Devlet Hastanesi located in Ali Hikmet Paşa Caddesi, Dinkçiler Mahallesi, Karesi, Balıkesir, 10010, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-159",
+    "regionDistrict": "Balıkesir, Türkiye",
+    "type": "hospital",
+    "lat": 40.33939,
+    "lng": 27.93561,
+    "name": {
+      "en": "Bandırma Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Şehit Astsubay Mustafa Soner Varlık Caddesi 6/A, Bandırma, Balıkesir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Bandırma Devlet Hastanesi located in Şehit Astsubay Mustafa Soner Varlık Caddesi 6/A, Bandırma, Balıkesir, Türkiye."
+    },
+    "website": "https://bandirmadh.saglik.gov.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-160",
+    "regionDistrict": "Balıkesir, Türkiye",
+    "type": "hospital",
+    "lat": 39.39999,
+    "lng": 28.12668,
+    "name": {
+      "en": "Bigadiç Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bigadiç, Balıkesir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Bigadiç Devlet Hastanesi located in Bigadiç, Balıkesir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-161",
+    "regionDistrict": "Balıkesir, Türkiye",
+    "type": "hospital",
+    "lat": 39.49783,
+    "lng": 26.96509,
+    "name": {
+      "en": "Burhaniye Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 266 412 69 99",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir Çanakkale Yolu 106, Hürriyet Mahallesi, Burhaniye, Balıkesir, 10700, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Burhaniye Devlet Hastanesi located in İzmir Çanakkale Yolu 106, Hürriyet Mahallesi, Burhaniye, Balıkesir, 10700, Türkiye. Tel: +90 266 412 69 99."
+    },
+    "website": "https://burhaniyedh.saglik.gov.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-162",
+    "regionDistrict": "Balıkesir, Türkiye",
+    "type": "hospital",
+    "lat": 39.59202,
+    "lng": 28.63125,
+    "name": {
+      "en": "Dursunbey Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 266 662 10 40",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Dursunbey, Balıkesir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Dursunbey Devlet Hastanesi located in Dursunbey, Balıkesir, Türkiye. Tel: +90 266 662 10 40."
+    },
+    "website": "https://dursunbeydh.saglik.gov.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-163",
+    "regionDistrict": "Balıkesir, Türkiye",
+    "type": "hospital",
+    "lat": 39.57663,
+    "lng": 27.043,
+    "name": {
+      "en": "Edremit Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "1, Cenne Tayağı Mahallesi, Edremit, Balıkesir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Edremit Devlet Hastanesi located in 1, Cenne Tayağı Mahallesi, Edremit, Balıkesir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-164",
+    "regionDistrict": "Balıkesir, Türkiye",
+    "type": "hospital",
+    "lat": 40.10151,
+    "lng": 27.67794,
+    "name": {
+      "en": "Gönen Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 266 762 18 28",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Balıkesir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Gönen Devlet Hastanesi located in Balıkesir, Türkiye. Tel: +90 266 762 18 28."
+    },
+    "website": "https://gonendh.saglik.gov.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-165",
+    "regionDistrict": "Balıkesir, Türkiye",
+    "type": "hospital",
+    "lat": 39.24631,
+    "lng": 28.17647,
+    "name": {
+      "en": "Sındırgı Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Balıkesir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Sındırgı Devlet Hastanesi located in Balıkesir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-166",
+    "regionDistrict": "Balıkesir, Türkiye",
+    "type": "hospital",
+    "lat": 39.9011,
+    "lng": 28.16024,
+    "name": {
+      "en": "Susurluk Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 266 865 25 22",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Balıkesir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Susurluk Devlet Hastanesi located in Balıkesir, Türkiye. Tel: +90 266 865 25 22."
+    },
+    "website": "https://susurlukdh.saglik.gov.tr"
+  },
+  {
+    "id": "turkey-wiki-hosp-167",
+    "regionDistrict": "Balıkesir, Türkiye",
+    "type": "hospital",
+    "lat": 39.65392,
+    "lng": 27.8921,
+    "name": {
+      "en": "SSK Balıkesir Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 266 245 9020",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Turgut Reis Caddesi, Atatürk Mah., Karesi, Balıkesir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "SSK Balıkesir Hastanesi located in Turgut Reis Caddesi, Atatürk Mah., Karesi, Balıkesir, Türkiye. Tel: +90 266 245 9020."
+    },
+    "website": "https://balikesirdh.saglik.gov.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-168",
+    "regionDistrict": "Balıkesir, Türkiye",
+    "type": "hospital",
+    "lat": 40.33939,
+    "lng": 27.93561,
+    "name": {
+      "en": "SSK Bandırma Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Şehit Astsubay Mustafa Soner Varlık Caddesi 6/A, Bandırma, Balıkesir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "SSK Bandırma Hastanesi located in Şehit Astsubay Mustafa Soner Varlık Caddesi 6/A, Bandırma, Balıkesir, Türkiye."
+    },
+    "website": "https://bandirmadh.saglik.gov.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-169",
+    "regionDistrict": "Balıkesir, Türkiye",
+    "type": "hospital",
+    "lat": 39.39999,
+    "lng": 28.12668,
+    "name": {
+      "en": "SSK Bigadiç Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bigadiç, Balıkesir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "SSK Bigadiç Hastanesi located in Bigadiç, Balıkesir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-170",
+    "regionDistrict": "Balıkesir, Türkiye",
+    "type": "hospital",
+    "lat": 39.57663,
+    "lng": 27.043,
+    "name": {
+      "en": "SSK Edremit Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "1, Cenne Tayağı Mahallesi, Edremit, Balıkesir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "SSK Edremit Hastanesi located in 1, Cenne Tayağı Mahallesi, Edremit, Balıkesir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-171",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.18715,
+    "lng": 29.05215,
+    "name": {
+      "en": "Bursa Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Bursa Devlet Hastanesi located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-172",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.43296,
+    "lng": 29.18564,
+    "name": {
+      "en": "Gemlik Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Gemlik Devlet Hastanesi located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-173",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 39.6798,
+    "lng": 29.15543,
+    "name": {
+      "en": "Harmancık Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Harmancık Devlet Hastanesi located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-174",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.08108,
+    "lng": 29.4977,
+    "name": {
+      "en": "İnegöl Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İnegöl, Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "İnegöl Devlet Hastanesi located in İnegöl, Bursa, Türkiye."
+    },
+    "website": "https://inegoldh.saglik.gov.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-175",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.44356,
+    "lng": 29.71718,
+    "name": {
+      "en": "İznik Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 224 757 75 80",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "İznik Devlet Hastanesi located in Bursa, Türkiye. Tel: +90 224 757 75 80."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-176",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.20824,
+    "lng": 28.34767,
+    "name": {
+      "en": "Karacabey Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Şifa Sk. 2, Mecidiye Mh., Karacabey, Bursa, 16700, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Karacabey Devlet Hastanesi located in Şifa Sk. 2, Mecidiye Mh., Karacabey, Bursa, 16700, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-177",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.32311,
+    "lng": 28.9293,
+    "name": {
+      "en": "Mudanya Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Mudanya Devlet Hastanesi located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-178",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.02908,
+    "lng": 28.36336,
+    "name": {
+      "en": "Mustafakemalpaşa Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Mustafakemalpaşa Devlet Hastanesi located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-179",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 39.91044,
+    "lng": 28.98655,
+    "name": {
+      "en": "Orhaneli Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Orhaneli Devlet Hastanesi located in Bursa, Türkiye."
+    },
+    "website": "https://orhanelidh.saglik.gov.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-180",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.49716,
+    "lng": 29.29931,
+    "name": {
+      "en": "Orhangazi Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Orhangazi Devlet Hastanesi located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-181",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.26701,
+    "lng": 29.63204,
+    "name": {
+      "en": "Yenişehir Devlet Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Yenişehir Devlet Hastanesi located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-182",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.26883,
+    "lng": 28.9091,
+    "name": {
+      "en": "Bursa Şehir Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 224 975 00 00",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Şifa Caddesi No : 1, Doğanköy Mahallesi, Nilüfer, Bursa, 16250, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Bursa Şehir Hastanesi located in Şifa Caddesi No : 1, Doğanköy Mahallesi, Nilüfer, Bursa, 16250, Türkiye. Tel: +90 224 975 00 00."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-183",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.43296,
+    "lng": 29.18564,
+    "name": {
+      "en": "SSK Gemlik Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "SSK Gemlik Hastanesi located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-184",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.08108,
+    "lng": 29.4977,
+    "name": {
+      "en": "SSK İnegöl Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İnegöl, Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "SSK İnegöl Hastanesi located in İnegöl, Bursa, Türkiye."
+    },
+    "website": "https://inegoldh.saglik.gov.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-185",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.2147,
+    "lng": 28.35454,
+    "name": {
+      "en": "SSK Karacabey İstasyonu"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "SSK Karacabey İstasyonu located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-186",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.1885,
+    "lng": 29.061,
+    "name": {
+      "en": "SSK Kestel İstasyonu"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "SSK Kestel İstasyonu located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-187",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.49716,
+    "lng": 29.29931,
+    "name": {
+      "en": "SSK Orhangazi İstasyonu"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "SSK Orhangazi İstasyonu located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-188",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.1885,
+    "lng": 29.061,
+    "name": {
+      "en": "SSK Şevket Yılmaz Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "SSK Şevket Yılmaz Hastanesi located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-189",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 41.01686,
+    "lng": 28.93396,
+    "name": {
+      "en": "Uludağ Üniversitesi Tıp Fakültesi Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Topkapı Mahallesi, Fatih, Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Uludağ Üniversitesi Tıp Fakültesi Hastanesi located in Topkapı Mahallesi, Fatih, Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-190",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.20529,
+    "lng": 29.0216,
+    "name": {
+      "en": "Bursa Çocuk Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Bursa Çocuk Hastanesi located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-191",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.1885,
+    "lng": 29.061,
+    "name": {
+      "en": "Göğüs Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Göğüs Hastanesi located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-193",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.21469,
+    "lng": 29.06754,
+    "name": {
+      "en": "Dr. Ayten BOZKAYA Spastik Çocuklar Hastanesi ve Rehabilitasyon Merkezi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "2. Altınova Sk, Altınova, Osmangazi, Bursa, 16250, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Dr. Ayten BOZKAYA Spastik Çocuklar Hastanesi ve Rehabilitasyon Merkezi located in 2. Altınova Sk, Altınova, Osmangazi, Bursa, 16250, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-194",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.21092,
+    "lng": 28.97559,
+    "name": {
+      "en": "Özel Bursa Anadolu Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Bursa Anadolu Hastanesi located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-195",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 41.17975,
+    "lng": 28.88602,
+    "name": {
+      "en": "Özel Acıbadem Bursa Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Acıbadem Bursa Hastanesi located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-196",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.20624,
+    "lng": 28.99373,
+    "name": {
+      "en": "Özel Jimer Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Jimer Hastanesi located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-197",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.25686,
+    "lng": 28.95322,
+    "name": {
+      "en": "Özel Ceylan İnternational Hospital"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Ceylan İnternational Hospital located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-198",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.19117,
+    "lng": 29.11488,
+    "name": {
+      "en": "Özel Medicabil Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Medicabil Hastanesi located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-199",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.1885,
+    "lng": 29.061,
+    "name": {
+      "en": "Özel Gümüş Göl Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Gümüş Göl Hastanesi located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-200",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.1885,
+    "lng": 29.061,
+    "name": {
+      "en": "Özel Esentepe Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Esentepe Hastanesi located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-201",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.19351,
+    "lng": 29.06048,
+    "name": {
+      "en": "Özel VM Medical Park Bursa Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel VM Medical Park Bursa Hastanesi located in Bursa, Türkiye."
+    },
+    "website": "https://www.medicalpark.com.tr/bursa"
+  },
+  {
+    "id": "turkey-wiki-hosp-202",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.20904,
+    "lng": 28.99183,
+    "name": {
+      "en": "Özel Doruk Bursa Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Doruk Bursa Hastanesi located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-203",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.19183,
+    "lng": 29.07709,
+    "name": {
+      "en": "Özel Hayat Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "1. Atan Sokak, Elmasbahçeler, Osmangazi, Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Hayat Hastanesi located in 1. Atan Sokak, Elmasbahçeler, Osmangazi, Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-204",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.20505,
+    "lng": 29.02105,
+    "name": {
+      "en": "Özel Çekirge Kalp ve Aritmi Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Çekirge Kalp ve Aritmi Hastanesi located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-205",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 41.08246,
+    "lng": 29.03709,
+    "name": {
+      "en": "Özel Dünya Göz Bursa Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Nispetiye Caddesi 1, Bursa, 34337, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Dünya Göz Bursa Hastanesi located in Nispetiye Caddesi 1, Bursa, 34337, Türkiye."
+    },
+    "website": "https://dunyagoz.com/"
+  },
+  {
+    "id": "turkey-wiki-hosp-206",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.19196,
+    "lng": 29.1099,
+    "name": {
+      "en": "Özel Doruk Yıldırım Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Doruk Yıldırım Hastanesi located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-207",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.08951,
+    "lng": 29.49524,
+    "name": {
+      "en": "Özel Aritmi İnegöl Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 224 711 01 21",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İnegöl, Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Aritmi İnegöl Hastanesi located in İnegöl, Bursa, Türkiye. Tel: +90 224 711 01 21."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-208",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.1885,
+    "lng": 29.061,
+    "name": {
+      "en": "Özel Cihangir Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Cihangir Hastanesi located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-209",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.1885,
+    "lng": 29.061,
+    "name": {
+      "en": "Özel Romatem FTR Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Romatem FTR Hastanesi located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-210",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.23273,
+    "lng": 28.98018,
+    "name": {
+      "en": "Özel Pembe Mavi Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Pembe Mavi Hastanesi located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-211",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.1885,
+    "lng": 29.061,
+    "name": {
+      "en": "Özel Aritmi Osmangazi Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Aritmi Osmangazi Hastanesi located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-212",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 41.02431,
+    "lng": 29.08255,
+    "name": {
+      "en": "Özel Medicana Bursa Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Medicana Bursa Hastanesi located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-213",
+    "regionDistrict": "Bursa, Türkiye",
+    "type": "hospital",
+    "lat": 40.19117,
+    "lng": 29.11488,
+    "name": {
+      "en": "Özel Medicabil Yıldırım Hastanesi"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bursa, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Medicabil Yıldırım Hastanesi located in Bursa, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-214",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Aliağa Devlet Hastanesi, Aliağa"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Aliağa Devlet Hastanesi, Aliağa located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-215",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Bayındır Devlet Hastanesi, Bayındır"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Bayındır Devlet Hastanesi, Bayındır located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-216",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Bergama Dr. Faruk İlker Devlet Hastanesi, Bergama"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Bergama Dr. Faruk İlker Devlet Hastanesi, Bergama located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-217",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Bornova Türkan Özilhan Devlet Hastanesi, Bornova"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Bornova Türkan Özilhan Devlet Hastanesi, Bornova located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-218",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Çeşme Alper Çizgenakat Devlet Hastanesi, Çeşme"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Çeşme Alper Çizgenakat Devlet Hastanesi, Çeşme located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-219",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Dikili Devlet Hastanesi, Dikili"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Dikili Devlet Hastanesi, Dikili located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-220",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Dr. Behçet Uz Çocuk Hastanesi, Alsancak"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Dr. Behçet Uz Çocuk Hastanesi, Alsancak located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-221",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 38.48498,
+    "lng": 27.17532,
+    "name": {
+      "en": "İzmir City Hospital, Bayraklı"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "İzmir City Hospital, Bayraklı located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-222",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 38.4237,
+    "lng": 27.1428,
+    "name": {
+      "en": "Yenişehir, Konak"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Yenişehir, Konak located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-223",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Foça Devlet Hastanesi, Foça"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Foça Devlet Hastanesi, Foça located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-224",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "İzmir Eğitim Diş Hastanesi, Konak"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "İzmir Eğitim Diş Hastanesi, Konak located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-225",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Kemalpaşa Devlet Hastanesi, Kemalpaşa"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Kemalpaşa Devlet Hastanesi, Kemalpaşa located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-226",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Kiraz Devlet Hastanesi, Kiraz"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Kiraz Devlet Hastanesi, Kiraz located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-227",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Menemen Devlet Hastanesi, Menemen"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Menemen Devlet Hastanesi, Menemen located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-228",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Nevvar - Salih İşgören Alsancak Devlet Hastanesi, Alsancak, Konak"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Nevvar - Salih İşgören Alsancak Devlet Hastanesi, Alsancak, Konak located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-229",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Ödemiş Devlet Hastanesi, Ödemiş"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Ödemiş Devlet Hastanesi, Ödemiş located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-230",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Seferihisar Necat Hepkon Devlet Hastanesi, Seferihisar"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Seferihisar Necat Hepkon Devlet Hastanesi, Seferihisar located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-231",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Selçuk Devlet Hastanesi, Selçuk"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Selçuk Devlet Hastanesi, Selçuk located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-232",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Tire Devlet Hastanesi, Tire"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Tire Devlet Hastanesi, Tire located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-233",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Torbalı Devlet Hastanesi, Torbalı"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Torbalı Devlet Hastanesi, Torbalı located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-234",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Urla Devlet Hastanesi, Urla"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Urla Devlet Hastanesi, Urla located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-235",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "obgyn",
+    "lat": 38.45547,
+    "lng": 27.21108,
+    "name": {
+      "en": "Ege Üniversitesi Tıp Fakültesi Doğumevi, Bornova"
+    },
+    "categoryBadge": {
+      "en": "24/7 Women’s, Maternity & OB/GYN Hospital"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Obstetrics, Gynecology & Maternity Care",
+        "Prenatal, Childbirth & Postpartum Support",
+        "Women’s & Newborn Hospital Care"
+      ]
+    },
+    "directionsText": {
+      "en": "Ege Üniversitesi Tıp Fakültesi Doğumevi, Bornova located in İzmir, Türkiye."
+    },
+    "website": "http://hastane.ege.edu.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-237",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "obgyn",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Buca Doğumevi ve Çocuk Hastalıkları Hastanesi, Buca"
+    },
+    "categoryBadge": {
+      "en": "24/7 Women’s, Maternity & OB/GYN Hospital"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Obstetrics, Gynecology & Maternity Care",
+        "Prenatal, Childbirth & Postpartum Support",
+        "Women’s & Newborn Hospital Care"
+      ]
+    },
+    "directionsText": {
+      "en": "Buca Doğumevi ve Çocuk Hastalıkları Hastanesi, Buca located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-238",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "obgyn",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Özel Çınarlı Kadın Doğum Hastanesi, Konak"
+    },
+    "categoryBadge": {
+      "en": "24/7 Women’s, Maternity & OB/GYN Hospital"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Obstetrics, Gynecology & Maternity Care",
+        "Prenatal, Childbirth & Postpartum Support",
+        "Women’s & Newborn Hospital Care"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Çınarlı Kadın Doğum Hastanesi, Konak located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-239",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Dokuz Eylül Üniversitesi Tıp Fakültesi Hastanesi, İnciraltı, Balçova"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Dokuz Eylül Üniversitesi Tıp Fakültesi Hastanesi, İnciraltı, Balçova located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-240",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Ege Üniversitesi Tıp Fakültesi Hastanesi, Bornova"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Ege Üniversitesi Tıp Fakültesi Hastanesi, Bornova located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-241",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "İzmir Atatürk Eğitim ve Araştırma Hastanesi, Yeşilyurt, Konak"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "İzmir Atatürk Eğitim ve Araştırma Hastanesi, Yeşilyurt, Konak located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-242",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Çiğli Eğitim ve Araştırma Hastanesi, Çiğli"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Çiğli Eğitim ve Araştırma Hastanesi, Çiğli located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-243",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Buca Seyfi Demirsoy Eğitim ve Araştırma Hastanesi, Buca"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Buca Seyfi Demirsoy Eğitim ve Araştırma Hastanesi, Buca located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-244",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "obgyn",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Başkent Üniversitesi Zübeyde Hanım Hastanesi, Bostanlı, Karşıyaka"
+    },
+    "categoryBadge": {
+      "en": "24/7 Women’s, Maternity & OB/GYN Hospital"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Obstetrics, Gynecology & Maternity Care",
+        "Prenatal, Childbirth & Postpartum Support",
+        "Women’s & Newborn Hospital Care"
+      ]
+    },
+    "directionsText": {
+      "en": "Başkent Üniversitesi Zübeyde Hanım Hastanesi, Bostanlı, Karşıyaka located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-245",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "İzmir Tınaztepe Üniversitesi Özel Buca Hastanesi, Buca"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "İzmir Tınaztepe Üniversitesi Özel Buca Hastanesi, Buca located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-246",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "İzmir Tınaztepe Üniversitesi Özel Galen Hastanesi, Buca"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "İzmir Tınaztepe Üniversitesi Özel Galen Hastanesi, Buca located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-247",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "İzmir Ekonomi Üniversitesi Özel Medical Point Hastanesi, Karşıyaka"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "İzmir Ekonomi Üniversitesi Özel Medical Point Hastanesi, Karşıyaka located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-248",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Özel Akut Kalp Damar Hastanesi, Gaziemir"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Akut Kalp Damar Hastanesi, Gaziemir located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-249",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Özel Atakalp Hastanesi, Konak"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Atakalp Hastanesi, Konak located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-250",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Özel Baki Uzun Hastanesi, Karabağlar"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Baki Uzun Hastanesi, Karabağlar located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-251",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 38.46088,
+    "lng": 27.16698,
+    "name": {
+      "en": "BatıAnadolu Central Hospital, Bayraklı"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "BatıAnadolu Central Hospital, Bayraklı located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-253",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Özel Ege Sağlık Hastanesi, Alsancak, Konak"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Ege Sağlık Hastanesi, Alsancak, Konak located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-254",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Özel Egepol Hastanesi, Karabağlar"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Egepol Hastanesi, Karabağlar located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-255",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Özel El Ve Mikrocerrahi Hastanesi, Alsancak, Konak"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel El Ve Mikrocerrahi Hastanesi, Alsancak, Konak located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-256",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Özel Gazi Hastanesi, Alsancak, Konak"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Gazi Hastanesi, Alsancak, Konak located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-259",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Özel İzmir Hastanesi, Konak"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel İzmir Hastanesi, Konak located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-260",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Özel Karataş Hastanesi, Karataş, Konak"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Karataş Hastanesi, Karataş, Konak located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-261",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Özel Kent Hastanesi, Çiğli"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Kent Hastanesi, Çiğli located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-262",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Medical Park İzmir Hastanesi, Karşıyaka"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Medical Park İzmir Hastanesi, Karşıyaka located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-263",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Özel Medifema Hastanesi, Torbalı"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Medifema Hastanesi, Torbalı located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-264",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Özel Su Hastanesi, Kahramanlar, Konak"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Su Hastanesi, Kahramanlar, Konak located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-265",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Özel Tınaztepe Torbalı Hastanesi, Torbalı"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Özel Tınaztepe Torbalı Hastanesi, Torbalı located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-266",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 38.4237,
+    "lng": 27.1428,
+    "name": {
+      "en": "Dentleon Hospital, Bornova"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Dentleon Hospital, Bornova located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-267",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "D.D.Y. Hastanesi, Alsancak, Konak"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "D.D.Y. Hastanesi, Alsancak, Konak located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-268",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 38.4237,
+    "lng": 27.1428,
+    "name": {
+      "en": "Konak"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Konak located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-269",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Karşıyaka Devlet Hastanesi, Serinkuyu, Karşıyaka"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Karşıyaka Devlet Hastanesi, Serinkuyu, Karşıyaka located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-270",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 37.35426,
+    "lng": 27.26823,
+    "name": {
+      "en": "Bozyaka Eğitim ve Araştırma Hastanesi, Bozyaka, Konak"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Bozyaka Eğitim ve Araştırma Hastanesi, Bozyaka, Konak located in İzmir, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-271",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.90074,
+    "lng": 32.75701,
+    "name": {
+      "en": "Ankara Bilkent City Hospital"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 312 552 60 00",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "1604. Cadde 9, Üniversiteler Mahallesi, Çankaya, Ankara, 06800, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Ankara Bilkent City Hospital located in 1604. Cadde 9, Üniversiteler Mahallesi, Çankaya, Ankara, 06800, Türkiye. Tel: +90 312 552 60 00."
+    },
+    "website": "https://ankarasehir.saglik.gov.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-272",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.96367,
+    "lng": 32.82779,
+    "name": {
+      "en": "Ankara Etlik City Hospital"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 312 797 00 00",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Halil Sezai Erkut Caddesi 5, Varlık, Yenimahalle, Ankara, 06170, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Ankara Etlik City Hospital located in Halil Sezai Erkut Caddesi 5, Varlık, Yenimahalle, Ankara, 06170, Türkiye. Tel: +90 312 797 00 00."
+    },
+    "website": "https://etliksehir.saglik.gov.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-273",
+    "regionDistrict": "Ankara, Türkiye",
+    "type": "hospital",
+    "lat": 39.9334,
+    "lng": 32.8597,
+    "name": {
+      "en": "Gülhane Training and Research Hospital"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Gülhane Training and Research Hospital located in Ankara, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-274",
+    "regionDistrict": "Istanbul, Türkiye",
+    "type": "hospital",
+    "lat": 41.07107,
+    "lng": 28.99919,
+    "name": {
+      "en": "American Hospital (Istanbul)"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Istanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "American Hospital (Istanbul) located in Istanbul, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-275",
+    "regionDistrict": "Kocaeli, Türkiye",
+    "type": "hospital",
+    "lat": 41.01337,
+    "lng": 28.65691,
+    "name": {
+      "en": "Anadolu Medical Center"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Sultan Ahmet Caddesi 9, Kocaeli, 34515, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Anadolu Medical Center located in Sultan Ahmet Caddesi 9, Kocaeli, 34515, Türkiye."
+    },
+    "website": "https://www.medihaus.com.tr/"
+  },
+  {
+    "id": "turkey-wiki-hosp-276",
+    "regionDistrict": "Samsun, Türkiye",
+    "type": "hospital",
+    "lat": 41.27978,
+    "lng": 36.33166,
+    "name": {
+      "en": "Samsun City Hospital"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Samsun, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Samsun City Hospital located in Samsun, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-wiki-hosp-277",
+    "regionDistrict": "İzmir, Türkiye",
+    "type": "hospital",
+    "lat": 38.42428,
+    "lng": 27.16039,
+    "name": {
+      "en": "Eşrefpaşa Hospital"
+    },
+    "categoryBadge": {
+      "en": "24/7 Hospital & Emergency Care"
+    },
+    "phone": "+90 232 293 80 00",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "315, İzmir, Türkiye"
+    },
+    "services": {
+      "en": [
+        "24/7 Emergency & Inpatient Hospital Care",
+        "Maternal, Obstetric & Gynecological Referral",
+        "General Medical & Outpatient Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Eşrefpaşa Hospital located in 315, İzmir, Türkiye. Tel: +90 232 293 80 00."
+    },
+    "website": "https://esrefpasahastanesi.izmir.bel.tr/"
   }
 ];

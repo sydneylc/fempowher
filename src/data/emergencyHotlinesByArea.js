@@ -503,6 +503,18 @@ export const NATIONAL_CRISIS_DIRECTORY = {
       'ALO 183 (Social Support & Violence Against Women Line): Call 183 (24/7 Free)'
     ]
   },
+  'türkiye': {
+    emergencyNumber: '112 (Single National Emergency)',
+    crisisLines: [
+      'ALO 183 (Social Support & Violence Against Women Line): Call 183 (24/7 Free)'
+    ]
+  },
+  turkiye: {
+    emergencyNumber: '112 (Single National Emergency)',
+    crisisLines: [
+      'ALO 183 (Social Support & Violence Against Women Line): Call 183 (24/7 Free)'
+    ]
+  },
   ukraine: {
     emergencyNumber: '112 (General Emergency) / 102 (Police) / 103 (Ambulance)',
     crisisLines: [

@@ -108,7 +108,7 @@ import WorldviewHomePage from './pages/WorldviewHomePage.js?v=429';
 import BeingAWomanInHomePage from './pages/BeingAWomanInHomePage.js?v=429';
 import AnonBeingAWomanWorldViewPage from './pages/AnonBeingAWomanWorldViewPage.js?v=429';
 import YourProfileHomePage1 from './pages/YourProfileHomePage1.js?v=429';
-import QuickExitBtn1 from './pages/QuickExitBtn1.js?v=450';
+import QuickExitBtn1 from './pages/QuickExitBtn1.js?v=454';
 
 const h = React.createElement;
 
@@ -2528,7 +2528,7 @@ export default function App() {
             'div',
             {
               className: 'bg-white border-b-2 px-3 py-2 flex flex-col gap-2 z-20 shadow-sm',
-              style: { borderColor: '#FEACEC'}
+              style: { borderColor: '#FEACEC', paddingInlineEnd: '30px' }
             },
             // Top Row: Pink-outlined title centered on top, Search bar + Find + Satellite in top right in line with it
             h(

@@ -20,7 +20,7 @@ import {
   isRtlLanguage,
   cleanBackLabel
 } from './data/translations.js?v=445';
-import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=457';
+import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=458';
 import { AGE_SPECIFIC_ISSUES, getEducationTopicIssues } from './data/healthContent.js?v=429';
 import { fetchLiveCentersNearPoint, isInvalidFacilityName } from './data/liveOverpassDiscovery.js?v=446';
 import { getImmediateCrisisInfoForArea, getRegionalEmergencyNumberForClinic } from './data/emergencyHotlinesByArea.js?v=437';
@@ -39,7 +39,7 @@ import AnonPage1 from './pages/AnonPage1.js?v=429';
 import TOTAL_ANON_CONFIG from './pages/TotalAnon.js?v=429';
 import FemPowHerPreBoardingBPage from './pages/FemPowHerPreBoardingBPage.js?v=429';
 import MapLegend1 from './pages/MapLegend1.js?v=429';
-import DatabasePage1 from './pages/DatabasePage1.js?v=456';
+import DatabasePage1 from './pages/DatabasePage1.js?v=458';
 import HelplinesPage1 from './pages/HelplinesPage1.js?v=441';
 import MyBodyandHealthHomePage1 from './pages/MyBodyandHealthHomePage1.js?v=429';
 import { findClosestGeoPlace, resolveMultilingualAlias } from './pages/SmartSearchBtn1.js?v=435';
@@ -873,7 +873,21 @@ export default function App() {
   const isWomensHealthFacility = (c) => {
     if (!c || isSafeHavenFacility(c)) return false;
     const rawType = String(c.type || '').trim().toLowerCase();
-    return rawType === 'obgyn' || Boolean(c.offersObgyn) || hasWomensHealthInTitle(c);
+    if (rawType === 'obgyn' || Boolean(c.offersObgyn) || hasWomensHealthInTitle(c)) return true;
+    const pcList = c.pertinentCenters?.en || (Array.isArray(c.pertinentCenters) ? c.pertinentCenters : []);
+    if (Array.isArray(pcList) && pcList.some((p) => MATERNITY_NAME_REGEX.test(String(p || '')))) return true;
+    const svcs = c.services?.en || (Array.isArray(c.services) ? c.services : []);
+    if (
+      Array.isArray(svcs) &&
+      svcs.some(
+        (s) =>
+          !/call ahead|not yet verified|not individually verified|does not|not an ob|unverified|confirm/i.test(String(s || '')) &&
+          MATERNITY_NAME_REGEX.test(String(s || ''))
+      )
+    ) {
+      return true;
+    }
+    return false;
   };
 
   const rawSortedHospitals = allGlobalEmergencyPool
@@ -2742,7 +2756,7 @@ export default function App() {
                       'h3',
                       { className: 'text-base sm:text-lg font-extrabold leading-snug', style: { color: '#9F133A'} },
                       cleanTitle,
-                      (hasWomensHealthInTitle(selectedClinic) || Boolean(selectedClinic.offersObgyn)) &&
+                      isWomensHealthFacility(selectedClinic) &&
                         renderMaroonPregnantIcon(18, { marginInlineStart: '6px', verticalAlign: 'text-bottom' })
                     )
                   ),
@@ -3088,7 +3102,7 @@ export default function App() {
                       style: { color: '#9F133A'}
                     },
                     mainTitle,
-                    hasWomensHealthInTitle(clinic) &&
+                    isWomensHealthFacility(clinic) &&
                       renderMaroonPregnantIcon(20, { marginInlineStart: '6px', verticalAlign: 'text-bottom' })
                   ),
                   // Pertinent Women's / Maternity / OB-GYN Centers Listed Underneath Title

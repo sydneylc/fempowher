@@ -12,6 +12,28 @@ import { getRegionalEmergencyNumberForClinic as defaultGetRegionalEmergency } fr
 
 const h = React.createElement;
 
+const PREGNANT_WOMAN_SVG_PATH =
+  'M36.33 2.91 L37.59 2.86 L39.43 3.31 L40.71 4.01 L41.86 5.27 L42.99 7.42 L43.87 10.27 L44.33 12.99 L44.43 15.28 L44.36 15.42 L44.24 15.37 L43.69 13.73 L43.34 12.99 L41.43 11.40 L40.44 9.21 L39.56 8.01 L38.74 7.19 L38.01 6.82 L35.20 6.12 L33.87 5.37 L33.82 4.67 L34.03 4.11 L34.76 3.42 Z M33.83 6.22 L34.12 6.44 L34.49 8.15 L35.04 9.57 L35.73 10.74 L36.17 11.29 L36.62 11.60 L37.62 11.81 L37.48 12.38 L36.88 12.87 L36.15 13.35 L35.90 13.31 L34.75 12.05 L33.87 10.52 L33.48 9.15 L33.49 7.62 Z M35.04 6.88 L37.24 7.37 L38.12 7.69 L38.63 8.06 L38.74 8.28 L38.61 8.91 L38.10 10.27 L37.37 10.96 L36.88 10.90 L36.44 10.47 L35.48 8.69 L35.04 7.38 Z M39.31 9.18 L39.49 9.17 L39.93 9.83 L40.99 12.05 L42.57 13.21 L42.99 13.88 L44.53 19.14 L44.76 20.77 L44.75 21.73 L42.52 24.11 L38.96 27.44 L36.04 29.02 L35.62 29.14 L35.16 28.94 L32.61 27.44 L31.90 26.73 L31.20 25.56 L30.88 24.47 L30.88 22.54 L31.20 21.44 L31.79 20.39 L32.77 19.40 L34.11 18.65 L35.27 18.28 L35.84 17.75 L35.98 17.39 L35.02 16.82 L34.71 16.36 L34.71 15.97 L35.29 15.02 L35.84 14.47 L37.42 13.42 L38.17 12.75 L38.41 12.00 L38.32 11.26 L39.02 10.08 Z M40.66 15.49 L40.33 15.67 L40.28 16.16 L41.46 19.91 L41.64 21.04 L37.42 26.46 L35.84 26.52 L34.11 26.87 L33.82 27.23 L34.20 27.60 L35.62 27.29 L37.75 27.22 L40.55 23.77 L42.34 21.30 L42.45 20.90 L41.79 18.38 L41.02 15.97 Z';
+
+const renderMaroonPregnantIcon = (heightPx = 17) =>
+  h(
+    'svg',
+    {
+      viewBox: '30.5 2.5 14.8 27.0',
+      width: Math.round(heightPx * 0.56 * 10) / 10,
+      height: heightPx,
+      style: {
+        display: 'inline-block',
+        flexShrink: 0,
+        overflow: 'visible',
+        marginInlineStart: '6px',
+        verticalAlign: 'text-bottom'
+      },
+      'aria-hidden': 'true'
+    },
+    h('path', { d: PREGNANT_WOMAN_SVG_PATH, fill: '#9F133A', fillRule: 'evenodd' })
+  );
+
 const NATION_MATCH_ALIASES = {
   'UNITED STATES OF AMERICA': ['usa', 'united states'],
   'UNITED KINGDOM': ['united kingdom', 'uk', 'england', 'scotland', 'wales', 'northern ireland'],
@@ -298,7 +320,8 @@ export default function DatabasePage1({
           className: 'text-base sm:text-lg font-bold text-center',
           style: { color: '#9F133A' }
         },
-        clinic.name?.en
+        clinic.name?.en,
+        clinic.type !== 'safe-haven' && Boolean(clinic.offersObgyn) && renderMaroonPregnantIcon(17)
       ),
       h(
         'div',

@@ -42,7 +42,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Department of Obstetrics & Gynecology, Labor & Delivery & Level III NICU",
         "Maternal-Fetal Medicine, Reproductive Medicine & Passageway Domestic Abuse Program"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ma-bwh-faulkner-jp",
@@ -76,7 +77,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Comprehensive Breast Health Center & Women’s Diagnostic Imaging",
         "Gynecologic Surgery & Passageway Domestic Violence Support"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ma-bwh-foxborough",
@@ -110,7 +112,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Prenatal & Postpartum Care, Routine Gynecology & Colposcopy",
         "Women’s Diagnostic Imaging & Mammography"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ma-boston-medical-center",
@@ -144,7 +147,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Labor & Delivery, Birth Sisters Multicultural Midwifery & Level III NICU",
         "Refugee Women’s Health Clinic (Bridging Clinic), Project RESPECT & Domestic Violence Program"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ma-mass-general-hospital",
@@ -178,7 +182,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Labor & Delivery, Maternal-Fetal Medicine, Nurse-Midwifery & Level III NICU",
         "MGH Fertility Center, Gynecologic Oncology & HAVEN Domestic Abuse Advocacy"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ma-bidmc-boston",
@@ -212,7 +217,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Center for Maternal-Fetal Medicine, Perinatal Diagnostics & Level III NICU",
         "Center for Violence Prevention and Recovery (CVPR) & Rape Crisis Intervention"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ma-tufts-medical-center",
@@ -246,7 +252,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Maternal-Fetal Medicine, High-Risk Pregnancy & Perinatal Diagnosis",
         "Gynecologic Oncology, Urogynecology & Complex Family Planning"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ma-mount-auburn-cambridge",
@@ -280,7 +287,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Labor & Delivery, Postpartum Family Unit & Special Care Nursery",
         "Hoffman Breast Center & Pelvic Floor / Urogynecology Center"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-hosp-2",
@@ -314,7 +322,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Maternal-Fetal Medicine, High-Risk Perinatal Unit & Level III NICU",
         "Comprehensive Gynecology, Urogynecology & Reproductive Endocrinology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ma-baystate-springfield",
@@ -347,7 +356,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Wesson Women & Infants’ Unit & Department of Obstetrics and Gynecology",
         "Regional Perinatal Center, High-Risk Maternal-Fetal Medicine & Level III NICU"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-ma-boston-rosies-place-harrison-ave",
@@ -1109,7 +1119,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Esteban de Luca 2151, Parque Patricios, C1246ABQ CABA, Argentina."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "latam-dir-hosp-4",
@@ -1136,7 +1147,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Av. Cardeñosa 2900, Alto Verde, X5008 Córdoba, Argentina."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "latam-dir-hosp-5",
@@ -1163,7 +1175,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Moreno 960 / San Luis 2020, S2000 Rosario, Santa Fe, Argentina."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "latam-dir-safe-15",
@@ -1355,7 +1368,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Carrera 10 # 1-66 Sur, San Bernardo, Bogotá 110411, Colombia."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "latam-dir-hosp-8",
@@ -1610,7 +1624,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Calle Montes Urales 800, Lomas Virreyes, Miguel Hidalgo, 11000 Ciudad de México, CDMX, Mexico."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "latam-dir-hosp-11",
@@ -1637,7 +1652,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Calle Estaño 307, Felipe Ángeles, Venustiano Carranza, 15310 Ciudad de México, CDMX, Mexico."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "latam-dir-hosp-12",
@@ -2998,7 +3014,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Av. Alfonso Ugarte 825, Cercado de Lima, Lima 15001, Peru."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "peru-minsa-hosp-3",
@@ -3511,7 +3528,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Jr. Puno 911, Huancayo, Junín 12001, Peru."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "peru-minsa-hosp-22",
@@ -4632,7 +4650,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Av. Deputado Emílio Carlos, 3100, Vila Nova Cachoeirinha, São Paulo - SP, 02720-200, Brazil."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "brazil-legal-hosp-3",
@@ -4686,7 +4705,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rua Lucas de Leyde, 257, Rio Pequeno, São Paulo - SP, 05376-010, Brazil."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "brazil-legal-hosp-5",
@@ -4767,7 +4787,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rua General José Cristino, 87, São Cristóvão, Rio de Janeiro - RJ, 20921-400, Brazil."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "brazil-legal-hosp-8",
@@ -4794,7 +4815,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rua Jorge Schmidt, 331, Marechal Hermes, Rio de Janeiro - RJ, 21610-642, Brazil."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "brazil-legal-hosp-9",
@@ -4848,7 +4870,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Av. do Contorno, 9494, Prado, Belo Horizonte - MG, 30110-068, Brazil."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "brazil-legal-hosp-11",
@@ -5010,7 +5033,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "SGAS 608, Módulo A, Asa Sul, Brasília - DF, 70203-900, Brazil."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "brazil-legal-hosp-17",
@@ -5037,7 +5061,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rua Teixeira Barros, 72, Brotas, Salvador - BA, 40279-080, Brazil."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "brazil-legal-hosp-18",
@@ -5064,7 +5089,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rua do Limoeiro, 137, Nazaré, Salvador - BA, 40055-150, Brazil."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "brazil-legal-hosp-19",
@@ -5091,7 +5117,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rua Coronel Nunes de Melo, s/n, Rodolfo Teófilo, Fortaleza - CE, 60430-270, Brazil."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "brazil-legal-hosp-20",
@@ -5145,7 +5172,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Av. Independência, 661, Independência, Porto Alegre - RS, 90035-076, Brazil."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "brazil-legal-hosp-22",
@@ -5199,7 +5227,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Av. Nilo Peçanha, 259, Petrópolis, Natal - RN, 59012-310, Brazil."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "brazil-legal-hosp-24",
@@ -5658,7 +5687,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Alameda Joaquim Eugênio de Lima, 383, Bela Vista, São Paulo - SP, 01403-001, Brazil."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "brazil-wiki-hosp-16",
@@ -5685,7 +5715,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rua Dr. Alceu de Campos Rodrigues, 95, Vila Nova Conceição, São Paulo - SP, 04544-000, Brazil."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "brazil-wiki-hosp-17",
@@ -6576,7 +6607,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rua José de Alencar, 286, Menino Deus, Porto Alegre - RS, 90880-481, Brazil."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "brazil-wiki-hosp-50",
@@ -7548,7 +7580,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Women’s College Hospital) serving Toronto, Ontario, Canada. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-hosp-33-u2",
@@ -7575,7 +7608,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Mount Sinai Maternity) serving Toronto, Ontario, Canada. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-33",
@@ -7656,7 +7690,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Montreal, Quebec, Canada. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-34",
@@ -7737,7 +7772,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Vancouver, BC, Canada. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-35",
@@ -7819,7 +7855,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Calgary, Alberta, Canada. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-36",
@@ -7873,7 +7910,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Winnipeg, Manitoba, Canada. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-37",
@@ -7927,7 +7965,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Halifax, Nova Scotia, Canada. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-38",
@@ -7981,7 +8020,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Iqaluit, Nunavut, Canada. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-39",
@@ -8035,7 +8075,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Mexico City, Mexico. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-40",
@@ -8116,7 +8157,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Guadalajara, Jalisco, Mexico. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-41",
@@ -8170,7 +8212,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Monterrey, Nuevo León, Mexico. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-42",
@@ -8278,7 +8321,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Guatemala City, Guatemala. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-44",
@@ -8413,7 +8457,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Tegucigalpa, Honduras. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-46",
@@ -8467,7 +8512,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Managua, Nicaragua. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-47",
@@ -8575,7 +8621,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Panama City, Panama. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-49",
@@ -8683,7 +8730,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Port-au-Prince, Haiti. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-51",
@@ -8764,7 +8812,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Santo Domingo, Dominican Republic. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-52",
@@ -8818,7 +8867,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Kingston, Jamaica. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-53",
@@ -8872,7 +8922,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving San Juan, Puerto Rico. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-54",
@@ -8926,7 +8977,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Bogotá, Colombia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-55",
@@ -9007,7 +9059,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Medellín / Cali, Colombia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-56",
@@ -9061,7 +9114,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Caracas, Venezuela. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-57",
@@ -9169,7 +9223,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Lima, Peru. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-59",
@@ -9250,7 +9305,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Cusco, Peru. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-60",
@@ -9412,7 +9468,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Santiago, Chile. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-62",
@@ -9466,7 +9523,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Buenos Aires, Argentina. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-63",
@@ -9547,7 +9605,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Córdoba / Rosario, Argentina. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-64",
@@ -9655,7 +9714,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Asunción, Paraguay. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-66",
@@ -9763,7 +9823,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Rio de Janeiro, Brazil. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-68",
@@ -9817,7 +9878,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Salvador / Recife, Brazil. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-69",
@@ -9871,7 +9933,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Manaus, Amazonia, Brazil. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-70",
@@ -9925,7 +9988,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving London, United Kingdom. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-71",
@@ -9979,7 +10043,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Manchester / Birmingham, UK. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-72",
@@ -10114,7 +10179,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Dublin, Ireland. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-74",
@@ -10168,7 +10234,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Paris, France. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-75",
@@ -10249,7 +10316,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Lyon / Marseille, France. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-76",
@@ -10681,7 +10749,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Madrid, Spain. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-83",
@@ -10735,7 +10804,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Barcelona, Catalonia, Spain. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-84",
@@ -10789,7 +10859,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Lisbon, Portugal. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-85",
@@ -10978,7 +11049,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Athens, Greece. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-88",
@@ -11032,7 +11104,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Stockholm, Sweden. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-89",
@@ -11194,7 +11267,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Helsinki, Finland. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-92",
@@ -11248,7 +11322,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Reykjavik, Iceland. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-93",
@@ -11302,7 +11377,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Warsaw, Poland. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-94",
@@ -11356,7 +11432,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Prague, Czechia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-95",
@@ -11410,7 +11487,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Budapest, Hungary. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-96",
@@ -11464,7 +11542,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Bucharest, Romania. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-97",
@@ -11518,7 +11597,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Sofia, Bulgaria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-98",
@@ -11572,7 +11652,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Belgrade, Serbia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-99",
@@ -11626,7 +11707,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Sarajevo, Bosnia & Herzegovina. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-100",
@@ -11680,7 +11762,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Tirana, Albania. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-101",
@@ -11734,7 +11817,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Kyiv, Ukraine. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-102",
@@ -11815,7 +11899,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Lviv, Ukraine. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-103",
@@ -11869,7 +11954,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Tbilisi, Georgia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-104",
@@ -11923,7 +12009,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Yerevan, Armenia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-105",
@@ -11977,7 +12064,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Baku, Azerbaijan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-106",
@@ -12031,7 +12119,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Cairo, Egypt. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-107",
@@ -12085,7 +12174,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Tunis, Tunisia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-108",
@@ -12166,7 +12256,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Algiers, Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-109",
@@ -12247,7 +12338,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Casablanca / Rabat, Morocco. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-110",
@@ -12301,7 +12393,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Port Sudan) serving Khartoum / Port Sudan, Sudan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-hosp-111-u2",
@@ -12328,7 +12421,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Omdurman Maternity Hospital (UNFPA)) serving Khartoum / Port Sudan, Sudan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-111",
@@ -12409,7 +12503,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Juba, South Sudan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-112",
@@ -12463,7 +12558,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Mekelle, Tigray, Ethiopia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-113",
@@ -12598,7 +12694,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Asmara, Eritrea. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-115",
@@ -12652,7 +12749,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Djibouti City, Djibouti. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-116",
@@ -12706,7 +12804,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Hargeisa, Somaliland. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-117",
@@ -12760,7 +12859,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Mogadishu, Somalia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-118",
@@ -12814,7 +12914,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Pumwani Maternity) serving Nairobi, Kenya. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-hosp-119-u2",
@@ -12841,7 +12942,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Nairobi Women’s Hospital) serving Nairobi, Kenya. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-119",
@@ -12895,7 +12997,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (IRC Hagadera) serving Dadaab / Kakuma Camps, Kenya. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-hosp-120-u2",
@@ -12922,7 +13025,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (MSF Dagahaley Maternity Hospital) serving Dadaab / Kakuma Camps, Kenya. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-120",
@@ -12976,7 +13080,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Kampala, Uganda. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-121",
@@ -13030,7 +13135,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (CHUK Maternity) serving Kigali, Rwanda. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-hosp-122-u2",
@@ -13057,7 +13163,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Kacyiru Hospital) serving Kigali, Rwanda. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-122",
@@ -13111,7 +13218,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Bujumbura, Burundi. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-123",
@@ -13165,7 +13273,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Dar es Salaam, Tanzania. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-124",
@@ -13327,7 +13436,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Kinshasa, DR Congo. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-126",
@@ -13435,7 +13545,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Bangui, Central African Republic. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-128",
@@ -13489,7 +13600,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving N’Djamena, Chad. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-129",
@@ -13597,7 +13709,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Lagos, Nigeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-hosp-132",
@@ -13624,7 +13737,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Abuja / Kano, Nigeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-132",
@@ -13678,7 +13792,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Accra, Ghana. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-133",
@@ -13813,7 +13928,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Dakar, Senegal. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-135",
@@ -13894,7 +14010,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Bamako, Mali. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-136",
@@ -13948,7 +14065,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Ouagadougou, Burkina Faso. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-137",
@@ -14002,7 +14120,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Conakry, Guinea. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-138",
@@ -14056,7 +14175,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Freetown, Sierra Leone. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-139",
@@ -14110,7 +14230,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Monrovia, Liberia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-140",
@@ -14164,7 +14285,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Lusaka, Zambia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-141",
@@ -14245,7 +14367,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Lilongwe, Malawi. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-142",
@@ -14299,7 +14422,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Harare, Zimbabwe. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-143",
@@ -14353,7 +14477,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Maputo, Mozambique. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-144",
@@ -14434,7 +14559,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Luanda, Angola. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-145",
@@ -14705,7 +14831,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Amman, Jordan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-151",
@@ -14759,7 +14886,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Rafik Hariri University Hospital, Maternity) serving Beirut, Lebanon. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-hosp-152-u2",
@@ -14786,7 +14914,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Red Cross) serving Beirut, Lebanon. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-152",
@@ -14840,7 +14969,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Al-Zahrawi Maternity) serving Damascus / Idlib, Syria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-hosp-153-u2",
@@ -14867,7 +14997,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (UNFPA Women’s Clinic) serving Damascus / Idlib, Syria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-153",
@@ -14921,7 +15052,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Baghdad / Erbil, Iraq & Kurdistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-154",
@@ -14975,7 +15107,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Ramallah / Gaza, Palestine. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-155",
@@ -15056,7 +15189,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Sana’a / Aden, Yemen. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-156",
@@ -15110,7 +15244,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Riyadh / Jeddah, Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-157",
@@ -15164,7 +15299,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Dubai / Abu Dhabi, UAE. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-158",
@@ -15218,7 +15354,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Istanbul / Ankara, Turkey. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-hosp-160",
@@ -15245,7 +15382,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Tehran, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-160",
@@ -15299,7 +15437,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Malalai Maternity Hospital) serving Kabul / Herat, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-hosp-161-u2",
@@ -15326,7 +15465,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (MSF Khost Maternity) serving Kabul / Herat, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-161",
@@ -15407,7 +15547,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Tashkent, Uzbekistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-162",
@@ -15461,7 +15602,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Research Center of Obstetrics, Gynecology and Perinatology (Akuşerlık, Ginekologiia jäne Perinatologiia Ğylymi Ortalyğy) at Dostyk Ave 125, Almaty, Kazakhstan. Phone: +7 727 300 4599."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-163",
@@ -15515,7 +15657,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Bishkek, Kyrgyzstan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-164",
@@ -15569,7 +15712,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Dushanbe, Tajikistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-165",
@@ -15623,7 +15767,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Quetta, Balochistan, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-166",
@@ -15677,7 +15822,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Peshawar, Khyber Pakhtunkhwa, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-167",
@@ -15758,7 +15904,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Sobhraj Maternity Hospital) serving Karachi, Sindh, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-hosp-168-u2",
@@ -15785,7 +15932,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (JPMC OB/GYN Ward) serving Karachi, Sindh, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-168",
@@ -15866,7 +16014,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Lady Willingdon) serving Lahore, Punjab, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-hosp-169-u2",
@@ -15893,7 +16042,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Lady Aitchison Women’s Hospital) serving Lahore, Punjab, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-169",
@@ -15947,7 +16097,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Garhwal / Dehradun, Uttarakhand, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-170",
@@ -16001,7 +16152,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Lady Hardinge Medical College) serving New Delhi, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-hosp-171-u2",
@@ -16109,7 +16261,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Mumbai, Maharashtra, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-172",
@@ -16163,7 +16316,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Kolkata, West Bengal, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-173",
@@ -16217,7 +16371,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Chennai, Tamil Nadu, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-174",
@@ -16298,7 +16453,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Bengaluru, Karnataka, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-175",
@@ -16352,7 +16508,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Guwahati, Assam / Northeast India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-176",
@@ -16433,7 +16590,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Cox’s Bazar / Ukhiya, Bangladesh. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-177",
@@ -16487,7 +16645,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Azimpur Maternity) serving Dhaka, Bangladesh. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-hosp-178-u2",
@@ -16568,7 +16727,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Sylhet / Chittagong, Bangladesh. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-179",
@@ -16622,7 +16782,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Kathmandu, Nepal. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-180",
@@ -16676,7 +16837,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Castle Street Hospital for Women) serving Colombo, Sri Lanka. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-hosp-181-u2",
@@ -16703,7 +16865,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (De Soysa Maternity) serving Colombo, Sri Lanka. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-181",
@@ -16757,7 +16920,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Yangon / Rakhine, Myanmar. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-182",
@@ -16838,7 +17002,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Bangkok / Mae Sot, Thailand. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-183",
@@ -16919,7 +17084,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Phnom Penh, Cambodia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-184",
@@ -16973,7 +17139,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Vientiane, Laos. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-186",
@@ -17027,7 +17194,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Kuala Lumpur, Malaysia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-187",
@@ -17108,7 +17276,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Singapore. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-188",
@@ -17162,7 +17331,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Manila, Philippines. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-190",
@@ -17216,7 +17386,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Tokyo, Japan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-191",
@@ -17297,7 +17468,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Seoul, South Korea. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-192",
@@ -17378,7 +17550,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Taipei, Taiwan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-193",
@@ -17432,7 +17605,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Ulaanbaatar, Mongolia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-194",
@@ -17486,7 +17660,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Sydney, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-195",
@@ -17567,7 +17742,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Melbourne, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-196",
@@ -17621,7 +17797,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Brisbane / Perth, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-197",
@@ -17675,7 +17852,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Auckland, New Zealand. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-198",
@@ -17756,7 +17934,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Port Moresby, Papua New Guinea. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-199",
@@ -17837,7 +18016,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Suva, Fiji. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-200",
@@ -17891,7 +18071,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Sioux Lookout / Nishnawbe Aski Nation, Rural Ontario, Canada. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-212",
@@ -17945,7 +18126,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Yellowknife, Northwest Territories, Canada. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-213",
@@ -18026,7 +18208,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Whitehorse, Yukon, Canada. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-214",
@@ -18080,7 +18263,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving San Cristóbal de las Casas, Rural Chiapas, Mexico. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-215",
@@ -18134,7 +18318,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Mérida / Rural Yucatán, Mexico. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-216",
@@ -18188,7 +18373,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Quiché / Huehuetenango Highlands, Guatemala. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-217",
@@ -18269,7 +18455,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Bluefields / Mosquito Coast, Rural Nicaragua. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-218",
@@ -18323,7 +18510,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Quibdó, Chocó Pacific Rainforest, Colombia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-219",
@@ -18377,7 +18565,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Riohacha, La Guajira (Wayuu Territory), Colombia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-220",
@@ -18458,7 +18647,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Iquitos, Loreto Amazon Basin, Peru. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-221",
@@ -18539,7 +18729,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Puno / Lake Titicaca Altiplano, Peru. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-222",
@@ -18620,7 +18811,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Potosí / Sucre Rural Highlands, Bolivia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-223",
@@ -18674,7 +18866,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Rio Branco, Acre Amazonia, Brazil. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-224",
@@ -18755,7 +18948,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Boa Vista, Roraima (Yanomami / Border Region), Brazil. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-225",
@@ -18809,7 +19003,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Resistencia, Gran Chaco, Argentina. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-226",
@@ -18863,7 +19058,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Temuco, Araucanía (Mapuche Region), Chile. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-227",
@@ -18917,7 +19113,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Timbuktu / Mopti Rural Niger Delta, Mali. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-228",
@@ -18971,7 +19168,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Agadez / Maradi Rural Sahel, Niger. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-229",
@@ -19025,7 +19223,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Zinder / Diffa (Lake Chad Basin), Niger. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-230",
@@ -19106,7 +19305,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (MSF Gwange Maternity (Maiduguri, Borno State (Northeast Rural), Nigeria)) serving Maiduguri, Borno State (Northeast Rural), Nigeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-231",
@@ -19160,7 +19360,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Sokoto / Zamfara Rural Northwest, Nigeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-232",
@@ -19214,7 +19415,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Tamale, Northern Region, Ghana. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-233",
@@ -19268,7 +19470,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Abéché / Eastern Chad Refugee & Rural Belt. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-234",
@@ -19322,7 +19525,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Saudi Maternity Hospital El Fasher) serving El Fasher / Nyala, Darfur, Sudan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-hosp-235-u2",
@@ -19403,7 +19607,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Semera / Dubti, Afar Region, Ethiopia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-236",
@@ -19457,7 +19662,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Jijiga, Somali Region (Ogaden), Ethiopia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-237",
@@ -19511,7 +19717,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Hawassa / Sidama & Oromia Rural South, Ethiopia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-238",
@@ -19565,7 +19772,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Baidoa, Bay Region (Rural South-Central), Somalia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-239",
@@ -19619,7 +19827,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Galkayo / Garowe, Puntland, Somalia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-240",
@@ -19673,7 +19882,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Lodwar, Turkana County (Rural Arid North), Kenya. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-241",
@@ -19781,7 +19991,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Gulu Regional Maternity (Gulu, Acholi Sub-Region (Northern Rural), Uganda)) serving Gulu, Acholi Sub-Region (Northern Rural), Uganda. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-242",
@@ -19835,7 +20046,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Moroto, Karamoja Region, Uganda. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-243",
@@ -19889,7 +20101,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Kananga, Kasai Region, DR Congo. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-244",
@@ -19943,7 +20156,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Pemba, Cabo Delgado (Northern Rural), Mozambique. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-245",
@@ -20051,7 +20265,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Duhok / Sinjar, Nineveh & Kurdistan Region. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-247",
@@ -20105,7 +20320,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Diyarbakır / Van, Eastern Anatolia, Turkey. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-248",
@@ -20159,7 +20375,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Zahedan / Chabahar, Sistan & Baluchestan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-249",
@@ -20213,7 +20430,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Bamyan, Central Highlands, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-250",
@@ -20294,7 +20512,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Khorog, Gorno-Badakhshan (Pamir Mountains), Tajikistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-251",
@@ -20348,7 +20567,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Nukus, Karakalpakstan (Aral Sea Region), Uzbekistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-252",
@@ -20402,7 +20622,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Turbat / Gwadar, Makran Rural Balochistan, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-253",
@@ -20483,7 +20704,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Khuzdar / Kalat, Central Balochistan, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-254",
@@ -20537,7 +20759,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Swat / Mingora, Rural Khyber Pakhtunkhwa, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-255",
@@ -20618,7 +20841,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Gilgit / Hunza, Gilgit-Baltistan Karakoram, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-256",
@@ -20699,7 +20923,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (AKHS Maternity (Khowar)) serving Chitral, Hindu Kush Mountains, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-257",
@@ -20753,7 +20978,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Srinagar / Anantnag, Kashmir. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-258",
@@ -20807,7 +21033,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Leh, Ladakh Trans-Himalaya. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-259",
@@ -20888,7 +21115,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Pauri / Chamoli / Gopeshwar, Rural Garhwal Himalayas, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-260",
@@ -20969,7 +21197,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Govind Singh Mahara) serving Almora / Pithoragarh, Kumaon Himalayas, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-hosp-261-u2",
@@ -20996,7 +21225,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Almora Women’s Base Hospital (Kumaoni)) serving Almora / Pithoragarh, Kumaon Himalayas, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-261",
@@ -21077,7 +21307,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (RIMS Ranchi) serving Ranchi / Dumka, Jharkhand Adivasi Belt, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-hosp-262-u2",
@@ -21104,7 +21335,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Sadar Maternal Hospital (Santali/Mundari/Kurukh)) serving Ranchi / Dumka, Jharkhand Adivasi Belt, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-262",
@@ -21185,7 +21417,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Dimrapal Medical College Maternity (Gondi/Halbi)) serving Jagdalpur, Bastar Tribal Region, Chhattisgarh, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-263",
@@ -21266,7 +21499,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Udaipur / Barmer, Rural Rajasthan, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-264",
@@ -21347,7 +21581,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Darbhanga / Mithila Rural Bihar, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-265",
@@ -21428,7 +21663,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Shillong, Meghalaya, Northeast India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-266",
@@ -21509,7 +21745,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Imphal, Manipur, Northeast India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-267",
@@ -21590,7 +21827,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Aizawl, Mizoram, Northeast India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-268",
@@ -21644,7 +21882,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Rangamati / Bandarban, Chittagong Hill Tracts, Bangladesh. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-269",
@@ -21725,7 +21964,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Sunamganj / Kurigram Rural Haor & Charlands, Bangladesh. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-270",
@@ -21779,7 +22019,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Jumla / Karnali Rural Far-West Himalayas, Nepal. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-271",
@@ -21833,7 +22074,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Jaffna Teaching Hospital, Maternity) serving Jaffna / Batticaloa, Northern & Eastern Sri Lanka. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-hosp-272-u2",
@@ -21860,7 +22102,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Well Woman Clinic (Tamil)) serving Jaffna / Batticaloa, Northern & Eastern Sri Lanka. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-272",
@@ -21941,7 +22184,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Myitkyina, Kachin State / Shan Highlands, Myanmar. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-273",
@@ -21995,7 +22239,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Chiang Mai / Mae Hong Son Hill Tribes, Thailand. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-274",
@@ -22049,7 +22294,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Davao / Cotabato, Mindanao, Philippines. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-275",
@@ -22130,7 +22376,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Kupang, West Timor / East Nusa Tenggara, Indonesia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-276",
@@ -22184,7 +22431,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Jayapura / Wamena, Papua Highlands, Indonesia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-277",
@@ -22238,7 +22486,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Dili, Timor-Leste. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-278",
@@ -22319,7 +22568,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Alice Springs, Central Australian Outback, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-279",
@@ -22400,7 +22650,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Goroka, Eastern Highlands Province, Papua New Guinea. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-280",
@@ -22481,7 +22732,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Honiara, Solomon Islands. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-281",
@@ -22562,7 +22814,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Port Vila, Vanuatu. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-282",
@@ -22616,7 +22869,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional & Rural Maternity Hospital serving Apia, Samoa. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-283",
@@ -22670,7 +22924,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Central Beshariq medical complex (Beshariq Tuman Tibbiyot Birlashmasi Tug‘ruq Bo‘limi), Fergana Valley, Uzbekistan."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-beshariq-uz",
@@ -22724,7 +22979,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "30 km east of Beshariq along the A376 Kokand-Beshariq highway."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-hosp-samarkand-uz",
@@ -22751,7 +23007,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Central Samarkand medical district; Rahmdillik Women’s Safe Shelter also available via 1146."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "world-safe-samarkand-uz",
@@ -22805,7 +23062,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in New Delhi (South Delhi / GK), India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-572",
@@ -22886,7 +23144,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in New Delhi (AIIMS / Ansari Nagar), India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-573",
@@ -22967,7 +23226,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Gurugram, Haryana, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-574",
@@ -23021,7 +23281,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Faridabad / Rohtak, Haryana, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-575",
@@ -23075,7 +23336,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Chandigarh / Mohali, Punjab, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-576",
@@ -23156,7 +23418,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Amritsar, Punjab, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-577",
@@ -23210,7 +23473,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Ludhiana / Jalandhar, Punjab, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-578",
@@ -23264,7 +23528,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Shimla, Himachal Pradesh, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-579",
@@ -23345,7 +23610,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Kangra / Tanda, Himachal Pradesh, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-580",
@@ -23399,7 +23665,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Jammu, Jammu & Kashmir, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-581",
@@ -23453,7 +23720,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Haridwar / Roorkee, Garhwal, Uttarakhand, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-582",
@@ -23507,7 +23775,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Base Hospital) serving Haldwani / Nainital, Kumaon, Uttarakhand, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-hosp-583-u2",
@@ -23534,7 +23803,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Sushila Tiwari Maternity Wing Haldwani) serving Haldwani / Nainital, Kumaon, Uttarakhand, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-583",
@@ -23588,7 +23858,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Lucknow, Uttar Pradesh, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-584",
@@ -23642,7 +23913,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (District Women’s Hospital (Kabir Chaura Mahila Chikitsalaya)) serving Varanasi, Uttar Pradesh, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-hosp-585-u2",
@@ -23669,7 +23941,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (BHU OB/GYN) serving Varanasi, Uttar Pradesh, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-585",
@@ -23723,7 +23996,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Agra / Mathura, Uttar Pradesh, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-586",
@@ -23777,7 +24051,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Prayagraj (Allahabad), Uttar Pradesh, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-587",
@@ -23831,7 +24106,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Kanpur, Uttar Pradesh, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-588",
@@ -23912,7 +24188,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Gorakhpur, Eastern UP, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-589",
@@ -23966,7 +24243,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Noida / Ghaziabad, UP, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-590",
@@ -24020,7 +24298,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Mahila Chikitsalaya (Sanganeri Gate)) serving Jaipur, Rajasthan, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-hosp-591-u2",
@@ -24047,7 +24326,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Zanana Hospital Jaipur) serving Jaipur, Rajasthan, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-591",
@@ -24101,7 +24381,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Jodhpur, Marwar, Rajasthan, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-592",
@@ -24182,7 +24463,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Bikaner / Ajmer, Rajasthan, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-593",
@@ -24236,7 +24518,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Mumbai (Parel / South Mumbai), India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-594",
@@ -24344,7 +24627,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Cloudnine OB/GYN Hospital Mumbai) serving Mumbai (Andheri / Bandra), India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-595",
@@ -24398,7 +24682,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Gupte Maternity, Cloudnine) serving Pune, Maharashtra, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-hosp-596-u2",
@@ -24425,7 +24710,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Sassoon OB/GYN Hospital Pune) serving Pune, Maharashtra, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-596",
@@ -24506,7 +24792,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Daga Memorial Government Women’s Hospital) serving Nagpur, Vidarbha, Maharashtra, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-hosp-597-u2",
@@ -24587,7 +24874,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Chhatrapati Sambhajinagar (Aurangabad) / Nashik, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-598",
@@ -24641,7 +24929,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Ahmedabad, Gujarat, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-599",
@@ -24722,7 +25011,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (New Civil Hospital Maternity Tower) serving Surat, Gujarat, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-hosp-600-u2",
@@ -24749,7 +25039,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Love N Care Women’s Hospital Surat) serving Surat, Gujarat, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-600",
@@ -24830,7 +25121,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Vadodara / Rajkot, Gujarat, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-601",
@@ -24884,7 +25176,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Bhuj, Kutch Rural District, Gujarat, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-602",
@@ -24938,7 +25231,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Panaji / Margao, Goa, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-603",
@@ -25019,7 +25313,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Bhopal, Madhya Pradesh, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-604",
@@ -25073,7 +25368,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (MTH Women’s & Maternity Hospital) serving Indore, Madhya Pradesh, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-hosp-605-u2",
@@ -25100,7 +25396,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Apollo Indore) serving Indore, Madhya Pradesh, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-605",
@@ -25154,7 +25451,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Gwalior / Jabalpur, Madhya Pradesh, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-606",
@@ -25208,7 +25506,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Raipur / Bilaspur, Chhattisgarh, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-607",
@@ -25262,7 +25561,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Hyderabad (Bogulkunta / Banjara Hills), Telangana, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-608",
@@ -25343,7 +25643,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Modern Government Maternity Hospital Petlaburj) serving Hyderabad (Koti / Petlaburj), Telangana, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-hosp-609-u2",
@@ -25370,7 +25671,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Sultan Bazaar) serving Hyderabad (Koti / Petlaburj), Telangana, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-609",
@@ -25424,7 +25726,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Warangal / Nizamabad, Telangana, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-610",
@@ -25478,7 +25781,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Visakhapatnam, Andhra Pradesh, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-611",
@@ -25532,7 +25836,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Government Mother & Child Hospital) serving Vijayawada / Guntur, Andhra Pradesh, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-hosp-612-u2",
@@ -25559,7 +25864,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Rainbow BirthRight Vijayawada) serving Vijayawada / Guntur, Andhra Pradesh, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-612",
@@ -25613,7 +25919,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Tirupati / Kurnool, Andhra Pradesh, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-613",
@@ -25667,7 +25974,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Vellore, Tamil Nadu, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-614",
@@ -25748,7 +26056,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Kasturba Gandhi Hospital for Women) serving Chennai (Triplicane / Alwarpet), Tamil Nadu, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-hosp-615-u2",
@@ -25775,7 +26084,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Kauvery / Apollo Cradle Chennai) serving Chennai (Triplicane / Alwarpet), Tamil Nadu, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-615",
@@ -25856,7 +26166,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Madurai, Tamil Nadu, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-616",
@@ -25937,7 +26248,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (CMC Maternity Hospital Coimbatore) serving Coimbatore, Tamil Nadu, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-617",
@@ -25991,7 +26303,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Tiruchirappalli (Trichy) / Salem, Tamil Nadu, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-618",
@@ -26045,7 +26358,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Puducherry, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-619",
@@ -26153,7 +26467,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Motherhood OB/GYN Bengaluru) serving Bengaluru (Indiranagar / Old Airport Rd), Karnataka, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-620",
@@ -26234,7 +26549,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Mysuru, Karnataka, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-621",
@@ -26315,7 +26631,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Mangaluru / Udupi, Coastal Karnataka, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-622",
@@ -26369,7 +26686,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Hubballi / Belagavi, North Karnataka, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-623",
@@ -26423,7 +26741,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Thiruvananthapuram, Kerala, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-624",
@@ -26504,7 +26823,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Amrita Hospital) serving Kochi (Ernakulam), Kerala, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-hosp-625-u2",
@@ -26531,7 +26851,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Aster Medcity OB/GYN Centre Kochi) serving Kochi (Ernakulam), Kerala, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-625",
@@ -26612,7 +26933,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Kozhikode (Calicut), Malabar, Kerala, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-626",
@@ -26693,7 +27015,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Bhagirathi Neotia Woman and Child Care Centre) serving Kolkata (Park Circus / Salt Lake), West Bengal, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-627",
@@ -26747,7 +27070,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Siliguri / Darjeeling, North Bengal, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-628",
@@ -26801,7 +27125,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (SCB Medical College OB/GYN Cuttack) serving Bhubaneswar / Cuttack, Odisha, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-hosp-629-u2",
@@ -26828,7 +27153,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (KIMS Bhubaneswar) serving Bhubaneswar / Cuttack, Odisha, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-629",
@@ -26882,7 +27208,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Rourkela / Sambalpur, Western Odisha, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-630",
@@ -26936,7 +27263,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (PMCH Maternity) serving Patna, Bihar, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-hosp-631-u2",
@@ -26963,7 +27291,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Kurji Holy Family Women’s Hospital Patna) serving Patna, Bihar, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-631",
@@ -27044,7 +27373,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Muzaffarpur / Gaya, Bihar, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-632",
@@ -27098,7 +27428,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Tata Main Hospital (TMH) Maternity) serving Jamshedpur / Dhanbad, Jharkhand, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-hosp-633-u2",
@@ -27125,7 +27456,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (MGM OB/GYN Jamshedpur) serving Jamshedpur / Dhanbad, Jharkhand, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-633",
@@ -27179,7 +27511,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Dibrugarh / Jorhat, Upper Assam, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-634",
@@ -27233,7 +27566,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Silchar, Barak Valley, Assam, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-635",
@@ -27287,7 +27621,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Gangtok, Sikkim, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-636",
@@ -27341,7 +27676,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Itanagar, Arunachal Pradesh, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-637",
@@ -27395,7 +27731,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & OB/GYN Hospital in Kohima / Dimapur, Nagaland, India. Tap Get Directions for live route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-638",
@@ -27476,7 +27813,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (IGM Hospital) serving Agartala, Tripura, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-hosp-639-u2",
@@ -27503,7 +27841,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (GBP Medical College Maternity Wing Agartala) serving Agartala, Tripura, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "india-safe-639",
@@ -27665,7 +28004,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Village Health Worker Midwifery Center) serving Jamkhed, Ahmednagar Rural Marathwada, Maharashtra, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-709",
@@ -27746,7 +28086,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rural & Tribal Maternal Hospital serving Beed / Latur / Osmanabad, Rural Marathwada, Maharashtra, India. Call 108 or 102 for free Janani Express pickup."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-710",
@@ -27827,7 +28168,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rural & Tribal Maternal Hospital serving Nandurbar (Satpura Tribal Belt), Maharashtra, India. Call 108 or 102 for free Janani Express pickup."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-711",
@@ -27881,7 +28223,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rural & Tribal Maternal Hospital serving Jhagadia, Bharuch Tribal Belt, Rural Gujarat, India. Call 108 or 102 for free Janani Express pickup."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-712",
@@ -27962,7 +28305,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rural & Tribal Maternal Hospital serving Ahwa, The Dangs Forest District, Rural Gujarat, India. Call 108 or 102 for free Janani Express pickup."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-713",
@@ -28097,7 +28441,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rural & Tribal Maternal Hospital serving Dantewada / Sukma, South Bastar Rural Chhattisgarh, India. Call 108 or 102 for free Janani Express pickup."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-715",
@@ -28178,7 +28523,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rural & Tribal Maternal Hospital serving Ambikapur, Surguja Rural North Chhattisgarh, India. Call 108 or 102 for free Janani Express pickup."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-716",
@@ -28232,7 +28578,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rural & Tribal Maternal Hospital serving Kumbhalgarh / Rajsamand Rural Aravalli Hills, Rajasthan, India. Call 108 or 102 for free Janani Express pickup."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-717",
@@ -28286,7 +28633,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Jawahar District Hospital, Thar Desert Rural Maternal Referral) serving Jaisalmer / Pokhran, Thar Desert Rural Rajasthan, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-hosp-718-u2",
@@ -28313,7 +28661,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Janani Express Hub) serving Jaisalmer / Pokhran, Thar Desert Rural Rajasthan, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-718",
@@ -28367,7 +28716,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rural & Tribal Maternal Hospital serving Banswara / Dungarpur (Vagad Tribal Belt), Rural Rajasthan, India. Call 108 or 102 for free Janani Express pickup."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-719",
@@ -28421,7 +28771,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rural & Tribal Maternal Hospital serving Gudalur, Nilgiris Tribal Hills, Rural Tamil Nadu, India. Call 108 or 102 for free Janani Express pickup."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-720",
@@ -28475,7 +28826,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rural & Tribal Maternal Hospital serving Sittilingi, Dharmapuri Rural Valley, Tamil Nadu, India. Call 108 or 102 for free Janani Express pickup."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-721",
@@ -28529,7 +28881,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rural & Tribal Maternal Hospital serving Rameswaram / Ramanathapuram Coastal Rural Tamil Nadu, India. Call 108 or 102 for free Janani Express pickup."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-722",
@@ -28583,7 +28936,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rural & Tribal Maternal Hospital serving Kalahandi (Bhawanipatna), Rural KBK Belt, Odisha, India. Call 108 or 102 for free Janani Express pickup."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-723",
@@ -28718,7 +29072,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rural & Tribal Maternal Hospital serving Mayurbhanj (Baripada), Similipal Rural Tribal Belt, Odisha, India. Call 108 or 102 for free Janani Express pickup."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-725",
@@ -28799,7 +29154,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Southern Health Improvement Samity Boat Maternity Clinic) serving Sundarbans (Gosaba / Canning Island Delta), Rural West Bengal, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-726",
@@ -28853,7 +29209,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Deben Mahato Sadar Hospital, Rural Maternal) serving Purulia / Bankura (Jangal Mahal Rural Belt), West Bengal, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-hosp-727-u2",
@@ -28880,7 +29237,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Sickle Cell Unit Purulia) serving Purulia / Bankura (Jangal Mahal Rural Belt), West Bengal, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-727",
@@ -28934,7 +29292,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (MJN Hospital) serving Cooch Behar / Alipurduar Tea Garden Belt, North Bengal, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-hosp-728-u2",
@@ -28961,7 +29320,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Tea Garden Rural Maternity Clinic Cooch Behar (Rajbanshi)) serving Cooch Behar / Alipurduar Tea Garden Belt, North Bengal, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-728",
@@ -29042,7 +29402,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Sadar Maternal Hospital Dumka (Santali/Malto)) serving Dumka / Pakur, Santhal Pargana Rural Jharkhand, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-729",
@@ -29096,7 +29457,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Sadar Hospital Chaibasa, Ho Tribal Maternal) serving Chaibasa, West Singhbhum (Saranda Forest), Rural Jharkhand, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-hosp-730-u2",
@@ -29123,7 +29485,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (ANM Referral Center) serving Chaibasa, West Singhbhum (Saranda Forest), Rural Jharkhand, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-730",
@@ -29177,7 +29540,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Sadar Hospital Kishanganj, Rural Floodplain Maternal) serving Kishanganj / Purnia, Seemanchal Rural Floodplain, Bihar, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-hosp-731-u2",
@@ -29285,7 +29649,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rural & Tribal Maternal Hospital serving Bettiah, West Champaran (Tharuhat Rural Belt), Bihar, India. Call 108 or 102 for free Janani Express pickup."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-732",
@@ -29339,7 +29704,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (District Women’s (Mahila) Hospital Lalitpur) serving Lalitpur / Mahoba / Banda, Rural Bundelkhand, UP & MP, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-hosp-733-u2",
@@ -29366,7 +29732,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Bundelkhand Rural CHC) serving Lalitpur / Mahoba / Banda, Rural Bundelkhand, UP & MP, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-733",
@@ -29420,7 +29787,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rural & Tribal Maternal Hospital serving Bahraich / Shravasti, Terai Rural Border Belt, Uttar Pradesh, India. Call 108 or 102 for free Janani Express pickup."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-734",
@@ -29474,7 +29842,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (District Hospital Jhabua, Rural Bhil Maternal) serving Jhabua / Alirajpur (Bhil Tribal Belt), Rural Madhya Pradesh, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-hosp-735-u2",
@@ -29501,7 +29870,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Sickle Cell Anemia Ward) serving Jhabua / Alirajpur (Bhil Tribal Belt), Rural Madhya Pradesh, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-735",
@@ -29582,7 +29952,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Gond Maternity Wing) serving Mandla / Dindori (Baiga Chak Forest), Rural Madhya Pradesh, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-736",
@@ -29636,7 +30007,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rural & Tribal Maternal Hospital serving Morena / Bhind, Rural Chambal Valley, Madhya Pradesh, India. Call 108 or 102 for free Janani Express pickup."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-737",
@@ -29771,7 +30143,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (CHC Purola Rural Mountain Maternity (Garhwali)) serving Uttarkashi / Purola, Upper Yamuna & Bhagirathi Valleys, Rural Garhwal, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-739",
@@ -29825,7 +30198,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rural & Tribal Maternal Hospital serving Bageshwar / Champawat, Rural Interior Kumaon Himalayas, India. Call 108 or 102 for free Janani Express pickup."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-740",
@@ -29906,7 +30280,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (CHC Padum (Zanskar Rural Winter Maternity, Purgi/Zanskari)) serving Kargil / Zanskar, Rural Ladakh, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-741",
@@ -30014,7 +30389,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Boat Clinic Maternal Unit (Mising/Assamese)) serving Majuli River Island / Dhemaji, Brahmaputra Rural Assam, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-742",
@@ -30095,7 +30471,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rural & Tribal Maternal Hospital serving Haflong, Dima Hasao Hills / Karbi Anglong, Rural Assam, India. Call 108 or 102 for free Janani Express pickup."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-743",
@@ -30149,7 +30526,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rural & Tribal Maternal Hospital serving Tura, Garo Hills, Rural Meghalaya, India. Call 108 or 102 for free Janani Express pickup."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-744",
@@ -30230,7 +30608,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rural & Tribal Maternal Hospital serving Mon / Tuensang, Eastern Rural Nagaland, India. Call 108 or 102 for free Janani Express pickup."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-745",
@@ -30284,7 +30663,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rural & Tribal Maternal Hospital serving Churachandpur / Ukhrul, Rural Hill Districts, Manipur, India. Call 108 or 102 for free Janani Express pickup."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-746",
@@ -30365,7 +30745,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rural & Tribal Maternal Hospital serving Tawang / Ziro, Rural Himalayan Arunachal Pradesh, India. Call 108 or 102 for free Janani Express pickup."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-747",
@@ -30419,7 +30800,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Wayanad Government Medical College, Tribal Maternal) serving Wayanad (Kalpetta / Mananthavady), Western Ghats Tribal Kerala, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-hosp-748-u2",
@@ -30446,7 +30828,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Sickle Cell Wing (Paniya/Kurichya)) serving Wayanad (Kalpetta / Mananthavady), Western Ghats Tribal Kerala, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-748",
@@ -30527,7 +30910,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Idukki District Maternity) serving Idukki (Munnar Tea Estates), High Range Rural Kerala, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-749",
@@ -30581,7 +30965,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (RIMS Teaching Hospital Raichur, Rural Maternal) serving Raichur / Yadgir / Kalaburagi (Kalyana Karnataka Rural Belt), India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-hosp-750-u2",
@@ -30608,7 +30993,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Nutrition Rehabilitation Wing) serving Raichur / Yadgir / Kalaburagi (Kalyana Karnataka Rural Belt), India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-750",
@@ -30662,7 +31048,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (RIMS Adilabad) serving Adilabad (Utnoor Gond/Kolam Tribal Belt), Rural Telangana, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-hosp-751-u2",
@@ -30689,7 +31076,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Utnoor Rural ITDA Tribal Maternity Hospital (Gondi/Telugu)) serving Adilabad (Utnoor Gond/Kolam Tribal Belt), Rural Telangana, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-751",
@@ -30743,7 +31131,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rural & Tribal Maternal Hospital serving Paderu / Araku Valley (Alluri Sitharama Raju Tribal District), Rural AP, India. Call 108 or 102 for free Janani Express pickup."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-752",
@@ -30797,7 +31186,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rural & Tribal Maternal Hospital serving Anantapur (Bathalapalli), Rural Rayalaseema, Andhra Pradesh, India. Call 108 or 102 for free Janani Express pickup."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-753",
@@ -30878,7 +31268,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (BJR Hospital Car Nicobar, Island Maternity) serving Port Blair / Car Nicobar, Andaman & Nicobar Islands, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-754",
@@ -30932,7 +31323,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Indira Gandhi Hospital Kavaratti, Island Maternal) serving Kavaratti / Agatti, Lakshadweep Coral Islands, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-hosp-755-u2",
@@ -30959,7 +31351,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Air-Ambulance Referral) serving Kavaratti / Agatti, Lakshadweep Coral Islands, India. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rural-india-safe-755",
@@ -31013,7 +31406,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Beijing Obstetrics and Gynecology Hospital (北京妇产医院)) serving Beijing (Chaoyang / Dongcheng), China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-hosp-804-u2",
@@ -31040,7 +31434,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (PUMCH OB/GYN) serving Beijing (Chaoyang / Dongcheng), China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-804",
@@ -31121,7 +31516,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Beijing (Haidian / Xicheng), China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-805",
@@ -31175,7 +31571,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Tianjin, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-806",
@@ -31229,7 +31626,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Shijiazhuang, Hebei, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-807",
@@ -31283,7 +31681,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Tangshan / Baoding, Hebei, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-808",
@@ -31337,7 +31736,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Taiyuan, Shanxi, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-809",
@@ -31391,7 +31791,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Datong / Changzhi, Rural Shanxi, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-810",
@@ -31445,7 +31846,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Hohhot, Inner Mongolia, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-811",
@@ -31499,7 +31901,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Hulunbuir / Chifeng, Rural Grassland Inner Mongolia, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-812",
@@ -31553,7 +31956,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Shengjing Hospital of China Medical University, OB/GYN) serving Shenyang, Liaoning, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-hosp-813-u2",
@@ -31580,7 +31984,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Liaoning Maternal Hospital (辽宁省妇幼保健院)) serving Shenyang, Liaoning, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-813",
@@ -31634,7 +32039,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Dalian, Liaoning, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-814",
@@ -31688,7 +32094,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Jilin Province Maternal and Child Health Hospital) serving Changchun, Jilin, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-hosp-815-u2",
@@ -31715,7 +32122,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Changchun Obstetrics Hospital (长春市妇产医院)) serving Changchun, Jilin, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-815",
@@ -31769,7 +32177,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Yanji, Yanbian Korean Autonomous Prefecture, Jilin, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-816",
@@ -31851,7 +32260,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Heilongjiang Maternal Hospital) serving Harbin, Heilongjiang, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-817",
@@ -31932,7 +32342,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Qiqihar First Hospital, Maternal) serving Qiqihar / Mudanjiang, Rural Heilongjiang, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-hosp-818-u2",
@@ -31959,7 +32370,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Gynecological Branch) serving Qiqihar / Mudanjiang, Rural Heilongjiang, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-818",
@@ -32013,7 +32425,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Shanghai (Huangpu / Xuhui), China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-819",
@@ -32067,7 +32480,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Shanghai First Maternity and Infant Hospital (上海市第一妇婴保健院)) serving Shanghai (Changning / Pudong), China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-hosp-820-u2",
@@ -32094,7 +32508,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (IPMCH (国际和平妇幼保健院)) serving Shanghai (Changning / Pudong), China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-820",
@@ -32148,7 +32563,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Nanjing Maternity and Child Health Care Hospital (南京市妇幼保健院)) serving Nanjing, Jiangsu, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-hosp-821-u2",
@@ -32175,7 +32591,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Jiangsu Women’s Hospital) serving Nanjing, Jiangsu, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-821",
@@ -32229,7 +32646,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Suzhou / Wuxi, Jiangsu, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-822",
@@ -32283,7 +32701,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Xuzhou, Northern Jiangsu, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-823",
@@ -32337,7 +32756,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Women’s Hospital, School of Medicine) serving Hangzhou, Zhejiang, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-hosp-824-u2",
@@ -32364,7 +32784,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Zhejiang University (浙江大学医学院附属妇产科医院)) serving Hangzhou, Zhejiang, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-824",
@@ -32418,7 +32839,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Ningbo / Wenzhou, Zhejiang, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-825",
@@ -32472,7 +32894,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Hefei, Anhui, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-826",
@@ -32526,7 +32949,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Wuhu / Bengbu, Rural Anhui, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-827",
@@ -32580,7 +33004,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Fuzhou, Fujian, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-828",
@@ -32634,7 +33059,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Xiamen / Quanzhou, Fujian, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-829",
@@ -32688,7 +33114,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Nanchang, Jiangxi, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-830",
@@ -32742,7 +33169,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Ganzhou, Southern Rural Jiangxi, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-831",
@@ -32796,7 +33224,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Shandong Provincial Maternal and Child Health Care Hospital (山东省妇幼保健院)) serving Jinan, Shandong, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-hosp-832-u2",
@@ -32823,7 +33252,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Qilu OB/GYN) serving Jinan, Shandong, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-832",
@@ -32877,7 +33307,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Qingdao / Yantai, Shandong, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-833",
@@ -32931,7 +33362,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Zhengzhou, Henan, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-834",
@@ -32985,7 +33417,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Luoyang / Nanyang, Rural Henan, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-835",
@@ -33039,7 +33472,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Maternal and Child Health Hospital of Hubei Province (湖北省妇幼保健院)) serving Wuhan, Hubei, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-hosp-836-u2",
@@ -33066,7 +33500,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Tongji Hospital OB/GYN) serving Wuhan, Hubei, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-836",
@@ -33120,7 +33555,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Enshi, Tujia & Miao Autonomous Prefecture, Rural Hubei, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-837",
@@ -33174,7 +33610,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hunan Provincial Maternal and Child Health Care Hospital (湖南省妇幼保健院)) serving Changsha, Hunan, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-hosp-838-u2",
@@ -33201,7 +33638,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Xiangya OB/GYN) serving Changsha, Hunan, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-838",
@@ -33255,7 +33693,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Jishou, Xiangxi Tujia & Miao Autonomous Prefecture, Rural Hunan, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-839",
@@ -33336,7 +33775,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Guangdong Women and Children Hospital (广东省妇幼保健院)) serving Guangzhou, Guangdong, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-hosp-840-u2",
@@ -33363,7 +33803,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Guangzhou Women and Children’s Medical Center) serving Guangzhou, Guangdong, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-840",
@@ -33417,7 +33858,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Shenzhen, Guangdong, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-841",
@@ -33471,7 +33913,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Shantou / Zhanjiang, Coastal Guangdong, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-842",
@@ -33525,7 +33968,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Nanning, Guangxi Zhuang Autonomous Region, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-843",
@@ -33579,7 +34023,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Guilin / Liuzhou / Baise, Rural Guangxi, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-844",
@@ -33660,7 +34105,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Haikou / Sanya, Hainan Island, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-845",
@@ -33741,7 +34187,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Kwong Wah Hospital, OB/GYN & Maternity) serving Hong Kong SAR. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-846",
@@ -33822,7 +34269,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Macau SAR. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-847",
@@ -33876,7 +34324,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Chongqing, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-848",
@@ -33957,7 +34406,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Sichuan University (四川大学华西第二医院 / 华西妇产儿童医院)) serving Chengdu, Sichuan, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-849",
@@ -34011,7 +34461,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Xichang, Liangshan Yi Autonomous Prefecture, Rural Sichuan, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-850",
@@ -34065,7 +34516,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Kangding, Garzê Tibetan Autonomous Prefecture, Western Sichuan, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-851",
@@ -34119,7 +34571,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Guiyang, Guizhou, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-852",
@@ -34173,7 +34626,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Kaili, Qiandongnan Miao & Dong Prefecture, Rural Guizhou, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-853",
@@ -34227,7 +34681,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Yunnan Maternal and Child Health Care Hospital (云南省妇幼保健院)) serving Kunming, Yunnan, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-hosp-854-u2",
@@ -34254,7 +34709,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Kunming Women’s Hospital) serving Kunming, Yunnan, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-854",
@@ -34308,7 +34764,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Dali / Lijiang, Northwestern Rural Yunnan, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-855",
@@ -34362,7 +34819,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Jinghong, Xishuangbanna Dai Autonomous Prefecture, Southern Yunnan, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-856",
@@ -34443,7 +34901,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Lhasa, Tibet Autonomous Region. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-857",
@@ -34497,7 +34956,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Shigatse / Chamdo, Rural Tibet. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-858",
@@ -34551,7 +35011,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Xi’an, Shaanxi, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-859",
@@ -34632,7 +35093,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Yan’an / Yulin, Northern Rural Shaanxi, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-860",
@@ -34686,7 +35148,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Lanzhou, Gansu, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-861",
@@ -34740,7 +35203,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Linxia / Gannan, Rural Southern Gansu, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-862",
@@ -34849,7 +35313,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Qinghai Women and Children’s Hospital (青海省妇女儿童医院)) serving Xining, Qinghai, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-863",
@@ -34903,7 +35368,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Yushu, Tibetan Autonomous Prefecture, Rural Qinghai, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-864",
@@ -34984,7 +35450,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Ningxia Maternal Hospital (宁夏回族自治区妇幼保健院)) serving Yinchuan, Ningxia Hui Autonomous Region, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-865",
@@ -35038,7 +35505,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Urumqi, Xinjiang, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-866",
@@ -35119,7 +35587,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Kashgar, Southern Xinjiang, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-867",
@@ -35173,7 +35642,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Women’s & Maternity Hospital serving Yining (Ghulja), Ili Kazakh Autonomous Prefecture, Northern Xinjiang, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-safe-868",
@@ -35227,7 +35697,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Hussein Dey / Algiers, Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-934",
@@ -35335,7 +35806,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (CHU Mohamed Lamine Debaghine (Bab El Oued) Maternity) serving Beni Messous / Bab El Oued, Algiers, Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-935",
@@ -35389,7 +35861,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Blida, Mitidja, Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-936",
@@ -35470,7 +35943,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (EHU 1er Novembre Maternity Complex) serving Oran, Western Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-937",
@@ -35551,7 +36025,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (EHS Mère-Enfant Tlemcen) serving Tlemcen, Northwestern Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-938",
@@ -35632,7 +36107,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (EHS Maternité Sidi Bel Abbès) serving Sidi Bel Abbès / Mascara, Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-939",
@@ -35686,7 +36162,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (EPH Che Guevara) serving Mostaganem / Chlef, Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-hosp-940-u2",
@@ -35713,7 +36190,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (EHS Mère-Enfant Mostaganem) serving Mostaganem / Chlef, Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-940",
@@ -35767,7 +36245,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (EHS Mère-Enfant) serving Tiaret / Saïda, High Plateaus Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-hosp-941-u2",
@@ -35848,7 +36327,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (CHU Nedir Mohamed) serving Tizi Ouzou, Kabylia, Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-hosp-942-u2",
@@ -35875,7 +36355,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (EHS Mère-Enfant Sbihi Tizi Ouzou (Tamazight/Kabyle)) serving Tizi Ouzou, Kabylia, Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-942",
@@ -35929,7 +36410,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Béjaïa, Kabylia Coast, Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-943",
@@ -36010,7 +36492,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (EHS Mère-Enfant Sétif) serving Sétif, Eastern High Plateaus, Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-944",
@@ -36064,7 +36547,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (CHU Dr. Benbadis) serving Constantine, Eastern Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-hosp-945-u2",
@@ -36091,7 +36575,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (EHS Mère-Enfant Sidi Mabrouk Constantine) serving Constantine, Eastern Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-945",
@@ -36145,7 +36630,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (CHU Ibn Rochd) serving Annaba, Northeast Coast, Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-hosp-946-u2",
@@ -36172,7 +36658,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (EHS Mère-Enfant El Bouni Annaba) serving Annaba, Northeast Coast, Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-946",
@@ -36253,7 +36740,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (EHS Mère-Enfant Meriem Bouatoura Batna (Chaoui/Shawiya)) serving Batna, Aurès Mountains, Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-947",
@@ -36334,7 +36822,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (EHS Mère-Enfant Biskra) serving Biskra, Ziban Oasis Gateway, Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-948",
@@ -36388,7 +36877,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (EHS Mère-Enfant) serving Djelfa / Laghouat, Saharan Atlas, Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-hosp-949-u2",
@@ -36496,7 +36986,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (EHS Mère-Enfant Ghardaïa (Tumzabt/Mozabite)) serving Ghardaïa, M’zab Valley Sahara, Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-950",
@@ -36577,7 +37068,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (EHS Mère-Enfant Ouargla) serving Ouargla / Touggourt, Eastern Algerian Sahara, Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-951",
@@ -36631,7 +37123,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (EHS Mère-Enfant) serving El Oued (Oued Souf), Grand Erg Oriental, Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-hosp-952-u2",
@@ -36739,7 +37232,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (EHS Mère-Enfant Béchar) serving Béchar, Saoura Western Algerian Sahara, Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-953",
@@ -36793,7 +37287,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (EPH Ibn Sina) serving Adrar / Timimoun, Touat Central Sahara, Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-hosp-954-u2",
@@ -36820,7 +37315,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (EHS Mère-Enfant Adrar) serving Adrar / Timimoun, Touat Central Sahara, Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-954",
@@ -36874,7 +37370,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Tindouf Hospital) serving Tindouf (Sahrawi Refugee Camps & Southwest), Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-hosp-955-u2",
@@ -36901,7 +37398,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Rabouni National Maternity Hospital (Sahrawi Camps)) serving Tindouf (Sahrawi Refugee Camps & Southwest), Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-955",
@@ -36955,7 +37453,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Tamanrasset, Ahaggar Mountains Deep South Sahara, Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-956",
@@ -37036,7 +37535,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (EPH Djanet) serving Djanet / Illizi, Tassili n’Ajjer Sahara, Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-hosp-957-u2",
@@ -37063,7 +37563,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Illizi Oasis Maternal Clinic (Tamahaq)) serving Djanet / Illizi, Tassili n’Ajjer Sahara, Algeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-957",
@@ -37117,7 +37618,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Tripoli (Central), Libya. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-958",
@@ -37171,7 +37673,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Tripoli (Ain Zara / Tajoura), Libya. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-959",
@@ -37225,7 +37728,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Misrata, Libya. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-960",
@@ -37306,7 +37810,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Zawiya / Sabratha, Western Coast, Libya. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-961",
@@ -37360,7 +37865,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Gharyan / Nafusa Mountains, Libya. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-962",
@@ -37414,7 +37920,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Sirte, Central Coast, Libya. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-963",
@@ -37468,7 +37975,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Al-Jamhouriya Maternity Hospital) serving Benghazi, Cyrenaica, Libya. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-hosp-964-u2",
@@ -37576,7 +38084,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Al-Bayda / Shahhat (Jabal al-Akhdar), Libya. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-965",
@@ -37630,7 +38139,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Al-Wahda Hospital) serving Derna, Eastern Cyrenaica, Libya. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-hosp-966-u2",
@@ -37657,7 +38167,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Red Crescent Field Maternity Unit Derna) serving Derna, Eastern Cyrenaica, Libya. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-966",
@@ -37711,7 +38222,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Tobruk Medical Center, Obstetrics , Gynecology) serving Tobruk, Eastern Border, Libya. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-hosp-967-u2",
@@ -37738,7 +38250,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Migrant Triage) serving Tobruk, Eastern Border, Libya. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-967",
@@ -37819,7 +38332,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Sabha, Fezzan Southern Sahara, Libya. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-968",
@@ -37900,7 +38414,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Ghat / Ubari, Southwest Sahara (Tuareg Region), Libya. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-969",
@@ -37954,7 +38469,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Attia Al-Kaseh Hospital Kufra, Maternity) serving Kufra Oasis, Southeastern Sahara, Libya. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-hosp-970-u2",
@@ -38062,7 +38578,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Alexandria, Mediterranean Coast, Egypt. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-971",
@@ -38143,7 +38660,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Giza General) serving Giza / Imbaba, Greater Cairo, Egypt. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-hosp-972-u2",
@@ -38170,7 +38688,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Galaa Teaching Maternity Hospital (مستشفى الجلاء التعليمي للولادة)) serving Giza / Imbaba, Greater Cairo, Egypt. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-972",
@@ -38224,7 +38743,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Mansoura, Dakahlia (Nile Delta), Egypt. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-973",
@@ -38278,7 +38798,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Tanta / Mahalla, Gharbia (Nile Delta), Egypt. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-974",
@@ -38359,7 +38880,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Suez Canal University Maternity Hospital) serving Port Said / Ismailia (Suez Canal), Egypt. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-975",
@@ -38413,7 +38935,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (El-Arish General Hospital, Maternity) serving El-Arish, North Sinai, Egypt. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-hosp-976-u2",
@@ -38440,7 +38963,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Humanitarian Triage Ward) serving El-Arish, North Sinai, Egypt. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-976",
@@ -38521,7 +39045,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Sharm El-Sheikh International Hospital, Maternal) serving Sharm El-Sheikh / El-Tor, South Sinai, Egypt. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-hosp-977-u2",
@@ -38548,7 +39073,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Bedouin Outreach) serving Sharm El-Sheikh / El-Tor, South Sinai, Egypt. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-977",
@@ -38602,7 +39128,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Fayoum / Beni Suef, Middle Egypt. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-978",
@@ -38656,7 +39183,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Minya, Upper Egypt. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-979",
@@ -38710,7 +39238,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Assiut, Upper Egypt. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-980",
@@ -38764,7 +39293,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Sohag / Qena, Upper Egypt. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-981",
@@ -38818,7 +39348,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Luxor, Upper Egypt. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-982",
@@ -38872,7 +39403,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Aswan University Hospital, Obstetrics , Gynecology) serving Aswan (Nubia), Southern Egypt. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-hosp-983-u2",
@@ -38899,7 +39431,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Sudanese Refugee Maternity (Nubian/Arabic)) serving Aswan (Nubia), Southern Egypt. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-983",
@@ -38980,7 +39513,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Hurghada / Quseir, Red Sea Coast, Egypt. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-984",
@@ -39034,7 +39568,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Matrouh Obstetrics & Gynecology Hospital) serving Marsa Matrouh / Siwa Oasis, Western Desert, Egypt. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-hosp-985-u2",
@@ -39115,7 +39650,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Kharga / Dakhla Oasis, New Valley (Wadi El-Gedid), Egypt. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-986",
@@ -39169,7 +39705,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Marrakech / High Atlas, Morocco. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-987",
@@ -39277,7 +39814,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (CHU Mohammed VI) serving Tangier / Tetouan / Rif, Morocco. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-hosp-989-u2",
@@ -39304,7 +39842,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hôpital Duc de Tovar Maternité Tangier) serving Tangier / Tetouan / Rif, Morocco. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-989",
@@ -39358,7 +39897,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Oujda / Nador, Eastern Rif, Morocco. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-990",
@@ -39412,7 +39952,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (CHU Souss-Massa) serving Agadir / Souss-Massa, Morocco. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-hosp-991-u2",
@@ -39439,7 +39980,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hôpital Hassan II Maternité Agadir) serving Agadir / Souss-Massa, Morocco. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-991",
@@ -39493,7 +40035,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Ouarzazate / Errachidia, Draa-Tafilalet Pre-Sahara, Morocco. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-992",
@@ -39547,7 +40090,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Laâyoune / Dakhla, Atlantic Sahara. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-993",
@@ -39655,7 +40199,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Kairouan / Kasserine, Central Interior Tunisia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-995",
@@ -39709,7 +40254,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Gabès / Medenine / Tataouine, Southern Tunisia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-996",
@@ -39792,7 +40338,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National specialized Mother and Child Hospital Center (CHME) located at Carrefour Ould Mah, Ksar, Nouakchott. Provides 24/7 maternity, obstetrics, gynecology, high-risk childbirth, neonatal ICU, and pediatric emergency care. Call +222 22 07 29 43 or +222 36 34 60 45."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-997",
@@ -39846,7 +40393,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional Maternity & Women’s Hospital serving Nouadhibou / Atar (Adrar), Northern Mauritania. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-998",
@@ -39954,7 +40502,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Mbera Refugee Camp Maternity) serving Kiffa / Néma (Hodh Ech Chargui / Mbera Camp), Rural Eastern Mauritania. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nafrica-safe-999",
@@ -40116,7 +40665,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Kabul (Shahr-e-Naw / Central), Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1070",
@@ -40170,7 +40720,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Kabul (Foroshgah / Old City), Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1071",
@@ -40251,7 +40802,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Kabul (Dasht-e-Barchi, West Kabul), Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1072",
@@ -40305,7 +40857,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Kabul (Darulaman), Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1073",
@@ -40359,7 +40912,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Kabul (Ali Abad / University District), Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1074",
@@ -40413,7 +40967,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Shahrara Women’s & OB/GYN Teaching Hospital) serving Kabul (Shahrara / Karte Parwan), Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-hosp-1075-u2",
@@ -40440,7 +40995,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Istiqlal Maternity Ward (شفاخانه شهرآرا و استقلال)) serving Kabul (Shahrara / Karte Parwan), Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1075",
@@ -40494,7 +41050,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Kandahar, Kandahar Province, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1076",
@@ -40548,7 +41105,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Lashkargah, Helmand Province, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1077",
@@ -40602,7 +41160,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Khost, Khost Province, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1078",
@@ -40656,7 +41215,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Gardez, Paktia Province, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1079",
@@ -40710,7 +41270,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Sharana Provincial Hospital, Emergency Maternity) serving Sharana / Urgun, Paktika Province, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-hosp-1080-u2",
@@ -40791,7 +41352,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Qalat, Zabul Province, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1081",
@@ -40872,7 +41434,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Tarin Kowt, Uruzgan Province, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1082",
@@ -40926,7 +41489,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Zaranj Provincial Hospital, Maternity) serving Zaranj, Nimruz Province (Sistan Border), Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-hosp-1083-u2",
@@ -40953,7 +41517,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Returnee Women’s Clinic (Balochi/Pashto/Dari)) serving Zaranj, Nimruz Province (Sistan Border), Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1083",
@@ -41007,7 +41572,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Herat, Herat Province, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1084",
@@ -41088,7 +41654,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Farah, Farah Province, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1085",
@@ -41142,7 +41709,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Qala-e-Naw, Badghis Province, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1086",
@@ -41196,7 +41764,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Chaghcharan (Firuzkoh), Ghor Province, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1087",
@@ -41250,7 +41819,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Mazar-i-Sharif, Balkh Province, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1088",
@@ -41304,7 +41874,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Kunduz, Kunduz Province, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1089",
@@ -41358,7 +41929,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Fayzabad, Badakhshan Province, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1090",
@@ -41412,7 +41984,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Ishkashim / Wakhan Corridor, Pamir Badakhshan, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1091",
@@ -41466,7 +42039,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Taloqan, Takhar Province, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1092",
@@ -41520,7 +42094,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Pul-i-Khumri, Baghlan Province, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1093",
@@ -41574,7 +42149,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Aybak, Samangan Province, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1094",
@@ -41628,7 +42204,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Sheberghan, Jowzjan Province, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1095",
@@ -41682,7 +42259,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Maymana, Faryab Province, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1096",
@@ -41736,7 +42314,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Sar-e Pol, Sar-e Pol Province, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1097",
@@ -41817,7 +42396,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (University Teaching Hospital, Maternity Tower (شفاخانه حوزوی ننگرهار)) serving Jalalabad, Nangarhar Province, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1098",
@@ -41898,7 +42478,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Asadabad, Kunar Province, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1099",
@@ -41979,7 +42560,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Mehtarlam, Laghman Province, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1100",
@@ -42033,7 +42615,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Parun / Kamdesh, Nuristan Province, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1101",
@@ -42087,7 +42670,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Anabah, Panjshir Valley, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1102",
@@ -42141,7 +42725,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Charikar / Mahmud Raqi, Parwan & Kapisa, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1103",
@@ -42195,7 +42780,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Nili, Daykundi Province (Central Highlands), Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1104",
@@ -42249,7 +42835,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Ghazni, Ghazni Province, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1105",
@@ -42303,7 +42890,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Women’s Hospital in Maidan Shahr / Pul-i-Alam, Wardak & Logar, Afghanistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "afg-safe-1106",
@@ -42357,7 +42945,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Specialized Women’s & Maternity Hospital serving Tehran (Tehranpars / East), Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1144",
@@ -42438,7 +43027,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Specialized Women’s & Maternity Hospital serving Tehran (Central / Nejatollahi), Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1145",
@@ -42492,7 +43082,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Specialized Women’s & Maternity Hospital serving Tehran (South / Shush & Rey), Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1146",
@@ -42573,7 +43164,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Specialized Women’s & Maternity Hospital serving Tehran (North / Gholhak & Shariati), Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1147",
@@ -42627,7 +43219,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Specialized Women’s & Maternity Hospital serving Tehran (West / Ekbatan), Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1148",
@@ -42681,7 +43274,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Specialized Women’s & Maternity Hospital serving Tehran (Keshavarz Blvd), Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1149",
@@ -42735,7 +43329,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Specialized Women’s & Maternity Hospital serving Tehran (Jomhouri / Baharestan), Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1150",
@@ -42789,7 +43384,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Specialized Women’s & Maternity Hospital serving Karaj, Alborz Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1151",
@@ -42843,7 +43439,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Specialized Women’s & Maternity Hospital serving Mashhad (Central), Razavi Khorasan, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1152",
@@ -42897,7 +43494,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Qaem, Imam Reza) serving Mashhad (Ahmadabad / West), Razavi Khorasan, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-hosp-1153-u2",
@@ -42924,7 +43522,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Bentolhoda Maternity Hospitals (بیمارستان قائم، امام رضا و زایشگاه بنت‌الهدی مشهد)) serving Mashhad (Ahmadabad / West), Razavi Khorasan, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1153",
@@ -42978,7 +43577,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Specialized Women’s & Maternity Hospital serving Neyshabur, Razavi Khorasan, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1154",
@@ -43059,7 +43659,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Specialized Women’s & Maternity Hospital serving Sabzevar, Razavi Khorasan, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1155",
@@ -43113,7 +43714,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Specialized Women’s & Maternity Hospital serving Isfahan (Central), Isfahan Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1156",
@@ -43194,7 +43796,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Saadatiyeh Maternity Center (بیمارستان الزهرا و زایشگاه سعدیه اصفهان)) serving Isfahan (Sofeh / South), Isfahan Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1157",
@@ -43248,7 +43851,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Shabihkhani Maternity Hospital) serving Kashan, Isfahan Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-hosp-1158-u2",
@@ -43329,7 +43933,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Specialized Women’s & Maternity Hospital serving Shiraz (Central / East), Fars Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1159",
@@ -43383,7 +43988,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hafez Perinatology & Maternity Hospital) serving Shiraz (Zand / North), Fars Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-hosp-1160-u2",
@@ -43410,7 +44016,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Namazi Hospital (بیمارستان تخصصی زنان حافظ و نمازی شیراز)) serving Shiraz (Zand / North), Fars Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1160",
@@ -43491,7 +44098,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Emam Reza Maternity Hospital Lar (بیمارستان پیمانیه جهرم و امام رضا لار)) serving Jahrom & Lar, Southern Fars Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1161",
@@ -43572,7 +44180,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Specialized Women’s & Maternity Hospital serving Tabriz (Artesh St), East Azerbaijan, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1162",
@@ -43653,7 +44262,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Taleghani Women’s , Obstetrics) serving Tabriz (South / Taleghani), East Azerbaijan, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-hosp-1163-u2",
@@ -43680,7 +44290,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Perinatology Hospital (بیمارستان آموزشی درمانی زنان و زایمان طالقانی تبریز)) serving Tabriz (South / Taleghani), East Azerbaijan, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1163",
@@ -43734,7 +44345,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Specialized Women’s & Maternity Hospital serving Urmia, West Azerbaijan, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1164",
@@ -43788,7 +44400,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Imam Khomeini Hospital Mahabad, Maternity) serving Mahabad, West Azerbaijan, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-hosp-1165-u2",
@@ -43815,7 +44428,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Kurdish Rural Midwifery Wing (بیمارستان امام خمینی مهاباد)) serving Mahabad, West Azerbaijan, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1165",
@@ -43869,7 +44483,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Specialized Women’s & Maternity Hospital serving Ahvaz, Khuzestan Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1166",
@@ -43977,7 +44592,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Taleghani Maternity Hospital Abadan (بیمارستان گنجویان دزفول و طالقانی آبادان)) serving Dezful & Abadan, Khuzestan Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1167",
@@ -44031,7 +44647,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Specialized Women’s & Maternity Hospital serving Rasht, Gilan Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1168",
@@ -44085,7 +44702,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Imam Khomeini Maternity Hospital Sari) serving Sari & Babol, Mazandaran Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-hosp-1169-u2",
@@ -44193,7 +44811,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Sayyad Shirazi Women’s Hospital Gorgan) serving Gorgan & Gonbad-e Kavus, Golestan Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-hosp-1170-u2",
@@ -44220,7 +44839,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Shohada Turkmen Sahra Maternity (بیمارستان صیاد شیرازی گرگان و گنبد)) serving Gorgan & Gonbad-e Kavus, Golestan Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1170",
@@ -44274,7 +44894,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Motazedi Maternity Hospital) serving Kermanshah, Kermanshah Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-hosp-1171-u2",
@@ -44301,7 +44922,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Imam Reza Perinatology Center (زایشگاه معتضدی و بیمارستان امام رضا کرمانشاه)) serving Kermanshah, Kermanshah Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1171",
@@ -44382,7 +45004,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Specialized Women’s & Maternity Hospital serving Sanandaj, Kurdistan Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1172",
@@ -44463,7 +45086,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Specialized Women’s & Maternity Hospital serving Kerman, Kerman Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1173",
@@ -44544,7 +45168,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Kashani Maternity Hospital Jiroft (بیمارستان پاستور بم و کاشانی جیرفت)) serving Bam & Jiroft, Southern Kerman Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1174",
@@ -44625,7 +45250,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Specialized Women’s & Maternity Hospital serving Zahedan, Sistan and Baluchestan, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1175",
@@ -44733,7 +45359,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Imam Ali Maternity Hospital Chabahar (بیمارستان ایران ایرانشهر و امام علی چابهار)) serving Iranshahr & Chabahar (Makran Coast), Sistan and Baluchestan, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1176",
@@ -44814,7 +45441,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Shariati Specialized Women’s & Maternity Hospital Bandar Abbas) serving Bandar Abbas & Qeshm/Kish Islands, Hormozgan, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-hosp-1177-u2",
@@ -44841,7 +45469,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Kish Hospital (بیمارستان تخصصی زنان شریعتی بندرعباس)) serving Bandar Abbas & Qeshm/Kish Islands, Hormozgan, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1177",
@@ -44895,7 +45524,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Mojibian Maternity Hospital, Shahid Sadoughi) serving Yazd, Yazd Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-hosp-1178-u2",
@@ -44922,7 +45552,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Yazd Reproductive Institute (بیمارستان زنان مجیبیان و صدوقی یزد)) serving Yazd, Yazd Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1178",
@@ -44976,7 +45607,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Specialized Women’s & Maternity Hospital serving Qom, Qom Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1179",
@@ -45030,7 +45662,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Specialized Women’s & Maternity Hospital serving Arak, Markazi Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1180",
@@ -45084,7 +45717,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Specialized Women’s & Maternity Hospital serving Hamedan, Hamedan Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1181",
@@ -45138,7 +45772,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Specialized Women’s & Maternity Hospital serving Qazvin, Qazvin Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1182",
@@ -45192,7 +45827,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Ayatollah Mousavi) serving Zanjan, Zanjan Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-hosp-1183-u2",
@@ -45219,7 +45855,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Bahman Women’s & Maternity Hospitals (بیمارستان آیت‌الله موسوی و بهمن زنجان)) serving Zanjan, Zanjan Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1183",
@@ -45273,7 +45910,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Specialized Women’s & Maternity Hospital serving Ardabil, Ardabil Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1184",
@@ -45327,7 +45965,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Specialized Women’s & Maternity Hospital serving Khorramabad, Lorestan Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1185",
@@ -45408,7 +46047,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Specialized Women’s & Maternity Hospital serving Ilam, Ilam Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1186",
@@ -45489,7 +46129,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Imam Sajjad Maternity Hospital Yasuj (بیمارستان هاجر شهرکرد و امام سجاد یاسوج)) serving Shahrekord & Yasuj (Zagros Region), Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1187",
@@ -45570,7 +46211,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Bentolhoda Maternity Hospital Bushehr (بیمارستان شهدای خلیج فارس و بنت‌الهدی بوشهر)) serving Bushehr, Bushehr Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1188",
@@ -45624,7 +46266,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Amir-al-Momenin Women’s Hospital Semnan) serving Semnan & Shahroud, Semnan Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-hosp-1189-u2",
@@ -45651,7 +46294,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Bahar Maternity Hospital Shahroud (بیمارستان امیرالمومنین سمنان و بهار شاهرود)) serving Semnan & Shahroud, Semnan Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1189",
@@ -45705,7 +46349,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Specialized Women’s & Maternity Hospital serving Bojnord, North Khorasan Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1190",
@@ -45759,7 +46404,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Specialized Women’s & Maternity Hospital serving Birjand, South Khorasan Province, Iran. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "irn-safe-1191",
@@ -45975,7 +46621,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Hospital & Maternal Care Anchor in Aksu (Northwestern Taklamakan Basin), Xinjiang, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "xj-safe-1243",
@@ -46056,7 +46703,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Hospital & Maternal Care Anchor in Kuqa (Northern Terminus of Tarim Desert Highway), Xinjiang, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "xj-safe-1244",
@@ -46110,7 +46758,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Hospital & Maternal Care Anchor in Hotan / Hetian (Southern Taklamakan Edge), Xinjiang, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "xj-safe-1245",
@@ -46191,7 +46840,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Hospital & Maternal Care Anchor in Shache / Yarkand (Southwestern Tarim Basin), Xinjiang, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "xj-safe-1246",
@@ -46245,7 +46895,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Hospital & Maternal Care Anchor in Minfeng / Niya (Southern Terminus of Tarim Desert Highway), Xinjiang, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "xj-safe-1247",
@@ -46326,7 +46977,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Desert Maternal Clinic (且末县人民医院)) serving Qiemo / Cherchen (Southeastern Taklamakan Desert), Xinjiang, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "xj-safe-1248",
@@ -46407,7 +47059,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Hospital & Maternal Care Anchor in Ruoqiang / Charklik (Lop Nur / Eastern Taklamakan Edge), Xinjiang, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "xj-safe-1249",
@@ -46650,7 +47303,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Hospital & Maternal Care Anchor in Taxkorgan / Tashkurgan (Pamir Plateau), Xinjiang, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "xj-safe-1252",
@@ -46731,7 +47385,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Bayingolin Prefecture Hospital (库尔勒市人民医院 / 巴州人民医院, NE Taklamakan Acute & Maternity)) serving Korla (Northeastern Taklamakan Edge / Bosten Lake), Xinjiang, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "xj-safe-1253",
@@ -46785,7 +47440,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Hospital & Maternal Care Anchor in Turpan, Turpan Basin, Xinjiang, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "xj-safe-1254",
@@ -46839,7 +47495,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Hospital & Maternal Care Anchor in Hami / Kumul (Eastern Xinjiang), China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "xj-safe-1255",
@@ -46920,7 +47577,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Hospital & Maternal Care Anchor in Yining / Ghulja, Ili Kazakh Autonomous Prefecture, Xinjiang, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "xj-safe-1256",
@@ -47001,7 +47659,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Hospital & Maternal Care Anchor in Karamay, Northern Xinjiang, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "xj-safe-1257",
@@ -47217,7 +47876,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Hospital & Maternal Care Anchor in Tacheng / Tarbagatay, Northern Xinjiang, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "xj-safe-1260",
@@ -47298,7 +47958,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Kazakh Maternal Health Center (阿勒泰地区人民医院 / 妇幼保健院)) serving Altay, Northernmost Xinjiang, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "xj-safe-1261",
@@ -47379,7 +48040,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Kulakov National Medical Research Center for Obstetrics , Gynecology) serving Moscow (Oparina / Southwest), Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-hosp-1284-u2",
@@ -47406,7 +48068,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Perinatology (НМИЦ АГиП им. В.И. Кулакова)) serving Moscow (Oparina / Southwest), Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1284",
@@ -47487,7 +48150,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Moscow (Shchepkinskiy / Central), Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1285",
@@ -47622,7 +48286,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Mother and Child Group Clinical Hospital MD Group) serving Moscow (Sevastopolskiy / Lapino), Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-hosp-1287-u2",
@@ -47703,7 +48368,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Ott Research Institute of Obstetrics & Gynecology) serving Saint Petersburg (Vasileostrovsky / Moika), Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-hosp-1288-u2",
@@ -47784,7 +48450,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Euromed Clinic) serving Saint Petersburg (Suvorovsky / Liteyny), Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-hosp-1289-u2",
@@ -47811,7 +48478,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Scandinavia Ava-Peter Maternity Hospital (Евромед Клиника и родильный дом «Скандинавия»)) serving Saint Petersburg (Suvorovsky / Liteyny), Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1289",
@@ -47865,7 +48533,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Kaliningrad, Kaliningrad Oblast, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1290",
@@ -47919,7 +48588,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Pskov & Veliky Novgorod, Northwestern Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1291",
@@ -47973,7 +48643,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Petrozavodsk, Republic of Karelia, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1292",
@@ -48027,7 +48698,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Murmansk Regional Perinatal Center) serving Murmansk (Kola Peninsula Arctic), Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-hosp-1293-u2",
@@ -48108,7 +48780,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Arkhangelsk, Arkhangelsk Oblast, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1294",
@@ -48162,7 +48835,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Vologda & Cherepovets, Vologda Oblast, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1295",
@@ -48216,7 +48890,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Syktyvkar, Komi Republic, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1296",
@@ -48270,7 +48945,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Vorkuta (Arctic Komi Republic), Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1297",
@@ -48324,7 +49000,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Naryan-Mar, Nenets Autonomous Okrug (Arctic), Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1298",
@@ -48405,7 +49082,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Yaroslavl, Yaroslavl Oblast, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1299",
@@ -48459,7 +49137,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Tula & Ryazan, Central Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1300",
@@ -48513,7 +49192,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Smolensk & Bryansk, Western Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1301",
@@ -48567,7 +49247,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Voronezh, Voronezh Oblast, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1302",
@@ -48621,7 +49302,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Kursk & Belgorod, Central Black Earth Region, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1303",
@@ -48675,7 +49357,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Nizhny Novgorod, Nizhny Novgorod Oblast, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1304",
@@ -48729,7 +49412,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Kazan, Republic of Tatarstan, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1305",
@@ -48810,7 +49494,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Seredavin Regional Perinatal Center) serving Samara, Samara Oblast, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-hosp-1306-u2",
@@ -48837,7 +49522,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (IDK Mother and Child Hospital Samara (Перинатальный центр им. Середавина и госпиталь ИДК)) serving Samara, Samara Oblast, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1306",
@@ -48891,7 +49577,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Saratov & Penza, Volga Region, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1307",
@@ -48945,7 +49632,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Volgograd, Volgograd Oblast, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1308",
@@ -48999,7 +49687,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Astrakhan, Astrakhan Oblast, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1309",
@@ -49053,7 +49742,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Ufa, Republic of Bashkortostan, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1310",
@@ -49107,7 +49797,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Perm, Perm Krai, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1311",
@@ -49161,7 +49852,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Izhevsk, Udmurt Republic, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1312",
@@ -49215,7 +49907,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Kirov, Kirov Oblast, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1313",
@@ -49269,7 +49962,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Rostov-on-Don, Rostov Oblast, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1314",
@@ -49323,7 +50017,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Krasnodar, Krasnodar Krai, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1315",
@@ -49377,7 +50072,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Sochi Perinatal Center) serving Sochi (Black Sea Coast), Krasnodar Krai, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-hosp-1316-u2",
@@ -49458,7 +50154,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Stavropol & Pyatigorsk, Stavropol Krai, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1317",
@@ -49539,7 +50236,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Makhachkala, Republic of Dagestan, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1318",
@@ -49620,7 +50318,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (North Ossetian) serving Vladikavkaz & Grozny, North Caucasus, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-hosp-1319-u2",
@@ -49647,7 +50346,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Chechen Republican Perinatal Centers (Республиканский перинатальный центр Владикавказ и Грозный)) serving Vladikavkaz & Grozny, North Caucasus, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1319",
@@ -49701,7 +50401,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Urals Research Institute of Maternity & Infancy) serving Yekaterinburg, Sverdlovsk Oblast (Urals), Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-hosp-1320-u2",
@@ -49809,7 +50510,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Chelyabinsk, Chelyabinsk Oblast (Urals), Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1321",
@@ -49863,7 +50565,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Orenburg, Orenburg Oblast, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1322",
@@ -49917,7 +50620,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Tyumen, Tyumen Oblast, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1323",
@@ -49971,7 +50675,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Surgut & Khanty-Mansiysk (Yugra), Western Siberia, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1324",
@@ -50025,7 +50730,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Salekhard & Novy Urengoy, Yamalo-Nenets Autonomous Okrug (Arctic Siberia), Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1325",
@@ -50106,7 +50812,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Omsk, Omsk Oblast (Siberia), Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1326",
@@ -50160,7 +50867,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Novosibirsk Regional Perinatal Center) serving Novosibirsk, Novosibirsk Oblast (Siberia), Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-hosp-1327-u2",
@@ -50187,7 +50895,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Avicenna Mother and Child Hospital (Областной перинатальный центр и госпиталь «Авиценна» Новосибирск)) serving Novosibirsk, Novosibirsk Oblast (Siberia), Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1327",
@@ -50241,7 +50950,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Tomsk, Tomsk Oblast (Siberia), Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1328",
@@ -50295,7 +51005,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Kemerovo & Novokuznetsk (Kuzbass), Siberia, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1329",
@@ -50349,7 +51060,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Barnaul, Altai Krai (Siberia), Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1330",
@@ -50403,7 +51115,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Gorno-Altaysk, Altai Republic (Altai Mountains), Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1331",
@@ -50457,7 +51170,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Krasnoyarsk, Krasnoyarsk Krai (Central Siberia), Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1332",
@@ -50511,7 +51225,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Norilsk (Arctic Krasnoyarsk Krai), Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1333",
@@ -50565,7 +51280,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Abakan (Khakassia) & Kyzyl (Tuva Republic), Southern Siberia, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1334",
@@ -50619,7 +51335,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Irkutsk Regional) serving Irkutsk (Lake Baikal Region), Irkutsk Oblast, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-hosp-1335-u2",
@@ -50646,7 +51363,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (City Perinatal Centers (Иркутский областной и городской перинатальные центры)) serving Irkutsk (Lake Baikal Region), Irkutsk Oblast, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1335",
@@ -50700,7 +51418,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Bratsk, Northern Irkutsk Oblast (Siberia), Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1336",
@@ -50754,7 +51473,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Ulan-Ude, Republic of Buryatia (East of Lake Baikal), Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1337",
@@ -50808,7 +51528,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Chita, Zabaykalsky Krai (Transbaikal), Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1338",
@@ -50862,7 +51583,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Yakutsk, Sakha Republic (Yakutia), Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1339",
@@ -50943,7 +51665,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Mirny & Neryungri, Western & Southern Sakha Republic (Yakutia), Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1340",
@@ -51051,7 +51774,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Blagoveshchensk, Amur Oblast (Far East), Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1342",
@@ -51105,7 +51829,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Khabarovsk & Komsomolsk-on-Amur, Khabarovsk Krai, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1343",
@@ -51159,7 +51884,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Primorsky Kraevoy Perinatal Center) serving Vladivostok, Primorsky Krai (Pacific Coast), Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-hosp-1344-u2",
@@ -51240,7 +51966,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Sakhalin Regional Perinatal Center) serving Yuzhno-Sakhalinsk, Sakhalin Island, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-hosp-1345-u2",
@@ -51321,7 +52048,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Magadan (Sea of Okhotsk), Magadan Oblast, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1346",
@@ -51375,7 +52103,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Petropavlovsk-Kamchatsky, Kamchatka Peninsula, Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1347",
@@ -51429,7 +52158,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Perinatal & Women’s Hospital serving Anadyr, Chukotka Autonomous Okrug (Bering Sea Arctic), Russia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "rus-safe-1348",
@@ -51510,7 +52240,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Lady Dufferin Hospital) serving Karachi (Saddar / South), Sindh, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-hosp-1414-u2",
@@ -51537,7 +52268,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Dr. Ruth Pfau Civil Hospital Karachi (لیڈی ڈفرن ہسپتال کراچی, Dedicated Women’s Hospital)) serving Karachi (Saddar / South), Sindh, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1414",
@@ -51618,7 +52350,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Aga Khan University Hospital (AKUH), Women & Child Health Division) serving Karachi (Stadium Road / Central), Sindh, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-hosp-1415-u2",
@@ -51726,7 +52459,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Karachi (Malir / Landhi Rural Corridor), Sindh, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1416",
@@ -51780,7 +52514,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Jinnah Postgraduate Medical Centre (JPMC OB/GYN Ward 8-9), Sobhraj Maternity) serving Karachi (JPMC / Clifton / Korangi), Sindh, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-hosp-1417-u2",
@@ -51861,7 +52596,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Liaquat University Hospital (LUH) Maternity Wing) serving Hyderabad & Jamshoro, Sindh, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-hosp-1418-u2",
@@ -51942,7 +52678,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Nawabshah (Shaheed Benazirabad), Sindh, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1419",
@@ -51996,7 +52733,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Larkana, Upper Sindh, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1420",
@@ -52077,7 +52815,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Red Crescent Maternity Hospital Sukkur (سکھر میٹرنٹی ہسپتال)) serving Sukkur & Khairpur, Northern Sindh, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1421",
@@ -52158,7 +52897,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Mithi DHQ Maternal) serving Mithi (Tharparkar Desert) & Mirpurkhas, Sindh, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-hosp-1422-u2",
@@ -52266,7 +53006,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Lady Willingdon Hospital) serving Lahore (Circular Road / Walled City), Punjab, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-hosp-1423-u2",
@@ -52293,7 +53034,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Lady Aitchison Women’s Hospital Lahore (لیڈی ولنگڈن اور لیڈی ایچیسن ہسپتال لاہور)) serving Lahore (Circular Road / Walled City), Punjab, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1423",
@@ -52347,7 +53089,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Sir Ganga Ram Hospital (Fatima Jinnah Medical University for Women) , Services) serving Lahore (Queens Road / Central), Punjab, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-hosp-1424-u2",
@@ -52482,7 +53225,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Breast Center) serving Lahore (Johar Town / Gulberg), Punjab, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-hosp-1425-u3",
@@ -52536,7 +53280,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hameed Latif Maternity Hospital Lahore) serving Lahore (Johar Town / Gulberg), Punjab, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1425",
@@ -52590,7 +53335,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Holy Family Hospital (Mother & Child Block)) serving Rawalpindi, Punjab, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-hosp-1426-u2",
@@ -52752,7 +53498,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (DHQ Teaching Hospital Mother & Child Center Faisalabad (الائیڈ ہسپتال فیصل آباد)) serving Faisalabad, Punjab, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1427",
@@ -52806,7 +53553,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Nishtar Hospital OB/GYN Wing) serving Multan, South Punjab, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-hosp-1428-u2",
@@ -52833,7 +53581,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Fatima Jinnah Women Hospital Multan (نشتر ہسپتال و فاطمہ جناح ویمن ہسپتال ملتان)) serving Multan, South Punjab, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1428",
@@ -52914,7 +53663,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Bahawalpur (Cholistan Region), South Punjab, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1429",
@@ -52995,7 +53745,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Allama Iqbal Memorial Hospital Sialkot (Mother & Child Wing)) serving Gujranwala & Sialkot, Northern Punjab, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1430",
@@ -53076,7 +53827,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Sargodha & Mianwali, Punjab, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1431",
@@ -53130,7 +53882,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Sahiwal & Okara, Central Punjab, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1432",
@@ -53184,7 +53937,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Dera Ghazi Khan (Koh-e-Suleman / South Punjab), Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1433",
@@ -53238,7 +53992,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Rahim Yar Khan, Southern Punjab, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1434",
@@ -53292,7 +54047,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Pakistan Institute of Medical Sciences (PIMS), Mother & Child Health (MCH) Centre) serving Islamabad (G-8 / H-8), Capital Territory, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-hosp-1435-u2",
@@ -53400,7 +54156,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Lady Reading Hospital (LRH Gynae Tower)) serving Peshawar, Khyber Pakhtunkhwa, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-hosp-1436-u2",
@@ -53454,7 +54211,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (MSF Peshawar Women’s Hospital (لیڈی ریڈنگ و ایم ایس ایف ہسپتال پشاور)) serving Peshawar, Khyber Pakhtunkhwa, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1436",
@@ -53535,7 +54293,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Mardan & Swabi, Khyber Pakhtunkhwa, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1437",
@@ -53589,7 +54348,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Abbottabad & Mansehra (Hazara Region), KP, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1438",
@@ -53643,7 +54403,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Mingora, Swat Valley, Khyber Pakhtunkhwa, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1439",
@@ -53724,7 +54485,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Timergara (Lower Dir & Bajaur), KP, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1440",
@@ -53805,7 +54567,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Aga Khan Health Service (AKHS) Booni / Garam Chashma Maternal Centers (چترال آغا خان میٹرنٹی سنٹر)) serving Chitral (Hindu Kush Mountains), Upper KP, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1441",
@@ -53886,7 +54649,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Kohat & Hangu, Southern KP, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1442",
@@ -53940,7 +54704,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Women & Children Teaching Hospital Bannu) serving Bannu & Waziristan, Southern KP, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-hosp-1443-u2",
@@ -54021,7 +54786,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Zanana (Women’s) Hospital) serving Dera Ismail Khan, Southern KP, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-hosp-1444-u2",
@@ -54048,7 +54814,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Mufti Mehmood Teaching Hospital D.I. Khan (زنانہ ہسپتال ڈیرہ اسماعیل خان)) serving Dera Ismail Khan, Southern KP, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1444",
@@ -54237,7 +55004,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Chaman & Kuchlak (Northern Balochistan), Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1446",
@@ -54291,7 +55059,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Turbat (Kech / Makran Region), Balochistan, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1447",
@@ -54372,7 +55141,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (DHQ Hospital Gwadar, Maternity Wing (گوادر ہسپتال)) serving Gwadar (Makran Coast), Balochistan, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1448",
@@ -54426,7 +55196,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Khuzdar (Central Balochistan), Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1449",
@@ -54480,7 +55251,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Dera Murad Jamali & Sibi (Eastern Balochistan), Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1450",
@@ -54534,7 +55306,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Loralai & Zhob (Northeastern Balochistan), Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1451",
@@ -54696,7 +55469,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Skardu (Baltistan / Karakoram), Gilgit-Baltistan, Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1453",
@@ -54777,7 +55551,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (CMH Muzaffarabad, Mother & Child Wing (عباس انسٹی ٹیوٹ مظفرآباد)) serving Muzaffarabad, Azad Jammu & Kashmir (AJK), Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1454",
@@ -54831,7 +55606,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Divisional Headquarters (DHQ) Teaching Hospital Mirpur, Maternity) serving Mirpur & Rawalakot, Azad Jammu & Kashmir (AJK), Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-hosp-1455-u2",
@@ -54858,7 +55634,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Gynae Wing (ڈی ایچ کیو ہسپتال میرپور)) serving Mirpur & Rawalakot, Azad Jammu & Kashmir (AJK), Pakistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "pak-safe-1455",
@@ -54912,7 +55689,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Riyadh (Al-malaz / King Fahad Medical City), Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-safe-1498",
@@ -54993,7 +55771,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (King Khalid University Hospital Maternity Wing (مستشفى الملك فيصل التخصصي)) serving Riyadh (Al-Maather / Diplomatic Quarter), Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-safe-1499",
@@ -55074,7 +55853,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Al Yamamah Maternity & Children Hospital (مدينة الملك عبدالعزيز الطبية ومستشفى اليمامة للولادة)) serving Riyadh (Khashm Al-Aan / National Guard), Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-safe-1500",
@@ -55128,7 +55908,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Al-Mosaadia Maternity & Children Hospital) serving Jeddah (Al-Hamra / Central), Makkah Province, Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-hosp-1501-u2",
@@ -55155,7 +55936,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (King Faisal Specialist Hospital Jeddah (مستشفى المساعدية للولادة والأطفال بجدة)) serving Jeddah (Al-Hamra / Central), Makkah Province, Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-safe-1501",
@@ -55290,7 +56072,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Dr. Soliman Fakeeh Maternity Hospital (مستشفى جامعة الملك عبدالعزيز وسليمان فقيه)) serving Jeddah (North / Al-Aziziyah), Makkah Province, Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-safe-1502",
@@ -55344,7 +56127,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Makkah Maternity and Children Hospital) serving Makkah (Mecca), Makkah Province, Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-hosp-1503-u2",
@@ -55371,7 +56155,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Al-Noor Specialist Hospital (مستشفى الولادة والأطفال بمكة المكرمة ومستشفى النور)) serving Makkah (Mecca), Makkah Province, Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-safe-1503",
@@ -55425,7 +56210,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Taif, Makkah Province, Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-safe-1504",
@@ -55479,7 +56265,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Madinah Maternity and Children Hospital) serving Madinah (Medina), Madinah Province, Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-hosp-1505-u2",
@@ -55506,7 +56293,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (King Fahd Hospital Madinah (مستشفى النساء والولادة والأطفال بالمدينة المنورة)) serving Madinah (Medina), Madinah Province, Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-safe-1505",
@@ -55587,7 +56375,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Yanbu General Hospital Maternity Wing (المركز الطبي للهيئة الملكية بينبع)) serving Yanbu, Madinah Province (Red Sea Coast), Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-safe-1506",
@@ -55641,7 +56430,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Dammam Maternity & Children Hospital) serving Dammam, Khobar & Dhahran, Eastern Province, Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-hosp-1507-u2",
@@ -55695,7 +56485,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Johns Hopkins Aramco Healthcare (مستشفى الولادة والأطفال بالدمام)) serving Dammam, Khobar & Dhahran, Eastern Province, Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-safe-1507",
@@ -55749,7 +56540,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Al-Ahsa Maternity and Children Hospital) serving Al-Ahsa (Hofuf) & Qatif, Eastern Province, Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-hosp-1508-u2",
@@ -55776,7 +56568,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Qatif Central Hospital (مستشفى الولادة والأطفال بالأحساء ومستشفى القطيف المركزي)) serving Al-Ahsa (Hofuf) & Qatif, Eastern Province, Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-safe-1508",
@@ -55830,7 +56623,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hafr Al-Batin Maternity & Children Hospital) serving Jubail & Hafr Al-Batin, Northern Eastern Province, Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-hosp-1509-u2",
@@ -55857,7 +56651,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Jubail Royal Commission Hospital (مستشفى الولادة والأطفال بحفر الباطن والجبيل)) serving Jubail & Hafr Al-Batin, Northern Eastern Province, Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-safe-1509",
@@ -55938,7 +56733,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Abha Maternity and Children Hospital) serving Abha & Khamis Mushait, Asir Province, Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-hosp-1510-u2",
@@ -55965,7 +56761,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Asir Central Hospital (مستشفى أبها للولادة والأطفال ومستشفى عسير المركزي)) serving Abha & Khamis Mushait, Asir Province, Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-safe-1510",
@@ -56046,7 +56843,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Sabya Maternity Hospital (مستشفى الملك فهد المركزي بجازان)) serving Jazan, Jazan Province (Southwest), Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-safe-1511",
@@ -56100,7 +56898,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Najran Maternity and Children Hospital) serving Najran, Najran Province (Southern Border), Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-hosp-1512-u2",
@@ -56127,7 +56926,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (King Khalid Hospital Najran (مستشفى الولادة والأطفال بنجران)) serving Najran, Najran Province (Southern Border), Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-safe-1512",
@@ -56181,7 +56981,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Al-Baha, Al-Baha Province, Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-safe-1513",
@@ -56235,7 +57036,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Tabuk Maternity and Children Hospital) serving Tabuk, Tabuk Province (Northwest), Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-hosp-1514-u2",
@@ -56262,7 +57064,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (King Fahd Specialist Hospital Tabuk (مستشفى الولادة والأطفال بتبوك)) serving Tabuk, Tabuk Province (Northwest), Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-safe-1514",
@@ -56316,7 +57119,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hail Maternity and Children Hospital) serving Hail, Hail Province, Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-hosp-1515-u2",
@@ -56343,7 +57147,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (King Salman Specialist Hospital (مستشفى الولادة والأطفال بحائل)) serving Hail, Hail Province, Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-safe-1515",
@@ -56397,7 +57202,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Buraydah Maternity and Children Hospital) serving Buraydah & Unaizah, Qassim Province, Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-hosp-1516-u2",
@@ -56424,7 +57230,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (King Saud Hospital Unaizah (مستشفى الولادة والأطفال ببريدة وعنيزة)) serving Buraydah & Unaizah, Qassim Province, Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-safe-1516",
@@ -56478,7 +57285,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Al-Jawf Maternity & Children Hospital Sakaka) serving Sakaka (Al-Jawf) & Arar (Northern Borders), Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-hosp-1517-u2",
@@ -56505,7 +57313,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Arar Maternity Hospital (مستشفى الولادة والأطفال بالجوف وعرعر)) serving Sakaka (Al-Jawf) & Arar (Northern Borders), Saudi Arabia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sau-safe-1517",
@@ -56559,7 +57368,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Muscat (Bawshar / Ghubrah), Muscat Governorate, Oman. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "omn-safe-1518",
@@ -56613,7 +57423,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Khoula Hospital (Al Wattayah OB/GYN & Maternity Complex)) serving Muscat (Al Wattayah / Al Khoudh), Muscat Governorate, Oman. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "omn-hosp-1519-u2",
@@ -56640,7 +57451,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Sultan Qaboos University Hospital (مستشفى خولة ومجمع الوطية للولادة ومستشفى جامعة السلطان قابوس)) serving Muscat (Al Wattayah / Al Khoudh), Muscat Governorate, Oman. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "omn-safe-1519",
@@ -56721,7 +57533,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Salalah, Dhofar Governorate (Southern Oman), Oman. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "omn-safe-1520",
@@ -56775,7 +57588,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Sohar, North Al Batinah Governorate, Oman. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "omn-safe-1521",
@@ -56829,7 +57643,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Rustaq & Barka, South Al Batinah Governorate, Oman. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "omn-safe-1522",
@@ -56883,7 +57698,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Nizwa, Al Dakhiliyah Governorate (Interior Oman), Oman. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "omn-safe-1523",
@@ -57045,7 +57861,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Sinaw Hospital, Maternity Wing (مستشفى إبراء المرجعي)) serving Ibra, North Al Sharqiyah Governorate, Oman. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "omn-safe-1525",
@@ -57099,7 +57916,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Ibri, Al Dhahirah Governorate, Oman. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "omn-safe-1526",
@@ -57153,7 +57971,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Al Buraimi, Al Buraimi Governorate, Oman. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "omn-safe-1527",
@@ -57234,7 +58053,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Duqm Medical Center, Rural Desert Maternal Triage (مستشفى هيماء والدقم)) serving Haima & Duqm, Al Wusta Governorate (Central Oman), Oman. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "omn-safe-1528",
@@ -57315,7 +58135,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Dibba Hospital, Musandam Maternity Wing (مستشفى خصب المرجعي)) serving Khasab, Musandam Governorate (Strait of Hormuz), Oman. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "omn-safe-1529",
@@ -57369,7 +58190,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Corniche Hospital for Women & Newborns) serving Abu Dhabi & Al Ain, United Arab Emirates. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "gulf-hosp-1530-u2",
@@ -57396,7 +58218,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Danat Al Emarat Women’s Hospital) serving Abu Dhabi & Al Ain, United Arab Emirates. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "gulf-hosp-1530-u3",
@@ -57423,7 +58246,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Tawam Hospital Al Ain (مستشفى الكورنيش ودانة الإمارات للنساء والولادة)) serving Abu Dhabi & Al Ain, United Arab Emirates. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "gulf-safe-1530",
@@ -57504,7 +58328,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Latifa Hospital for Women and Children) serving Dubai, United Arab Emirates. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "gulf-hosp-1531-u2",
@@ -57612,7 +58437,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Al Qassimi Women’s & Children’s Hospital Sharjah) serving Sharjah, Ras Al Khaimah & Fujairah (Northern Emirates), UAE. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "gulf-hosp-1532-u2",
@@ -57666,7 +58492,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Fujairah Hospital (مستشفى القاسمي للنساء والولادة بالشارقة)) serving Sharjah, Ras Al Khaimah & Fujairah (Northern Emirates), UAE. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "gulf-safe-1532",
@@ -57747,7 +58574,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Sidra Medicine (Women’s & Children’s Hospital)) serving Doha, Al Wakra & Al Khor, Qatar. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "gulf-hosp-1533-u2",
@@ -57774,7 +58602,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hamad Women’s Wellness and Research Center Doha (سدرة للطب ومركز صحة المرأة والأبحاث بالدوحة)) serving Doha, Al Wakra & Al Khor, Qatar. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "gulf-safe-1533",
@@ -57828,7 +58657,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Maternity Hospital Kuwait (مستشفى الولادة بالصباح), Farwaniya Maternity Tower) serving Kuwait City, Hawalli, Farwaniya & Jahra, Kuwait. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "gulf-hosp-1534-u2",
@@ -57936,7 +58766,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Jidhafs Maternity Hospital (مستشفى جدحفص للولادة)) serving Manama, Muharraq & Riffa, Bahrain. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "gulf-hosp-1535-u2",
@@ -57963,7 +58794,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Muharraq Maternity Hospital) serving Manama, Muharraq & Riffa, Bahrain. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "gulf-hosp-1535-u3",
@@ -58071,7 +58903,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Al-Sadaqa Maternity & Pediatric Teaching Hospital Aden) serving Aden, Mukalla (Hadhramaut) & Taiz, Yemen. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "gulf-hosp-1536-u2",
@@ -58098,7 +58931,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Mukalla Mother-Child Hospital (مستشفى الصداقة التعليمي للولادة بعدن والمكلا)) serving Aden, Mukalla (Hadhramaut) & Taiz, Yemen. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "gulf-safe-1536",
@@ -58206,7 +59040,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hôpital Mère-Enfant Dominique Ouattara de Bingerville) serving Abidjan (Bingerville / Cocody), Côte d’Ivoire. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "civ-hosp-1537-u2",
@@ -58233,7 +59068,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (CHU de Cocody (Mother & Child Hospital Abidjan)) serving Abidjan (Bingerville / Cocody), Côte d’Ivoire. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "civ-safe-1537",
@@ -58477,7 +59313,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Yamoussoukro, District Autonome de Yamoussoukro, Côte d’Ivoire. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "civ-safe-1539",
@@ -58558,7 +59395,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Bouaké, Vallée du Bandama, Côte d’Ivoire. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "civ-safe-1540",
@@ -58612,7 +59450,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Centre Hospitalier Régional (CHR) de San-Pédro, Maternité) serving San-Pédro, Bas-Sassandra (Southwest Coast), Côte d’Ivoire. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "civ-hosp-1541-u2",
@@ -58774,7 +59613,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Korhogo, Savanes District (Northern Côte d’Ivoire). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "civ-safe-1543",
@@ -58828,7 +59668,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Centre Hospitalier Régional (CHR) de Man, Maternité) serving Man, Montagnes District (Western Côte d’Ivoire). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "civ-hosp-1544-u2",
@@ -58936,7 +59777,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Gagnoa, Gôh-Djiboua District, Côte d’Ivoire. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "civ-safe-1545",
@@ -58990,7 +59832,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Abengourou, Comoé District (Eastern Côte d’Ivoire). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "civ-safe-1546",
@@ -59044,7 +59887,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Bondoukou, Zanzan District (Northeastern Côte d’Ivoire). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "civ-safe-1547",
@@ -59098,7 +59942,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Odienné, Denguélé District (Northwestern Côte d’Ivoire). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "civ-safe-1548",
@@ -59152,7 +59997,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s & Maternity Hospital serving Séguéla, Woroba District, Côte d’Ivoire. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "civ-safe-1549",
@@ -59233,7 +60079,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (CHR d’Aboisso / Hôpital Général de Grand-Bassam, Maternité) serving Dimbokro, Lacs District & Aboisso, Sud-Comoé, Côte d’Ivoire. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "civ-safe-1550",
@@ -59314,7 +60161,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Luanda (Ingombota / Central), Luanda Province, Angola. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ago-safe-1604",
@@ -59395,7 +60243,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Luanda (Maculusso / Maianga), Luanda Province, Angola. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ago-safe-1605",
@@ -59449,7 +60298,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hospital Materno-Infantil Dr. Manuel Pedro Azancot de Menezes) serving Luanda (Camama / Talatona), Luanda Province, Angola. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ago-hosp-1606-u2",
@@ -59557,7 +60407,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Viana & Cacuaco, Luanda Province, Angola. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ago-safe-1607",
@@ -59638,7 +60489,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Centro Materno-Infantil de Caxito) serving Caxito, Bengo Province, Angola. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ago-safe-1608",
@@ -59692,7 +60544,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Benguela, Benguela Province, Angola. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ago-safe-1609",
@@ -59773,7 +60626,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Lobito, Benguela Province, Angola. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ago-safe-1610",
@@ -59827,7 +60681,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Kuito, Bié Province (Central Highlands), Angola. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ago-safe-1611",
@@ -59881,7 +60736,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Cabinda, Cabinda Province, Angola. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ago-safe-1612",
@@ -59962,7 +60818,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Menongue, Cuando Cubango Province, Angola. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ago-safe-1613",
@@ -60016,7 +60873,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving N’dalatando, Cuanza Norte Province, Angola. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ago-safe-1614",
@@ -60070,7 +60928,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Sumbe & Porto Amboim, Cuanza Sul Province, Angola. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ago-safe-1615",
@@ -60124,7 +60983,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Ondjiva, Cunene Province (Southern Angola), Angola. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ago-safe-1616",
@@ -60178,7 +61038,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Chiulo (Ombadja Rural Mission), Cunene Province, Angola. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ago-safe-1617",
@@ -60232,7 +61093,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Huambo, Huambo Province, Angola. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ago-safe-1618",
@@ -60286,7 +61148,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Kalukembe (Caluquembe Rural Mission), Huambo/Huíla Border, Angola. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ago-safe-1619",
@@ -60340,7 +61203,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Lubango, Huíla Province, Angola. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ago-safe-1620",
@@ -60421,7 +61285,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Dundo & Lucapa, Lunda Norte Province, Angola. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ago-safe-1621",
@@ -60475,7 +61340,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Saurimo, Lunda Sul Province, Angola. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ago-safe-1622",
@@ -60529,7 +61395,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Malanje, Malanje Province, Angola. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ago-safe-1623",
@@ -60583,7 +61450,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Luena, Moxico Province (Eastern Angola), Angola. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ago-safe-1624",
@@ -60637,7 +61505,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Moçâmedes (Namibe), Namibe Province, Angola. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ago-safe-1625",
@@ -60691,7 +61560,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Uíge, Uíge Province (Northern Angola), Angola. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ago-safe-1626",
@@ -60745,7 +61615,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving M’banza-Kongo & Soyo, Zaire Province, Angola. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ago-safe-1627",
@@ -60799,7 +61670,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Zone/Departmental Hospital serving Cotonou (Lagune / Akpakpa), Littoral Department, Benin. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ben-safe-1652",
@@ -61070,7 +61942,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Zone/Departmental Hospital serving Adjohoun & Bonou, Ouémé Valley, Benin. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ben-safe-1655",
@@ -61124,7 +61997,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Zone/Departmental Hospital serving Abomey-Calavi, Atlantique Department, Benin. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ben-safe-1656",
@@ -61205,7 +62079,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hôpital de Zone d’Allada, Maternité) serving Ouidah & Allada, Atlantique Department, Benin. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ben-safe-1657",
@@ -61367,7 +62242,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hôpital de Zone de Klouékanmè, Maternité du Couffo) serving Aplahoué & Klouékanmè, Couffo Department, Benin. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ben-safe-1659",
@@ -61529,7 +62405,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hôpital de Zone de Savalou, Maternité) serving Dassa-Zoumè & Savalou, Collines Department, Benin. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ben-safe-1661",
@@ -61610,7 +62487,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hôpital de Zone de Sakété, Maternité et Soins Obstétricaux) serving Pobè & Sakété, Plateau Department, Benin. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ben-safe-1662",
@@ -61746,7 +62624,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hôpital Sounon Sero de Nikki, Maternité Rurale et Fistules) serving Bembèrèkè & Nikki, Northern Borgou Department, Benin. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ben-safe-1664",
@@ -61854,7 +62733,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hôpital de Zone de Banikoara, Maternité) serving Kandi, Malanville & Banikoara, Alibori Department (Far North), Benin. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ben-safe-1665",
@@ -61935,7 +62815,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hôpital Saint Jean de Dieu de Tanguiéta (National Obstetric Fistula & Maternal Center)) serving Natitingou & Tanguiéta, Atacora Department (Northwest), Benin. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ben-safe-1666",
@@ -62016,7 +62897,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hôpital de Zone de Bassila, Maternité) serving Djougou & Bassila, Donga Department, Benin. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ben-safe-1667",
@@ -62070,7 +62952,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & District/Primary Hospital serving Gaborone (Central), South-East District, Botswana. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bwa-safe-1684",
@@ -62286,7 +63169,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & District/Primary Hospital serving Ramotswa, South-East District, Botswana. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bwa-safe-1686",
@@ -62367,7 +63251,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & District/Primary Hospital serving Francistown, North-East District, Botswana. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bwa-safe-1687",
@@ -62448,7 +63333,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & District/Primary Hospital serving Masunga, North-East District, Botswana. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bwa-safe-1688",
@@ -62502,7 +63388,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & District/Primary Hospital serving Maun, Ngamiland District (Okavango Delta), Botswana. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bwa-safe-1689",
@@ -62583,7 +63470,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Shakawe Primary Hospital, Okavango Maternity Wards) serving Gumare & Shakawe (Western Okavango Delta), Ngamiland, Botswana. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bwa-safe-1690",
@@ -62664,7 +63552,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & District/Primary Hospital serving Kasane, Chobe District (Northern Border), Botswana. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bwa-safe-1691",
@@ -62718,7 +63607,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & District/Primary Hospital serving Serowe, Central District, Botswana. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bwa-safe-1692",
@@ -62799,7 +63689,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Sefhare Primary Hospital, Maternity & Neonatal Block) serving Mahalapye & Sefhare, Central District, Botswana. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bwa-safe-1693",
@@ -62880,7 +63771,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & District/Primary Hospital serving Palapye, Central District, Botswana. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bwa-safe-1694",
@@ -62961,7 +63853,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Mmadinare Primary Hospital, Maternity Wing) serving Selebi-Phikwe & Mmadinare, Central District, Botswana. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bwa-safe-1695",
@@ -63015,7 +63908,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & District/Primary Hospital serving Bobonong, Bobirwa Sub-District, Central District, Botswana. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bwa-safe-1696",
@@ -63123,7 +64017,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Rakops Primary Hospital, Maternity) serving Letlhakane, Orapa & Rakops (Boteti / Makgadikgadi), Central District, Botswana. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bwa-safe-1697",
@@ -63204,7 +64099,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Gweta Primary Hospital, Rural Maternity) serving Tutume & Gweta, Northern Central District, Botswana. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bwa-hosp-1698-u3",
@@ -63231,7 +64127,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Prenatal Ward) serving Tutume & Gweta, Northern Central District, Botswana. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bwa-safe-1698",
@@ -63312,7 +64209,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Thamaga Primary Hospital, Maternity Complex) serving Molepolole & Thamaga, Kweneng District, Botswana. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bwa-safe-1699",
@@ -63366,7 +64264,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & District/Primary Hospital serving Mochudi, Kgatleng District, Botswana. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bwa-safe-1700",
@@ -63528,7 +64427,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & District/Primary Hospital serving Jwaneng, Southern District, Botswana. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bwa-safe-1702",
@@ -63582,7 +64482,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & District/Primary Hospital serving Ghanzi (Central Kalahari), Ghanzi District, Botswana. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bwa-safe-1703",
@@ -63690,7 +64591,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hukuntsi Primary Hospital, Kgalagadi Maternity Wards) serving Tsabong & Hukuntsi (Kalahari Desert), Kgalagadi District, Botswana. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bwa-safe-1704",
@@ -63852,7 +64754,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "University & Regional Maternity Hospital serving Ouagadougou (Bogodogo), Centre Region, Burkina Faso. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bfa-safe-1727",
@@ -63987,7 +64890,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hôpital Saint-Camille de Ouagadougou (HOSCO Maternité)) serving Ouagadougou (Wayalghin / Saint-Camille), Centre Region, Burkina Faso. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bfa-safe-1729",
@@ -64149,7 +65053,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "University & Regional Maternity Hospital serving Bobo-Dioulasso (Central), Hauts-Bassins Region, Burkina Faso. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bfa-safe-1731",
@@ -64284,7 +65189,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "University & Regional Maternity Hospital serving Ouahigouya, Nord Region, Burkina Faso. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bfa-safe-1733",
@@ -64338,7 +65244,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "University & Regional Maternity Hospital serving Koudougou, Centre-Ouest Region, Burkina Faso. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bfa-safe-1734",
@@ -64392,7 +65299,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "University & Regional Maternity Hospital serving Banfora, Cascades Region, Burkina Faso. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bfa-safe-1735",
@@ -64527,7 +65435,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "University & Regional Maternity Hospital serving Kaya, Centre-Nord Region, Burkina Faso. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bfa-safe-1737",
@@ -64581,7 +65490,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "University & Regional Maternity Hospital serving Tenkodogo, Centre-Est Region, Burkina Faso. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bfa-safe-1738",
@@ -64635,7 +65545,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "University & Regional Maternity Hospital serving Fada N’Gourma, Est Region, Burkina Faso. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bfa-safe-1739",
@@ -64689,7 +65600,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "University & Regional Maternity Hospital serving Dori, Sahel Region (Northern Burkina Faso), Burkina Faso. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bfa-safe-1740",
@@ -64743,7 +65655,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "University & Regional Maternity Hospital serving Gaoua, Sud-Ouest Region, Burkina Faso. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bfa-safe-1741",
@@ -64824,7 +65737,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (CHR de Manga, Services de Maternité et Santé Reproductive) serving Ziniaré (Plateau-Central) & Manga (Centre-Sud), Burkina Faso. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bfa-safe-1742",
@@ -64905,7 +65819,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hôpital Principal de Dakar, Maternité) serving Dakar, Senegal. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1760",
@@ -65121,7 +66036,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hôpital National Donka, Maternité de Conakry) serving Conakry, Guinea. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1762",
@@ -65202,7 +66118,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Freetown, Sierra Leone. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1763",
@@ -65283,7 +66200,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Monrovia, Liberia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1764",
@@ -65364,7 +66282,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Korle-Bu Teaching Hospital Maternity Block) serving Accra & Kumasi, Ghana. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1765-u2",
@@ -65580,7 +66499,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Niamey, Niger. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1767",
@@ -65769,7 +66689,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving N’Djamena, Chad. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1769",
@@ -65850,7 +66771,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Maternité des Castors (MSF)) serving Bangui, Central African Republic. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1770-u2",
@@ -65958,7 +66880,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Libreville, Gabon. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1771",
@@ -66094,7 +67017,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hôpital de Panzi (Dr. Denis Mukwege Fistula & Maternity Hospital Bukavu)) serving Bukavu & Goma (Eastern DRC), Democratic Republic of the Congo. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1773-u2",
@@ -66175,7 +67099,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Kinshasa & Lubumbashi, Democratic Republic of the Congo. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1774",
@@ -66256,7 +67181,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Muhima District Maternity Hospital) serving Kigali, Rwanda. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1775",
@@ -66364,7 +67290,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Clinique Prince Régent Charles, Maternité) serving Bujumbura & Gitega, Burundi. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1776",
@@ -66418,7 +67345,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Kawempe National Referral Hospital (Mother & Baby Hospital)) serving Kampala, Uganda. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1777-u2",
@@ -66445,7 +67373,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Mulago Specialized Women & Neonatal Hospital) serving Kampala, Uganda. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1777",
@@ -66526,7 +67455,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Muhimbili National Hospital Maternity Complex) serving Dar es Salaam & Arusha, Tanzania. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1778-u2",
@@ -66553,7 +67483,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (CCBRT Fistula and Maternity Hospital) serving Dar es Salaam & Arusha, Tanzania. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1778",
@@ -66634,7 +67565,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Lusaka, Zambia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1779",
@@ -66715,7 +67647,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Bwaila Maternity Hospital, Ethel Mutharika Maternity Wing (Lilongwe)) serving Lilongwe & Blantyre, Malawi. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1780-u2",
@@ -66742,7 +67675,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Chatinkha Maternity Wing (QECH Blantyre)) serving Lilongwe & Blantyre, Malawi. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1780",
@@ -66796,7 +67730,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Mbuya Nehanda Maternity Hospital (Parirenyatwa Group), Sally Mugabe Maternity (Harare)) serving Harare & Bulawayo, Zimbabwe. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1781-u2",
@@ -66877,7 +67812,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Maputo & Beira, Mozambique. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1782",
@@ -66958,7 +67894,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Windhoek Central Hospital Maternity Block) serving Windhoek, Namibia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1783-u2",
@@ -67066,7 +68003,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Mbabane Government Hospital Maternity Wing) serving Mbabane & Manzini, Eswatini. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1784-u2",
@@ -67147,7 +68085,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Maseru, Lesotho. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1785",
@@ -67201,7 +68140,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Antananarivo, Madagascar. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1786",
@@ -67282,7 +68222,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Edna Adan University Maternity Hospital (Hargeisa)) serving Mogadishu & Hargeisa, Somalia / Somaliland. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1787-u2",
@@ -67309,7 +68250,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Banadir Maternity and Children Hospital) serving Mogadishu & Hargeisa, Somalia / Somaliland. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1787",
@@ -67390,7 +68332,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Juba, South Sudan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1788",
@@ -67471,7 +68414,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Omdurman Maternity Hospital (مستشفى أم درمان للولادة, Sudan’s Oldest Maternity Hospital)) serving Omdurman & Port Sudan, Sudan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1789-u2",
@@ -67498,7 +68442,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Port Sudan Obstetrics Hospital) serving Omdurman & Port Sudan, Sudan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1789",
@@ -67579,7 +68524,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Maternité Dar El Hanan (Djibouti City)) serving Djibouti City, Djibouti & Asmara, Eritrea. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1790-u2",
@@ -67606,7 +68552,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Orotta National Referral Maternity Hospital) serving Djibouti City, Djibouti & Asmara, Eritrea. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1790",
@@ -67660,7 +68607,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Al-Elwiya Maternity Teaching Hospital Baghdad (مستشفى العلوية للولادة)) serving Baghdad, Erbil & Sulaymaniyah, Iraq. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1791-u2",
@@ -67687,7 +68635,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Erbil Maternity Teaching Hospital) serving Baghdad, Erbil & Sulaymaniyah, Iraq. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1791",
@@ -67768,7 +68717,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Al-Bashir Hospital Maternity Tower) serving Amman & Irbid, Jordan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1792-u2",
@@ -67903,7 +68853,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Rafik Hariri University Hospital Maternity Wing) serving Beirut & Tripoli, Lebanon. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1793-u2",
@@ -68011,7 +68962,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Red Crescent Maternity Hospital (Ramallah/Jerusalem)) serving Ramallah, Jerusalem, Bethlehem & Nablus, Palestine. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1794-u2",
@@ -68146,7 +69098,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Damascus University Maternity Hospital (مشفي التوليد وأمراض النساء الجامعي بدمشق)) serving Damascus & Aleppo, Syria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1795-u2",
@@ -68173,7 +69126,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Aleppo Maternity Hospital) serving Damascus & Aleppo, Syria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1795",
@@ -68254,7 +69208,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Zeynep Kamil Women and Children’s Hospital (Istanbul)) serving Istanbul, Ankara & Izmir, Turkey. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1796-u2",
@@ -68281,7 +69236,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Etlik Zübeyde Hanım Women’s Hospital) serving Istanbul, Ankara & Izmir, Turkey. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1797",
@@ -68336,7 +69292,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Pineo Maternity Hospital Tbilisi) serving Tbilisi, Georgia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1797",
@@ -68417,7 +69374,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Republican Institute of Reproductive Health, Perinatology , Obstetrics & Gynecology) serving Yerevan, Armenia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1798-u2",
@@ -68444,7 +69402,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Erebouni Maternity) serving Yerevan, Armenia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1798",
@@ -68498,7 +69457,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Scientific Research Institute of Obstetrics & Gynecology) serving Baku, Azerbaijan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1799-u2",
@@ -68525,7 +69485,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Republican Perinatal Center Baku (Respublika Perinatal Mərkəzi)) serving Baku, Azerbaijan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1799",
@@ -68606,7 +69567,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Astana, Kazakhstan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1800-u2",
@@ -68634,7 +69596,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "directionsText": {
       "en": "City Perinatal Center (Қалалық перинаталды орталық) at 11 Zhubanov St, Almaty, Kazakhstan. Phone: +7 747 460 9042 | Website: http://almaty-perinatal.kz/"
     },
-    "website": "http://almaty-perinatal.kz/"
+    "website": "http://almaty-perinatal.kz/",
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1800",
@@ -68715,7 +69678,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (National Center of Maternity and Childhood Care (Bishkek)) serving Bishkek & Osh, Kyrgyzstan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1801-u2",
@@ -68742,7 +69706,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Osh Interregional Maternity Hospital) serving Bishkek & Osh, Kyrgyzstan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1801",
@@ -68823,7 +69788,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Tajik Research Institute of Obstetrics , Gynecology) serving Dushanbe & Khujand, Tajikistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1802-u2",
@@ -68850,7 +69816,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Perinatology (Пажӯҳишгоҳи акушерӣ ва гинекологӣ Dushanbe)) serving Dushanbe & Khujand, Tajikistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1802",
@@ -68931,7 +69898,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Ashgabat, Turkmenistan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1803",
@@ -68985,7 +69953,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (National Center for Maternal and Child Health of Mongolia (ЭХЭМҮТ)) serving Ulaanbaatar, Mongolia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1804-u2",
@@ -69012,7 +69981,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Urgoo Maternity Hospital Ulaanbaatar) serving Ulaanbaatar, Mongolia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1804",
@@ -69066,7 +70036,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (The National Maternity Hospital (Holles Street)) serving Dublin, Ireland. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1805-u2",
@@ -69120,7 +70091,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Coombe Women & Infants Hospital) serving Dublin, Ireland. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1805",
@@ -69201,7 +70173,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Maternidade Dr. Alfredo da Costa (Lisbon)) serving Lisbon & Porto, Portugal. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1806-u2",
@@ -69228,7 +70201,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Centro Materno-Infantil do Norte) serving Lisbon & Porto, Portugal. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1806",
@@ -69309,7 +70283,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Zurich & Geneva, Switzerland. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1807",
@@ -69498,7 +70473,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (CHU Saint-Pierre Maternité (Brussels)) serving Brussels, Belgium & Amsterdam, Netherlands. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1809-u2",
@@ -69660,7 +70636,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Reykjavik, Iceland. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1811",
@@ -69714,7 +70691,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Institute for the Care of Mother and Child Podolí (ÚPMD Prague)) serving Prague, Czechia & Budapest, Hungary. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1812-u2",
@@ -69741,7 +70719,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Semmelweis Maternity Clinic) serving Prague, Czechia & Budapest, Hungary. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1812",
@@ -69876,7 +70855,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Maichin Dom National Obstetrics Hospital (Майчин дом Sofia)) serving Bucharest, Romania & Sofia, Bulgaria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1813",
@@ -69957,7 +70937,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (GAK Narodni Front Clinic for Gynecology & Obstetrics (Belgrade)) serving Belgrade, Serbia & Zagreb, Croatia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1814-u2",
@@ -69984,7 +70965,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Petrova Women’s Hospital (KBC Zagreb)) serving Belgrade, Serbia & Zagreb, Croatia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1814",
@@ -70065,7 +71047,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Alexandra General & Maternity Hospital) serving Athens, Greece. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1815-u2",
@@ -70092,7 +71075,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Elena Venizelou Maternity Hospital) serving Athens, Greece. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1815",
@@ -70173,7 +71157,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Kyiv & Lviv, Ukraine. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1816",
@@ -70336,7 +71321,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Tegucigalpa & San Pedro Sula, Honduras. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1818",
@@ -70498,7 +71484,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Managua, Nicaragua. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1820",
@@ -70634,7 +71621,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Panama City, Panama. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1822",
@@ -70715,7 +71703,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Havana, Cuba. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1823",
@@ -70796,7 +71785,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Santo Domingo, Dominican Republic. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1824",
@@ -70877,7 +71867,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Maternité Isaïe Jeanty (Chancerelles)) serving Port-au-Prince, Haiti. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1825-u2",
@@ -70985,7 +71976,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Victoria Jubilee Maternity Hospital (Kingston)) serving Kingston, Jamaica & Port of Spain, Trinidad and Tobago. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1826-u2",
@@ -71012,7 +72004,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Mount Hope Women’s Hospital) serving Kingston, Jamaica & Port of Spain, Trinidad and Tobago. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1826",
@@ -71093,7 +72086,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Caracas, Venezuela. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1827",
@@ -71336,7 +72330,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hospital Materno Infantil San Pablo) serving Asunción, Paraguay. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1830-u2",
@@ -71525,7 +72520,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Kathmandu, Nepal. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1832",
@@ -71606,7 +72602,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (De Soysa Hospital for Women (Asia’s 2nd Oldest Maternity Hospital)) serving Colombo, Sri Lanka. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1833-u2",
@@ -71633,7 +72630,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Castle Street Hospital for Women) serving Colombo, Sri Lanka. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1833",
@@ -71741,7 +72739,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Azimpur Maternity Hospital) serving Dhaka, Bangladesh. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1834-u3",
@@ -71849,7 +72848,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Yangon, Myanmar. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1835",
@@ -71903,7 +72903,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Phnom Penh, Cambodia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1836",
@@ -71957,7 +72958,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Mother and Newborn Hospital Vientiane (ໂຮງໝໍແມ່ ແລະ ເດັກເກີດໃໝ່)) serving Vientiane, Laos. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1837-u2",
@@ -72038,7 +73040,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Located at 43 Tràng Thi Street, Hàng Bông Ward, Hoàn Kiếm District, Hanoi, Vietnam. Tel: +84 24 3825 2161. Tap Get Directions for live route & distance."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1838-u2",
@@ -72067,7 +73070,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "directionsText": {
       "en": "Located at 284 Cống Quỳnh, Bến Thành, Hồ Chí Minh 700000, Vietnam. Tel: +84 28 3952 6568. Tap Get Directions for live route & distance."
     },
-    "openHours": "Open 24 hours"
+    "openHours": "Open 24 hours",
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1838",
@@ -72123,7 +73127,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Kuala Lumpur, Malaysia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1839",
@@ -72204,7 +73209,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Singapore. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1840",
@@ -72285,7 +73291,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Dr. Jose Fabella Memorial Hospital (National Maternity Hospital Manila)) serving Manila, Philippines. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1841-u2",
@@ -72312,7 +73319,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Philippine General Hospital OB/GYN) serving Manila, Philippines. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1841",
@@ -72393,7 +73401,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Dili, Timor-Leste. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1843",
@@ -72447,7 +73456,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Port Moresby, Papua New Guinea. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1844",
@@ -72528,7 +73538,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Suva, Fiji. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1845",
@@ -72717,7 +73728,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Ulaanbaatar (Bayangol / National Maternal Hub), Mongolia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mng-safe-1934",
@@ -72798,7 +73810,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Ulaanbaatar (Songinokhairkhan Ger District / Ulaanchuluut), Mongolia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mng-safe-1935",
@@ -72879,7 +73892,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Ulaanbaatar (Bayanzurkh / Amgalan District), Mongolia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mng-safe-1936",
@@ -72960,7 +73974,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Urgoo Specialized Maternity Hospital (Өргөө амаржих газар, 1st Maternity Hospital)) serving Ulaanbaatar (Sukhbaatar / Chingeltei District), Mongolia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mng-hosp-1937-u2",
@@ -72987,7 +74002,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Khuree Maternity Hospital (Хүрээ амаржих газар)) serving Ulaanbaatar (Sukhbaatar / Chingeltei District), Mongolia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mng-safe-1937",
@@ -73041,7 +74057,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Ulaanbaatar (Khan-Uul / Yaarmag District), Mongolia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mng-safe-1938",
@@ -73176,7 +74193,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Treatment Center, Maternity Wing (Орхон аймгийн Бүсийн оношилгоо эмчилгээний төв, Төрөх тасаг)) serving Erdenet, Orkhon Province (Aimag), Mongolia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mng-safe-1939",
@@ -73230,7 +74248,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Darkhan, Darkhan-Uul Province, Mongolia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mng-safe-1940",
@@ -73311,7 +74330,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Mörön (Murun), Khövsgöl Province (Lake Khövsgöl Region), Mongolia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mng-safe-1941",
@@ -73365,7 +74385,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Tsetserleg, Arkhangai Province, Mongolia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mng-safe-1942",
@@ -73446,7 +74467,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Treatment Center, Maternity Wing (Өвөрхангай аймгийн БОЭТ)) serving Arvaikheer, Övörkhangai Province, Mongolia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mng-safe-1943",
@@ -73500,7 +74522,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Bayankhongor, Bayankhongor Province, Mongolia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mng-safe-1944",
@@ -73581,7 +74604,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Mongolian Maternity Ward (Баян-Өлгий аймгийн Нэгдсэн эмнэлэг)) serving Ölgii (Ulgii), Bayan-Ölgii Province (Kazakh Region), Mongolia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mng-safe-1945",
@@ -73689,7 +74713,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Treatment Center, Maternity Complex (Ховд аймгийн БОЭТ, Төрөх тасаг)) serving Khovd, Khovd Province (Western Regional Hub), Mongolia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mng-safe-1946",
@@ -73770,7 +74795,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Ulaangom, Uvs Province, Mongolia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mng-safe-1947",
@@ -73824,7 +74850,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Uliastai, Zavkhan Province, Mongolia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mng-safe-1948",
@@ -73905,7 +74932,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Mongolian National University Medical School Maternity (Говь-Алтай аймгийн Нэгдсэн эмнэлэг)) serving Altai City, Govi-Altai Province, Mongolia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mng-safe-1949",
@@ -74013,7 +75041,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Treatment Center, Gobi Maternity Hospital (Өмнөговь аймгийн БОЭТ)) serving Dalanzadgad, Ömnögovi Province (South Gobi Desert), Mongolia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mng-safe-1950",
@@ -74094,7 +75123,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Dornogovi Provincial General Hospital, Maternity) serving Sainshand & Zamiin-Üüd, Dornogovi Province (East Gobi), Mongolia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mng-hosp-1951-u2",
@@ -74229,7 +75259,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Treatment Center, Maternity Wing (Дорнод аймгийн БОЭТ)) serving Choibalsan, Dornod Province (Eastern Mongolia), Mongolia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mng-safe-1952",
@@ -74310,7 +75341,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Provincial Hospital serving Chinggis City (Khentii) & Baruun-Urt (Sükhbaatar), Eastern Steppe, Mongolia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mng-safe-1953",
@@ -74364,7 +75396,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Queen Mary Hospital (瑪麗醫院, HKU Teaching OB/GYN & Maternity)) serving Pok Fu Lam & Sai Ying Pun (Hong Kong West Cluster), Hong Kong. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "hkg-hosp-1974-u2",
@@ -74445,7 +75478,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Public & Private Maternity/OB-GYN Hospital serving Chai Wan (Hong Kong East Cluster), Hong Kong Island, Hong Kong. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "hkg-safe-1975",
@@ -74499,7 +75533,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hong Kong Sanatorium & Hospital (養和醫院, Maternity)) serving Happy Valley & Causeway Bay, Hong Kong Island, Hong Kong. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "hkg-hosp-1976-u2",
@@ -74742,7 +75777,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Kwong Wah Hospital (廣華醫院, Obstetrics & Gynecology)) serving Yau Ma Tei & Jordan (Kowloon Central Cluster), Kowloon, Hong Kong. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "hkg-safe-1978",
@@ -74796,7 +75832,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (United Christian Hospital (基督教聯合醫院, OB/GYN)) serving Kwun Tong & Tseung Kwan O (Kowloon East Cluster), Hong Kong. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "hkg-hosp-1979-u2",
@@ -74877,7 +75914,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Princess Margaret Hospital (瑪嘉烈醫院, OB/GYN)) serving Lai Chi Kok & Sham Shui Po (Kowloon West Cluster), Kowloon, Hong Kong. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "hkg-hosp-1980-u2",
@@ -74958,7 +75996,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hong Kong Baptist Hospital (香港浸信會醫院, Maternity)) serving Kowloon Tong & Kowloon City, Kowloon, Hong Kong. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "hkg-hosp-1981-u2",
@@ -75039,7 +76078,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Prince of Wales Hospital (威爾斯親王醫院, CUHK Teaching OB/GYN)) serving Sha Tin (New Territories East Cluster), Hong Kong. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "hkg-hosp-1982-u2",
@@ -75255,7 +76295,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Tuen Mun Hospital (屯門醫院, NT West OB/GYN & Maternity Hub)) serving Tuen Mun & Yuen Long (New Territories West Cluster), Hong Kong. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "hkg-hosp-1984-u2",
@@ -75390,7 +76431,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hong Kong Adventist Hospital, Tsuen Wan (香港港安醫院－荃灣, Maternity)) serving Tsuen Wan & Kwai Tsing, New Territories, Hong Kong. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "hkg-safe-1985",
@@ -75606,7 +76648,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Clínica Obstétrica / Hospital e Maternidade Santa Joana) serving São Paulo (Centro / Bela Vista), SP, Brazil. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3001",
@@ -75687,7 +76730,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving São Paulo (Zona Leste / Zona Sul), SP, Brazil. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3002",
@@ -75876,7 +76920,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Maternidade Escola da UFRJ) serving Rio de Janeiro (Centro / Laranjeiras), RJ, Brazil. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-hosp-3004-u2",
@@ -75903,7 +76948,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Instituto Fernandes Figueira (IFF/Fiocruz) & Hospital Maternidade Fernando Magalhães) serving Rio de Janeiro (Centro / Laranjeiras), RJ, Brazil. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3004",
@@ -75984,7 +77030,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Belo Horizonte & Contagem, MG, Brazil. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3005",
@@ -76065,7 +77112,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hospital Estadual Infantil e Maternidade Alzir Bernardino Alves (HIMABA)) serving Vitória & Vila Velha, ES, Brazil. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-hosp-3006-u2",
@@ -76173,7 +77221,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Brasília (Asa Sul / Ceilândia), DF, Brazil. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3007",
@@ -76254,7 +77303,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Goiânia, GO, Brazil. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3008",
@@ -76335,7 +77385,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Cuiabá & Rondonópolis, MT, Brazil. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3009",
@@ -76416,7 +77467,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Campo Grande & Dourados, MS, Brazil. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3010",
@@ -76497,7 +77549,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Maternidade Climério de Oliveira (UFBA)) serving Salvador & Feira de Santana, BA, Brazil. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-hosp-3011-u2",
@@ -76524,7 +77577,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Instituto de Perinatologia da Bahia (IPERBA) & Maternidade Tsylla Balbino) serving Salvador & Feira de Santana, BA, Brazil. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3011",
@@ -76686,7 +77740,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Fortaleza & Juazeiro do Norte (Cariri), CE, Brazil. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3013",
@@ -76767,7 +77822,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving São Luís & Imperatriz, MA, Brazil. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3014",
@@ -76848,7 +77904,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Natal & Mossoró, RN, Brazil. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3015",
@@ -77038,7 +78095,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Maceió & Arapiraca, AL, Brazil. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3017",
@@ -77119,7 +78177,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Teresina, PI & Aracaju, SE, Brazil. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3018",
@@ -77200,7 +78259,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Manaus & Tabatinga (Alto Solimões Amazon), AM, Brazil. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3019",
@@ -77281,7 +78341,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Belém, Santarém & Marabá, PA, Brazil. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3020",
@@ -77362,7 +78423,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Rio Branco, AC & Porto Velho, RO (Western Amazon), Brazil. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3021",
@@ -77443,7 +78505,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Boa Vista, RR, Macapá, AP & Palmas, TO, Brazil. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3022",
@@ -77524,7 +78587,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Complexo Hospital de Clínicas da UFPR, Maternidade Victor Ferreira do Amaral) serving Curitiba & Londrina, PR, Brazil. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-hosp-3023-u2",
@@ -77632,7 +78696,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Porto Alegre, RS & Florianópolis, SC, Brazil. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3024",
@@ -77740,7 +78805,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Buenos Aires (CABA, Parque Patricios / Recoleta), Argentina. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3025",
@@ -77821,7 +78887,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving La Plata, Mar del Plata & Bahía Blanca (Provincia de Buenos Aires), Argentina. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3026",
@@ -77902,7 +78969,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Córdoba, Provincia de Córdoba, Argentina. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3027",
@@ -77956,7 +79024,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Rosario & Santa Fe, Provincia de Santa Fe, Argentina. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3028",
@@ -78010,7 +79079,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Mendoza & San Juan (Cuyo), Argentina. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3029",
@@ -78091,7 +79161,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving San Miguel de Tucumán & Santiago del Estero, Argentina. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3030",
@@ -78172,7 +79243,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Salta & San Salvador de Jujuy (Andean Northwest), Argentina. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3031",
@@ -78253,7 +79325,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Resistencia (Chaco), Corrientes & Posadas (Misiones), Argentina. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3032",
@@ -78496,7 +79569,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hospital Universitario San Ignacio, Unidad Materno Infantil) serving Bogotá D.C., Colombia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-hosp-3035-u2",
@@ -78523,7 +79597,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Subred Integrada Materno-Perinatal) serving Bogotá D.C., Colombia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3035",
@@ -78821,7 +79896,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Clínica Maternidad Rafael Calvo (Cartagena) & Hospital Julio Méndez Barreneche) serving Barranquilla, Cartagena & Santa Marta (Caribbean Coast), Colombia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3038",
@@ -79280,7 +80356,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Lima (Cercado / San Isidro / Jesús María), Peru. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3044",
@@ -79361,7 +80438,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Cusco & Sacred Valley (Andean Highlands), Peru. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3045",
@@ -79523,7 +80601,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Trujillo, Chiclayo & Piura (Northern Coast), Peru. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3047",
@@ -79685,7 +80764,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Puno (Lake Titicaca), Ayacucho, Huancayo & Cajamarca (High Andes), Peru. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3049",
@@ -79766,7 +80846,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Santiago (Independencia / Providencia / Puente Alto), Chile. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3050",
@@ -80252,7 +81333,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Caracas (San Martín / Los Chaguaramos), Distrito Capital, Venezuela. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3057",
@@ -80333,7 +81415,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Maracaibo & Cabimas, Zulia, Venezuela. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3058",
@@ -80414,7 +81497,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Valencia, Maracay & Barquisimeto, Venezuela. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3059",
@@ -80603,7 +81687,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Quito, Pichincha, Ecuador. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3062",
@@ -80711,7 +81796,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Guayaquil, Guayas, Ecuador. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3063",
@@ -81062,7 +82148,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving La Paz & El Alto, Bolivia. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3068",
@@ -81143,7 +82230,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Santa Cruz de la Sierra, Bolivia. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3069",
@@ -81224,7 +82312,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Cochabamba, Bolivia. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3070",
@@ -81359,7 +82448,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Trinidad (Beni), Riberalta & Cobija (Pando, Bolivian Amazon), Bolivia. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3072",
@@ -81413,7 +82503,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Asunción & Villa Elisa / San Lorenzo, Paraguay. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3073",
@@ -81494,7 +82585,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Ciudad del Este (Alto Paraná) & Encarnación (Itapúa), Paraguay. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3074",
@@ -81575,7 +82667,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Pedro Juan Caballero, Concepción & Filadelfia (Gran Chaco), Paraguay. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3075",
@@ -81791,7 +82884,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Georgetown Public Hospital Corporation (GPHC, Maternity & Obstetrics Wing)) serving Georgetown, Demerara-Mahaica, Guyana. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-hosp-3078-u2",
@@ -82061,7 +83155,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (’s Lands Hospitaal (National Maternity & Women’s Hospital Paramaribo)) serving Paramaribo & Nieuw Nickerie, Suriname. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-hosp-3080-u2",
@@ -82196,7 +83291,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Cayenne, Kourou & Saint-Laurent-du-Maroni, French Guiana. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3081",
@@ -82250,7 +83346,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Maternity & OB-GYN Hospital serving Stanley, Falkland Islands (Islas Malvinas). Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-safe-3082",
@@ -82391,7 +83488,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Maternal Child Health, Obstetrics & Gynecology & Midwifery",
         "Statewide Alaska Native Referral Hospital & Level III NICU"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4003-u2",
@@ -82424,7 +83522,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "The Maternity Center, Labor & Delivery & Newborn ICU",
         "High-Risk Perinatal & Women’s Health Services"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4003-u3",
@@ -82457,7 +83556,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "The Birth Center, Obstetrics & Gynecology",
         "Interior Alaska Regional Maternal & Neonatal Care"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4003",
@@ -82544,7 +83644,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Pre-Maternal Home, Labor & Delivery & Village Midwifery",
         "Women’s Health & Obstetrics Triage"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4004-u2",
@@ -82577,7 +83678,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Maternity & Women’s Health Unit",
         "Bering Strait Regional Obstetric & Emergency Care"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4004-u3",
@@ -82610,7 +83712,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Bartlett Beginnings Family Birth Center",
         "Southeast Alaska Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4004",
@@ -82697,7 +83800,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Women and Infant Services, Labor & Delivery & Level III NICU",
         "High-Risk Maternal-Fetal Medicine & OB/GYN"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4005-u2",
@@ -82730,7 +83834,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Women & Infant Services, Labor & Delivery & Perinatal Center",
         "Department of Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4005",
@@ -82844,7 +83949,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Obstetrics & Gynecology, Certified Nurse-Midwifery & Labor/Delivery",
         "Navajo & Hopi Nation Maternal Health Center"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4006-u2",
@@ -82877,7 +83983,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Women’s Health, Midwifery & Maternity Unit",
         "24/7 Obstetric Emergency Triage"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4006",
@@ -82997,7 +84104,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Women’s & Maternal Health Center & Labor/Delivery",
         "Comprehensive OB/GYN & Postpartum Support"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4007",
@@ -83057,7 +84165,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Women’s & Children’s Hospital, 24/7 Labor & Delivery & Level III NICU",
         "Comprehensive Public Obstetrics, Gynecology & Violence Intervention"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4008-u2",
@@ -83090,7 +84199,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "UCLA BirthPlace Westwood, Maternal-Fetal Medicine & Level IV NICU",
         "Department of Obstetrics and Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4008",
@@ -83204,7 +84314,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "UCSF Birth Center, High-Risk Maternal-Fetal Medicine & Fetal Treatment Center",
         "Comprehensive Gynecology, Fibroid Center & Reproductive Health"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4009-u2",
@@ -83237,7 +84348,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Family Birthing Center, Midwifery & Obstetrics/Gynecology",
         "Sexual Assault Center & Trauma-Informed Maternal Care"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4009",
@@ -83324,7 +84436,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "24/7 Labor & Delivery, High-Risk Perinatal Unit & Level III NICU",
         "Specialty Women’s Surgery & Postpartum Support"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4010-u2",
@@ -83357,7 +84470,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Labor & Delivery, Birth Center & Certified Nurse-Midwifery",
         "Maternal-Fetal Medicine & Level III NICU"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4010-u3",
@@ -83390,7 +84504,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Maternal & Child Health Unit, Labor & Delivery",
         "Imperial Valley Border Region Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4010",
@@ -83450,7 +84565,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Birthing Center, High-Risk Pregnancy Care & Level III NICU",
         "Central Valley Regional Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4011-u2",
@@ -83483,7 +84599,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Maternal & Child Health, Labor & Delivery & OB/GYN",
         "Kern County Safety-Net Women’s Healthcare"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4011",
@@ -83570,7 +84687,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Birth Center, Colorado Fetal Care Center & Maternal-Fetal Medicine",
         "Department of Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4012-u2",
@@ -83603,7 +84721,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Family Birth Center, Midwifery & 24/7 Obstetrical Emergency Department",
         "Women’s Care Clinic & Sexual Assault Nurse Examiners"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4012",
@@ -83663,7 +84782,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Women’s Center, Maternity & Labor and Delivery",
         "Maternal-Fetal Medicine, Level IV NICU & Gynecologic Oncology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4013-u2",
@@ -83696,7 +84816,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Women’s Health Services, Labor & Delivery & Conklin Building Maternity",
         "High-Risk Perinatal & Urogynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4013",
@@ -83783,7 +84904,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "24/7 Obstetrical Emergency Department, Labor & Delivery & Level III NICU",
         "Maternal-Fetal Medicine & Comprehensive Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4014",
@@ -83843,7 +84965,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Women and Infants’ Services, Labor & Delivery & Level III NICU",
         "High-Risk Obstetrics, Midwifery & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4015-u2",
@@ -83876,7 +84999,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Women’s Services, Labor & Delivery & Midwifery",
         "Comprehensive OB/GYN & Minimally Invasive Fibroid Center"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4015-u3",
@@ -83909,7 +85033,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Department of Obstetrics and Gynecology & Labor and Delivery",
         "Maternal-Fetal Medicine & Community Women’s Health"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4015",
@@ -84023,7 +85148,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "24/7 Women’s Triage, Labor & Delivery & Level IV NICU",
         "High-Risk Maternal-Fetal Medicine, Fetal Care Center & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4016-u2",
@@ -84056,7 +85182,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Regional Perinatal Intensive Care Center, Labor & Delivery & Level III NICU",
         "USF Health Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4016",
@@ -84143,7 +85270,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Women’s Hospital Center, 24/7 Obstetrical Emergency & Level III NICU",
         "Roxcy Bolton Rape Treatment Center & High-Risk Perinatal Care"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4017-u2",
@@ -84176,7 +85304,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Family Birth Place, Labor & Delivery & Level III NICU",
         "Obstetrics & Gynecology Emergency Care"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4017",
@@ -84236,7 +85365,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Women’s Specialists, Labor & Delivery & Regional Perinatal Center",
         "High-Risk Obstetrics, Gynecology & Level III NICU"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4018-u2",
@@ -84269,7 +85399,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Labor & Delivery, Family Care Unit & Level III NICU",
         "Big Bend Region High-Risk Maternity & OB/GYN"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4018",
@@ -84329,7 +85460,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Regional Perinatal Center, Labor & Delivery & Level III NICU",
         "Jane Fonda Center for Adolescent Reproductive Health & Rape Crisis Center"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4019-u2",
@@ -84362,7 +85494,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Northside Hospital Women’s Center (Largest Maternity Unit in the US)",
         "High-Risk Perinatal Care, Labor & Delivery & Special Care Nursery"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4019-u3",
@@ -84395,7 +85528,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Maternity Center, Labor & Delivery & Level III NICU",
         "Emory Perinatal Center & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4019",
@@ -84455,7 +85589,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Regional Perinatal Center, Suzanne &aski Women’s Pavilion & Level III NICU",
         "Southeast Georgia High-Risk Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4020-u2",
@@ -84488,7 +85623,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Regional Perinatal Center, Labor & Delivery & Level IV NICU",
         "Medical College of Georgia Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4020",
@@ -84575,7 +85711,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Hawaii’s Only Specialty Maternity & Women’s Hospital",
         "24/7 Obstetrical Triage, High-Risk Perinatal Unit, Level III NICU & Sex Abuse Treatment Center"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4021-u2",
@@ -84608,7 +85745,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Queen’s Birthing Center & Women’s Health Center",
         "24/7 Emergency & Obstetrical Care"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4021-u3",
@@ -84641,7 +85779,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Labor & Delivery, Obstetrics & Gynecology",
         "Hawaii Island Regional Maternal Care"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4021",
@@ -84701,7 +85840,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Mother & Baby Unit, Labor & Delivery & Level IV NICU",
         "Maternal-Fetal Medicine & Women’s Health"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4022-u2",
@@ -84734,7 +85874,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Family Maternity Center, Labor & Delivery & Level III NICU",
         "Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4022",
@@ -84821,7 +85962,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "24/7 Obstetric Triage, Labor & Delivery & Level III NICU",
         "Comprehensive Gynecology, Fibroid Center & Maternal-Fetal Medicine"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4023-u2",
@@ -84854,7 +85996,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Family Birth Center, High-Risk Perinatal Care & Level III NICU",
         "Complex Gynecology & Reproductive Medicine"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4023-u3",
@@ -84887,7 +86030,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Department of Obstetrics & Gynecology & 24/7 Public Maternity Ward",
         "High-Risk Perinatal Care & Level III NICU"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4023",
@@ -84974,7 +86118,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Family Maternity Suites & Regional Perinatal Center",
         "Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4024-u2",
@@ -85007,7 +86152,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Family Birthing Center, High-Risk Maternal-Fetal Medicine & Level III NICU",
         "Central Illinois Regional Perinatal Center"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4024-u3",
@@ -85040,7 +86186,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Birthing Center, Labor & Delivery & Level II+ Special Care Nursery",
         "Southern Illinois Rural Maternal Referral Center"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4024",
@@ -85127,7 +86274,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Riley Maternity Tower, Labor & Delivery, Maternal-Fetal Medicine & Level IV NICU",
         "24/7 Obstetric Emergency Department"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4025-u2",
@@ -85160,7 +86308,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Family Beginnings Birth Center, Obstetrics & Gynecology",
         "Center of Hope (Sexual Assault & Domestic Violence Forensic Triage)"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4025-u3",
@@ -85193,7 +86342,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Family Birthing Center, High-Risk Obstetrics & Level III NICU",
         "Comprehensive Women’s Health"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4025",
@@ -85280,7 +86430,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Department of Obstetrics and Gynecology, Labor & Delivery & Level IV NICU",
         "Statewide High-Risk Maternal-Fetal Medicine Center"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4026-u2",
@@ -85313,7 +86464,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Maternity & Infants’ Center, Labor & Delivery & Level III NICU",
         "High-Risk Perinatal & Midwifery Care"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4026",
@@ -85373,7 +86525,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Wesley BirthCare Center, High-Risk Obstetrics & Level III NICU",
         "Women’s Hospital at Wesley"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4027-u2",
@@ -85406,7 +86559,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Obstetrics & Gynecology, Labor & Delivery & Level III NICU",
         "High-Risk Maternal-Fetal Medicine"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4027",
@@ -85493,7 +86647,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Labor & Delivery, Maternal-Fetal Medicine & Level III NICU",
         "Comprehensive Gynecology & Pelvic Health"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4028-u2",
@@ -85526,7 +86681,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Birthing Center, High-Risk Maternal-Fetal Medicine & Level IV NICU",
         "Department of Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4028-u3",
@@ -85559,7 +86715,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Women & Infant Unit, Labor & Delivery & Level II NICU",
         "Eastern Kentucky Appalachian Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4028",
@@ -85646,7 +86803,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "One of the Largest Specialty Women’s & Infants’ Hospitals in the US",
         "24/7 Obstetrical Assessment, Labor & Delivery, Maternal-Fetal Medicine & Level III NICU"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4029",
@@ -85733,7 +86891,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Center for Women’s Health, High-Risk Obstetrics & Level III NICU",
         "24/7 Labor & Delivery & Gynecologic Surgery"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4030-u2",
@@ -85766,7 +86925,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Maternity & Women’s Services, Labor & Delivery & NICU",
         "Acadiana Region Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4030",
@@ -85853,7 +87013,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "The Family Birth Center, High-Risk Maternal-Fetal Medicine & Level III NICU",
         "Department of Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4031-u2",
@@ -85886,7 +87047,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Women’s & Children’s Services, Labor & Delivery & Level III NICU",
         "Northern & Central Maine Perinatal Referral Center"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4031-u3",
@@ -85919,7 +87081,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Maternal / Child Unit & Rural Aroostook Obstetrics",
         "Women’s Health & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4031",
@@ -86006,7 +87169,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Department of Gynecology & Obstetrics, Labor & Delivery & Level IV NICU",
         "Center for Fetal Therapy, Maternal-Fetal Medicine & Fibroid Center"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4032-u2",
@@ -86039,7 +87203,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Center for Advanced Fetal Care, Labor & Delivery & Level IV NICU",
         "Department of Obstetrics, Gynecology & Reproductive Sciences"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4032-u3",
@@ -86072,7 +87237,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Family Childbirth & Children’s Center & Level III NICU",
         "National Center for Gynecologic Oncology & Breast Reconstruction"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4032",
@@ -86159,7 +87325,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Birth Center, High-Risk Maternal-Fetal Medicine & Fetal Diagnosis Center",
         "Comprehensive Obstetrics, Gynecology & Midwifery"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4034-u2",
@@ -86192,7 +87359,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "24/7 Obstetrical Triage, Labor & Delivery & High-Risk Perinatal Care",
         "Michigan’s First Women’s Hospital, Gynecology & Midwifery"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4034-u3",
@@ -86225,7 +87393,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Family Birthplace, Maternal-Fetal Medicine & Gerber Foundation NICU",
         "West Michigan Regional Perinatal Center"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4034",
@@ -86339,7 +87508,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "24/7 Obstetrical Triage, Labor & Delivery, Midwifery & Level IV NICU",
         " Midwest Fetal Care Center & High-Risk Perinatal Care"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4035-u2",
@@ -86372,7 +87542,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Family Birth Center, High-Risk Maternal-Fetal Medicine & Level IV NICU",
         "Department of Obstetrics and Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4035",
@@ -86486,7 +87657,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Women & Infants Center, Labor & Delivery, Fetal Care Center & Level IV NICU",
         "Department of Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4037-u2",
@@ -86519,7 +87691,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "High-Risk Perinatal Center, Family Birthplace & Fetal Care Institute",
         "Obstetrics, Gynecology & Midwifery"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4037-u3",
@@ -86552,7 +87725,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Saint Luke’s Maternity Center, High-Risk Pregnancy & Level III NICU",
         "Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4037",
@@ -86639,7 +87813,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Family Birth Center, High-Risk Maternal-Fetal Medicine & Level III NICU",
         "Department of Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4038-u2",
@@ -86672,7 +87847,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Family Maternity Center, Labor & Delivery & Western Montana Perinatal Care",
         "Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4038-u3",
@@ -86705,7 +87881,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Maternal & Child Health, Obstetrics & Women’s Health",
         "Blackfeet Reservation 24/7 Emergency & Perinatal Referral"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4038",
@@ -86792,7 +87969,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Dedicated Women’s & Newborns’ Hospital, High-Risk Perinatal & Level III NICU",
         "24/7 Obstetrical Emergency, Gynecology & Pelvic Health"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4039-u2",
@@ -86825,7 +88003,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Family Birthplace, Maternal-Fetal Medicine & Level III NICU",
         "Women’s Health & Obstetrics"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4039",
@@ -86939,7 +88118,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Family Birthing Center, High-Risk Obstetrics & Level III NICU",
         "24/7 Emergency & Maternal Triage"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4040-u2",
@@ -86972,7 +88152,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Maternity Services, Labor & Delivery & Level III NICU",
         "Comprehensive Women’s Health & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4040-u3",
@@ -87005,7 +88186,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Pregnancy & Childbirth Center, Maternal-Fetal Medicine & Level III NICU",
         "Northern Nevada Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4040",
@@ -87065,7 +88247,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "The Birthing Pavilion, Maternal-Fetal Medicine & Intensive Care Nursery",
         "Department of Obstetrics and Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4041-u2",
@@ -87098,7 +88281,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Maternity Center, Labor & Delivery & Southern NH Level III NICU",
         "Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4041-u3",
@@ -87131,7 +88315,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "The Family Place Birthing Center, Midwifery & Obstetrics",
         "Central New Hampshire Women’s Health"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4041",
@@ -87191,7 +88376,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Regional Perinatal Center, Labor & Delivery & Level III NICU",
         "Rutgers New Jersey Medical School Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4042-u2",
@@ -87224,7 +88410,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Maternity & Women’s Health, High-Risk Perinatal & Level III NICU",
         "Comprehensive Gynecology & Fibroid Center"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4042-u3",
@@ -87257,7 +88444,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Maternity & Perinatal Center, Labor & Delivery & Level III NICU",
         "Department of Obstetrics, Gynecology & Reproductive Sciences"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4042-u4",
@@ -87290,7 +88478,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Donna A. Sanzari Women’s Hospital, Labor & Delivery & Level III NICU",
         "High-Risk Maternal-Fetal Medicine & Gynecologic Oncology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4042",
@@ -87350,7 +88539,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Women’s Special Care, 24/7 Obstetrical Triage, Midwifery & Level IV NICU",
         "Department of Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4043-u2",
@@ -87383,7 +88573,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Family Birthing Center, Labor & Delivery & NICU",
         "Obstetrics, Gynecology & Nurse-Midwifery"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4043-u3",
@@ -87416,7 +88607,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Obstetrics & Gynecology, Certified Nurse-Midwifery & Maternal Unit",
         "Navajo & Zuni Border Region Referral Hospital"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4043",
@@ -87557,7 +88749,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Dedicated Women & Newborns Hospital (Weill Cornell), Labor & Delivery & Level IV NICU",
         "High-Risk Maternal-Fetal Medicine & Perinatal Center"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4044-u2",
@@ -87590,7 +88783,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Women’s Health & Obstetrics/Gynecology (Care Regardless of Immigration Status or Ability to Pay)",
         "24/7 Labor & Delivery, Midwifery, SANE Domestic/Sexual Violence Triage & Level III NICU"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4044-u3",
@@ -87623,7 +88817,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Obstetrics, Gynecology & Reproductive Science, Labor & Delivery & Level IV NICU",
         "Maternal-Fetal Medicine & SAVI (Sexual Assault and Violence Intervention Program)"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4044",
@@ -87710,7 +88905,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Regional Perinatal Center, Labor & Delivery, High-Risk Maternity & Level IV NICU",
         "Comprehensive Women’s Health & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4045-u2",
@@ -87743,7 +88939,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Strong Beginnings Birth Center, High-Risk Maternal-Fetal Medicine & Golisano NICU",
         "Department of Obstetrics and Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4045-u3",
@@ -87776,7 +88973,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Central New York Regional Perinatal Center, Labor & Delivery & Baker Level IV NICU",
         "High-Risk Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4045-u4",
@@ -87809,7 +89007,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Capital Region Perinatal Center, Labor & Delivery & Level IV NICU",
         "Department of Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4045",
@@ -87923,7 +89122,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Maternity Care Center, High-Risk Maternal-Fetal Medicine, Midwifery & Level IV NICU",
         "Department of Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4046-u2",
@@ -87956,7 +89156,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Duke Birthing Center, High-Risk Perinatal Care & Intensive Care Nursery",
         "Department of Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4046-u3",
@@ -87989,7 +89190,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Maternity Center, Labor & Delivery, Maternal-Fetal Medicine & Levine Level IV NICU",
         "Department of Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4046",
@@ -88049,7 +89251,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Family Birth Center, High-Risk Maternal-Fetal Medicine & Level III NICU",
         "Obstetrics, Gynecology & Midwifery"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4047-u2",
@@ -88082,7 +89285,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Women’s Health, Prenatal & Maternal Care",
         "Turtle Mountain Chippewa Reservation Hospital"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4047",
@@ -88230,7 +89434,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Ohio’s Only Dedicated Hospital for Women",
         "24/7 Obstetric Emergency, Labor & Delivery, Midwifery & Rainbow Level IV NICU"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4048-u3",
@@ -88297,7 +89502,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Maternity Unit, High-Risk Perinatal Care & Level III NICU",
         "Department of Obstetrics and Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4048",
@@ -88411,7 +89617,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Labor & Delivery, High-Risk Pregnancy Center & Level IV NICU",
         "24/7 Obstetrical Emergency Department & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4049-u2",
@@ -88444,7 +89651,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Peggy V. Helmerich Women’s Health Center, Labor & Delivery & Level IV NICU",
         "High-Risk Maternal-Fetal Medicine"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4049-u3",
@@ -88477,7 +89685,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Maternity, Labor & Delivery, Certified Nurse-Midwifery & OB/GYN",
         "Cherokee Nation Health Services Referral Hospital"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4049",
@@ -88591,7 +89800,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Family Birth Center, High-Risk Maternal-Fetal Medicine, Nurse-Midwifery & Doernbecher NICU",
         "Comprehensive Gynecology, Fibroid & Pelvic Care"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4050-u2",
@@ -88624,7 +89834,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Family Birth Center, High-Risk Obstetrics & Level III NICU",
         "Willamette Valley Regional Perinatal Center"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4050",
@@ -88711,7 +89922,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "One of the Nation’s Largest Specialty Women’s Hospitals",
         "24/7 Obstetrical Emergency, Labor & Delivery, Fetal Diagnosis & Level III NICU"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4051-u2",
@@ -88744,7 +89956,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Penn Medicine Women & Infants Center, Labor & Delivery & Level III NICU",
         "Maternal-Fetal Medicine, Midwifery & PEACE Family Planning Center"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4051",
@@ -88804,7 +90017,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "New England’s Premier Specialty Obstetrics, Gynecology & Newborn Hospital (Brown University)",
         "24/7 Women’s Emergency Triage, Labor & Delivery, Maternal-Fetal Medicine & Level IV NICU"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4052",
@@ -88918,7 +90132,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Pearl Tourville Women’s Pavilion, 24/7 Obstetrical Triage, Labor & Delivery & Level IV NICU",
         "Advanced Fetal Care Center & High-Risk Maternal-Fetal Medicine"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4053-u2",
@@ -88951,7 +90166,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Birthplace, Regional Perinatal Center & Level III NICU",
         "Midlands Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4053-u3",
@@ -88984,7 +90200,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Family Birthplace, High-Risk Maternal-Fetal Medicine & Bryan Level III NICU",
         "Upstate South Carolina Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4053",
@@ -89044,7 +90261,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "The Birth Place, High-Risk Maternal-Fetal Medicine & Boekelheide Level IV NICU",
         "Comprehensive Women’s Health & OB/GYN"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4054-u2",
@@ -89077,7 +90295,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Obstetrics, Certified Nurse-Midwifery & Maternal-Child Health",
         "Oglala Sioux Tribe 24/7 Emergency & Maternity Care"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4054",
@@ -89164,7 +90383,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Vanderbilt Birth Center, High-Risk Maternal-Fetal Medicine, Nurse-Midwifery & Monroe Carell Level IV NICU",
         "Center for Women’s Health & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4055-u2",
@@ -89311,7 +90531,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Dedicated Women’s & Maternal Hospital, 24/7 Obstetrical Emergency & Level IV NICU",
         "Fetal Center, High-Risk Maternal-Fetal Medicine & Reproductive Psychiatry"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4056-u2",
@@ -89344,7 +90565,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "High-Risk Obstetrics, Labor & Delivery & Level III NICU",
         "24/7 Public Safety-Net Maternal & Gynecological Care"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4056-u3",
@@ -89377,7 +90599,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Regional Maternal & Child Health Program, Labor & Delivery & Level IV NICU",
         "Department of Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4056",
@@ -89464,7 +90687,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "One of the Busiest Maternity Hospitals in the US",
         "24/7 Obstetrics & Gynecology Emergency Room, Labor & Delivery, Victim Intervention Program (VIP) & Level III NICU"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4057-u2",
@@ -89497,7 +90721,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Dedicated Women’s Hospital, Labor & Delivery, High-Risk Perinatal Unit & Level III NICU",
         "Gynecology & Breast Care"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4057",
@@ -89611,7 +90836,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Dedicated 14-Story Women’s & Children’s Hospital, 24/7 OB/GYN Emergency & Level IV NICU",
         "South Texas Regional Perinatal Center & Maternal-Fetal Medicine"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4058-u2",
@@ -89644,7 +90870,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Mother/Baby Unit, Labor & Delivery & High-Risk Perinatal Care",
         "US-Mexico Border Regional Maternal Referral Center"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4058-u3",
@@ -89677,7 +90904,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Dedicated Women’s Hospital, Labor & Delivery, High-Risk Obstetrics & Level III NICU",
         "24/7 Obstetrical Emergency Department"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4058",
@@ -89771,7 +90999,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Labor & Delivery, Maternal-Fetal Medicine & Level III NICU",
         "Comprehensive Women’s Health"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4059",
@@ -89892,7 +91121,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Birthing Center, Labor & Delivery & Gynecology",
         "Southern & Central Vermont Maternal Care"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4060",
@@ -89979,7 +91209,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Labor & Delivery, High-Risk Maternal-Fetal Medicine, Nurse-Midwifery & Level IV NICU",
         "Institute for Women’s Health & Project Empower DV/Sexual Assault Advocacy"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4061-u2",
@@ -90012,7 +91243,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Dedicated Women’s Hospital, High-Risk Perinatal Unit & Level IV NICU",
         "24/7 Obstetrical Emergency & FACT Forensic Assessment and Consultation Team"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4061",
@@ -90099,7 +91331,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Childbirth Center, High-Risk Maternal-Fetal Medicine & Level IV NICU",
         "Department of Obstetrics and Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4062-u2",
@@ -90132,7 +91365,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Labor & Delivery, Midwifery, High-Risk Perinatal Care & Level IV NICU",
         "Lytle Center for Pregnancy and Newborns"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4062-u3",
@@ -90165,7 +91399,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Birth Place, High-Risk Maternal-Fetal Medicine & Level IV NICU",
         "Inland Northwest Regional Perinatal Center"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4062",
@@ -90252,7 +91487,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Birthing Center, High-Risk Maternal-Fetal Medicine & Level IV NICU",
         "Department of Obstetrics, Gynecology & Reproductive Sciences"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4063-u2",
@@ -90285,7 +91521,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Dedicated Women & Children’s Hospital, Labor & Delivery & Level III NICU",
         "High-Risk Perinatal Care & Family Resource Center"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4063-u3",
@@ -90406,7 +91643,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Birthing Center (Busiest Maternity Hospital in Wisconsin), Maternal-Fetal Medicine & Level III NICU",
         "UW Health Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4064-u2",
@@ -90439,7 +91677,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         " Froedtert Birth Center, High-Risk Maternal-Fetal Medicine & Children’s Wisconsin Level IV NICU",
         "Medical College of Wisconsin Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4064-u3",
@@ -90594,7 +91833,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Labor & Delivery, Mother/Baby Unit & Special Care Nursery",
         "Women’s Health & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4065-u3",
@@ -90714,7 +91954,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Departamento de Obstetricia y Ginecología, Alto Riesgo Perinatal & NICU",
         "Centro de Ayuda a Víctimas de Violación (CAVV)"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4066",
@@ -90828,7 +92069,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Obstetrics, Gynecology, Labor & Delivery & Neonatal Intensive Care",
         "24/7 Emergency & Maternal Care"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4067-u2",
@@ -90861,7 +92103,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Maternity, Labor & Delivery & Postpartum Unit",
         "St. Croix Island Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4067",
@@ -90921,7 +92164,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Labor & Delivery, Maternity Ward & Neonatal Intensive Care Unit",
         "Guam Territorial Obstetrics & Gynecology Referral Hospital"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4068-u2",
@@ -90954,7 +92198,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Obstetrics & Gynecology Clinic, Labor & Delivery & Nursery",
         "American Samoa Territorial Hospital"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4068",
@@ -91035,7 +92280,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Royal Hospital for Women (Randwick, NSW Principal Tertiary Women’s & Maternity Hospital)) serving Randwick (Eastern Suburbs Sydney), NSW, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5001-u2",
@@ -91143,7 +92389,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Australian Maternity & Women’s Hospital serving Camperdown (Inner West Sydney), NSW, Australia. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-safe-5002",
@@ -91360,7 +92607,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Westmead Hospital (Women’s & Newborn Health)) serving Westmead & Blacktown (Western Sydney), NSW, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5004-u2",
@@ -91414,7 +92662,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Blacktown Hospital Maternity) serving Westmead & Blacktown (Western Sydney), NSW, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-safe-5004",
@@ -91631,7 +92880,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (St George Hospital (Birth Unit & Gynaecology Kogarah)) serving Kogarah & Sutherland (St George / South Sydney), NSW, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5006-u2",
@@ -91739,7 +92989,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Nepean Hospital (Birth Unit & Neonatal Intensive Care Penrith)) serving Penrith (Nepean / Blue Mountains), NSW, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5007-u2",
@@ -91847,7 +93098,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (John Hunter Hospital (Newcastle Tertiary Maternity & Gynaecology)) serving Newcastle & Maitland (Hunter Region), NSW, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5008-u2",
@@ -92064,7 +93316,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Wollongong Hospital (Birthing Unit)) serving Wollongong, Shellharbour & Nowra (Illawarra / Shoalhaven), NSW, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5010-u2",
@@ -92226,7 +93479,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Lismore Base Hospital (Women’s Care Unit)) serving Lismore, Tweed Heads & Byron Bay (Northern Rivers), NSW, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5011-u2",
@@ -92960,7 +94214,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (South East Regional Hospital (Bega Maternity)) serving Bega, Goulburn & Moruya (Southern NSW), NSW, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5016-u2",
@@ -93095,7 +94350,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Australian Maternity & Women’s Hospital serving Broken Hill & Wilcannia (Far West Outback), NSW, Australia. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-safe-5017",
@@ -93176,7 +94432,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (The Royal Women’s Hospital (Parkville, Australia’s Oldest & Largest Specialist Women’s Hospital)) serving Parkville (Central Melbourne), VIC, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5018-u2",
@@ -93284,7 +94541,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Mercy Hospital for Women (Heidelberg Tertiary Perinatal Centre)) serving Heidelberg & Epping (Northern Melbourne), VIC, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5019-u2",
@@ -93311,7 +94569,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Northern Hospital (Epping Maternity)) serving Heidelberg & Epping (Northern Melbourne), VIC, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-safe-5019",
@@ -93392,7 +94651,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Monash Medical Centre (Monash Women’s Maternity Clayton)) serving Clayton, Dandenong & Berwick (South Eastern Melbourne), VIC, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5020-u2",
@@ -93527,7 +94787,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Joan Kirner Women’s and Children’s at Sunshine Hospital (St Albans)) serving St Albans, Footscray & Werribee (Western Melbourne), VIC, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5021-u2",
@@ -93609,7 +94870,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Box Hill Hospital (Eastern Health Birthing)) serving Box Hill, Ringwood & Frankston (Eastern Melbourne & Mornington Peninsula), VIC, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5022-u2",
@@ -93663,7 +94925,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Frankston Hospital (Peninsula Health Women’s Unit)) serving Box Hill, Ringwood & Frankston (Eastern Melbourne & Mornington Peninsula), VIC, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-safe-5022",
@@ -93744,7 +95007,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (University Hospital Geelong (Barwon Health Maternity), Epworth Geelong) serving Geelong & Warrnambool (Barwon South West), VIC, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5023-u2",
@@ -93852,7 +95116,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Grampians Health Ballarat (Ballarat Base Hospital Maternity)) serving Ballarat & Horsham (Grampians / Wimmera), VIC, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5024-u2",
@@ -93960,7 +95225,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Bendigo Hospital (Women’s & Children’s Ward), Echuca Regional Health) serving Bendigo, Echuca & Mildura (Loddon Mallee), VIC, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5025-u2",
@@ -94068,7 +95334,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Goulburn Valley Health (Shepparton Maternity), Northeast Health Wangaratta) serving Shepparton, Wangaratta & Wodonga (Hume / Goulburn Valley), VIC, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5026-u2",
@@ -94095,7 +95362,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Albury Wodonga Health (Wodonga Maternity Campus)) serving Shepparton, Wangaratta & Wodonga (Hume / Goulburn Valley), VIC, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-safe-5026",
@@ -94176,7 +95444,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Latrobe Regional Hospital (Traralgon Maternity), Central Gippsland Health (Sale)) serving Traralgon, Sale & Bairnsdale (Gippsland), VIC, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5027-u2",
@@ -94284,7 +95553,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Australian Maternity & Women’s Hospital serving Herston (North Brisbane), QLD, Australia. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-safe-5028",
@@ -94365,7 +95635,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Australian Maternity & Women’s Hospital serving South Brisbane, QLD, Australia. Tap Get Directions for road route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-safe-5029",
@@ -94800,7 +96071,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Sunshine Coast University Hospital (SCUH Women’s & Families Service)) serving Birtinya (Sunshine Coast) & Gympie, QLD, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5033-u2",
@@ -95071,7 +96343,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hervey Bay Hospital (Wide Bay Maternity)) serving Bundaberg, Hervey Bay & Maryborough (Wide Bay), QLD, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-safe-5035",
@@ -95478,7 +96751,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Townsville University Hospital (North Queensland Tertiary Perinatal & NICU Center)) serving Townsville & Ayr / Charters Towers (North Queensland), QLD, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5038-u2",
@@ -95776,7 +97050,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Thursday Island Hospital (Torres and Cape Maternity Service)) serving Thursday Island (Torres Strait) & Weipa / Cooktown (Cape York Peninsula), QLD, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5040-u2",
@@ -95938,7 +97213,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Mount Isa Base Hospital (North West Maternity)) serving Mount Isa, Longreach & Roma (Outback North West, Central West & South West QLD), QLD, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5041-u2",
@@ -96046,7 +97322,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (King Edward Memorial Hospital for Women (KEMH Subiaco, WA’s Principal Tertiary Women’s & Maternity Hospital)) serving Subiaco & Nedlands (Central Perth), WA, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5042-u2",
@@ -96181,7 +97458,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Fiona Stanley Hospital (Maternity & Maternal Fetal Medicine), St John of God Murdoch) serving Murdoch & Rockingham (South Metro Perth), WA, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5043-u2",
@@ -96289,7 +97567,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Joondalup Health Campus (Public & Private Maternity)) serving Joondalup & Osborne Park (North Metro Perth), WA, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5044-u2",
@@ -96316,7 +97595,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Osborne Park Hospital (Women & Newborn Health Service)) serving Joondalup & Osborne Park (North Metro Perth), WA, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-safe-5044",
@@ -96533,7 +97813,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Bunbury Regional Hospital (South West Health Campus Maternity)) serving Bunbury, Busselton & Mandurah (Peel & South West WA), WA, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5046-u2",
@@ -96668,7 +97949,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Albany Health Campus (Great Southern Maternity)) serving Albany, Katanning & Narrogin (Great Southern & Wheatbelt WA), WA, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5047-u2",
@@ -96830,7 +98112,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Kalgoorlie Health Campus (Goldfields Regional Maternity)) serving Kalgoorlie & Esperance (Goldfields-Esperance Outback), WA, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5048-u2",
@@ -96938,7 +98221,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Geraldton Health Campus (Midwest Maternity), St John of God Geraldton) serving Geraldton & Carnarvon (Midwest & Gascoyne WA), WA, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5049-u2",
@@ -97046,7 +98330,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hedland Health Campus (Port Hedland Maternity)) serving Port Hedland, Karratha & Newman (Pilbara Region), WA, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5050-u2",
@@ -97208,7 +98493,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Broome Regional Hospital (Kimberley Maternity)) serving Broome, Derby & Kununurra (Kimberley Outback), WA, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5051-u2",
@@ -97370,7 +98656,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Women’s and Children’s Hospital (North Adelaide, SA’s Principal Tertiary Women’s & Maternity Hospital)) serving North Adelaide & Central Adelaide, SA, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5052-u2",
@@ -97478,7 +98765,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Flinders Medical Centre (Southern Adelaide Perinatal Unit)) serving Bedford Park (South Adelaide) & Elizabeth Vale (North Metro Adelaide), SA, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5053-u2",
@@ -97505,7 +98793,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Lyell McEwin Hospital (Northern Adelaide Maternity)) serving Bedford Park (South Adelaide) & Elizabeth Vale (North Metro Adelaide), SA, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-safe-5053",
@@ -97884,7 +99173,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Royal Hobart Hospital (Women’s & Children’s Precinct)) serving Hobart, TAS, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5056-u2",
@@ -97965,7 +99255,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Launceston General Hospital (Queen Victoria Maternity Unit)) serving Launceston, Burnie & Latrobe (Northern & North West Tasmania), TAS, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5057-u2",
@@ -98100,7 +99391,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Centenary Hospital for Women and Children (Canberra Hospital Campus Garran)) serving Garran & Bruce (Canberra), ACT, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5058-u2",
@@ -98127,7 +99419,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (North Canberra Hospital (Calvary Bruce Maternity)) serving Garran & Bruce (Canberra), ACT, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-safe-5058",
@@ -98534,7 +99827,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Alice Springs Hospital (Central Australia Maternity & Royal Flying Doctor Service Base)) serving Alice Springs (Central Australia / Red Centre), NT, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5061-u2",
@@ -98561,7 +99855,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Congress Alukura Aboriginal Women’s Birthing Service) serving Alice Springs (Central Australia / Red Centre), NT, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-safe-5061",
@@ -99617,7 +100912,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital in Recoleta, Buenos Aires (CABA), Argentina (Wikipedia List of hospitals in Argentina). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "arg-wiki-hosp-6044",
@@ -100079,7 +101375,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital in San Isidro, Provincia de Buenos Aires, Argentina (Wikipedia List of hospitals in Argentina). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "arg-wiki-hosp-6062",
@@ -100106,7 +101403,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital in Gregorio de Laferrere (La Matanza), Provincia de Buenos Aires, Argentina (Wikipedia List of hospitals in Argentina). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "arg-wiki-hosp-6063",
@@ -100295,7 +101593,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital in Mar del Plata, Provincia de Buenos Aires, Argentina (Wikipedia List of hospitals in Argentina). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "arg-wiki-hosp-6070",
@@ -100511,7 +101810,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital in Córdoba, Provincia de Córdoba, Argentina (Wikipedia List of hospitals in Argentina). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "arg-wiki-hosp-6078",
@@ -100755,7 +102055,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital in Santa Fe, Provincia de Santa Fe, Argentina (Wikipedia List of hospitals in Argentina). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "arg-wiki-hosp-6087",
@@ -101052,7 +102353,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital in Paraná, Entre Ríos, Argentina (Wikipedia List of hospitals in Argentina). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "arg-wiki-hosp-6098",
@@ -101241,7 +102543,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital in Formosa, Provincia de Formosa, Argentina (Wikipedia List of hospitals in Argentina). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "arg-wiki-hosp-6105",
@@ -101322,7 +102625,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital in San Fernando del Valle de Catamarca, Catamarca, Argentina (Wikipedia List of hospitals in Argentina). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "arg-wiki-hosp-6108",
@@ -101376,7 +102680,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital in La Rioja, Provincia de La Rioja, Argentina (Wikipedia List of hospitals in Argentina). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "arg-wiki-hosp-6110",
@@ -101430,7 +102735,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital in San Luis, Provincia de San Luis, Argentina (Wikipedia List of hospitals in Argentina). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "arg-wiki-hosp-6112",
@@ -103860,7 +105166,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Active Hospital in Gothenburg, Västra Götaland County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-86",
@@ -107864,7 +109171,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Active Hospital & Medical Facility (Gyaltsuen Jetsun Pema Wangchuck Mother and Child Hospital) serving Thimphu, Bhutan. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "bhutan-hosp-4",
@@ -108705,7 +110013,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Active Hospital in Edmonton, Alberta, Canada (Wikipedia List of hospitals in Canada). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "canada-wiki-hosp-8",
@@ -109056,7 +110365,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Active Hospital in Vancouver, British Columbia, Canada (Wikipedia List of hospitals in Canada). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "canada-wiki-hosp-21",
@@ -109650,7 +110960,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Active Hospital in Winnipeg, Manitoba, Canada (Wikipedia List of hospitals in Canada). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "canada-wiki-hosp-43",
@@ -110433,7 +111744,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Active Hospital in Halifax, Nova Scotia, Canada (Wikipedia List of hospitals in Canada). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "canada-wiki-hosp-72",
@@ -110730,7 +112042,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Active Hospital in Toronto, Ontario, Canada (Wikipedia List of hospitals in Canada). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "canada-wiki-hosp-83",
@@ -110757,7 +112070,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Active Hospital in Toronto, Ontario, Canada (Wikipedia List of hospitals in Canada). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "canada-wiki-hosp-84",
@@ -110838,7 +112152,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Active Hospital in Toronto, Ontario, Canada (Wikipedia List of hospitals in Canada). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "canada-wiki-hosp-87",
@@ -111432,7 +112747,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Active Hospital in Hamilton, Ontario, Canada (Wikipedia List of hospitals in Canada). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "canada-wiki-hosp-110",
@@ -111810,7 +113126,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Active Hospital in Montreal, Quebec, Canada (Wikipedia List of hospitals in Canada). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "canada-wiki-hosp-124",
@@ -114571,7 +115888,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "City Maternity Hospital No. 2 at Zhangeldin St 26 (or Alibi Zhangeldin St 28), Almaty 050000, Kazakhstan. Phone: +7 727 397 5741."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "kazakh-hosp-30",
@@ -114599,7 +115917,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "City Maternity Hospital № 1 at Saken Seifullin Avenue 492, Almaty, Kazakhstan."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "kazakh-hosp-14",
@@ -115814,7 +117133,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Active Hospital in Coronationville, Johannesburg, Gauteng, South Africa (Wikipedia List of hospitals in South Africa). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "za-wiki-hosp-32",
@@ -116840,7 +118160,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Active Hospital in Empangeni, KwaZulu-Natal, South Africa (Wikipedia List of hospitals in South Africa). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "za-wiki-hosp-73",
@@ -116948,7 +118269,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Active Hospital in uMnambithi (Ladysmith), KwaZulu-Natal, South Africa (Wikipedia List of hospitals in South Africa). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "za-wiki-hosp-77",
@@ -118028,7 +119350,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Active Hospital in Mowbray, Cape Town, Western Cape, South Africa (Wikipedia List of hospitals in South Africa). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "za-wiki-hosp-118",
@@ -119064,7 +120387,8 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Located at Frankie Fredericks St, Kleine Kuppe, Windhoek, 10005, Namibia. Tap Get Directions for route."
     },
     "email": "info@lpph.com.na",
-    "website": "https://lpph.com.na/"
+    "website": "https://lpph.com.na/",
+    "offersObgyn": true
   },
   {
     "id": "namibia-hosp-2",
@@ -119781,7 +121105,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Located at Mazowe St, Avondale, Harare, Zimbabwe. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "zimbabwe-wiki-hosp-2",
@@ -119889,7 +121214,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Located at 117 Herbert Chitepo St, Kumalo, Bulawayo, Zimbabwe. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "zimbabwe-wiki-hosp-6",
@@ -121002,7 +122328,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Located at 66 Baines Ave, Avenues, Harare, Zimbabwe. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "zimbabwe-wiki-hosp-47",
@@ -122064,7 +123391,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "directionsText": {
       "en": "Located at Plot 1487 Constitution Ave, Central Business District, Abuja 900211, Nigeria. Tap Get Directions for route."
     },
-    "website": "https://limihospital.org/"
+    "website": "https://limihospital.org/",
+    "offersObgyn": true
   },
   {
     "id": "nigeria-wiki-hosp-24",
@@ -122175,7 +123503,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Located at Adeoyo Hospital Rd, Yemetu, Ibadan 200284, Oyo State, Nigeria. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nigeria-wiki-hosp-28",
@@ -124384,7 +125713,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major university maternity and OBGYN hospital in southern Khartoum."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sudan-krt-hosp-ibrahim-malik",
@@ -124411,7 +125741,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Public teaching hospital maternity department in Al-Sahafa, Khartoum."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sudan-krt-hosp-bahri",
@@ -124438,7 +125769,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Primary maternity and teaching hospital serving Khartoum North (Bahri)."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sudan-krt-hosp-bashair",
@@ -124465,7 +125797,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Emergency maternity unit serving southern Khartoum."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sudan-krt-hosp-alnau",
@@ -124492,7 +125825,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Key functioning emergency and maternity hospital in Al-Thawra, Omdurman."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sudan-krt-safe-ahfad",
@@ -126869,7 +128203,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "directionsText": {
       "en": "10, Avenue Monkole, Quartier Masanga-Mbila, Commune de Mont-Ngafula, Kinshasa."
     },
-    "website": "https://monkole.cd"
+    "website": "https://monkole.cd",
+    "offersObgyn": true
   },
   {
     "id": "drc-wiki-kin-biamba-mutombo",
@@ -127120,7 +128455,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "directionsText": {
       "en": "Boulevard Karisimbi N° 61, Quartier Mapendo, Goma, Nord-Kivu."
     },
-    "website": "https://hopitalcharitematernelle.org"
+    "website": "https://hopitalcharitematernelle.org",
+    "offersObgyn": true
   },
   {
     "id": "drc-wiki-goma-cbca-ndosho-virunga",
@@ -127312,7 +128648,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Boulevard Denis Sassou Nguesso, Centre-ville, Brazzaville, Republic of the Congo."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "roc-wiki-bzv-talangai",
@@ -128072,7 +129409,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Aweil Town, Northern Bahr el Ghazal State, South Sudan."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ss-wiki-bentiu-civil-hospital",
@@ -128126,7 +129464,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Malakal Town, Upper Nile State, South Sudan."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ss-wiki-wau-teaching-hospital",
@@ -128180,7 +129519,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Juba Center and Gurei, Juba, Central Equatoria State, South Sudan."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ss-wiki-bor-state-hospital",
@@ -128207,7 +129547,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Bor Town, Jonglei State, South Sudan."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ss-wiki-rumbek-state-hospital",
@@ -128234,7 +129575,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Rumbek Town, Lakes State, South Sudan."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ss-wiki-torit-nimule-hospitals",
@@ -128315,7 +129657,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Kuajok Town, Warrap State, South Sudan."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "gnws-hq-valente-hague-netherlands",
@@ -129121,7 +130464,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "emergencyHotline": "+972-3-697-4444",
     "directionsText": {
       "en": "Major metropolitan university teaching hospital in central Tel Aviv incorporating the Lis Maternity and Women’s Hospital, Dana-Dwek Children’s Hospital, 24/7 OBGYN emergency room, high-risk maternal-fetal medicine, IVF/fertility institute, and acute sexual assault forensic room (Hadar Akuti). Website: https://www.tasmc.org.il/en/"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "israel-hosp-sheba-tel-hashomer-ramat-gan",
@@ -129162,7 +130506,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "emergencyHotline": "+972-3-530-3030",
     "directionsText": {
       "en": "The largest medical center in Israel and the Middle East. Houses the Josef Buchmann Gynecology and Maternity Center, 24/7 Women’s Emergency Room, Safra Children’s Hospital, advanced fetal medicine and genetic institute, IVF & fertility preservation, and the Chava Center for maternal reproductive mental health. Website: https://www.shebaonline.org/"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "israel-hosp-maayanei-hayeshua-ultra-orthodox-bnei-brak",
@@ -129203,7 +130548,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "emergencyHotline": "+972-3-577-1111",
     "directionsText": {
       "en": "[ULTRA-ORTHODOX (HAREDI) HALACHIC HOSPITAL & MATERNITY CENTER] Public community general hospital in Bnei Brak operating strictly according to Jewish law (Halacha) and tailored specifically to the cultural, modesty, Shabbat, and Glatt Mehadrin kosher needs of Ultra-Orthodox (Haredi) and religious Jewish women. One of the busiest maternity and birth centers in Israel, offering 24/7 OBGYN emergency care, high-risk obstetrics, NICU, and culturally sensitive women’s mental health services. Website: https://www.mhmc.co.il/"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "israel-hosp-rabin-beilinson-helen-schneider-petah-tikva",
@@ -129242,7 +130588,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "emergencyHotline": "+972-3-937-7377",
     "directionsText": {
       "en": "Major Clalit Health Services tertiary university hospital complex in Petah Tikva, featuring the dedicated Helen Schneider Hospital for Women (24/7 OBGYN emergency room, labor & delivery, high-risk maternal-fetal medicine, gynecologic oncology, and IVF) alongside Schneider Children’s Medical Center of Israel. Website: https://hospitals.clalit.co.il/rabin/en/"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "israel-hosp-hadassah-ein-kerem-mount-scopus-jerusalem",
@@ -129283,7 +130630,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "emergencyHotline": "+972-2-677-7111",
     "directionsText": {
       "en": "Premier university teaching hospital system in Jerusalem operating two full-service campuses (Hadassah Ein Kerem and Hadassah Mount Scopus) serving Jewish and Arab communities across Jerusalem. Offers 24/7 OBGYN emergency care, natural & high-risk delivery centers, rooming-in maternity wards, Bat Ami Center for Victims of Sexual Abuse, and the Linda Joy Pollin Cardiovascular Wellness Center for Women. Website: https://www.hadassah.org.il/en/"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "israel-hosp-shaare-zedek-bikur-cholim-jerusalem",
@@ -129324,7 +130672,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "emergencyHotline": "+972-2-655-5111",
     "directionsText": {
       "en": "Delivering over 22,000 babies per year across its main Bayit Vegan campus and historic downtown Bikur Cholim maternity campus, Shaare Zedek is one of the largest maternity hospitals in the world. Operates under strict halachic supervision with extensive accommodations for Ultra-Orthodox (Haredi), Orthodox, and general patients across Jerusalem. Website: https://www.szmc.org.il/eng/"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "israel-hosp-laniado-sanz-ultra-orthodox-netanya",
@@ -129363,7 +130712,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "emergencyHotline": "+972-9-860-4666",
     "directionsText": {
       "en": "[ULTRA-ORTHODOX (HAREDI) HALACHIC & COMMUNITY GENERAL HOSPITAL] Founded in Kiryat Sanz, Netanya by the Klausenburger Rebbe, Laniado serves the entire Netanya and Sharon region while operating under strict Halachic and Glatt Mehadrin kosher standards tailored for Ultra-Orthodox (Haredi) and religious Jewish women alongside the general public. Features a renowned Maternity & Natural Birth Center, 24/7 OBGYN emergency room, and NICU. Website: https://www.laniado.org.il/en/"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "israel-hosp-shamir-assaf-harofeh-wolfson-central",
@@ -129687,7 +131037,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "emergencyHotline": "+972-8-640-0111",
     "directionsText": {
       "en": "Soroka University Medical Center in Be’er Sheva is the sole Level I Trauma and tertiary referral hospital for the entire Negev (delivering over 17,000 babies annually at the Saban Birth and Maternity Center for Jewish and Negev Bedouin women), paired with Barzilai University Medical Center serving Ashkelon and the southern coast. Website: https://hospitals.clalit.co.il/soroka/en/"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "israel-hosp-yoseftal-eilat",
@@ -130148,7 +131499,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Private hospital in Tevragh Zeina (32X4+W6C), Nouakchott offering 24-hour emergency, maternity, and trauma care. Call +222 45 25 08 88. Website: https://www.ibnsinaclinique.com/"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mauritania-hosp-clinique-chiva-kissi-ennajda-nouakchott",
@@ -131107,7 +132459,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "From Wikipedia List of hospitals in Nigeria. Premier maternity and teaching hospitals in Lagos."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "wiki-nigeria-uch-ibadan-akth-kano-ubth-benin",
@@ -131216,7 +132569,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "From Wikipedia List of hospitals in Senegal. Premier public university and maternity hospitals in Dakar, Touba, and Saint-Louis."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "wiki-cotedivoire-chu-cocody-treichville-yopougon-angre-abidjan",
@@ -131355,7 +132709,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "From Wikipedia List of hospitals in Sierra Leone. Includes Princess Christian Maternity Hospital (PCMH) and Rainbo Initiative GBV Centers (Call 116)."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "wiki-liberia-jfkmc-redemption-elwa-monrovia",
@@ -131382,7 +132737,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "From Wikipedia List of hospitals in Liberia. Premier national referral and maternity hospitals in Monrovia."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "wiki-benin-togo-gambia-maternity-hospitals",
@@ -131410,7 +132766,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "From Wikipedia Lists of hospitals in Benin, Togo, and The Gambia. Flagship national maternity and university teaching hospitals."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "wiki-cameroon-hgopy-yaounde-central-douala",
@@ -131466,7 +132823,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "From Wikipedia Lists of hospitals in Chad, Central African Republic, Gabon, and Burundi."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "wiki-angola-lucrecia-paim-josina-machel-luanda",
@@ -131494,7 +132852,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "From Wikipedia List of hospitals in Angola. Headlined by Maternidade Lucrécia Paím (+244 222 330 520) in Luanda."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "wiki-kenya-knh-pumwani-aga-khan-mtrh",
@@ -131522,7 +132881,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "From Wikipedia List of hospitals in Kenya. Includes KNH, Pumwani Maternity Hospital, Aga Khan, Nairobi Hospital, and MTRH Riley Mother & Baby Hospital."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "wiki-uganda-kawempe-mulago-lacor",
@@ -131549,7 +132909,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "From Wikipedia List of hospitals in Uganda. Includes Mulago Specialised Women and Neonatal Hospital, Kawempe Maternity Hospital, and St. Mary’s Hospital Lacor."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "wiki-tanzania-muhimbili-aga-khan-bugando-kcmc",
@@ -131577,7 +132938,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "From Wikipedia List of hospitals in Tanzania. Covers Muhimbili National Hospital, Aga Khan Dar es Salaam, Bugando Mwanza, Benjamin Mkapa Dodoma, and KCMC Moshi."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "wiki-ethiopia-tikur-anbessa-gandhi-st-pauls-ayder",
@@ -131605,7 +132967,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "From Wikipedia List of hospitals in Ethiopia. Includes Gandhi Memorial Maternity Hospital, Tikur Anbessa, St. Paul’s, Hamlin Fistula Hospital, and Ayder."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "wiki-rwanda-chuk-king-faisal-military-kigali",
@@ -131661,7 +133024,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "From Wikipedia List of hospitals in Egypt. Includes Kasr Al Ainy Maternity, Ain Shams Maternity, El-Shatby Maternity Alexandria, As-Salam International, and Dar Al Fouad."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "wiki-morocco-chu-ibn-rochd-rabat-souissi-marrakech",
@@ -131690,7 +133054,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "From Wikipedia List of hospitals in Morocco. Covers CHU Ibn Sina & Maternité Souissi (Rabat), CHU Ibn Rochd (Casablanca), and CHU Mohammed VI (Marrakech)."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "wiki-algeria-mustapha-pacha-nafissa-hamoud-oran",
@@ -131719,7 +133084,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "From Wikipedia List of hospitals in Algeria. Major university and maternity hospitals in Algiers and Oran."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "wiki-tunisia-wassila-bourguiba-charles-nicolle-tunis",
@@ -131748,7 +133114,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "From Wikipedia List of hospitals in Tunisia. Headlined by the Centre de Maternité et de Néonatologie de Tunis (La Rabta)."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "wiki-libya-tripoli-medical-al-jalaa-maternity-benghazi",
@@ -131776,7 +133143,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "From Wikipedia List of hospitals in Libya. Includes Al-Jalaa Maternity Hospital Tripoli, Tripoli University Hospital, Benghazi Medical Center, and Misrata Medical Center."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "wiki-south-africa-baragwanath-groote-schuur-mowbray-luthuli",
@@ -131803,7 +133171,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "From Wikipedia List of hospitals in South Africa. Flagship academic and maternity hospitals across Johannesburg, Cape Town, and Durban."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "wiki-zimbabwe-parirenyatwa-sally-mugabe-mpilo",
@@ -131830,7 +133199,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "From Wikipedia List of hospitals in Zimbabwe. Includes Mbuya Nehanda Maternity Hospital and the Adult Rape Clinic at Parirenyatwa (Harare), Sally Mugabe Hospital, and Mpilo Bulawayo."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "wiki-zambia-uth-women-newborn-levy-mwanawasa-ndola",
@@ -131857,7 +133227,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "From Wikipedia List of hospitals in Zambia. Led by the dedicated UTH Women and Newborn Hospital in Lusaka."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "wiki-malawi-mozambique-central-maternity-hospitals",
@@ -131885,7 +133256,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "From Wikipedia Lists of hospitals in Malawi and Mozambique."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "wiki-namibia-botswana-eswatini-lesotho-hospitals",
@@ -131940,7 +133312,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "From Wikipedia Lists of hospitals in Eritrea, Djibouti, and Madagascar."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "gabon-centre-accueil-gabon-egalite-nzeng-ayong",
@@ -132102,7 +133475,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Gabon's premier university hospital dedicated exclusively to maternal, obstetric, gynecological, neonatal, and pediatric care in Libreville."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "gabon-chul-hopital-general-libreville",
@@ -132588,7 +133962,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Chad's flagship national Mother and Child University Hospital (HME) and the Catholic teaching hospital CHU Le Bon Samaritain in Walia, N'Djamena."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "chad-hopital-provincial-adventiste-moundou",
@@ -132669,7 +134044,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Primary university and provincial referral hospital for all of Eastern Chad, receiving complex maternal and surgical referrals from Ouaddaï, Wadi Fira, and Sila refugee camps."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "chad-hopital-bon-samaritain-goundi-koumra",
@@ -132885,7 +134261,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main public hospital and Mother-Child EHS in Tindouf alongside the central refugee hospital in Rabouni and camp hospitals."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "algeria-dakhla-camp-sahrawi-hospital-safe-space",
@@ -132939,7 +134316,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Primary regional public hospital and dedicated Mother-Child hospital (EHS Mère-Enfant) serving Béchar, Beni Abbès, and the Saoura valley."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "algeria-eph-adrar-timimoun-bordj-badji-mokhtar",
@@ -132966,7 +134344,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Covers EPH Ibn Sina and the Mother-Child hospital in Adrar, plus public hospitals in Timimoun and Reggane."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "algeria-eph-reggane-aoulef-bordj-badji-mokhtar",
@@ -133101,7 +134480,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Primary hospital and maternity unit serving the oasis city of Djanet and surrounding Tuareg communities."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "algeria-eph-ouargla-ghardaia-touggourt-el-oued",
@@ -133128,7 +134508,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major northern Saharan hospital network including EPH Mohamed Boudiaf and EHS Mère-Enfant in Ouargla, Ghardaïa, Touggourt, and El Oued."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "algeria-eph-el-meniaa-ghardaia",
@@ -133398,7 +134779,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Reference health center and maternity hospital in Kidal supported by the International Committee of the Red Cross (ICRC) and MSF."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mali-menaka-unhcr-idp-safe-space-csref",
@@ -133533,7 +134915,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Covers Sikasso Regional Hospital in Lafiabougou and the renowned MSF-supported Mother-Child center in Koutiala."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "niger-agadez-chr-unhcr-guichet-unique-safe-haven",
@@ -133614,7 +134997,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Serves the remote Kawar oasis towns of Dirkou and Bilma in northeastern Niger's Ténéré desert."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "niger-tahoua-chr-csme-abalak-intikane-unhcr",
@@ -133830,7 +135214,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Serves Ghat and surrounding Tuareg communities in far-southwestern Libya."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "libya-murzuq-traghen-umm-al-aranib-fezzan",
@@ -133992,7 +135377,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Public general hospitals and maternity wards serving Egypt's Western Desert oases (Kharga, Dakhla, and Farafra) alongside the NCW 15115 women's protection branch."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "egypt-siwa-marsa-matrouh-maternity-hospital",
@@ -134019,7 +135405,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Covers Siwa Central Hospital in the western desert oasis of Siwa and the dedicated Obstetrics & Gynecology Hospital in Marsa Matrouh."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "egypt-aswan-university-hospital-unhcr-sudan-response",
@@ -134073,7 +135460,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Upper Egypt's flagship women's hospitals and domestic violence shelters across Minya, Assiut, Sohag, Qena, and Luxor."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sudan-dongola-wadi-halfa-merowe-northern-state",
@@ -134100,7 +135488,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Key hospitals and UNFPA/CVAW women's safe spaces in Northern Sudan (Dongola, Merowe, and Wadi Halfa) supporting displaced families."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sudan-atbara-ed-damer-shendi-river-nile",
@@ -134208,7 +135597,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Serves central-western Sudan (El Obeid, Kadugli) and the White Nile refugee camps (Kosti, Rabak, Al Kashafa, Khor Al Waral)."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "algeria-eph-beni-abbes-saoura",
@@ -134235,7 +135625,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Public referral hospital and maternity ward serving the wilaya of Beni Abbès in the Saoura valley."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "algeria-eph-timimoun-gourara",
@@ -134262,7 +135653,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Primary public hospital and maternal-child center serving the wilaya of Timimoun."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "algeria-eph-bordj-badji-mokhtar",
@@ -134289,7 +135681,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Public hospital serving the far-southern Algerian wilaya of Bordj Badji Mokhtar."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "algeria-eph-in-guezzam-hoggar-south",
@@ -134316,7 +135709,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Public hospital serving the southern border wilaya of In Guezzam."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "algeria-eph-ghardaia-ehs-mere-enfant",
@@ -134343,7 +135737,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Serves the M'Zab valley with EPH Brahim Tirichine and a dedicated Mother-Child hospital in Ghardaïa."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "algeria-eph-in-amenas-tassili",
@@ -134370,7 +135765,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Public hospital serving In Amenas and eastern Algeria near the Libyan border."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "western-sahara-es-semara-boujdour-hospital",
@@ -134424,7 +135820,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "District medical and maternity center serving Bir Moghrein in far-northern Mauritania."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mauritania-akjoujt-hopital-inchiri",
@@ -134478,7 +135875,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Community health and mobile maternal clinic serving Araouane and the Taoudenni basin north of Timbuktu."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mali-tessalit-aguelhok-kidal-north",
@@ -134505,7 +135903,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Reference health and maternity center in the northern oasis of Tessalit near the Algerian border."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mali-nioro-du-sahel-diema-maternity",
@@ -134640,7 +136039,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Primary hospital serving Al Qatrun in far-southern Fezzan along the Niger/Chad route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "chad-faya-largeau-borkou-ennedi-tibesti",
@@ -135018,7 +136418,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Mozambique's second-largest hospital and the main tertiary maternity and surgical referral center for all of central Mozambique."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mozambique-hospital-central-nampula",
@@ -135045,7 +136446,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Largest tertiary referral hospital for northern Mozambique, located in Nampula."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mozambique-hospital-central-quelimane-zambezia",
@@ -135153,7 +136555,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main provincial referral hospital in Pemba serving both host communities and displaced families across Cabo Delgado."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mozambique-hospital-provincial-lichinga-niassa",
@@ -136476,7 +137879,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Guinea-Bissau's main national tertiary referral and maternity hospital in central Bissau."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "guinea-bissau-hospital-cumura-hospital-bor-bissau",
@@ -136503,7 +137907,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Two of Guinea-Bissau's most trusted mission referral hospitals in Cumura and Bór just west of Bissau, specializing in safe childbirth, PMTCT, and pediatric care."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "guinea-bissau-hospital-regional-bafata",
@@ -136854,7 +138259,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Primary university referral hospital and maternity center for far-northern Madagascar in Antsiranana (Diego-Suarez)."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "madagascar-chrr-sambava-antalaha-sava-northeast",
@@ -137367,7 +138773,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Largest national referral and maternity hospital in the Union of the Comoros (CHN El-Maarouf in Moroni)."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "comoros-anjouan-mutsamudu-domoni-service-ecoute-vbg",
@@ -137583,7 +138990,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Covers public Victoria Hospital in Candos (Quatre Bornes) and Wellkin Hospital in Moka."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mauritius-nehru-hospital-rose-belle-flacq-hospital",
@@ -137637,7 +139045,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Primary hospital, maternity center, and women's domestic violence protection hub serving Rodrigues Island."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "tanzania-unhcr-irc-nduta-camp-kibondo",
@@ -137691,7 +139100,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main 24/7 maternity and emergency obstetric hospital serving Nduta Refugee Camp and Kibondo District."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "tanzania-nyarugusu-camp-maternity-hospital-kasulu",
@@ -137718,7 +139128,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 comprehensive emergency obstetric and neonatal care hospital in Nyarugusu Camp, Kasulu."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "tanzania-kasulu-district-hospital-kigoma",
@@ -137853,7 +139264,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Public regional referral maternity hospital and integrated One-Stop GBV center in Kinondoni, Dar es Salaam."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "tanzania-dar-amana-regional-hospital",
@@ -137880,7 +139292,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 public regional referral maternity hospital and One-Stop GBV survivor center in Ilala, Dar es Salaam."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "tanzania-dar-temeke-regional-hospital",
@@ -137907,7 +139320,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 public regional referral maternity hospital and One-Stop GBV center in Temeke, Dar es Salaam."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "tanzania-dar-kairuki-memorial-hospital-mikocheni",
@@ -137934,7 +139348,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "University teaching hospital with 24/7 obstetrics, gynecology, and fertility care in Mikocheni, Dar es Salaam."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "tanzania-dar-rabininsia-memorial-hospital-tegeta",
@@ -137988,7 +139403,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Marie Stopes Tanzania Specialist Hospital in Mwenge / Kijitonyama, Dar es Salaam."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "tanzania-mwanza-kivulini-womens-safe-haven",
@@ -138042,7 +139458,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Public regional referral maternity hospital and One-Stop GBV center in central Mwanza."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "tanzania-dodoma-benjamin-mkapa-hospital",
@@ -138069,7 +139486,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Central Zone tertiary referral and teaching hospital in Dodoma."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "tanzania-dodoma-regional-referral-hospital",
@@ -138096,7 +139514,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 public maternity referral hospital and One-Stop GBV survivor clinic in downtown Dodoma."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "tanzania-dodoma-afnet-wildaf-womens-shelter",
@@ -138150,7 +139569,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Northern Zone tertiary teaching hospital for obstetrics, gynecology, fistula repair, and neonatal care in Moshi."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "tanzania-moshi-mawenzi-regional-hospital",
@@ -138177,7 +139597,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 public regional maternity hospital and One-Stop GBV center in Moshi."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "tanzania-moshi-kwieco-womens-legal-crisis-shelter",
@@ -138231,7 +139652,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 public regional maternity referral hospital and One-Stop GBV center in Arusha."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "tanzania-arusha-almc-lutheran-medical-centre",
@@ -138312,7 +139734,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National referral maternity hospital and Mkono kwa Mkono One-Stop GBV center in Zanzibar."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "tanzania-zanzibar-zafela-tamwa-safe-haven",
@@ -138420,7 +139843,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Southern Highlands tertiary zonal referral hospital and Meta Maternity Hospital in Mbeya."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "tanzania-morogoro-regional-referral-hospital",
@@ -138447,7 +139871,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 public regional maternity referral hospital and One-Stop GBV center in Morogoro."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "tanzania-ifakara-st-francis-referral-hospital",
@@ -138474,7 +139899,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Zonal referral hospital with specialized rural maternal, obstetric, and neonatal care in Ifakara."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "tanzania-tanga-bombo-regional-referral-hospital",
@@ -138501,7 +139927,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 public regional maternity referral hospital and One-Stop GBV center on the northern Swahili coast in Tanga."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "tanzania-iringa-regional-referral-hospital",
@@ -138528,7 +139955,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 regional referral maternity hospital and One-Stop GBV center in Iringa."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "tanzania-tabora-kitete-regional-hospital",
@@ -138555,7 +139983,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 regional referral maternity hospital and One-Stop GBV center in Tabora."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "tanzania-shinyanga-agape-womens-safe-shelter",
@@ -138636,7 +140065,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 Southern Zone regional maternity referral hospital and One-Stop GBV center in Mtwara."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "tanzania-ndanda-st-benedicts-referral-hospital",
@@ -138663,7 +140093,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Southern Tanzania mission referral hospital for obstetrics and gynecology."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "tanzania-bukoba-regional-referral-hospital-kagera",
@@ -138690,7 +140121,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 regional referral maternity hospital and One-Stop GBV center in Bukoba (West Lake Victoria)."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "tanzania-mugumu-hope-safe-house-serengeti",
@@ -138852,7 +140284,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 regional maternity referral hospital and One-Stop GBV center in Sumbawanga."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "israel-hosp-tzafon-poriya-tiberias",
@@ -138879,7 +140312,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 maternity and women’s health center overlooking the Sea of Galilee in Tiberias."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "israel-hosp-barzilai-ashkelon",
@@ -138906,7 +140340,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 university maternity and emergency hospital in Ashkelon."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "palestine-unwomen-wclac-jerusalem-protection",
@@ -139041,7 +140476,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional referral maternity hospital in Aleg, Brakna Region."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mauritania-hosp-selibabi-guidimaka",
@@ -139068,7 +140504,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional maternity hospital and women’s protection center in Sélibabi, Guidimaka."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "kenya-unhcr-kalobeyei-settlement-safe-haven",
@@ -139149,7 +140586,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Western Kenya’s largest tertiary maternity hospital (Riley Mother & Baby Wing) and CARA GBV recovery center."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "kenya-coast-general-hospital-mombasa",
@@ -139176,7 +140614,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 coastal tertiary maternity referral hospital and GBV recovery center in Mombasa."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "uganda-unhcr-nakivale-refugee-settlement-gbv",
@@ -139284,7 +140723,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major non-profit university teaching and maternity referral hospital in Gulu."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "uganda-arua-regional-referral-hospital",
@@ -139311,7 +140751,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 regional referral maternity hospital serving Arua and West Nile refugee settlements."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ethiopia-gambella-hospital-unhcr-camps-gbv",
@@ -139419,7 +140860,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Tertiary teaching maternity hospital, Michu reproductive clinic, and One-Stop GBV center in Mekelle."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ethiopia-dessie-specialized-hospital-amhara",
@@ -139446,7 +140888,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 tertiary maternity referral hospital and One-Stop GBV survivor center in Dessie."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "somalia-bossaso-kaalo-wawa-puntland-gbv",
@@ -139662,7 +141105,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Regional university maternity hospital and IDP women’s safe space in Ouahigouya."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "cameroon-maroua-minawao-camp-unhcr-alvf",
@@ -139743,7 +141187,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 regional referral maternity hospital and GBV clinical management center in Bamenda."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "cameroon-limbe-regional-hospital-southwest",
@@ -139770,7 +141215,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 regional referral maternity and surgical hospital in Limbe."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "car-bambari-regional-hospital-vbg-ouaka",
@@ -139824,7 +141270,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 maternity referral hospital and women’s protection center in Western CAR."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "car-bangui-chu-communautaire-amitie-maternite",
@@ -139851,7 +141298,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National university maternity hospitals and UMIRR One-Stop GBV center in Bangui."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nigeria-yola-mauth-unhcr-adamawa-gbv",
@@ -139932,7 +141380,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 tertiary maternity hospital, fistula center, and Waraka Sexual Assault Referral Centre in Kano."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "nigeria-ubth-university-benin-teaching-hospital",
@@ -139986,7 +141435,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 tertiary maternity hospital and iconic Maryam Abacha Vesicovaginal Fistula (VVF) Center in Sokoto."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ghana-tamale-teaching-hospital-northern",
@@ -140013,7 +141463,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Northern Ghana’s tertiary teaching maternity hospital and gender violence recovery unit."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ghana-cape-coast-teaching-hospital",
@@ -140040,7 +141491,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 tertiary teaching maternity hospital in Cape Coast."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ghana-ho-teaching-hospital-volta",
@@ -140067,7 +141519,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 tertiary teaching maternity hospital serving Volta and Oti Regions."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "senegal-touba-hopital-matlaboul-fawzaini-khadim",
@@ -140094,7 +141547,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 tertiary maternity and emergency referral hospitals in Touba."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "cotedivoire-chu-bouake-maternite",
@@ -140121,7 +141575,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Central Côte d’Ivoire’s university maternity hospital and VBG care center in Bouaké."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sierra-leone-makeni-hospital-rainbo-center",
@@ -140202,7 +141657,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 maternity referral hospital and One-Stop GBV survivor clinic in Nimba County."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "togo-lome-chu-sylvanus-olympio-dogta-lafie",
@@ -140229,7 +141685,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National university maternity hospitals and GF2D/WILDAF VBG clinical referral in Lomé."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "djibouti-ali-addeh-markazi-camps-unhcr-vbg",
@@ -140283,7 +141740,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Eritrea’s national tertiary maternity, fistula, and gynecological teaching hospital in Asmara."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "morocco-oujda-chu-mohammed-vi-unhcr",
@@ -140310,7 +141768,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Eastern Morocco’s university Mother-Child hospital and Tamkine/UNHCR women’s protection unit."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "morocco-marrakech-chu-mohammed-vi-mere-enfant",
@@ -140337,7 +141796,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 university Mother-Child and maternity referral hospital in Marrakech."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "algeria-oran-chu-benzerdjeb-ehs-nouar-fadela",
@@ -140364,7 +141824,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Western Algeria’s largest university maternity hospital and specialized Mother-Child hospital in Oran."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "tunisia-sousse-chu-farhat-hached-maternite",
@@ -140391,7 +141852,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 university maternity and neonatology center in Sousse."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "tunisia-sfax-chu-hedi-chaker-maternite",
@@ -140472,7 +141934,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Eastern Libya’s primary tertiary maternity hospitals and UNHCR/UNFPA women’s safe space in Benghazi."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "libya-misrata-medical-center-maternity",
@@ -140499,7 +141962,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 tertiary maternity and women’s surgical hospital in Misrata."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "zambia-ndola-teaching-hospital-copperbelt",
@@ -140526,7 +141990,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 tertiary maternity hospital and GBV One-Stop Center in Ndola."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "zambia-kitwe-teaching-hospital-copperbelt",
@@ -140553,7 +142018,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 tertiary maternity hospital and GBV One-Stop Center in Kitwe."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "malawi-lilongwe-kamuzu-central-hospital",
@@ -140607,7 +142073,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Bwaila Maternity Hospital in Old Town, Lilongwe, Malawi."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "botswana-francistown-nyangabgwe-referral-hospital",
@@ -140634,7 +142101,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Northern Botswana’s tertiary referral maternity hospital in Francistown."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "eswatini-mbabane-government-hospital",
@@ -140769,7 +142237,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 maternity and obstetric hospital serving Moanda in Haut-Ogooué."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "gabon-lebamba-hopital-evangelique-bongolo",
@@ -140796,7 +142265,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Major Southern Gabon referral teaching hospital for obstetrics, C-sections, and fistula repair in Bongolo."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "gabon-makokou-chr-omar-bongo-ogooue-ivindo",
@@ -140823,7 +142293,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 regional maternity referral hospital in Makokou, Northeastern Gabon."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "chad-farchana-bredjing-treguine-camps-unhcr-gbv",
@@ -140904,7 +142375,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 provincial maternity referral hospital in Koumra."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "chad-lai-hopital-provincial-tandjile",
@@ -140931,7 +142403,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 provincial maternity referral hospital in Laï."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "chad-doba-hopital-provincial-logone-oriental",
@@ -140958,7 +142431,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 provincial maternity referral hospital in Doba."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "chad-pala-hopital-provincial-mayo-kebbi-ouest",
@@ -140985,7 +142459,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 provincial maternity hospital in Pala."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "chad-am-timan-hopital-provincial-salamat",
@@ -141012,7 +142487,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 provincial maternity and neonatal referral hospital in Am Timan."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "chad-ati-hopital-provincial-batha",
@@ -141039,7 +142515,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 provincial maternity referral hospital in Central Chad."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "chad-biltine-hopital-provincial-wadi-fira",
@@ -141066,7 +142543,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 provincial maternity referral hospital in Biltine."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "guinea-bissau-gabu-hospital-regional-east",
@@ -141093,7 +142571,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Eastern Guinea-Bissau’s regional maternity hospital and women’s rights center in Gabú."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "guinea-bissau-mansoa-hospital-regional-oio",
@@ -141120,7 +142599,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 regional maternity referral hospital in Mansôa (Oio Region)."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "guinea-bissau-bubaque-bijagos-island-hospital",
@@ -141147,7 +142627,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 island maternity hospital serving the Bijagós Archipelago in Bubaque."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "madagascar-antalaha-hopital-sava-northeast",
@@ -141174,7 +142655,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 district referral maternity hospital and CECJ women’s protection center in Antalaha."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "madagascar-moramanga-hopital-alaotra-mangoro",
@@ -141201,7 +142683,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 maternity hospital and CECJ women’s legal/crisis clinic in Moramanga."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "madagascar-sainte-marie-nosy-boraha-hopital",
@@ -141228,7 +142711,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 island maternity hospital on Île Sainte-Marie (Nosy Boraha)."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "madagascar-farafangana-chrr-atsimo-atsinanana",
@@ -141255,7 +142739,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 regional referral maternity hospital and UNFPA/CECJ women’s protection center in Farafangana."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "comoros-mitsamiouli-pole-sanitaire-north-ngazidja",
@@ -141282,7 +142767,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 regional maternity hospital serving northern Grande Comore."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "comoros-domoni-hopital-anjouan",
@@ -141309,7 +142795,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 maternity hospital serving eastern Anjouan in Domoni."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mauritius-ssrn-hospital-pamplemousses-north",
@@ -141336,7 +142823,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Northern Mauritius’s national tertiary referral and maternity hospital in Pamplemousses."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mauritius-wellkin-hospital-moka-central",
@@ -141363,7 +142851,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "24/7 specialized maternity, gynecology, and neonatal intensive care hospital in Moka."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "mauritius-bruno-cheong-hospital-flacq-east",
@@ -141390,7 +142879,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Eastern Mauritius’s regional maternity hospital and Flacq Family Support Bureau."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-gsr-good-shepherd-jakarta",
@@ -141709,7 +143199,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-nomore-sapa-129-kemenpppa",
@@ -142618,7 +144109,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "website": "https://www.rsabhk.co.id",
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rscm-jakarta",
@@ -142648,7 +144140,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "website": "https://rscm.co.id",
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsia-bunda-jakarta",
@@ -142678,7 +144171,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "website": "https://bunda.co.id",
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rspad-gatot-soebroto",
@@ -142707,7 +144201,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsup-fatmawati",
@@ -142736,7 +144231,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsup-persahabatan",
@@ -142765,7 +144261,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rspi-pondok-indah",
@@ -142794,7 +144291,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsia-kemang-medical-care",
@@ -142823,7 +144321,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rs-premier-jatinegara",
@@ -142852,7 +144351,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rs-premier-bintaro",
@@ -142881,7 +144381,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-eka-hospital-bsd",
@@ -142910,7 +144411,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-siloam-lippo-village",
@@ -142939,7 +144441,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-banten-serang",
@@ -142968,7 +144471,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rshs-bandung",
@@ -142997,7 +144501,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rskia-kota-bandung",
@@ -143026,7 +144531,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-bogor",
@@ -143055,7 +144561,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rs-pmi-bogor",
@@ -143084,7 +144591,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-gunung-jati-cirebon",
@@ -143113,7 +144621,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-soekardjo-tasikmalaya",
@@ -143142,7 +144651,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsup-kariadi-semarang",
@@ -143171,7 +144681,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsup-sardjito-yogyakarta",
@@ -143200,7 +144711,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rs-bethesda-yogyakarta",
@@ -143229,7 +144741,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rs-panti-rapih-yogyakarta",
@@ -143258,7 +144771,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-moewardi-surakarta",
@@ -143287,7 +144801,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-margono-purwokerto",
@@ -143316,7 +144831,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-soetomo-surabaya",
@@ -143345,7 +144861,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rs-unair-surabaya",
@@ -143374,7 +144891,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsia-kendangsari-surabaya",
@@ -143403,7 +144921,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-saiful-anwar-malang",
@@ -143432,7 +144951,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-soebandi-jember",
@@ -143461,7 +144981,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-jombang",
@@ -143490,7 +145011,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-zainoel-abidin-aceh",
@@ -143548,7 +145070,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsup-adam-malik-medan",
@@ -143577,7 +145100,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsia-stella-maris-medan",
@@ -143606,7 +145130,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsup-djamil-padang",
@@ -143635,7 +145160,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rs-unand-padang",
@@ -143664,7 +145190,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-arifin-achmad-pekanbaru",
@@ -143693,7 +145220,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-eka-hospital-pekanbaru",
@@ -143722,7 +145250,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsbp-batam",
@@ -143751,7 +145280,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rs-awal-bros-batam",
@@ -143780,7 +145310,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-raden-mattaher-jambi",
@@ -143809,7 +145340,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-yunus-bengkulu",
@@ -143838,7 +145370,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsup-mohammad-hoesin-palembang",
@@ -143867,7 +145400,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-pangkalpinang-babel",
@@ -143896,7 +145430,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-abdul-moeloek-lampung",
@@ -143925,7 +145460,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rs-urip-sumoharjo-lampung",
@@ -143954,7 +145490,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsup-ngoerah-sanglah-bali",
@@ -143983,7 +145520,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsia-puri-bunda-bali",
@@ -144012,7 +145550,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-bimc-kuta-bali",
@@ -144041,7 +145580,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-ntb-mataram",
@@ -144070,7 +145610,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-siloam-labuan-bajo",
@@ -144099,7 +145640,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-komodo-labuan-bajo",
@@ -144128,7 +145670,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-ben-mboi-ruteng",
@@ -144157,7 +145700,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rs-st-rafael-cancar",
@@ -144186,7 +145730,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-tc-hillers-maumere",
@@ -144215,7 +145760,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-waingapu-sumba",
@@ -144244,7 +145790,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rs-karitas-waitabula-sumba",
@@ -144273,7 +145820,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-soedarso-pontianak",
@@ -144302,7 +145850,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsia-anugerah-bunda-pontianak",
@@ -144331,7 +145880,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-doris-sylvanus-palangkaraya",
@@ -144360,7 +145910,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-ulin-banjarmasin",
@@ -144389,7 +145940,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-aws-samarinda",
@@ -144418,7 +145970,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-kanujoso-balikpapan",
@@ -144447,7 +146000,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsup-ikn-nusantara",
@@ -144476,7 +146030,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-tarakan-kaltara",
@@ -144505,7 +146060,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsup-wahidin-makassar",
@@ -144563,7 +146119,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-sulbar-mamuju",
@@ -144592,7 +146149,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-undata-palu",
@@ -144621,7 +146179,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-bahteramas-kendari",
@@ -144650,7 +146209,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-aloei-saboe-gorontalo",
@@ -144679,7 +146239,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsup-kandou-manado",
@@ -144708,7 +146269,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-haulussy-ambon",
@@ -144737,7 +146299,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rs-al-fatah-ambon",
@@ -144766,7 +146329,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-chasan-boesoirie-ternate",
@@ -144795,7 +146359,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-sele-be-solu-sorong",
@@ -144824,7 +146389,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-manokwari-papua-barat",
@@ -144853,7 +146419,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsmm-timika-papua-tengah",
@@ -144882,7 +146449,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-mimika-timika",
@@ -144911,7 +146479,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-wamena-papua-pegunungan",
@@ -144940,7 +146509,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "indo-wiki-hosp-rsud-merauke-papua-selatan",
@@ -144969,7 +146539,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-az-valleywise-phoenix",
@@ -145002,7 +146573,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Women’s & Maternity Care, Labor & Delivery & Refugee Women’s Health Clinic",
         "24/7 Obstetrical Triage & Level III NICU"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-ca-cedars-sinai-la",
@@ -145035,7 +146607,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Department of Obstetrics & Gynecology, Labor & Delivery & Guerin Children’s Level IV NICU",
         "High-Risk Maternal-Fetal Medicine & Reproductive Medicine"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-ca-zuckerberg-sfg",
@@ -145068,7 +146641,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Family Birth Center (Ward 6C), Women’s Options Center & Nurse-Midwifery",
         "24/7 Obstetrical & Gynecological Emergency Care & Rape Treatment Center"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-fl-women-in-distress-broward",
@@ -145155,7 +146729,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Family Birth Center, High-Risk Maternal-Fetal Medicine & Renée Schine Crown Level III NICU",
         "Department of Obstetrics and Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-la-ochsner-baptist-nola",
@@ -145188,7 +146763,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Perkins Women’s Pavilion, 24/7 Obstetrical Emergency, Labor & Delivery & Level IV NICU",
         "Alternative Birthing Center & High-Risk Maternal-Fetal Medicine"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-nc-safe-alliance-charlotte",
@@ -145248,7 +146824,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Labor & Delivery, High-Risk Maternal-Fetal Medicine & KiDS of NYU Level IV NICU",
         "Center for Fibroid Care, Endometriosis & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-pa-women-against-abuse-philly",
@@ -145308,7 +146885,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "High-Risk Obstetrics, Labor & Delivery & Mid-South Regional Perinatal Center",
         "Obstetrics, Gynecology & Nurse-Midwifery"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-tx-safe-alliance-austin",
@@ -145429,7 +147007,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Family Maternity Center, Eastern Virginia High-Risk Perinatal Center & Level III NICU",
         "EVMS Maternal-Fetal Medicine & Obstetrics/Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "turkey-wiki-hosp-1",
@@ -145949,7 +147528,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Adana Kadın Doğum ve Çocuk Hastalıkları Hastanesi located in Seyhan/Adana, Adana, Türkiye."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "turkey-wiki-hosp-20",
@@ -146933,7 +148513,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Medicana tüp bebek merkezi istanbul located in Istanbul, Türkiye."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "turkey-wiki-hosp-57",
@@ -147261,7 +148842,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "SSK Konya Doğumevi ve Çocuk Hastalıkları Hastanesi located in Karaman, Konya, Türkiye."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "turkey-wiki-hosp-69",
@@ -147939,7 +149521,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Dr. Zekai Tahir Burak Kadın Hastanesi located in Ankara, Türkiye. Tel: +90 312 306 50 00."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "turkey-wiki-hosp-94",
@@ -148295,7 +149878,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Dr. M. Ülker Acil Yardım Ve Travmatoloji Hastanesi located in Ankara, Türkiye."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "turkey-wiki-hosp-107",
@@ -148647,7 +150231,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "SSK Etlik Doğumevi located in Ankara, Türkiye."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "turkey-wiki-hosp-120",
@@ -148674,7 +150259,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Zübeyde Hanım Doğumevi located in Ankara, Türkiye."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "turkey-wiki-hosp-121",
@@ -151648,7 +153234,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "directionsText": {
       "en": "Ege Üniversitesi Tıp Fakültesi Doğumevi, Bornova located in İzmir, Türkiye."
     },
-    "website": "http://hastane.ege.edu.tr/"
+    "website": "http://hastane.ege.edu.tr/",
+    "offersObgyn": true
   },
   {
     "id": "turkey-wiki-hosp-237",
@@ -151675,7 +153262,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Buca Doğumevi ve Çocuk Hastalıkları Hastanesi, Buca located in İzmir, Türkiye."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "turkey-wiki-hosp-238",
@@ -151702,7 +153290,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Özel Çınarlı Kadın Doğum Hastanesi, Konak located in İzmir, Türkiye."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "turkey-wiki-hosp-239",
@@ -151864,7 +153453,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Başkent Üniversitesi Zübeyde Hanım Hastanesi, Bostanlı, Karşıyaka located in İzmir, Türkiye."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "turkey-wiki-hosp-245",

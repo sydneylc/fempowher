@@ -20,9 +20,9 @@ import {
   isRtlLanguage,
   cleanBackLabel
 } from './data/translations.js?v=429';
-import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=440';
+import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=442';
 import { AGE_SPECIFIC_ISSUES, getEducationTopicIssues } from './data/healthContent.js?v=429';
-import { fetchLiveCentersNearPoint, isInvalidFacilityName } from './data/liveOverpassDiscovery.js?v=429';
+import { fetchLiveCentersNearPoint, isInvalidFacilityName } from './data/liveOverpassDiscovery.js?v=442';
 import { getImmediateCrisisInfoForArea, getRegionalEmergencyNumberForClinic } from './data/emergencyHotlinesByArea.js?v=437';
 import {
   resolveUserNationVariables,
@@ -2711,7 +2711,7 @@ export default function App() {
                         className: 'inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-0.5 rounded-full mb-1',
                         style: { backgroundColor: '#FEACEC', color: '#9F133A'}
                       },
-                      selectedClinic.categoryBadge?.[lang] || selectedClinic.categoryBadge?.en || (isSafeHavenFacility(selectedClinic) ? '24/7 Women’s Safe Haven' : 'Hospital & OB/GYN')
+                      selectedClinic.categoryBadge?.[lang] || selectedClinic.categoryBadge?.en || (isSafeHavenFacility(selectedClinic) ? 'Women’s Safe Haven' : 'Hospital')
                     ),
                     h(
                       'h3',

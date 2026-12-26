@@ -8,17 +8,19 @@
  */
 
 // ============================================================================
-// Layer 1: Deep Global & Rural Medical / Safe-Haven Discovery
-// Combines:
-//   1. Humanitarian OpenStreetMap Team (HOTOSM / Healthsites.io) Overpass API
-//      covering urban hospitals, OB/GYN clinics, rural health posts, village
-//      dispensaries, birthing centers, midwives, community health posts,
-//      and women's safe shelters / NGO safe spaces.
-//   2. Multi-mirror Overpass failover so rural scans never fail.
-//   3. OpenStreetMap Nominatim parallel rural search fallback for remote areas.
-//   4. Strict medical/shelter validation & generic/street/restroom filtering so
-//      non-medical nodes ("No Restroom", "Mivinjeni Street", bare "Clinic")
-//      never appear on the map.
+// Layer 1: Vetted Global & Rural Hospital / OBGYN / Safe-Haven Discovery
+// Strict safety rules:
+//   1. Never query generic amenity=clinic / healthcare=clinic / healthcare=centre
+//      from OpenStreetMap (those include cosmetic medspas, Botox/laser studios,
+//      body-sculpting shops, chiropractors, dental/eye offices, IV bars, etc.).
+//   2. Only query real hospitals, birthing centers, midwives, OB/GYN specialties,
+//      rural health posts, and women's safe shelters.
+//   3. Enforce BOTH a strict negative blocklist (cosmetic/medspa/single-specialty
+//      non-OBGYN) AND a positive hospital/maternity/shelter name/tag allowlist.
+//   4. NEVER fabricate unverified claims (no invented "24/7", "Maternal/Obstetric
+//      Triage", or "Inpatient/Outpatient" bullets). Only display facts actually
+//      present in the OpenStreetMap tags, plus an honest "call ahead to confirm"
+//      notice.
 // ============================================================================
 
 const overpassCache = new Map();
@@ -33,20 +35,26 @@ const SAFE_HAVEN_REGEX =
   /shelter|safe haven|safe house|refugio|refuge|women's center|women center|woman center|maison des femmes|casa da mulher|casa de la mujer|casa abrigo|dar-ul-aman|dar ul aman|dar el-diafa|دار الأمان|دارالامان|پناہ|دستک|مركز إيواء|مركز استماع|خانه امن|بهزیستی|اورژانس اجتماعی|خانه خورشید|wassila|ciddef|crisis|sanctuary|sakhi|one stop|bharosa|aparajita|snehitha|swadhar|garima greh|wfs|frauenhaus|kvinnojour|krisesenter|centro de emergencia mujer|hifazot|gbv|domestic violence|violences femmes|baahi-koob|mirabel|panah|dastak|mahila|reabilitatsiya|реабилитац|himoya|rahmdillik|反家暴|庇护|庇護|妇女维权|婦女維權|妇联|和諧之家|風雨蘭/i;
 
 const OBGYN_RURAL_REGEX =
-  /gynaec|gynec|obstet|matern|midwife|partera|parteira|sage-femme|hebamme|dhatri|women|woman|femme|mujer|mulher|frauen|birth|natal|perinatal|перинатал|tug'ruq|tug‘ruq|tugruq|туғруқ|тугрук|роддом|родильн|таваллудхона|zayeshgah|زایشگاه|بیمارستان زنان|جامع بانوان|زنان و زایمان|مامایی|زیږنتون|نسایی ولادی|ملالی|رابعه بلخی|آشیانه صحی|زچگی|زنانہ ہسپتال|لیڈی ڈفرن|لیڈی ولنگڈن|لیڈی ریڈنگ|کوہی گوٹھ|аёллар|ayollar|женск|mère-enfant|mere-enfant|مستشفى الولادة|مستشفى النساء|نساء وتوليد|الأم والطفل|fistula|mother|mère|madre|mãe|onalik|оналик|maichin|mahila|chikitsalaya|zanana|prasuti|matru|cloudnine|motherhood|apollo cradle|la femme|fernandez|dufferin|willingdon|aitchison|kasturba|妇幼保健|妇产|妇女儿童|妇婴|产科|妇科|婦幼|婦產|lady|zan|meye/i;
+  /gynaec|gynec|obstet|matern|midwife|partera|parteira|sage-femme|hebamme|dhatri|women'?s\s*(hosp|health|clinic|care|center|centre|medical)|femme|mujer|mulher|frauenklinik|birth|natal|perinatal|перинатал|tug'ruq|tug‘ruq|tugruq|туғруқ|тугрук|роддом|родильн|таваллудхона|zayeshgah|زایشگاه|بیمارستان زنان|جامع بانوان|زنان و زایمان|مامایی|زیږنتون|نسایی ولادی|ملالی|رابعه بلخی|آشیانه صحی|زچگی|زنانہ ہسپتال|لیڈی ڈفرن|لیڈی ولنگڈن|لیڈی ریڈنگ|کوہی گوٹھ|аёллар|ayollar|женск|mère-enfant|mere-enfant|مستشفى الولادة|مستشفى النساء|نساء وتوليد|الأم والطفل|fistula|mother|mère|madre|mãe|onalik|оналик|maichin|mahila|chikitsalaya|zanana|prasuti|matru|cloudnine|motherhood|apollo cradle|la femme|fernandez|dufferin|willingdon|aitchison|kasturba|妇幼保健|妇产|妇女儿童|妇婴|产科|妇科|婦幼|婦產|doğumevi|kadın\s*doğum/i;
 
 const RURAL_CLINIC_REGEX =
-  /health post|posto de saúde|puesto de salud|centro de salud|centre de santé|dispensaire|dispensary|puskesmas|polindes|posyandu|bhu|basic health unit|rhc|rural health|chc|community health|sub-centre|sub center|subcentre|anm|asha|hwc|arogya mandir|primary health|phc|uphc|aphc|prathmik|samudayik|प्राथमिक|सामुदायिक|sadar hospital|taluka hospital|tehsil hospital|block hospital|aushadhalaya|upazila health|feldsher|фельдшер|фап|fap|qvp|қвп|ttb|ттб|tibbiyot|тиббиёт|shifoxona|шифохона|poliklinika|поликлиника|ambulatorio|амбулатор|eph|ehs|chu|polyclinique|مستوصف|وحدة صحية|خانه بهداشت|درمانگاه|مرکز بهداشت|بهداشت|卫生院|卫生室|社区卫生|klinik|clinic|zahanati|kituo cha afya/i;
+  /health post|posto de saúde|puesto de salud|centro de salud|centre de santé|dispensaire|dispensary|puskesmas|polindes|posyandu|\bbhu\b|basic health unit|\brhc\b|rural health|\bchc\b|community health|sub-centre|sub center|subcentre|arogya mandir|primary health|\bphc\b|\buphc\b|\baphc\b|prathmik|samudayik|प्राथमिक|सामुदायिक|sadar hospital|taluka hospital|tehsil hospital|block hospital|aushadhalaya|upazila health|feldsher|фельдшер|фап|\bfap\b|qvp|қвп|ttb|ттб|tibbiyot|тиббиёт|shifoxona|шифохона|poliklinika|поликлиника|ambulatorio|амбулатор|\beph\b|\behs\b|\bchu\b|polyclinique|مستوصف|وحدة صحية|خانه بهداشت|درمانگاه|مرکز بهداشت|بهداشت|卫生院|卫生室|社区卫生|zahanati|kituo cha afya/i;
 
-// Strictly reject non-medical/non-shelter tags or names (e.g., "No Restroom", toilets, salons, pharmacies, dentists, streets, hospital sub-rooms)
+// Strictly reject cosmetic medspas, body sculpting, aesthetics, retail pharmacies,
+// dental/eye/vet/chiro/rehab/psychiatric/single-specialty non-OBGYN businesses, toilets, and streets.
 const FORBIDDEN_NAME_REGEX =
-  /no\s*restroom|restroom|toilet|toilets|latrine|lavatory|urinal|\bwc\b|bathroom|washroom|public\s*convenience|choo\b|vyoo\b|salon|barber|coiffure|hairdresser|beauty\s*parl|nail\s*bar|\bspa\b|boutique|tailor|fashion|pharmacy|chemist|apotheke|farmacia|pharmacie|duka\s*la\s*dawa|drug\s*store|med\s*store|medical\s*store|veterinar|animal\s*clinic|pet\s*clinic|livestock|agrovet|dental|dentist|orthodont|optician|optical|optometr|eye\s*glass|eye\s*clinic|skin\s*clinic|dermatol|ent\s*clinic|physiotherap|chiropract|bus\s*stop|daladala|boda\s*stage|parking|car\s*wash|fuel|petrol|gas\s*station|hotel|motel|guest\s*house|hostel|lodge|restaurant|cafe|coffee|bakery|canteen|cafeteria|kitchen|laundry|bar\b|pub\b|nightclub|supermarket|grocery|butcher|hardware|funeral|morgue|mortuary|cemetery|graveyard|prison|police\s*post|admin\s*block|administration|reception|cashier|billing|accounts|security\s*gate|main\s*gate|guard\s*house|generator|incinerator|store\s*room|blood\s*bank|x-?ray|radiology|laboratory|\blab\b/i;
+  /no\s*restroom|restroom|toilet|toilets|latrine|lavatory|urinal|\bwc\b|bathroom|washroom|public\s*convenience|choo\b|vyoo\b|sculpt|med\s*spa|medspa|\bspa\b|aesthet|esthet|cosmetic|botox|filler|botulinum|injectable|laser|lipo|coolsculpt|contouring|rejuvenat|anti-?aging|\bslim\b|slimming|weight\s*loss|hair\s*transplant|hair\s*restor|plastic\s*surg|dermatol|skin\s*(care|clinic|center|centre|med|laser)|beauty|salon|barber|coiffure|hairdresser|nail\s*bar|brow\s*bar|lash\s*bar|waxing|facial|tanning|tattoo|cryo|iv\s*drip|iv\s*therap|hydration\s*(bar|lounge|clinic)|wellness\s*(bar|lounge|studio|spa)|vein\s*(clinic|center|centre|care|institut)|boutique|tailor|fashion|pharmacy|chemist|apotheke|farmacia|pharmacie|duka\s*la\s*dawa|drug\s*store|med\s*store|medical\s*store|minuteclinic|\bcvs\b|walgreens|walmart\s*health|veterinar|animal\s*(clinic|hosp)|pet\s*(clinic|hosp)|livestock|agrovet|dental|dentist|orthodont|endodont|periodont|oral\s*surg|diş\s*hast|optician|optical|optometr|ophthalm|eye\s*(glass|clinic|care|center|centre|hosp|institut|assoc|spec)|lasik|vision\s*(center|centre|care|clinic)|göz\s*hast|ögon|oftalmol|\bent\b\s*(clinic|center|hosp)|ear[,\s]+nose|physiotherap|physical\s*therap|chiropract|acupunct|massage|osteopath|podiatr|foot\s*(care|clinic|ankle)|hearing\s*(aid|center|clinic)|audiolog|speech\s*therap|sleep\s*(center|clinic|lab)|allergy\s*(clinic|center)|orthop(a|e)d(ic)?\s*(clinic|hosp|center|institut)|spine\s*(clinic|center|institut)|sports\s*med|rehab(ilitation)?\s*(hosp|center|centre|clinic)|dialysis|blood\s*bank|plasma\s*(center|donation)|x-?ray|radiolog|imaging\s*(center|centre)|mri\s*(center|scan)|scan\s*cent|patholog|\blab\b|laboratory|quest\s*diag|labcorp|psychiatr|mental\s*health\s*(hosp|clinic)|behavioral\s*health|addiction|detox|hospice|palliative|geriatr|nursing\s*home|assisted\s*living|senior\s*living|cardiol(ogy)?\s*(hosp|center|institut)|heart\s*(hosp|institut)|kalp\s*(ve|hast)|gastroenterol|chest\s*hosp|göğüs\s*hast|pulmon|urolog|prostate|nephrol|rheumat|revmatisme|neurolog(y|ical)?\s*(hosp|institut)|neurosurg|burn\s*hosp|leprosy|tuberculosis|bus\s*stop|daladala|boda\s*stage|parking|car\s*wash|fuel|petrol|gas\s*station|hotel|motel|guest\s*house|hostel|lodge|restaurant|cafe|coffee|bakery|canteen|cafeteria|kitchen|laundry|\bbar\b|\bpub\b|nightclub|supermarket|grocery|butcher|hardware|funeral|morgue|mortuary|cemetery|graveyard|prison|police\s*post|admin\s*block|administration|reception|cashier|billing|accounts|security\s*gate|main\s*gate|guard\s*house|generator|incinerator|store\s*room/i;
+
+const FORBIDDEN_SPECIALTY_REGEX =
+  /^(dermatology|plastic_surgery|cosmetic|aesthetic|dental|orthodontics|ophthalmology|optometry|orthopaedics|orthopedics|psychiatry|podiatry|chiropractic|physiotherapy|radiology|urology|cardiology|gastroenterology|oncology|otolaryngology|pulmonology|neurology|allergy|pathology|dialysis|rheumatology|geriatrics|palliative|rehabilitation|acupuncture|osteopathy|veterinary)$/i;
 
 const BARE_GENERIC_NAME_REGEX =
   /^(\s*(private|public|local|community|city|town|district|regional|general|medical|health|rural|urban|national|government|govt|new|old|main|central|st\.?|saint)?\s*(clinic|clinics|hospital|hospitals|dispensary|dispensaries|health\s*cent(er|re)|health\s*post|medical\s*cent(er|re)|medical\s*clinic|maternity|maternity\s*clinic|maternity\s*ward|maternity\s*block|labor\s*ward|labour\s*ward|delivery\s*room|doctor|doctors|doctor's\s*office|physician|health|cent(er|re)|posto\s*de\s*saúde|puesto\s*de\s*salud|centro\s*de\s*salud|centre\s*de\s*santé|klinik|klinika|zahanati|hospitali|kituo\s*cha\s*afya|polyclinic|polyclinique|dispensaire|ambulatorio|ward|wing|unit|branch|department|block|building|room|opd|ipd|ctc|rch|vct|tb\s*clinic|anc|mch|outpatient|inpatient|emergency\s*room|triage|no\s*name|unnamed|unknown|null|undefined|n\/a)(\s+[0-9a-z]{1,3})?\s*)$/i;
 
+// Positive allowlist: a live OSM pin MUST match a genuine hospital, medical center,
+// health post, maternity/OBGYN center, or women's shelter keyword (not a random brand like "SculptMe").
 const MEDICAL_OR_SHELTER_KEYWORD_REGEX =
-  /hospital|hospitali|clinic|klinik|matern|obstet|gynec|gynaec|midwife|dispensary|dispensaire|zahanati|kituo\s*cha\s*afya|health|medical|medecin|médecin|doctor|chc|phc|rhc|bhu|chu|chr|chrr|chrd|csref|cscom|csi|csme|eph|ehs|puskesmas|polyclinic|polyclinique|poliklinika|sanatorio|ambulatorio|infirmary|nursing\s*home|shelter|safe\s*haven|safe\s*house|safe\s*space|refuge|refugio|abrigo|accueil|écoute|ecoute|women|woman|femme|mulher|mujer|frauen|sakhi|one\s*stop|vonjy|unhcr|unfpa|unicef|red\s*cross|croix-rouge|crescent|msf|irc|wlac|tamwa|kivulini|wildaf|fida|marie\s*stopes|ccbrt|aga\s*khan|muhimbili|kcmc|bugando/i;
+  /hospital|hospitali|hôpital|hopital|hastane|krankenhaus|klinikum|ospedale|sjukhus|sykehus|ziekenhuis|sairaala|szpital|nemocnice|kórház|bolnitsa|больниц|роддом|перинатал|مستشفى|بیمارستان|زایشگاه|ہسپتال|अस्पताल|医院|醫院|medical\s*cent(er|re)|health\s*cent(er|re)|health\s*post|infirmary|matern|obstet|gynec|gynaec|midwife|birthing|dispensary|dispensaire|zahanati|kituo\s*cha\s*afya|\bchc\b|\bphc\b|\brhc\b|\bbhu\b|\bchu\b|\bchr\b|\bchrr\b|\bchrd\b|csref|cscom|\bcsi\b|csme|\beph\b|\behs\b|\bdhq\b|\brsud\b|puskesmas|polyclinic|polyclinique|poliklinika|sanatorio|ambulatorio|shifoxona|shelter|safe\s*haven|safe\s*house|safe\s*space|refuge|refugio|abrigo|accueil|écoute|ecoute|women'?s\s*(health|center|centre|clinic|hosp)|femme|mulher|mujer|frauenhaus|kvinnojour|krisesenter|sakhi|one\s*stop|vonjy|unhcr|unfpa|unicef|red\s*cross|croix-rouge|crescent|\bmsf\b|\birc\b|wlac|tamwa|kivulini|wildaf|fida|marie\s*stopes|planned\s*parenthood|ccbrt|aga\s*khan|muhimbili|kcmc|bugando/i;
 
 const STREET_ONLY_SUFFIX_REGEX =
   /\b(street|road|avenue|boulevard|lane|drive|highway|freeway|expressway|way|close|crescent|court|place|square|allee|allée|rue|avenida|calle|estrada|rua|barabara|mtaa|st|rd|ave|blvd)\.?$/i;
@@ -90,20 +98,20 @@ const FORBIDDEN_AMENITIES = new Set([
 export function isInvalidFacilityName(nameStr) {
   const n = String(nameStr || '').trim();
   if (!n || n.length < 4) return true;
-  if (FORBIDDEN_NAME_REGEX.test(n)) return true;
+  if (FORBIDDEN_NAME_REGEX.test(n) && !OBGYN_RURAL_REGEX.test(n) && !SAFE_HAVEN_REGEX.test(n)) {
+    return true;
+  }
   if (BARE_GENERIC_NAME_REGEX.test(n)) return true;
-  // Reject bare street/road names that do not contain any medical or shelter keyword
   if (STREET_ONLY_SUFFIX_REGEX.test(n) && !MEDICAL_OR_SHELTER_KEYWORD_REGEX.test(n)) {
     return true;
   }
-  // Reject strings that are just numbers or Plus Codes
   if (/^[0-9+\-\s.,/()]+$/.test(n) || /^[23456789CFGHJMPQRVWX]{4,8}\+[23456789CFGHJMPQRVWX]{2,5}/i.test(n)) {
     return true;
   }
   return false;
 }
 
-function resolveProperFacilityName(rawCandidate, tags = {}, regionLabel = '') {
+function resolveProperFacilityName(rawCandidate, tags = {}) {
   const candidates = [
     tags['name:en'],
     tags.name,
@@ -117,7 +125,8 @@ function resolveProperFacilityName(rawCandidate, tags = {}, regionLabel = '') {
     .map((x) => String(x || '').trim())
     .filter(Boolean);
 
-  if (FORBIDDEN_NAME_REGEX.test(candidates.join(' '))) {
+  const joinedAll = candidates.join(' ');
+  if (FORBIDDEN_NAME_REGEX.test(joinedAll) && !OBGYN_RURAL_REGEX.test(joinedAll) && !SAFE_HAVEN_REGEX.test(joinedAll)) {
     return null;
   }
 
@@ -131,17 +140,40 @@ function resolveProperFacilityName(rawCandidate, tags = {}, regionLabel = '') {
   return null;
 }
 
+function hasOnlyForbiddenSpecialities(specialityStr) {
+  const raw = String(specialityStr || '').trim();
+  if (!raw) return false;
+  const parts = raw
+    .split(/[;,]/)
+    .map((s) => s.trim().toLowerCase())
+    .filter(Boolean);
+  if (parts.length === 0) return false;
+  // Allow if general/emergency/gynaecology/obstetrics/maternity/midwifery is listed
+  if (parts.some((p) => /general|emergency|gynaec|gynec|obstet|matern|midwi|women/i.test(p))) {
+    return false;
+  }
+  return parts.every((p) => FORBIDDEN_SPECIALTY_REGEX.test(p));
+}
+
 function isValidMedicalOrShelterElement(tags = {}, osmClass = '', osmType = '') {
   if (!tags || typeof tags !== 'object') return false;
   if (tags.amenity && FORBIDDEN_AMENITIES.has(String(tags.amenity).toLowerCase())) {
     return false;
   }
+  // Reject shops, beauty/spa/leisure/tourism nodes outright
+  if (tags.shop || tags.beauty || tags.leisure || tags.tourism || tags.highway) {
+    return false;
+  }
   if (
     tags.healthcare &&
-    /^(pharmacy|dentist|optometrist|physiotherapist|psychotherapist|veterinary|laboratory|blood_donation|sample_collection|audiologist|podiatrist|speech_therapist|occupational_therapist|alternative)$/i.test(
+    /^(pharmacy|dentist|optometrist|physiotherapist|psychotherapist|veterinary|laboratory|blood_donation|sample_collection|audiologist|podiatrist|speech_therapist|occupational_therapist|alternative|rehabilitation|hospice|clinic|centre|center|doctor)$/i.test(
       String(tags.healthcare).trim()
-    )
+    ) &&
+    !/gynaec|gynec|obstet|matern|women/i.test(String(tags['healthcare:speciality'] || ''))
   ) {
+    return false;
+  }
+  if (hasOnlyForbiddenSpecialities(tags['healthcare:speciality'])) {
     return false;
   }
   if (
@@ -158,20 +190,28 @@ function isValidMedicalOrShelterElement(tags = {}, osmClass = '', osmType = '') 
   ) {
     return false;
   }
-  // If tagged with shop, highway, tourism, or leisure and no valid hospital/clinic/shelter tag, reject
-  const hasValidMedTag =
-    /^(hospital|clinic|doctors|health_post|birthing_center|midwife)$/i.test(String(tags.amenity || '')) ||
-    /^(hospital|clinic|centre|center|health_post|birthing_center|midwife|nurse|doctor)$/i.test(String(tags.healthcare || '')) ||
-    /^(gynaecology|obstetrics|maternity|women)$/i.test(String(tags['healthcare:speciality'] || '')) ||
-    /^(shelter|women|outreach|group_home)$/i.test(String(tags.social_facility || '')) ||
-    /woman|women|girl|victim|refugee|mother/i.test(String(tags['social_facility:for'] || '')) ||
-    /woman|women|girl|victim|refugee/i.test(String(tags['community_centre:for'] || ''));
 
-  if (!hasValidMedTag && (tags.shop || tags.highway || tags.tourism || tags.leisure || tags.amenity === 'toilets')) {
+  const isExplicitHospital =
+    /^hospital$/i.test(String(tags.amenity || '')) || /^hospital$/i.test(String(tags.healthcare || ''));
+  const isExplicitObgyn =
+    /^(birthing_center|midwife)$/i.test(String(tags.amenity || '')) ||
+    /^(birthing_center|midwife)$/i.test(String(tags.healthcare || '')) ||
+    /gynaec|gynec|obstet|matern|women/i.test(String(tags['healthcare:speciality'] || ''));
+  const isExplicitRuralPost =
+    /^health_post$/i.test(String(tags.amenity || '')) || /^health_post$/i.test(String(tags.healthcare || ''));
+  const isExplicitWomenShelter =
+    (/^(shelter|women)$/i.test(String(tags.social_facility || '')) &&
+      /woman|women|girl|victim|abuse|gbv|mother/i.test(
+        `${tags['social_facility:for'] || ''} ${tags.name || ''} ${tags.description || ''}`
+      )) ||
+    /woman|women|girl|victim|abuse|gbv/i.test(String(tags['community_centre:for'] || ''));
+
+  if (!isExplicitHospital && !isExplicitObgyn && !isExplicitRuralPost && !isExplicitWomenShelter) {
     return false;
   }
-  const combinedText = `${tags.name || ''} ${tags['name:en'] || ''} ${tags.description || ''} ${tags.note || ''}`;
-  if (FORBIDDEN_NAME_REGEX.test(combinedText)) {
+
+  const combinedText = `${tags.name || ''} ${tags['name:en'] || ''} ${tags.description || ''} ${tags.note || ''} ${tags.website || ''} ${tags['contact:website'] || ''}`;
+  if (FORBIDDEN_NAME_REGEX.test(combinedText) && !OBGYN_RURAL_REGEX.test(combinedText) && !SAFE_HAVEN_REGEX.test(combinedText)) {
     return false;
   }
   return true;
@@ -182,8 +222,8 @@ function classifyFacility(rawName, tags = {}) {
   const isSafeHaven =
     tags.social_facility === 'shelter' ||
     tags.social_facility === 'women' ||
-    (tags['social_facility:for'] && /woman|women|girl|victim|abuse|gbv|refugee|mother/i.test(tags['social_facility:for'])) ||
-    (tags['community_centre:for'] && /woman|women|girl|victim|refugee/i.test(tags['community_centre:for'])) ||
+    (tags['social_facility:for'] && /woman|women|girl|victim|abuse|gbv|mother/i.test(tags['social_facility:for'])) ||
+    (tags['community_centre:for'] && /woman|women|girl|victim|abuse|gbv/i.test(tags['community_centre:for'])) ||
     SAFE_HAVEN_REGEX.test(combined);
 
   if (isSafeHaven) return 'safe-haven';
@@ -191,6 +231,8 @@ function classifyFacility(rawName, tags = {}) {
   const isObgyn =
     tags.healthcare === 'midwife' ||
     tags.healthcare === 'birthing_center' ||
+    tags.amenity === 'birthing_center' ||
+    /gynaec|gynec|obstet|matern/i.test(String(tags['healthcare:speciality'] || '')) ||
     OBGYN_RURAL_REGEX.test(combined);
 
   if (isObgyn) return 'obgyn';
@@ -223,7 +265,7 @@ function extractEmbeddedPhoneAndCleanName(rawName) {
 
 function buildFacilityObject(id, cLat, cLng, rawName, tags = {}, regionLabel = 'Local Area') {
   const { cleanedName, extractedPhone } = extractEmbeddedPhoneAndCleanName(rawName);
-  const properName = resolveProperFacilityName(cleanedName, tags, regionLabel);
+  const properName = resolveProperFacilityName(cleanedName, tags);
   if (!properName || isInvalidFacilityName(properName)) {
     return null;
   }
@@ -234,9 +276,22 @@ function buildFacilityObject(id, cLat, cLng, rawName, tags = {}, regionLabel = '
   const isRuralPost =
     tags.amenity === 'health_post' ||
     tags.healthcare === 'health_post' ||
-    tags.healthcare === 'community_health_worker' ||
-    tags.healthcare === 'nurse' ||
     RURAL_CLINIC_REGEX.test(properName);
+
+  // Positive allowlist check: reject mystery brand names (like "SculptMe") that contain
+  // NO recognized hospital, medical center, health post, maternity/OBGYN, or shelter term
+  // unless OSM explicitly tagged it as a birthing center / midwife / OBGYN specialty / women's shelter.
+  const hasExplicitSpecialTag =
+    tags.healthcare === 'midwife' ||
+    tags.healthcare === 'birthing_center' ||
+    tags.amenity === 'birthing_center' ||
+    /gynaec|gynec|obstet|matern/i.test(String(tags['healthcare:speciality'] || '')) ||
+    tags.social_facility === 'shelter' ||
+    tags.social_facility === 'women';
+
+  if (!hasExplicitSpecialTag && !MEDICAL_OR_SHELTER_KEYWORD_REGEX.test(properName)) {
+    return null;
+  }
 
   const directPhone =
     tags.phone ||
@@ -254,7 +309,7 @@ function buildFacilityObject(id, cLat, cLng, rawName, tags = {}, regionLabel = '
   const website = tags.website || tags['contact:website'] || tags.url || '';
   const openHours =
     tags.opening_hours === '24/7'
-      ? 'Open 24 hours'
+      ? 'Open 24 hours (per OpenStreetMap)'
       : tags.opening_hours
       ? tags.opening_hours
       : '';
@@ -278,13 +333,46 @@ function buildFacilityObject(id, cLat, cLng, rawName, tags = {}, regionLabel = '
   const locality = cityPart || suburbPart || cleanWardSuffix(regionLabel);
   const addressText = dedupedParts.length > 0 ? dedupedParts.join(', ') : locality;
 
+  // Strictly factual badge - NEVER invent "24/7" or "Emergency" unless OSM actually tags it!
+  const hasVerifiedEmergency = String(tags.emergency || '').toLowerCase() === 'yes';
   const badgeEn = isSafeHaven
-    ? 'Women’s Safe Haven, Shelter & Protection Center'
+    ? 'Women’s Safe Haven / Support Center (OSM)'
     : isObgyn
-    ? 'OBGYN, Midwifery & Maternity Center'
+    ? 'OBGYN / Maternity Facility (OSM)'
     : isRuralPost
-    ? 'Rural Health Post, Midwife & Primary Clinic'
-    : '24/7 Hospital, Clinic & Emergency Care';
+    ? 'Health Post / Primary Clinic (OSM)'
+    : hasVerifiedEmergency
+    ? 'Hospital with Listed Emergency Dept (OSM)'
+    : 'Hospital (OpenStreetMap Listing)';
+
+  // Strictly factual service bullets from actual OSM tags ONLY - ZERO fabricated medical claims!
+  const verifiedServices = [];
+  if (hasVerifiedEmergency) {
+    verifiedServices.push('Emergency department listed in OpenStreetMap');
+  }
+  if (tags.opening_hours) {
+    verifiedServices.push(`Listed hours: ${tags.opening_hours}`);
+  }
+  if (tags['healthcare:speciality']) {
+    const cleanSpec = String(tags['healthcare:speciality'])
+      .replace(/;/g, ', ')
+      .replace(/_/g, ' ')
+      .trim();
+    if (cleanSpec) {
+      verifiedServices.push(`Listed specialty: ${cleanSpec}`);
+    }
+  }
+  if (tags.operator && String(tags.operator).trim().toLowerCase() !== properName.toLowerCase()) {
+    verifiedServices.push(`Operator: ${String(tags.operator).trim()}`);
+  }
+  if (tags.beds && /^\d+$/.test(String(tags.beds).trim())) {
+    verifiedServices.push(`Hospital beds listed: ${String(tags.beds).trim()}`);
+  }
+  verifiedServices.push(
+    isSafeHaven
+      ? 'Live OpenStreetMap listing - call ahead to confirm shelter availability and intake hours.'
+      : 'Live OpenStreetMap listing - call ahead to confirm hours, emergency care, and OB/GYN or maternity services.'
+  );
 
   return {
     id,
@@ -307,29 +395,7 @@ function buildFacilityObject(id, cLat, cLng, rawName, tags = {}, regionLabel = '
       en: addressText
     },
     services: {
-      en: isSafeHaven
-        ? [
-            'Women’s Safe Haven, Shelter & Crisis Support',
-            'Confidential Protection, Outreach & Social Assistance',
-            'Direct Maternal & Hospital Referral'
-          ]
-        : isObgyn
-        ? [
-            'Obstetrics, Gynecology, Midwifery & Safe Childbirth',
-            'Prenatal, Postpartum & Abnormal Bleeding Care',
-            'Reproductive & Menopause Health Services'
-          ]
-        : isRuralPost
-        ? [
-            'Rural Health Post, Midwife & Primary Maternal Triage',
-            'Essential Medications, Prenatal Checks & Safe Delivery Referral',
-            'Community Health Worker & Emergency Transport Link'
-          ]
-        : [
-            '24/7 Emergency Medical, Hospital & Clinic Care',
-            'Maternal, Obstetric & Acute Gynecological Triage',
-            'Inpatient & Outpatient Health Services'
-          ]
+      en: verifiedServices
     },
     directionsText: {
       en: `Located at ${addressText}. Tap Get Directions for live route & distance.`
@@ -422,22 +488,22 @@ async function fetchNominatimRuralFallback(lat, lng, radiusKm = 45, regionLabel 
 }
 
 export async function fetchLiveCentersNearPoint(lat, lng, radiusMeters = 45000, regionLabel = 'Local Area') {
-  const cacheKey = `v169:${lat.toFixed(2)},${lng.toFixed(2)},${radiusMeters}`;
+  const cacheKey = `v442:${lat.toFixed(2)},${lng.toFixed(2)},${radiusMeters}`;
   if (overpassCache.has(cacheKey)) {
     return overpassCache.get(cacheKey);
   }
 
-  // Comprehensive HOTOSM / Healthsites.io + Safe Haven query covering urban AND rural health posts
-  // Note: Never query bare ["women"="yes"] as OpenStreetMap uses that tag on public toilets/restrooms and salons!
+  // Strictly query ONLY verified hospital, birthing_center, midwife, OB/GYN specialty,
+  // rural health_post, and women's shelter tags. Never query generic amenity=clinic or
+  // healthcare=clinic/centre (which pull in medspas, Botox/laser studios, chiropractors, etc.).
   const query = `
     [out:json][timeout:12];
     (
-      nwr["amenity"~"^(hospital|clinic|health_post|birthing_center)$"](around:${radiusMeters},${lat},${lng});
-      nwr["healthcare"~"^(hospital|clinic|centre|center|health_post|birthing_center|midwife)$"](around:${radiusMeters},${lat},${lng});
-      nwr["healthcare:speciality"~"gynaecology|obstetrics|maternity|women"](around:${radiusMeters},${lat},${lng});
-      nwr["social_facility"~"^(shelter|women|outreach|group_home)$"](around:${radiusMeters},${lat},${lng});
-      nwr["social_facility:for"~"woman|women|girl|victim|refugee|mother"](around:${radiusMeters},${lat},${lng});
-      nwr["community_centre:for"~"woman|women|girl|victim|refugee"](around:${radiusMeters},${lat},${lng});
+      nwr["amenity"~"^(hospital|birthing_center|health_post)$"](around:${radiusMeters},${lat},${lng});
+      nwr["healthcare"~"^(hospital|birthing_center|midwife|health_post)$"](around:${radiusMeters},${lat},${lng});
+      nwr["healthcare:speciality"~"gynaecology|obstetrics|maternity"](around:${radiusMeters},${lat},${lng});
+      nwr["social_facility"~"^(shelter|women)$"]["social_facility:for"~"woman|women|girl|victim|abuse|gbv|mother"](around:${radiusMeters},${lat},${lng});
+      nwr["community_centre:for"~"woman|women|girl|victim|abuse|gbv"](around:${radiusMeters},${lat},${lng});
     );
     out center 120;
   `;
@@ -477,8 +543,8 @@ export async function fetchLiveCentersNearPoint(lat, lng, radiusMeters = 45000, 
       results.push(fb);
     }
 
-    // If a remote rural desert/mountain area had very few mapped clinics within radiusMeters,
-    // automatically expand the search radius to 130 km so the user ALWAYS finds the nearest rural clinic!
+    // If a remote rural area had very few mapped hospitals within radiusMeters,
+    // automatically expand the search radius to 130 km so the user finds the nearest real hospital!
     if (results.length < 3 && radiusMeters < 120000) {
       const widerResults = await fetchLiveCentersNearPoint(lat, lng, 130000, regionLabel);
       overpassCache.set(cacheKey, widerResults);

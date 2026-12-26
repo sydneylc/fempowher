@@ -19,10 +19,10 @@ import {
   resolveUserLanguageChoice1,
   isRtlLanguage,
   cleanBackLabel
-} from './data/translations.js?v=429';
-import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=442';
+} from './data/translations.js?v=444';
+import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=444';
 import { AGE_SPECIFIC_ISSUES, getEducationTopicIssues } from './data/healthContent.js?v=429';
-import { fetchLiveCentersNearPoint, isInvalidFacilityName } from './data/liveOverpassDiscovery.js?v=442';
+import { fetchLiveCentersNearPoint, isInvalidFacilityName } from './data/liveOverpassDiscovery.js?v=444';
 import { getImmediateCrisisInfoForArea, getRegionalEmergencyNumberForClinic } from './data/emergencyHotlinesByArea.js?v=437';
 import {
   resolveUserNationVariables,
@@ -858,10 +858,15 @@ export default function App() {
     return MATERNITY_NAME_REGEX.test(allNames);
   };
 
+  const isClinicFacility = (c) => {
+    if (!c || isSafeHavenFacility(c)) return false;
+    return String(c.type || '').trim().toLowerCase() === 'clinic';
+  };
+
   const isWomensHealthFacility = (c) => {
     if (!c || isSafeHavenFacility(c)) return false;
     const rawType = String(c.type || '').trim().toLowerCase();
-    return rawType === 'obgyn' || hasWomensHealthInTitle(c);
+    return rawType === 'obgyn' || Boolean(c.offersObgyn) || hasWomensHealthInTitle(c);
   };
 
   const rawSortedHospitals = allGlobalEmergencyPool
@@ -1170,7 +1175,8 @@ export default function App() {
     if (clinicFilter === 'obgyn') {
       return isWomensHealthFacility(c);
     }
-    if (clinicFilter === 'hospital') return !isSafeHavenFacility(c);
+    if (clinicFilter === 'clinic') return isClinicFacility(c);
+    if (clinicFilter === 'hospital') return !isSafeHavenFacility(c) && !isClinicFacility(c);
     return c.type === clinicFilter;
   });
 
@@ -1981,14 +1987,16 @@ export default function App() {
     filteredClinics.forEach((clinic, idx) => {
       const isSelected = selectedClinic?.id === clinic.id;
       const isSafeHaven = isSafeHavenFacility(clinic);
+      const isClinic = isClinicFacility(clinic);
       const computedSize = Math.round(sizes[idx] * 0.9 * 10) / 10;
       const sizePx = isSelected ? Math.max(22, computedSize + 6) : Math.max(6.0, computedSize);
       const anchorPx = sizePx / 2;
 
       const renderLatLng = map.unproject([pts[idx].x, pts[idx].y], currentZoom);
 
-      // Hand-drawn style SVG Red Cross = Hospitals & OBGYN Centers (no white outline)
-      // Hand-drawn style SVG Small Heart = Women Safe Havens (no white outline)
+      // Hand-drawn style SVG Red Cross = Hospitals (#E30B52) & Clinics/Health Centers (darker bright red #8F0019)
+      // Hand-drawn style SVG Small Heart = Women Safe Havens (#CF366C)
+      const crossFill = isClinic ? '#8F0019' : '#E30B52';
       const pinHtml = isSafeHaven
         ? `<div class="fempowher-map-pin-inner" style="width:${sizePx}px;height:${sizePx}px;display:flex;align-items:center;justify-content:center;cursor:pointer;">
             <svg viewBox="0 0 32 32" width="${sizePx}" height="${sizePx}" style="display:block;overflow:visible;">
@@ -1997,7 +2005,7 @@ export default function App() {
           </div>`
         : `<div class="fempowher-map-pin-inner" style="width:${sizePx}px;height:${sizePx}px;display:flex;align-items:center;justify-content:center;cursor:pointer;">
             <svg viewBox="0 0 32 32" width="${sizePx}" height="${sizePx}" style="display:block;overflow:visible;">
-              <path d="M11.2 2.8 L20.8 3.1 L20.6 11.4 L29.2 11.7 L29.4 20.8 L20.5 20.6 L20.7 29.2 L11.1 29.1 L11.3 20.5 L2.8 20.7 L2.6 11.3 L11.4 11.2 Z" fill="#E30B52"/>
+              <path d="M11.2 2.8 L20.8 3.1 L20.6 11.4 L29.2 11.7 L29.4 20.8 L20.5 20.6 L20.7 29.2 L11.1 29.1 L11.3 20.5 L2.8 20.7 L2.6 11.3 L11.4 11.2 Z" fill="${crossFill}"/>
             </svg>
           </div>`;
 
@@ -2590,7 +2598,7 @@ export default function App() {
                 })()
               )
             ),
-            // Second Row: 4 filter options centered below the title
+            // Second Row: 5 filter options centered below the title
             h(
               'div',
               { className: 'flex items-center justify-center gap-2 overflow-x-auto py-0.5 flex-wrap' },
@@ -2598,7 +2606,8 @@ export default function App() {
                 { id: 'all', label: t.filterAll },
                 { id: 'safe-haven', label: t.filterSafeHaven },
                 { id: 'obgyn', label: t.filterObgyn },
-                { id: 'hospital', label: t.filterHospital }
+                { id: 'hospital', label: t.filterHospital },
+                { id: 'clinic', label: t.filterClinics || 'Clinics & Healthcare Centers' }
               ].map((f) =>
                 h(
                   'button',
@@ -2706,14 +2715,6 @@ export default function App() {
                     'div',
                     null,
                     h(
-                      'span',
-                      {
-                        className: 'inline-block text-[11px] font-bold uppercase tracking-wide px-2.5 py-0.5 rounded-full mb-1',
-                        style: { backgroundColor: '#FEACEC', color: '#9F133A'}
-                      },
-                      selectedClinic.categoryBadge?.[lang] || selectedClinic.categoryBadge?.en || (isSafeHavenFacility(selectedClinic) ? 'Women’s Safe Haven' : 'Hospital')
-                    ),
-                    h(
                       'h3',
                       { className: 'text-base sm:text-lg font-extrabold leading-snug', style: { color: '#9F133A'} },
                       cleanTitle,
@@ -2809,7 +2810,9 @@ export default function App() {
                     { className: 'space-y-1'},
                     (selectedClinic.services?.[lang] || selectedClinic.services?.en || (Array.isArray(selectedClinic.services) ? selectedClinic.services : [])).map((srv, idx) => {
                       const enSrv = selectedClinic.services?.en?.[idx] || '';
-                      const isFemaleHealthLine = MATERNITY_NAME_REGEX.test(`${srv || ''} ${enSrv}`);
+                      const combinedSrv = `${srv || ''} ${enSrv}`;
+                      const isDisclaimerLine = /call ahead|not yet verified|not individually verified|does not|not an ob|unverified|confirm/i.test(combinedSrv);
+                      const isFemaleHealthLine = !isDisclaimerLine && MATERNITY_NAME_REGEX.test(combinedSrv);
                       return h(
                         'li',
                         { key: idx, className: 'text-xs flex items-center gap-1.5 font-bold', style: { color: '#9F133A'} },

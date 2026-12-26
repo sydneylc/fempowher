@@ -228,6 +228,9 @@ function classifyFacility(rawName, tags = {}) {
 
   if (isSafeHaven) return 'safe-haven';
 
+  const isExplicitHospitalTag =
+    /^hospital$/i.test(String(tags.amenity || '')) || /^hospital$/i.test(String(tags.healthcare || ''));
+
   const isObgyn =
     tags.healthcare === 'midwife' ||
     tags.healthcare === 'birthing_center' ||
@@ -235,6 +238,12 @@ function classifyFacility(rawName, tags = {}) {
     /gynaec|gynec|obstet|matern/i.test(String(tags['healthcare:speciality'] || '')) ||
     OBGYN_RURAL_REGEX.test(combined);
 
+  // Non-hospital OBGYN clinics, birthing centers, midwives, and rural health posts are classified as 'clinic'
+  if (!isExplicitHospitalTag) {
+    if (isObgyn || tags.amenity === 'health_post' || tags.healthcare === 'health_post' || RURAL_CLINIC_REGEX.test(rawName)) {
+      return 'clinic';
+    }
+  }
   if (isObgyn) return 'obgyn';
   return 'hospital';
 }
@@ -272,7 +281,14 @@ function buildFacilityObject(id, cLat, cLng, rawName, tags = {}, regionLabel = '
 
   const facilityType = classifyFacility(properName, tags);
   const isSafeHaven = facilityType === 'safe-haven';
-  const isObgyn = facilityType === 'obgyn';
+  const isClinic = facilityType === 'clinic';
+  const isObgyn =
+    facilityType === 'obgyn' ||
+    tags.healthcare === 'midwife' ||
+    tags.healthcare === 'birthing_center' ||
+    tags.amenity === 'birthing_center' ||
+    /gynaec|gynec|obstet|matern/i.test(String(tags['healthcare:speciality'] || '')) ||
+    OBGYN_RURAL_REGEX.test(properName);
   const isRuralPost =
     tags.amenity === 'health_post' ||
     tags.healthcare === 'health_post' ||
@@ -378,6 +394,7 @@ function buildFacilityObject(id, cLat, cLng, rawName, tags = {}, regionLabel = '
     id,
     regionDistrict: locality,
     type: facilityType,
+    offersObgyn: isObgyn,
     lat: cLat,
     lng: cLng,
     name: {
@@ -488,7 +505,7 @@ async function fetchNominatimRuralFallback(lat, lng, radiusKm = 45, regionLabel 
 }
 
 export async function fetchLiveCentersNearPoint(lat, lng, radiusMeters = 45000, regionLabel = 'Local Area') {
-  const cacheKey = `v442:${lat.toFixed(2)},${lng.toFixed(2)},${radiusMeters}`;
+  const cacheKey = `v444:${lat.toFixed(2)},${lng.toFixed(2)},${radiusMeters}`;
   if (overpassCache.has(cacheKey)) {
     return overpassCache.get(cacheKey);
   }

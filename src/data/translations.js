@@ -1093,7 +1093,7 @@ export const UI_TEXT = {
     filterObgyn: 'OBGYN & Maternity',
     filterSafeHaven: 'Women Safe Havens',
     filterHospital: 'Hospitals',
-    filterClinics: 'Clinics',
+    filterClinics: 'Clinics & Healthcare Centers',
     directionsBtn: 'Get Directions',
     callClinicBtn: 'Call Clinic',
     listenAudioBtn: 'Listen Aloud (Audio Guide)',

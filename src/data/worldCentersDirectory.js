@@ -8,7 +8,7 @@
  */
 
 // Global Women's Safe Havens, Maternity & OB/GYN Hospitals Directory
-// Total Verified Individual Global & Rural Centers: 5627
+// Total Verified Individual Global & Rural Centers: 5625
 export const WORLD_CENTERS_DIRECTORY = [
   {
     "id": "world-hosp-1",
@@ -16942,60 +16942,6 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Women’s Safe Haven serving Phnom Penh, Cambodia. Call 119 / 1288 for 24/7 safe intake."
-    }
-  },
-  {
-    "id": "world-hosp-185",
-    "regionDistrict": "Hanoi / Ho Chi Minh City, Vietnam",
-    "type": "hospital",
-    "lat": 21.028,
-    "lng": 105.854,
-    "name": {
-      "en": "National Hospital of Obstetrics and Gynecology Hanoi (Hanoi / Ho Chi Minh City, Vietnam)"
-    },
-    "categoryBadge": {
-      "en": "Women’s / Maternity Facility"
-    },
-    "phone": "+84 28 369 4356",
-    "emergencyHotline": "115 / 1900-969680",
-    "address": {
-      "en": "Hanoi / Ho Chi Minh City, Vietnam"
-    },
-    "services": {
-      "en": [
-        "Women’s Health, Maternity & OB/GYN Facility",
-        "Call ahead to confirm current hours, emergency intake, and available services."
-      ]
-    },
-    "directionsText": {
-      "en": "Main Women’s & Maternity Hospital serving Hanoi / Ho Chi Minh City, Vietnam. Tap Get Directions for route."
-    }
-  },
-  {
-    "id": "world-safe-185",
-    "regionDistrict": "Hanoi / Ho Chi Minh City, Vietnam",
-    "type": "safe-haven",
-    "lat": 21.0305,
-    "lng": 105.8515,
-    "name": {
-      "en": "Peace House Shelter (Ngôi Nhà Bình Yên) for Women (Hanoi / Ho Chi Minh City, Vietnam)"
-    },
-    "categoryBadge": {
-      "en": "Women’s Safe Haven"
-    },
-    "phone": "+84 28 267 3840",
-    "emergencyHotline": "115 / 1900-969680",
-    "address": {
-      "en": "Hanoi / Ho Chi Minh City, Vietnam"
-    },
-    "services": {
-      "en": [
-        "Women’s Safe Haven / Support Center",
-        "Call ahead to confirm shelter availability, intake hours, and current services."
-      ]
-    },
-    "directionsText": {
-      "en": "Women’s Safe Haven serving Hanoi / Ho Chi Minh City, Vietnam. Call 115 / 1900-969680 for 24/7 safe intake."
     }
   },
   {
@@ -72056,10 +72002,10 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "lila-hosp-1838",
-    "regionDistrict": "Hanoi & Ho Chi Minh City, Vietnam",
+    "regionDistrict": "Hanoi, Vietnam",
     "type": "hospital",
-    "lat": 21.0258,
-    "lng": 105.8469,
+    "lat": 21.027,
+    "lng": 105.8453,
     "name": {
       "en": "National Hospital of Obstetrics and Gynecology Hanoi (Bệnh viện Phụ sản Trung ương)"
     },
@@ -72069,7 +72015,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "+84 24 3825 2161",
     "emergencyHotline": "1900 969 680 (Peace House Shelter 24/7 Toll-Free Hotline Vietnam)",
     "address": {
-      "en": "Hanoi & Ho Chi Minh City, Vietnam"
+      "en": "43 Tràng Thi Street, Hàng Bông Ward, Hoàn Kiếm District, Hanoi, Vietnam"
     },
     "services": {
       "en": [
@@ -72078,62 +72024,66 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (National Hospital of Obstetrics and Gynecology Hanoi (Bệnh viện Phụ sản Trung ương)) serving Hanoi & Ho Chi Minh City, Vietnam. Tap Get Directions for route."
+      "en": "Located at 43 Tràng Thi Street, Hàng Bông Ward, Hoàn Kiếm District, Hanoi, Vietnam. Tel: +84 24 3825 2161. Tap Get Directions for live route & distance."
     }
   },
   {
     "id": "lila-hosp-1838-u2",
-    "regionDistrict": "Hanoi & Ho Chi Minh City, Vietnam",
+    "regionDistrict": "Ho Chi Minh City, Vietnam",
     "type": "hospital",
-    "lat": 21.0283,
-    "lng": 105.8494,
+    "lat": 10.7685,
+    "lng": 106.6836,
     "name": {
-      "en": "Từ Dũ Maternity Hospital HCMC"
+      "en": "Từ Dũ Maternity Hospital (Ho Chi Minh City)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
     },
-    "phone": "",
+    "phone": "+84 28 3952 6568",
     "emergencyHotline": "1900 969 680 (Peace House Shelter 24/7 Toll-Free Hotline Vietnam)",
     "address": {
-      "en": "Hanoi & Ho Chi Minh City, Vietnam"
+      "en": "284 Cống Quỳnh, Bến Thành, Hồ Chí Minh 700000, Vietnam"
     },
     "services": {
       "en": [
-        "Women’s Health, Maternity & OB/GYN Facility",
-        "Call ahead to confirm current hours, emergency intake, and available services."
+        "Hours: Open 24 hours",
+        "Call ahead to confirm current emergency intake and available services.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Từ Dũ Maternity Hospital HCMC) serving Hanoi & Ho Chi Minh City, Vietnam. Tap Get Directions for route."
-    }
+      "en": "Located at 284 Cống Quỳnh, Bến Thành, Hồ Chí Minh 700000, Vietnam. Tel: +84 28 3952 6568. Tap Get Directions for live route & distance."
+    },
+    "openHours": "Open 24 hours"
   },
   {
     "id": "lila-safe-1838",
-    "regionDistrict": "Hanoi & Ho Chi Minh City, Vietnam",
+    "regionDistrict": "Hanoi, Vietnam",
     "type": "safe-haven",
-    "lat": 21.0283,
-    "lng": 105.8444,
+    "lat": 21.0419,
+    "lng": 105.829,
     "name": {
       "en": "Ngôi Nhà Bình Yên (Peace House Shelter, Center for Women and Development CWD)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
     },
-    "phone": "+84 28 677 8917",
+    "phone": "1900 96 96 80",
     "emergencyHotline": "1900 969 680 (Peace House Shelter 24/7 Toll-Free Hotline Vietnam)",
     "address": {
-      "en": "Hanoi & Ho Chi Minh City, Vietnam"
+      "en": "20 Thụy Khuê Street, Tây Hồ District, Hanoi, Vietnam (shelter locations kept confidential)"
     },
     "services": {
       "en": [
+        "Hours: Open 24 hours",
         "Women’s Safe Haven / Support Center",
         "Call ahead to confirm shelter availability, intake hours, and current services."
       ]
     },
     "directionsText": {
-      "en": "Verified Women’s Safe Haven serving Hanoi & Ho Chi Minh City, Vietnam. Call 1900 969 680 (Peace House Shelter 24/7 Toll-Free Hotline Vietnam) for 24/7 confidential support."
-    }
+      "en": "Office at 20 Thụy Khuê Street, Tây Hồ District, Hanoi, Vietnam. Tel: 1900 96 96 80. Tap Get Directions for live route & distance."
+    },
+    "openHours": "Open 24 hours"
   },
   {
     "id": "lila-hosp-1839",

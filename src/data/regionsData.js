@@ -8,7 +8,7 @@
  */
 
 // Regions, Upazila District Polygons (matching the Cox's Bazar sketch), Women's Safe Havens, OB/GYN Clinics, Emergency Contacts & Public Health News
-import { WORLD_CENTERS_DIRECTORY } from './worldCentersDirectory.js?v=447';
+import { WORLD_CENTERS_DIRECTORY } from './worldCentersDirectory.js?v=452';
 
 export const FEATURED_REGIONS = [
   {
@@ -335,7 +335,7 @@ export const CLINICS_BY_REGION = {
       lat: 4.589,
       lng: -74.083,
       name: {
-        en: 'Instituto Materno Infantil — Women & Maternity Hospital (Bogotá)'
+        en: 'Instituto Materno Infantil, Women & Maternity Hospital (Bogotá)'
       },
       categoryBadge: {
         en: '24/7 Public Maternity & OB/GYN Hospital'
@@ -363,7 +363,7 @@ export const CLINICS_BY_REGION = {
       lat: -23.541,
       lng: -46.631,
       name: {
-        en: 'Casa da Mulher Brasileira — 24/7 Women’s Safe Haven (São Paulo)'
+        en: 'Casa da Mulher Brasileira, 24/7 Women’s Safe Haven (São Paulo)'
       },
       categoryBadge: {
         en: 'Women Safe Haven & Domestic Abuse Sanctuary'
@@ -391,7 +391,7 @@ export const CLINICS_BY_REGION = {
       lat: 51.5246,
       lng: -0.1366,
       name: {
-        en: 'Elizabeth Garrett Anderson Wing — Women’s Hospital (UCLH, London)'
+        en: 'Elizabeth Garrett Anderson Wing, Women’s Hospital (UCLH, London)'
       },
       categoryBadge: {
         en: '24/7 NHS Maternity & Emergency Gynaecology Hospital'
@@ -419,7 +419,7 @@ export const CLINICS_BY_REGION = {
       lat: 48.869,
       lng: 2.389,
       name: {
-        en: 'La Maison des Femmes — Safe Haven & Reproductive Care (Paris / Saint-Denis)'
+        en: 'La Maison des Femmes, Safe Haven & Reproductive Care (Paris / Saint-Denis)'
       },
       categoryBadge: {
         en: 'Women Safe Haven, Shelter & OB/GYN Care'
@@ -447,7 +447,7 @@ export const CLINICS_BY_REGION = {
       lat: 13.506,
       lng: 39.462,
       name: {
-        en: 'Ayder Comprehensive Specialized Hospital — Maternity & Fistula Ward (Mekelle, Tigray)'
+        en: 'Ayder Comprehensive Specialized Hospital, Maternity & Fistula Ward (Mekelle, Tigray)'
       },
       categoryBadge: {
         en: '24/7 OB/GYN Hospital (Tigrinya / Amharic / Afar)'
@@ -503,7 +503,7 @@ export const CLINICS_BY_REGION = {
       lat: -1.295,
       lng: 36.784,
       name: {
-        en: 'Nairobi Women’s Hospital — Gender Violence Recovery Centre & Safe Haven (Nairobi)'
+        en: 'Nairobi Women’s Hospital, Gender Violence Recovery Centre & Safe Haven (Nairobi)'
       },
       categoryBadge: {
         en: '24/7 Free Women Safe Haven & Trauma Center'
@@ -531,7 +531,7 @@ export const CLINICS_BY_REGION = {
       lat: -2.528,
       lng: 28.861,
       name: {
-        en: 'Panzi Hospital & Foundation — Women’s Healing & Safe Haven (Bukavu / East DRC)'
+        en: 'Panzi Hospital & Foundation, Women’s Healing & Safe Haven (Bukavu / East DRC)'
       },
       categoryBadge: {
         en: 'World-Renowned OB/GYN, Fistula & Survivor Hospital'
@@ -559,7 +559,7 @@ export const CLINICS_BY_REGION = {
       lat: 6.591,
       lng: 3.342,
       name: {
-        en: 'The Mirabel Centre — Women’s Sexual Assault & Domestic Crisis Safe Haven (Lagos)'
+        en: 'The Mirabel Centre, Women’s Sexual Assault & Domestic Crisis Safe Haven (Lagos)'
       },
       categoryBadge: {
         en: 'Women Safe Haven & Medical Crisis Center'
@@ -699,7 +699,7 @@ export const CLINICS_BY_REGION = {
       lat: 14.578,
       lng: 120.985,
       name: {
-        en: 'Philippine General Hospital — OB/GYN & Women’s Desk Protection Unit (Manila)'
+        en: 'Philippine General Hospital, OB/GYN & Women’s Desk Protection Unit (Manila)'
       },
       categoryBadge: {
         en: '24/7 National OB/GYN Hospital & Pink Room Safe Haven'
@@ -793,7 +793,7 @@ export const CLINICS_BY_REGION = {
       lng: 92.132,
       name: {
         en: 'HOPE Foundation Field Hospital for Women & Fistula Center (Ramu)',
-        rhg: 'HOPE Meyeá Haspatal — Ramu (Daktor meyeá bemarior)',
+        rhg: 'HOPE Meyeá Haspatal, Ramu (Daktor meyeá bemarior)',
         bn: 'হোপ ফাউন্ডেশন নারী ও ফিস্টুলা হাসপাতাল (রামু)',
         so: 'Isbitaalka Haweenka ee HOPE Foundation (Ramu)'},
       categoryBadge: {
@@ -827,8 +827,8 @@ export const CLINICS_BY_REGION = {
       lat: 21.442,
       lng: 91.976,
       name: {
-        en: "Cox's Bazar 250-Bed District Sadar Hospital — OB/GYN & One-Stop Crisis Center",
-        rhg: "Cox's Bazar Boro Sadar Haspatal — Daktor meyeá (𐴑𐴡𐴑𐴏𐴁𐴝𐴎𐴝𐴌 𐴏𐴡𐴊𐴡𐴌 𐴇𐴝𐴏𐴉𐴝𐴃𐴝𐴓)",
+        en: "Cox's Bazar 250-Bed District Sadar Hospital, OB/GYN & One-Stop Crisis Center",
+        rhg: "Cox's Bazar Boro Sadar Haspatal, Daktor meyeá (𐴑𐴡𐴑𐴏𐴁𐴝𐴎𐴝𐴌 𐴏𐴡𐴊𐴡𐴌 𐴇𐴝𐴏𐴉𐴝𐴃𐴝𐴓)",
         bn: 'কক্সবাজার ২৫০ শয্যা জেলা সদর হাসপাতাল (গাইনি ও ওয়ান-স্টপ ক্রাইসিস সেন্টার)',
         so: "Isbitaalka Guud ee Degmada Cox's Bazar (Qaybta Haweenka)"},
       categoryBadge: {
@@ -1088,7 +1088,7 @@ export const CLINICS_BY_REGION = {
       name: {
         en: 'Dhaka Medical College OB/GYN & One-Stop Crisis Center',
         rhg: 'Dhaka Boro Medical Haspatal (Daktor meyeá)',
-        bn: 'ঢাকা মেডিকেল কলেজ হাসপাতাল — গাইনি ও ওয়ান-স্টপ ক্রাইসিস সেন্টার',
+        bn: 'ঢাকা মেডিকেল কলেজ হাসপাতাল, গাইনি ও ওয়ান-স্টপ ক্রাইসিস সেন্টার',
         so: 'Isbitaalka Caafimaadka ee Dhaka (OB/GYN)'},
       categoryBadge: {
         en: '24/7 National OB/GYN & Safe Haven',
@@ -1129,9 +1129,9 @@ export const PUBLIC_HEALTH_NEWS = {
       icon: '',
       title: {
         en: 'Stay Safe from Cholera (Acute Watery Diarrhea) in Ukhia, Ramu & Cox’s Bazar',
-        rhg: 'Olai-Bibi (Cholera / পাতলা পায়খানা) হতুন হিফাজত থাকো — Ukhia ও Cox’s Bazar',
-        bn: 'কলেরা ও ডায়রিয়া থেকে নিরাপদ থাকুন — উখিয়া, রামু ও কক্সবাজার সতর্কতা',
-        so: 'Ka digtoonow Daacuunka (Cholera) — Biyaha karkari'},
+        rhg: 'Olai-Bibi (Cholera / পাতলা পায়খানা) হতুন হিফাজত থাকো, Ukhia ও Cox’s Bazar',
+        bn: 'কলেরা ও ডায়রিয়া থেকে নিরাপদ থাকুন, উখিয়া, রামু ও কক্সবাজার সতর্কতা',
+        so: 'Ka digtoonow Daacuunka (Cholera), Biyaha karkari'},
       summary: {
         en: 'Heavy rains have affected tube-wells in Ukhia & Ramu. Always boil drinking water or use Aquatabs. Free Oral Rehydration Salts (ORS) and safe maternal hydration stations are open 24/7 at all red-pin Women Safe Havens on your map.',
         rhg: 'বর্ষার পানিত টিউবওয়েল নষ্ট অইয়ে। সবসময় ফানি ফুডাই (Boil গরি) খাইবা অথবা Aquatabs দিবা। পেট নামিলে বা গর্ভবতী মা-বইনদের পাতলা পায়খানা অইলে সাথে সাথে ORS খাইবা আর ম্যাপের লাল ফোঁটা (Red Pin) হাসপাতালে যাইবা।',
@@ -1149,9 +1149,9 @@ export const PUBLIC_HEALTH_NEWS = {
       date: 'This Week • Free Service',
       icon: '',
       title: {
-        en: 'Free Mobile Female Doctors & Abnormal Bleeding Screening in Camps 1–18 & Chakaria',
-        rhg: 'ফ্রি মেইয়্যা দাক্তর (Daktor meyeá) ও বেশি লউ (Bleeding) পরার পরীক্ষা — Camp 1–18',
-        bn: 'ক্যাম্প ১–১৮ ও চকরিয়ায় বিনামূল্যে মহিলা ডাক্তার ও জরায়ু পরীক্ষা',
+        en: 'Free Mobile Female Doctors & Abnormal Bleeding Screening in Camps 1-18 & Chakaria',
+        rhg: 'ফ্রি মেইয়্যা দাক্তর (Daktor meyeá) ও বেশি লউ (Bleeding) পরার পরীক্ষা, Camp 1-18',
+        bn: 'ক্যাম্প ১-১৮ ও চকরিয়ায় বিনামূল্যে মহিলা ডাক্তার ও জরায়ু পরীক্ষা',
         so: 'Dhakhaatiir dumar oo wareega oo bilaash ah'},
       summary: {
         en: 'UNFPA & HOPE female midwives are providing private anemia checks, clean menstrual kits, and ultrasound screenings for women of all ages (including elders 50+ experiencing post-menopausal bleeding).',
@@ -1173,9 +1173,9 @@ export const PUBLIC_HEALTH_NEWS = {
       icon: '',
       title: {
         en: 'Stay Safe from Cholera (Daacuun) & Safe Water Distribution in Mogadishu',
-        rhg: 'Cholera Hifazot — Mogadishu',
+        rhg: 'Cholera Hifazot, Mogadishu',
         bn: 'মোগাদিশুতে কলেরা সতর্কতা ও নিরাপদ পানি বিতরণ',
-        so: 'Ka Badbaad Daacuunka (Cholera) — Biyo Nadiif ah & ORS Bilaash ah Gudaha Muqdisho'},
+        so: 'Ka Badbaad Daacuunka (Cholera), Biyo Nadiif ah & ORS Bilaash ah Gudaha Muqdisho'},
       summary: {
         en: 'Clean chlorinated water points and maternal Oral Rehydration corners are open at Banadir Hospital and Hodan Safe Haven. Boil all water before drinking.',
         rhg: 'Banadir Haspatal-ot saaf fani ar ORS paiba.',

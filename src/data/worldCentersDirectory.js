@@ -17,7 +17,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.336,
     "lng": -71.1072,
     "name": {
-      "en": "Brigham and Women’s Hospital (Main Campus — Boston)"
+      "en": "Brigham and Women’s Hospital (Main Campus, Boston)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -34,7 +34,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Brigham and Women’s Hospital (Main Campus — Boston) at 75 Francis Street, Longwood Medical Area, Boston, MA 02115, United States. Tel: +1 617-732-5500 / OB-GYN: +1 617-732-4208."
+      "en": "Brigham and Women’s Hospital (Main Campus, Boston) at 75 Francis Street, Longwood Medical Area, Boston, MA 02115, United States. Tel: +1 617-732-5500 / OB-GYN: +1 617-732-4208."
     },
     "pertinentCenters": {
       "en": [
@@ -289,7 +289,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.2775,
     "lng": -71.7621,
     "name": {
-      "en": "UMass Memorial Medical Center (Memorial Campus — Worcester)"
+      "en": "UMass Memorial Medical Center (Memorial Campus, Worcester)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -306,7 +306,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "UMass Memorial Medical Center (Memorial Campus — Worcester) at 119 Belmont Street, Worcester, MA 01605, United States. Tel: +1 508-334-1000 / Maternity: +1 508-334-6678."
+      "en": "UMass Memorial Medical Center (Memorial Campus, Worcester) at 119 Belmont Street, Worcester, MA 01605, United States. Tel: +1 508-334-1000 / Maternity: +1 508-334-6678."
     },
     "pertinentCenters": {
       "en": [
@@ -356,7 +356,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.33409,
     "lng": -71.0769,
     "name": {
-      "en": "Rosie’s Place (Women’s Sanctuary & Shelter — Boston)"
+      "en": "Rosie’s Place (Women’s Sanctuary & Shelter, Boston)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -373,7 +373,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Rosie’s Place (Women’s Sanctuary & Shelter — Boston) at 889 Harrison Avenue, South End, Boston, MA 02118, United States. Tel: +1 617-442-9322."
+      "en": "Rosie’s Place (Women’s Sanctuary & Shelter, Boston) at 889 Harrison Avenue, South End, Boston, MA 02118, United States. Tel: +1 617-442-9322."
     }
   },
   {
@@ -464,7 +464,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.3095,
     "lng": -71.0645,
     "name": {
-      "en": "Missionaries of Charity — Queen of Peace Women’s Shelter (Dorchester)"
+      "en": "Missionaries of Charity, Queen of Peace Women’s Shelter (Dorchester)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -481,7 +481,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Missionaries of Charity — Queen of Peace Women’s Shelter (Dorchester) at 401 Quincy Street, Dorchester, Boston, MA 02125, United States. Tel: +1 617-288-4182."
+      "en": "Missionaries of Charity, Queen of Peace Women’s Shelter (Dorchester) at 401 Quincy Street, Dorchester, Boston, MA 02125, United States. Tel: +1 617-288-4182."
     }
   },
   {
@@ -491,7 +491,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.3905,
     "lng": -71.0003,
     "name": {
-      "en": "Ruth’s Way for Women (Women’s Recovery & Halfway House — East Boston)"
+      "en": "Ruth’s Way for Women (Women’s Recovery & Halfway House, East Boston)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -545,7 +545,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.3802,
     "lng": -71.0954,
     "name": {
-      "en": "St. Patrick’s Women’s Shelter (Catholic Charities — Somerville)"
+      "en": "St. Patrick’s Women’s Shelter (Catholic Charities, Somerville)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -562,7 +562,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "St. Patrick’s Women’s Shelter (Catholic Charities — Somerville) at 270 Washington Street, Somerville, MA 02143, United States. Tel: +1 617-628-3015."
+      "en": "St. Patrick’s Women’s Shelter (Catholic Charities, Somerville) at 270 Washington Street, Somerville, MA 02143, United States. Tel: +1 617-628-3015."
     }
   },
   {
@@ -599,7 +599,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.2618,
     "lng": -71.8038,
     "name": {
-      "en": "YWCA Central Massachusetts — Daybreak Domestic Violence Services (Worcester)"
+      "en": "YWCA Central Massachusetts, Daybreak Domestic Violence Services (Worcester)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -616,7 +616,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "YWCA Central Massachusetts — Daybreak Domestic Violence Services (Worcester) at 1 Salem Square, Worcester, MA 01608, United States. Tel: +1 508-755-9030 (24/7 Helpline) / +1 508-767-2505."
+      "en": "YWCA Central Massachusetts, Daybreak Domestic Violence Services (Worcester) at 1 Salem Square, Worcester, MA 01608, United States. Tel: +1 508-755-9030 (24/7 Helpline) / +1 508-767-2505."
     }
   },
   {
@@ -626,7 +626,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 41.6356,
     "lng": -70.9289,
     "name": {
-      "en": "The Women’s Center (Domestic Abuse & Crisis Treatment Center — New Bedford)"
+      "en": "The Women’s Center (Domestic Abuse & Crisis Treatment Center, New Bedford)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -643,7 +643,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "The Women’s Center (Domestic Abuse & Crisis Treatment Center — New Bedford) at 405 County Street, New Bedford, MA 02740, United States. Tel: +1 508-996-3343 / 24-Hr Hotline: +1 508-999-6636."
+      "en": "The Women’s Center (Domestic Abuse & Crisis Treatment Center, New Bedford) at 405 County Street, New Bedford, MA 02740, United States. Tel: +1 508-996-3343 / 24-Hr Hotline: +1 508-999-6636."
     }
   },
   {
@@ -977,7 +977,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -34.5884,
     "lng": -58.4258,
     "name": {
-      "en": "Casa del Encuentro — Centro de Asistencia y Orientación a la Mujer"
+      "en": "Casa del Encuentro, Centro de Asistencia y Orientación a la Mujer"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -1143,7 +1143,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -32.9442,
     "lng": -60.6512,
     "name": {
-      "en": "Maternidad Martin — CEMAR Rosario"
+      "en": "Maternidad Martin, CEMAR Rosario"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -1253,7 +1253,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 3.4516,
     "lng": -76.532,
     "name": {
-      "en": "Casa Matria — Centro de Atención para las Mujeres Cali"
+      "en": "Casa Matria, Centro de Atención para las Mujeres Cali"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -1334,7 +1334,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 4.5892,
     "lng": -74.0842,
     "name": {
-      "en": "Instituto Materno Infantil — Hospital Universitario San Juan de Dios"
+      "en": "Instituto Materno Infantil, Hospital Universitario San Juan de Dios"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -1670,7 +1670,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -34.9048,
     "lng": -56.1884,
     "name": {
-      "en": "Instituto Nacional de las Mujeres (Inmujeres MIDES) — Servicio de Atención"
+      "en": "Instituto Nacional de las Mujeres (Inmujeres MIDES), Servicio de Atención"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -1888,7 +1888,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 9.9324,
     "lng": -84.0588,
     "name": {
-      "en": "INAMU — Delegación de la Mujer & Centro Especializado de Atención y Albergue (CEAAM)"
+      "en": "INAMU, Delegación de la Mujer & Centro Especializado de Atención y Albergue (CEAAM)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -1969,7 +1969,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 14.6428,
     "lng": -90.5132,
     "name": {
-      "en": "CAIMUS — Centro de Apoyo Integral para Mujeres Sobrevivientes de Violencia (GGM)"
+      "en": "CAIMUS, Centro de Apoyo Integral para Mujeres Sobrevivientes de Violencia (GGM)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -2216,7 +2216,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -12.0478,
     "lng": -77.0342,
     "name": {
-      "en": "Hogar de Refugio Temporal de Lima — Casa de Refugio de la Mujer"
+      "en": "Hogar de Refugio Temporal de Lima, Casa de Refugio de la Mujer"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -2272,7 +2272,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -12.0738,
     "lng": -77.0584,
     "name": {
-      "en": "Movimiento Manuela Ramos — Centro de Atención a la Mujer"
+      "en": "Movimiento Manuela Ramos, Centro de Atención a la Mujer"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -3680,7 +3680,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -23.5978,
     "lng": -46.6412,
     "name": {
-      "en": "Casa Eliane de Grammont — Centro de Referência da Mulher"
+      "en": "Casa Eliane de Grammont, Centro de Referência da Mulher"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -3842,7 +3842,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -22.9092,
     "lng": -43.1998,
     "name": {
-      "en": "CEAM Chiquinha Gonzaga — Centro Especializado de Atendimento à Mulher"
+      "en": "CEAM Chiquinha Gonzaga, Centro Especializado de Atendimento à Mulher"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -3869,7 +3869,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -22.9052,
     "lng": -43.1828,
     "name": {
-      "en": "CIAM Márcia Lyra — Centro Integrado de Atendimento à Mulher"
+      "en": "CIAM Márcia Lyra, Centro Integrado de Atendimento à Mulher"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -3896,7 +3896,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -22.9184,
     "lng": -43.6842,
     "name": {
-      "en": "CEAM Tia Gaúcha — Centro Especializado de Atendimento à Mulher"
+      "en": "CEAM Tia Gaúcha, Centro Especializado de Atendimento à Mulher"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -3977,7 +3977,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -22.8918,
     "lng": -43.1234,
     "name": {
-      "en": "CEAM Neuza Santos — Centro Especializado de Atendimento à Mulher Niterói"
+      "en": "CEAM Neuza Santos, Centro Especializado de Atendimento à Mulher Niterói"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -4222,7 +4222,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -8.0912,
     "lng": -34.9318,
     "name": {
-      "en": "SER Clarice Lispector — Serviço Especializado e Regionalizado"
+      "en": "SER Clarice Lispector, Serviço Especializado e Regionalizado"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -4529,7 +4529,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -1.4312,
     "lng": -48.4688,
     "name": {
-      "en": "ProMulher — Centro Estadual de Referência e Atendimento à Mulher Belém"
+      "en": "ProMulher, Centro Estadual de Referência e Atendimento à Mulher Belém"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -4556,7 +4556,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -3.0818,
     "lng": -60.0142,
     "name": {
-      "en": "SAPEM — Serviço de Apoio Emergencial à Mulher Manaus"
+      "en": "SAPEM, Serviço de Apoio Emergencial à Mulher Manaus"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -4583,7 +4583,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -23.5328,
     "lng": -46.6472,
     "name": {
-      "en": "Hospital da Mulher — Centro de Referência da Saúde da Mulher (Pérola Byington)"
+      "en": "Hospital da Mulher, Centro de Referência da Saúde da Mulher (Pérola Byington)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -5420,7 +5420,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -23.5724,
     "lng": -46.6442,
     "name": {
-      "en": "HCor – Hospital do Coração"
+      "en": "HCor, Hospital do Coração"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -5474,7 +5474,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -23.5698,
     "lng": -46.6458,
     "name": {
-      "en": "Hospital Santa Catarina – Paulista"
+      "en": "Hospital Santa Catarina, Paulista"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -7445,7 +7445,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.3785,
     "lng": -83.4685,
     "name": {
-      "en": "First Step — Western & Downriver Wayne County Domestic Violence Shelter"
+      "en": "First Step, Western & Downriver Wayne County Domestic Violence Shelter"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -7797,7 +7797,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.044,
     "lng": -114.071,
     "name": {
-      "en": "Foothills Medical Centre — High-Risk Maternity (Calgary, Alberta, Canada)"
+      "en": "Foothills Medical Centre, High-Risk Maternity (Calgary, Alberta, Canada)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -7959,7 +7959,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 63.746,
     "lng": -68.517,
     "name": {
-      "en": "Qikiqtani General Hospital — Inuit Midwifery Ward (Iqaluit, Nunavut, Canada)"
+      "en": "Qikiqtani General Hospital, Inuit Midwifery Ward (Iqaluit, Nunavut, Canada)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -8256,7 +8256,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 14.634,
     "lng": -90.506,
     "name": {
-      "en": "Hospital Roosevelt — Maternidad y Ginecología (Guatemala City, Guatemala)"
+      "en": "Hospital Roosevelt, Maternidad y Ginecología (Guatemala City, Guatemala)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -8391,7 +8391,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 14.072,
     "lng": -87.192,
     "name": {
-      "en": "Hospital Escuela — Sala Materno Infantil (Tegucigalpa, Honduras)"
+      "en": "Hospital Escuela, Sala Materno Infantil (Tegucigalpa, Honduras)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -8553,7 +8553,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 8.982,
     "lng": -79.519,
     "name": {
-      "en": "Hospital Santo Tomás — Maternidad María Cantera (Panama City, Panama)"
+      "en": "Hospital Santo Tomás, Maternidad María Cantera (Panama City, Panama)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -8850,7 +8850,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 18.465,
     "lng": -66.105,
     "name": {
-      "en": "Hospital Universitario — Departamento OB/GYN (San Juan, Puerto Rico)"
+      "en": "Hospital Universitario, Departamento OB/GYN (San Juan, Puerto Rico)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -8931,7 +8931,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 4.5915,
     "lng": -74.0855,
     "name": {
-      "en": "Casas Refugio — Secretaría Distrital de la Mujer (Bogotá, Colombia)"
+      "en": "Casas Refugio, Secretaría Distrital de la Mujer (Bogotá, Colombia)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -8985,7 +8985,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 6.2442,
     "lng": -75.5812,
     "name": {
-      "en": "Clínica Universitaria Bolivariana — Maternidad (Medellín / Cali, Colombia)"
+      "en": "Clínica Universitaria Bolivariana, Maternidad (Medellín / Cali, Colombia)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -9228,7 +9228,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -13.531,
     "lng": -71.967,
     "name": {
-      "en": "Hospital Regional del Cusco — Gineco-Obstetricia (Cusco, Peru)"
+      "en": "Hospital Regional del Cusco, Gineco-Obstetricia (Cusco, Peru)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -9336,7 +9336,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -16.4865,
     "lng": -68.1215,
     "name": {
-      "en": "Casa de la Mujer — Protección y Refugio (Santa Cruz / La Paz, Bolivia)"
+      "en": "Casa de la Mujer, Protección y Refugio (Santa Cruz / La Paz, Bolivia)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -9390,7 +9390,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -33.448,
     "lng": -70.669,
     "name": {
-      "en": "Hospital Clínico San Borja Arriarán — Maternidad (Santiago, Chile)"
+      "en": "Hospital Clínico San Borja Arriarán, Maternidad (Santiago, Chile)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -9579,7 +9579,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -34.901,
     "lng": -56.164,
     "name": {
-      "en": "Hospital Pereira Rossell — Centro Hospitalario de la Mujer (Montevideo, Uruguay)"
+      "en": "Hospital Pereira Rossell, Centro Hospitalario de la Mujer (Montevideo, Uruguay)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -10281,7 +10281,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.52,
     "lng": 13.405,
     "name": {
-      "en": "Charité — Klinik für Gynäkologie & Geburtsmedizin (Berlin, Germany)"
+      "en": "Charité, Klinik für Gynäkologie & Geburtsmedizin (Berlin, Germany)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -10416,7 +10416,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.367,
     "lng": 4.904,
     "name": {
-      "en": "Amsterdam UMC — Vrouw & Geboortezorg (Amsterdam, Netherlands)"
+      "en": "Amsterdam UMC, Vrouw & Geboortezorg (Amsterdam, Netherlands)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -10470,7 +10470,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.85,
     "lng": 4.351,
     "name": {
-      "en": "CHU Saint-Pierre — Clinique d’Obstétrique & Gynécologie (Brussels, Belgium)"
+      "en": "CHU Saint-Pierre, Clinique d’Obstétrique & Gynécologie (Brussels, Belgium)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -10497,7 +10497,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.8525,
     "lng": 4.3485,
     "name": {
-      "en": "Refuge Pluriel — Maison d’Accueil pour Femmes (Brussels, Belgium)"
+      "en": "Refuge Pluriel, Maison d’Accueil pour Femmes (Brussels, Belgium)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -10605,7 +10605,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 48.208,
     "lng": 16.373,
     "name": {
-      "en": "AKH Wien — Universitätsklinik für Frauenheilkunde (Vienna, Austria)"
+      "en": "AKH Wien, Universitätsklinik für Frauenheilkunde (Vienna, Austria)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -10659,7 +10659,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 40.416,
     "lng": -3.703,
     "name": {
-      "en": "Hospital Universitario La Paz — Maternidad (Madrid, Spain)"
+      "en": "Hospital Universitario La Paz, Maternidad (Madrid, Spain)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -10713,7 +10713,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 41.387,
     "lng": 2.168,
     "name": {
-      "en": "Hospital Clínic — BCNatal Medicina Maternofetal (Barcelona, Catalonia, Spain)"
+      "en": "Hospital Clínic, BCNatal Medicina Maternofetal (Barcelona, Catalonia, Spain)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -10821,7 +10821,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 41.902,
     "lng": 12.496,
     "name": {
-      "en": "Policlinico Umberto I — Clinica Ostetrica e Ginecologica (Rome, Italy)"
+      "en": "Policlinico Umberto I, Clinica Ostetrica e Ginecologica (Rome, Italy)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -10902,7 +10902,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 45.464,
     "lng": 9.19,
     "name": {
-      "en": "Clinica Mangiagalli — Ospedale della Donna Milano (Milan / Naples, Italy)"
+      "en": "Clinica Mangiagalli, Ospedale della Donna Milano (Milan / Naples, Italy)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -11010,7 +11010,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 59.329,
     "lng": 18.068,
     "name": {
-      "en": "Karolinska University Hospital — Women’s Health (Stockholm, Sweden)"
+      "en": "Karolinska University Hospital, Women’s Health (Stockholm, Sweden)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -11064,7 +11064,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 59.913,
     "lng": 10.752,
     "name": {
-      "en": "Oslo University Hospital — Kvinneklinikken (Oslo, Norway)"
+      "en": "Oslo University Hospital, Kvinneklinikken (Oslo, Norway)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -11118,7 +11118,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 55.676,
     "lng": 12.568,
     "name": {
-      "en": "Rigshospitalet — Juliane Marie Centret for Kvinder (Copenhagen, Denmark)"
+      "en": "Rigshospitalet, Juliane Marie Centret for Kvinder (Copenhagen, Denmark)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -11226,7 +11226,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 64.146,
     "lng": -21.942,
     "name": {
-      "en": "Landspítali — Kvennadeild (Women’s Clinic) (Reykjavik, Iceland)"
+      "en": "Landspítali, Kvennadeild (Women’s Clinic) (Reykjavik, Iceland)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -11442,7 +11442,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 44.426,
     "lng": 26.102,
     "name": {
-      "en": "Spitalul Clinic Filantropia — Obstetrică-Ginecologie (Bucharest, Romania)"
+      "en": "Spitalul Clinic Filantropia, Obstetrică-Ginecologie (Bucharest, Romania)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -11604,7 +11604,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.856,
     "lng": 18.413,
     "name": {
-      "en": "Clinical Center University of Sarajevo — Maternity (Sarajevo, Bosnia & Herzegovina)"
+      "en": "Clinical Center University of Sarajevo, Maternity (Sarajevo, Bosnia & Herzegovina)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -11847,7 +11847,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 41.715,
     "lng": 44.827,
     "name": {
-      "en": "Chachava Clinic — Maternal & Reproductive Center (Tbilisi, Georgia)"
+      "en": "Chachava Clinic, Maternal & Reproductive Center (Tbilisi, Georgia)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -11901,7 +11901,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 40.179,
     "lng": 44.499,
     "name": {
-      "en": "Erebouni Medical Center — Maternity Tower (Yerevan, Armenia)"
+      "en": "Erebouni Medical Center, Maternity Tower (Yerevan, Armenia)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -12144,7 +12144,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.753,
     "lng": 3.058,
     "name": {
-      "en": "CHU Mustapha Pacha — Maternité (Algiers, Algeria)"
+      "en": "CHU Mustapha Pacha, Maternité (Algiers, Algeria)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -12171,7 +12171,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.7555,
     "lng": 3.0555,
     "name": {
-      "en": "Réseau Wassila / Avife — Aide aux Femmes et Enfants Victimes de Violences (Algiers, Algeria)"
+      "en": "Réseau Wassila / Avife, Aide aux Femmes et Enfants Victimes de Violences (Algiers, Algeria)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -12387,7 +12387,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 4.859,
     "lng": 31.571,
     "name": {
-      "en": "Juba Teaching Hospital — UNFPA Maternity & Fistula Ward (Juba, South Sudan)"
+      "en": "Juba Teaching Hospital, UNFPA Maternity & Fistula Ward (Juba, South Sudan)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -12441,7 +12441,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 13.506,
     "lng": 39.462,
     "name": {
-      "en": "Ayder Comprehensive Specialized Hospital — Maternity (Mekelle, Tigray, Ethiopia)"
+      "en": "Ayder Comprehensive Specialized Hospital, Maternity (Mekelle, Tigray, Ethiopia)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -12630,7 +12630,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 11.572,
     "lng": 43.145,
     "name": {
-      "en": "Hôpital Général Peltier — Maternité Dar El Hanan (Djibouti City, Djibouti)"
+      "en": "Hôpital Général Peltier, Maternité Dar El Hanan (Djibouti City, Djibouti)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -13008,7 +13008,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -1.944,
     "lng": 30.061,
     "name": {
-      "en": "University Teaching Hospital of Kigali (CHUK) — Maternity Department (Kigali, Rwanda)"
+      "en": "University Teaching Hospital of Kigali (CHUK), Maternity Department (Kigali, Rwanda)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -13035,7 +13035,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -1.9415,
     "lng": 30.0635,
     "name": {
-      "en": "Kacyiru District Hospital — Isange One-Stop & Maternity Center (Kigali, Rwanda)"
+      "en": "Kacyiru District Hospital, Isange One-Stop & Maternity Center (Kigali, Rwanda)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -13089,7 +13089,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -3.382,
     "lng": 29.364,
     "name": {
-      "en": "Clinique Prince Régent Charles — Maternité (Bujumbura, Burundi)"
+      "en": "Clinique Prince Régent Charles, Maternité (Bujumbura, Burundi)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -13143,7 +13143,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -6.8045,
     "lng": 39.2736,
     "name": {
-      "en": "Muhimbili National Hospital (MNH) — Maternity & Obstetrics Institute (Upanga, Dar es Salaam)"
+      "en": "Muhimbili National Hospital (MNH), Maternity & Obstetrics Institute (Upanga, Dar es Salaam)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -13197,7 +13197,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -2.528,
     "lng": 28.861,
     "name": {
-      "en": "Panzi Hospital (Hôpital Général de Référence de Panzi — Dr. Denis Mukwege Foundation, Bukavu)"
+      "en": "Panzi Hospital (Hôpital Général de Référence de Panzi, Dr. Denis Mukwege Foundation, Bukavu)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -13251,7 +13251,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -2.5245,
     "lng": 28.8585,
     "name": {
-      "en": "Maison Dorcas — Panzi Foundation Aftercare & Women’s Safe Sanctuary (Bukavu, DR Congo)"
+      "en": "Maison Dorcas, Panzi Foundation Aftercare & Women’s Safe Sanctuary (Bukavu, DR Congo)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -13305,7 +13305,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -4.322,
     "lng": 15.313,
     "name": {
-      "en": "Hôpital Général de Référence de Kinshasa — Maternité (Kinshasa, DR Congo)"
+      "en": "Hôpital Général de Référence de Kinshasa, Maternité (Kinshasa, DR Congo)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -13313,7 +13313,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "",
     "emergencyHotline": "112",
     "address": {
-      "en": "Hôpital Général de Référence de Kinshasa — Maternité, Kinshasa, DR Congo"
+      "en": "Hôpital Général de Référence de Kinshasa, Maternité, Kinshasa, DR Congo"
     },
     "services": {
       "en": [
@@ -13359,7 +13359,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -4.263,
     "lng": 15.242,
     "name": {
-      "en": "CHU de Brazzaville — Service de Gynécologie (Brazzaville, Republic of the Congo)"
+      "en": "CHU de Brazzaville, Service de Gynécologie (Brazzaville, Republic of the Congo)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -13602,7 +13602,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 9.076,
     "lng": 7.398,
     "name": {
-      "en": "National Hospital Abuja — Women & Fistula Center (Abuja / Kano, Nigeria)"
+      "en": "National Hospital Abuja, Women & Fistula Center (Abuja / Kano, Nigeria)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -13656,7 +13656,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 5.556,
     "lng": -0.196,
     "name": {
-      "en": "Korle-Bu Teaching Hospital — Maternity Block (Accra, Ghana)"
+      "en": "Korle-Bu Teaching Hospital, Maternity Block (Accra, Ghana)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -13737,7 +13737,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 5.359,
     "lng": -4.008,
     "name": {
-      "en": "CHU de Cocody — Service Gynécologie-Obstétrique (Abidjan, Côte d’Ivoire)"
+      "en": "CHU de Cocody, Service Gynécologie-Obstétrique (Abidjan, Côte d’Ivoire)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -13791,7 +13791,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 14.692,
     "lng": -17.446,
     "name": {
-      "en": "Hôpital Aristide Le Dantec — Maternité (Dakar, Senegal)"
+      "en": "Hôpital Aristide Le Dantec, Maternité (Dakar, Senegal)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -13818,7 +13818,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 14.6945,
     "lng": -17.4485,
     "name": {
-      "en": "La Maison Rose (Association Unies Vers’Elle — Guédiawaye / Dakar, Senegal)"
+      "en": "La Maison Rose (Association Unies Vers’Elle, Guédiawaye / Dakar, Senegal)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -13872,7 +13872,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 12.639,
     "lng": -8.002,
     "name": {
-      "en": "CHU Gabriel Touré — Maternité & Fistula Ward (Bamako, Mali)"
+      "en": "CHU Gabriel Touré, Maternité & Fistula Ward (Bamako, Mali)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -13926,7 +13926,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 12.371,
     "lng": -1.519,
     "name": {
-      "en": "CHU Yalgado Ouédraogo — Maternité (Ouagadougou, Burkina Faso)"
+      "en": "CHU Yalgado Ouédraogo, Maternité (Ouagadougou, Burkina Faso)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -13980,7 +13980,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 9.641,
     "lng": -13.578,
     "name": {
-      "en": "Hôpital National Ignace Deen — Maternité (Conakry, Guinea)"
+      "en": "Hôpital National Ignace Deen, Maternité (Conakry, Guinea)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -14088,7 +14088,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 6.315,
     "lng": -10.807,
     "name": {
-      "en": "JFK Memorial Medical Center — Maternity Center (Monrovia, Liberia)"
+      "en": "JFK Memorial Medical Center, Maternity Center (Monrovia, Liberia)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -14142,7 +14142,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -15.387,
     "lng": 28.322,
     "name": {
-      "en": "Women and Newborn Hospital — UTH Lusaka (Lusaka, Zambia)"
+      "en": "Women and Newborn Hospital, UTH Lusaka (Lusaka, Zambia)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -14169,7 +14169,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -15.3845,
     "lng": 28.3195,
     "name": {
-      "en": "YWCA Zambia — Women’s Safe Shelter & GBV Crisis Center (Lusaka, Zambia)"
+      "en": "YWCA Zambia, Women’s Safe Shelter & GBV Crisis Center (Lusaka, Zambia)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -14223,7 +14223,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -13.962,
     "lng": 33.774,
     "name": {
-      "en": "Bwaila Hospital — Ethel Mutharika Maternity Wing (Lilongwe, Malawi)"
+      "en": "Bwaila Hospital, Ethel Mutharika Maternity Wing (Lilongwe, Malawi)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -14331,7 +14331,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -25.969,
     "lng": 32.573,
     "name": {
-      "en": "Hospital Central de Maputo — Maternidade (Maputo, Mozambique)"
+      "en": "Hospital Central de Maputo, Maternidade (Maputo, Mozambique)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -14358,7 +14358,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -25.9665,
     "lng": 32.5705,
     "name": {
-      "en": "Fórum Mulher — Rede de Proteção e Direitos da Mulher (Maputo, Mozambique)"
+      "en": "Fórum Mulher, Rede de Proteção e Direitos da Mulher (Maputo, Mozambique)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -14629,7 +14629,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -18.8765,
     "lng": 47.5045,
     "name": {
-      "en": "Centre Vonjy — One-Stop GBV & Maternal Protection Center (Befelatanana, Antananarivo)"
+      "en": "Centre Vonjy, One-Stop GBV & Maternal Protection Center (Befelatanana, Antananarivo)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -14683,7 +14683,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 31.963,
     "lng": 35.91,
     "name": {
-      "en": "Al-Bashir Hospital — Maternity & Women’s Tower (Amman, Jordan)"
+      "en": "Al-Bashir Hospital, Maternity & Women’s Tower (Amman, Jordan)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -14737,7 +14737,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 33.893,
     "lng": 35.501,
     "name": {
-      "en": "Rafik Hariri University Hospital — Maternity"
+      "en": "Rafik Hariri University Hospital, Maternity"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -14754,7 +14754,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Rafik Hariri University Hospital — Maternity) serving Beirut, Lebanon. Tap Get Directions for route."
+      "en": "Functioning Hospital (Rafik Hariri University Hospital, Maternity) serving Beirut, Lebanon. Tap Get Directions for route."
     }
   },
   {
@@ -14953,7 +14953,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 31.903,
     "lng": 35.203,
     "name": {
-      "en": "Palestine Medical Complex — Red Crescent Maternity (Ramallah / Gaza, Palestine)"
+      "en": "Palestine Medical Complex, Red Crescent Maternity (Ramallah / Gaza, Palestine)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -15088,7 +15088,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 24.713,
     "lng": 46.675,
     "name": {
-      "en": "King Salman Hospital — Women & Maternity Center (Riyadh / Jeddah, Saudi Arabia)"
+      "en": "King Salman Hospital, Women & Maternity Center (Riyadh / Jeddah, Saudi Arabia)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -15466,7 +15466,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.2245,
     "lng": 76.8485,
     "name": {
-      "en": "Union of Crisis Centers (Headquarters — Союз кризисных центров)"
+      "en": "Union of Crisis Centers (Headquarters, Союз кризисных центров)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -15655,7 +15655,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 34.015,
     "lng": 71.524,
     "name": {
-      "en": "Lady Reading Hospital — OB/GYN & Maternity Tower (Pashto) (Peshawar, Khyber Pakhtunkhwa, Pakistan)"
+      "en": "Lady Reading Hospital, OB/GYN & Maternity Tower (Pashto) (Peshawar, Khyber Pakhtunkhwa, Pakistan)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -15763,7 +15763,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 24.8625,
     "lng": 67.0035,
     "name": {
-      "en": "Jinnah Postgraduate Medical Centre (JPMC) — Obstetrics & Gynaecology Ward (Karachi, Pakistan)"
+      "en": "Jinnah Postgraduate Medical Centre (JPMC), Obstetrics & Gynaecology Ward (Karachi, Pakistan)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -15844,7 +15844,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 31.52,
     "lng": 74.358,
     "name": {
-      "en": "Lady Willingdon Hospital — King Edward Medical University Maternity (Lahore, Pakistan)"
+      "en": "Lady Willingdon Hospital, King Edward Medical University Maternity (Lahore, Pakistan)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -16033,7 +16033,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 28.6155,
     "lng": 77.2065,
     "name": {
-      "en": "Shakti Shalini — Women’s Crisis Shelter & Legal Aid (New Delhi, India)"
+      "en": "Shakti Shalini, Women’s Crisis Shelter & Legal Aid (New Delhi, India)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -16249,7 +16249,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 13.0795,
     "lng": 80.2725,
     "name": {
-      "en": "International Foundation for Crime Prevention and Victim Care — PCVC Dhwani Shelter (Chennai, India)"
+      "en": "International Foundation for Crime Prevention and Victim Care, PCVC Dhwani Shelter (Chennai, India)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -16330,7 +16330,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 26.144,
     "lng": 91.736,
     "name": {
-      "en": "Gauhati Medical College — Mother & Child Block (Guwahati, Assam / Northeast India)"
+      "en": "Gauhati Medical College, Mother & Child Block (Guwahati, Assam / Northeast India)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -16465,7 +16465,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 23.78,
     "lng": 90.407,
     "name": {
-      "en": "Maternal and Child Health Training Institute — Azimpur Maternity Hospital (Dhaka, Bangladesh)"
+      "en": "Maternal and Child Health Training Institute, Azimpur Maternity Hospital (Dhaka, Bangladesh)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -16546,7 +16546,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 24.894,
     "lng": 91.868,
     "name": {
-      "en": "MAG Osmani Medical College — OB/GYN & OCC (Sylhet / Chittagong, Bangladesh)"
+      "en": "MAG Osmani Medical College, OB/GYN & OCC (Sylhet / Chittagong, Bangladesh)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -16681,7 +16681,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 6.9295,
     "lng": 79.8635,
     "name": {
-      "en": "De Soysa Hospital for Women — National Maternity Hospital (Colombo, Sri Lanka)"
+      "en": "De Soysa Hospital for Women, National Maternity Hospital (Colombo, Sri Lanka)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -16762,7 +16762,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 16.8425,
     "lng": 96.1705,
     "name": {
-      "en": "Akhaya Women Myanmar — Gender Response & Safe Support Center (Yangon, Myanmar)"
+      "en": "Akhaya Women Myanmar, Gender Response & Safe Support Center (Yangon, Myanmar)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -16816,7 +16816,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 13.756,
     "lng": 100.501,
     "name": {
-      "en": "Rajavithi Hospital — Women & Maternity Center (Bangkok / Mae Sot, Thailand)"
+      "en": "Rajavithi Hospital, Women & Maternity Center (Bangkok / Mae Sot, Thailand)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -17410,7 +17410,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 25.033,
     "lng": 121.565,
     "name": {
-      "en": "Taipei City Hospital — Women and Children’s Branch (Taipei, Taiwan)"
+      "en": "Taipei City Hospital, Women and Children’s Branch (Taipei, Taiwan)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -17545,7 +17545,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -33.9155,
     "lng": 151.2365,
     "name": {
-      "en": "Lou’s Place — Daytime Safe Sanctuary & Crisis Support for Women (Sydney, NSW, Australia)"
+      "en": "Lou’s Place, Daytime Safe Sanctuary & Crisis Support for Women (Sydney, NSW, Australia)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -17707,7 +17707,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -36.848,
     "lng": 174.763,
     "name": {
-      "en": "Auckland City Hospital — National Women’s Health (Auckland, New Zealand)"
+      "en": "Auckland City Hospital, National Women’s Health (Auckland, New Zealand)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -17788,7 +17788,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -9.443,
     "lng": 147.18,
     "name": {
-      "en": "Port Moresby General Hospital — Maternity Wing (Port Moresby, Papua New Guinea)"
+      "en": "Port Moresby General Hospital, Maternity Wing (Port Moresby, Papua New Guinea)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -17815,7 +17815,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -9.4405,
     "lng": 147.1775,
     "name": {
-      "en": "Haus Ruth — City Mission Women’s Crisis & Domestic Violence Shelter (Port Moresby, Papua New Guinea)"
+      "en": "Haus Ruth, City Mission Women’s Crisis & Domestic Violence Shelter (Port Moresby, Papua New Guinea)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -17869,7 +17869,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -18.141,
     "lng": 178.441,
     "name": {
-      "en": "Colonial War Memorial Hospital — Maternity Unit (Suva, Fiji)"
+      "en": "Colonial War Memorial Hospital, Maternity Unit (Suva, Fiji)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -17977,7 +17977,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 62.454,
     "lng": -114.371,
     "name": {
-      "en": "Stanton Territorial Hospital — Northern Obstetrics (Yellowknife, Northwest Territories, Canada)"
+      "en": "Stanton Territorial Hospital, Northern Obstetrics (Yellowknife, Northwest Territories, Canada)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -18058,7 +18058,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 60.721,
     "lng": -135.056,
     "name": {
-      "en": "Whitehorse General Hospital — Maternity Unit (Whitehorse, Yukon, Canada)"
+      "en": "Whitehorse General Hospital, Maternity Unit (Whitehorse, Yukon, Canada)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -18112,7 +18112,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 16.737,
     "lng": -92.637,
     "name": {
-      "en": "Hospital de las Culturas — Partería Indígena & Maternidad (Tzotzil/Tzeltal) (San Cristóbal de las Casas, Rural Chiapas, Mexico)"
+      "en": "Hospital de las Culturas, Partería Indígena & Maternidad (Tzotzil/Tzeltal) (San Cristóbal de las Casas, Rural Chiapas, Mexico)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -18220,7 +18220,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 15.03,
     "lng": -91.148,
     "name": {
-      "en": "Hospital Regional de Santa Cruz del Quiché — Maternidad (Quiché / Huehuetenango Highlands, Guatemala)"
+      "en": "Hospital Regional de Santa Cruz del Quiché, Maternidad (Quiché / Huehuetenango Highlands, Guatemala)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -18301,7 +18301,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 12.013,
     "lng": -83.763,
     "name": {
-      "en": "Hospital Regional Ernesto Sequeira — Casa Materna Rural (Bluefields / Mosquito Coast, Rural Nicaragua)"
+      "en": "Hospital Regional Ernesto Sequeira, Casa Materna Rural (Bluefields / Mosquito Coast, Rural Nicaragua)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -18355,7 +18355,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 5.694,
     "lng": -76.661,
     "name": {
-      "en": "Hospital Departamental San Francisco de Asís — Maternidad (Quibdó, Chocó Pacific Rainforest, Colombia)"
+      "en": "Hospital Departamental San Francisco de Asís, Maternidad (Quibdó, Chocó Pacific Rainforest, Colombia)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -18409,7 +18409,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 11.544,
     "lng": -72.907,
     "name": {
-      "en": "Hospital Nuestra Señora de los Remedios — Maternidad Wayuu (Riohacha, La Guajira (Wayuu Territory), Colombia)"
+      "en": "Hospital Nuestra Señora de los Remedios, Maternidad Wayuu (Riohacha, La Guajira (Wayuu Territory), Colombia)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -18490,7 +18490,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -3.743,
     "lng": -73.251,
     "name": {
-      "en": "Hospital Regional de Loreto — Maternidad Amazónica (Iquitos, Loreto Amazon Basin, Peru)"
+      "en": "Hospital Regional de Loreto, Maternidad Amazónica (Iquitos, Loreto Amazon Basin, Peru)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -18544,7 +18544,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -3.7455,
     "lng": -73.2485,
     "name": {
-      "en": "Centro Emergencia Mujer (CEM Rural) — Loreto Amazon Basin Protection Network (Iquitos, Peru)"
+      "en": "Centro Emergencia Mujer (CEM Rural), Loreto Amazon Basin Protection Network (Iquitos, Peru)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -18571,7 +18571,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -15.84,
     "lng": -70.021,
     "name": {
-      "en": "Hospital Regional Manuel Núñez Butrón — Maternidad (Aymara/Quechua) (Puno / Lake Titicaca Altiplano, Peru)"
+      "en": "Hospital Regional Manuel Núñez Butrón, Maternidad (Aymara/Quechua) (Puno / Lake Titicaca Altiplano, Peru)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -18652,7 +18652,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -19.583,
     "lng": -65.753,
     "name": {
-      "en": "Hospital Daniel Bracamonte — Maternidad Potosí (Quechua) (Potosí / Sucre Rural Highlands, Bolivia)"
+      "en": "Hospital Daniel Bracamonte, Maternidad Potosí (Quechua) (Potosí / Sucre Rural Highlands, Bolivia)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -18760,7 +18760,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -9.9775,
     "lng": -67.8215,
     "name": {
-      "en": "Casa Abrigo Ester — Refúgio Estadual para Mulheres (Rio Branco, Acre, Brazil)"
+      "en": "Casa Abrigo Ester, Refúgio Estadual para Mulheres (Rio Branco, Acre, Brazil)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -18841,7 +18841,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -27.451,
     "lng": -58.986,
     "name": {
-      "en": "Hospital Perrando — Maternidad Intercultural (Qom/Wichí) (Resistencia, Gran Chaco, Argentina)"
+      "en": "Hospital Perrando, Maternidad Intercultural (Qom/Wichí) (Resistencia, Gran Chaco, Argentina)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -18895,7 +18895,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -38.735,
     "lng": -72.59,
     "name": {
-      "en": "Hospital Dr. Hernán Henríquez Aravena — Maternidad Intercultural (Temuco, Araucanía (Mapuche Region), Chile)"
+      "en": "Hospital Dr. Hernán Henríquez Aravena, Maternidad Intercultural (Temuco, Araucanía (Mapuche Region), Chile)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -18903,7 +18903,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "",
     "emergencyHotline": "131 / 1455",
     "address": {
-      "en": "Hospital Dr. Hernán Henríquez Aravena — Maternidad Intercultural, Temuco, Araucanía (Mapuche Region), Chile"
+      "en": "Hospital Dr. Hernán Henríquez Aravena, Maternidad Intercultural, Temuco, Araucanía (Mapuche Region), Chile"
     },
     "services": {
       "en": [
@@ -18949,7 +18949,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 16.766,
     "lng": -3.002,
     "name": {
-      "en": "Hôpital de Tombouctou — UNFPA Mobile Midwife & Fistula Unit (Timbuktu / Mopti Rural Niger Delta, Mali)"
+      "en": "Hôpital de Tombouctou, UNFPA Mobile Midwife & Fistula Unit (Timbuktu / Mopti Rural Niger Delta, Mali)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -19246,7 +19246,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 9.403,
     "lng": -0.842,
     "name": {
-      "en": "Tamale Teaching Hospital — Rural Maternal Referral (Tamale, Northern Region, Ghana)"
+      "en": "Tamale Teaching Hospital, Rural Maternal Referral (Tamale, Northern Region, Ghana)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -19300,7 +19300,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 13.829,
     "lng": 20.832,
     "name": {
-      "en": "Hôpital Provincial d’Abéché — Maternité MSF/UNFPA (Abéché / Eastern Chad Refugee & Rural Belt)"
+      "en": "Hôpital Provincial d’Abéché, Maternité MSF/UNFPA (Abéché / Eastern Chad Refugee & Rural Belt)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -19435,7 +19435,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 11.792,
     "lng": 41.008,
     "name": {
-      "en": "Dubti General Referral Hospital — Afar Maternal & Fistula Ward (Semera / Dubti, Afar Region, Ethiopia)"
+      "en": "Dubti General Referral Hospital, Afar Maternal & Fistula Ward (Semera / Dubti, Afar Region, Ethiopia)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -19597,7 +19597,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 3.113,
     "lng": 43.649,
     "name": {
-      "en": "Bay Regional Hospital — Maternal & Midwifery Center (Af-Maay) (Baidoa, Bay Region (Rural South-Central), Somalia)"
+      "en": "Bay Regional Hospital, Maternal & Midwifery Center (Af-Maay) (Baidoa, Bay Region (Rural South-Central), Somalia)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -19705,7 +19705,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 3.119,
     "lng": 35.597,
     "name": {
-      "en": "Lodwar County Referral Hospital — Maternal Shelter (Lodwar, Turkana County (Rural Arid North), Kenya)"
+      "en": "Lodwar County Referral Hospital, Maternal Shelter (Lodwar, Turkana County (Rural Arid North), Kenya)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -19867,7 +19867,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 2.534,
     "lng": 34.666,
     "name": {
-      "en": "Moroto Regional Referral Hospital — Maternal Nutrition & Birth Ward (Moroto, Karamoja Region, Uganda)"
+      "en": "Moroto Regional Referral Hospital, Maternal Nutrition & Birth Ward (Moroto, Karamoja Region, Uganda)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -19921,7 +19921,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -5.896,
     "lng": 22.416,
     "name": {
-      "en": "Hôpital Général de Kananga — Maternité (Kananga, Kasai Region, DR Congo)"
+      "en": "Hôpital Général de Kananga, Maternité (Kananga, Kasai Region, DR Congo)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -19929,7 +19929,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "",
     "emergencyHotline": "112",
     "address": {
-      "en": "Hôpital Général de Kananga — Maternité, Kananga, Kasai Region, DR Congo"
+      "en": "Hôpital Général de Kananga, Maternité, Kananga, Kasai Region, DR Congo"
     },
     "services": {
       "en": [
@@ -19975,7 +19975,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -12.973,
     "lng": 40.517,
     "name": {
-      "en": "Hospital Provincial de Pemba — Maternidade (Pemba, Cabo Delgado (Northern Rural), Mozambique)"
+      "en": "Hospital Provincial de Pemba, Maternidade (Pemba, Cabo Delgado (Northern Rural), Mozambique)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -20191,7 +20191,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 29.496,
     "lng": 60.866,
     "name": {
-      "en": "Ali-ebne-Abitaleb Hospital — Maternal & Midwifery Ward (Balochi) (Zahedan / Chabahar, Sistan & Baluchestan)"
+      "en": "Ali-ebne-Abitaleb Hospital, Maternal & Midwifery Ward (Balochi) (Zahedan / Chabahar, Sistan & Baluchestan)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -20245,7 +20245,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 34.81,
     "lng": 67.821,
     "name": {
-      "en": "Bamyan Provincial Hospital — Maternal & Midwifery Wing (Hazaragi/Dari) (Bamyan, Central Highlands, Afghanistan)"
+      "en": "Bamyan Provincial Hospital, Maternal & Midwifery Wing (Hazaragi/Dari) (Bamyan, Central Highlands, Afghanistan)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -20326,7 +20326,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 37.491,
     "lng": 71.553,
     "name": {
-      "en": "Aga Khan Medical Centre Khorog — Maternal & Newborn Care (Pamiri) (Khorog, Gorno-Badakhshan (Pamir Mountains), Tajikistan)"
+      "en": "Aga Khan Medical Centre Khorog, Maternal & Newborn Care (Pamiri) (Khorog, Gorno-Badakhshan (Pamir Mountains), Tajikistan)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -20434,7 +20434,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 26.008,
     "lng": 63.038,
     "name": {
-      "en": "Teaching Hospital Turbat — Mother & Child Health Center (Balochi) (Turbat / Gwadar, Makran Rural Balochistan, Pakistan)"
+      "en": "Teaching Hospital Turbat, Mother & Child Health Center (Balochi) (Turbat / Gwadar, Makran Rural Balochistan, Pakistan)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -20515,7 +20515,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 27.816,
     "lng": 66.605,
     "name": {
-      "en": "Divisional Headquarters Hospital Khuzdar — Maternity Ward (Brahui/Balochi) (Khuzdar / Kalat, Central Balochistan, Pakistan)"
+      "en": "Divisional Headquarters Hospital Khuzdar, Maternity Ward (Brahui/Balochi) (Khuzdar / Kalat, Central Balochistan, Pakistan)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -20569,7 +20569,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 34.771,
     "lng": 72.36,
     "name": {
-      "en": "Saidu Group of Teaching Hospitals — Women & Children Wing (Pashto) (Swat / Mingora, Rural Khyber Pakhtunkhwa, Pakistan)"
+      "en": "Saidu Group of Teaching Hospitals, Women & Children Wing (Pashto) (Swat / Mingora, Rural Khyber Pakhtunkhwa, Pakistan)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -20704,7 +20704,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 35.851,
     "lng": 71.786,
     "name": {
-      "en": "District Headquarters Hospital Chitral — Booni"
+      "en": "District Headquarters Hospital Chitral, Booni"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -20721,7 +20721,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (District Headquarters Hospital Chitral — Booni) serving Chitral, Hindu Kush Mountains, Pakistan. Tap Get Directions for route."
+      "en": "Functioning Hospital (District Headquarters Hospital Chitral, Booni) serving Chitral, Hindu Kush Mountains, Pakistan. Tap Get Directions for route."
     }
   },
   {
@@ -20839,7 +20839,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 34.152,
     "lng": 77.577,
     "name": {
-      "en": "SNM Hospital Leh — High-Altitude Maternal Care (Ladakhi) (Leh, Ladakh Trans-Himalaya)"
+      "en": "SNM Hospital Leh, High-Altitude Maternal Care (Ladakhi) (Leh, Ladakh Trans-Himalaya)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -21109,7 +21109,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 23.344,
     "lng": 85.309,
     "name": {
-      "en": "Rajendra Institute of Medical Sciences (RIMS Ranchi) — Obstetrics & Gynaecology (Ranchi, Jharkhand)"
+      "en": "Rajendra Institute of Medical Sciences (RIMS Ranchi), Obstetrics & Gynaecology (Ranchi, Jharkhand)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -21379,7 +21379,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 26.154,
     "lng": 85.891,
     "name": {
-      "en": "DMCH Darbhanga — Mother & Child Hospital (Maithili/Bhojpuri) (Darbhanga / Mithila Rural Bihar, India)"
+      "en": "DMCH Darbhanga, Mother & Child Hospital (Maithili/Bhojpuri) (Darbhanga / Mithila Rural Bihar, India)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -21622,7 +21622,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 23.727,
     "lng": 92.717,
     "name": {
-      "en": "Civil Hospital Aizawl — OB/GYN & Maternal Wing (Mizo) (Aizawl, Mizoram, Northeast India)"
+      "en": "Civil Hospital Aizawl, OB/GYN & Maternal Wing (Mizo) (Aizawl, Mizoram, Northeast India)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -21676,7 +21676,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.653,
     "lng": 92.175,
     "name": {
-      "en": "Rangamati General Hospital — Maternal Care (Chakma/Marma) (Rangamati / Bandarban, Chittagong Hill Tracts, Bangladesh)"
+      "en": "Rangamati General Hospital, Maternal Care (Chakma/Marma) (Rangamati / Bandarban, Chittagong Hill Tracts, Bangladesh)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -21757,7 +21757,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 25.065,
     "lng": 91.395,
     "name": {
-      "en": "Sunamganj Sadar Hospital — Boat Ambulance Maternal Unit (Sylheti/Bangla) (Sunamganj / Kurigram Rural Haor & Charlands, Bangladesh)"
+      "en": "Sunamganj Sadar Hospital, Boat Ambulance Maternal Unit (Sylheti/Bangla) (Sunamganj / Kurigram Rural Haor & Charlands, Bangladesh)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -21811,7 +21811,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 29.274,
     "lng": 82.183,
     "name": {
-      "en": "Karnali Academy of Health Sciences — Rural Midwifery & Birthing Center (Jumla / Karnali Rural Far-West Himalayas, Nepal)"
+      "en": "Karnali Academy of Health Sciences, Rural Midwifery & Birthing Center (Jumla / Karnali Rural Far-West Himalayas, Nepal)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -21865,7 +21865,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 9.661,
     "lng": 80.025,
     "name": {
-      "en": "Jaffna Teaching Hospital — Maternity"
+      "en": "Jaffna Teaching Hospital, Maternity"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -21882,7 +21882,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Jaffna Teaching Hospital — Maternity) serving Jaffna / Batticaloa, Northern & Eastern Sri Lanka. Tap Get Directions for route."
+      "en": "Functioning Hospital (Jaffna Teaching Hospital, Maternity) serving Jaffna / Batticaloa, Northern & Eastern Sri Lanka. Tap Get Directions for route."
     }
   },
   {
@@ -21973,7 +21973,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 25.386,
     "lng": 97.395,
     "name": {
-      "en": "Myitkyina General Hospital — Maternal Ward (Kachin/Shan) (Myitkyina, Kachin State / Shan Highlands, Myanmar)"
+      "en": "Myitkyina General Hospital, Maternal Ward (Kachin/Shan) (Myitkyina, Kachin State / Shan Highlands, Myanmar)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -22027,7 +22027,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 18.788,
     "lng": 98.985,
     "name": {
-      "en": "Nakornping & McCormick Hospital — Ethnic Minority Maternity (Karen/Hmong) (Chiang Mai / Mae Hong Son Hill Tribes, Thailand)"
+      "en": "Nakornping & McCormick Hospital, Ethnic Minority Maternity (Karen/Hmong) (Chiang Mai / Mae Hong Son Hill Tribes, Thailand)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -22081,7 +22081,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 7.073,
     "lng": 125.612,
     "name": {
-      "en": "Southern Philippines Medical Center — OB/GYN Institute (Davao / Cotabato, Mindanao, Philippines)"
+      "en": "Southern Philippines Medical Center, OB/GYN Institute (Davao / Cotabato, Mindanao, Philippines)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -22162,7 +22162,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -10.177,
     "lng": 123.607,
     "name": {
-      "en": "RSUD Prof. Dr. W. Z. Johannes Kupang — Provincial Maternity & OB/GYN Referral Hospital"
+      "en": "RSUD Prof. Dr. W. Z. Johannes Kupang, Provincial Maternity & OB/GYN Referral Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -22189,7 +22189,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -10.1745,
     "lng": 123.6045,
     "name": {
-      "en": "Rumah Perempuan Kupang — Women’s Crisis Center & Safe Shelter (West Timor)"
+      "en": "Rumah Perempuan Kupang, Women’s Crisis Center & Safe Shelter (West Timor)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -22243,7 +22243,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -2.5305,
     "lng": 140.7155,
     "name": {
-      "en": "LP3AP Papua (Lembaga Pengkajian dan Pemberdayaan Perempuan dan Anak Papua) — Jayapura Safe Haven"
+      "en": "LP3AP Papua (Lembaga Pengkajian dan Pemberdayaan Perempuan dan Anak Papua), Jayapura Safe Haven"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -22270,7 +22270,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -8.556,
     "lng": 125.56,
     "name": {
-      "en": "Hospital Nacional Guido Valadares — Maternidade (Tetum) (Dili, Timor-Leste)"
+      "en": "Hospital Nacional Guido Valadares, Maternidade (Tetum) (Dili, Timor-Leste)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -22351,7 +22351,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -23.698,
     "lng": 133.88,
     "name": {
-      "en": "Alice Springs Hospital — Alukura Indigenous Congress Birthing Center (Alice Springs, Central Australian Outback, Australia)"
+      "en": "Alice Springs Hospital, Alukura Indigenous Congress Birthing Center (Alice Springs, Central Australian Outback, Australia)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -22432,7 +22432,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -6.082,
     "lng": 145.387,
     "name": {
-      "en": "Goroka Provincial Hospital — Highlands Maternity Wing (Goroka, Papua New Guinea)"
+      "en": "Goroka Provincial Hospital, Highlands Maternity Wing (Goroka, Papua New Guinea)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -22513,7 +22513,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -9.445,
     "lng": 159.972,
     "name": {
-      "en": "National Referral Hospital — Maternity Ward (Honiara, Solomon Islands)"
+      "en": "National Referral Hospital, Maternity Ward (Honiara, Solomon Islands)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -22594,7 +22594,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -17.733,
     "lng": 168.327,
     "name": {
-      "en": "Vila Central Hospital — Maternity & Midwifery Unit (Bislama) (Port Vila, Vanuatu)"
+      "en": "Vila Central Hospital, Maternity & Midwifery Unit (Bislama) (Port Vila, Vanuatu)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -22648,7 +22648,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -13.85,
     "lng": -171.751,
     "name": {
-      "en": "Tupua Tamasese Meaole (TTM) Hospital — Maternity (Apia, Samoa)"
+      "en": "Tupua Tamasese Meaole (TTM) Hospital, Maternity (Apia, Samoa)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -22729,7 +22729,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 40.4383,
     "lng": 70.5994,
     "name": {
-      "en": "Beshariq Women’s Rehabilitation & Safe Haven Center (Ayollarni Reabilitatsiya va Moslashtirish Markazi — Beshariq)"
+      "en": "Beshariq Women’s Rehabilitation & Safe Haven Center (Ayollarni Reabilitatsiya va Moslashtirish Markazi, Beshariq)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -22837,7 +22837,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 28.5494,
     "lng": 77.239,
     "name": {
-      "en": "Fortis La Femme — Center for Women & OB/GYN (Greater Kailash, Delhi)"
+      "en": "Fortis La Femme, Center for Women & OB/GYN (Greater Kailash, Delhi)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -22918,7 +22918,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 28.5672,
     "lng": 77.21,
     "name": {
-      "en": "AIIMS New Delhi — Department of Obstetrics & Gynaecology"
+      "en": "AIIMS New Delhi, Department of Obstetrics & Gynaecology"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -23053,7 +23053,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 28.8855,
     "lng": 76.6066,
     "name": {
-      "en": "PGIMS Rohtak — Mother & Child Hospital"
+      "en": "PGIMS Rohtak, Mother & Child Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -23107,7 +23107,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 30.7649,
     "lng": 76.7753,
     "name": {
-      "en": "PGIMER Chandigarh — Advanced Maternal & Gynaecology Centre"
+      "en": "PGIMER Chandigarh, Advanced Maternal & Gynaecology Centre"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -23377,7 +23377,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 32.0998,
     "lng": 76.2691,
     "name": {
-      "en": "Dr. Rajendra Prasad GMC Tanda — Maternity Wing"
+      "en": "Dr. Rajendra Prasad GMC Tanda, Maternity Wing"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -23539,7 +23539,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 29.2183,
     "lng": 79.513,
     "name": {
-      "en": " Soban Singh Jeena Base Hospital — Women & Maternity Wing (Haldwani, Uttarakhand, India)"
+      "en": "Soban Singh Jeena Base Hospital, Women & Maternity Wing (Haldwani, Uttarakhand, India)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -23701,7 +23701,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 25.3201,
     "lng": 82.9764,
     "name": {
-      "en": "Sir Sunderlal Hospital (BHU) — Department of Obstetrics & Gynaecology (Varanasi, UP, India)"
+      "en": "Sir Sunderlal Hospital (BHU), Department of Obstetrics & Gynaecology (Varanasi, UP, India)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -24160,7 +24160,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 26.2414,
     "lng": 73.0218,
     "name": {
-      "en": "Sambhali Trust — Women’s Empowerment & Crisis Safe Center (Jodhpur, Rajasthan, India)"
+      "en": "Sambhali Trust, Women’s Empowerment & Crisis Safe Center (Jodhpur, Rajasthan, India)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -24295,7 +24295,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 18.9457,
     "lng": 72.8305,
     "name": {
-      "en": "Urja Trust — Young Women’s Safe Shelter & Sanctuary (Mumbai, Maharashtra, India)"
+      "en": "Urja Trust, Young Women’s Safe Shelter & Sanctuary (Mumbai, Maharashtra, India)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -24862,7 +24862,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.3072,
     "lng": 73.1812,
     "name": {
-      "en": "SSG Hospital — Rukshmaniben Maternity Wing Vadodara"
+      "en": "SSG Hospital, Rukshmaniben Maternity Wing Vadodara"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -24916,7 +24916,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 23.242,
     "lng": 69.6669,
     "name": {
-      "en": "GK General Hospital — Kutch Maternal Wing"
+      "en": "GK General Hospital, Kutch Maternal Wing"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -24970,7 +24970,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 15.46,
     "lng": 73.858,
     "name": {
-      "en": "Goa Medical College (Bambolim) — OB/GYN & Maternity"
+      "en": "Goa Medical College (Bambolim), OB/GYN & Maternity"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -24997,7 +24997,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 15.4625,
     "lng": 73.8555,
     "name": {
-      "en": "Bailancho Saad — Women’s Collective & Crisis Support Center (Panaji, Goa, India)"
+      "en": "Bailancho Saad, Women’s Collective & Crisis Support Center (Panaji, Goa, India)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -25132,7 +25132,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.7221,
     "lng": 75.8602,
     "name": {
-      "en": "Apollo Hospitals Indore — Women’s & Maternity Center (Indore, Madhya Pradesh, India)"
+      "en": "Apollo Hospitals Indore, Women’s & Maternity Center (Indore, Madhya Pradesh, India)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -25240,7 +25240,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 21.2514,
     "lng": 81.6296,
     "name": {
-      "en": "Dr. B.R. Ambedkar Memorial Hospital — Mother & Child Block Raipur"
+      "en": "Dr. B.R. Ambedkar Memorial Hospital, Mother & Child Block Raipur"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -25699,7 +25699,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 12.9249,
     "lng": 79.1353,
     "name": {
-      "en": "Christian Medical College (CMC) Vellore — OB/GYN & Maternal Health"
+      "en": "Christian Medical College (CMC) Vellore, OB/GYN & Maternal Health"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -25726,7 +25726,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 12.9274,
     "lng": 79.1328,
     "name": {
-      "en": "Christian Medical College (CMC Vellore) — CHAD Rural Women’s Outreach & Crisis Center (Vellore, TN)"
+      "en": "Christian Medical College (CMC Vellore), CHAD Rural Women’s Outreach & Crisis Center (Vellore, TN)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -25834,7 +25834,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 13.0612,
     "lng": 80.2731,
     "name": {
-      "en": "PCVC Dhwani — Domestic Violence Crisis & Burn/Trauma Recovery Shelter (Chennai, Tamil Nadu, India)"
+      "en": "PCVC Dhwani, Domestic Violence Crisis & Burn/Trauma Recovery Shelter (Chennai, Tamil Nadu, India)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -25888,7 +25888,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 9.9252,
     "lng": 78.1198,
     "name": {
-      "en": "Government Rajaji Hospital — Maternal & Child Block Madurai"
+      "en": "Government Rajaji Hospital, Maternal & Child Block Madurai"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -26023,7 +26023,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 10.7905,
     "lng": 78.7047,
     "name": {
-      "en": "Mahatma Gandhi Memorial Government Hospital — Maternity Wing"
+      "en": "Mahatma Gandhi Memorial Government Hospital, Maternity Wing"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -26536,7 +26536,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 10.0326,
     "lng": 76.2999,
     "name": {
-      "en": "Amrita Hospital Kochi — Department of Obstetrics & Gynaecology (Kochi, Kerala, India)"
+      "en": "Amrita Hospital Kochi, Department of Obstetrics & Gynaecology (Kochi, Kerala, India)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -26779,7 +26779,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 26.7271,
     "lng": 88.3953,
     "name": {
-      "en": "North Bengal Medical College — Maternity Wing Siliguri"
+      "en": "North Bengal Medical College, Maternity Wing Siliguri"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -26860,7 +26860,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 20.465,
     "lng": 85.8855,
     "name": {
-      "en": "Kalinga Institute of Medical Sciences (KIMS) — Maternity & OB/GYN Center (Bhubaneswar, Odisha)"
+      "en": "Kalinga Institute of Medical Sciences (KIMS), Maternity & OB/GYN Center (Bhubaneswar, Odisha)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -26914,7 +26914,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 21.4669,
     "lng": 83.9812,
     "name": {
-      "en": "VIMSAR Burla — Mother & Child Hospital"
+      "en": "VIMSAR Burla, Mother & Child Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -26968,7 +26968,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 25.6197,
     "lng": 85.1588,
     "name": {
-      "en": "Patna Medical College and Hospital (PMCH) — Maternity & Gynaecology Block (Patna, Bihar)"
+      "en": "Patna Medical College and Hospital (PMCH), Maternity & Gynaecology Block (Patna, Bihar)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -27022,7 +27022,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 25.6222,
     "lng": 85.1563,
     "name": {
-      "en": "Nari Gunjan — Dalit & Rural Women’s Protection & Safe Center (Patna, Bihar, India)"
+      "en": "Nari Gunjan, Dalit & Rural Women’s Protection & Safe Center (Patna, Bihar, India)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -27076,7 +27076,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 26.1197,
     "lng": 85.391,
     "name": {
-      "en": "SKMCH Muzaffarpur — Mother & Child Hospital"
+      "en": "SKMCH Muzaffarpur, Mother & Child Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -27211,7 +27211,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 27.4728,
     "lng": 94.912,
     "name": {
-      "en": "Assam Medical College (AMCH) — Mother & Child Wing Dibrugarh"
+      "en": "Assam Medical College (AMCH), Mother & Child Wing Dibrugarh"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -27265,7 +27265,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 24.8333,
     "lng": 92.7789,
     "name": {
-      "en": "Silchar Medical College — Obstetrics & Gynaecology"
+      "en": "Silchar Medical College, Obstetrics & Gynaecology"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -27319,7 +27319,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 27.3314,
     "lng": 88.6138,
     "name": {
-      "en": "STNM Hospital — Maternal & Reproductive Wing Gangtok"
+      "en": "STNM Hospital, Maternal & Reproductive Wing Gangtok"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -27373,7 +27373,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 27.0844,
     "lng": 93.6053,
     "name": {
-      "en": "TRIHMS Naharlagun — Maternity & Gynaecology Block"
+      "en": "TRIHMS Naharlagun, Maternity & Gynaecology Block"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -27427,7 +27427,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 25.6751,
     "lng": 94.1086,
     "name": {
-      "en": "Naga Hospital Authority Kohima (NHAK) — Maternity Wing"
+      "en": "Naga Hospital Authority Kohima (NHAK), Maternity Wing"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -27508,7 +27508,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 23.8315,
     "lng": 91.2868,
     "name": {
-      "en": "Indira Gandhi Memorial (IGM) Hospital — Mother & Child Block (Agartala, Tripura, India)"
+      "en": "Indira Gandhi Memorial (IGM) Hospital, Mother & Child Block (Agartala, Tripura, India)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -27913,7 +27913,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 21.7197,
     "lng": 73.1502,
     "name": {
-      "en": "SEWA Rural — Kasturba Maternity & Rural Community Hospital Jhagadia"
+      "en": "SEWA Rural, Kasturba Maternity & Rural Community Hospital Jhagadia"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -28129,7 +28129,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 18.8956,
     "lng": 81.3514,
     "name": {
-      "en": "District Hospital Dantewada — Rural Tribal MCH Maternity Wing (Gondi/Halbi)"
+      "en": "District Hospital Dantewada, Rural Tribal MCH Maternity Wing (Gondi/Halbi)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -28318,7 +28318,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 26.9157,
     "lng": 70.9083,
     "name": {
-      "en": "Jawahar District Hospital — Thar Desert Rural Maternal Referral"
+      "en": "Jawahar District Hospital, Thar Desert Rural Maternal Referral"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -28335,7 +28335,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Jawahar District Hospital — Thar Desert Rural Maternal Referral) serving Jaisalmer / Pokhran, Thar Desert Rural Rajasthan, India. Tap Get Directions for route."
+      "en": "Functioning Hospital (Jawahar District Hospital, Thar Desert Rural Maternal Referral) serving Jaisalmer / Pokhran, Thar Desert Rural Rajasthan, India. Tap Get Directions for route."
     }
   },
   {
@@ -28399,7 +28399,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 23.5461,
     "lng": 74.4349,
     "name": {
-      "en": "MG District Hospital — Vagad Tribal Maternity Wing Banswara (Wagdi)"
+      "en": "MG District Hospital, Vagad Tribal Maternity Wing Banswara (Wagdi)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -28453,7 +28453,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 11.503,
     "lng": 76.4917,
     "name": {
-      "en": "ASHWINI — Gudalur Adivasi Hospital (Paniya, Betta Kurumba, Kattunayakan Maternity Care)"
+      "en": "ASHWINI, Gudalur Adivasi Hospital (Paniya, Betta Kurumba, Kattunayakan Maternity Care)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -28615,7 +28615,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 19.9073,
     "lng": 83.1647,
     "name": {
-      "en": "Saheed Rendo Majhi MCH — Rural Tribal Maternity Wing Kalahandi (Kui/Odia)"
+      "en": "Saheed Rendo Majhi MCH, Rural Tribal Maternity Wing Kalahandi (Kui/Odia)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -28885,7 +28885,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 23.3322,
     "lng": 86.3616,
     "name": {
-      "en": "Deben Mahato Sadar Hospital — Rural Maternal"
+      "en": "Deben Mahato Sadar Hospital, Rural Maternal"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -28902,7 +28902,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Deben Mahato Sadar Hospital — Rural Maternal) serving Purulia / Bankura (Jangal Mahal Rural Belt), West Bengal, India. Tap Get Directions for route."
+      "en": "Functioning Hospital (Deben Mahato Sadar Hospital, Rural Maternal) serving Purulia / Bankura (Jangal Mahal Rural Belt), West Bengal, India. Tap Get Directions for route."
     }
   },
   {
@@ -28912,7 +28912,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 23.3347,
     "lng": 86.3641,
     "name": {
-      "en": "Bankura Sammilani Medical College — Maternal & Sickle Cell Care Unit (Bankura / Purulia, West Bengal)"
+      "en": "Bankura Sammilani Medical College, Maternal & Sickle Cell Care Unit (Bankura / Purulia, West Bengal)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -28966,7 +28966,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 26.3242,
     "lng": 89.4482,
     "name": {
-      "en": "Maharaja Jitendra Narayan (MJN) Medical College & Hospital — Maternity Wing (Cooch Behar, West Bengal)"
+      "en": "Maharaja Jitendra Narayan (MJN) Medical College & Hospital, Maternity Wing (Cooch Behar, West Bengal)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -29128,7 +29128,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.5519,
     "lng": 85.8037,
     "name": {
-      "en": "Sadar Hospital Chaibasa — Ho Tribal Maternal"
+      "en": "Sadar Hospital Chaibasa, Ho Tribal Maternal"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -29145,7 +29145,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Sadar Hospital Chaibasa — Ho Tribal Maternal) serving Chaibasa, West Singhbhum (Saranda Forest), Rural Jharkhand, India. Tap Get Directions for route."
+      "en": "Functioning Hospital (Sadar Hospital Chaibasa, Ho Tribal Maternal) serving Chaibasa, West Singhbhum (Saranda Forest), Rural Jharkhand, India. Tap Get Directions for route."
     }
   },
   {
@@ -29209,7 +29209,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 26.0917,
     "lng": 87.9383,
     "name": {
-      "en": "Sadar Hospital Kishanganj — Rural Floodplain Maternal"
+      "en": "Sadar Hospital Kishanganj, Rural Floodplain Maternal"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -29226,7 +29226,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Sadar Hospital Kishanganj — Rural Floodplain Maternal) serving Kishanganj / Purnia, Seemanchal Rural Floodplain, Bihar, India. Tap Get Directions for route."
+      "en": "Functioning Hospital (Sadar Hospital Kishanganj, Rural Floodplain Maternal) serving Kishanganj / Purnia, Seemanchal Rural Floodplain, Bihar, India. Tap Get Directions for route."
     }
   },
   {
@@ -29263,7 +29263,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 26.0942,
     "lng": 87.9358,
     "name": {
-      "en": "Bhumika Vihar — Seemanchal Anti-Trafficking & Girls’ Safe Shelter (Kishanganj / Purnia, Bihar)"
+      "en": "Bhumika Vihar, Seemanchal Anti-Trafficking & Girls’ Safe Shelter (Kishanganj / Purnia, Bihar)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -29317,7 +29317,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 26.8025,
     "lng": 84.5042,
     "name": {
-      "en": "GMCH Bettiah — Maharani Janaki Kunwar Rural Maternal Wing (Bhojpuri/Tharu)"
+      "en": "GMCH Bettiah, Maharani Janaki Kunwar Rural Maternal Wing (Bhojpuri/Tharu)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -29506,7 +29506,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.7674,
     "lng": 74.5908,
     "name": {
-      "en": "District Hospital Jhabua — Rural Bhil Maternal"
+      "en": "District Hospital Jhabua, Rural Bhil Maternal"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -29523,7 +29523,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (District Hospital Jhabua — Rural Bhil Maternal) serving Jhabua / Alirajpur (Bhil Tribal Belt), Rural Madhya Pradesh, India. Tap Get Directions for route."
+      "en": "Functioning Hospital (District Hospital Jhabua, Rural Bhil Maternal) serving Jhabua / Alirajpur (Bhil Tribal Belt), Rural Madhya Pradesh, India. Tap Get Directions for route."
     }
   },
   {
@@ -29533,7 +29533,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.7699,
     "lng": 74.5933,
     "name": {
-      "en": "Alirajpur District Hospital — Tribal Maternal & Sickle Cell Care Unit (Alirajpur / Jhabua, MP)"
+      "en": "Alirajpur District Hospital, Tribal Maternal & Sickle Cell Care Unit (Alirajpur / Jhabua, MP)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -29587,7 +29587,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.5982,
     "lng": 80.3714,
     "name": {
-      "en": "District Hospital Mandla — Rural Baiga"
+      "en": "District Hospital Mandla, Rural Baiga"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -29604,7 +29604,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (District Hospital Mandla — Rural Baiga) serving Mandla / Dindori (Baiga Chak Forest), Rural Madhya Pradesh, India. Tap Get Directions for route."
+      "en": "Functioning Hospital (District Hospital Mandla, Rural Baiga) serving Mandla / Dindori (Baiga Chak Forest), Rural Madhya Pradesh, India. Tap Get Directions for route."
     }
   },
   {
@@ -29614,7 +29614,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.6007,
     "lng": 80.3739,
     "name": {
-      "en": "Dindori District Hospital — Baiga & Gond Tribal Maternity Wing (Dindori / Mandla, Madhya Pradesh)"
+      "en": "Dindori District Hospital, Baiga & Gond Tribal Maternity Wing (Dindori / Mandla, Madhya Pradesh)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -29722,7 +29722,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 32.2261,
     "lng": 78.071,
     "name": {
-      "en": "Community Health Centre (CHC) Kaza — High-Altitude Rural Delivery Point (Bhoti)"
+      "en": "Community Health Centre (CHC) Kaza, High-Altitude Rural Delivery Point (Bhoti)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -29857,7 +29857,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 29.8362,
     "lng": 79.7713,
     "name": {
-      "en": "District Hospital Bageshwar — Rural Himalayan Maternal Unit (Kumaoni)"
+      "en": "District Hospital Bageshwar, Rural Himalayan Maternal Unit (Kumaoni)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -29938,7 +29938,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 33.4665,
     "lng": 76.8775,
     "name": {
-      "en": "CHC Padum (Zanskar Rural Winter Maternity — Purgi/Zanskari)"
+      "en": "CHC Padum (Zanskar Rural Winter Maternity, Purgi/Zanskari)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -29955,7 +29955,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (CHC Padum (Zanskar Rural Winter Maternity — Purgi/Zanskari)) serving Kargil / Zanskar, Rural Ladakh, India. Tap Get Directions for route."
+      "en": "Functioning Hospital (CHC Padum (Zanskar Rural Winter Maternity, Purgi/Zanskari)) serving Kargil / Zanskar, Rural Ladakh, India. Tap Get Directions for route."
     }
   },
   {
@@ -30127,7 +30127,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 25.1633,
     "lng": 93.0168,
     "name": {
-      "en": "Haflong Civil Hospital — Hill District Maternity Wing (Dimasa/Karbi)"
+      "en": "Haflong Civil Hospital, Hill District Maternity Wing (Dimasa/Karbi)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -30262,7 +30262,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 26.7225,
     "lng": 95.0289,
     "name": {
-      "en": "District Hospital Mon — Konyak Rural Maternal Unit"
+      "en": "District Hospital Mon, Konyak Rural Maternal Unit"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -30316,7 +30316,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 24.3338,
     "lng": 93.6793,
     "name": {
-      "en": "District Hospital Churachandpur — Hill Maternity & Midwifery Wing"
+      "en": "District Hospital Churachandpur, Hill Maternity & Midwifery Wing"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -30397,7 +30397,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 27.5861,
     "lng": 91.8594,
     "name": {
-      "en": "Khandro Drowa Sangmo District Hospital Tawang — Maternal Wing (Monpa/Apatani)"
+      "en": "Khandro Drowa Sangmo District Hospital Tawang, Maternal Wing (Monpa/Apatani)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -30451,7 +30451,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 11.7924,
     "lng": 76.004,
     "name": {
-      "en": "Wayanad Government Medical College — Tribal Maternal"
+      "en": "Wayanad Government Medical College, Tribal Maternal"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -30468,7 +30468,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Wayanad Government Medical College — Tribal Maternal) serving Wayanad (Kalpetta / Mananthavady), Western Ghats Tribal Kerala, India. Tap Get Directions for route."
+      "en": "Functioning Hospital (Wayanad Government Medical College, Tribal Maternal) serving Wayanad (Kalpetta / Mananthavady), Western Ghats Tribal Kerala, India. Tap Get Directions for route."
     }
   },
   {
@@ -30478,7 +30478,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 11.7949,
     "lng": 76.0065,
     "name": {
-      "en": "Government District Hospital Mananthavady — Tribal Maternal & Sickle Cell Wing (Wayanad, Kerala)"
+      "en": "Government District Hospital Mananthavady, Tribal Maternal & Sickle Cell Wing (Wayanad, Kerala)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -30613,7 +30613,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 16.2076,
     "lng": 77.3463,
     "name": {
-      "en": "RIMS Teaching Hospital Raichur — Rural Maternal"
+      "en": "RIMS Teaching Hospital Raichur, Rural Maternal"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -30630,7 +30630,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (RIMS Teaching Hospital Raichur — Rural Maternal) serving Raichur / Yadgir / Kalaburagi (Kalyana Karnataka Rural Belt), India. Tap Get Directions for route."
+      "en": "Functioning Hospital (RIMS Teaching Hospital Raichur, Rural Maternal) serving Raichur / Yadgir / Kalaburagi (Kalyana Karnataka Rural Belt), India. Tap Get Directions for route."
     }
   },
   {
@@ -30640,7 +30640,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 16.2101,
     "lng": 77.3488,
     "name": {
-      "en": "Yadgir District Hospital — Maternal & Nutrition Rehabilitation Wing (Yadgir / Raichur, Karnataka)"
+      "en": "Yadgir District Hospital, Maternal & Nutrition Rehabilitation Wing (Yadgir / Raichur, Karnataka)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -30694,7 +30694,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 19.6641,
     "lng": 78.532,
     "name": {
-      "en": "Rajiv Gandhi Institute of Medical Sciences (RIMS Adilabad) — Mother & Child Hospital (Adilabad, Telangana)"
+      "en": "Rajiv Gandhi Institute of Medical Sciences (RIMS Adilabad), Mother & Child Hospital (Adilabad, Telangana)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -30775,7 +30775,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 18.0815,
     "lng": 82.6625,
     "name": {
-      "en": "District Hospital Paderu — Eastern Ghats Tribal Birth Waiting Home & Maternity"
+      "en": "District Hospital Paderu, Eastern Ghats Tribal Birth Waiting Home & Maternity"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -30910,7 +30910,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 9.1667,
     "lng": 92.7833,
     "name": {
-      "en": "BJR Hospital Car Nicobar — Island Maternity"
+      "en": "BJR Hospital Car Nicobar, Island Maternity"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -30927,7 +30927,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (BJR Hospital Car Nicobar — Island Maternity) serving Port Blair / Car Nicobar, Andaman & Nicobar Islands, India. Tap Get Directions for route."
+      "en": "Functioning Hospital (BJR Hospital Car Nicobar, Island Maternity) serving Port Blair / Car Nicobar, Andaman & Nicobar Islands, India. Tap Get Directions for route."
     }
   },
   {
@@ -30964,7 +30964,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 10.5667,
     "lng": 72.6417,
     "name": {
-      "en": "Indira Gandhi Hospital Kavaratti — Island Maternal"
+      "en": "Indira Gandhi Hospital Kavaratti, Island Maternal"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -30981,7 +30981,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Indira Gandhi Hospital Kavaratti — Island Maternal) serving Kavaratti / Agatti, Lakshadweep Coral Islands, India. Tap Get Directions for route."
+      "en": "Functioning Hospital (Indira Gandhi Hospital Kavaratti, Island Maternal) serving Kavaratti / Agatti, Lakshadweep Coral Islands, India. Tap Get Directions for route."
     }
   },
   {
@@ -30991,7 +30991,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 10.858,
     "lng": 72.1925,
     "name": {
-      "en": "Government Hospital Agatti Island — Maternity & Emergency Air-Ambulance Referral Center (Lakshadweep)"
+      "en": "Government Hospital Agatti Island, Maternity & Emergency Air-Ambulance Referral Center (Lakshadweep)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -31072,7 +31072,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 39.9244,
     "lng": 116.4653,
     "name": {
-      "en": "Peking Union Medical College Hospital (PUMCH / 北京协和医院) — Obstetrics & Gynecology (Beijing)"
+      "en": "Peking Union Medical College Hospital (PUMCH / 北京协和医院), Obstetrics & Gynecology (Beijing)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -31153,7 +31153,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 39.9388,
     "lng": 116.3652,
     "name": {
-      "en": "Peking University First Hospital — Women & Children’s Health Center (北大妇儿医院)"
+      "en": "Peking University First Hospital, Women & Children’s Health Center (北大妇儿医院)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -31477,7 +31477,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 40.8426,
     "lng": 111.7492,
     "name": {
-      "en": "Inner Mongolia Maternal and Child Health Care Hospital (内蒙古自治区妇幼保健院 — Mongolian/Mandarin)"
+      "en": "Inner Mongolia Maternal and Child Health Care Hospital (内蒙古自治区妇幼保健院, Mongolian/Mandarin)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -31531,7 +31531,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.2153,
     "lng": 119.7581,
     "name": {
-      "en": "Hulunbuir People’s Hospital — Pastoral Maternal & OB/GYN Center"
+      "en": "Hulunbuir People’s Hospital, Pastoral Maternal & OB/GYN Center"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -31585,7 +31585,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 41.7968,
     "lng": 123.4139,
     "name": {
-      "en": "Shengjing Hospital of China Medical University — OB/GYN"
+      "en": "Shengjing Hospital of China Medical University, OB/GYN"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -31602,7 +31602,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Shengjing Hospital of China Medical University — OB/GYN) serving Shenyang, Liaoning, China. Tap Get Directions for route."
+      "en": "Functioning Hospital (Shengjing Hospital of China Medical University, OB/GYN) serving Shenyang, Liaoning, China. Tap Get Directions for route."
     }
   },
   {
@@ -31801,7 +31801,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.8913,
     "lng": 129.5089,
     "name": {
-      "en": "Yanbian University Hospital — Maternal & OB/GYN Center (Korean/Mandarin)"
+      "en": "Yanbian University Hospital, Maternal & OB/GYN Center (Korean/Mandarin)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -31963,7 +31963,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 47.3543,
     "lng": 123.9182,
     "name": {
-      "en": "Qiqihar First Hospital — Maternal"
+      "en": "Qiqihar First Hospital, Maternal"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -31980,7 +31980,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Qiqihar First Hospital — Maternal) serving Qiqihar / Mudanjiang, Rural Heilongjiang, China. Tap Get Directions for route."
+      "en": "Functioning Hospital (Qiqihar First Hospital, Maternal) serving Qiqihar / Mudanjiang, Rural Heilongjiang, China. Tap Get Directions for route."
     }
   },
   {
@@ -31990,7 +31990,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 44.5861,
     "lng": 129.6,
     "name": {
-      "en": "Mudanjiang Maternal and Child Health Hospital (牡丹江市妇幼保健院 — Mudanjiang, Heilongjiang)"
+      "en": "Mudanjiang Maternal and Child Health Hospital (牡丹江市妇幼保健院, Mudanjiang, Heilongjiang)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -32125,7 +32125,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 31.2041,
     "lng": 121.4245,
     "name": {
-      "en": "International Peace Maternity and Child Health Hospital (IPMCH / 中国福利会国际和平妇幼保健院 — Shanghai)"
+      "en": "International Peace Maternity and Child Health Hospital (IPMCH / 中国福利会国际和平妇幼保健院, Shanghai)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -32260,7 +32260,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 31.2989,
     "lng": 120.5853,
     "name": {
-      "en": "Suzhou Municipal Hospital — Maternal & Child Health Branch (苏州市立医院妇幼院区)"
+      "en": "Suzhou Municipal Hospital, Maternal & Child Health Branch (苏州市立医院妇幼院区)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -32557,7 +32557,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 31.3529,
     "lng": 118.4331,
     "name": {
-      "en": "Yijishan Hospital — Obstetrics & Gynecology Center Wuhu"
+      "en": "Yijishan Hospital, Obstetrics & Gynecology Center Wuhu"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -32854,7 +32854,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.6537,
     "lng": 117.1226,
     "name": {
-      "en": "Qilu Hospital of Shandong University (山东大学齐鲁医院) — Obstetrics & Gynecology (Jinan, Shandong)"
+      "en": "Qilu Hospital of Shandong University (山东大学齐鲁医院), Obstetrics & Gynecology (Jinan, Shandong)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -33151,7 +33151,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 30.2722,
     "lng": 109.4881,
     "name": {
-      "en": "Enshi Prefecture Central Hospital — Maternal & Child Center"
+      "en": "Enshi Prefecture Central Hospital, Maternal & Child Center"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -33232,7 +33232,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 28.2307,
     "lng": 112.9413,
     "name": {
-      "en": "Xiangya Hospital Central South University (中南大学湘雅医院) — Obstetrics & Gynecology (Changsha, Hunan)"
+      "en": "Xiangya Hospital Central South University (中南大学湘雅医院), Obstetrics & Gynecology (Changsha, Hunan)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -33556,7 +33556,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.817,
     "lng": 108.3665,
     "name": {
-      "en": "Maternal and Child Health Hospital of Guangxi (广西壮族自治区妇幼保健院 — Zhuang/Mandarin)"
+      "en": "Maternal and Child Health Hospital of Guangxi (广西壮族自治区妇幼保健院, Zhuang/Mandarin)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -33772,7 +33772,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.28,
     "lng": 114.1756,
     "name": {
-      "en": "Kwong Wah Hospital — OB/GYN & Maternity"
+      "en": "Kwong Wah Hospital, OB/GYN & Maternity"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -33789,7 +33789,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Kwong Wah Hospital — OB/GYN & Maternity) serving Hong Kong SAR. Tap Get Directions for route."
+      "en": "Functioning Hospital (Kwong Wah Hospital, OB/GYN & Maternity) serving Hong Kong SAR. Tap Get Directions for route."
     }
   },
   {
@@ -33799,7 +33799,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.28,
     "lng": 114.1706,
     "name": {
-      "en": "Harmony House (和諧之家) — Domestic Violence Women’s Shelter & 24-Hour Hotline (Hong Kong)"
+      "en": "Harmony House (和諧之家), Domestic Violence Women’s Shelter & 24-Hour Hotline (Hong Kong)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -33853,7 +33853,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.1987,
     "lng": 113.5439,
     "name": {
-      "en": "Centro Hospitalar Conde de São Januário — Maternity & OB/GYN"
+      "en": "Centro Hospitalar Conde de São Januário, Maternity & OB/GYN"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -34042,7 +34042,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 27.8946,
     "lng": 102.2634,
     "name": {
-      "en": "Liangshan Maternal and Child Health Care Hospital (凉山州妇幼保健院 — Nuosu Yi/Mandarin)"
+      "en": "Liangshan Maternal and Child Health Care Hospital (凉山州妇幼保健院, Nuosu Yi/Mandarin)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -34096,7 +34096,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 30.051,
     "lng": 101.9625,
     "name": {
-      "en": "Garzê Prefecture People’s Hospital — Highland Maternal Center (Khams Tibetan)"
+      "en": "Garzê Prefecture People’s Hospital, Highland Maternal Center (Khams Tibetan)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -34474,7 +34474,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 29.6525,
     "lng": 91.1721,
     "name": {
-      "en": "Tibet Autonomous Region Maternal and Child Health Hospital (西藏自治区妇产儿童医院 — Tibetan/Mandarin)"
+      "en": "Tibet Autonomous Region Maternal and Child Health Hospital (西藏自治区妇产儿童医院, Tibetan/Mandarin)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -34528,7 +34528,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 29.2669,
     "lng": 88.8806,
     "name": {
-      "en": "Shigatse People’s Hospital — High-Altitude Maternal & Midwifery Wing"
+      "en": "Shigatse People’s Hospital, High-Altitude Maternal & Midwifery Wing"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -34663,7 +34663,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.5853,
     "lng": 109.4898,
     "name": {
-      "en": "Yan’an University Affiliated Hospital — Maternal & Child Branch"
+      "en": "Yan’an University Affiliated Hospital, Maternal & Child Branch"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -34933,7 +34933,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 33.0052,
     "lng": 97.0066,
     "name": {
-      "en": "Yushu Prefecture People’s Hospital — Nomadic Maternal & Midwifery Center"
+      "en": "Yushu Prefecture People’s Hospital, Nomadic Maternal & Midwifery Center"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -35068,7 +35068,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.8256,
     "lng": 87.6168,
     "name": {
-      "en": "Urumqi Maternal and Child Health Care Hospital / Xinjiang Uygur Autonomous Region Maternal Hospital (新疆妇幼保健院 — Uyghur/Kazakh/Mandarin)"
+      "en": "Urumqi Maternal and Child Health Care Hospital / Xinjiang Uygur Autonomous Region Maternal Hospital (新疆妇幼保健院, Uyghur/Kazakh/Mandarin)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -35149,7 +35149,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 39.4704,
     "lng": 75.9898,
     "name": {
-      "en": "First People’s Hospital of Kashgar — Maternal & OB/GYN Center (Uyghur/Kyrgyz)"
+      "en": "First People’s Hospital of Kashgar, Maternal & OB/GYN Center (Uyghur/Kyrgyz)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -35257,7 +35257,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.7435,
     "lng": 3.095,
     "name": {
-      "en": "CHU Nafissa Hamoud (ex-Parnet) — Maternity & Gynecology University Hospital (Algiers)"
+      "en": "CHU Nafissa Hamoud (ex-Parnet), Maternity & Gynecology University Hospital (Algiers)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -35284,7 +35284,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.746,
     "lng": 3.0925,
     "name": {
-      "en": "Réseau Wassila — Collectif de Défense des Droits des Femmes et des Enfants (Algiers, Algeria)"
+      "en": "Réseau Wassila, Collectif de Défense des Droits des Femmes et des Enfants (Algiers, Algeria)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -35419,7 +35419,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.47,
     "lng": 2.8277,
     "name": {
-      "en": "CHU Frantz Fanon — Obstetrics & Gynecology Center Blida"
+      "en": "CHU Frantz Fanon, Obstetrics & Gynecology Center Blida"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -35716,7 +35716,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 35.9311,
     "lng": 0.0892,
     "name": {
-      "en": "EPH Che Guevara de Mostaganem — Service de Maternité (Mostaganem, Algeria)"
+      "en": "EPH Che Guevara de Mostaganem, Service de Maternité (Mostaganem, Algeria)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -35878,7 +35878,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.7118,
     "lng": 4.0459,
     "name": {
-      "en": "CHU Nedir Mohamed de Tizi Ouzou — Maternité Sebihi (Tizi Ouzou, Kabylia, Algeria)"
+      "en": "CHU Nedir Mohamed de Tizi Ouzou, Maternité Sebihi (Tizi Ouzou, Kabylia, Algeria)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -36094,7 +36094,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.365,
     "lng": 6.6147,
     "name": {
-      "en": "CHU Dr. Benbadis de Constantine — Maternité Sidi Mabrouk (Constantine, Algeria)"
+      "en": "CHU Dr. Benbadis de Constantine, Maternité Sidi Mabrouk (Constantine, Algeria)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -36175,7 +36175,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.9,
     "lng": 7.7667,
     "name": {
-      "en": "CHU Ibn Rochd d’Annaba — Clinique Mère-Enfant El Bouni (Annaba, Algeria)"
+      "en": "CHU Ibn Rochd d’Annaba, Clinique Mère-Enfant El Bouni (Annaba, Algeria)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -36823,7 +36823,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 27.8742,
     "lng": -0.2939,
     "name": {
-      "en": "EPH Ibn Sina d’Adrar — Maternité du Touat (Adrar, Algeria)"
+      "en": "EPH Ibn Sina d’Adrar, Maternité du Touat (Adrar, Algeria)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -36904,7 +36904,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 27.6711,
     "lng": -8.1474,
     "name": {
-      "en": "EPH Si El Haouès de Tindouf — Maternité & Urgences (Tindouf, Algeria)"
+      "en": "EPH Si El Haouès de Tindouf, Maternité & Urgences (Tindouf, Algeria)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -37066,7 +37066,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 24.5534,
     "lng": 9.4844,
     "name": {
-      "en": "EPH de Djanet — Maternité du Tassili n’Ajjer (Djanet, Algeria)"
+      "en": "EPH de Djanet, Maternité du Tassili n’Ajjer (Djanet, Algeria)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -37147,7 +37147,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 32.8872,
     "lng": 13.1913,
     "name": {
-      "en": "Al-Jalaa Maternity and Gynecology Hospital (مستشفى الجلاء للولادة — Tripoli)"
+      "en": "Al-Jalaa Maternity and Gynecology Hospital (مستشفى الجلاء للولادة, Tripoli)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -37201,7 +37201,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 32.852,
     "lng": 13.268,
     "name": {
-      "en": "Tripoli University Hospital (Tripoli Medical Center) — OB/GYN Tower"
+      "en": "Tripoli University Hospital (Tripoli Medical Center), OB/GYN Tower"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -37255,7 +37255,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 32.3754,
     "lng": 15.0925,
     "name": {
-      "en": "Misrata Central Hospital — Maternity & Women’s Department"
+      "en": "Misrata Central Hospital, Maternity & Women’s Department"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -37336,7 +37336,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 32.7571,
     "lng": 12.7276,
     "name": {
-      "en": "Zawiya Teaching Hospital — Obstetrics & Maternity Unit"
+      "en": "Zawiya Teaching Hospital, Obstetrics & Maternity Unit"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -37390,7 +37390,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 32.1722,
     "lng": 13.0203,
     "name": {
-      "en": "Gharyan Central Teaching Hospital — Maternity Wing (Nafusi Amazigh/Arabic)"
+      "en": "Gharyan Central Teaching Hospital, Maternity Wing (Nafusi Amazigh/Arabic)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -37444,7 +37444,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 31.2089,
     "lng": 16.5887,
     "name": {
-      "en": "Ibn Sina Teaching Hospital Sirte — Maternal & Newborn Wing"
+      "en": "Ibn Sina Teaching Hospital Sirte, Maternal & Newborn Wing"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -37606,7 +37606,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 32.7627,
     "lng": 21.7551,
     "name": {
-      "en": "Al-Bayda Medical Center (Al-Thawra Hospital) — OB/GYN Ward"
+      "en": "Al-Bayda Medical Center (Al-Thawra Hospital), OB/GYN Ward"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -37741,7 +37741,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 32.0836,
     "lng": 23.9764,
     "name": {
-      "en": "Tobruk Medical Center — Obstetrics , Gynecology"
+      "en": "Tobruk Medical Center, Obstetrics , Gynecology"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -37758,7 +37758,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Tobruk Medical Center — Obstetrics , Gynecology) serving Tobruk, Eastern Border, Libya. Tap Get Directions for route."
+      "en": "Functioning Hospital (Tobruk Medical Center, Obstetrics , Gynecology) serving Tobruk, Eastern Border, Libya. Tap Get Directions for route."
     }
   },
   {
@@ -37768,7 +37768,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 32.0861,
     "lng": 23.9789,
     "name": {
-      "en": "Tobruk Medical Center — Maternal & Migrant Emergency Triage Clinic (Tobruk, Libya)"
+      "en": "Tobruk Medical Center, Maternal & Migrant Emergency Triage Clinic (Tobruk, Libya)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -37849,7 +37849,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 27.0377,
     "lng": 14.4283,
     "name": {
-      "en": "Sabha Medical Center — Southern Sahara Maternity & Fistula Referral"
+      "en": "Sabha Medical Center, Southern Sahara Maternity & Fistula Referral"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -37930,7 +37930,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 24.9633,
     "lng": 10.18,
     "name": {
-      "en": "Ghat General Hospital — Rural Saharan Maternity Unit"
+      "en": "Ghat General Hospital, Rural Saharan Maternity Unit"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -37984,7 +37984,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 24.1989,
     "lng": 23.2909,
     "name": {
-      "en": "Attia Al-Kaseh Hospital Kufra — Maternity"
+      "en": "Attia Al-Kaseh Hospital Kufra, Maternity"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -38001,7 +38001,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Attia Al-Kaseh Hospital Kufra — Maternity) serving Kufra Oasis, Southeastern Sahara, Libya. Tap Get Directions for route."
+      "en": "Functioning Hospital (Attia Al-Kaseh Hospital Kufra, Maternity) serving Kufra Oasis, Southeastern Sahara, Libya. Tap Get Directions for route."
     }
   },
   {
@@ -38254,7 +38254,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 31.0409,
     "lng": 31.3785,
     "name": {
-      "en": "Mansoura University Hospital — OB/GYN & Women’s Health Center"
+      "en": "Mansoura University Hospital, OB/GYN & Women’s Health Center"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -38308,7 +38308,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 30.7865,
     "lng": 31.0004,
     "name": {
-      "en": "Tanta University Hospital — Obstetrics & Gynecology Department"
+      "en": "Tanta University Hospital, Obstetrics & Gynecology Department"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -38443,7 +38443,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 31.1321,
     "lng": 33.8033,
     "name": {
-      "en": "El-Arish General Hospital — Maternity"
+      "en": "El-Arish General Hospital, Maternity"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -38460,7 +38460,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (El-Arish General Hospital — Maternity) serving El-Arish, North Sinai, Egypt. Tap Get Directions for route."
+      "en": "Functioning Hospital (El-Arish General Hospital, Maternity) serving El-Arish, North Sinai, Egypt. Tap Get Directions for route."
     }
   },
   {
@@ -38470,7 +38470,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 31.1346,
     "lng": 33.8058,
     "name": {
-      "en": "El-Arish General Hospital — Maternal & Humanitarian Triage Ward (North Sinai, Egypt)"
+      "en": "El-Arish General Hospital, Maternal & Humanitarian Triage Ward (North Sinai, Egypt)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -38551,7 +38551,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 27.9158,
     "lng": 34.33,
     "name": {
-      "en": "Sharm El-Sheikh International Hospital — Maternal"
+      "en": "Sharm El-Sheikh International Hospital, Maternal"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -38568,7 +38568,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Sharm El-Sheikh International Hospital — Maternal) serving Sharm El-Sheikh / El-Tor, South Sinai, Egypt. Tap Get Directions for route."
+      "en": "Functioning Hospital (Sharm El-Sheikh International Hospital, Maternal) serving Sharm El-Sheikh / El-Tor, South Sinai, Egypt. Tap Get Directions for route."
     }
   },
   {
@@ -38578,7 +38578,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 28.2417,
     "lng": 33.6222,
     "name": {
-      "en": "El-Tor General Hospital — South Sinai Maternal & Bedouin Women’s Outreach Clinic (Sinai, Egypt)"
+      "en": "El-Tor General Hospital, South Sinai Maternal & Bedouin Women’s Outreach Clinic (Sinai, Egypt)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -38794,7 +38794,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 26.557,
     "lng": 31.6948,
     "name": {
-      "en": "Sohag University Hospital — Obstetrics & Gynecology Wing"
+      "en": "Sohag University Hospital, Obstetrics & Gynecology Wing"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -38848,7 +38848,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 25.6872,
     "lng": 32.6396,
     "name": {
-      "en": "Luxor International / Karnak Medical Complex — Maternity & Women’s Center"
+      "en": "Luxor International / Karnak Medical Complex, Maternity & Women’s Center"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -38902,7 +38902,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 24.0889,
     "lng": 32.8998,
     "name": {
-      "en": "Aswan University Hospital — Obstetrics , Gynecology"
+      "en": "Aswan University Hospital, Obstetrics , Gynecology"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -38919,7 +38919,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Aswan University Hospital — Obstetrics , Gynecology) serving Aswan (Nubia), Southern Egypt. Tap Get Directions for route."
+      "en": "Functioning Hospital (Aswan University Hospital, Obstetrics , Gynecology) serving Aswan (Nubia), Southern Egypt. Tap Get Directions for route."
     }
   },
   {
@@ -39010,7 +39010,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 27.2579,
     "lng": 33.8116,
     "name": {
-      "en": "Hurghada General Hospital — Maternity & Women’s Care"
+      "en": "Hurghada General Hospital, Maternity & Women’s Care"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -39145,7 +39145,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 25.439,
     "lng": 30.5586,
     "name": {
-      "en": "El-Kharga General Hospital — Western Desert Oasis Maternity Unit"
+      "en": "El-Kharga General Hospital, Western Desert Oasis Maternity Unit"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -39199,7 +39199,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 31.6295,
     "lng": -7.9811,
     "name": {
-      "en": "CHU Mohammed VI — Hôpital Mère-Enfant Marrakech (Tashelhit/Arabic)"
+      "en": "CHU Mohammed VI, Hôpital Mère-Enfant Marrakech (Tashelhit/Arabic)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -39253,7 +39253,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 34.0181,
     "lng": -5.0078,
     "name": {
-      "en": "CHU Hassan II — Service de Gynécologie-Obstétrique Fès"
+      "en": "CHU Hassan II, Service de Gynécologie-Obstétrique Fès"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -39307,7 +39307,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 35.7595,
     "lng": -5.834,
     "name": {
-      "en": "CHU Mohammed VI de Tanger — Hôpital Mère-Enfant (Tangier, Morocco)"
+      "en": "CHU Mohammed VI de Tanger, Hôpital Mère-Enfant (Tangier, Morocco)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -39388,7 +39388,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 34.6814,
     "lng": -1.9086,
     "name": {
-      "en": "CHU Mohammed VI d’Oujda — Hôpital Mère-Enfant (Tarifit/Arabic)"
+      "en": "CHU Mohammed VI d’Oujda, Hôpital Mère-Enfant (Tarifit/Arabic)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -39523,7 +39523,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 30.9335,
     "lng": -6.937,
     "name": {
-      "en": "Hôpital Provincial Sidi Hssain Bennaceur — Maternité Ouarzazate"
+      "en": "Hôpital Provincial Sidi Hssain Bennaceur, Maternité Ouarzazate"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -39577,7 +39577,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 27.1536,
     "lng": -13.2033,
     "name": {
-      "en": "Hôpital Moulay Hassan Ben Mehdi — Maternité Laâyoune (Hassaniya)"
+      "en": "Hôpital Moulay Hassan Ben Mehdi, Maternité Laâyoune (Hassaniya)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -39631,7 +39631,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 34.7406,
     "lng": 10.7603,
     "name": {
-      "en": "CHU Hédi Chaker — Service de Gynécologie-Obstétrique Sfax"
+      "en": "CHU Hédi Chaker, Service de Gynécologie-Obstétrique Sfax"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -39685,7 +39685,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 35.6781,
     "lng": 10.0963,
     "name": {
-      "en": "Hôpital Ibn El Jazzar — Maternité Kairouan"
+      "en": "Hôpital Ibn El Jazzar, Maternité Kairouan"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -39739,7 +39739,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 33.8815,
     "lng": 10.0982,
     "name": {
-      "en": "Hôpital Régional de Gabès — Maternité & Santé Reproductive"
+      "en": "Hôpital Régional de Gabès, Maternité & Santé Reproductive"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -39820,9 +39820,9 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 18.0735,
     "lng": -15.9582,
     "name": {
-      "en": "Mother and Child Hospital Center (Centre Hospitalier Mère et Enfant — CHME) — Nouakchott",
-      "fr": "Centre Hospitalier Mère et Enfant (CHME) — Carrefour Ould Mah, Ksar, Nouakchott",
-      "ar": "مركز مستشفى الأم والطفل — نواكشوط"
+      "en": "Mother and Child Hospital Center (Centre Hospitalier Mère et Enfant, CHME), Nouakchott",
+      "fr": "Centre Hospitalier Mère et Enfant (CHME), Carrefour Ould Mah, Ksar, Nouakchott",
+      "ar": "مركز مستشفى الأم والطفل, نواكشوط"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -39876,7 +39876,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 20.942,
     "lng": -17.036,
     "name": {
-      "en": "Nouadhibou Regional Hospital (Centre Hospitalier Régional de Nouadhibou) — Maternité"
+      "en": "Nouadhibou Regional Hospital (Centre Hospitalier Régional de Nouadhibou), Maternité"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -39957,7 +39957,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 16.6166,
     "lng": -11.4045,
     "name": {
-      "en": "Kiffa Regional Hospital (Centre Hospitalier Régional de Kiffa — Assaba)"
+      "en": "Kiffa Regional Hospital (Centre Hospitalier Régional de Kiffa, Assaba)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -40038,7 +40038,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.7528,
     "lng": 3.0422,
     "name": {
-      "en": "Association Houria pour la Femme Algérienne — جمعية حورية للمرأة الجزائرية (Algiers, Algeria)"
+      "en": "Association Houria pour la Femme Algérienne, جمعية حورية للمرأة الجزائرية (Algiers, Algeria)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -40065,7 +40065,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.7461,
     "lng": 2.9125,
     "name": {
-      "en": "Centre National d’Accueil des Femmes Victimes de Violence — Bouchaoui (مركز استقبال النساء ضحايا العنف ببوشاوي)"
+      "en": "Centre National d’Accueil des Femmes Victimes de Violence, Bouchaoui (مركز استقبال النساء ضحايا العنف ببوشاوي)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -40092,7 +40092,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.6426,
     "lng": 2.6901,
     "name": {
-      "en": "Centre National d’Accueil des Jeunes Filles et Femmes Victimes de Violence — Bou Ismaïl (Tipaza)"
+      "en": "Centre National d’Accueil des Jeunes Filles et Femmes Victimes de Violence, Bou Ismaïl (Tipaza)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -40119,7 +40119,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 45.518,
     "lng": -73.582,
     "name": {
-      "en": "Fédération des maisons d’hébergement pour femmes (FMHF — 24/7 Women’s Shelter Network)"
+      "en": "Fédération des maisons d’hébergement pour femmes (FMHF, 24/7 Women’s Shelter Network)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -40146,7 +40146,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 34.5333,
     "lng": 69.1667,
     "name": {
-      "en": "Malalai Maternity Hospital (شفاخانه ملالی زیږنتون — National OB/GYN Referral)"
+      "en": "Malalai Maternity Hospital (شفاخانه ملالی زیږنتون, National OB/GYN Referral)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -40281,7 +40281,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 34.5021,
     "lng": 69.0764,
     "name": {
-      "en": "Dasht-e-Barchi Maternity Hospital (شفاخانه صد بستر دشت برچی — Hazaragi/Dari)"
+      "en": "Dasht-e-Barchi Maternity Hospital (شفاخانه صد بستر دشت برچی, Hazaragi/Dari)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -40389,7 +40389,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 34.521,
     "lng": 69.1338,
     "name": {
-      "en": "French Medical Institute for Mothers and Children (FMIC — انستیتوت طبی فرانسه برای مادران و اطفال)"
+      "en": "French Medical Institute for Mothers and Children (FMIC, انستیتوت طبی فرانسه برای مادران و اطفال)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -40524,7 +40524,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 31.6289,
     "lng": 65.7372,
     "name": {
-      "en": "Mirwais Regional Hospital — ICRC Maternity & Women’s Wing (شفاخانه حوزوی میرویس کندهار — Pashto)"
+      "en": "Mirwais Regional Hospital, ICRC Maternity & Women’s Wing (شفاخانه حوزوی میرویس کندهار, Pashto)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -40578,7 +40578,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 31.5938,
     "lng": 64.3716,
     "name": {
-      "en": "Boost Provincial Hospital — MSF 24/7 Maternity & Women’s Center (شفاخانه ولایتی بست هلمند)"
+      "en": "Boost Provincial Hospital, MSF 24/7 Maternity & Women’s Center (شفاخانه ولایتی بست هلمند)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -40632,7 +40632,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 33.3338,
     "lng": 69.9169,
     "name": {
-      "en": "MSF Khost Women-Only Maternity Hospital (شفاخانه نسایی ولادی خوست — Pashto)"
+      "en": "MSF Khost Women-Only Maternity Hospital (شفاخانه نسایی ولادی خوست, Pashto)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -40686,7 +40686,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 33.5974,
     "lng": 69.2259,
     "name": {
-      "en": "Paktia Regional Hospital — Maternity & OB/GYN Wing Gardez"
+      "en": "Paktia Regional Hospital, Maternity & OB/GYN Wing Gardez"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -40740,7 +40740,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 33.1394,
     "lng": 68.7747,
     "name": {
-      "en": "Sharana Provincial Hospital — Emergency Maternity"
+      "en": "Sharana Provincial Hospital, Emergency Maternity"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -40757,7 +40757,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Sharana Provincial Hospital — Emergency Maternity) serving Sharana / Urgun, Paktika Province, Afghanistan. Tap Get Directions for route."
+      "en": "Functioning Hospital (Sharana Provincial Hospital, Emergency Maternity) serving Sharana / Urgun, Paktika Province, Afghanistan. Tap Get Directions for route."
     }
   },
   {
@@ -40821,7 +40821,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 32.1056,
     "lng": 66.9069,
     "name": {
-      "en": "Qalat Provincial Hospital — Maternal & Midwifery Ward"
+      "en": "Qalat Provincial Hospital, Maternal & Midwifery Ward"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -40875,7 +40875,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 32.1031,
     "lng": 66.9094,
     "name": {
-      "en": "Qalat Provincial Hospital — Female Midwife & Maternal Safe Post (Qalat, Zabul, Afghanistan)"
+      "en": "Qalat Provincial Hospital, Female Midwife & Maternal Safe Post (Qalat, Zabul, Afghanistan)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -40902,7 +40902,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 32.6267,
     "lng": 65.8733,
     "name": {
-      "en": "Tarin Kowt Provincial Hospital — Maternity & Newborn Unit"
+      "en": "Tarin Kowt Provincial Hospital, Maternity & Newborn Unit"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -40956,7 +40956,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 30.9596,
     "lng": 61.8604,
     "name": {
-      "en": "Zaranj Provincial Hospital — Maternity"
+      "en": "Zaranj Provincial Hospital, Maternity"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -40973,7 +40973,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Zaranj Provincial Hospital — Maternity) serving Zaranj, Nimruz Province (Sistan Border), Afghanistan. Tap Get Directions for route."
+      "en": "Functioning Hospital (Zaranj Provincial Hospital, Maternity) serving Zaranj, Nimruz Province (Sistan Border), Afghanistan. Tap Get Directions for route."
     }
   },
   {
@@ -41037,7 +41037,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 34.3482,
     "lng": 62.1997,
     "name": {
-      "en": "Herat Regional Maternity Hospital (شفاخانه نسایی ولادی هرات — MSF/MoPH)"
+      "en": "Herat Regional Maternity Hospital (شفاخانه نسایی ولادی هرات, MSF/MoPH)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -41118,7 +41118,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 32.3745,
     "lng": 62.1164,
     "name": {
-      "en": "Farah Provincial Hospital — Obstetrics & Gynecology Ward"
+      "en": "Farah Provincial Hospital, Obstetrics & Gynecology Ward"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -41172,7 +41172,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 34.9874,
     "lng": 63.1289,
     "name": {
-      "en": "Badghis Provincial Hospital — World Vision / UNFPA Maternity Wing"
+      "en": "Badghis Provincial Hospital, World Vision / UNFPA Maternity Wing"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -41226,7 +41226,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 34.5227,
     "lng": 65.2517,
     "name": {
-      "en": "Ghor Provincial Hospital — High-Mountain Maternal & Midwifery Center"
+      "en": "Ghor Provincial Hospital, High-Mountain Maternal & Midwifery Center"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -41280,7 +41280,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.709,
     "lng": 67.1109,
     "name": {
-      "en": "Abu Ali Sina Balkhi Regional Hospital — Maternity Complex (شفاخانه حوزوی ابوعلی سینای بلخی)"
+      "en": "Abu Ali Sina Balkhi Regional Hospital, Maternity Complex (شفاخانه حوزوی ابوعلی سینای بلخی)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -41334,7 +41334,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.728,
     "lng": 68.857,
     "name": {
-      "en": "Kunduz Regional Hospital — Maternity & Obstetric Care Center"
+      "en": "Kunduz Regional Hospital, Maternity & Obstetric Care Center"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -41388,7 +41388,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 37.1166,
     "lng": 70.58,
     "name": {
-      "en": "Fayzabad Provincial Hospital — AKHS Supported Maternity & Fistula Wing"
+      "en": "Fayzabad Provincial Hospital, AKHS Supported Maternity & Fistula Wing"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -41442,7 +41442,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.7244,
     "lng": 71.6111,
     "name": {
-      "en": "Ishkashim & Khandud Rural Maternal Health Center (AKHS — Wakhi/Dari)"
+      "en": "Ishkashim & Khandud Rural Maternal Health Center (AKHS, Wakhi/Dari)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -41496,7 +41496,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.7361,
     "lng": 69.5345,
     "name": {
-      "en": "Takhar Provincial Hospital — Maternity & Newborn Ward"
+      "en": "Takhar Provincial Hospital, Maternity & Newborn Ward"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -41550,7 +41550,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 35.9446,
     "lng": 68.7151,
     "name": {
-      "en": "Baghlan Provincial Hospital — Obstetrics & Gynecology Department"
+      "en": "Baghlan Provincial Hospital, Obstetrics & Gynecology Department"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -41604,7 +41604,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.2647,
     "lng": 68.0155,
     "name": {
-      "en": "Samangan Provincial Hospital — Maternal & Child Health Wing"
+      "en": "Samangan Provincial Hospital, Maternal & Child Health Wing"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -41658,7 +41658,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.6676,
     "lng": 65.7529,
     "name": {
-      "en": "Jowzjan Provincial Hospital — Maternity Ward (Uzbek/Turkmen/Dari)"
+      "en": "Jowzjan Provincial Hospital, Maternity Ward (Uzbek/Turkmen/Dari)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -41712,7 +41712,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 35.9214,
     "lng": 64.7836,
     "name": {
-      "en": "Afghan-Turk Maymana Provincial Hospital — Maternity & OB/GYN Unit"
+      "en": "Afghan-Turk Maymana Provincial Hospital, Maternity & OB/GYN Unit"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -41766,7 +41766,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.2154,
     "lng": 65.9325,
     "name": {
-      "en": "Sar-e Pol Provincial Hospital — Maternal & Child Wing"
+      "en": "Sar-e Pol Provincial Hospital, Maternal & Child Wing"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -41847,7 +41847,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 34.429,
     "lng": 70.454,
     "name": {
-      "en": "University Teaching Hospital — Maternity Tower (شفاخانه حوزوی ننگرهار)"
+      "en": "University Teaching Hospital, Maternity Tower (شفاخانه حوزوی ننگرهار)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -41864,7 +41864,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (University Teaching Hospital — Maternity Tower (شفاخانه حوزوی ننگرهار)) serving Jalalabad, Nangarhar Province, Afghanistan. Tap Get Directions for route."
+      "en": "Functioning Hospital (University Teaching Hospital, Maternity Tower (شفاخانه حوزوی ننگرهار)) serving Jalalabad, Nangarhar Province, Afghanistan. Tap Get Directions for route."
     }
   },
   {
@@ -41928,7 +41928,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 34.8731,
     "lng": 71.1469,
     "name": {
-      "en": "Asadabad Provincial Hospital — Mountain Maternity & Midwifery Unit"
+      "en": "Asadabad Provincial Hospital, Mountain Maternity & Midwifery Unit"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -41982,7 +41982,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 34.8706,
     "lng": 71.1494,
     "name": {
-      "en": "Asadabad Provincial Hospital — Female Midwife & Maternal Safe Post (Asadabad, Kunar, Afghanistan)"
+      "en": "Asadabad Provincial Hospital, Female Midwife & Maternal Safe Post (Asadabad, Kunar, Afghanistan)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -42009,7 +42009,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 34.6714,
     "lng": 70.2094,
     "name": {
-      "en": "Mehtarlam Provincial Hospital — Maternal & Newborn Care"
+      "en": "Mehtarlam Provincial Hospital, Maternal & Newborn Care"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -42063,7 +42063,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 35.4206,
     "lng": 70.9228,
     "name": {
-      "en": "Nuristan Provincial Hospital — High-Mountain Midwifery Clinic (Nuristani/Pashto)"
+      "en": "Nuristan Provincial Hospital, High-Mountain Midwifery Clinic (Nuristani/Pashto)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -42117,7 +42117,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 35.2289,
     "lng": 69.3789,
     "name": {
-      "en": "EMERGENCY Surgical & Maternity Center Anabah (شفاخانه ایمرجنسی پنجشیر — Free 24/7 Maternity)"
+      "en": "EMERGENCY Surgical & Maternity Center Anabah (شفاخانه ایمرجنسی پنجشیر, Free 24/7 Maternity)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -42171,7 +42171,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 35.0136,
     "lng": 69.1714,
     "name": {
-      "en": "Parwan Provincial Hospital — Maternity & OB/GYN Ward Charikar"
+      "en": "Parwan Provincial Hospital, Maternity & OB/GYN Ward Charikar"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -42225,7 +42225,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 33.7219,
     "lng": 66.1303,
     "name": {
-      "en": "Nili Provincial Hospital — Central Highlands Maternity Wing (Hazaragi)"
+      "en": "Nili Provincial Hospital, Central Highlands Maternity Wing (Hazaragi)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -42279,7 +42279,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 33.5451,
     "lng": 68.4174,
     "name": {
-      "en": "Ghazni Provincial Hospital — Obstetrics & Gynecology Department"
+      "en": "Ghazni Provincial Hospital, Obstetrics & Gynecology Department"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -42711,7 +42711,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 35.7082,
     "lng": 51.3802,
     "name": {
-      "en": "Imam Khomeini Complex — Vali-e-Asr Reproductive & Maternal Hospital (بیمارستان ولی‌عصر مجتمع امام خمینی)"
+      "en": "Imam Khomeini Complex, Vali-e-Asr Reproductive & Maternal Hospital (بیمارستان ولی‌عصر مجتمع امام خمینی)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -42927,7 +42927,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.2885,
     "lng": 59.5632,
     "name": {
-      "en": "Qaem & Imam Reza University Hospitals — Obstetrics & Gynecology (Mashhad, Iran)"
+      "en": "Qaem & Imam Reza University Hospitals, Obstetrics & Gynecology (Mashhad, Iran)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -43818,7 +43818,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.7631,
     "lng": 45.7222,
     "name": {
-      "en": "Imam Khomeini Hospital Mahabad — Maternity"
+      "en": "Imam Khomeini Hospital Mahabad, Maternity"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -43835,7 +43835,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Imam Khomeini Hospital Mahabad — Maternity) serving Mahabad, West Azerbaijan, Iran. Tap Get Directions for route."
+      "en": "Functioning Hospital (Imam Khomeini Hospital Mahabad, Maternity) serving Mahabad, West Azerbaijan, Iran. Tap Get Directions for route."
     }
   },
   {
@@ -43845,7 +43845,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.7656,
     "lng": 45.7247,
     "name": {
-      "en": "Imam Khomeini Hospital Mahabad — Maternity & Midwifery Wing (Mahabad, West Azerbaijan, Iran)"
+      "en": "Imam Khomeini Hospital Mahabad, Maternity & Midwifery Wing (Mahabad, West Azerbaijan, Iran)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -44493,7 +44493,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 30.2839,
     "lng": 57.0834,
     "name": {
-      "en": "Afzalipour Teaching Hospital — Maternity & OB/GYN Wing (بیمارستان افضلی‌پور و ارجمند کرمان)"
+      "en": "Afzalipour Teaching Hospital, Maternity & OB/GYN Wing (بیمارستان افضلی‌پور و ارجمند کرمان)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -45892,7 +45892,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "xj-hosp-1241",
-    "regionDistrict": "Ürümqi (Tianshan District — 152 Longquan St), Xinjiang, China",
+    "regionDistrict": "Ürümqi (Tianshan District, 152 Longquan St), Xinjiang, China",
     "type": "hospital",
     "lat": 43.7885,
     "lng": 87.6214,
@@ -45905,7 +45905,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "+86 991 856 2211",
     "emergencyHotline": "120 (Medical Emergency) / 12338 (Women’s Helpline) / 110",
     "address": {
-      "en": "Ürümqi (Tianshan District — 152 Longquan St), Xinjiang, China"
+      "en": "Ürümqi (Tianshan District, 152 Longquan St), Xinjiang, China"
     },
     "services": {
       "en": [
@@ -45914,12 +45914,12 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Major Hospital & Maternal Care Anchor in Ürümqi (Tianshan District — 152 Longquan St), Xinjiang, China. Tap Get Directions for route."
+      "en": "Major Hospital & Maternal Care Anchor in Ürümqi (Tianshan District, 152 Longquan St), Xinjiang, China. Tap Get Directions for route."
     }
   },
   {
     "id": "xj-safe-1241",
-    "regionDistrict": "Ürümqi (Tianshan District — 152 Longquan St), Xinjiang, China",
+    "regionDistrict": "Ürümqi (Tianshan District, 152 Longquan St), Xinjiang, China",
     "type": "safe-haven",
     "lat": 43.791,
     "lng": 87.6189,
@@ -45932,7 +45932,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "",
     "emergencyHotline": "12338 (Women’s Protection Hotline) / 110 (Emergency) / 12348 (Legal Aid)",
     "address": {
-      "en": "Confidential Women’s Protection & Safe Shelter Network, Ürümqi (Tianshan District — 152 Longquan St), Xinjiang, China"
+      "en": "Confidential Women’s Protection & Safe Shelter Network, Ürümqi (Tianshan District, 152 Longquan St), Xinjiang, China"
     },
     "services": {
       "en": [
@@ -45941,7 +45941,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Women’s Safe Haven serving Ürümqi (Tianshan District — 152 Longquan St), Xinjiang, China. Call 12338 or 110 for 24/7 confidential protection."
+      "en": "Women’s Safe Haven serving Ürümqi (Tianshan District, 152 Longquan St), Xinjiang, China. Call 12338 or 110 for 24/7 confidential protection."
     }
   },
   {
@@ -45951,7 +45951,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.8778,
     "lng": 87.6203,
     "name": {
-      "en": "Xinjiang International Medical Center (新疆国际医疗中心 — Regional & International Public Hospital)"
+      "en": "Xinjiang International Medical Center (新疆国际医疗中心, Regional & International Public Hospital)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -46005,7 +46005,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 41.1675,
     "lng": 80.2634,
     "name": {
-      "en": "Aksu Prefectural People’s Hospital & Maternal Center (阿克苏地区第一人民医院 — Tertiary Taklamakan Basin Center)"
+      "en": "Aksu Prefectural People’s Hospital & Maternal Center (阿克苏地区第一人民医院, Tertiary Taklamakan Basin Center)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -46086,7 +46086,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 41.7171,
     "lng": 82.9625,
     "name": {
-      "en": "Kuqa County (City) People’s Hospital (库车市人民医院 — Northern Tarim Desert Highway Emergency & Maternity Node)"
+      "en": "Kuqa County (City) People’s Hospital (库车市人民医院, Northern Tarim Desert Highway Emergency & Maternity Node)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -46140,7 +46140,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 37.1142,
     "lng": 79.9222,
     "name": {
-      "en": "Hotan Prefectural People’s Hospital & Maternal Ward (和田地区人民医院 — Southern Taklamakan Medical Anchor)"
+      "en": "Hotan Prefectural People’s Hospital & Maternal Ward (和田地区人民医院, Southern Taklamakan Medical Anchor)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -46275,7 +46275,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 37.0658,
     "lng": 82.6844,
     "name": {
-      "en": "Minfeng County People’s Hospital (民丰县人民医院 — Southern Tarim Desert Highway Emergency & Maternal Unit)"
+      "en": "Minfeng County People’s Hospital (民丰县人民医院, Southern Tarim Desert Highway Emergency & Maternal Unit)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -46437,7 +46437,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 39.0175,
     "lng": 88.1683,
     "name": {
-      "en": "Ruoqiang County People’s Hospital (若羌县人民医院 — Eastern Taklamakan Emergency & Maternity Center)"
+      "en": "Ruoqiang County People’s Hospital (若羌县人民医院, Eastern Taklamakan Emergency & Maternity Center)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -46518,7 +46518,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 39.4704,
     "lng": 75.9898,
     "name": {
-      "en": "First People’s Hospital of Kashi / Kashgar (喀什地区第一人民医院 — Largest Class III-A Anchor in SW Xinjiang)"
+      "en": "First People’s Hospital of Kashi / Kashgar (喀什地区第一人民医院, Largest Class III-A Anchor in SW Xinjiang)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -46680,7 +46680,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 37.7711,
     "lng": 75.2286,
     "name": {
-      "en": "Taxkorgan Tajik Autonomous County People’s Hospital (塔什库尔干塔吉克自治县人民医院 — High-Altitude Pamir Maternity)"
+      "en": "Taxkorgan Tajik Autonomous County People’s Hospital (塔什库尔干塔吉克自治县人民医院, High-Altitude Pamir Maternity)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -46761,7 +46761,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 41.7284,
     "lng": 86.1771,
     "name": {
-      "en": "Bayingolin Prefecture Hospital (库尔勒市人民医院 / 巴州人民医院 — NE Taklamakan Acute & Maternity)"
+      "en": "Bayingolin Prefecture Hospital (库尔勒市人民医院 / 巴州人民医院, NE Taklamakan Acute & Maternity)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -46778,7 +46778,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Bayingolin Prefecture Hospital (库尔勒市人民医院 / 巴州人民医院 — NE Taklamakan Acute & Maternity)) serving Korla (Northeastern Taklamakan Edge / Bosten Lake), Xinjiang, China. Tap Get Directions for route."
+      "en": "Functioning Hospital (Bayingolin Prefecture Hospital (库尔勒市人民医院 / 巴州人民医院, NE Taklamakan Acute & Maternity)) serving Korla (Northeastern Taklamakan Edge / Bosten Lake), Xinjiang, China. Tap Get Directions for route."
     }
   },
   {
@@ -47031,7 +47031,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 45.5799,
     "lng": 84.8892,
     "name": {
-      "en": "Karamay Central Hospital — Obstetrics & Gynecology Center (克拉玛依市中心医院妇产科)"
+      "en": "Karamay Central Hospital, Obstetrics & Gynecology Center (克拉玛依市中心医院妇产科)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -47517,7 +47517,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 55.7785,
     "lng": 37.6288,
     "name": {
-      "en": "European Medical Center Moscow — EMC Women’s & Maternity Clinic (Европейский медицинский центр ЕМС)"
+      "en": "European Medical Center Moscow, EMC Women’s & Maternity Clinic (Европейский медицинский центр ЕМС)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -48138,7 +48138,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 64.5401,
     "lng": 40.5433,
     "name": {
-      "en": "Arkhangelsk Regional Clinical Hospital — Perinatal Center (Архангельский перинатальный центр)"
+      "en": "Arkhangelsk Regional Clinical Hospital, Perinatal Center (Архангельский перинатальный центр)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -48354,7 +48354,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 67.6387,
     "lng": 53.0037,
     "name": {
-      "en": "Nenets District Hospital — Arctic Maternity & Midwifery Ward (Ненецкая окружная больница Нарьян-Мар)"
+      "en": "Nenets District Hospital, Arctic Maternity & Midwifery Ward (Ненецкая окружная больница Нарьян-Мар)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -48705,7 +48705,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 56.2965,
     "lng": 43.9361,
     "name": {
-      "en": "Nizhny Novgorod Regional Perinatal Center — Hospital No. 40 (Областной перинатальный центр ГКБ №40)"
+      "en": "Nizhny Novgorod Regional Perinatal Center, Hospital No. 40 (Областной перинатальный центр ГКБ №40)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -49029,7 +49029,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 46.3497,
     "lng": 48.0408,
     "name": {
-      "en": "Alexandro-Mariinskaya Regional Clinical Hospital — Perinatal Center (Александро-Мариинская больница и перинатальный центр Астрахань)"
+      "en": "Alexandro-Mariinskaya Regional Clinical Hospital, Perinatal Center (Александро-Мариинская больница и перинатальный центр Астрахань)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -49353,7 +49353,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 45.0355,
     "lng": 38.9753,
     "name": {
-      "en": "Krasnodar Kraevoy Perinatal Center — Regional Hospital No. 2 (Краевой перинатальный центр ККБ №2 Краснодар)"
+      "en": "Krasnodar Kraevoy Perinatal Center, Regional Hospital No. 2 (Краевой перинатальный центр ККБ №2 Краснодар)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -50055,7 +50055,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 66.53,
     "lng": 66.6019,
     "name": {
-      "en": "Salekhard District Clinical Hospital — Arctic Perinatal Center (Салехардская окружная клиническая больница — Перинатальный центр)"
+      "en": "Salekhard District Clinical Hospital, Arctic Perinatal Center (Салехардская окружная клиническая больница, Перинатальный центр)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -50892,7 +50892,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 62.0355,
     "lng": 129.6755,
     "name": {
-      "en": "Yakutsk Republican Hospital No. 1 — National Center of Medicine Perinatal Center (Перинатальный центр РБ №1 — НЦМ Якутск)"
+      "en": "Yakutsk Republican Hospital No. 1, National Center of Medicine Perinatal Center (Перинатальный центр РБ №1, НЦМ Якутск)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -50973,7 +50973,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 62.5353,
     "lng": 113.9611,
     "name": {
-      "en": "Mirny & Neryungri Central District Maternity Hospitals (Мирнинская и Нерюнгринская ЦРБ — Родильное отделение)"
+      "en": "Mirny & Neryungri Central District Maternity Hospitals (Мирнинская и Нерюнгринская ЦРБ, Родильное отделение)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -51459,7 +51459,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 64.7337,
     "lng": 177.5089,
     "name": {
-      "en": "Chukotka District Hospital — Arctic Perinatal & Maternity Department (Чукотская окружная больница Анадырь)"
+      "en": "Chukotka District Hospital, Arctic Perinatal & Maternity Department (Чукотская окружная больница Анадырь)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -51567,7 +51567,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 24.8557,
     "lng": 67.0194,
     "name": {
-      "en": "Dr. Ruth Pfau Civil Hospital Karachi (لیڈی ڈفرن ہسپتال کراچی — Dedicated Women’s Hospital)"
+      "en": "Dr. Ruth Pfau Civil Hospital Karachi (لیڈی ڈفرن ہسپتال کراچی, Dedicated Women’s Hospital)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -51584,7 +51584,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Dr. Ruth Pfau Civil Hospital Karachi (لیڈی ڈفرن ہسپتال کراچی — Dedicated Women’s Hospital)) serving Karachi (Saddar / South), Sindh, Pakistan. Tap Get Directions for route."
+      "en": "Functioning Hospital (Dr. Ruth Pfau Civil Hospital Karachi (لیڈی ڈفرن ہسپتال کراچی, Dedicated Women’s Hospital)) serving Karachi (Saddar / South), Sindh, Pakistan. Tap Get Directions for route."
     }
   },
   {
@@ -51648,7 +51648,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 24.8928,
     "lng": 67.0747,
     "name": {
-      "en": "Aga Khan University Hospital (AKUH) — Women & Child Health Division"
+      "en": "Aga Khan University Hospital (AKUH), Women & Child Health Division"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -51665,7 +51665,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Aga Khan University Hospital (AKUH) — Women & Child Health Division) serving Karachi (Stadium Road / Central), Sindh, Pakistan. Tap Get Directions for route."
+      "en": "Functioning Hospital (Aga Khan University Hospital (AKUH), Women & Child Health Division) serving Karachi (Stadium Road / Central), Sindh, Pakistan. Tap Get Directions for route."
     }
   },
   {
@@ -51756,7 +51756,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 24.8615,
     "lng": 67.2189,
     "name": {
-      "en": "Koohi Goth Women’s Hospital (کوہی گوٹھ ویمن ہسپتال — Free Obstetric Fistula, Maternity & Midwifery Hospital)"
+      "en": "Koohi Goth Women’s Hospital (کوہی گوٹھ ویمن ہسپتال, Free Obstetric Fistula, Maternity & Midwifery Hospital)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -52026,7 +52026,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 27.557,
     "lng": 68.2028,
     "name": {
-      "en": "Shaikh Zayed Women Hospital — SMBBMU Larkana (شیخ زاید ویمن ہسپتال لاڑکانہ)"
+      "en": "Shaikh Zayed Women Hospital, SMBBMU Larkana (شیخ زاید ویمن ہسپتال لاڑکانہ)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -52944,7 +52944,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 29.3956,
     "lng": 71.6836,
     "name": {
-      "en": "Bahawal Victoria Hospital (BVH) — Maternity & Gynecology Complex (بہاول وکٹوریہ ہسپتال بہاولپور)"
+      "en": "Bahawal Victoria Hospital (BVH), Maternity & Gynecology Complex (بہاول وکٹوریہ ہسپتال بہاولپور)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -53106,7 +53106,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 32.0836,
     "lng": 72.6711,
     "name": {
-      "en": "DHQ Teaching Hospital Sargodha — Obstetrics & Gynecology Department (ڈی ایچ کیو ہسپتال سرگودھا)"
+      "en": "DHQ Teaching Hospital Sargodha, Obstetrics & Gynecology Department (ڈی ایچ کیو ہسپتال سرگودھا)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -53160,7 +53160,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 30.6682,
     "lng": 73.1114,
     "name": {
-      "en": "Sahiwal Teaching Hospital — Maternal & Neonatal Care Block (ساہیوال ٹیچنگ ہسپتال)"
+      "en": "Sahiwal Teaching Hospital, Maternal & Neonatal Care Block (ساہیوال ٹیچنگ ہسپتال)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -53214,7 +53214,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 30.0489,
     "lng": 70.6455,
     "name": {
-      "en": "D.G. Khan Teaching Hospital — Maternal & Obstetric Fistula Center (ٹیچنگ ہسپتال ڈیرہ غازی خان)"
+      "en": "D.G. Khan Teaching Hospital, Maternal & Obstetric Fistula Center (ٹیچنگ ہسپتال ڈیرہ غازی خان)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -53268,7 +53268,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 28.4212,
     "lng": 70.2989,
     "name": {
-      "en": "Sheikh Zayed Medical College & Hospital Rahim Yar Khan — Mother & Child Wing (شیخ زاید ہسپتال رحیم یار خان)"
+      "en": "Sheikh Zayed Medical College & Hospital Rahim Yar Khan, Mother & Child Wing (شیخ زاید ہسپتال رحیم یار خان)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -53322,7 +53322,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 33.7061,
     "lng": 73.0539,
     "name": {
-      "en": "Pakistan Institute of Medical Sciences (PIMS) — Mother & Child Health (MCH) Centre"
+      "en": "Pakistan Institute of Medical Sciences (PIMS), Mother & Child Health (MCH) Centre"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -53339,7 +53339,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Pakistan Institute of Medical Sciences (PIMS) — Mother & Child Health (MCH) Centre) serving Islamabad (G-8 / H-8), Capital Territory, Pakistan. Tap Get Directions for route."
+      "en": "Functioning Hospital (Pakistan Institute of Medical Sciences (PIMS), Mother & Child Health (MCH) Centre) serving Islamabad (G-8 / H-8), Capital Territory, Pakistan. Tap Get Directions for route."
     }
   },
   {
@@ -53565,7 +53565,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 34.1986,
     "lng": 72.0404,
     "name": {
-      "en": "Mardan Medical Complex (MMC) — Mother & Child Health Department (مردان میڈیکل کمپلیکس)"
+      "en": "Mardan Medical Complex (MMC), Mother & Child Health Department (مردان میڈیکل کمپلیکس)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -53619,7 +53619,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 34.1688,
     "lng": 73.2215,
     "name": {
-      "en": "Ayub Teaching Hospital Abbottabad — Obstetrics & Gynecology Complex (ایوب ٹیچنگ ہسپتال ایبٹ آباد)"
+      "en": "Ayub Teaching Hospital Abbottabad, Obstetrics & Gynecology Complex (ایوب ٹیچنگ ہسپتال ایبٹ آباد)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -53673,7 +53673,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 34.7717,
     "lng": 72.3602,
     "name": {
-      "en": "Saidu Group of Teaching Hospitals — Mother & Child Health Center Swat (سیدو شریف ٹیچنگ ہسپتال سوات)"
+      "en": "Saidu Group of Teaching Hospitals, Mother & Child Health Center Swat (سیدو شریف ٹیچنگ ہسپتال سوات)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -53754,7 +53754,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 34.8278,
     "lng": 71.8423,
     "name": {
-      "en": "DHQ Hospital Timergara — MSF Maternal & Neonatal Wing (تیمرگرہ ہسپتال — ایم ایس ایف زچگی وارڈ)"
+      "en": "DHQ Hospital Timergara, MSF Maternal & Neonatal Wing (تیمرگرہ ہسپتال, ایم ایس ایف زچگی وارڈ)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -54321,7 +54321,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 26.0031,
     "lng": 63.0544,
     "name": {
-      "en": "Teaching Hospital Turbat — Makran Maternal & Newborn Center (ٹیچنگ ہسپتال تربت مکران)"
+      "en": "Teaching Hospital Turbat, Makran Maternal & Newborn Center (ٹیچنگ ہسپتال تربت مکران)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -54402,7 +54402,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 25.1289,
     "lng": 62.325,
     "name": {
-      "en": "DHQ Hospital Gwadar — Maternity Wing (گوادر ہسپتال)"
+      "en": "DHQ Hospital Gwadar, Maternity Wing (گوادر ہسپتال)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -54419,7 +54419,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (DHQ Hospital Gwadar — Maternity Wing (گوادر ہسپتال)) serving Gwadar (Makran Coast), Balochistan, Pakistan. Tap Get Directions for route."
+      "en": "Functioning Hospital (DHQ Hospital Gwadar, Maternity Wing (گوادر ہسپتال)) serving Gwadar (Makran Coast), Balochistan, Pakistan. Tap Get Directions for route."
     }
   },
   {
@@ -54456,7 +54456,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 27.8,
     "lng": 66.6167,
     "name": {
-      "en": "Jhalawan Medical College Teaching Hospital Khuzdar — Maternity Ward (خضدار ٹیچنگ ہسپتال)"
+      "en": "Jhalawan Medical College Teaching Hospital Khuzdar, Maternity Ward (خضدار ٹیچنگ ہسپتال)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -54564,7 +54564,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 30.3705,
     "lng": 68.5979,
     "name": {
-      "en": "DHQ Teaching Hospital Loralai & Civil Hospital Zhob — Women’s Ward (لورالائی و ژوب ہسپتال)"
+      "en": "DHQ Teaching Hospital Loralai & Civil Hospital Zhob, Women’s Ward (لورالائی و ژوب ہسپتال)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -54726,7 +54726,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 35.2971,
     "lng": 75.6333,
     "name": {
-      "en": "Regional Headquarters (RHQ) Hospital Skardu — High-Altitude Maternity Wing (آر ایچ کیو ہسپتال سکردو)"
+      "en": "Regional Headquarters (RHQ) Hospital Skardu, High-Altitude Maternity Wing (آر ایچ کیو ہسپتال سکردو)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -54807,7 +54807,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 34.3725,
     "lng": 73.4736,
     "name": {
-      "en": "CMH Muzaffarabad — Mother & Child Wing (عباس انسٹی ٹیوٹ مظفرآباد)"
+      "en": "CMH Muzaffarabad, Mother & Child Wing (عباس انسٹی ٹیوٹ مظفرآباد)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -54824,7 +54824,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (CMH Muzaffarabad — Mother & Child Wing (عباس انسٹی ٹیوٹ مظفرآباد)) serving Muzaffarabad, Azad Jammu & Kashmir (AJK), Pakistan. Tap Get Directions for route."
+      "en": "Functioning Hospital (CMH Muzaffarabad, Mother & Child Wing (عباس انسٹی ٹیوٹ مظفرآباد)) serving Muzaffarabad, Azad Jammu & Kashmir (AJK), Pakistan. Tap Get Directions for route."
     }
   },
   {
@@ -54861,7 +54861,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 33.1478,
     "lng": 73.7519,
     "name": {
-      "en": "Divisional Headquarters (DHQ) Teaching Hospital Mirpur — Maternity"
+      "en": "Divisional Headquarters (DHQ) Teaching Hospital Mirpur, Maternity"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -54878,7 +54878,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Divisional Headquarters (DHQ) Teaching Hospital Mirpur — Maternity) serving Mirpur & Rawalakot, Azad Jammu & Kashmir (AJK), Pakistan. Tap Get Directions for route."
+      "en": "Functioning Hospital (Divisional Headquarters (DHQ) Teaching Hospital Mirpur, Maternity) serving Mirpur & Rawalakot, Azad Jammu & Kashmir (AJK), Pakistan. Tap Get Directions for route."
     }
   },
   {
@@ -54888,7 +54888,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 33.1503,
     "lng": 73.7544,
     "name": {
-      "en": "Divisional Headquarters (DHQ) Teaching Hospital Mirpur — Gynae & Maternity Wing (Mirpur, AJK)"
+      "en": "Divisional Headquarters (DHQ) Teaching Hospital Mirpur, Gynae & Maternity Wing (Mirpur, AJK)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -54942,7 +54942,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 24.6892,
     "lng": 46.7042,
     "name": {
-      "en": "King Fahad Medical City — Women’s Specialized Hospital (مستشفى النساء التخصصي بمدينة الملك فهد الطبية)"
+      "en": "King Fahad Medical City, Women’s Specialized Hospital (مستشفى النساء التخصصي بمدينة الملك فهد الطبية)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -55455,7 +55455,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 21.2703,
     "lng": 40.4158,
     "name": {
-      "en": "King Faisal Medical Complex — Taif Maternity & Children Hospital (مستشفى النساء والولادة بمجمع الملك فيصل بالطائف)"
+      "en": "King Faisal Medical Complex, Taif Maternity & Children Hospital (مستشفى النساء والولادة بمجمع الملك فيصل بالطائف)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -55914,7 +55914,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 28.4328,
     "lng": 45.9708,
     "name": {
-      "en": "Hafr Al-Batin Family Protection & Women’s Crisis Center (1919 — Hafr Al-Batin, Saudi Arabia)"
+      "en": "Hafr Al-Batin Family Protection & Women’s Crisis Center (1919, Hafr Al-Batin, Saudi Arabia)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -56211,7 +56211,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 20.0129,
     "lng": 41.4677,
     "name": {
-      "en": "King Fahd Hospital Al-Baha — Obstetrics & Gynecology Center (مستشفى الملك فهد بالباحة)"
+      "en": "King Fahd Hospital Al-Baha, Obstetrics & Gynecology Center (مستشفى الملك فهد بالباحة)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -56589,7 +56589,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 23.575,
     "lng": 58.4078,
     "name": {
-      "en": "The Royal Hospital Muscat — National Obstetrics, Gynecology & Maternal Center (المستشفى السلطاني بمسقط)"
+      "en": "The Royal Hospital Muscat, National Obstetrics, Gynecology & Maternal Center (المستشفى السلطاني بمسقط)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -56616,7 +56616,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 23.5775,
     "lng": 58.4053,
     "name": {
-      "en": "Dar Al-Wifaq (دار الوفاق) Family Protection Safe House Muscat — Ministry of Social Development"
+      "en": "Dar Al-Wifaq (دار الوفاق) Family Protection Safe House Muscat, Ministry of Social Development"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -56751,7 +56751,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 17.0151,
     "lng": 54.0924,
     "name": {
-      "en": "Sultan Qaboos Hospital Salalah — Maternity & Women’s Health Wing (مستشفى السلطان قابوس بصلالة)"
+      "en": "Sultan Qaboos Hospital Salalah, Maternity & Women’s Health Wing (مستشفى السلطان قابوس بصلالة)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -56805,7 +56805,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 24.3461,
     "lng": 56.7075,
     "name": {
-      "en": "Sohar Regional Referral Hospital — Obstetrics & Gynecology Department (مستشفى صحار المرجعي)"
+      "en": "Sohar Regional Referral Hospital, Obstetrics & Gynecology Department (مستشفى صحار المرجعي)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -56859,7 +56859,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 23.3908,
     "lng": 57.4244,
     "name": {
-      "en": "Rustaq Regional Referral Hospital — Maternity & Neonatal Center (مستشفى الرستاق المرجعي)"
+      "en": "Rustaq Regional Referral Hospital, Maternity & Neonatal Center (مستشفى الرستاق المرجعي)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -56913,7 +56913,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.9333,
     "lng": 57.5333,
     "name": {
-      "en": "Nizwa Regional Referral Hospital — Obstetrics & Gynecology Wing (مستشفى نزوى المرجعي)"
+      "en": "Nizwa Regional Referral Hospital, Obstetrics & Gynecology Wing (مستشفى نزوى المرجعي)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -57075,7 +57075,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.6931,
     "lng": 58.5359,
     "name": {
-      "en": "Sinaw Hospital — Maternity Wing (مستشفى إبراء المرجعي)"
+      "en": "Sinaw Hospital, Maternity Wing (مستشفى إبراء المرجعي)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -57092,7 +57092,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Sinaw Hospital — Maternity Wing (مستشفى إبراء المرجعي)) serving Ibra, North Al Sharqiyah Governorate, Oman. Tap Get Directions for route."
+      "en": "Functioning Hospital (Sinaw Hospital, Maternity Wing (مستشفى إبراء المرجعي)) serving Ibra, North Al Sharqiyah Governorate, Oman. Tap Get Directions for route."
     }
   },
   {
@@ -57129,7 +57129,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 23.2257,
     "lng": 56.5157,
     "name": {
-      "en": "Ibri Regional Referral Hospital — Maternal & Child Health Wing (مستشفى عبري المرجعي)"
+      "en": "Ibri Regional Referral Hospital, Maternal & Child Health Wing (مستشفى عبري المرجعي)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -57183,7 +57183,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 24.2509,
     "lng": 55.7931,
     "name": {
-      "en": "Al Buraimi Regional Hospital — Obstetrics & Gynecology Unit (مستشفى البريمي المرجعي)"
+      "en": "Al Buraimi Regional Hospital, Obstetrics & Gynecology Unit (مستشفى البريمي المرجعي)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -57264,7 +57264,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 19.9606,
     "lng": 56.2783,
     "name": {
-      "en": "Duqm Medical Center — Rural Desert Maternal Triage (مستشفى هيماء والدقم)"
+      "en": "Duqm Medical Center, Rural Desert Maternal Triage (مستشفى هيماء والدقم)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -57281,7 +57281,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Duqm Medical Center — Rural Desert Maternal Triage (مستشفى هيماء والدقم)) serving Haima & Duqm, Al Wusta Governorate (Central Oman), Oman. Tap Get Directions for route."
+      "en": "Functioning Hospital (Duqm Medical Center, Rural Desert Maternal Triage (مستشفى هيماء والدقم)) serving Haima & Duqm, Al Wusta Governorate (Central Oman), Oman. Tap Get Directions for route."
     }
   },
   {
@@ -57345,7 +57345,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 26.1824,
     "lng": 56.2502,
     "name": {
-      "en": "Dibba Hospital — Musandam Maternity Wing (مستشفى خصب المرجعي)"
+      "en": "Dibba Hospital, Musandam Maternity Wing (مستشفى خصب المرجعي)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -57362,7 +57362,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Dibba Hospital — Musandam Maternity Wing (مستشفى خصب المرجعي)) serving Khasab, Musandam Governorate (Strait of Hormuz), Oman. Tap Get Directions for route."
+      "en": "Functioning Hospital (Dibba Hospital, Musandam Maternity Wing (مستشفى خصب المرجعي)) serving Khasab, Musandam Governorate (Strait of Hormuz), Oman. Tap Get Directions for route."
     }
   },
   {
@@ -57615,7 +57615,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 25.231,
     "lng": 55.3248,
     "name": {
-      "en": "Dubai Foundation for Women and Children — DFWAC Safe Shelter (مؤسسة دبي لرعاية النساء والأطفال)"
+      "en": "Dubai Foundation for Women and Children, DFWAC Safe Shelter (مؤسسة دبي لرعاية النساء والأطفال)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -57831,7 +57831,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 25.3248,
     "lng": 51.4366,
     "name": {
-      "en": "Aman Center for Protection and Social Rehabilitation — Qatar Safe House (مركز أمان للحماية والتأهيل الاجتماعي بقطر)"
+      "en": "Aman Center for Protection and Social Rehabilitation, Qatar Safe House (مركز أمان للحماية والتأهيل الاجتماعي بقطر)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -58506,7 +58506,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 6.8276,
     "lng": -5.2893,
     "name": {
-      "en": "Centre Hospitalier Régional (CHR) de Yamoussoukro — Maternité & Gynécologie-Obstétrique"
+      "en": "Centre Hospitalier Régional (CHR) de Yamoussoukro, Maternité & Gynécologie-Obstétrique"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -58587,7 +58587,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 7.6906,
     "lng": -5.0303,
     "name": {
-      "en": "Centre Hospitalier et Universitaire (CHU) de Bouaké — Pôle Mère-Enfant"
+      "en": "Centre Hospitalier et Universitaire (CHU) de Bouaké, Pôle Mère-Enfant"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -58641,7 +58641,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 4.7485,
     "lng": -6.6363,
     "name": {
-      "en": "Centre Hospitalier Régional (CHR) de San-Pédro — Maternité"
+      "en": "Centre Hospitalier Régional (CHR) de San-Pédro, Maternité"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -58658,7 +58658,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Centre Hospitalier Régional (CHR) de San-Pédro — Maternité) serving San-Pédro, Bas-Sassandra (Southwest Coast), Côte d’Ivoire. Tap Get Directions for route."
+      "en": "Functioning Hospital (Centre Hospitalier Régional (CHR) de San-Pédro, Maternité) serving San-Pédro, Bas-Sassandra (Southwest Coast), Côte d’Ivoire. Tap Get Directions for route."
     }
   },
   {
@@ -58749,7 +58749,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 6.8774,
     "lng": -6.4502,
     "name": {
-      "en": "Centre Hospitalier Régional (CHR) de Daloa — Service de Gynécologie-Obstétrique"
+      "en": "Centre Hospitalier Régional (CHR) de Daloa, Service de Gynécologie-Obstétrique"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -58803,7 +58803,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 9.458,
     "lng": -5.6296,
     "name": {
-      "en": "Centre Hospitalier Régional (CHR) de Korhogo — Maternité Régionale du Nord"
+      "en": "Centre Hospitalier Régional (CHR) de Korhogo, Maternité Régionale du Nord"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -58857,7 +58857,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 7.4125,
     "lng": -7.5538,
     "name": {
-      "en": "Centre Hospitalier Régional (CHR) de Man — Maternité"
+      "en": "Centre Hospitalier Régional (CHR) de Man, Maternité"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -58874,7 +58874,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Centre Hospitalier Régional (CHR) de Man — Maternité) serving Man, Montagnes District (Western Côte d’Ivoire). Tap Get Directions for route."
+      "en": "Functioning Hospital (Centre Hospitalier Régional (CHR) de Man, Maternité) serving Man, Montagnes District (Western Côte d’Ivoire). Tap Get Directions for route."
     }
   },
   {
@@ -58965,7 +58965,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 6.1319,
     "lng": -5.9506,
     "name": {
-      "en": "Centre Hospitalier Régional (CHR) de Gagnoa — Maternité"
+      "en": "Centre Hospitalier Régional (CHR) de Gagnoa, Maternité"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -59019,7 +59019,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 6.7297,
     "lng": -3.4964,
     "name": {
-      "en": "Centre Hospitalier Régional (CHR) d’Abengourou — Maternité"
+      "en": "Centre Hospitalier Régional (CHR) d’Abengourou, Maternité"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -59073,7 +59073,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 8.0402,
     "lng": -2.8,
     "name": {
-      "en": "Centre Hospitalier Régional (CHR) de Bondoukou — Service Mère-Enfant"
+      "en": "Centre Hospitalier Régional (CHR) de Bondoukou, Service Mère-Enfant"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -59127,7 +59127,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 9.5051,
     "lng": -7.5643,
     "name": {
-      "en": "Centre Hospitalier Régional (CHR) d’Odienné — Maternité"
+      "en": "Centre Hospitalier Régional (CHR) d’Odienné, Maternité"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -59181,7 +59181,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 7.9611,
     "lng": -6.6731,
     "name": {
-      "en": "Centre Hospitalier Régional (CHR) de Séguéla — Maternité"
+      "en": "Centre Hospitalier Régional (CHR) de Séguéla, Maternité"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -59262,7 +59262,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 6.6493,
     "lng": -4.7027,
     "name": {
-      "en": "CHR d’Aboisso / Hôpital Général de Grand-Bassam — Maternité"
+      "en": "CHR d’Aboisso / Hôpital Général de Grand-Bassam, Maternité"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -59279,7 +59279,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (CHR d’Aboisso / Hôpital Général de Grand-Bassam — Maternité) serving Dimbokro, Lacs District & Aboisso, Sud-Comoé, Côte d’Ivoire. Tap Get Directions for route."
+      "en": "Functioning Hospital (CHR d’Aboisso / Hôpital Général de Grand-Bassam, Maternité) serving Dimbokro, Lacs District & Aboisso, Sud-Comoé, Côte d’Ivoire. Tap Get Directions for route."
     }
   },
   {
@@ -59451,7 +59451,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -8.8122,
     "lng": 13.2387,
     "name": {
-      "en": "Organização da Mulher Angolana (OMA) — Centro de Apoio Jurídico e Abrigo da Mulher Luanda"
+      "en": "Organização da Mulher Angolana (OMA), Centro de Apoio Jurídico e Abrigo da Mulher Luanda"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -59586,7 +59586,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -8.9036,
     "lng": 13.3744,
     "name": {
-      "en": "Hospital Geral de Viana (Bispo Emílio de Carvalho) & Hospital Geral de Cacuaco — Maternidade"
+      "en": "Hospital Geral de Viana (Bispo Emílio de Carvalho) & Hospital Geral de Cacuaco, Maternidade"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -59721,7 +59721,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -12.5763,
     "lng": 13.4055,
     "name": {
-      "en": "Hospital Geral de Benguela — Bloco Obstétrico e Maternidade Provincial"
+      "en": "Hospital Geral de Benguela, Bloco Obstétrico e Maternidade Provincial"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -59748,7 +59748,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -12.5738,
     "lng": 13.403,
     "name": {
-      "en": "Casa de Abrigo & Centro de Aconselhamento Familiar de Benguela (MASFAMU / OMA — Benguela, Angola)"
+      "en": "Casa de Abrigo & Centro de Aconselhamento Familiar de Benguela (MASFAMU / OMA, Benguela, Angola)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -59856,7 +59856,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -12.3833,
     "lng": 16.9333,
     "name": {
-      "en": "Hospital Provincial do Bié (Dr. Walter Strangway) — Maternidade e Centro de Fístula Obstétrica"
+      "en": "Hospital Provincial do Bié (Dr. Walter Strangway), Maternidade e Centro de Fístula Obstétrica"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -59937,7 +59937,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -5.5475,
     "lng": 12.1975,
     "name": {
-      "en": "Casa de Abrigo & Centro de Apoio à Mulher de Cabinda (MASFAMU / OMA — Cabinda, Angola)"
+      "en": "Casa de Abrigo & Centro de Apoio à Mulher de Cabinda (MASFAMU / OMA, Cabinda, Angola)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -60153,7 +60153,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -17.0667,
     "lng": 15.7333,
     "name": {
-      "en": "Hospital Geral de Ondjiva (Hospital Provincial do Cunene) — Maternidade"
+      "en": "Hospital Geral de Ondjiva (Hospital Provincial do Cunene), Maternidade"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -60207,7 +60207,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -16.5167,
     "lng": 14.9,
     "name": {
-      "en": "Hospital Católico da Missão de Chiulo — Casa de Espera Materna (Doctors with Africa CUAMM)"
+      "en": "Hospital Católico da Missão de Chiulo, Casa de Espera Materna (Doctors with Africa CUAMM)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -60315,7 +60315,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -13.7833,
     "lng": 14.6833,
     "name": {
-      "en": "Hospital Evangélico de Kalukembe (CEML — Centro de Fístula Obstétrica e Maternidade Rural)"
+      "en": "Hospital Evangélico de Kalukembe (CEML, Centro de Fístula Obstétrica e Maternidade Rural)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -60774,7 +60774,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -6.267,
     "lng": 14.2401,
     "name": {
-      "en": "Hospital Provincial do Zaire (M’banza-Kongo) & Hospital Municipal do Soyo — Maternidade"
+      "en": "Hospital Provincial do Zaire (M’banza-Kongo) & Hospital Municipal do Soyo, Maternidade"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -60828,7 +60828,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 6.3614,
     "lng": 2.4385,
     "name": {
-      "en": "CHU-MEL — Centre Hospitalier et Universitaire de la Mère et de l’Enfant Lagune de Cotonou (National Mother & Child Hospital)"
+      "en": "CHU-MEL, Centre Hospitalier et Universitaire de la Mère et de l’Enfant Lagune de Cotonou (National Mother & Child Hospital)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -61017,7 +61017,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 6.4969,
     "lng": 2.6289,
     "name": {
-      "en": "CHUD-OP — Centre Hospitalier Universitaire Départemental de l’Ouémé et du Plateau (Maternité Porto-Novo)"
+      "en": "CHUD-OP, Centre Hospitalier Universitaire Départemental de l’Ouémé et du Plateau (Maternité Porto-Novo)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -61098,7 +61098,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 6.7022,
     "lng": 2.4825,
     "name": {
-      "en": "Hôpital de Zone d’Adjohoun — Maternité et Urgences Obstétricales de la Vallée de l’Ouémé"
+      "en": "Hôpital de Zone d’Adjohoun, Maternité et Urgences Obstétricales de la Vallée de l’Ouémé"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -61152,7 +61152,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 6.4485,
     "lng": 2.3556,
     "name": {
-      "en": "CHUZ d’Abomey-Calavi (Centre Hospitalier Universitaire de Zone — Pôle Mère-Enfant)"
+      "en": "CHUZ d’Abomey-Calavi (Centre Hospitalier Universitaire de Zone, Pôle Mère-Enfant)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -61233,7 +61233,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 6.3656,
     "lng": 2.0875,
     "name": {
-      "en": "Hôpital de Zone d’Allada — Maternité"
+      "en": "Hôpital de Zone d’Allada, Maternité"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -61250,7 +61250,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Hôpital de Zone d’Allada — Maternité) serving Ouidah & Allada, Atlantique Department, Benin. Tap Get Directions for route."
+      "en": "Functioning Hospital (Hôpital de Zone d’Allada, Maternité) serving Ouidah & Allada, Atlantique Department, Benin. Tap Get Directions for route."
     }
   },
   {
@@ -61395,7 +61395,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 6.9358,
     "lng": 1.6858,
     "name": {
-      "en": "Hôpital de Zone de Klouékanmè — Maternité du Couffo"
+      "en": "Hôpital de Zone de Klouékanmè, Maternité du Couffo"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -61412,7 +61412,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Hôpital de Zone de Klouékanmè — Maternité du Couffo) serving Aplahoué & Klouékanmè, Couffo Department, Benin. Tap Get Directions for route."
+      "en": "Functioning Hospital (Hôpital de Zone de Klouékanmè, Maternité du Couffo) serving Aplahoué & Klouékanmè, Couffo Department, Benin. Tap Get Directions for route."
     }
   },
   {
@@ -61557,7 +61557,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 7.7844,
     "lng": 2.1858,
     "name": {
-      "en": "Hôpital de Zone de Savalou — Maternité"
+      "en": "Hôpital de Zone de Savalou, Maternité"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -61574,7 +61574,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Hôpital de Zone de Savalou — Maternité) serving Dassa-Zoumè & Savalou, Collines Department, Benin. Tap Get Directions for route."
+      "en": "Functioning Hospital (Hôpital de Zone de Savalou, Maternité) serving Dassa-Zoumè & Savalou, Collines Department, Benin. Tap Get Directions for route."
     }
   },
   {
@@ -61638,7 +61638,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 6.9825,
     "lng": 2.6665,
     "name": {
-      "en": "Hôpital de Zone de Sakété — Maternité et Soins Obstétricaux"
+      "en": "Hôpital de Zone de Sakété, Maternité et Soins Obstétricaux"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -61655,7 +61655,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Hôpital de Zone de Sakété — Maternité et Soins Obstétricaux) serving Pobè & Sakété, Plateau Department, Benin. Tap Get Directions for route."
+      "en": "Functioning Hospital (Hôpital de Zone de Sakété, Maternité et Soins Obstétricaux) serving Pobè & Sakété, Plateau Department, Benin. Tap Get Directions for route."
     }
   },
   {
@@ -61692,7 +61692,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 9.3372,
     "lng": 2.6303,
     "name": {
-      "en": "CHUD-B/A — Centre Hospitalier Universitaire Départemental du Borgou et de l’Alibori (Maternité Parakou)"
+      "en": "CHUD-B/A, Centre Hospitalier Universitaire Départemental du Borgou et de l’Alibori (Maternité Parakou)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -61773,7 +61773,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 10.2311,
     "lng": 2.6644,
     "name": {
-      "en": "Hôpital Sounon Sero de Nikki — Maternité Rurale et Fistules"
+      "en": "Hôpital Sounon Sero de Nikki, Maternité Rurale et Fistules"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -61790,7 +61790,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Hôpital Sounon Sero de Nikki — Maternité Rurale et Fistules) serving Bembèrèkè & Nikki, Northern Borgou Department, Benin. Tap Get Directions for route."
+      "en": "Functioning Hospital (Hôpital Sounon Sero de Nikki, Maternité Rurale et Fistules) serving Bembèrèkè & Nikki, Northern Borgou Department, Benin. Tap Get Directions for route."
     }
   },
   {
@@ -61881,7 +61881,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 11.1367,
     "lng": 2.9411,
     "name": {
-      "en": "Hôpital de Zone de Banikoara — Maternité"
+      "en": "Hôpital de Zone de Banikoara, Maternité"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -61898,7 +61898,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Hôpital de Zone de Banikoara — Maternité) serving Kandi, Malanville & Banikoara, Alibori Department (Far North), Benin. Tap Get Directions for route."
+      "en": "Functioning Hospital (Hôpital de Zone de Banikoara, Maternité) serving Kandi, Malanville & Banikoara, Alibori Department (Far North), Benin. Tap Get Directions for route."
     }
   },
   {
@@ -62043,7 +62043,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 9.711,
     "lng": 1.6685,
     "name": {
-      "en": "Hôpital de Zone de Bassila — Maternité"
+      "en": "Hôpital de Zone de Bassila, Maternité"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -62060,7 +62060,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Hôpital de Zone de Bassila — Maternité) serving Djougou & Bassila, Donga Department, Benin. Tap Get Directions for route."
+      "en": "Functioning Hospital (Hôpital de Zone de Bassila, Maternité) serving Djougou & Bassila, Donga Department, Benin. Tap Get Directions for route."
     }
   },
   {
@@ -62097,7 +62097,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -24.6581,
     "lng": 25.9231,
     "name": {
-      "en": "Princess Marina Hospital (PMH) — National Referral Obstetrics, Gynecology & Maternity Hospital"
+      "en": "Princess Marina Hospital (PMH), National Referral Obstetrics, Gynecology & Maternity Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -62313,7 +62313,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -24.8722,
     "lng": 25.8281,
     "name": {
-      "en": "Bamalete Lutheran Hospital (BLH) — Maternity & Women’s Health Wing Ramotswa"
+      "en": "Bamalete Lutheran Hospital (BLH), Maternity & Women’s Health Wing Ramotswa"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -62394,7 +62394,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -21.1736,
     "lng": 27.5125,
     "name": {
-      "en": "Nyangabgwe Referral Hospital (NRH) — Northern Botswana Tertiary Maternity & Gynecology Center"
+      "en": "Nyangabgwe Referral Hospital (NRH), Northern Botswana Tertiary Maternity & Gynecology Center"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -62475,7 +62475,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -20.6247,
     "lng": 27.4481,
     "name": {
-      "en": "Masunga Primary Hospital — Maternity & Rural Midwifery Ward"
+      "en": "Masunga Primary Hospital, Maternity & Rural Midwifery Ward"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -62529,7 +62529,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -19.9833,
     "lng": 23.4167,
     "name": {
-      "en": "Letsholathebe II Memorial Hospital — Maun District Maternity & OB/GYN Hospital"
+      "en": "Letsholathebe II Memorial Hospital, Maun District Maternity & OB/GYN Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -62610,7 +62610,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -19.3667,
     "lng": 22.1642,
     "name": {
-      "en": "Shakawe Primary Hospital — Okavango Maternity Wards"
+      "en": "Shakawe Primary Hospital, Okavango Maternity Wards"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -62627,7 +62627,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Shakawe Primary Hospital — Okavango Maternity Wards) serving Gumare & Shakawe (Western Okavango Delta), Ngamiland, Botswana. Tap Get Directions for route."
+      "en": "Functioning Hospital (Shakawe Primary Hospital, Okavango Maternity Wards) serving Gumare & Shakawe (Western Okavango Delta), Ngamiland, Botswana. Tap Get Directions for route."
     }
   },
   {
@@ -62691,7 +62691,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -17.8014,
     "lng": 25.1561,
     "name": {
-      "en": "Kasane Primary Hospital — Chobe Maternity & Emergency Obstetrics Unit"
+      "en": "Kasane Primary Hospital, Chobe Maternity & Emergency Obstetrics Unit"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -62745,7 +62745,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -22.3833,
     "lng": 26.7167,
     "name": {
-      "en": "Sekgoma Memorial Hospital — Serowe District Maternity & Gynecology Center"
+      "en": "Sekgoma Memorial Hospital, Serowe District Maternity & Gynecology Center"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -62826,7 +62826,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -23.1017,
     "lng": 26.8167,
     "name": {
-      "en": "Sefhare Primary Hospital — Maternity & Neonatal Block"
+      "en": "Sefhare Primary Hospital, Maternity & Neonatal Block"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -62843,7 +62843,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Sefhare Primary Hospital — Maternity & Neonatal Block) serving Mahalapye & Sefhare, Central District, Botswana. Tap Get Directions for route."
+      "en": "Functioning Hospital (Sefhare Primary Hospital, Maternity & Neonatal Block) serving Mahalapye & Sefhare, Central District, Botswana. Tap Get Directions for route."
     }
   },
   {
@@ -62907,7 +62907,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -22.55,
     "lng": 27.1333,
     "name": {
-      "en": "Palapye Primary Hospital — Maternity & Women’s Clinic"
+      "en": "Palapye Primary Hospital, Maternity & Women’s Clinic"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -62988,7 +62988,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -21.9764,
     "lng": 27.8453,
     "name": {
-      "en": "Mmadinare Primary Hospital — Maternity Wing"
+      "en": "Mmadinare Primary Hospital, Maternity Wing"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -63005,7 +63005,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Mmadinare Primary Hospital — Maternity Wing) serving Selebi-Phikwe & Mmadinare, Central District, Botswana. Tap Get Directions for route."
+      "en": "Functioning Hospital (Mmadinare Primary Hospital, Maternity Wing) serving Selebi-Phikwe & Mmadinare, Central District, Botswana. Tap Get Directions for route."
     }
   },
   {
@@ -63042,7 +63042,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -21.9667,
     "lng": 28.4167,
     "name": {
-      "en": "Bobonong Primary Hospital — Maternity & Midwifery Ward"
+      "en": "Bobonong Primary Hospital, Maternity & Midwifery Ward"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -63150,7 +63150,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -21.4142,
     "lng": 25.5858,
     "name": {
-      "en": "Rakops Primary Hospital — Maternity"
+      "en": "Rakops Primary Hospital, Maternity"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -63167,7 +63167,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Rakops Primary Hospital — Maternity) serving Letlhakane, Orapa & Rakops (Boteti / Makgadikgadi), Central District, Botswana. Tap Get Directions for route."
+      "en": "Functioning Hospital (Rakops Primary Hospital, Maternity) serving Letlhakane, Orapa & Rakops (Boteti / Makgadikgadi), Central District, Botswana. Tap Get Directions for route."
     }
   },
   {
@@ -63231,7 +63231,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -20.4808,
     "lng": 27.0358,
     "name": {
-      "en": "Gweta Primary Hospital — Rural Maternity"
+      "en": "Gweta Primary Hospital, Rural Maternity"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -63248,7 +63248,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Gweta Primary Hospital — Rural Maternity) serving Tutume & Gweta, Northern Central District, Botswana. Tap Get Directions for route."
+      "en": "Functioning Hospital (Gweta Primary Hospital, Rural Maternity) serving Tutume & Gweta, Northern Central District, Botswana. Tap Get Directions for route."
     }
   },
   {
@@ -63258,7 +63258,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -20.4808,
     "lng": 27.0358,
     "name": {
-      "en": "Tutume Primary Hospital — Maternity & Prenatal Ward (Tutume, Central District, Botswana)"
+      "en": "Tutume Primary Hospital, Maternity & Prenatal Ward (Tutume, Central District, Botswana)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -63339,7 +63339,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -24.4042,
     "lng": 25.4975,
     "name": {
-      "en": "Thamaga Primary Hospital — Maternity Complex"
+      "en": "Thamaga Primary Hospital, Maternity Complex"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -63356,7 +63356,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Thamaga Primary Hospital — Maternity Complex) serving Molepolole & Thamaga, Kweneng District, Botswana. Tap Get Directions for route."
+      "en": "Functioning Hospital (Thamaga Primary Hospital, Maternity Complex) serving Molepolole & Thamaga, Kweneng District, Botswana. Tap Get Directions for route."
     }
   },
   {
@@ -63393,7 +63393,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -24.4167,
     "lng": 26.15,
     "name": {
-      "en": "Deborah Retief Memorial Hospital (DRMH) — Mochudi Maternity & Women’s Ward"
+      "en": "Deborah Retief Memorial Hospital (DRMH), Mochudi Maternity & Women’s Ward"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -63555,7 +63555,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -24.6019,
     "lng": 24.7281,
     "name": {
-      "en": "Jwaneng Mine Hospital — Maternity & Women’s Health Unit"
+      "en": "Jwaneng Mine Hospital, Maternity & Women’s Health Unit"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -63609,7 +63609,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -21.6978,
     "lng": 21.6458,
     "name": {
-      "en": "Ghanzi Primary Hospital — Kalahari Maternity & Rural Midwifery Ward"
+      "en": "Ghanzi Primary Hospital, Kalahari Maternity & Rural Midwifery Ward"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -63717,7 +63717,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -26.0192,
     "lng": 22.4081,
     "name": {
-      "en": "Hukuntsi Primary Hospital — Kgalagadi Maternity Wards"
+      "en": "Hukuntsi Primary Hospital, Kgalagadi Maternity Wards"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -63734,7 +63734,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Hukuntsi Primary Hospital — Kgalagadi Maternity Wards) serving Tsabong & Hukuntsi (Kalahari Desert), Kgalagadi District, Botswana. Tap Get Directions for route."
+      "en": "Functioning Hospital (Hukuntsi Primary Hospital, Kgalagadi Maternity Wards) serving Tsabong & Hukuntsi (Kalahari Desert), Kgalagadi District, Botswana. Tap Get Directions for route."
     }
   },
   {
@@ -63879,7 +63879,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 12.3351,
     "lng": -1.4946,
     "name": {
-      "en": "Centre Hospitalier Universitaire de Bogodogo (CHU de Bogodogo — Maternité & Gynécologie-Obstétrique)"
+      "en": "Centre Hospitalier Universitaire de Bogodogo (CHU de Bogodogo, Maternité & Gynécologie-Obstétrique)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -63933,7 +63933,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 12.2627,
     "lng": -1.5372,
     "name": {
-      "en": "Tengandogo University Hospital Center (CHU de Tengandogo — Hôpital National de Référence)"
+      "en": "Tengandogo University Hospital Center (CHU de Tengandogo, Hôpital National de Référence)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -64176,7 +64176,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 11.1702,
     "lng": -4.3008,
     "name": {
-      "en": "Sourou Sanou University Hospital Center (CHU Sourou Sanou de Bobo-Dioulasso — Maternité & Gynécologie)"
+      "en": "Sourou Sanou University Hospital Center (CHU Sourou Sanou de Bobo-Dioulasso, Maternité & Gynécologie)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -64257,7 +64257,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 11.1636,
     "lng": -4.2322,
     "name": {
-      "en": "Pala University Hospital (Centre Hospitalier Universitaire de Pala — Bobo-Dioulasso)"
+      "en": "Pala University Hospital (Centre Hospitalier Universitaire de Pala, Bobo-Dioulasso)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -64311,7 +64311,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 13.5722,
     "lng": -2.4119,
     "name": {
-      "en": "CHU Régional de Ouahigouya (Centre Hospitalier Universitaire Régional de Ouahigouya — Maternité)"
+      "en": "CHU Régional de Ouahigouya (Centre Hospitalier Universitaire Régional de Ouahigouya, Maternité)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -64365,7 +64365,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 12.2526,
     "lng": -2.3627,
     "name": {
-      "en": "CHR de Koudougou (Centre Hospitalier Régional de l’Amitié de Koudougou — Maternité)"
+      "en": "CHR de Koudougou (Centre Hospitalier Régional de l’Amitié de Koudougou, Maternité)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -64419,7 +64419,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 10.6333,
     "lng": -4.7667,
     "name": {
-      "en": "CHR de Banfora (Centre Hospitalier Régional de Banfora — Service Mère-Enfant)"
+      "en": "CHR de Banfora (Centre Hospitalier Régional de Banfora, Service Mère-Enfant)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -64554,7 +64554,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 13.0917,
     "lng": -1.0844,
     "name": {
-      "en": "CHR de Kaya (Centre Hospitalier Régional de Kaya — Maternité et Clinique Mobile UNFPA)"
+      "en": "CHR de Kaya (Centre Hospitalier Régional de Kaya, Maternité et Clinique Mobile UNFPA)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -64608,7 +64608,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 11.78,
     "lng": -0.3697,
     "name": {
-      "en": "CHR de Tenkodogo (Centre Hospitalier Régional de Tenkodogo — Maternité)"
+      "en": "CHR de Tenkodogo (Centre Hospitalier Régional de Tenkodogo, Maternité)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -64662,7 +64662,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 12.0616,
     "lng": 0.3578,
     "name": {
-      "en": "CHR de Fada N’Gourma (Centre Hospitalier Régional de Fada N’Gourma — Maternité & Fistules)"
+      "en": "CHR de Fada N’Gourma (Centre Hospitalier Régional de Fada N’Gourma, Maternité & Fistules)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -64716,7 +64716,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 14.0353,
     "lng": -0.0344,
     "name": {
-      "en": "CHR de Dori (Centre Hospitalier Régional de Dori — Maternité & Urgences Obstétricales MSF/UNFPA)"
+      "en": "CHR de Dori (Centre Hospitalier Régional de Dori, Maternité & Urgences Obstétricales MSF/UNFPA)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -64770,7 +64770,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 10.3325,
     "lng": -3.1814,
     "name": {
-      "en": "CHR de Gaoua (Centre Hospitalier Régional de Gaoua — Maternité)"
+      "en": "CHR de Gaoua (Centre Hospitalier Régional de Gaoua, Maternité)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -64851,7 +64851,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 12.5847,
     "lng": -1.2958,
     "name": {
-      "en": "CHR de Manga — Services de Maternité et Santé Reproductive"
+      "en": "CHR de Manga, Services de Maternité et Santé Reproductive"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -64868,7 +64868,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (CHR de Manga — Services de Maternité et Santé Reproductive) serving Ziniaré (Plateau-Central) & Manga (Centre-Sud), Burkina Faso. Tap Get Directions for route."
+      "en": "Functioning Hospital (CHR de Manga, Services de Maternité et Santé Reproductive) serving Ziniaré (Plateau-Central) & Manga (Centre-Sud), Burkina Faso. Tap Get Directions for route."
     }
   },
   {
@@ -64932,7 +64932,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 14.6953,
     "lng": -17.4442,
     "name": {
-      "en": "Hôpital Principal de Dakar — Maternité"
+      "en": "Hôpital Principal de Dakar, Maternité"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -64949,7 +64949,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Hôpital Principal de Dakar — Maternité) serving Dakar, Senegal. Tap Get Directions for route."
+      "en": "Functioning Hospital (Hôpital Principal de Dakar, Maternité) serving Dakar, Senegal. Tap Get Directions for route."
     }
   },
   {
@@ -65040,7 +65040,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 12.6417,
     "lng": -8.0004,
     "name": {
-      "en": "CHU du Point G — Service de Gynécologie-Obstétrique"
+      "en": "CHU du Point G, Service de Gynécologie-Obstétrique"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -65057,7 +65057,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (CHU du Point G — Service de Gynécologie-Obstétrique) serving Bamako, Mali. Tap Get Directions for route."
+      "en": "Functioning Hospital (CHU du Point G, Service de Gynécologie-Obstétrique) serving Bamako, Mali. Tap Get Directions for route."
     }
   },
   {
@@ -65148,7 +65148,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 9.5117,
     "lng": -13.7097,
     "name": {
-      "en": "Hôpital National Donka — Maternité de Conakry"
+      "en": "Hôpital National Donka, Maternité de Conakry"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -65165,7 +65165,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Hôpital National Donka — Maternité de Conakry) serving Conakry, Guinea. Tap Get Directions for route."
+      "en": "Functioning Hospital (Hôpital National Donka, Maternité de Conakry) serving Conakry, Guinea. Tap Get Directions for route."
     }
   },
   {
@@ -65229,7 +65229,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 8.484,
     "lng": -13.2299,
     "name": {
-      "en": "Princess Christian Maternity Hospital (PCMH — Cottage Hospital Freetown)"
+      "en": "Princess Christian Maternity Hospital (PCMH, Cottage Hospital Freetown)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -65310,7 +65310,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 6.2907,
     "lng": -10.7605,
     "name": {
-      "en": "John F. Kennedy Medical Center — Japanese-Liberian Friendship Maternity Hospital (Monrovia)"
+      "en": "John F. Kennedy Medical Center, Japanese-Liberian Friendship Maternity Hospital (Monrovia)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -65526,7 +65526,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 6.14,
     "lng": 1.215,
     "name": {
-      "en": "CHU Campus de Lomé — Clinique de Gynécologie-Obstétrique"
+      "en": "CHU Campus de Lomé, Clinique de Gynécologie-Obstétrique"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -65543,7 +65543,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (CHU Campus de Lomé — Clinique de Gynécologie-Obstétrique) serving Lomé, Togo. Tap Get Directions for route."
+      "en": "Functioning Hospital (CHU Campus de Lomé, Clinique de Gynécologie-Obstétrique) serving Lomé, Togo. Tap Get Directions for route."
     }
   },
   {
@@ -65796,7 +65796,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 12.1131,
     "lng": 15.0492,
     "name": {
-      "en": "Hôpital de la Mère et de l’Enfant de N’Djamena (HME — National Mother & Child Hospital)"
+      "en": "Hôpital de la Mère et de l’Enfant de N’Djamena (HME, National Mother & Child Hospital)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -65823,7 +65823,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 12.1156,
     "lng": 15.0467,
     "name": {
-      "en": "CELIAF (Cellule de Liaison et d’Information des Associations Féminines — N’Djamena, Chad)"
+      "en": "CELIAF (Cellule de Liaison et d’Information des Associations Féminines, N’Djamena, Chad)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -65904,7 +65904,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 4.3637,
     "lng": 18.5575,
     "name": {
-      "en": "CHU Communautaire de Bangui — Gynécologie-Obstétrique"
+      "en": "CHU Communautaire de Bangui, Gynécologie-Obstétrique"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -65921,7 +65921,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (CHU Communautaire de Bangui — Gynécologie-Obstétrique) serving Bangui, Central African Republic. Tap Get Directions for route."
+      "en": "Functioning Hospital (CHU Communautaire de Bangui, Gynécologie-Obstétrique) serving Bangui, Central African Republic. Tap Get Directions for route."
     }
   },
   {
@@ -66390,7 +66390,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -3.3736,
     "lng": 29.3625,
     "name": {
-      "en": "Clinique Prince Régent Charles — Maternité"
+      "en": "Clinique Prince Régent Charles, Maternité"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -66407,7 +66407,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Clinique Prince Régent Charles — Maternité) serving Bujumbura & Gitega, Burundi. Tap Get Directions for route."
+      "en": "Functioning Hospital (Clinique Prince Régent Charles, Maternité) serving Bujumbura & Gitega, Burundi. Tap Get Directions for route."
     }
   },
   {
@@ -66552,7 +66552,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -6.8091,
     "lng": 39.2932,
     "name": {
-      "en": "Aga Khan Hospital Dar es Salaam — Women & Children’s Health Center (Ocean Road, Dar es Salaam)"
+      "en": "Aga Khan Hospital Dar es Salaam, Women & Children’s Health Center (Ocean Road, Dar es Salaam)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -66633,7 +66633,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -3.3652,
     "lng": 36.6825,
     "name": {
-      "en": "CWCD House of Peace Women’s Safe Shelter (Center for Women and Children Development — Arusha)"
+      "en": "CWCD House of Peace Women’s Safe Shelter (Center for Women and Children Development, Arusha)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -66660,7 +66660,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -15.4361,
     "lng": 28.3133,
     "name": {
-      "en": "Women and Newborn Hospital — University Teaching Hospital (UTH Lusaka)"
+      "en": "Women and Newborn Hospital, University Teaching Hospital (UTH Lusaka)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -67173,7 +67173,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -29.3151,
     "lng": 27.5015,
     "name": {
-      "en": "Queen ’Mamohato Memorial Hospital (Tšepong — National Referral Maternity Maseru)"
+      "en": "Queen ’Mamohato Memorial Hospital (Tšepong, National Referral Maternity Maseru)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -67227,7 +67227,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -18.9186,
     "lng": 47.5214,
     "name": {
-      "en": "CHU de Gynécologie-Obstétrique de Befelatanana (CHUGOB — National Maternity Hospital Antananarivo)"
+      "en": "CHU de Gynécologie-Obstétrique de Befelatanana (CHUGOB, National Maternity Hospital Antananarivo)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -67416,7 +67416,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 4.8517,
     "lng": 31.6025,
     "name": {
-      "en": "Juba Teaching Hospital — Obstetrics, Gynecology & Fistula Wing"
+      "en": "Juba Teaching Hospital, Obstetrics, Gynecology & Fistula Wing"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -67497,7 +67497,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 15.6445,
     "lng": 32.4856,
     "name": {
-      "en": "Omdurman Maternity Hospital (مستشفى أم درمان للولادة — Sudan’s Oldest Maternity Hospital)"
+      "en": "Omdurman Maternity Hospital (مستشفى أم درمان للولادة, Sudan’s Oldest Maternity Hospital)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -67514,7 +67514,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Omdurman Maternity Hospital (مستشفى أم درمان للولادة — Sudan’s Oldest Maternity Hospital)) serving Omdurman & Port Sudan, Sudan. Tap Get Directions for route."
+      "en": "Functioning Hospital (Omdurman Maternity Hospital (مستشفى أم درمان للولادة, Sudan’s Oldest Maternity Hospital)) serving Omdurman & Port Sudan, Sudan. Tap Get Directions for route."
     }
   },
   {
@@ -67551,7 +67551,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 15.5892,
     "lng": 32.5514,
     "name": {
-      "en": "SIHA Network (Strategic Initiative for Women in the Horn of Africa — Khartoum)"
+      "en": "SIHA Network (Strategic Initiative for Women in the Horn of Africa, Khartoum)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -67578,7 +67578,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 15.6025,
     "lng": 32.5196,
     "name": {
-      "en": "Combating Violence Against Women & Children Unit (CVAW Unit 136 — Khartoum)"
+      "en": "Combating Violence Against Women & Children Unit (CVAW Unit 136, Khartoum)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -67983,7 +67983,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 33.8805,
     "lng": 35.4925,
     "name": {
-      "en": "ABAAD (أبعاد — Al-Dar Safe Shelters)"
+      "en": "ABAAD (أبعاد, Al-Dar Safe Shelters)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -68000,7 +68000,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "24/7 Women’s Safe Haven (ABAAD (أبعاد — Al-Dar Safe Shelters)) serving Beirut & Tripoli, Lebanon. Call +961 81 78 81 78 (ABAAD 24/7 Safe Line) / +961 3 018 019 (KAFA) / 1745 for confidential intake."
+      "en": "24/7 Women’s Safe Haven (ABAAD (أبعاد, Al-Dar Safe Shelters)) serving Beirut & Tripoli, Lebanon. Call +961 81 78 81 78 (ABAAD 24/7 Safe Line) / +961 3 018 019 (KAFA) / 1745 for confidential intake."
     }
   },
   {
@@ -68010,7 +68010,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 33.8755,
     "lng": 35.4975,
     "name": {
-      "en": "KAFA (كفى — Enough Violence & Exploitation)"
+      "en": "KAFA (كفى, Enough Violence & Exploitation)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -68027,7 +68027,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "24/7 Women’s Safe Haven (KAFA (كفى — Enough Violence & Exploitation)) serving Beirut & Tripoli, Lebanon. Call +961 81 78 81 78 (ABAAD 24/7 Safe Line) / +961 3 018 019 (KAFA) / 1745 for confidential intake."
+      "en": "24/7 Women’s Safe Haven (KAFA (كفى, Enough Violence & Exploitation)) serving Beirut & Tripoli, Lebanon. Call +961 81 78 81 78 (ABAAD 24/7 Safe Line) / +961 3 018 019 (KAFA) / 1745 for confidential intake."
     }
   },
   {
@@ -68415,7 +68415,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 41.7074,
     "lng": 44.7955,
     "name": {
-      "en": "Tbilisi State Shelter for Victims of Domestic Violence & Trafficking (116 006 — Tbilisi, Georgia)"
+      "en": "Tbilisi State Shelter for Victims of Domestic Violence & Trafficking (116 006, Tbilisi, Georgia)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -69631,7 +69631,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 55.6961,
     "lng": 12.5667,
     "name": {
-      "en": "Rigshospitalet — Juliane Marie Centret (Copenhagen, Denmark)"
+      "en": "Rigshospitalet, Juliane Marie Centret (Copenhagen, Denmark)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -69685,7 +69685,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 64.1386,
     "lng": -21.9261,
     "name": {
-      "en": "Landspítali University Hospital — Women & Maternity Division (Kvennadeild Landspítala)"
+      "en": "Landspítali University Hospital, Women & Maternity Division (Kvennadeild Landspítala)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -70279,7 +70279,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 14.6203,
     "lng": -90.5561,
     "name": {
-      "en": "Hospital Roosevelt — Departamento de Ginecología y Obstetricia (Maternidad Guatemala)"
+      "en": "Hospital Roosevelt, Departamento de Ginecología y Obstetricia (Maternidad Guatemala)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -70333,7 +70333,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 14.6178,
     "lng": -90.5536,
     "name": {
-      "en": "Ministerio Público — Modelo de Atención Integral para las Mujeres (MAIMI Línea 1572 — Guatemala City)"
+      "en": "Ministerio Público, Modelo de Atención Integral para las Mujeres (MAIMI Línea 1572, Guatemala City)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -70360,7 +70360,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 14.0931,
     "lng": -87.1914,
     "name": {
-      "en": "Hospital Escuela — Bloque Materno Infantil (Tegucigalpa) & Hospital Mario Catarino Rivas"
+      "en": "Hospital Escuela, Bloque Materno Infantil (Tegucigalpa) & Hospital Mario Catarino Rivas"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -70603,7 +70603,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 9.9225,
     "lng": -84.0819,
     "name": {
-      "en": "Hospital de las Mujeres Dr. Adolfo Carit Eva (Maternidad Carit — San José)"
+      "en": "Hospital de las Mujeres Dr. Adolfo Carit Eva (Maternidad Carit, San José)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -70630,7 +70630,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 9.925,
     "lng": -84.0844,
     "name": {
-      "en": "INAMU (Instituto Nacional de las Mujeres — Centros Especializados de Atención y Albergue)"
+      "en": "INAMU (Instituto Nacional de las Mujeres, Centros Especializados de Atención y Albergue)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -70657,7 +70657,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 8.9708,
     "lng": -79.5328,
     "name": {
-      "en": "Hospital Santo Tomás — Maternidad María Cantera de Remón (Panama City)"
+      "en": "Hospital Santo Tomás, Maternidad María Cantera de Remón (Panama City)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -70792,7 +70792,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 23.1311,
     "lng": -82.39,
     "name": {
-      "en": "Federación de Mujeres Cubanas — Casas de Orientación a la Mujer y la Familia (Línea 103 — Havana, Cuba)"
+      "en": "Federación de Mujeres Cubanas, Casas de Orientación a la Mujer y la Familia (Línea 103, Havana, Cuba)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -71467,7 +71467,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -34.8967,
     "lng": -56.1636,
     "name": {
-      "en": "Hospital de la Mujer Paulina Luisi — Centro Hospitalario Pereira Rossell (Montevideo)"
+      "en": "Hospital de la Mujer Paulina Luisi, Centro Hospitalario Pereira Rossell (Montevideo)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -71494,7 +71494,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -34.8942,
     "lng": -56.1661,
     "name": {
-      "en": "Inmujeres — Línea Azul"
+      "en": "Inmujeres, Línea Azul"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -71548,7 +71548,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 27.6903,
     "lng": 85.3189,
     "name": {
-      "en": "Paropakar Maternity and Women’s Hospital (Thapathali, Kathmandu — Prasuti Griha)"
+      "en": "Paropakar Maternity and Women’s Hospital (Thapathali, Kathmandu, Prasuti Griha)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -71926,7 +71926,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 11.5736,
     "lng": 104.9169,
     "name": {
-      "en": "National Maternal and Child Health Center (NMCHC — មជ្ឈមណ្ឌលជាតិគាំពារមាតា និងទារក Phnom Penh)"
+      "en": "National Maternal and Child Health Center (NMCHC, មជ្ឈមណ្ឌលជាតិគាំពារមាតា និងទារក Phnom Penh)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -72115,7 +72115,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 21.0283,
     "lng": 105.8444,
     "name": {
-      "en": "Ngôi Nhà Bình Yên (Peace House Shelter — Center for Women and Development CWD)"
+      "en": "Ngôi Nhà Bình Yên (Peace House Shelter, Center for Women and Development CWD)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -72412,7 +72412,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -8.5569,
     "lng": 125.5881,
     "name": {
-      "en": "Hospital Nacional Guido Valadares (HNGV) — Maternidade Nacional Dili"
+      "en": "Hospital Nacional Guido Valadares (HNGV), Maternidade Nacional Dili"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -72439,7 +72439,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -8.5544,
     "lng": 125.5856,
     "name": {
-      "en": "FOKUPERS (Forum Komunikasi Untuk Perempuan Timor Lorosa’e — Uma Mahon Safe House) & PRADET"
+      "en": "FOKUPERS (Forum Komunikasi Untuk Perempuan Timor Lorosa’e, Uma Mahon Safe House) & PRADET"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -72466,7 +72466,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -9.4767,
     "lng": 147.1856,
     "name": {
-      "en": "Port Moresby General Hospital — Obstetrics & Gynecology Division"
+      "en": "Port Moresby General Hospital, Obstetrics & Gynecology Division"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -72547,7 +72547,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -18.1336,
     "lng": 178.4425,
     "name": {
-      "en": "Colonial War Memorial (CWM) Hospital — Suva Maternity Unit"
+      "en": "Colonial War Memorial (CWM) Hospital, Suva Maternity Unit"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -72574,7 +72574,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -18.1311,
     "lng": 178.44,
     "name": {
-      "en": "Fiji Women’s Crisis Centre (FWCC — Pacific Regional GBV Hub)"
+      "en": "Fiji Women’s Crisis Centre (FWCC, Pacific Regional GBV Hub)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -72736,7 +72736,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 47.9214,
     "lng": 106.8831,
     "name": {
-      "en": "National Center for Maternal and Child Health of Mongolia (ЭХЭМҮТ — Эх Хүүхдийн Эрүүл Мэндийн Үндэсний Төв)"
+      "en": "National Center for Maternal and Child Health of Mongolia (ЭХЭМҮТ, Эх Хүүхдийн Эрүүл Мэндийн Үндэсний Төв)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -72898,7 +72898,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 47.9089,
     "lng": 106.9856,
     "name": {
-      "en": "Amgalan Specialized Maternity Hospital (Амгалан амаржих газар — 3rd Maternity Hospital Ulaanbaatar)"
+      "en": "Amgalan Specialized Maternity Hospital (Амгалан амаржих газар, 3rd Maternity Hospital Ulaanbaatar)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -72979,7 +72979,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 47.9195,
     "lng": 106.9242,
     "name": {
-      "en": "Urgoo Specialized Maternity Hospital (Өргөө амаржих газар — 1st Maternity Hospital)"
+      "en": "Urgoo Specialized Maternity Hospital (Өргөө амаржих газар, 1st Maternity Hospital)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -72996,7 +72996,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Urgoo Specialized Maternity Hospital (Өргөө амаржих газар — 1st Maternity Hospital)) serving Ulaanbaatar (Sukhbaatar / Chingeltei District), Mongolia. Tap Get Directions for route."
+      "en": "Functioning Hospital (Urgoo Specialized Maternity Hospital (Өргөө амаржих газар, 1st Maternity Hospital)) serving Ulaanbaatar (Sukhbaatar / Chingeltei District), Mongolia. Tap Get Directions for route."
     }
   },
   {
@@ -73060,7 +73060,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 47.8756,
     "lng": 106.835,
     "name": {
-      "en": "National Center for Maternal & Child Health II — Yaarmag Hospital (ЭХЭМҮТ-2 Хан-Уул дүүргийн эх хүүхдийн эмнэлэг)"
+      "en": "National Center for Maternal & Child Health II, Yaarmag Hospital (ЭХЭМҮТ-2 Хан-Уул дүүргийн эх хүүхдийн эмнэлэг)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -73195,7 +73195,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.0303,
     "lng": 104.0469,
     "name": {
-      "en": "Treatment Center — Maternity Wing (Орхон аймгийн Бүсийн оношилгоо эмчилгээний төв — Төрөх тасаг)"
+      "en": "Treatment Center, Maternity Wing (Орхон аймгийн Бүсийн оношилгоо эмчилгээний төв, Төрөх тасаг)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -73212,7 +73212,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Treatment Center — Maternity Wing (Орхон аймгийн Бүсийн оношилгоо эмчилгээний төв — Төрөх тасаг)) serving Erdenet, Orkhon Province (Aimag), Mongolia. Tap Get Directions for route."
+      "en": "Functioning Hospital (Treatment Center, Maternity Wing (Орхон аймгийн Бүсийн оношилгоо эмчилгээний төв, Төрөх тасаг)) serving Erdenet, Orkhon Province (Aimag), Mongolia. Tap Get Directions for route."
     }
   },
   {
@@ -73249,7 +73249,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.4867,
     "lng": 105.9228,
     "name": {
-      "en": "Darkhan-Uul Provincial General Hospital — Maternity & Gynecology Department (Дархан-Уул аймгийн Нэгдсэн эмнэлэг)"
+      "en": "Darkhan-Uul Provincial General Hospital, Maternity & Gynecology Department (Дархан-Уул аймгийн Нэгдсэн эмнэлэг)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -73330,7 +73330,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.6342,
     "lng": 100.1625,
     "name": {
-      "en": "Khövsgöl Provincial General Hospital — Maternity & Rural Soum Midwife Referral Center (Хөвсгөл аймгийн Нэгдсэн эмнэлэг)"
+      "en": "Khövsgöl Provincial General Hospital, Maternity & Rural Soum Midwife Referral Center (Хөвсгөл аймгийн Нэгдсэн эмнэлэг)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -73384,7 +73384,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 47.475,
     "lng": 101.4542,
     "name": {
-      "en": "Arkhangai Provincial General Hospital — Maternity Ward (Архангай аймгийн Нэгдсэн эмнэлэг)"
+      "en": "Arkhangai Provincial General Hospital, Maternity Ward (Архангай аймгийн Нэгдсэн эмнэлэг)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -73465,7 +73465,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 46.2664,
     "lng": 102.7775,
     "name": {
-      "en": "Treatment Center — Maternity Wing (Өвөрхангай аймгийн БОЭТ)"
+      "en": "Treatment Center, Maternity Wing (Өвөрхангай аймгийн БОЭТ)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -73482,7 +73482,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Treatment Center — Maternity Wing (Өвөрхангай аймгийн БОЭТ)) serving Arvaikheer, Övörkhangai Province, Mongolia. Tap Get Directions for route."
+      "en": "Functioning Hospital (Treatment Center, Maternity Wing (Өвөрхангай аймгийн БОЭТ)) serving Arvaikheer, Övörkhangai Province, Mongolia. Tap Get Directions for route."
     }
   },
   {
@@ -73519,7 +73519,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 46.1944,
     "lng": 100.7181,
     "name": {
-      "en": "Bayankhongor Provincial General Hospital — Maternity & Neonatal Unit (Баянхонгор аймгийн Нэгдсэн эмнэлэг)"
+      "en": "Bayankhongor Provincial General Hospital, Maternity & Neonatal Unit (Баянхонгор аймгийн Нэгдсэн эмнэлэг)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -73573,7 +73573,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 48.9683,
     "lng": 89.9625,
     "name": {
-      "en": "Bayan-Ölgii Provincial General Hospital — Kazakh"
+      "en": "Bayan-Ölgii Provincial General Hospital, Kazakh"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -73590,7 +73590,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Bayan-Ölgii Provincial General Hospital — Kazakh) serving Ölgii (Ulgii), Bayan-Ölgii Province (Kazakh Region), Mongolia. Tap Get Directions for route."
+      "en": "Functioning Hospital (Bayan-Ölgii Provincial General Hospital, Kazakh) serving Ölgii (Ulgii), Bayan-Ölgii Province (Kazakh Region), Mongolia. Tap Get Directions for route."
     }
   },
   {
@@ -73708,7 +73708,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 48.0081,
     "lng": 91.6444,
     "name": {
-      "en": "Treatment Center — Maternity Complex (Ховд аймгийн БОЭТ — Төрөх тасаг)"
+      "en": "Treatment Center, Maternity Complex (Ховд аймгийн БОЭТ, Төрөх тасаг)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -73725,7 +73725,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Treatment Center — Maternity Complex (Ховд аймгийн БОЭТ — Төрөх тасаг)) serving Khovd, Khovd Province (Western Regional Hub), Mongolia. Tap Get Directions for route."
+      "en": "Functioning Hospital (Treatment Center, Maternity Complex (Ховд аймгийн БОЭТ, Төрөх тасаг)) serving Khovd, Khovd Province (Western Regional Hub), Mongolia. Tap Get Directions for route."
     }
   },
   {
@@ -73789,7 +73789,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.9811,
     "lng": 92.0667,
     "name": {
-      "en": "Uvs Provincial General Hospital — Maternity & Obstetrics Ward (Увс аймгийн Нэгдсэн эмнэлэг)"
+      "en": "Uvs Provincial General Hospital, Maternity & Obstetrics Ward (Увс аймгийн Нэгдсэн эмнэлэг)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -73843,7 +73843,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 47.7417,
     "lng": 96.8444,
     "name": {
-      "en": "Zavkhan Provincial General Hospital — Maternity & Maternal Waiting Home (Завхан аймгийн Нэгдсэн эмнэлэг)"
+      "en": "Zavkhan Provincial General Hospital, Maternity & Maternal Waiting Home (Завхан аймгийн Нэгдсэн эмнэлэг)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -74032,7 +74032,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.5733,
     "lng": 104.4275,
     "name": {
-      "en": "Treatment Center — Gobi Maternity Hospital (Өмнөговь аймгийн БОЭТ)"
+      "en": "Treatment Center, Gobi Maternity Hospital (Өмнөговь аймгийн БОЭТ)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -74049,7 +74049,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Treatment Center — Gobi Maternity Hospital (Өмнөговь аймгийн БОЭТ)) serving Dalanzadgad, Ömnögovi Province (South Gobi Desert), Mongolia. Tap Get Directions for route."
+      "en": "Functioning Hospital (Treatment Center, Gobi Maternity Hospital (Өмнөговь аймгийн БОЭТ)) serving Dalanzadgad, Ömnögovi Province (South Gobi Desert), Mongolia. Tap Get Directions for route."
     }
   },
   {
@@ -74113,7 +74113,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 44.8925,
     "lng": 110.1164,
     "name": {
-      "en": "Dornogovi Provincial General Hospital — Maternity"
+      "en": "Dornogovi Provincial General Hospital, Maternity"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -74130,7 +74130,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Dornogovi Provincial General Hospital — Maternity) serving Sainshand & Zamiin-Üüd, Dornogovi Province (East Gobi), Mongolia. Tap Get Directions for route."
+      "en": "Functioning Hospital (Dornogovi Provincial General Hospital, Maternity) serving Sainshand & Zamiin-Üüd, Dornogovi Province (East Gobi), Mongolia. Tap Get Directions for route."
     }
   },
   {
@@ -74248,7 +74248,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 48.075,
     "lng": 114.5353,
     "name": {
-      "en": "Treatment Center — Maternity Wing (Дорнод аймгийн БОЭТ)"
+      "en": "Treatment Center, Maternity Wing (Дорнод аймгийн БОЭТ)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -74265,7 +74265,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Treatment Center — Maternity Wing (Дорнод аймгийн БОЭТ)) serving Choibalsan, Dornod Province (Eastern Mongolia), Mongolia. Tap Get Directions for route."
+      "en": "Functioning Hospital (Treatment Center, Maternity Wing (Дорнод аймгийн БОЭТ)) serving Choibalsan, Dornod Province (Eastern Mongolia), Mongolia. Tap Get Directions for route."
     }
   },
   {
@@ -74329,7 +74329,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 47.3194,
     "lng": 110.6561,
     "name": {
-      "en": "Khentii & Sükhbaatar Provincial General Hospitals — Maternity & Maternal Waiting Homes (Хэнтий ба Сүхбаатар аймгийн Нэгдсэн эмнэлэг)"
+      "en": "Khentii & Sükhbaatar Provincial General Hospitals, Maternity & Maternal Waiting Homes (Хэнтий ба Сүхбаатар аймгийн Нэгдсэн эмнэлэг)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -74383,7 +74383,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.2703,
     "lng": 114.1311,
     "name": {
-      "en": "Queen Mary Hospital (瑪麗醫院 — HKU Teaching OB/GYN & Maternity)"
+      "en": "Queen Mary Hospital (瑪麗醫院, HKU Teaching OB/GYN & Maternity)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -74400,7 +74400,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Queen Mary Hospital (瑪麗醫院 — HKU Teaching OB/GYN & Maternity)) serving Pok Fu Lam & Sai Ying Pun (Hong Kong West Cluster), Hong Kong. Tap Get Directions for route."
+      "en": "Functioning Hospital (Queen Mary Hospital (瑪麗醫院, HKU Teaching OB/GYN & Maternity)) serving Pok Fu Lam & Sai Ying Pun (Hong Kong West Cluster), Hong Kong. Tap Get Directions for route."
     }
   },
   {
@@ -74437,7 +74437,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.2728,
     "lng": 114.1286,
     "name": {
-      "en": "Po Leung Kuk Wai On Home for Women (保良局維安中心 — 24/7 Domestic Abuse Refuge)"
+      "en": "Po Leung Kuk Wai On Home for Women (保良局維安中心, 24/7 Domestic Abuse Refuge)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -74464,7 +74464,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.2694,
     "lng": 114.2364,
     "name": {
-      "en": "Pamela Youde Nethersole Eastern Hospital (東區尤德夫人那打素醫院 — Obstetrics & Gynecology Department)"
+      "en": "Pamela Youde Nethersole Eastern Hospital (東區尤德夫人那打素醫院, Obstetrics & Gynecology Department)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -74491,7 +74491,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.2719,
     "lng": 114.2339,
     "name": {
-      "en": "PathFinders Hong Kong (融幼社 — Migrant Mothers & Pregnant Women Crisis Sanctuary) & Mother’s Choice (母親的抉擇)"
+      "en": "PathFinders Hong Kong (融幼社, Migrant Mothers & Pregnant Women Crisis Sanctuary) & Mother’s Choice (母親的抉擇)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -74518,7 +74518,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.2692,
     "lng": 114.1833,
     "name": {
-      "en": "Hong Kong Sanatorium & Hospital (養和醫院 — Maternity)"
+      "en": "Hong Kong Sanatorium & Hospital (養和醫院, Maternity)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -74535,7 +74535,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Hong Kong Sanatorium & Hospital (養和醫院 — Maternity)) serving Happy Valley & Causeway Bay, Hong Kong Island, Hong Kong. Tap Get Directions for route."
+      "en": "Functioning Hospital (Hong Kong Sanatorium & Hospital (養和醫院, Maternity)) serving Happy Valley & Causeway Bay, Hong Kong Island, Hong Kong. Tap Get Directions for route."
     }
   },
   {
@@ -74707,7 +74707,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.2561,
     "lng": 114.1578,
     "name": {
-      "en": "Serene Court (恬寧居 — 24/7 Women’s Refuge for Domestic Violence Survivors)"
+      "en": "Serene Court (恬寧居, 24/7 Women’s Refuge for Domestic Violence Survivors)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -74761,7 +74761,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.3172,
     "lng": 114.1747,
     "name": {
-      "en": "Kwong Wah Hospital (廣華醫院 — Obstetrics & Gynecology)"
+      "en": "Kwong Wah Hospital (廣華醫院, Obstetrics & Gynecology)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -74778,7 +74778,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Kwong Wah Hospital (廣華醫院 — Obstetrics & Gynecology)) serving Yau Ma Tei & Jordan (Kowloon Central Cluster), Kowloon, Hong Kong. Tap Get Directions for route."
+      "en": "Functioning Hospital (Kwong Wah Hospital (廣華醫院, Obstetrics & Gynecology)) serving Yau Ma Tei & Jordan (Kowloon Central Cluster), Kowloon, Hong Kong. Tap Get Directions for route."
     }
   },
   {
@@ -74788,7 +74788,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.3172,
     "lng": 114.1697,
     "name": {
-      "en": "RainLily (風雨蘭 — Association Concerning Sexual Violence Against Women 24/7 Crisis Centre at QEH/KWH)"
+      "en": "RainLily (風雨蘭, Association Concerning Sexual Violence Against Women 24/7 Crisis Centre at QEH/KWH)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -74815,7 +74815,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.3228,
     "lng": 114.2275,
     "name": {
-      "en": "United Christian Hospital (基督教聯合醫院 — OB/GYN)"
+      "en": "United Christian Hospital (基督教聯合醫院, OB/GYN)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -74832,7 +74832,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (United Christian Hospital (基督教聯合醫院 — OB/GYN)) serving Kwun Tong & Tseung Kwan O (Kowloon East Cluster), Hong Kong. Tap Get Directions for route."
+      "en": "Functioning Hospital (United Christian Hospital (基督教聯合醫院, OB/GYN)) serving Kwun Tong & Tseung Kwan O (Kowloon East Cluster), Hong Kong. Tap Get Directions for route."
     }
   },
   {
@@ -74869,7 +74869,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.3253,
     "lng": 114.225,
     "name": {
-      "en": "Harmony House (和諧之家 — Hong Kong’s First Battered Women & Children Shelter)"
+      "en": "Harmony House (和諧之家, Hong Kong’s First Battered Women & Children Shelter)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -74896,7 +74896,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.3406,
     "lng": 114.1342,
     "name": {
-      "en": "Princess Margaret Hospital (瑪嘉烈醫院 — OB/GYN)"
+      "en": "Princess Margaret Hospital (瑪嘉烈醫院, OB/GYN)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -74913,7 +74913,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Princess Margaret Hospital (瑪嘉烈醫院 — OB/GYN)) serving Lai Chi Kok & Sham Shui Po (Kowloon West Cluster), Kowloon, Hong Kong. Tap Get Directions for route."
+      "en": "Functioning Hospital (Princess Margaret Hospital (瑪嘉烈醫院, OB/GYN)) serving Lai Chi Kok & Sham Shui Po (Kowloon West Cluster), Kowloon, Hong Kong. Tap Get Directions for route."
     }
   },
   {
@@ -74950,7 +74950,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.3431,
     "lng": 114.1317,
     "name": {
-      "en": "Tung Wah Group of Hospitals CEASE Crisis Centre (東華三院芷若園 — 24/7 Domestic & Sexual Violence Shelter)"
+      "en": "Tung Wah Group of Hospitals CEASE Crisis Centre (東華三院芷若園, 24/7 Domestic & Sexual Violence Shelter)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -74977,7 +74977,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.3392,
     "lng": 114.1794,
     "name": {
-      "en": "Hong Kong Baptist Hospital (香港浸信會醫院 — Maternity)"
+      "en": "Hong Kong Baptist Hospital (香港浸信會醫院, Maternity)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -74994,7 +74994,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Hong Kong Baptist Hospital (香港浸信會醫院 — Maternity)) serving Kowloon Tong & Kowloon City, Kowloon, Hong Kong. Tap Get Directions for route."
+      "en": "Functioning Hospital (Hong Kong Baptist Hospital (香港浸信會醫院, Maternity)) serving Kowloon Tong & Kowloon City, Kowloon, Hong Kong. Tap Get Directions for route."
     }
   },
   {
@@ -75031,7 +75031,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.3417,
     "lng": 114.1769,
     "name": {
-      "en": "Caritas Family Crisis Support Centre — 向晴軒 (24/7 Family & Women’s Crisis Shelter)"
+      "en": "Caritas Family Crisis Support Centre, 向晴軒 (24/7 Family & Women’s Crisis Shelter)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -75058,7 +75058,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.3797,
     "lng": 114.2017,
     "name": {
-      "en": "Prince of Wales Hospital (威爾斯親王醫院 — CUHK Teaching OB/GYN)"
+      "en": "Prince of Wales Hospital (威爾斯親王醫院, CUHK Teaching OB/GYN)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -75075,7 +75075,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Prince of Wales Hospital (威爾斯親王醫院 — CUHK Teaching OB/GYN)) serving Sha Tin (New Territories East Cluster), Hong Kong. Tap Get Directions for route."
+      "en": "Functioning Hospital (Prince of Wales Hospital (威爾斯親王醫院, CUHK Teaching OB/GYN)) serving Sha Tin (New Territories East Cluster), Hong Kong. Tap Get Directions for route."
     }
   },
   {
@@ -75139,7 +75139,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.3822,
     "lng": 114.1992,
     "name": {
-      "en": "Sunrise Court (保良局昕妍居 — 24/7 Refuge for Women & Children Victims of Domestic Violence)"
+      "en": "Sunrise Court (保良局昕妍居, 24/7 Refuge for Women & Children Victims of Domestic Violence)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -75274,7 +75274,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.4075,
     "lng": 113.9761,
     "name": {
-      "en": "Tuen Mun Hospital (屯門醫院 — NT West OB/GYN & Maternity Hub)"
+      "en": "Tuen Mun Hospital (屯門醫院, NT West OB/GYN & Maternity Hub)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -75291,7 +75291,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Tuen Mun Hospital (屯門醫院 — NT West OB/GYN & Maternity Hub)) serving Tuen Mun & Yuen Long (New Territories West Cluster), Hong Kong. Tap Get Directions for route."
+      "en": "Functioning Hospital (Tuen Mun Hospital (屯門醫院, NT West OB/GYN & Maternity Hub)) serving Tuen Mun & Yuen Long (New Territories West Cluster), Hong Kong. Tap Get Directions for route."
     }
   },
   {
@@ -75409,7 +75409,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 22.3722,
     "lng": 114.1219,
     "name": {
-      "en": "Hong Kong Adventist Hospital — Tsuen Wan (香港港安醫院－荃灣 — Maternity)"
+      "en": "Hong Kong Adventist Hospital, Tsuen Wan (香港港安醫院－荃灣, Maternity)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -75426,7 +75426,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Hong Kong Adventist Hospital — Tsuen Wan (香港港安醫院－荃灣 — Maternity)) serving Tsuen Wan & Kwai Tsing, New Territories, Hong Kong. Tap Get Directions for route."
+      "en": "Functioning Hospital (Hong Kong Adventist Hospital, Tsuen Wan (香港港安醫院－荃灣, Maternity)) serving Tsuen Wan & Kwai Tsing, New Territories, Hong Kong. Tap Get Directions for route."
     }
   },
   {
@@ -75598,7 +75598,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -23.5558,
     "lng": -46.6625,
     "name": {
-      "en": "Hospital das Clínicas da FMUSP — Instituto Central"
+      "en": "Hospital das Clínicas da FMUSP, Instituto Central"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -75615,7 +75615,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Hospital das Clínicas da FMUSP — Instituto Central) serving São Paulo (Centro / Bela Vista), SP, Brazil. Tap Get Directions for route."
+      "en": "Functioning Hospital (Hospital das Clínicas da FMUSP, Instituto Central) serving São Paulo (Centro / Bela Vista), SP, Brazil. Tap Get Directions for route."
     }
   },
   {
@@ -75787,7 +75787,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -22.8268,
     "lng": -47.0638,
     "name": {
-      "en": "CAISM — Hospital da Mulher Prof. Dr. José Aristodemo Pinotti (UNICAMP Campinas)"
+      "en": "CAISM, Hospital da Mulher Prof. Dr. José Aristodemo Pinotti (UNICAMP Campinas)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -75804,7 +75804,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (CAISM — Hospital da Mulher Prof. Dr. José Aristodemo Pinotti (UNICAMP Campinas)) serving Campinas & Ribeirão Preto, SP, Brazil. Tap Get Directions for route."
+      "en": "Functioning Hospital (CAISM, Hospital da Mulher Prof. Dr. José Aristodemo Pinotti (UNICAMP Campinas)) serving Campinas & Ribeirão Preto, SP, Brazil. Tap Get Directions for route."
     }
   },
   {
@@ -76624,7 +76624,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -8.0476,
     "lng": -34.877,
     "name": {
-      "en": "IMIP — Instituto de Medicina Integral Prof. Fernando Figueira, CISAM/UPE & Hospital Dom Malan (Petrolina)"
+      "en": "IMIP, Instituto de Medicina Integral Prof. Fernando Figueira, CISAM/UPE & Hospital Dom Malan (Petrolina)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -77542,7 +77542,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -25.4284,
     "lng": -49.2733,
     "name": {
-      "en": "Complexo Hospital de Clínicas da UFPR — Maternidade Victor Ferreira do Amaral"
+      "en": "Complexo Hospital de Clínicas da UFPR, Maternidade Victor Ferreira do Amaral"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -77559,7 +77559,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Complexo Hospital de Clínicas da UFPR — Maternidade Victor Ferreira do Amaral) serving Curitiba & Londrina, PR, Brazil. Tap Get Directions for route."
+      "en": "Functioning Hospital (Complexo Hospital de Clínicas da UFPR, Maternidade Victor Ferreira do Amaral) serving Curitiba & Londrina, PR, Brazil. Tap Get Directions for route."
     }
   },
   {
@@ -77753,7 +77753,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "sam-hosp-3025",
-    "regionDistrict": "Buenos Aires (CABA — Parque Patricios / Recoleta), Argentina",
+    "regionDistrict": "Buenos Aires (CABA, Parque Patricios / Recoleta), Argentina",
     "type": "hospital",
     "lat": -34.6345,
     "lng": -58.4042,
@@ -77766,7 +77766,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "",
     "emergencyHotline": "144 (Línea Nacional Violencia de Género) / 911 / 107",
     "address": {
-      "en": "Buenos Aires (CABA — Parque Patricios / Recoleta), Argentina"
+      "en": "Buenos Aires (CABA, Parque Patricios / Recoleta), Argentina"
     },
     "services": {
       "en": [
@@ -77775,12 +77775,12 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Maternity & OB-GYN Hospital serving Buenos Aires (CABA — Parque Patricios / Recoleta), Argentina. Tap Get Directions for road route."
+      "en": "Functioning Maternity & OB-GYN Hospital serving Buenos Aires (CABA, Parque Patricios / Recoleta), Argentina. Tap Get Directions for road route."
     }
   },
   {
     "id": "sam-safe-3025",
-    "regionDistrict": "Buenos Aires (CABA — Parque Patricios / Recoleta), Argentina",
+    "regionDistrict": "Buenos Aires (CABA, Parque Patricios / Recoleta), Argentina",
     "type": "safe-haven",
     "lat": -34.632,
     "lng": -58.4067,
@@ -77793,7 +77793,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "",
     "emergencyHotline": "144 (Línea Nacional Violencia de Género) / 911 / 107",
     "address": {
-      "en": "Buenos Aires (CABA — Parque Patricios / Recoleta), Argentina"
+      "en": "Buenos Aires (CABA, Parque Patricios / Recoleta), Argentina"
     },
     "services": {
       "en": [
@@ -77802,12 +77802,12 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "24/7 Women’s Safe Haven (Centro Integral de la Mujer (CIM CABA)) serving Buenos Aires (CABA — Parque Patricios / Recoleta), Argentina. Call 144 (Línea Nacional Violencia de Género) / 911 / 107 for confidential intake."
+      "en": "24/7 Women’s Safe Haven (Centro Integral de la Mujer (CIM CABA)) serving Buenos Aires (CABA, Parque Patricios / Recoleta), Argentina. Call 144 (Línea Nacional Violencia de Género) / 911 / 107 for confidential intake."
     }
   },
   {
     "id": "sam-safe-3025-u2",
-    "regionDistrict": "Buenos Aires (CABA — Parque Patricios / Recoleta), Argentina",
+    "regionDistrict": "Buenos Aires (CABA, Parque Patricios / Recoleta), Argentina",
     "type": "safe-haven",
     "lat": -34.637,
     "lng": -58.4017,
@@ -77820,7 +77820,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "",
     "emergencyHotline": "144 (Línea Nacional Violencia de Género) / 911 / 107",
     "address": {
-      "en": "Buenos Aires (CABA — Parque Patricios / Recoleta), Argentina"
+      "en": "Buenos Aires (CABA, Parque Patricios / Recoleta), Argentina"
     },
     "services": {
       "en": [
@@ -77829,7 +77829,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "24/7 Women’s Safe Haven (Hogares de Protección Integral (Línea 144)) serving Buenos Aires (CABA — Parque Patricios / Recoleta), Argentina. Call 144 (Línea Nacional Violencia de Género) / 911 / 107 for confidential intake."
+      "en": "24/7 Women’s Safe Haven (Hogares de Protección Integral (Línea 144)) serving Buenos Aires (CABA, Parque Patricios / Recoleta), Argentina. Call 144 (Línea Nacional Violencia de Género) / 911 / 107 for confidential intake."
     }
   },
   {
@@ -78325,7 +78325,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -27.4692,
     "lng": -58.8306,
     "name": {
-      "en": "Hogar de Tránsito para Mujeres en Situación de Violencia (Línea 137 — Corrientes / Posadas, Argentina)"
+      "en": "Hogar de Tránsito para Mujeres en Situación de Violencia (Línea 137, Corrientes / Posadas, Argentina)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -78406,7 +78406,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -41.1335,
     "lng": -71.3103,
     "name": {
-      "en": "Centro de Atención a la Víctima & Refugio de Mujeres (Línea 148 — San Carlos de Bariloche, Argentina)"
+      "en": "Centro de Atención a la Víctima & Refugio de Mujeres (Línea 148, San Carlos de Bariloche, Argentina)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -78514,7 +78514,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 4.6285,
     "lng": -74.0646,
     "name": {
-      "en": "Hospital Universitario San Ignacio — Unidad Materno Infantil"
+      "en": "Hospital Universitario San Ignacio, Unidad Materno Infantil"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -78531,7 +78531,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Hospital Universitario San Ignacio — Unidad Materno Infantil) serving Bogotá D.C., Colombia. Tap Get Directions for route."
+      "en": "Functioning Hospital (Hospital Universitario San Ignacio, Unidad Materno Infantil) serving Bogotá D.C., Colombia. Tap Get Directions for route."
     }
   },
   {
@@ -78541,7 +78541,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 4.631,
     "lng": -74.0621,
     "name": {
-      "en": "Subred Integrada Materno-Perinatal — Hospital Materno Infantil"
+      "en": "Subred Integrada Materno-Perinatal, Hospital Materno Infantil"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -78595,7 +78595,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 4.626,
     "lng": -74.0621,
     "name": {
-      "en": "Casa de Igualdad de Oportunidades para las Mujeres — Teusaquillo (Bogotá)"
+      "en": "Casa de Igualdad de Oportunidades para las Mujeres, Teusaquillo (Bogotá)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -78612,7 +78612,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "24/7 Women’s Safe Haven (Casa de Igualdad de Oportunidades para las Mujeres — Teusaquillo) serving Bogotá D.C., Colombia. Call 155 or 01 8000 112 137 for confidential intake."
+      "en": "24/7 Women’s Safe Haven (Casa de Igualdad de Oportunidades para las Mujeres, Teusaquillo) serving Bogotá D.C., Colombia. Call 155 or 01 8000 112 137 for confidential intake."
     }
   },
   {
@@ -80350,7 +80350,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 10.6666,
     "lng": -71.6124,
     "name": {
-      "en": "Hospital Universitario de Maracaibo — Maternidad Dr. Armando Castillo Plaza & Hospital Chiquinquirá"
+      "en": "Hospital Universitario de Maracaibo, Maternidad Dr. Armando Castillo Plaza & Hospital Chiquinquirá"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -81371,7 +81371,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "sam-hosp-3072",
-    "regionDistrict": "Trinidad (Beni), Riberalta & Cobija (Pando — Bolivian Amazon), Bolivia",
+    "regionDistrict": "Trinidad (Beni), Riberalta & Cobija (Pando, Bolivian Amazon), Bolivia",
     "type": "hospital",
     "lat": -14.8333,
     "lng": -64.9,
@@ -81384,7 +81384,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "+591 2 222 8730",
     "emergencyHotline": "800-14-0348 (FELCV) / 110",
     "address": {
-      "en": "Trinidad (Beni), Riberalta & Cobija (Pando — Bolivian Amazon), Bolivia"
+      "en": "Trinidad (Beni), Riberalta & Cobija (Pando, Bolivian Amazon), Bolivia"
     },
     "services": {
       "en": [
@@ -81393,12 +81393,12 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Maternity & OB-GYN Hospital serving Trinidad (Beni), Riberalta & Cobija (Pando — Bolivian Amazon), Bolivia. Tap Get Directions for road route."
+      "en": "Functioning Maternity & OB-GYN Hospital serving Trinidad (Beni), Riberalta & Cobija (Pando, Bolivian Amazon), Bolivia. Tap Get Directions for road route."
     }
   },
   {
     "id": "sam-safe-3072",
-    "regionDistrict": "Trinidad (Beni), Riberalta & Cobija (Pando — Bolivian Amazon), Bolivia",
+    "regionDistrict": "Trinidad (Beni), Riberalta & Cobija (Pando, Bolivian Amazon), Bolivia",
     "type": "safe-haven",
     "lat": -14.8308,
     "lng": -64.9025,
@@ -81411,7 +81411,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "+1 617 742 1620",
     "emergencyHotline": "800-14-0348 (FELCV) / 110",
     "address": {
-      "en": "Trinidad (Beni), Riberalta & Cobija (Pando — Bolivian Amazon), Bolivia"
+      "en": "Trinidad (Beni), Riberalta & Cobija (Pando, Bolivian Amazon), Bolivia"
     },
     "services": {
       "en": [
@@ -81420,7 +81420,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "24/7 Women’s Safe Haven serving Trinidad (Beni), Riberalta & Cobija (Pando — Bolivian Amazon), Bolivia. Call 800-14-0348 (FELCV) / 110 for immediate confidential assistance."
+      "en": "24/7 Women’s Safe Haven serving Trinidad (Beni), Riberalta & Cobija (Pando, Bolivian Amazon), Bolivia. Call 800-14-0348 (FELCV) / 110 for immediate confidential assistance."
     }
   },
   {
@@ -81457,7 +81457,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -25.2842,
     "lng": -57.6495,
     "name": {
-      "en": "Centro Ciudad Mujer (Ñande Kerayvoty Renda — Villa Elisa)"
+      "en": "Centro Ciudad Mujer (Ñande Kerayvoty Renda, Villa Elisa)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -81474,7 +81474,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "24/7 Women’s Safe Haven (Centro Ciudad Mujer (Ñande Kerayvoty Renda — Villa Elisa)) serving Asunción & Villa Elisa / San Lorenzo, Paraguay. Call 137 (SOS Mujer 24/7) / 911 / 141 for confidential intake."
+      "en": "24/7 Women’s Safe Haven (Centro Ciudad Mujer (Ñande Kerayvoty Renda, Villa Elisa)) serving Asunción & Villa Elisa / San Lorenzo, Paraguay. Call 137 (SOS Mujer 24/7) / 911 / 141 for confidential intake."
     }
   },
   {
@@ -81673,7 +81673,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -34.8972,
     "lng": -56.1645,
     "name": {
-      "en": "Centro Hospitalario Pereira Rossell — Hospital de la Mujer Dra. Paulina Luisi, Hospital de Clínicas & Hospital Maciel"
+      "en": "Centro Hospitalario Pereira Rossell, Hospital de la Mujer Dra. Paulina Luisi, Hospital de Clínicas & Hospital Maciel"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -81808,7 +81808,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 6.8137,
     "lng": -58.1624,
     "name": {
-      "en": "Georgetown Public Hospital Corporation (GPHC — Maternity & Obstetrics Wing)"
+      "en": "Georgetown Public Hospital Corporation (GPHC, Maternity & Obstetrics Wing)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -81825,7 +81825,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Georgetown Public Hospital Corporation (GPHC — Maternity & Obstetrics Wing)) serving Georgetown, Demerara-Mahaica, Guyana. Tap Get Directions for route."
+      "en": "Functioning Hospital (Georgetown Public Hospital Corporation (GPHC, Maternity & Obstetrics Wing)) serving Georgetown, Demerara-Mahaica, Guyana. Tap Get Directions for route."
     }
   },
   {
@@ -82240,7 +82240,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 4.9397,
     "lng": -52.3285,
     "name": {
-      "en": "Solidarité Femmes Guyane — Maison d’Accueil et d’Hébergement d’Urgence (Cayenne & Saint-Laurent)"
+      "en": "Solidarité Femmes Guyane, Maison d’Accueil et d’Hébergement d’Urgence (Cayenne & Saint-Laurent)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -82267,7 +82267,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -51.6938,
     "lng": -57.857,
     "name": {
-      "en": "King Edward VII Memorial Hospital (KEMH Stanley — Maternity & Obstetrics Unit)"
+      "en": "King Edward VII Memorial Hospital (KEMH Stanley, Maternity & Obstetrics Unit)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -82387,7 +82387,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 33.5162,
     "lng": -86.8048,
     "name": {
-      "en": "YWCA Central Alabama — Domestic Violence Safe Haven & Crisis Center (Birmingham)"
+      "en": "YWCA Central Alabama, Domestic Violence Safe Haven & Crisis Center (Birmingham)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -82404,7 +82404,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "YWCA Central Alabama — Domestic Violence Safe Haven & Crisis Center (Birmingham) at 309 23rd Street North, Birmingham, AL 35203, United States."
+      "en": "YWCA Central Alabama, Domestic Violence Safe Haven & Crisis Center (Birmingham) at 309 23rd Street North, Birmingham, AL 35203, United States."
     }
   },
   {
@@ -82633,7 +82633,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 61.2098,
     "lng": -149.8856,
     "name": {
-      "en": "Abused Women’s Aid in Crisis (AWAIC — Anchorage Safe Shelter)"
+      "en": "Abused Women’s Aid in Crisis (AWAIC, Anchorage Safe Shelter)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -82650,7 +82650,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Abused Women’s Aid in Crisis (AWAIC — Anchorage Safe Shelter) at 100 West 13th Avenue, Anchorage, AK 99501, United States."
+      "en": "Abused Women’s Aid in Crisis (AWAIC, Anchorage Safe Shelter) at 100 West 13th Avenue, Anchorage, AK 99501, United States."
     }
   },
   {
@@ -82813,7 +82813,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 58.3256,
     "lng": -134.4589,
     "name": {
-      "en": "AWARE Shelter (Aiding Women in Abuse and Rape Emergencies — Juneau)"
+      "en": "AWARE Shelter (Aiding Women in Abuse and Rape Emergencies, Juneau)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -82830,7 +82830,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "AWARE Shelter (Aiding Women in Abuse and Rape Emergencies — Juneau) at 3242 Glacier Highway, Juneau, AK 99801, United States."
+      "en": "AWARE Shelter (Aiding Women in Abuse and Rape Emergencies, Juneau) at 3242 Glacier Highway, Juneau, AK 99801, United States."
     }
   },
   {
@@ -82840,7 +82840,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 33.4651,
     "lng": -112.0573,
     "name": {
-      "en": "Banner – University Medical Center Phoenix"
+      "en": "Banner, University Medical Center Phoenix"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -82857,7 +82857,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Banner – University Medical Center Phoenix at 1111 East McDowell Road, Phoenix, AZ 85006, United States."
+      "en": "Banner, University Medical Center Phoenix at 1111 East McDowell Road, Phoenix, AZ 85006, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -82873,7 +82873,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 32.2412,
     "lng": -110.9465,
     "name": {
-      "en": "Banner – University Medical Center Tucson"
+      "en": "Banner, University Medical Center Tucson"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -82890,7 +82890,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Banner – University Medical Center Tucson at 1625 North Campbell Avenue, Tucson, AZ 85719, United States."
+      "en": "Banner, University Medical Center Tucson at 1625 North Campbell Avenue, Tucson, AZ 85719, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -83140,7 +83140,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 34.7447,
     "lng": -92.3886,
     "name": {
-      "en": "Baptist Health Medical Center – Little Rock"
+      "en": "Baptist Health Medical Center, Little Rock"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -83157,7 +83157,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Baptist Health Medical Center – Little Rock at 9601 Baptist Health Drive, Little Rock, AR 72205, United States."
+      "en": "Baptist Health Medical Center, Little Rock at 9601 Baptist Health Drive, Little Rock, AR 72205, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -83320,7 +83320,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 34.0545,
     "lng": -118.2689,
     "name": {
-      "en": "Peace Over Violence (Sexual & Domestic Violence Crisis Center — LA)"
+      "en": "Peace Over Violence (Sexual & Domestic Violence Crisis Center, LA)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -83337,7 +83337,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Peace Over Violence (Sexual & Domestic Violence Crisis Center — LA) at 1541 Wilshire Boulevard, Suite 300, Los Angeles, CA 90017, United States."
+      "en": "Peace Over Violence (Sexual & Domestic Violence Crisis Center, LA) at 1541 Wilshire Boulevard, Suite 300, Los Angeles, CA 90017, United States."
     }
   },
   {
@@ -83380,7 +83380,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 37.7992,
     "lng": -122.2315,
     "name": {
-      "en": "Highland Hospital (Alameda Health System — Oakland)"
+      "en": "Highland Hospital (Alameda Health System, Oakland)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -83397,7 +83397,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Highland Hospital (Alameda Health System — Oakland) at 1411 East 31st Street, Oakland, CA 94602, United States."
+      "en": "Highland Hospital (Alameda Health System, Oakland) at 1411 East 31st Street, Oakland, CA 94602, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -83500,7 +83500,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 32.8778,
     "lng": -117.2219,
     "name": {
-      "en": "UC San Diego Health — Jacobs Medical Center (Birth Center)"
+      "en": "UC San Diego Health, Jacobs Medical Center (Birth Center)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -83517,7 +83517,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "UC San Diego Health — Jacobs Medical Center (Birth Center) at 9300 Campus Point Drive, La Jolla, San Diego, CA 92037, United States."
+      "en": "UC San Diego Health, Jacobs Medical Center (Birth Center) at 9300 Campus Point Drive, La Jolla, San Diego, CA 92037, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -83566,7 +83566,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 32.7169,
     "lng": -117.1553,
     "name": {
-      "en": "YWCA San Diego — Becky’s House Domestic Violence Shelter"
+      "en": "YWCA San Diego, Becky’s House Domestic Violence Shelter"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -83583,7 +83583,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "YWCA San Diego — Becky’s House Domestic Violence Shelter at 1012 C Street, San Diego, CA 92101, United States."
+      "en": "YWCA San Diego, Becky’s House Domestic Violence Shelter at 1012 C Street, San Diego, CA 92101, United States."
     }
   },
   {
@@ -83746,7 +83746,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 39.7275,
     "lng": -104.9908,
     "name": {
-      "en": "Denver Health Medical Center (Pavilion C — Women’s Care)"
+      "en": "Denver Health Medical Center (Pavilion C, Women’s Care)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -83763,7 +83763,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Denver Health Medical Center (Pavilion C — Women’s Care) at 777 Bannock Street, Denver, CO 80204, United States."
+      "en": "Denver Health Medical Center (Pavilion C, Women’s Care) at 777 Bannock Street, Denver, CO 80204, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -83926,7 +83926,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 39.6837,
     "lng": -75.6682,
     "name": {
-      "en": "ChristianaCare — Center for Women’s & Children’s Health (Newark Campus)"
+      "en": "ChristianaCare, Center for Women’s & Children’s Health (Newark Campus)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -83943,7 +83943,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "ChristianaCare — Center for Women’s & Children’s Health (Newark Campus) at 4755 Ogletown-Stanton Road, Newark, DE 19718, United States."
+      "en": "ChristianaCare, Center for Women’s & Children’s Health (Newark Campus) at 4755 Ogletown-Stanton Road, Newark, DE 19718, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -84259,7 +84259,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 27.9469,
     "lng": -82.4708,
     "name": {
-      "en": "The Spring of Tampa Bay (Domestic Violence Safe Shelter — Tampa)"
+      "en": "The Spring of Tampa Bay (Domestic Violence Safe Shelter, Tampa)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -84276,7 +84276,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "The Spring of Tampa Bay (Domestic Violence Safe Shelter — Tampa) at 209 North Willow Avenue, Tampa, FL 33606, United States."
+      "en": "The Spring of Tampa Bay (Domestic Violence Safe Shelter, Tampa) at 209 North Willow Avenue, Tampa, FL 33606, United States."
     }
   },
   {
@@ -84286,7 +84286,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 25.7924,
     "lng": -80.2116,
     "name": {
-      "en": "Jackson Memorial Hospital — Holtz Children’s & Women’s Hospital"
+      "en": "Jackson Memorial Hospital, Holtz Children’s & Women’s Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -84303,7 +84303,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Jackson Memorial Hospital — Holtz Children’s & Women’s Hospital at 1611 NW 12th Avenue, Miami, FL 33136, United States."
+      "en": "Jackson Memorial Hospital, Holtz Children’s & Women’s Hospital at 1611 NW 12th Avenue, Miami, FL 33136, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -84412,7 +84412,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 30.4567,
     "lng": -84.2597,
     "name": {
-      "en": "Tallahassee Memorial HealthCare — Alexander D. Brickler, MD Women’s Pavilion"
+      "en": "Tallahassee Memorial HealthCare, Alexander D. Brickler, MD Women’s Pavilion"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -84429,7 +84429,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Tallahassee Memorial HealthCare — Alexander D. Brickler, MD Women’s Pavilion at 1300 Miccosukee Road, Tallahassee, FL 32308, United States."
+      "en": "Tallahassee Memorial HealthCare, Alexander D. Brickler, MD Women’s Pavilion at 1300 Miccosukee Road, Tallahassee, FL 32308, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -84571,7 +84571,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 33.7747,
     "lng": -84.2942,
     "name": {
-      "en": "Partnership Against Domestic Violence (PADV — Atlanta Safe Shelter)"
+      "en": "Partnership Against Domestic Violence (PADV, Atlanta Safe Shelter)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -84588,7 +84588,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Partnership Against Domestic Violence (PADV — Atlanta Safe Shelter) at 246 Sycamore Street, Suite 120, Decatur / Atlanta, GA 30030, United States."
+      "en": "Partnership Against Domestic Violence (PADV, Atlanta Safe Shelter) at 246 Sycamore Street, Suite 120, Decatur / Atlanta, GA 30030, United States."
     }
   },
   {
@@ -84997,7 +84997,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 41.7906,
     "lng": -87.6047,
     "name": {
-      "en": "UChicago Medicine — Family Birth Center (Hyde Park)"
+      "en": "UChicago Medicine, Family Birth Center (Hyde Park)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -85014,7 +85014,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "UChicago Medicine — Family Birth Center (Hyde Park) at 5721 South Maryland Avenue, Chicago, IL 60637, United States."
+      "en": "UChicago Medicine, Family Birth Center (Hyde Park) at 5721 South Maryland Avenue, Chicago, IL 60637, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -85090,7 +85090,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 41.9017,
     "lng": -87.7069,
     "name": {
-      "en": "Connections for Abused Women and their Children (CAWC — Greenhouse Shelter)"
+      "en": "Connections for Abused Women and their Children (CAWC, Greenhouse Shelter)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -85107,7 +85107,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Connections for Abused Women and their Children (CAWC — Greenhouse Shelter) at 1116 North Kedzie Avenue, Chicago, IL 60651, United States."
+      "en": "Connections for Abused Women and their Children (CAWC, Greenhouse Shelter) at 1116 North Kedzie Avenue, Chicago, IL 60651, United States."
     }
   },
   {
@@ -85243,7 +85243,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 37.7208,
     "lng": -89.2264,
     "name": {
-      "en": "The Women’s Center (Southern Illinois Domestic Violence Shelter — Carbondale)"
+      "en": "The Women’s Center (Southern Illinois Domestic Violence Shelter, Carbondale)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -85260,7 +85260,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "The Women’s Center (Southern Illinois Domestic Violence Shelter — Carbondale) at 610 South Thompson Street, Carbondale, IL 62901, United States."
+      "en": "The Women’s Center (Southern Illinois Domestic Violence Shelter, Carbondale) at 610 South Thompson Street, Carbondale, IL 62901, United States."
     }
   },
   {
@@ -85489,7 +85489,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 41.6486,
     "lng": -91.5297,
     "name": {
-      "en": "Domestic Violence Intervention Program (DVIP — Iowa City)"
+      "en": "Domestic Violence Intervention Program (DVIP, Iowa City)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -85506,7 +85506,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Domestic Violence Intervention Program (DVIP — Iowa City) at 1105 South Gilbert Court, Suite 300, Iowa City, IA 52240, United States."
+      "en": "Domestic Violence Intervention Program (DVIP, Iowa City) at 1105 South Gilbert Court, Suite 300, Iowa City, IA 52240, United States."
     }
   },
   {
@@ -85582,7 +85582,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 37.6864,
     "lng": -97.3119,
     "name": {
-      "en": "YWCA Wichita — Women’s Crisis Center & Safe Shelter"
+      "en": "YWCA Wichita, Women’s Crisis Center & Safe Shelter"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -85599,7 +85599,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "YWCA Wichita — Women’s Crisis Center & Safe Shelter at 2020 East Douglas Avenue, Wichita, KS 67214, United States."
+      "en": "YWCA Wichita, Women’s Crisis Center & Safe Shelter at 2020 East Douglas Avenue, Wichita, KS 67214, United States."
     }
   },
   {
@@ -85669,7 +85669,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 38.0328,
     "lng": -84.5083,
     "name": {
-      "en": "UK Albert B. Chandler Hospital — Kentucky Children’s & Birthing Center (Lexington)"
+      "en": "UK Albert B. Chandler Hospital, Kentucky Children’s & Birthing Center (Lexington)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -85686,7 +85686,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "UK Albert B. Chandler Hospital — Kentucky Children’s & Birthing Center (Lexington) at 1000 South Limestone, Lexington, KY 40536, United States."
+      "en": "UK Albert B. Chandler Hospital, Kentucky Children’s & Birthing Center (Lexington) at 1000 South Limestone, Lexington, KY 40536, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -85762,7 +85762,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 37.2722,
     "lng": -83.2089,
     "name": {
-      "en": "LKLP Safe House (Eastern Kentucky Domestic Violence Shelter — Hazard)"
+      "en": "LKLP Safe House (Eastern Kentucky Domestic Violence Shelter, Hazard)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -85779,7 +85779,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "LKLP Safe House (Eastern Kentucky Domestic Violence Shelter — Hazard) at 398 Roy Campbell Drive, Hazard, KY 41701, United States."
+      "en": "LKLP Safe House (Eastern Kentucky Domestic Violence Shelter, Hazard) at 398 Roy Campbell Drive, Hazard, KY 41701, United States."
     }
   },
   {
@@ -85969,7 +85969,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 30.2375,
     "lng": -92.0369,
     "name": {
-      "en": "Faith House of Acadiana (Domestic Violence Crisis Shelter — Lafayette)"
+      "en": "Faith House of Acadiana (Domestic Violence Crisis Shelter, Lafayette)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -85986,7 +85986,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Faith House of Acadiana (Domestic Violence Crisis Shelter — Lafayette) at 1225 West Willow Street, Lafayette, LA 70506, United States."
+      "en": "Faith House of Acadiana (Domestic Violence Crisis Shelter, Lafayette) at 1225 West Willow Street, Lafayette, LA 70506, United States."
     }
   },
   {
@@ -85996,7 +85996,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.6536,
     "lng": -70.2758,
     "name": {
-      "en": "Maine Medical Center (Family Birth Center — Portland)"
+      "en": "Maine Medical Center (Family Birth Center, Portland)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -86013,7 +86013,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Maine Medical Center (Family Birth Center — Portland) at 22 Bramhall Street, Portland, ME 04102, United States."
+      "en": "Maine Medical Center (Family Birth Center, Portland) at 22 Bramhall Street, Portland, ME 04102, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -86095,7 +86095,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.6589,
     "lng": -70.2533,
     "name": {
-      "en": "Through These Doors (Domestic Violence Resource Center — Portland)"
+      "en": "Through These Doors (Domestic Violence Resource Center, Portland)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -86112,7 +86112,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Through These Doors (Domestic Violence Resource Center — Portland) at 75 Pearl Street, Suite 410, Portland, ME 04101, United States."
+      "en": "Through These Doors (Domestic Violence Resource Center, Portland) at 75 Pearl Street, Suite 410, Portland, ME 04101, United States."
     }
   },
   {
@@ -86215,7 +86215,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 39.2931,
     "lng": -76.6136,
     "name": {
-      "en": "Mercy Medical Center — The Weinberg Center for Women’s Health"
+      "en": "Mercy Medical Center, The Weinberg Center for Women’s Health"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -86232,7 +86232,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Mercy Medical Center — The Weinberg Center for Women’s Health at 301 Saint Paul Place, Baltimore, MD 21202, United States."
+      "en": "Mercy Medical Center, The Weinberg Center for Women’s Health at 301 Saint Paul Place, Baltimore, MD 21202, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -86302,7 +86302,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.2825,
     "lng": -83.7267,
     "name": {
-      "en": "University of Michigan Health — Von Voigtlander Women’s Hospital (Ann Arbor)"
+      "en": "University of Michigan Health, Von Voigtlander Women’s Hospital (Ann Arbor)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -86319,7 +86319,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "University of Michigan Health — Von Voigtlander Women’s Hospital (Ann Arbor) at 1540 East Hospital Drive, Ann Arbor, MI 48109, United States."
+      "en": "University of Michigan Health, Von Voigtlander Women’s Hospital (Ann Arbor) at 1540 East Hospital Drive, Ann Arbor, MI 48109, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -86357,7 +86357,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "pertinentCenters": {
       "en": [
         "24/7 Obstetrical Triage, Labor & Delivery & High-Risk Perinatal Care",
-        "Michigan’s First Women’s Hospital — Gynecology & Midwifery"
+        "Michigan’s First Women’s Hospital, Gynecology & Midwifery"
       ]
     }
   },
@@ -86515,7 +86515,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 44.0197,
     "lng": -92.4806,
     "name": {
-      "en": "Mayo Clinic Hospital — Family Birth Center (Rochester)"
+      "en": "Mayo Clinic Hospital, Family Birth Center (Rochester)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -86532,7 +86532,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Mayo Clinic Hospital — Family Birth Center (Rochester) at 1216 Second Street SW, Rochester, MN 55902, United States."
+      "en": "Mayo Clinic Hospital, Family Birth Center (Rochester) at 1216 Second Street SW, Rochester, MN 55902, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -86548,7 +86548,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 44.9397,
     "lng": -93.1253,
     "name": {
-      "en": "Women’s Advocates (St. Paul — First Domestic Violence Shelter in the US)"
+      "en": "Women’s Advocates (St. Paul, First Domestic Violence Shelter in the US)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -86565,7 +86565,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Women’s Advocates (St. Paul — First Domestic Violence Shelter in the US) at 584 Grand Avenue, St. Paul, MN 55102, United States."
+      "en": "Women’s Advocates (St. Paul, First Domestic Violence Shelter in the US) at 584 Grand Avenue, St. Paul, MN 55102, United States."
     }
   },
   {
@@ -86575,7 +86575,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 32.3276,
     "lng": -90.1753,
     "name": {
-      "en": "University of Mississippi Medical Center — Wiser Hospital for Women & Infants"
+      "en": "University of Mississippi Medical Center, Wiser Hospital for Women & Infants"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -86592,7 +86592,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "University of Mississippi Medical Center — Wiser Hospital for Women & Infants at 2500 North State Street, Jackson, MS 39216, United States."
+      "en": "University of Mississippi Medical Center, Wiser Hospital for Women & Infants at 2500 North State Street, Jackson, MS 39216, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -86608,7 +86608,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 33.4019,
     "lng": -91.0339,
     "name": {
-      "en": "Delta Health – The Medical Center (Greenville)"
+      "en": "Delta Health, The Medical Center (Greenville)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -86625,7 +86625,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Delta Health – The Medical Center (Greenville) at 1400 East Union Street, Greenville, MS 38703, United States."
+      "en": "Delta Health, The Medical Center (Greenville) at 1400 East Union Street, Greenville, MS 38703, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -86728,7 +86728,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 38.6328,
     "lng": -90.3125,
     "name": {
-      "en": "SSM Health St. Mary’s Hospital – St. Louis"
+      "en": "SSM Health St. Mary’s Hospital, St. Louis"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -86745,7 +86745,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "SSM Health St. Mary’s Hospital – St. Louis at 6420 Clayton Road, St. Louis, MO 63117, United States."
+      "en": "SSM Health St. Mary’s Hospital, St. Louis at 6420 Clayton Road, St. Louis, MO 63117, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -86914,7 +86914,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 48.5628,
     "lng": -113.0189,
     "name": {
-      "en": "Blackfeet Community Hospital (IHS — Browning)"
+      "en": "Blackfeet Community Hospital (IHS, Browning)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -86931,7 +86931,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Blackfeet Community Hospital (IHS — Browning) at 760 Hospital Circle, Browning, MT 59417, United States."
+      "en": "Blackfeet Community Hospital (IHS, Browning) at 760 Hospital Circle, Browning, MT 59417, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -86947,7 +86947,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 45.7836,
     "lng": -108.5236,
     "name": {
-      "en": "YWCA Billings — Gateway House Domestic Violence Shelter"
+      "en": "YWCA Billings, Gateway House Domestic Violence Shelter"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -86964,7 +86964,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "YWCA Billings — Gateway House Domestic Violence Shelter at 909 Wyoming Avenue, Billings, MT 59101, United States."
+      "en": "YWCA Billings, Gateway House Domestic Violence Shelter at 909 Wyoming Avenue, Billings, MT 59101, United States."
     }
   },
   {
@@ -86974,7 +86974,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 46.8669,
     "lng": -114.0258,
     "name": {
-      "en": "YWCA Missoula — Pathways Domestic Violence Shelter"
+      "en": "YWCA Missoula, Pathways Domestic Violence Shelter"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -86991,7 +86991,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "YWCA Missoula — Pathways Domestic Violence Shelter at 1800 South 3rd Street West, Missoula, MT 59801, United States."
+      "en": "YWCA Missoula, Pathways Domestic Violence Shelter at 1800 South 3rd Street West, Missoula, MT 59801, United States."
     }
   },
   {
@@ -87034,7 +87034,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 40.7964,
     "lng": -96.6531,
     "name": {
-      "en": "Bryan Medical Center (East Campus — Lincoln)"
+      "en": "Bryan Medical Center (East Campus, Lincoln)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -87051,7 +87051,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Bryan Medical Center (East Campus — Lincoln) at 1600 South 48th Street, Lincoln, NE 68506, United States."
+      "en": "Bryan Medical Center (East Campus, Lincoln) at 1600 South 48th Street, Lincoln, NE 68506, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -87067,7 +87067,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 41.2572,
     "lng": -95.9689,
     "name": {
-      "en": "Women’s Center for Advancement (WCA — Omaha)"
+      "en": "Women’s Center for Advancement (WCA, Omaha)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -87084,7 +87084,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Women’s Center for Advancement (WCA — Omaha) at 3801 Harney Street, Omaha, NE 68131, United States."
+      "en": "Women’s Center for Advancement (WCA, Omaha) at 3801 Harney Street, Omaha, NE 68131, United States."
     }
   },
   {
@@ -87094,7 +87094,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 41.2892,
     "lng": -95.9997,
     "name": {
-      "en": "Catholic Charities — The Shelter (Domestic Violence Safe Haven Omaha)"
+      "en": "Catholic Charities, The Shelter (Domestic Violence Safe Haven Omaha)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -87111,7 +87111,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Catholic Charities — The Shelter (Domestic Violence Safe Haven Omaha) at 3300 North 60th Street, Omaha, NE 68104, United States."
+      "en": "Catholic Charities, The Shelter (Domestic Violence Safe Haven Omaha) at 3300 North 60th Street, Omaha, NE 68104, United States."
     }
   },
   {
@@ -87148,7 +87148,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.1593,
     "lng": -115.1695,
     "name": {
-      "en": "University Medical Center of Southern Nevada (UMC — Las Vegas)"
+      "en": "University Medical Center of Southern Nevada (UMC, Las Vegas)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -87165,7 +87165,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "University Medical Center of Southern Nevada (UMC — Las Vegas) at 1800 West Charleston Boulevard, Las Vegas, NV 89102, United States."
+      "en": "University Medical Center of Southern Nevada (UMC, Las Vegas) at 1800 West Charleston Boulevard, Las Vegas, NV 89102, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -87247,7 +87247,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.1886,
     "lng": -115.1422,
     "name": {
-      "en": "The Shade Tree (24-Hour Shelter for Women & Children — Las Vegas)"
+      "en": "The Shade Tree (24-Hour Shelter for Women & Children, Las Vegas)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -87264,7 +87264,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "The Shade Tree (24-Hour Shelter for Women & Children — Las Vegas) at 1 West Owens Avenue, North Las Vegas, NV 89030, United States."
+      "en": "The Shade Tree (24-Hour Shelter for Women & Children, Las Vegas) at 1 West Owens Avenue, North Las Vegas, NV 89030, United States."
     }
   },
   {
@@ -87274,7 +87274,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.6752,
     "lng": -72.2724,
     "name": {
-      "en": "Dartmouth Hitchcock Medical Center (Birthing Pavilion — Lebanon)"
+      "en": "Dartmouth Hitchcock Medical Center (Birthing Pavilion, Lebanon)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -87291,7 +87291,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Dartmouth Hitchcock Medical Center (Birthing Pavilion — Lebanon) at 1 Medical Center Drive, Lebanon, NH 03756, United States."
+      "en": "Dartmouth Hitchcock Medical Center (Birthing Pavilion, Lebanon) at 1 Medical Center Drive, Lebanon, NH 03756, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -87499,7 +87499,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 40.8839,
     "lng": -74.0569,
     "name": {
-      "en": "Hackensack University Medical Center — Donna A. Sanzari Women’s Hospital"
+      "en": "Hackensack University Medical Center, Donna A. Sanzari Women’s Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -87516,7 +87516,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Hackensack University Medical Center — Donna A. Sanzari Women’s Hospital at 30 Prospect Avenue, Hackensack, NJ 07601, United States."
+      "en": "Hackensack University Medical Center, Donna A. Sanzari Women’s Hospital at 30 Prospect Avenue, Hackensack, NJ 07601, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -87685,7 +87685,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 35.0889,
     "lng": -106.6347,
     "name": {
-      "en": "S.A.F.E. House (Domestic Violence Sanctuary — Albuquerque)"
+      "en": "S.A.F.E. House (Domestic Violence Sanctuary, Albuquerque)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -87702,7 +87702,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "S.A.F.E. House (Domestic Violence Sanctuary — Albuquerque) at 801 Encino Place NE, Albuquerque, NM 87102, United States."
+      "en": "S.A.F.E. House (Domestic Violence Sanctuary, Albuquerque) at 801 Encino Place NE, Albuquerque, NM 87102, United States."
     }
   },
   {
@@ -87739,7 +87739,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 35.5247,
     "lng": -108.7492,
     "name": {
-      "en": "Battered Families Services — Roberta’s Place Women’s Shelter (Gallup)"
+      "en": "Battered Families Services, Roberta’s Place Women’s Shelter (Gallup)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -87756,7 +87756,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Battered Families Services — Roberta’s Place Women’s Shelter (Gallup) at 207 South Strong Drive, Gallup, NM 87301, United States."
+      "en": "Battered Families Services, Roberta’s Place Women’s Shelter (Gallup) at 207 South Strong Drive, Gallup, NM 87301, United States."
     }
   },
   {
@@ -87832,7 +87832,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 40.79,
     "lng": -73.9526,
     "name": {
-      "en": "Mount Sinai Hospital — Kravis Women & Newborns Center"
+      "en": "Mount Sinai Hospital, Kravis Women & Newborns Center"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -87849,7 +87849,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Mount Sinai Hospital — Kravis Women & Newborns Center at 1468 Madison Avenue (at 100th Street), New York, NY 10029, United States."
+      "en": "Mount Sinai Hospital, Kravis Women & Newborns Center at 1468 Madison Avenue (at 100th Street), New York, NY 10029, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -87952,7 +87952,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.1228,
     "lng": -77.6244,
     "name": {
-      "en": "Strong Memorial Hospital — UR Medicine (Rochester)"
+      "en": "Strong Memorial Hospital, UR Medicine (Rochester)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -87969,7 +87969,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Strong Memorial Hospital — UR Medicine (Rochester) at 601 Elmwood Avenue, Rochester, NY 14642, United States."
+      "en": "Strong Memorial Hospital, UR Medicine (Rochester) at 601 Elmwood Avenue, Rochester, NY 14642, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -87985,7 +87985,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.0414,
     "lng": -76.1375,
     "name": {
-      "en": "Crouse Hospital — Kienzle Family Maternity Center (Syracuse)"
+      "en": "Crouse Hospital, Kienzle Family Maternity Center (Syracuse)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -88002,7 +88002,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Crouse Hospital — Kienzle Family Maternity Center (Syracuse) at 736 Irving Avenue, Syracuse, NY 13210, United States."
+      "en": "Crouse Hospital, Kienzle Family Maternity Center (Syracuse) at 736 Irving Avenue, Syracuse, NY 13210, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -88105,7 +88105,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.0564,
     "lng": -76.1408,
     "name": {
-      "en": "Vera House (Domestic & Sexual Violence Shelter — Syracuse)"
+      "en": "Vera House (Domestic & Sexual Violence Shelter, Syracuse)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -88122,7 +88122,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Vera House (Domestic & Sexual Violence Shelter — Syracuse) at 723 James Street, Syracuse, NY 13203, United States."
+      "en": "Vera House (Domestic & Sexual Violence Shelter, Syracuse) at 723 James Street, Syracuse, NY 13203, United States."
     }
   },
   {
@@ -88165,7 +88165,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.0067,
     "lng": -78.9372,
     "name": {
-      "en": "Duke University Hospital (Duke Birthing Center — Durham)"
+      "en": "Duke University Hospital (Duke Birthing Center, Durham)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -88182,7 +88182,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Duke University Hospital (Duke Birthing Center — Durham) at 2301 Erwin Road, Durham, NC 27710, United States."
+      "en": "Duke University Hospital (Duke Birthing Center, Durham) at 2301 Erwin Road, Durham, NC 27710, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -88198,7 +88198,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 35.2044,
     "lng": -80.8389,
     "name": {
-      "en": "Atrium Health Carolinas Medical Center (Women’s Institute — Charlotte)"
+      "en": "Atrium Health Carolinas Medical Center (Women’s Institute, Charlotte)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -88215,7 +88215,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Atrium Health Carolinas Medical Center (Women’s Institute — Charlotte) at 1000 Blythe Boulevard, Charlotte, NC 28203, United States."
+      "en": "Atrium Health Carolinas Medical Center (Women’s Institute, Charlotte) at 1000 Blythe Boulevard, Charlotte, NC 28203, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -88291,7 +88291,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 48.8439,
     "lng": -99.7478,
     "name": {
-      "en": "Quentin N. Burdick Memorial Health Care Facility (IHS — Belcourt)"
+      "en": "Quentin N. Burdick Memorial Health Care Facility (IHS, Belcourt)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -88308,7 +88308,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Quentin N. Burdick Memorial Health Care Facility (IHS — Belcourt) at 1300 Hospital Loop, Belcourt, ND 58316, United States."
+      "en": "Quentin N. Burdick Memorial Health Care Facility (IHS, Belcourt) at 1300 Hospital Loop, Belcourt, ND 58316, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -88351,7 +88351,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 46.8067,
     "lng": -100.7908,
     "name": {
-      "en": "Abused Adult Resource Center (AARC — Bismarck)"
+      "en": "Abused Adult Resource Center (AARC, Bismarck)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -88368,7 +88368,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Abused Adult Resource Center (AARC — Bismarck) at 218 West Broadway Avenue, Bismarck, ND 58501, United States."
+      "en": "Abused Adult Resource Center (AARC, Bismarck) at 218 West Broadway Avenue, Bismarck, ND 58501, United States."
     }
   },
   {
@@ -88471,7 +88471,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 39.9942,
     "lng": -83.0183,
     "name": {
-      "en": "The Ohio State University Wexner Medical Center (Maternity Center — Columbus)"
+      "en": "The Ohio State University Wexner Medical Center (Maternity Center, Columbus)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -88488,7 +88488,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "The Ohio State University Wexner Medical Center (Maternity Center — Columbus) at 410 West 10th Avenue, Columbus, OH 43210, United States."
+      "en": "The Ohio State University Wexner Medical Center (Maternity Center, Columbus) at 410 West 10th Avenue, Columbus, OH 43210, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -88504,7 +88504,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 39.1389,
     "lng": -84.5025,
     "name": {
-      "en": "University of Cincinnati Medical Center (UC Health — Cincinnati)"
+      "en": "University of Cincinnati Medical Center (UC Health, Cincinnati)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -88521,7 +88521,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "University of Cincinnati Medical Center (UC Health — Cincinnati) at 234 Goodman Street, Cincinnati, OH 45219, United States."
+      "en": "University of Cincinnati Medical Center (UC Health, Cincinnati) at 234 Goodman Street, Cincinnati, OH 45219, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -88591,7 +88591,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 39.1056,
     "lng": -84.5117,
     "name": {
-      "en": "YWCA Greater Cincinnati — House of Peace Domestic Violence Shelter"
+      "en": "YWCA Greater Cincinnati, House of Peace Domestic Violence Shelter"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -88608,7 +88608,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "YWCA Greater Cincinnati — House of Peace Domestic Violence Shelter at 898 Walnut Street, Cincinnati, OH 45202, United States."
+      "en": "YWCA Greater Cincinnati, House of Peace Domestic Violence Shelter at 898 Walnut Street, Cincinnati, OH 45202, United States."
     }
   },
   {
@@ -88651,7 +88651,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.0736,
     "lng": -95.9219,
     "name": {
-      "en": "Saint Francis Hospital (Peggy V. Helmerich Women’s Health Center — Tulsa)"
+      "en": "Saint Francis Hospital (Peggy V. Helmerich Women’s Health Center, Tulsa)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -88668,7 +88668,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Saint Francis Hospital (Peggy V. Helmerich Women’s Health Center — Tulsa) at 6161 South Yale Avenue, Tulsa, OK 74136, United States."
+      "en": "Saint Francis Hospital (Peggy V. Helmerich Women’s Health Center, Tulsa) at 6161 South Yale Avenue, Tulsa, OK 74136, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -88951,7 +88951,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 39.9447,
     "lng": -75.1553,
     "name": {
-      "en": "Pennsylvania Hospital & Hospital of the University of Pennsylvania (Penn Medicine — Philadelphia)"
+      "en": "Pennsylvania Hospital & Hospital of the University of Pennsylvania (Penn Medicine, Philadelphia)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -88968,7 +88968,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Pennsylvania Hospital & Hospital of the University of Pennsylvania (Penn Medicine — Philadelphia) at 800 Spruce Street, Philadelphia, PA 19107, United States."
+      "en": "Pennsylvania Hospital & Hospital of the University of Pennsylvania (Penn Medicine, Philadelphia) at 800 Spruce Street, Philadelphia, PA 19107, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -89044,7 +89044,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 41.8345,
     "lng": -71.4243,
     "name": {
-      "en": "Sojourner House (Domestic Violence & Sexual Assault Safe Shelter — Providence)"
+      "en": "Sojourner House (Domestic Violence & Sexual Assault Safe Shelter, Providence)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -89061,7 +89061,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Sojourner House (Domestic Violence & Sexual Assault Safe Shelter — Providence) at 386 Smith Street, Providence, RI 02908, United States."
+      "en": "Sojourner House (Domestic Violence & Sexual Assault Safe Shelter, Providence) at 386 Smith Street, Providence, RI 02908, United States."
     }
   },
   {
@@ -89071,7 +89071,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 41.8181,
     "lng": -71.4167,
     "name": {
-      "en": "Crossroads Rhode Island — Women’s Shelter (Providence)"
+      "en": "Crossroads Rhode Island, Women’s Shelter (Providence)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -89088,7 +89088,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Crossroads Rhode Island — Women’s Shelter (Providence) at 160 Broad Street, Providence, RI 02903, United States."
+      "en": "Crossroads Rhode Island, Women’s Shelter (Providence) at 160 Broad Street, Providence, RI 02903, United States."
     }
   },
   {
@@ -89224,7 +89224,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 32.8586,
     "lng": -79.9922,
     "name": {
-      "en": "My Sister’s House (Lowcountry Domestic Violence Safe Shelter — Charleston)"
+      "en": "My Sister’s House (Lowcountry Domestic Violence Safe Shelter, Charleston)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -89241,7 +89241,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "My Sister’s House (Lowcountry Domestic Violence Safe Shelter — Charleston) at 3720 Rivers Avenue, North Charleston, SC 29405, United States."
+      "en": "My Sister’s House (Lowcountry Domestic Violence Safe Shelter, Charleston) at 3720 Rivers Avenue, North Charleston, SC 29405, United States."
     }
   },
   {
@@ -89251,7 +89251,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.5322,
     "lng": -96.7436,
     "name": {
-      "en": "Sanford USD Medical Center (Birth Place — Sioux Falls)"
+      "en": "Sanford USD Medical Center (Birth Place, Sioux Falls)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -89268,7 +89268,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Sanford USD Medical Center (Birth Place — Sioux Falls) at 1305 West 18th Street, Sioux Falls, SD 57105, United States."
+      "en": "Sanford USD Medical Center (Birth Place, Sioux Falls) at 1305 West 18th Street, Sioux Falls, SD 57105, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -89317,7 +89317,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.5594,
     "lng": -96.7497,
     "name": {
-      "en": "Children’s Home Shelter for Family Safety (Formerly Children’s Inn — Sioux Falls)"
+      "en": "Children’s Home Shelter for Family Safety (Formerly Children’s Inn, Sioux Falls)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -89334,7 +89334,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Children’s Home Shelter for Family Safety (Formerly Children’s Inn — Sioux Falls) at 1000 North West Avenue, Sioux Falls, SD 57104, United States."
+      "en": "Children’s Home Shelter for Family Safety (Formerly Children’s Inn, Sioux Falls) at 1000 North West Avenue, Sioux Falls, SD 57104, United States."
     }
   },
   {
@@ -89437,7 +89437,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.1156,
     "lng": -86.8122,
     "name": {
-      "en": "YWCA Nashville & Middle Tennessee — Weaver Domestic Violence Center"
+      "en": "YWCA Nashville & Middle Tennessee, Weaver Domestic Violence Center"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -89454,7 +89454,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "YWCA Nashville & Middle Tennessee — Weaver Domestic Violence Center at 1608 Woodmont Boulevard, Nashville, TN 37215, United States."
+      "en": "YWCA Nashville & Middle Tennessee, Weaver Domestic Violence Center at 1608 Woodmont Boulevard, Nashville, TN 37215, United States."
     }
   },
   {
@@ -89464,7 +89464,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 35.1119,
     "lng": -89.9464,
     "name": {
-      "en": "YWCA Greater Memphis — Abused Women’s Services & Shelter"
+      "en": "YWCA Greater Memphis, Abused Women’s Services & Shelter"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -89481,7 +89481,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "YWCA Greater Memphis — Abused Women’s Services & Shelter at 766 South Highland Street, Memphis, TN 38111, United States."
+      "en": "YWCA Greater Memphis, Abused Women’s Services & Shelter at 766 South Highland Street, Memphis, TN 38111, United States."
     }
   },
   {
@@ -89584,7 +89584,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 29.3125,
     "lng": -94.7775,
     "name": {
-      "en": "UTMB Health John Sealy Hospital (Mother & Baby Unit — Galveston)"
+      "en": "UTMB Health John Sealy Hospital (Mother & Baby Unit, Galveston)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -89601,7 +89601,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "UTMB Health John Sealy Hospital (Mother & Baby Unit — Galveston) at 301 University Boulevard, Galveston, TX 77555, United States."
+      "en": "UTMB Health John Sealy Hospital (Mother & Baby Unit, Galveston) at 301 University Boulevard, Galveston, TX 77555, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -89617,7 +89617,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 29.7575,
     "lng": -95.3983,
     "name": {
-      "en": "Houston Area Women’s Center (HAWC — 24/7 Safe Harbor)"
+      "en": "Houston Area Women’s Center (HAWC, 24/7 Safe Harbor)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -89634,7 +89634,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Houston Area Women’s Center (HAWC — 24/7 Safe Harbor) at 1010 Waugh Drive, Houston, TX 77019, United States."
+      "en": "Houston Area Women’s Center (HAWC, 24/7 Safe Harbor) at 1010 Waugh Drive, Houston, TX 77019, United States."
     }
   },
   {
@@ -89671,7 +89671,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 32.8123,
     "lng": -96.8389,
     "name": {
-      "en": "Parkland Memorial Hospital (Women & Infants Specialty Health — Dallas)"
+      "en": "Parkland Memorial Hospital (Women & Infants Specialty Health, Dallas)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -89688,7 +89688,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Parkland Memorial Hospital (Women & Infants Specialty Health — Dallas) at 5200 Harry Hines Boulevard, Dallas, TX 75235, United States."
+      "en": "Parkland Memorial Hospital (Women & Infants Specialty Health, Dallas) at 5200 Harry Hines Boulevard, Dallas, TX 75235, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -89704,7 +89704,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 32.7347,
     "lng": -97.3392,
     "name": {
-      "en": "Texas Health Harris Methodist — Andrews Women’s Hospital (Fort Worth)"
+      "en": "Texas Health Harris Methodist, Andrews Women’s Hospital (Fort Worth)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -89721,7 +89721,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Texas Health Harris Methodist — Andrews Women’s Hospital (Fort Worth) at 1301 Pennsylvania Avenue, Fort Worth, TX 76104, United States."
+      "en": "Texas Health Harris Methodist, Andrews Women’s Hospital (Fort Worth) at 1301 Pennsylvania Avenue, Fort Worth, TX 76104, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -89917,7 +89917,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 29.4986,
     "lng": -98.4658,
     "name": {
-      "en": "Family Violence Prevention Services — Battered Women & Children’s Shelter (San Antonio)"
+      "en": "Family Violence Prevention Services, Battered Women & Children’s Shelter (San Antonio)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -89934,7 +89934,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Family Violence Prevention Services — Battered Women & Children’s Shelter (San Antonio) at 7911 Broadway, San Antonio, TX 78209, United States."
+      "en": "Family Violence Prevention Services, Battered Women & Children’s Shelter (San Antonio) at 7911 Broadway, San Antonio, TX 78209, United States."
     }
   },
   {
@@ -89977,7 +89977,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 40.6597,
     "lng": -111.8947,
     "name": {
-      "en": "Intermountain Medical Center — Women & Newborn Center"
+      "en": "Intermountain Medical Center, Women & Newborn Center"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -89994,7 +89994,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Intermountain Medical Center — Women & Newborn Center at 5121 South Cottonwood Street, Murray, UT 84107, United States."
+      "en": "Intermountain Medical Center, Women & Newborn Center at 5121 South Cottonwood Street, Murray, UT 84107, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -90010,7 +90010,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 40.7625,
     "lng": -111.8814,
     "name": {
-      "en": "YWCA Utah — Women in Jeopardy Shelter & Salt Lake Area Family Justice Center"
+      "en": "YWCA Utah, Women in Jeopardy Shelter & Salt Lake Area Family Justice Center"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -90027,7 +90027,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "YWCA Utah — Women in Jeopardy Shelter & Salt Lake Area Family Justice Center at 322 East 300 South, Salt Lake City, UT 84111, United States."
+      "en": "YWCA Utah, Women in Jeopardy Shelter & Salt Lake Area Family Justice Center at 322 East 300 South, Salt Lake City, UT 84111, United States."
     }
   },
   {
@@ -90037,7 +90037,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 40.6122,
     "lng": -111.9392,
     "name": {
-      "en": "South Valley Services (Domestic Violence Shelter — West Jordan)"
+      "en": "South Valley Services (Domestic Violence Shelter, West Jordan)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -90054,7 +90054,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "South Valley Services (Domestic Violence Shelter — West Jordan) at 7650 South Redwood Road, West Jordan, UT 84084, United States."
+      "en": "South Valley Services (Domestic Violence Shelter, West Jordan) at 7650 South Redwood Road, West Jordan, UT 84084, United States."
     }
   },
   {
@@ -90064,7 +90064,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 44.4795,
     "lng": -73.1958,
     "name": {
-      "en": "University of Vermont Medical Center (Birthing Center — Burlington)"
+      "en": "University of Vermont Medical Center (Birthing Center, Burlington)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -90081,7 +90081,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "University of Vermont Medical Center (Birthing Center — Burlington) at 111 Colchester Avenue, Burlington, VT 05401, United States."
+      "en": "University of Vermont Medical Center (Birthing Center, Burlington) at 111 Colchester Avenue, Burlington, VT 05401, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -90130,7 +90130,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 44.4867,
     "lng": -73.2067,
     "name": {
-      "en": "Steps to End Domestic Violence (Chittenden County Safe Shelter — Burlington)"
+      "en": "Steps to End Domestic Violence (Chittenden County Safe Shelter, Burlington)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -90147,7 +90147,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Steps to End Domestic Violence (Chittenden County Safe Shelter — Burlington) at 294 North Winooski Avenue, Burlington, VT 05401, United States."
+      "en": "Steps to End Domestic Violence (Chittenden County Safe Shelter, Burlington) at 294 North Winooski Avenue, Burlington, VT 05401, United States."
     }
   },
   {
@@ -90277,7 +90277,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.8475,
     "lng": -76.2869,
     "name": {
-      "en": "YWCA South Hampton Roads (Women In Crisis Shelter — Norfolk)"
+      "en": "YWCA South Hampton Roads (Women In Crisis Shelter, Norfolk)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -90294,7 +90294,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "YWCA South Hampton Roads (Women In Crisis Shelter — Norfolk) at 500 East Plume Street, Suite 700, Norfolk, VA 23510, United States."
+      "en": "YWCA South Hampton Roads (Women In Crisis Shelter, Norfolk) at 500 East Plume Street, Suite 700, Norfolk, VA 23510, United States."
     }
   },
   {
@@ -90304,7 +90304,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 47.6502,
     "lng": -122.3072,
     "name": {
-      "en": "UW Medical Center – Montlake (Childbirth Center — Seattle)"
+      "en": "UW Medical Center, Montlake (Childbirth Center, Seattle)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -90321,7 +90321,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "UW Medical Center – Montlake (Childbirth Center — Seattle) at 1959 NE Pacific Street, Seattle, WA 98195, United States."
+      "en": "UW Medical Center, Montlake (Childbirth Center, Seattle) at 1959 NE Pacific Street, Seattle, WA 98195, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -90337,7 +90337,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 47.6086,
     "lng": -122.3214,
     "name": {
-      "en": "Swedish First Hill Campus (Lytle Center for Pregnancy & Newborns — Seattle)"
+      "en": "Swedish First Hill Campus (Lytle Center for Pregnancy & Newborns, Seattle)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -90354,7 +90354,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Swedish First Hill Campus (Lytle Center for Pregnancy & Newborns — Seattle) at 747 Broadway, Seattle, WA 98122, United States."
+      "en": "Swedish First Hill Campus (Lytle Center for Pregnancy & Newborns, Seattle) at 747 Broadway, Seattle, WA 98122, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -90523,7 +90523,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 38.4067,
     "lng": -82.4269,
     "name": {
-      "en": "Marshall Health — Cabell Huntington Hospital (Maternity & Perinatal Center)"
+      "en": "Marshall Health, Cabell Huntington Hospital (Maternity & Perinatal Center)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -90540,7 +90540,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Marshall Health — Cabell Huntington Hospital (Maternity & Perinatal Center) at 1340 Hal Greer Boulevard, Huntington, WV 25701, United States."
+      "en": "Marshall Health, Cabell Huntington Hospital (Maternity & Perinatal Center) at 1340 Hal Greer Boulevard, Huntington, WV 25701, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -90556,7 +90556,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 39.6336,
     "lng": -79.9539,
     "name": {
-      "en": "Rape and Domestic Violence Information Center (RDVIC — Morgantown)"
+      "en": "Rape and Domestic Violence Information Center (RDVIC, Morgantown)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -90573,7 +90573,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Rape and Domestic Violence Information Center (RDVIC — Morgantown) at 563B High Street, Morgantown, WV 26505, United States."
+      "en": "Rape and Domestic Violence Information Center (RDVIC, Morgantown) at 563B High Street, Morgantown, WV 26505, United States."
     }
   },
   {
@@ -90583,7 +90583,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 38.3444,
     "lng": -81.6286,
     "name": {
-      "en": "YWCA Charleston — Resolve Family Abuse Program & Branches Shelter"
+      "en": "YWCA Charleston, Resolve Family Abuse Program & Branches Shelter"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -90600,7 +90600,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "YWCA Charleston — Resolve Family Abuse Program & Branches Shelter at 1426 Kanawha Boulevard East, Charleston, WV 25301, United States."
+      "en": "YWCA Charleston, Resolve Family Abuse Program & Branches Shelter at 1426 Kanawha Boulevard East, Charleston, WV 25301, United States."
     }
   },
   {
@@ -90610,7 +90610,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.058,
     "lng": -89.4068,
     "name": {
-      "en": "UnityPoint Health – Meriter (UW Health Center for Perinatal Care — Madison)"
+      "en": "UnityPoint Health, Meriter (UW Health Center for Perinatal Care, Madison)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -90627,7 +90627,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "UnityPoint Health – Meriter (UW Health Center for Perinatal Care — Madison) at 202 South Park Street, Madison, WI 53715, United States."
+      "en": "UnityPoint Health, Meriter (UW Health Center for Perinatal Care, Madison) at 202 South Park Street, Madison, WI 53715, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -90643,7 +90643,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.0428,
     "lng": -88.0267,
     "name": {
-      "en": "Froedtert Hospital (Birth Center — Milwaukee)"
+      "en": "Froedtert Hospital (Birth Center, Milwaukee)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -90660,7 +90660,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Froedtert Hospital (Birth Center — Milwaukee) at 9200 West Wisconsin Avenue, Milwaukee, WI 53226, United States."
+      "en": "Froedtert Hospital (Birth Center, Milwaukee) at 9200 West Wisconsin Avenue, Milwaukee, WI 53226, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -90676,7 +90676,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.0425,
     "lng": -87.9278,
     "name": {
-      "en": "Aurora Sinai Medical Center (Women’s Health & Birthing Center — Milwaukee)"
+      "en": "Aurora Sinai Medical Center (Women’s Health & Birthing Center, Milwaukee)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -90693,7 +90693,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Aurora Sinai Medical Center (Women’s Health & Birthing Center — Milwaukee) at 945 North 12th Street, Milwaukee, WI 53233, United States."
+      "en": "Aurora Sinai Medical Center (Women’s Health & Birthing Center, Milwaukee) at 945 North 12th Street, Milwaukee, WI 53233, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -90736,7 +90736,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 44.5133,
     "lng": -88.0006,
     "name": {
-      "en": "Golden House (Northeast Wisconsin Domestic Abuse Shelter — Green Bay)"
+      "en": "Golden House (Northeast Wisconsin Domestic Abuse Shelter, Green Bay)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -90753,7 +90753,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Golden House (Northeast Wisconsin Domestic Abuse Shelter — Green Bay) at 1120 University Avenue, Green Bay, WI 54302, United States."
+      "en": "Golden House (Northeast Wisconsin Domestic Abuse Shelter, Green Bay) at 1120 University Avenue, Green Bay, WI 54302, United States."
     }
   },
   {
@@ -90763,7 +90763,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.8492,
     "lng": -106.3149,
     "name": {
-      "en": "Banner Wyoming Medical Center (Maternal & Family Birth Center — Casper)"
+      "en": "Banner Wyoming Medical Center (Maternal & Family Birth Center, Casper)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -90780,7 +90780,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Banner Wyoming Medical Center (Maternal & Family Birth Center — Casper) at 1233 East 2nd Street, Casper, WY 82601, United States."
+      "en": "Banner Wyoming Medical Center (Maternal & Family Birth Center, Casper) at 1233 East 2nd Street, Casper, WY 82601, United States."
     },
     "pertinentCenters": {
       "en": [
@@ -90862,7 +90862,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.8606,
     "lng": -106.2719,
     "name": {
-      "en": "Self Help Center (Domestic Violence & Sexual Assault Shelter — Casper)"
+      "en": "Self Help Center (Domestic Violence & Sexual Assault Shelter, Casper)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -90879,7 +90879,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Self Help Center (Domestic Violence & Sexual Assault Shelter — Casper) at 740 Luker Lane, Suite A, Evansville / Casper, WY 82636, United States."
+      "en": "Self Help Center (Domestic Violence & Sexual Assault Shelter, Casper) at 740 Luker Lane, Suite A, Evansville / Casper, WY 82636, United States."
     }
   },
   {
@@ -90889,7 +90889,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 41.1097,
     "lng": -104.8289,
     "name": {
-      "en": "Safehouse Services (Laramie County Domestic Violence Shelter — Cheyenne)"
+      "en": "Safehouse Services (Laramie County Domestic Violence Shelter, Cheyenne)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -90906,7 +90906,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Safehouse Services (Laramie County Domestic Violence Shelter — Cheyenne) at 714 West Fox Farm Road, Cheyenne, WY 82007, United States."
+      "en": "Safehouse Services (Laramie County Domestic Violence Shelter, Cheyenne) at 714 West Fox Farm Road, Cheyenne, WY 82007, United States."
     }
   },
   {
@@ -90916,7 +90916,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 18.3965,
     "lng": -66.0746,
     "name": {
-      "en": "Centro Médico de Puerto Rico — Hospital Universitario de Adultos (San Juan)"
+      "en": "Centro Médico de Puerto Rico, Hospital Universitario de Adultos (San Juan)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -90933,7 +90933,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Centro Médico de Puerto Rico — Hospital Universitario de Adultos (San Juan) at Avenida Américo Miranda, Barrio Monacillos, Río Piedras, San Juan, PR 00935."
+      "en": "Centro Médico de Puerto Rico, Hospital Universitario de Adultos (San Juan) at Avenida Américo Miranda, Barrio Monacillos, Río Piedras, San Juan, PR 00935."
     },
     "pertinentCenters": {
       "en": [
@@ -90949,7 +90949,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 18.4014,
     "lng": -66.0519,
     "name": {
-      "en": "Casa Protegida Julia de Burgos (San Juan — First Women’s Shelter in Puerto Rico)"
+      "en": "Casa Protegida Julia de Burgos (San Juan, First Women’s Shelter in Puerto Rico)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -90966,7 +90966,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Casa Protegida Julia de Burgos (San Juan — First Women’s Shelter in Puerto Rico) at Avenida Ponce de León 1055, Río Piedras, San Juan, PR 00925."
+      "en": "Casa Protegida Julia de Burgos (San Juan, First Women’s Shelter in Puerto Rico) at Avenida Ponce de León 1055, Río Piedras, San Juan, PR 00925."
     }
   },
   {
@@ -91003,7 +91003,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 18.4258,
     "lng": -66.0597,
     "name": {
-      "en": "Oficina de la Procuradora de las Mujeres (OPM — 24/7 Línea de Orientación)"
+      "en": "Oficina de la Procuradora de las Mujeres (OPM, 24/7 Línea de Orientación)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -91020,7 +91020,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Oficina de la Procuradora de las Mujeres (OPM — 24/7 Línea de Orientación) at Avenida Ponce de León 161, Hato Rey, San Juan, PR 00917."
+      "en": "Oficina de la Procuradora de las Mujeres (OPM, 24/7 Línea de Orientación) at Avenida Ponce de León 161, Hato Rey, San Juan, PR 00917."
     }
   },
   {
@@ -91030,7 +91030,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 18.3408,
     "lng": -64.9145,
     "name": {
-      "en": "Roy Lester Schneider Hospital (Schneider Regional Medical Center — St. Thomas)"
+      "en": "Roy Lester Schneider Hospital (Schneider Regional Medical Center, St. Thomas)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -91047,7 +91047,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Roy Lester Schneider Hospital (Schneider Regional Medical Center — St. Thomas) at 9048 Sugar Estate, St. Thomas, VI 00802, U.S. Virgin Islands."
+      "en": "Roy Lester Schneider Hospital (Schneider Regional Medical Center, St. Thomas) at 9048 Sugar Estate, St. Thomas, VI 00802, U.S. Virgin Islands."
     },
     "pertinentCenters": {
       "en": [
@@ -91123,7 +91123,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 13.5042,
     "lng": 144.7775,
     "name": {
-      "en": "Guam Memorial Hospital Authority (GMHA — Tamuning)"
+      "en": "Guam Memorial Hospital Authority (GMHA, Tamuning)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -91140,7 +91140,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Guam Memorial Hospital Authority (GMHA — Tamuning) at 850 Governor Carlos G. Camacho Road, Tamuning, GU 96913, Guam."
+      "en": "Guam Memorial Hospital Authority (GMHA, Tamuning) at 850 Governor Carlos G. Camacho Road, Tamuning, GU 96913, Guam."
     },
     "pertinentCenters": {
       "en": [
@@ -91216,7 +91216,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 15.1517,
     "lng": 145.7028,
     "name": {
-      "en": "Karidat Social Services — Guma’ Esperansa Women’s Shelter (Saipan)"
+      "en": "Karidat Social Services, Guma’ Esperansa Women’s Shelter (Saipan)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -91233,7 +91233,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Karidat Social Services — Guma’ Esperansa Women’s Shelter (Saipan) at Chalan Kanoa, Saipan, MP 96950, Northern Mariana Islands."
+      "en": "Karidat Social Services, Guma’ Esperansa Women’s Shelter (Saipan) at Chalan Kanoa, Saipan, MP 96950, Northern Mariana Islands."
     }
   },
   {
@@ -91243,7 +91243,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -33.9197,
     "lng": 151.2392,
     "name": {
-      "en": "Royal Hospital for Women (Randwick — NSW Principal Tertiary Women’s & Maternity Hospital)"
+      "en": "Royal Hospital for Women (Randwick, NSW Principal Tertiary Women’s & Maternity Hospital)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -91260,7 +91260,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Royal Hospital for Women (Randwick — NSW Principal Tertiary Women’s & Maternity Hospital)) serving Randwick (Eastern Suburbs Sydney), NSW, Australia. Tap Get Directions for route."
+      "en": "Functioning Hospital (Royal Hospital for Women (Randwick, NSW Principal Tertiary Women’s & Maternity Hospital)) serving Randwick (Eastern Suburbs Sydney), NSW, Australia. Tap Get Directions for route."
     }
   },
   {
@@ -91378,7 +91378,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -33.8869,
     "lng": 151.1804,
     "name": {
-      "en": "Elsie Women’s Refuge (Glebe — First Women’s Refuge in Australia)"
+      "en": "Elsie Women’s Refuge (Glebe, First Women’s Refuge in Australia)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -91395,7 +91395,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "24/7 Women’s Safe Haven (Elsie Women’s Refuge (Glebe — First Women’s Refuge in Australia)) serving Camperdown (Inner West Sydney), NSW, Australia. Call 000 / 1800 737 732 / 1800 656 463 for confidential intake."
+      "en": "24/7 Women’s Safe Haven (Elsie Women’s Refuge (Glebe, First Women’s Refuge in Australia)) serving Camperdown (Inner West Sydney), NSW, Australia. Call 000 / 1800 737 732 / 1800 656 463 for confidential intake."
     }
   },
   {
@@ -93376,7 +93376,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -37.7986,
     "lng": 144.9547,
     "name": {
-      "en": "The Royal Women’s Hospital (Parkville — Australia’s Oldest & Largest Specialist Women’s Hospital)"
+      "en": "The Royal Women’s Hospital (Parkville, Australia’s Oldest & Largest Specialist Women’s Hospital)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -93393,7 +93393,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (The Royal Women’s Hospital (Parkville — Australia’s Oldest & Largest Specialist Women’s Hospital)) serving Parkville (Central Melbourne), VIC, Australia. Tap Get Directions for route."
+      "en": "Functioning Hospital (The Royal Women’s Hospital (Parkville, Australia’s Oldest & Largest Specialist Women’s Hospital)) serving Parkville (Central Melbourne), VIC, Australia. Tap Get Directions for route."
     }
   },
   {
@@ -94483,7 +94483,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -27.4469,
     "lng": 153.0281,
     "name": {
-      "en": "Royal Brisbane and Women’s Hospital (RBWH — Queensland’s Largest Tertiary Maternity & Gynaecology Hospital)"
+      "en": "Royal Brisbane and Women’s Hospital (RBWH, Queensland’s Largest Tertiary Maternity & Gynaecology Hospital)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -94564,7 +94564,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -27.4847,
     "lng": 153.0278,
     "name": {
-      "en": "Mater Mothers’ Hospital (South Brisbane — Australia’s Largest Maternity Facility, Public & Private)"
+      "en": "Mater Mothers’ Hospital (South Brisbane, Australia’s Largest Maternity Facility, Public & Private)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -96238,7 +96238,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -31.95,
     "lng": 115.8156,
     "name": {
-      "en": "King Edward Memorial Hospital for Women (KEMH Subiaco — WA’s Principal Tertiary Women’s & Maternity Hospital)"
+      "en": "King Edward Memorial Hospital for Women (KEMH Subiaco, WA’s Principal Tertiary Women’s & Maternity Hospital)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -96255,7 +96255,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (King Edward Memorial Hospital for Women (KEMH Subiaco — WA’s Principal Tertiary Women’s & Maternity Hospital)) serving Subiaco & Nedlands (Central Perth), WA, Australia. Tap Get Directions for route."
+      "en": "Functioning Hospital (King Edward Memorial Hospital for Women (KEMH Subiaco, WA’s Principal Tertiary Women’s & Maternity Hospital)) serving Subiaco & Nedlands (Central Perth), WA, Australia. Tap Get Directions for route."
     }
   },
   {
@@ -97561,7 +97561,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -34.9125,
     "lng": 138.6003,
     "name": {
-      "en": "Women’s and Children’s Hospital (North Adelaide — SA’s Principal Tertiary Women’s & Maternity Hospital)"
+      "en": "Women’s and Children’s Hospital (North Adelaide, SA’s Principal Tertiary Women’s & Maternity Hospital)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -97578,7 +97578,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Women’s and Children’s Hospital (North Adelaide — SA’s Principal Tertiary Women’s & Maternity Hospital)) serving North Adelaide & Central Adelaide, SA, Australia. Tap Get Directions for route."
+      "en": "Functioning Hospital (Women’s and Children’s Hospital (North Adelaide, SA’s Principal Tertiary Women’s & Maternity Hospital)) serving North Adelaide & Central Adelaide, SA, Australia. Tap Get Directions for route."
     }
   },
   {
@@ -99775,7 +99775,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -34.5819,
     "lng": -58.4042,
     "name": {
-      "en": "CEMIC — Hospital Universitario Sede Pombo / Saavedra"
+      "en": "CEMIC, Hospital Universitario Sede Pombo / Saavedra"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -100936,7 +100936,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -31.5889,
     "lng": -60.7169,
     "name": {
-      "en": "Hospital J.B. Iturraspe (Nuevo Hospital Iturraspe — Maternidad)"
+      "en": "Hospital J.B. Iturraspe (Nuevo Hospital Iturraspe, Maternidad)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -102961,7 +102961,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 59.3097,
     "lng": 18.0575,
     "name": {
-      "en": "Södersjukhuset (Sös — Stockholm South General Hospital)"
+      "en": "Södersjukhuset (Sös, Stockholm South General Hospital)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -104014,7 +104014,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 57.6828,
     "lng": 11.9611,
     "name": {
-      "en": "Sahlgrenska Universitetssjukhuset — Sahlgrenska"
+      "en": "Sahlgrenska Universitetssjukhuset, Sahlgrenska"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -104041,7 +104041,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 57.7219,
     "lng": 12.0497,
     "name": {
-      "en": "Sahlgrenska Universitetssjukhuset — Östra Sjukhuset (Women’s & Maternity Clinic)"
+      "en": "Sahlgrenska Universitetssjukhuset, Östra Sjukhuset (Women’s & Maternity Clinic)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -104068,7 +104068,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 57.6589,
     "lng": 12.0086,
     "name": {
-      "en": "Sahlgrenska Universitetssjukhuset — Mölndals Sjukhus"
+      "en": "Sahlgrenska Universitetssjukhuset, Mölndals Sjukhus"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -104743,7 +104743,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 70.6694,
     "lng": 23.6714,
     "name": {
-      "en": "Hammerfest sykehus (Hammerfest Hospital — Finnmarkssykehuset)"
+      "en": "Hammerfest sykehus (Hammerfest Hospital, Finnmarkssykehuset)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -104771,7 +104771,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 69.7231,
     "lng": 30.0686,
     "name": {
-      "en": "Kirkenes sykehus (Kirkenes Hospital — Finnmarkssykehuset)"
+      "en": "Kirkenes sykehus (Kirkenes Hospital, Finnmarkssykehuset)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -104799,7 +104799,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 69.9689,
     "lng": 23.2717,
     "name": {
-      "en": "Klinikk Alta (Alta Medical Center — Finnmarkssykehuset)"
+      "en": "Klinikk Alta (Alta Medical Center, Finnmarkssykehuset)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -104827,7 +104827,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 69.4719,
     "lng": 25.5111,
     "name": {
-      "en": "Sámi klinihkka (Sami Health Clinic Karasjok — Finnmarkssykehuset)"
+      "en": "Sámi klinihkka (Sami Health Clinic Karasjok, Finnmarkssykehuset)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -105208,7 +105208,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 63.2975,
     "lng": 9.8456,
     "name": {
-      "en": "St. Olavs hospital — Orkdal sjukehus (Orkdal Hospital)"
+      "en": "St. Olavs hospital, Orkdal sjukehus (Orkdal Hospital)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -105235,7 +105235,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 62.5769,
     "lng": 11.3842,
     "name": {
-      "en": "St. Olavs hospital — Røros sykehus (Røros Hospital)"
+      "en": "St. Olavs hospital, Røros sykehus (Røros Hospital)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -105262,7 +105262,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 63.4519,
     "lng": 10.4494,
     "name": {
-      "en": "St. Olavs hospital — Østmarka sykehus"
+      "en": "St. Olavs hospital, Østmarka sykehus"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -105289,7 +105289,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 63.7436,
     "lng": 11.2947,
     "name": {
-      "en": "Sykehuset Levanger (Levanger Hospital — Helse Nord-Trøndelag)"
+      "en": "Sykehuset Levanger (Levanger Hospital, Helse Nord-Trøndelag)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -105316,7 +105316,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 64.4689,
     "lng": 11.5036,
     "name": {
-      "en": "Sykehuset Namsos (Namsos Hospital — Helse Nord-Trøndelag)"
+      "en": "Sykehuset Namsos (Namsos Hospital, Helse Nord-Trøndelag)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -105343,7 +105343,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 62.4636,
     "lng": 6.3069,
     "name": {
-      "en": "Ålesund sjukehus (Ålesund Hospital — Helse Møre og Romsdal)"
+      "en": "Ålesund sjukehus (Ålesund Hospital, Helse Møre og Romsdal)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -105370,7 +105370,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 62.7392,
     "lng": 7.1364,
     "name": {
-      "en": "Molde sjukehus / Sjukehuset Nordmøre og Romsdal (Molde Hospital — Helse Møre og Romsdal)"
+      "en": "Molde sjukehus / Sjukehuset Nordmøre og Romsdal (Molde Hospital, Helse Møre og Romsdal)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -105397,7 +105397,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 63.1169,
     "lng": 7.7422,
     "name": {
-      "en": "Kristiansund sjukehus (Kristiansund Hospital — Helse Møre og Romsdal)"
+      "en": "Kristiansund sjukehus (Kristiansund Hospital, Helse Møre og Romsdal)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -105424,7 +105424,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 62.1486,
     "lng": 6.0681,
     "name": {
-      "en": "Volda sjukehus (Volda Hospital — Helse Møre og Romsdal)"
+      "en": "Volda sjukehus (Volda Hospital, Helse Møre og Romsdal)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -105451,7 +105451,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 60.3736,
     "lng": 5.3586,
     "name": {
-      "en": "Haukeland universitetssjukehus — Kvinneklinikken (Haukeland University Hospital)"
+      "en": "Haukeland universitetssjukehus, Kvinneklinikken (Haukeland University Hospital)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -105505,7 +105505,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 60.6311,
     "lng": 6.4103,
     "name": {
-      "en": "Voss sjukehus (Voss Hospital — Helse Bergen)"
+      "en": "Voss sjukehus (Voss Hospital, Helse Bergen)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -105532,7 +105532,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 60.1794,
     "lng": 5.4056,
     "name": {
-      "en": "Kysthospitalet i Hagevik (Coastal Hospital in Hagevik — Helse Bergen)"
+      "en": "Kysthospitalet i Hagevik (Coastal Hospital in Hagevik, Helse Bergen)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -105559,7 +105559,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 60.4158,
     "lng": 5.3242,
     "name": {
-      "en": "Sandviken sykehus (Sandviken Hospital — Helse Bergen)"
+      "en": "Sandviken sykehus (Sandviken Hospital, Helse Bergen)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -105613,7 +105613,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 58.9539,
     "lng": 5.7364,
     "name": {
-      "en": "Stavanger universitetssjukehus (Stavanger University Hospital — Helse Stavanger)"
+      "en": "Stavanger universitetssjukehus (Stavanger University Hospital, Helse Stavanger)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -105640,7 +105640,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 58.4528,
     "lng": 6.0089,
     "name": {
-      "en": "Egersund sjukehus (Egersund Hospital — Helse Stavanger)"
+      "en": "Egersund sjukehus (Egersund Hospital, Helse Stavanger)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -105667,7 +105667,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 59.4094,
     "lng": 5.2764,
     "name": {
-      "en": "Haugesund sjukehus (Haugesund Hospital — Helse Fonna)"
+      "en": "Haugesund sjukehus (Haugesund Hospital, Helse Fonna)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -105694,7 +105694,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 59.7828,
     "lng": 5.4939,
     "name": {
-      "en": "Stord sjukehus (Stord Hospital — Helse Fonna)"
+      "en": "Stord sjukehus (Stord Hospital, Helse Fonna)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -105721,7 +105721,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 60.0681,
     "lng": 6.5442,
     "name": {
-      "en": "Odda sjukehus (Odda Hospital — Helse Fonna)"
+      "en": "Odda sjukehus (Odda Hospital, Helse Fonna)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -105748,7 +105748,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 59.8294,
     "lng": 5.7889,
     "name": {
-      "en": "Valen sjukehus (Valen Hospital — Helse Fonna)"
+      "en": "Valen sjukehus (Valen Hospital, Helse Fonna)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -105775,7 +105775,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 61.4569,
     "lng": 5.8628,
     "name": {
-      "en": "Førde sentralsjukehus (Førde Central Hospital — Helse Førde)"
+      "en": "Førde sentralsjukehus (Førde Central Hospital, Helse Førde)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -105802,7 +105802,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 61.9089,
     "lng": 6.0028,
     "name": {
-      "en": "Nordfjord sjukehus (Nordfjord Hospital — Helse Førde)"
+      "en": "Nordfjord sjukehus (Nordfjord Hospital, Helse Førde)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -105829,7 +105829,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 61.0972,
     "lng": 7.4939,
     "name": {
-      "en": "Lærdal sjukehus (Lærdal Hospital — Helse Førde)"
+      "en": "Lærdal sjukehus (Lærdal Hospital, Helse Førde)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -105856,7 +105856,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 61.5994,
     "lng": 5.0356,
     "name": {
-      "en": "Florø sjukehus (Florø Hospital — Helse Førde)"
+      "en": "Florø sjukehus (Florø Hospital, Helse Førde)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -105883,7 +105883,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 59.9478,
     "lng": 10.7147,
     "name": {
-      "en": "Oslo universitetssykehus — Rikshospitalet (The National Hospital)"
+      "en": "Oslo universitetssykehus, Rikshospitalet (The National Hospital)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -105910,7 +105910,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 59.9369,
     "lng": 10.7389,
     "name": {
-      "en": "Oslo universitetssykehus — Ullevål sykehus (Ullevål University Hospital)"
+      "en": "Oslo universitetssykehus, Ullevål sykehus (Ullevål University Hospital)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -105937,7 +105937,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 59.9317,
     "lng": 10.6656,
     "name": {
-      "en": "Oslo universitetssykehus — Radiumhospitalet (The Norwegian Radium Hospital)"
+      "en": "Oslo universitetssykehus, Radiumhospitalet (The Norwegian Radium Hospital)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -105964,7 +105964,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 59.9394,
     "lng": 10.7939,
     "name": {
-      "en": "Oslo universitetssykehus — Aker sykehus (Aker University Hospital)"
+      "en": "Oslo universitetssykehus, Aker sykehus (Aker University Hospital)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -105991,7 +105991,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 59.9508,
     "lng": 10.7169,
     "name": {
-      "en": "Oslo universitetssykehus — Gaustad sykehus (Gaustad Hospital)"
+      "en": "Oslo universitetssykehus, Gaustad sykehus (Gaustad Hospital)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -106018,7 +106018,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 59.8989,
     "lng": 10.5186,
     "name": {
-      "en": "Oslo universitetssykehus — Spesialsykehuset for epilepsi (SSE)"
+      "en": "Oslo universitetssykehus, Spesialsykehuset for epilepsi (SSE)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -106099,7 +106099,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 59.9319,
     "lng": 10.9908,
     "name": {
-      "en": "Akershus universitetssykehus (Ahus — Lørenskog)"
+      "en": "Akershus universitetssykehus (Ahus, Lørenskog)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -106126,7 +106126,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 60.1939,
     "lng": 11.9964,
     "name": {
-      "en": "Akershus universitetssykehus — Kongsvinger sykehus (Kongsvinger Hospital)"
+      "en": "Akershus universitetssykehus, Kongsvinger sykehus (Kongsvinger Hospital)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -106234,7 +106234,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 59.9072,
     "lng": 10.5194,
     "name": {
-      "en": "Bærum sykehus (Bærum Hospital — Vestre Viken)"
+      "en": "Bærum sykehus (Bærum Hospital, Vestre Viken)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -106261,7 +106261,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 59.7486,
     "lng": 10.1914,
     "name": {
-      "en": "Drammen sykehus (Drammen Hospital — Vestre Viken)"
+      "en": "Drammen sykehus (Drammen Hospital, Vestre Viken)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -106288,7 +106288,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 59.6694,
     "lng": 9.6439,
     "name": {
-      "en": "Kongsberg sykehus (Kongsberg Hospital — Vestre Viken)"
+      "en": "Kongsberg sykehus (Kongsberg Hospital, Vestre Viken)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -106315,7 +106315,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 60.1569,
     "lng": 10.2586,
     "name": {
-      "en": "Ringerike sykehus (Ringerike Hospital — Vestre Viken)"
+      "en": "Ringerike sykehus (Ringerike Hospital, Vestre Viken)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -106342,7 +106342,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 59.8194,
     "lng": 10.4719,
     "name": {
-      "en": "Blakstad sykehus (Blakstad Hospital — Vestre Viken)"
+      "en": "Blakstad sykehus (Blakstad Hospital, Vestre Viken)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -106666,7 +106666,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 58.9956,
     "lng": 10.0369,
     "name": {
-      "en": "Kysthospitalet Stavern (Stavern Coastal Hospital — Sykehuset i Vestfold)"
+      "en": "Kysthospitalet Stavern (Stavern Coastal Hospital, Sykehuset i Vestfold)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -108508,7 +108508,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 27.4564,
     "lng": 89.6442,
     "name": {
-      "en": "RENEW (Respect, Educate, Nurture and Empower Women) — Gawailing Happy Home Shelter"
+      "en": "RENEW (Respect, Educate, Nurture and Empower Women), Gawailing Happy Home Shelter"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -108525,7 +108525,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "24/7 Women’s Safe Haven (RENEW (Respect, Educate, Nurture and Empower Women) — Gawailing Happy Home Shelter) serving Thimphu, Bhutan. Call +975 2 332 159 / 1098 for confidential intake."
+      "en": "24/7 Women’s Safe Haven (RENEW (Respect, Educate, Nurture and Empower Women), Gawailing Happy Home Shelter) serving Thimphu, Bhutan. Call +975 2 332 159 / 1098 for confidential intake."
     }
   },
   {
@@ -108535,7 +108535,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 27.4789,
     "lng": 89.6364,
     "name": {
-      "en": "National Commission for Women and Children (NCWC Bhutan) — Women’s Protection Center"
+      "en": "National Commission for Women and Children (NCWC Bhutan), Women’s Protection Center"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -108552,7 +108552,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "24/7 Women’s Safe Haven (National Commission for Women and Children (NCWC Bhutan) — Women’s Protection Center) serving Thimphu, Bhutan. Call 1098 / +975 2 334 549 for confidential intake."
+      "en": "24/7 Women’s Safe Haven (National Commission for Women and Children (NCWC Bhutan), Women’s Protection Center) serving Thimphu, Bhutan. Call 1098 / +975 2 334 549 for confidential intake."
     }
   },
   {
@@ -108886,7 +108886,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.5583,
     "lng": -113.4969,
     "name": {
-      "en": "Royal Alexandra Hospital — Lois Hole Hospital for Women"
+      "en": "Royal Alexandra Hospital, Lois Hole Hospital for Women"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -110560,7 +110560,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 44.6458,
     "lng": -63.5872,
     "name": {
-      "en": "QEII Health Sciences Centre — Halifax Infirmary"
+      "en": "QEII Health Sciences Centre, Halifax Infirmary"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -110587,7 +110587,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 44.6389,
     "lng": -63.5819,
     "name": {
-      "en": "QEII Health Sciences Centre — Victoria General Site"
+      "en": "QEII Health Sciences Centre, Victoria General Site"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -110911,7 +110911,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.6575,
     "lng": -79.3903,
     "name": {
-      "en": "Mount Sinai Hospital (Sinai Health — High-Risk Obstetrics)"
+      "en": "Mount Sinai Hospital (Sinai Health, High-Risk Obstetrics)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -111154,7 +111154,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.7556,
     "lng": -79.2478,
     "name": {
-      "en": "Scarborough Health Network — General Hospital"
+      "en": "Scarborough Health Network, General Hospital"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -111181,7 +111181,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.8022,
     "lng": -79.2989,
     "name": {
-      "en": "Scarborough Health Network — Birchmount Hospital"
+      "en": "Scarborough Health Network, Birchmount Hospital"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -111208,7 +111208,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.7819,
     "lng": -79.2056,
     "name": {
-      "en": "Scarborough Health Network — Centenary Hospital"
+      "en": "Scarborough Health Network, Centenary Hospital"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -111235,7 +111235,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.5719,
     "lng": -79.6089,
     "name": {
-      "en": "Trillium Health Partners — Mississauga Hospital"
+      "en": "Trillium Health Partners, Mississauga Hospital"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -111262,7 +111262,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.5589,
     "lng": -79.7028,
     "name": {
-      "en": "Trillium Health Partners — Credit Valley Hospital"
+      "en": "Trillium Health Partners, Credit Valley Hospital"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -111289,7 +111289,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.7486,
     "lng": -79.7436,
     "name": {
-      "en": "William Osler Health System — Brampton Civic Hospital"
+      "en": "William Osler Health System, Brampton Civic Hospital"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -111316,7 +111316,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.7308,
     "lng": -79.5969,
     "name": {
-      "en": "William Osler Health System — Etobicoke General Hospital"
+      "en": "William Osler Health System, Etobicoke General Hospital"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -111424,7 +111424,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 45.3925,
     "lng": -75.7219,
     "name": {
-      "en": "The Ottawa Hospital — Civic Campus"
+      "en": "The Ottawa Hospital, Civic Campus"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -111451,7 +111451,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 45.4019,
     "lng": -75.6494,
     "name": {
-      "en": "The Ottawa Hospital — General Campus"
+      "en": "The Ottawa Hospital, General Campus"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -111478,7 +111478,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 45.3675,
     "lng": -75.6639,
     "name": {
-      "en": "The Ottawa Hospital — Riverside Campus"
+      "en": "The Ottawa Hospital, Riverside Campus"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -111694,7 +111694,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.9606,
     "lng": -81.2256,
     "name": {
-      "en": "London Health Sciences Centre — Victoria Hospital"
+      "en": "London Health Sciences Centre, Victoria Hospital"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -111721,7 +111721,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.0128,
     "lng": -81.2756,
     "name": {
-      "en": "London Health Sciences Centre — University Hospital"
+      "en": "London Health Sciences Centre, University Hospital"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -111937,7 +111937,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 45.4731,
     "lng": -73.6011,
     "name": {
-      "en": "McGill University Health Centre — Glen Site (Royal Victoria Hospital & Montreal Children’s)"
+      "en": "McGill University Health Centre, Glen Site (Royal Victoria Hospital & Montreal Children’s)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -111964,7 +111964,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 45.4972,
     "lng": -73.5886,
     "name": {
-      "en": "Montreal General Hospital (Hôpital général de Montréal — MUHC)"
+      "en": "Montreal General Hospital (Hôpital général de Montréal, MUHC)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -112342,7 +112342,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 46.7719,
     "lng": -71.2836,
     "name": {
-      "en": "CHU de Québec-Université Laval — Centre hospitalier de l’Université Laval (CHUL)"
+      "en": "CHU de Québec-Université Laval, Centre hospitalier de l’Université Laval (CHUL)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -112369,7 +112369,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 46.8389,
     "lng": -71.2256,
     "name": {
-      "en": "CHU de Québec-Université Laval — Hôpital de l’Enfant-Jésus"
+      "en": "CHU de Québec-Université Laval, Hôpital de l’Enfant-Jésus"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -112396,7 +112396,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 46.8156,
     "lng": -71.2094,
     "name": {
-      "en": "CHU de Québec-Université Laval — L’Hôtel-Dieu de Québec"
+      "en": "CHU de Québec-Université Laval, L’Hôtel-Dieu de Québec"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -112423,7 +112423,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 46.8269,
     "lng": -71.2419,
     "name": {
-      "en": "CHU de Québec-Université Laval — Hôpital Saint-François d’Assise"
+      "en": "CHU de Québec-Université Laval, Hôpital Saint-François d’Assise"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -112450,7 +112450,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 46.7919,
     "lng": -71.2589,
     "name": {
-      "en": "CHU de Québec-Université Laval — Hôpital du Saint-Sacrement"
+      "en": "CHU de Québec-Université Laval, Hôpital du Saint-Sacrement"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -112477,7 +112477,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 45.4456,
     "lng": -71.8689,
     "name": {
-      "en": "CHUS — Hôpital Fleurimont (CIUSSS de l’Estrie)"
+      "en": "CHUS, Hôpital Fleurimont (CIUSSS de l’Estrie)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -112504,7 +112504,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 45.4056,
     "lng": -71.8836,
     "name": {
-      "en": "CHUS — Hôtel-Dieu de Sherbrooke"
+      "en": "CHUS, Hôtel-Dieu de Sherbrooke"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -112936,7 +112936,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 69.2472,
     "lng": -53.5356,
     "name": {
-      "en": "Illernit — Krisecenter Qeqertarsuaq (Disko Island)"
+      "en": "Illernit, Krisecenter Qeqertarsuaq (Disko Island)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -112953,7 +112953,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Official Socialstyrelsen Greenland Women’s Safe Haven (Illernit — Krisecenter Qeqertarsuaq (Disko Island)) serving Qeqertarsuaq, Qeqertalik, Greenland. Call +299 92 19 19 for confidential intake."
+      "en": "Official Socialstyrelsen Greenland Women’s Safe Haven (Illernit, Krisecenter Qeqertarsuaq (Disko Island)) serving Qeqertarsuaq, Qeqertalik, Greenland. Call +299 92 19 19 for confidential intake."
     }
   },
   {
@@ -112963,7 +112963,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 68.7083,
     "lng": -52.8669,
     "name": {
-      "en": "Saaffiginnittarfik Qarajaq — Krisecenter Aasiaat"
+      "en": "Saaffiginnittarfik Qarajaq, Krisecenter Aasiaat"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -112980,7 +112980,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Official Socialstyrelsen Greenland Women’s Safe Haven (Saaffiginnittarfik Qarajaq — Krisecenter Aasiaat) serving Aasiaat, Qeqertalik, Greenland. Call +299 89 10 06 / +299 89 47 70 / +299 53 57 60 (24/7 Døgnvagt) for confidential intake."
+      "en": "Official Socialstyrelsen Greenland Women’s Safe Haven (Saaffiginnittarfik Qarajaq, Krisecenter Aasiaat) serving Aasiaat, Qeqertalik, Greenland. Call +299 89 10 06 / +299 89 47 70 / +299 53 57 60 (24/7 Døgnvagt) for confidential intake."
     }
   },
   {
@@ -113125,7 +113125,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 65.6128,
     "lng": -37.6319,
     "name": {
-      "en": "Naaqqavi — Krisecenter Tasiilaq (East Greenland)"
+      "en": "Naaqqavi, Krisecenter Tasiilaq (East Greenland)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -113142,7 +113142,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Official Socialstyrelsen Greenland Women’s Safe Haven (Naaqqavi — Krisecenter Tasiilaq (East Greenland)) serving Tasiilaq, Sermersooq (East Greenland), Greenland. Call +299 56 01 54 for confidential intake."
+      "en": "Official Socialstyrelsen Greenland Women’s Safe Haven (Naaqqavi, Krisecenter Tasiilaq (East Greenland)) serving Tasiilaq, Sermersooq (East Greenland), Greenland. Call +299 56 01 54 for confidential intake."
     }
   },
   {
@@ -113152,7 +113152,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -6.7269,
     "lng": 146.9986,
     "name": {
-      "en": "YWCA Ladies Hostel — Lae"
+      "en": "YWCA Ladies Hostel, Lae"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -113169,7 +113169,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Women’s Safe Haven & Accommodation (YWCA Ladies Hostel — Lae) serving Lae, Morobe Province, Papua New Guinea. Call +675 472 1965 / 7150 8000 (1-Tok) for safe intake."
+      "en": "Women’s Safe Haven & Accommodation (YWCA Ladies Hostel, Lae) serving Lae, Morobe Province, Papua New Guinea. Call +675 472 1965 / 7150 8000 (1-Tok) for safe intake."
     }
   },
   {
@@ -113179,7 +113179,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -9.4689,
     "lng": 147.1956,
     "name": {
-      "en": "YWCA Ladies Hostel — Port Moresby (Korobosea / Three Mile Hill)"
+      "en": "YWCA Ladies Hostel, Port Moresby (Korobosea / Three Mile Hill)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -113196,7 +113196,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Women’s Safe Haven & Accommodation (YWCA Ladies Hostel — Port Moresby (Korobosea / Three Mile Hill)) serving Port Moresby, National Capital District, Papua New Guinea. Call +675 325 2660 / 7150 8000 (1-Tok) for safe intake."
+      "en": "Women’s Safe Haven & Accommodation (YWCA Ladies Hostel, Port Moresby (Korobosea / Three Mile Hill)) serving Port Moresby, National Capital District, Papua New Guinea. Call +675 325 2660 / 7150 8000 (1-Tok) for safe intake."
     }
   },
   {
@@ -113206,7 +113206,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -6.0842,
     "lng": 145.3886,
     "name": {
-      "en": "YWCA Ladies Hostel — Goroka"
+      "en": "YWCA Ladies Hostel, Goroka"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -113223,7 +113223,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Women’s Safe Haven & Accommodation (YWCA Ladies Hostel — Goroka) serving Goroka, Eastern Highlands Province, Papua New Guinea. Call +675 532 1844 / 7150 8000 (1-Tok) for safe intake."
+      "en": "Women’s Safe Haven & Accommodation (YWCA Ladies Hostel, Goroka) serving Goroka, Eastern Highlands Province, Papua New Guinea. Call +675 532 1844 / 7150 8000 (1-Tok) for safe intake."
     }
   },
   {
@@ -113291,7 +113291,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.2669,
     "lng": -79.8656,
     "name": {
-      "en": "Inasmuch House — Women In Crisis"
+      "en": "Inasmuch House, Women In Crisis"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -113309,7 +113309,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Women’s Safe Haven (Inasmuch House — Women In Crisis) serving Hamilton, Ontario, Canada. Call +1 905-529-8149 (Open 24 Hours) for confidential intake."
+      "en": "Women’s Safe Haven (Inasmuch House, Women In Crisis) serving Hamilton, Ontario, Canada. Call +1 905-529-8149 (Open 24 Hours) for confidential intake."
     },
     "website": "https://mission-services.com/violence-against-women-services/",
     "openHours": "Open 24 hours"
@@ -113349,7 +113349,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.1369,
     "lng": -122.3089,
     "name": {
-      "en": "SARA for Women — Mission"
+      "en": "SARA for Women, Mission"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -113366,7 +113366,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Women’s Safe Haven (SARA for Women — Mission) serving Mission, British Columbia, Canada. Call +1 604-820-8455 for confidential intake."
+      "en": "Women’s Safe Haven (SARA for Women, Mission) serving Mission, British Columbia, Canada. Call +1 604-820-8455 for confidential intake."
     },
     "website": "https://saraforwomen.ca/"
   },
@@ -113405,7 +113405,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.6508,
     "lng": -79.3756,
     "name": {
-      "en": "Street Haven — Centre for Women"
+      "en": "Street Haven, Centre for Women"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -113422,7 +113422,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Women’s Safe Haven (Street Haven — Centre for Women) serving Toronto, Ontario, Canada. Call +1 416-392-9230 for confidential intake."
+      "en": "Women’s Safe Haven (Street Haven, Centre for Women) serving Toronto, Ontario, Canada. Call +1 416-392-9230 for confidential intake."
     }
   },
   {
@@ -113606,7 +113606,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.8971,
     "lng": -78.8658,
     "name": {
-      "en": "Denise House — The Shelter & Support Services For Abused Women"
+      "en": "Denise House, The Shelter & Support Services For Abused Women"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -113623,7 +113623,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Women’s Safe Haven (Denise House — The Shelter & Support Services For Abused Women) serving Oshawa, Ontario, Canada. Call +1 905-728-7311 / 1-800-263-3725 for confidential intake."
+      "en": "Women’s Safe Haven (Denise House, The Shelter & Support Services For Abused Women) serving Oshawa, Ontario, Canada. Call +1 905-728-7311 / 1-800-263-3725 for confidential intake."
     }
   },
   {
@@ -113718,7 +113718,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.0528,
     "lng": -122.3456,
     "name": {
-      "en": "SARA for Women — Abbotsford"
+      "en": "SARA for Women, Abbotsford"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -113736,7 +113736,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Women’s Safe Haven (SARA for Women — Abbotsford) serving Abbotsford, British Columbia, Canada. Call +1 604-855-3363 for confidential intake."
+      "en": "Women’s Safe Haven (SARA for Women, Abbotsford) serving Abbotsford, British Columbia, Canada. Call +1 604-855-3363 for confidential intake."
     },
     "website": "http://saraforwomen.ca/",
     "openHours": "Open · Closes 5 PM"
@@ -113778,7 +113778,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.2422,
     "lng": 76.9336,
     "name": {
-      "en": "Crisis Center “Zhan-Saya” (Кризисный центр «Жан-Сая» — 50-Bed 24/7 Women’s Shelter)"
+      "en": "Crisis Center “Zhan-Saya” (Кризисный центр «Жан-Сая», 50-Bed 24/7 Women’s Shelter)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -113795,7 +113795,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "24/7 Kazakh Women’s Crisis Shelter (Crisis Center “Zhan-Saya” (Кризисный центр «Жан-Сая» — 50-Bed 24/7 Women’s Shelter)) serving Almaty, Kazakhstan. Call +7 (727) 243-22-21 / +7 (727) 267-40-78 / WhatsApp +7 771 450 34 50 / 150 or national toll-free 150 for confidential intake."
+      "en": "24/7 Kazakh Women’s Crisis Shelter (Crisis Center “Zhan-Saya” (Кризисный центр «Жан-Сая», 50-Bed 24/7 Women’s Shelter)) serving Almaty, Kazakhstan. Call +7 (727) 243-22-21 / +7 (727) 267-40-78 / WhatsApp +7 771 450 34 50 / 150 or national toll-free 150 for confidential intake."
     }
   },
   {
@@ -113832,7 +113832,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.2289,
     "lng": 76.8856,
     "name": {
-      "en": "Crisis Center “Rodnik” (Кризисный центр «Родник» — Anti-Trafficking & Women’s Aid)"
+      "en": "Crisis Center “Rodnik” (Кризисный центр «Родник», Anti-Trafficking & Women’s Aid)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -113849,7 +113849,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "24/7 Kazakh Women’s Crisis Shelter (Crisis Center “Rodnik” (Кризисный центр «Родник» — Anti-Trafficking & Women’s Aid)) serving Almaty, Kazakhstan. Call +7 (727) 396-19-38 / 150 or national toll-free 150 for confidential intake."
+      "en": "24/7 Kazakh Women’s Crisis Shelter (Crisis Center “Rodnik” (Кризисный центр «Родник», Anti-Trafficking & Women’s Aid)) serving Almaty, Kazakhstan. Call +7 (727) 396-19-38 / 150 or national toll-free 150 for confidential intake."
     }
   },
   {
@@ -113886,7 +113886,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.2144,
     "lng": 76.8989,
     "name": {
-      "en": "Center “ASAR” — SOS Children’s Village Almaty Women & Family Shelter"
+      "en": "Center “ASAR”, SOS Children’s Village Almaty Women & Family Shelter"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -113903,7 +113903,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "24/7 Kazakh Women’s Crisis Shelter (Center “ASAR” — SOS Children’s Village Almaty Women & Family Shelter) serving Almaty, Kazakhstan. Call +7 (727) 264-36-07 or national toll-free 150 for confidential intake."
+      "en": "24/7 Kazakh Women’s Crisis Shelter (Center “ASAR”, SOS Children’s Village Almaty Women & Family Shelter) serving Almaty, Kazakhstan. Call +7 (727) 264-36-07 or national toll-free 150 for confidential intake."
     }
   },
   {
@@ -113913,7 +113913,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.2319,
     "lng": 76.9489,
     "name": {
-      "en": "Ana Uyi — Mother’s House Almaty (Ана үйі / Дом Мамы Алматы)"
+      "en": "Ana Uyi, Mother’s House Almaty (Ана үйі / Дом Мамы Алматы)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -113930,7 +113930,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "24/7 Kazakh Women’s Crisis Shelter (Ana Uyi — Mother’s House Almaty (Ана үйі / Дом Мамы Алматы)) serving Almaty, Kazakhstan. Call 8 800 080 77 71 (Toll-Free) / 1422 or national toll-free 150 for confidential intake."
+      "en": "24/7 Kazakh Women’s Crisis Shelter (Ana Uyi, Mother’s House Almaty (Ана үйі / Дом Мамы Алматы)) serving Almaty, Kazakhstan. Call 8 800 080 77 71 (Toll-Free) / 1422 or national toll-free 150 for confidential intake."
     }
   },
   {
@@ -113994,7 +113994,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.1336,
     "lng": 71.4256,
     "name": {
-      "en": "Ana Uyi — Mother’s House Astana (Ана үйі / Дом Мамы Астана)"
+      "en": "Ana Uyi, Mother’s House Astana (Ана үйі / Дом Мамы Астана)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -114011,7 +114011,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "24/7 Kazakh Women’s Crisis Shelter (Ana Uyi — Mother’s House Astana (Ана үйі / Дом Мамы Астана)) serving Astana, Kazakhstan. Call 8 800 080 77 71 (Toll-Free) / +7 (7172) 57-47-14 or national toll-free 150 for confidential intake."
+      "en": "24/7 Kazakh Women’s Crisis Shelter (Ana Uyi, Mother’s House Astana (Ана үйі / Дом Мамы Астана)) serving Astana, Kazakhstan. Call 8 800 080 77 71 (Toll-Free) / +7 (7172) 57-47-14 or national toll-free 150 for confidential intake."
     }
   },
   {
@@ -117750,7 +117750,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -26.8756,
     "lng": 26.6589,
     "name": {
-      "en": "Klerksdorp / Tshepong Tertiary Hospital Complex — Klerksdorp Hospital"
+      "en": "Klerksdorp / Tshepong Tertiary Hospital Complex, Klerksdorp Hospital"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -117777,7 +117777,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -26.8889,
     "lng": 26.6156,
     "name": {
-      "en": "Klerksdorp / Tshepong Tertiary Hospital Complex — Tshepong Hospital"
+      "en": "Klerksdorp / Tshepong Tertiary Hospital Complex, Tshepong Hospital"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -118789,7 +118789,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -25.7289,
     "lng": 28.1419,
     "name": {
-      "en": "Pfuna Vanhu — Help Mense Women and Child Centre"
+      "en": "Pfuna Vanhu, Help Mense Women and Child Centre"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -118807,7 +118807,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Women’s Safe Haven (Pfuna Vanhu — Help Mense Women and Child Centre) serving Hermanstad, Pretoria, Gauteng, South Africa. Call +27 64 889 6495 for confidential intake."
+      "en": "Women’s Safe Haven (Pfuna Vanhu, Help Mense Women and Child Centre) serving Hermanstad, Pretoria, Gauteng, South Africa. Call +27 64 889 6495 for confidential intake."
     },
     "openHours": "Opens 8:30 AM"
   },
@@ -119047,7 +119047,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -34.0289,
     "lng": 18.3656,
     "name": {
-      "en": "iKhaya Le Themba — Home of Hope"
+      "en": "iKhaya Le Themba, Home of Hope"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -119065,7 +119065,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Women’s Safe Haven (iKhaya Le Themba — Home of Hope) serving Imizamo Yethu (Hout Bay), Cape Town, Western Cape, South Africa. Call +27 21 791 6060 for confidential intake."
+      "en": "Women’s Safe Haven (iKhaya Le Themba, Home of Hope) serving Imizamo Yethu (Hout Bay), Cape Town, Western Cape, South Africa. Call +27 21 791 6060 for confidential intake."
     },
     "website": "http://www.ikhayalethemba.org.za/",
     "openHours": "Closes 5 PM"
@@ -124565,7 +124565,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 15.5122,
     "lng": 32.6258,
     "name": {
-      "en": "Soba University Hospital — Obstetrics & Gynecology Department (مستشفى سوبا الجامعي)"
+      "en": "Soba University Hospital, Obstetrics & Gynecology Department (مستشفى سوبا الجامعي)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -124592,7 +124592,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 15.5418,
     "lng": 32.5534,
     "name": {
-      "en": "Ibrahim Malik Teaching Hospital — Maternity & OBGYN Wing (مستشفى إبراهيم مالك التعليمي)"
+      "en": "Ibrahim Malik Teaching Hospital, Maternity & OBGYN Wing (مستشفى إبراهيم مالك التعليمي)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -124619,7 +124619,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 15.6378,
     "lng": 32.5364,
     "name": {
-      "en": "Bahri Teaching Hospital — Obstetrics & Maternity Center (مستشفى بحري التعليمي)"
+      "en": "Bahri Teaching Hospital, Obstetrics & Maternity Center (مستشفى بحري التعليمي)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -124646,7 +124646,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 15.4895,
     "lng": 32.5412,
     "name": {
-      "en": "Bashair University Teaching Hospital — Emergency Maternity Unit (مستشفى بشائر الجامعي)"
+      "en": "Bashair University Teaching Hospital, Emergency Maternity Unit (مستشفى بشائر الجامعي)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -124673,7 +124673,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 15.6784,
     "lng": 32.4731,
     "name": {
-      "en": "Al-Nau Teaching Hospital — Emergency Obstetrics & Maternity (مستشفى النو التعليمي بأم درمان)"
+      "en": "Al-Nau Teaching Hospital, Emergency Obstetrics & Maternity (مستشفى النو التعليمي بأم درمان)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -124781,7 +124781,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -17.8136,
     "lng": 31.0219,
     "name": {
-      "en": "Friendship Bench Zimbabwe — Head Office & Women’s Safe Haven (Chigaro Cheushamwari)"
+      "en": "Friendship Bench Zimbabwe, Head Office & Women’s Safe Haven (Chigaro Cheushamwari)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -124790,14 +124790,14 @@ export const WORLD_CENTERS_DIRECTORY = [
     "emergencyHotline": "999 / 575",
     "email": "info@friendshipbench.io",
     "website": "https://www.friendshipbenchzimbabwe.org",
-    "openHours": "Mon–Fri 09:00–16:00",
+    "openHours": "Mon, Fri 09:00-16:00",
     "address": {
       "en": "4 Weale Road, Milton Park, Harare, Zimbabwe"
     },
     "services": {
       "en": [
         "Women’s Safe Haven / Support Center",
-        "Hours: Mon–Fri 09:00–16:00",
+        "Hours: Mon, Fri 09:00-16:00",
         "Call ahead to confirm shelter availability, intake hours, and current services."
       ]
     },
@@ -124812,7 +124812,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -17.7912,
     "lng": 31.0364,
     "name": {
-      "en": "Friendship Bench Hub — Avondale Women’s Safe Haven & Community Center"
+      "en": "Friendship Bench Hub, Avondale Women’s Safe Haven & Community Center"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -124821,14 +124821,14 @@ export const WORLD_CENTERS_DIRECTORY = [
     "emergencyHotline": "999 / 575",
     "email": "thehub@friendshipbench.org",
     "website": "https://www.friendshipbenchzimbabwe.org",
-    "openHours": "Mon–Fri 08:30–16:00",
+    "openHours": "Mon, Fri 08:30-16:00",
     "address": {
       "en": "9 Avon Rise Road, Avondale, Harare, Zimbabwe"
     },
     "services": {
       "en": [
         "Women’s Safe Haven / Support Center",
-        "Hours: Mon–Fri 08:30–16:00",
+        "Hours: Mon, Fri 08:30-16:00",
         "Call ahead to confirm shelter availability, intake hours, and current services."
       ]
     },
@@ -124843,7 +124843,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -17.8594,
     "lng": 31.0389,
     "name": {
-      "en": "Friendship Bench — Mbare Polyclinic Flagship Safe Haven (Ambuya Utano)"
+      "en": "Friendship Bench, Mbare Polyclinic Flagship Safe Haven (Ambuya Utano)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -124852,14 +124852,14 @@ export const WORLD_CENTERS_DIRECTORY = [
     "emergencyHotline": "999 / 575",
     "email": "info@friendshipbench.io",
     "website": "https://www.asranetwork.org/srr-series/zimbabwe-friendship-bench",
-    "openHours": "Mon–Fri 07:30–16:00",
+    "openHours": "Mon, Fri 07:30-16:00",
     "address": {
       "en": "Mbare Polyclinic, Cnr Remembrance Drive & Chaminuka Street, Mbare, Harare, Zimbabwe"
     },
     "services": {
       "en": [
         "Women’s Safe Haven / Support Center",
-        "Hours: Mon–Fri 07:30–16:00",
+        "Hours: Mon, Fri 07:30-16:00",
         "Call ahead to confirm shelter availability, intake hours, and current services."
       ]
     },
@@ -124874,7 +124874,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -17.8548,
     "lng": 31.0352,
     "name": {
-      "en": "Friendship Bench — Matapi Satellite Clinic & Mbare Hostels Safe Haven"
+      "en": "Friendship Bench, Matapi Satellite Clinic & Mbare Hostels Safe Haven"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -124883,14 +124883,14 @@ export const WORLD_CENTERS_DIRECTORY = [
     "emergencyHotline": "999 / 575",
     "email": "info@friendshipbench.io",
     "website": "https://www.friendshipbenchzimbabwe.org",
-    "openHours": "Mon–Fri 07:30–16:00",
+    "openHours": "Mon, Fri 07:30-16:00",
     "address": {
       "en": "Matapi Satellite Clinic & Mbare Hostels, Cripps Road / Pazarangu Avenue, Mbare, Harare, Zimbabwe"
     },
     "services": {
       "en": [
         "Women’s Safe Haven / Support Center",
-        "Hours: Mon–Fri 07:30–16:00",
+        "Hours: Mon, Fri 07:30-16:00",
         "Call ahead to confirm shelter availability, intake hours, and current services."
       ]
     },
@@ -124905,7 +124905,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -17.8825,
     "lng": 30.9854,
     "name": {
-      "en": "Friendship Bench — Highfield Polyclinic Women’s Safe Haven"
+      "en": "Friendship Bench, Highfield Polyclinic Women’s Safe Haven"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -124913,14 +124913,14 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "",
     "emergencyHotline": "999 / 575",
     "website": "https://www.friendshipbenchzimbabwe.org",
-    "openHours": "Mon–Fri 07:30–16:00",
+    "openHours": "Mon, Fri 07:30-16:00",
     "address": {
       "en": "Highfield Polyclinic, Mangwende Drive East, Old Highfield, Harare, Zimbabwe"
     },
     "services": {
       "en": [
         "Women’s Safe Haven / Support Center",
-        "Hours: Mon–Fri 07:30–16:00",
+        "Hours: Mon, Fri 07:30-16:00",
         "Call ahead to confirm shelter availability, intake hours, and current services."
       ]
     },
@@ -124935,7 +124935,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -17.8582,
     "lng": 30.9681,
     "name": {
-      "en": "Friendship Bench — Kambuzuma Polyclinic Women’s Safe Haven"
+      "en": "Friendship Bench, Kambuzuma Polyclinic Women’s Safe Haven"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -124943,14 +124943,14 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "",
     "emergencyHotline": "999 / 575",
     "website": "https://www.friendshipbenchzimbabwe.org",
-    "openHours": "Mon–Fri 07:30–16:00",
+    "openHours": "Mon, Fri 07:30-16:00",
     "address": {
       "en": "Kambuzuma Polyclinic, Section 5, Kambuzuma, Harare, Zimbabwe"
     },
     "services": {
       "en": [
         "Women’s Safe Haven / Support Center",
-        "Hours: Mon–Fri 07:30–16:00",
+        "Hours: Mon, Fri 07:30-16:00",
         "Call ahead to confirm shelter availability, intake hours, and current services."
       ]
     },
@@ -124965,7 +124965,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -17.9114,
     "lng": 30.9462,
     "name": {
-      "en": "Friendship Bench — Glen View Polyclinic & Satellite Clinic Safe Haven"
+      "en": "Friendship Bench, Glen View Polyclinic & Satellite Clinic Safe Haven"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -124973,14 +124973,14 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "",
     "emergencyHotline": "999 / 575",
     "website": "https://www.friendshipbenchzimbabwe.org",
-    "openHours": "Mon–Fri 07:30–16:00",
+    "openHours": "Mon, Fri 07:30-16:00",
     "address": {
       "en": "Glen View Polyclinic, Glen View 3, Harare, Zimbabwe"
     },
     "services": {
       "en": [
         "Women’s Safe Haven / Support Center",
-        "Hours: Mon–Fri 07:30–16:00",
+        "Hours: Mon, Fri 07:30-16:00",
         "Call ahead to confirm shelter availability, intake hours, and current services."
       ]
     },
@@ -124995,7 +124995,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -17.8938,
     "lng": 30.9288,
     "name": {
-      "en": "Friendship Bench — Budiriro Polyclinic & Satellite Clinic Safe Haven"
+      "en": "Friendship Bench, Budiriro Polyclinic & Satellite Clinic Safe Haven"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125003,14 +125003,14 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "",
     "emergencyHotline": "999 / 575",
     "website": "https://www.friendshipbenchzimbabwe.org",
-    "openHours": "Mon–Fri 07:30–16:00",
+    "openHours": "Mon, Fri 07:30-16:00",
     "address": {
       "en": "Budiriro Polyclinic, Budiriro 1, Harare, Zimbabwe"
     },
     "services": {
       "en": [
         "Women’s Safe Haven / Support Center",
-        "Hours: Mon–Fri 07:30–16:00",
+        "Hours: Mon, Fri 07:30-16:00",
         "Call ahead to confirm shelter availability, intake hours, and current services."
       ]
     },
@@ -125025,7 +125025,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -17.8294,
     "lng": 30.9351,
     "name": {
-      "en": "Friendship Bench — Kuwadzana Polyclinic & Satellite Clinic Safe Haven"
+      "en": "Friendship Bench, Kuwadzana Polyclinic & Satellite Clinic Safe Haven"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125033,14 +125033,14 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "",
     "emergencyHotline": "999 / 575",
     "website": "https://www.friendshipbenchzimbabwe.org",
-    "openHours": "Mon–Fri 07:30–16:00",
+    "openHours": "Mon, Fri 07:30-16:00",
     "address": {
       "en": "Kuwadzana Polyclinic, Kuwadzana 2, Harare, Zimbabwe"
     },
     "services": {
       "en": [
         "Women’s Safe Haven / Support Center",
-        "Hours: Mon–Fri 07:30–16:00",
+        "Hours: Mon, Fri 07:30-16:00",
         "Call ahead to confirm shelter availability, intake hours, and current services."
       ]
     },
@@ -125055,7 +125055,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -17.8664,
     "lng": 30.9312,
     "name": {
-      "en": "Friendship Bench — Mufakose Polyclinic Women’s Safe Haven"
+      "en": "Friendship Bench, Mufakose Polyclinic Women’s Safe Haven"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125063,14 +125063,14 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "",
     "emergencyHotline": "999 / 575",
     "website": "https://www.friendshipbenchzimbabwe.org",
-    "openHours": "Mon–Fri 07:30–16:00",
+    "openHours": "Mon, Fri 07:30-16:00",
     "address": {
       "en": "Mufakose Polyclinic, Mufakose, Harare, Zimbabwe"
     },
     "services": {
       "en": [
         "Women’s Safe Haven / Support Center",
-        "Hours: Mon–Fri 07:30–16:00",
+        "Hours: Mon, Fri 07:30-16:00",
         "Call ahead to confirm shelter availability, intake hours, and current services."
       ]
     },
@@ -125085,7 +125085,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -17.8342,
     "lng": 31.1895,
     "name": {
-      "en": "Friendship Bench — Mabvuku Polyclinic & Tafara FHS Women’s Safe Haven"
+      "en": "Friendship Bench, Mabvuku Polyclinic & Tafara FHS Women’s Safe Haven"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125093,14 +125093,14 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "",
     "emergencyHotline": "999 / 575",
     "website": "https://www.friendshipbenchzimbabwe.org",
-    "openHours": "Mon–Fri 07:30–16:00",
+    "openHours": "Mon, Fri 07:30-16:00",
     "address": {
       "en": "Mabvuku Polyclinic & Tafara Family Health Service, Mabvuku, Harare, Zimbabwe"
     },
     "services": {
       "en": [
         "Women’s Safe Haven / Support Center",
-        "Hours: Mon–Fri 07:30–16:00",
+        "Hours: Mon, Fri 07:30-16:00",
         "Call ahead to confirm shelter availability, intake hours, and current services."
       ]
     },
@@ -125115,7 +125115,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -17.6845,
     "lng": 31.1182,
     "name": {
-      "en": "Friendship Bench — Hatcliffe Polyclinic Women’s Safe Haven"
+      "en": "Friendship Bench, Hatcliffe Polyclinic Women’s Safe Haven"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125123,14 +125123,14 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "",
     "emergencyHotline": "999 / 575",
     "website": "https://www.friendshipbenchzimbabwe.org",
-    "openHours": "Mon–Fri 07:30–16:00",
+    "openHours": "Mon, Fri 07:30-16:00",
     "address": {
       "en": "Hatcliffe Polyclinic, Hatcliffe, Borrowdale North, Harare, Zimbabwe"
     },
     "services": {
       "en": [
         "Women’s Safe Haven / Support Center",
-        "Hours: Mon–Fri 07:30–16:00",
+        "Hours: Mon, Fri 07:30-16:00",
         "Call ahead to confirm shelter availability, intake hours, and current services."
       ]
     },
@@ -125145,7 +125145,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -17.8358,
     "lng": 30.9852,
     "name": {
-      "en": "Friendship Bench — Warren Park Polyclinic Women’s Safe Haven"
+      "en": "Friendship Bench, Warren Park Polyclinic Women’s Safe Haven"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125153,14 +125153,14 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "",
     "emergencyHotline": "999 / 575",
     "website": "https://www.friendshipbenchzimbabwe.org",
-    "openHours": "Mon–Fri 07:30–16:00",
+    "openHours": "Mon, Fri 07:30-16:00",
     "address": {
       "en": "Warren Park Polyclinic, Warren Park 1, Harare, Zimbabwe"
     },
     "services": {
       "en": [
         "Women’s Safe Haven / Support Center",
-        "Hours: Mon–Fri 07:30–16:00",
+        "Hours: Mon, Fri 07:30-16:00",
         "Call ahead to confirm shelter availability, intake hours, and current services."
       ]
     },
@@ -125175,7 +125175,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -17.9062,
     "lng": 30.9718,
     "name": {
-      "en": "Friendship Bench — Rutsanana Polyclinic & Glen Norah Safe Haven"
+      "en": "Friendship Bench, Rutsanana Polyclinic & Glen Norah Safe Haven"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125183,14 +125183,14 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "",
     "emergencyHotline": "999 / 575",
     "website": "https://www.friendshipbenchzimbabwe.org",
-    "openHours": "Mon–Fri 07:30–16:00",
+    "openHours": "Mon, Fri 07:30-16:00",
     "address": {
       "en": "Rutsanana Polyclinic & Glen Norah Satellite Clinic, Glen Norah, Harare, Zimbabwe"
     },
     "services": {
       "en": [
         "Women’s Safe Haven / Support Center",
-        "Hours: Mon–Fri 07:30–16:00",
+        "Hours: Mon, Fri 07:30-16:00",
         "Call ahead to confirm shelter availability, intake hours, and current services."
       ]
     },
@@ -125205,7 +125205,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -17.8012,
     "lng": 30.9324,
     "name": {
-      "en": "Friendship Bench — Rujeko DZ Polyclinic Women’s Safe Haven"
+      "en": "Friendship Bench, Rujeko DZ Polyclinic Women’s Safe Haven"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125213,14 +125213,14 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "",
     "emergencyHotline": "999 / 575",
     "website": "https://www.friendshipbenchzimbabwe.org",
-    "openHours": "Mon–Fri 07:30–16:00",
+    "openHours": "Mon, Fri 07:30-16:00",
     "address": {
       "en": "Rujeko Dzivarasekwa Polyclinic, Dzivarasekwa, Harare, Zimbabwe"
     },
     "services": {
       "en": [
         "Women’s Safe Haven / Support Center",
-        "Hours: Mon–Fri 07:30–16:00",
+        "Hours: Mon, Fri 07:30-16:00",
         "Call ahead to confirm shelter availability, intake hours, and current services."
       ]
     },
@@ -125235,7 +125235,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -17.8685,
     "lng": 31.0764,
     "name": {
-      "en": "Friendship Bench — Hatfield Polyclinic & Braeside FHS Safe Haven"
+      "en": "Friendship Bench, Hatfield Polyclinic & Braeside FHS Safe Haven"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125243,14 +125243,14 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "",
     "emergencyHotline": "999 / 575",
     "website": "https://www.friendshipbenchzimbabwe.org",
-    "openHours": "Mon–Fri 07:30–16:00",
+    "openHours": "Mon, Fri 07:30-16:00",
     "address": {
       "en": "Hatfield Polyclinic & Braeside Family Health Service, Elgin Road, Hatfield, Harare, Zimbabwe"
     },
     "services": {
       "en": [
         "Women’s Safe Haven / Support Center",
-        "Hours: Mon–Fri 07:30–16:00",
+        "Hours: Mon, Fri 07:30-16:00",
         "Call ahead to confirm shelter availability, intake hours, and current services."
       ]
     },
@@ -125265,7 +125265,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -18.0064,
     "lng": 31.0668,
     "name": {
-      "en": "Friendship Bench — Chitungwiza (Seke North, Seke South, Zengeza & St. Mary’s Clinics)"
+      "en": "Friendship Bench, Chitungwiza (Seke North, Seke South, Zengeza & St. Mary’s Clinics)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125273,14 +125273,14 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "",
     "emergencyHotline": "999 / 575",
     "website": "https://www.friendshipbenchzimbabwe.org",
-    "openHours": "Mon–Fri 07:30–16:00",
+    "openHours": "Mon, Fri 07:30-16:00",
     "address": {
       "en": "Zengeza Clinic, Seke North Clinic, Seke South Clinic & St. Mary’s Clinic, Chitungwiza, Zimbabwe"
     },
     "services": {
       "en": [
         "Women’s Safe Haven / Support Center",
-        "Hours: Mon–Fri 07:30–16:00",
+        "Hours: Mon, Fri 07:30-16:00",
         "Call ahead to confirm shelter availability, intake hours, and current services."
       ]
     },
@@ -125295,7 +125295,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -20.1558,
     "lng": 28.5832,
     "name": {
-      "en": "Friendship Bench — Bulawayo Hub & Nkulumane Clinic Women’s Safe Haven"
+      "en": "Friendship Bench, Bulawayo Hub & Nkulumane Clinic Women’s Safe Haven"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125303,14 +125303,14 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "",
     "emergencyHotline": "999 / 575",
     "website": "https://www.friendshipbenchzimbabwe.org",
-    "openHours": "Mon–Fri 08:00–16:00",
+    "openHours": "Mon, Fri 08:00-16:00",
     "address": {
       "en": "Bulawayo Municipal Building, Tower Block, 1st Floor, Room 117 & Nkulumane Clinic, Bulawayo, Zimbabwe"
     },
     "services": {
       "en": [
         "Women’s Safe Haven / Support Center",
-        "Hours: Mon–Fri 08:00–16:00",
+        "Hours: Mon, Fri 08:00-16:00",
         "Call ahead to confirm shelter availability, intake hours, and current services."
       ]
     },
@@ -125325,7 +125325,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -19.4582,
     "lng": 29.7824,
     "name": {
-      "en": "Friendship Bench — Gweru (Mkoba, Mtapa & Senga Polyclinics) Women’s Safe Haven"
+      "en": "Friendship Bench, Gweru (Mkoba, Mtapa & Senga Polyclinics) Women’s Safe Haven"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125333,14 +125333,14 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "",
     "emergencyHotline": "999 / 575",
     "website": "https://www.friendshipbenchzimbabwe.org",
-    "openHours": "Mon–Fri 07:30–16:00",
+    "openHours": "Mon, Fri 07:30-16:00",
     "address": {
       "en": "Mkoba Polyclinic, Mkoba 1 FHS, Mtapa Polyclinic & Senga Polyclinic, Gweru, Midlands, Zimbabwe"
     },
     "services": {
       "en": [
         "Women’s Safe Haven / Support Center",
-        "Hours: Mon–Fri 07:30–16:00",
+        "Hours: Mon, Fri 07:30-16:00",
         "Call ahead to confirm shelter availability, intake hours, and current services."
       ]
     },
@@ -125355,7 +125355,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -18.9834,
     "lng": 32.6542,
     "name": {
-      "en": "Friendship Bench — Mutare (Sakubva, Chikanga & Dangamvura Clinics) Women’s Safe Haven"
+      "en": "Friendship Bench, Mutare (Sakubva, Chikanga & Dangamvura Clinics) Women’s Safe Haven"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125363,14 +125363,14 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "",
     "emergencyHotline": "999 / 575",
     "website": "https://www.friendshipbenchzimbabwe.org",
-    "openHours": "Mon–Fri 07:30–16:00",
+    "openHours": "Mon, Fri 07:30-16:00",
     "address": {
       "en": "Sakubva Clinic, Chikanga Clinic, Dangamvura Clinic & Mutare City Clinic, Mutare, Manicaland, Zimbabwe"
     },
     "services": {
       "en": [
         "Women’s Safe Haven / Support Center",
-        "Hours: Mon–Fri 07:30–16:00",
+        "Hours: Mon, Fri 07:30-16:00",
         "Call ahead to confirm shelter availability, intake hours, and current services."
       ]
     },
@@ -125385,7 +125385,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -2.5398,
     "lng": 28.8622,
     "name": {
-      "en": "Maison Dorcas (Fondation Panzi — Transitional Care & Safe Haven Center, Bukavu)"
+      "en": "Maison Dorcas (Fondation Panzi, Transitional Care & Safe Haven Center, Bukavu)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125413,7 +125413,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -2.5412,
     "lng": 28.8635,
     "name": {
-      "en": "City of Joy — Women’s Transformational Sanctuary & Safe Haven (V-Day / Fondation Panzi, Bukavu)"
+      "en": "City of Joy, Women’s Transformational Sanctuary & Safe Haven (V-Day / Fondation Panzi, Bukavu)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125441,7 +125441,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -2.5389,
     "lng": 28.8608,
     "name": {
-      "en": "Hôpital Général de Référence de Panzi — One-Stop Center VBG & Fistula Care (Bukavu)"
+      "en": "Hôpital Général de Référence de Panzi, One-Stop Center VBG & Fistula Care (Bukavu)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -125552,7 +125552,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -3.3958,
     "lng": 29.1378,
     "name": {
-      "en": "Clinique Juridique & Antenne Fondation Panzi — Uvira & Kamituga (Sud-Kivu)"
+      "en": "Clinique Juridique & Antenne Fondation Panzi, Uvira & Kamituga (Sud-Kivu)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125606,7 +125606,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -5.9482,
     "lng": 29.1955,
     "name": {
-      "en": "Cellule d’Écoute APEF (Association pour la Promotion et l’Éveil de la Femme) — Kalemie"
+      "en": "Cellule d’Écoute APEF (Association pour la Promotion et l’Éveil de la Femme), Kalemie"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125633,7 +125633,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -5.9398,
     "lng": 29.1982,
     "name": {
-      "en": "Centre d’Écoute de la CDJP — Maison de la Femme de Kalemie"
+      "en": "Centre d’Écoute de la CDJP, Maison de la Femme de Kalemie"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125660,7 +125660,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -5.9345,
     "lng": 29.189,
     "name": {
-      "en": "Bureau d’Écoute de SAFEKA — Quartier DAV / CS Afia Bora (Kalemie)"
+      "en": "Bureau d’Écoute de SAFEKA, Quartier DAV / CS Afia Bora (Kalemie)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125687,7 +125687,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -5.941,
     "lng": 29.1995,
     "name": {
-      "en": "Bureau d’Écoute AIDES — Avenue Lumumba, Kalemie"
+      "en": "Bureau d’Écoute AIDES, Avenue Lumumba, Kalemie"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125714,7 +125714,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -5.926,
     "lng": 29.1815,
     "name": {
-      "en": "Cellule d’Écoute OCB MAPENDO — Centre de Santé Kalunga (Quartier Abattoir, Kalemie)"
+      "en": "Cellule d’Écoute OCB MAPENDO, Centre de Santé Kalunga (Quartier Abattoir, Kalemie)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125741,7 +125741,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -5.821,
     "lng": 29.242,
     "name": {
-      "en": "Cellule d’Écoute OCB WAMAMA TUENDE MBELE — Tabac Congo (ZS Nyemba / Kalemie)"
+      "en": "Cellule d’Écoute OCB WAMAMA TUENDE MBELE, Tabac Congo (ZS Nyemba / Kalemie)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125768,7 +125768,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -5.953,
     "lng": 29.176,
     "name": {
-      "en": "OBC FFAD (Femmes de Fatuma en Action pour le Développement) — AS Fatuma (Appui IMC)"
+      "en": "OBC FFAD (Femmes de Fatuma en Action pour le Développement), AS Fatuma (Appui IMC)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125795,7 +125795,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -5.961,
     "lng": 29.168,
     "name": {
-      "en": "OBC MALISAWA de l’AS Lwanika (avec l’appui de IMC) — Kalemie"
+      "en": "OBC MALISAWA de l’AS Lwanika (avec l’appui de IMC), Kalemie"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125822,7 +125822,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -5.918,
     "lng": 29.172,
     "name": {
-      "en": "OBC MAENDELEO de l’AS Katibili (avec l’appui de IMC) — Kalemie"
+      "en": "OBC MAENDELEO de l’AS Katibili (avec l’appui de IMC), Kalemie"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125849,7 +125849,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -5.972,
     "lng": 29.159,
     "name": {
-      "en": "OBC UMOJA NI NGUVU de l’AS Mulembwe (avec l’appui de IMC) — Kalemie"
+      "en": "OBC UMOJA NI NGUVU de l’AS Mulembwe (avec l’appui de IMC), Kalemie"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125876,7 +125876,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -5.931,
     "lng": 29.165,
     "name": {
-      "en": "OBC UPENDO de l’AS Kawama (avec l’appui de IMC) — Kalemie"
+      "en": "OBC UPENDO de l’AS Kawama (avec l’appui de IMC), Kalemie"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125903,7 +125903,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -5.968,
     "lng": 29.182,
     "name": {
-      "en": "OBC TUUNGANE de l’AS Mulange (avec l’appui de IMC) — Kalemie"
+      "en": "OBC TUUNGANE de l’AS Mulange (avec l’appui de IMC), Kalemie"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125930,7 +125930,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -5.984,
     "lng": 29.142,
     "name": {
-      "en": "OBC TUPENDANE WA MAMA & Centre d’Écoute OCB Tupendane — Village Kasanga Nyemba (Kalemie)"
+      "en": "OBC TUPENDANE WA MAMA & Centre d’Écoute OCB Tupendane, Village Kasanga Nyemba (Kalemie)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125957,7 +125957,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -5.944,
     "lng": 29.179,
     "name": {
-      "en": "OBC TUENDELEE de l’AS Kifungo (avec l’appui de IMC) — Kalemie"
+      "en": "OBC TUENDELEE de l’AS Kifungo (avec l’appui de IMC), Kalemie"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -125984,7 +125984,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -5.9362,
     "lng": 29.1912,
     "name": {
-      "en": "Point d’Écoute AVREO — Quartier DAV, Avenue Kamina N° 15 (Kalemie)"
+      "en": "Point d’Écoute AVREO, Quartier DAV, Avenue Kamina N° 15 (Kalemie)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -126011,7 +126011,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -5.992,
     "lng": 29.115,
     "name": {
-      "en": "Cellule d’Écoute OCB AMKENI WA MAMA — Village Nyemba (Conseillère Communautaire)"
+      "en": "Cellule d’Écoute OCB AMKENI WA MAMA, Village Nyemba (Conseillère Communautaire)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -126038,7 +126038,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -5.9432,
     "lng": 29.1934,
     "name": {
-      "en": "Point d’Écoute de l’ONG Enfant Avenir — Kalemie"
+      "en": "Point d’Écoute de l’ONG Enfant Avenir, Kalemie"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -126065,7 +126065,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -5.938,
     "lng": 29.1865,
     "name": {
-      "en": "Bureau d’Écoute de VAS Mondiale — Quartier Joseph, Kalemie"
+      "en": "Bureau d’Écoute de VAS Mondiale, Quartier Joseph, Kalemie"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -126092,7 +126092,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -5.9295,
     "lng": 29.184,
     "name": {
-      "en": "Bureau d’Écoute ADLVOR — Quartier Filtisaf / Kitchanga, Commune de Lukuga (Kalemie)"
+      "en": "Bureau d’Écoute ADLVOR, Quartier Filtisaf / Kitchanga, Commune de Lukuga (Kalemie)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -126146,7 +126146,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -5.915,
     "lng": 29.178,
     "name": {
-      "en": "Aire de Santé Undugu — Zone de Santé de Nyemba (Kalemie / Tanganyika)"
+      "en": "Aire de Santé Undugu, Zone de Santé de Nyemba (Kalemie / Tanganyika)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -126200,7 +126200,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -5.975,
     "lng": 29.045,
     "name": {
-      "en": "Centre d’Écoute OCB Umoja wa Mama — Village Mayi Baridi (ZS Nyemba)"
+      "en": "Centre d’Écoute OCB Umoja wa Mama, Village Mayi Baridi (ZS Nyemba)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -126227,7 +126227,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -5.988,
     "lng": 29.088,
     "name": {
-      "en": "Points d’Écoute AVREO — Aire de Santé de Muleka & CS de Nyemba"
+      "en": "Points d’Écoute AVREO, Aire de Santé de Muleka & CS de Nyemba"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -126254,7 +126254,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -6.0525,
     "lng": 26.9142,
     "name": {
-      "en": "Cellules d’Écoute APEF, ONG SAFEKA, TPO RDC & Point d’Écoute COUD — Cité de Kabalo"
+      "en": "Cellules d’Écoute APEF, ONG SAFEKA, TPO RDC & Point d’Écoute COUD, Cité de Kabalo"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -126281,7 +126281,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -6.0548,
     "lng": 26.9165,
     "name": {
-      "en": "CS Lukundula (HGR Kabalo), CS Katutu, CS Kasu & CS Pongo — Cité de Kabalo"
+      "en": "CS Lukundula (HGR Kabalo), CS Katutu, CS Kasu & CS Pongo, Cité de Kabalo"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -126308,7 +126308,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -7.3342,
     "lng": 28.0145,
     "name": {
-      "en": "Association MAJAGUSI, Point d’Écoute AVREO & Cellule d’Écoute OCB Bwimi bwa Lolo — Cité de Kiambi"
+      "en": "Association MAJAGUSI, Point d’Écoute AVREO & Cellule d’Écoute OCB Bwimi bwa Lolo, Cité de Kiambi"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -126335,7 +126335,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -6.7542,
     "lng": 26.9485,
     "name": {
-      "en": "OBC AUKA & OBC KIPENDANO — Cité d’Ankoro (Tanganyika)"
+      "en": "OBC AUKA & OBC KIPENDANO, Cité d’Ankoro (Tanganyika)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -126470,7 +126470,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -1.6742,
     "lng": 29.2285,
     "name": {
-      "en": "ActionAid Espace Sûr, DFJ (Dynamique des Femmes Juristes), MIDEFEHOPS & Point d’Écoute FDA — Goma"
+      "en": "ActionAid Espace Sûr, DFJ (Dynamique des Femmes Juristes), MIDEFEHOPS & Point d’Écoute FDA, Goma"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -126605,7 +126605,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -1.1325,
     "lng": 29.0295,
     "name": {
-      "en": "Cliniques Tumaini Mweso & Kitshanga (MSF-H), HGR Mweso, HEAL Africa, DFJ & IRC — ZS Mweso"
+      "en": "Cliniques Tumaini Mweso & Kitshanga (MSF-H), HGR Mweso, HEAL Africa, DFJ & IRC, ZS Mweso"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -126686,7 +126686,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -0.6025,
     "lng": 29.1745,
     "name": {
-      "en": "HGR de Kayna, Réseau PAP-RDC (Kirumba, Kanyabayonga, Kasando) & DanChurchAid — ZS Kayna (Lubero)"
+      "en": "HGR de Kayna, Réseau PAP-RDC (Kirumba, Kanyabayonga, Kasando) & DanChurchAid, ZS Kayna (Lubero)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -126740,7 +126740,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 0.042,
     "lng": 29.152,
     "name": {
-      "en": "Réseau SAFDF (Solidarité des Associations Féminines pour les Droits des Femmes) — Zone de Santé de Biena"
+      "en": "Réseau SAFDF (Solidarité des Associations Féminines pour les Droits des Femmes), Zone de Santé de Biena"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -126823,7 +126823,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 1.5594,
     "lng": 30.2522,
     "name": {
-      "en": "SOFEPADI Bunia, Maisons d’Écoute CICR & Espaces Protecteurs (Education Cannot Wait / FOMI) — Ituri"
+      "en": "SOFEPADI Bunia, Maisons d’Écoute CICR & Espaces Protecteurs (Education Cannot Wait / FOMI), Ituri"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -126878,7 +126878,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 13.5186,
     "lng": 2.1154,
     "name": {
-      "en": "Guichet Unique de Niamey — HCR Niger (Service d’Assistance aux Victimes de VBG & Protection)"
+      "en": "Guichet Unique de Niamey, HCR Niger (Service d’Assistance aux Victimes de VBG & Protection)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -126891,7 +126891,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "services": {
       "en": [
         "Women’s Safe Haven / Support Center",
-        "Hours: Mon–Thu 08:00–13:00 & 14:00–17:30; Fri 08:00–14:00",
+        "Hours: Mon, Thu 08:00-13:00 & 14:00-17:30; Fri 08:00-14:00",
         "Call ahead to confirm shelter availability, intake hours, and current services."
       ]
     },
@@ -126899,7 +126899,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Guichet Unique du HCR, Niamey, Niger."
     },
     "website": "https://help.unhcr.org/niger/ou-chercher-de-laide/",
-    "openHours": "Mon–Thu 08:00–13:00 & 14:00–17:30; Fri 08:00–14:00"
+    "openHours": "Mon, Thu 08:00-13:00 & 14:00-17:30; Fri 08:00-14:00"
   },
   {
     "id": "niger-unhcr-agadez-etm",
@@ -126908,7 +126908,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 16.9736,
     "lng": 7.9864,
     "name": {
-      "en": "Sous-Délégation du HCR à Agadez & Centre de Transit d’Urgence (ETM) — Protection VBG"
+      "en": "Sous-Délégation du HCR à Agadez & Centre de Transit d’Urgence (ETM), Protection VBG"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -127020,7 +127020,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 14.2071,
     "lng": 1.4542,
     "name": {
-      "en": "Antennes du HCR à Tillabéri, Ouallam, Abala & Ayorou — Protection des Femmes & Assistance VBG"
+      "en": "Antennes du HCR à Tillabéri, Ouallam, Abala & Ayorou, Protection des Femmes & Assistance VBG"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -127048,7 +127048,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -4.4192,
     "lng": 15.2918,
     "name": {
-      "en": "Centre Hospitalier Mère et Enfant Monkole (CHME Monkole — Mother & Child Hospital, Kinshasa)"
+      "en": "Centre Hospitalier Mère et Enfant Monkole (CHME Monkole, Mother & Child Hospital, Kinshasa)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -127076,7 +127076,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -4.3875,
     "lng": 15.3942,
     "name": {
-      "en": "Hôpital Biamba Marie Mutombo (HBMM — Masina, Kinshasa)"
+      "en": "Hôpital Biamba Marie Mutombo (HBMM, Masina, Kinshasa)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -127103,7 +127103,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -4.4178,
     "lng": 15.3065,
     "name": {
-      "en": "Cliniques Universitaires de Kinshasa (CUK — Département de Gynécologie-Obstétrique)"
+      "en": "Cliniques Universitaires de Kinshasa (CUK, Département de Gynécologie-Obstétrique)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -127157,7 +127157,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -4.3115,
     "lng": 15.2762,
     "name": {
-      "en": "Clinique Ngaliema (Service de Gynécologie-Obstétrique — Gombe, Kinshasa)"
+      "en": "Clinique Ngaliema (Service de Gynécologie-Obstétrique, Gombe, Kinshasa)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -127185,7 +127185,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -4.3512,
     "lng": 15.3395,
     "name": {
-      "en": "Hôpital Saint-Joseph de Kinshasa (Maternité & Centre Fistule — Limete)"
+      "en": "Hôpital Saint-Joseph de Kinshasa (Maternité & Centre Fistule, Limete)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -127213,7 +127213,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -4.3318,
     "lng": 15.2712,
     "name": {
-      "en": "Centre Hospitalier Nganda (Maternité, Gynécologie & Oncologie Féminine — Kintambo, Kinshasa)"
+      "en": "Centre Hospitalier Nganda (Maternité, Gynécologie & Oncologie Féminine, Kintambo, Kinshasa)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -127406,7 +127406,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -11.6645,
     "lng": 27.4882,
     "name": {
-      "en": "Hôpital Provincial Général de Référence Jason Sendwe (Maternité — Lubumbashi)"
+      "en": "Hôpital Provincial Général de Référence Jason Sendwe (Maternité, Lubumbashi)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -127433,7 +127433,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -5.1325,
     "lng": 15.0592,
     "name": {
-      "en": "Hôpital Saint-Luc de Kisantu (Hôpital Général de Référence — Kongo Central)"
+      "en": "Hôpital Saint-Luc de Kisantu (Hôpital Général de Référence, Kongo Central)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -127515,7 +127515,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -4.2185,
     "lng": 15.2915,
     "name": {
-      "en": "Hôpital de Référence de Talangaï (Hôpital de Base de Talangaï — Brazzaville)"
+      "en": "Hôpital de Référence de Talangaï (Hôpital de Base de Talangaï, Brazzaville)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -127542,7 +127542,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -4.2835,
     "lng": 15.2442,
     "name": {
-      "en": "Hôpital de Base de Makélékélé (Maternité — Brazzaville)"
+      "en": "Hôpital de Base de Makélékélé (Maternité, Brazzaville)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -127569,7 +127569,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -4.7562,
     "lng": 11.8595,
     "name": {
-      "en": "Hôpital Général de Loandjili (Maternité & Gynécologie — Pointe-Noire)"
+      "en": "Hôpital Général de Loandjili (Maternité & Gynécologie, Pointe-Noire)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -127596,7 +127596,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -4.7885,
     "lng": 11.8842,
     "name": {
-      "en": "Hôpital de Base de Tié-Tié (Maternité — Pointe-Noire)"
+      "en": "Hôpital de Base de Tié-Tié (Maternité, Pointe-Noire)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -127623,7 +127623,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -4.1983,
     "lng": 12.6666,
     "name": {
-      "en": "Hôpital Général de Dolisie & Hôpital de Base de Dolisie (Maternité — Niari)"
+      "en": "Hôpital Général de Dolisie & Hôpital de Base de Dolisie (Maternité, Niari)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -127704,7 +127704,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 1.618,
     "lng": 18.0598,
     "name": {
-      "en": "Hôpital de Référence d’Impfondo (Maternité — Département de la Likouala)"
+      "en": "Hôpital de Référence d’Impfondo (Maternité, Département de la Likouala)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -127758,7 +127758,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 4.8725,
     "lng": 31.5642,
     "name": {
-      "en": "Hope Restoration South Sudan (HRSS) — Women’s Protection & Safe Haven (Juba)"
+      "en": "Hope Restoration South Sudan (HRSS), Women’s Protection & Safe Haven (Juba)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -127844,7 +127844,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 4.8642,
     "lng": 31.5918,
     "name": {
-      "en": "Women Empowerment for Reconciliation & Development (WERD — Juba)"
+      "en": "Women Empowerment for Reconciliation & Development (WERD, Juba)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -127928,7 +127928,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 4.8685,
     "lng": 31.5695,
     "name": {
-      "en": "Safer Women’s Initiative (SWI — Block 8, Juba)"
+      "en": "Safer Women’s Initiative (SWI, Block 8, Juba)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -127955,7 +127955,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 4.8548,
     "lng": 31.5845,
     "name": {
-      "en": "The Rescue Initiative South Sudan (TRI-SS — Juba)"
+      "en": "The Rescue Initiative South Sudan (TRI-SS, Juba)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -128126,7 +128126,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 4.8665,
     "lng": 31.5985,
     "name": {
-      "en": "Vision For Humanity South Sudan (VFH-SS — 24/7 Women & Humanitarian Support, Juba)"
+      "en": "Vision For Humanity South Sudan (VFH-SS, 24/7 Women & Humanitarian Support, Juba)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -128185,7 +128185,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 7.7058,
     "lng": 27.9942,
     "name": {
-      "en": "Women Development Group South Sudan (WDG — Wau)"
+      "en": "Women Development Group South Sudan (WDG, Wau)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -128243,7 +128243,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 8.7681,
     "lng": 27.3998,
     "name": {
-      "en": "Aweil Civil Hospital (Aweil State Hospital — MSF-Supported Maternity & Pediatric Wing)"
+      "en": "Aweil Civil Hospital (Aweil State Hospital, MSF-Supported Maternity & Pediatric Wing)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -128270,7 +128270,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 9.2333,
     "lng": 29.8333,
     "name": {
-      "en": "Bentiu Civil Hospital (Bentiu State Hospital & MSF Camp Hospital — Unity State)"
+      "en": "Bentiu Civil Hospital (Bentiu State Hospital & MSF Camp Hospital, Unity State)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -128517,9 +128517,9 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "The Hague",
     "website": "https://gnws.org/about-us/who-we-are/",
     "names": {
-      "en": "GNWS Foundation HQ & Valente (Dutch Network of Women’s Shelters / Lila.help) — The Hague",
-      "nl": "Stichting GNWS & Valente (Landelijk Netwerk Vrouwenopvang / Lila.help) — Den Haag",
-      "fr": "Fondation GNWS & Valente (Réseau Néerlandais des Maisons d’Accueil / Lila.help) — La Haye"
+      "en": "GNWS Foundation HQ & Valente (Dutch Network of Women’s Shelters / Lila.help), The Hague",
+      "nl": "Stichting GNWS & Valente (Landelijk Netwerk Vrouwenopvang / Lila.help), Den Haag",
+      "fr": "Fondation GNWS & Valente (Réseau Néerlandais des Maisons d’Accueil / Lila.help), La Haye"
     },
     "address": {
       "en": "The Hague (Den Haag) & Utrecht, Netherlands | Veilig Thuis 24/7 National Helpline: 0800-2000 | Global Directory: https://lila.help"
@@ -128534,9 +128534,9 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "GNWS Foundation HQ & Valente (Dutch Network of Women’s Shelters / Lila.help) — The Hague",
-      "nl": "Stichting GNWS & Valente (Landelijk Netwerk Vrouwenopvang / Lila.help) — Den Haag",
-      "fr": "Fondation GNWS & Valente (Réseau Néerlandais des Maisons d’Accueil / Lila.help) — La Haye"
+      "en": "GNWS Foundation HQ & Valente (Dutch Network of Women’s Shelters / Lila.help), The Hague",
+      "nl": "Stichting GNWS & Valente (Landelijk Netwerk Vrouwenopvang / Lila.help), Den Haag",
+      "fr": "Fondation GNWS & Valente (Réseau Néerlandais des Maisons d’Accueil / Lila.help), La Haye"
     },
     "regionDistrict": "The Hague, South Holland, Netherlands",
     "categoryBadge": {
@@ -128558,9 +128558,9 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Vienna",
     "website": "https://wave-network.org/",
     "names": {
-      "en": "WAVE Network (Women Against Violence Europe — GNWS European Regional Network) — Vienna",
-      "de": "WAVE Network (Women Against Violence Europe & Autonome Österreichische Frauenhäuser) — Wien",
-      "fr": "Réseau WAVE (Femmes Contre la Violence Europe — Réseau Européen GNWS) — Vienne"
+      "en": "WAVE Network (Women Against Violence Europe, GNWS European Regional Network), Vienna",
+      "de": "WAVE Network (Women Against Violence Europe & Autonome Österreichische Frauenhäuser), Wien",
+      "fr": "Réseau WAVE (Femmes Contre la Violence Europe, Réseau Européen GNWS), Vienne"
     },
     "address": {
       "en": "Bacherplatz 10/6, 1050 Vienna, Austria | Tel: +43 1 548 27 20 | Austrian 24/7 Women’s Helpline (Frauenhelpline): 0800 222 555"
@@ -128575,9 +128575,9 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "WAVE Network (Women Against Violence Europe — GNWS European Regional Network) — Vienna",
-      "de": "WAVE Network (Women Against Violence Europe & Autonome Österreichische Frauenhäuser) — Wien",
-      "fr": "Réseau WAVE (Femmes Contre la Violence Europe — Réseau Européen GNWS) — Vienne"
+      "en": "WAVE Network (Women Against Violence Europe, GNWS European Regional Network), Vienna",
+      "de": "WAVE Network (Women Against Violence Europe & Autonome Österreichische Frauenhäuser), Wien",
+      "fr": "Réseau WAVE (Femmes Contre la Violence Europe, Réseau Européen GNWS), Vienne"
     },
     "regionDistrict": "Vienna, Vienna, Austria",
     "categoryBadge": {
@@ -128599,9 +128599,9 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Taipei",
     "website": "https://shelterasia.org/",
     "names": {
-      "en": "Asian Network of Women’s Shelters (ANWS — GNWS Asia Regional Secretariat) — Taipei",
-      "zh": "亞洲婦女庇護安置網路 (ANWS 秘書處 / 勵馨基金會) — 台北",
-      "ja": "アジア女性シェルターネットワーク (ANWS — GNWSアジア地域事務局) — 台北"
+      "en": "Asian Network of Women’s Shelters (ANWS, GNWS Asia Regional Secretariat), Taipei",
+      "zh": "亞洲婦女庇護安置網路 (ANWS 秘書處 / 勵馨基金會), 台北",
+      "ja": "アジア女性シェルターネットワーク (ANWS, GNWSアジア地域事務局), 台北"
     },
     "address": {
       "en": "Xindian District, New Taipei City / Taipei, Taiwan | Tel: +886 2 8911 8595 | Taiwan 24/7 Protection Hotline: 113"
@@ -128616,9 +128616,9 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "Asian Network of Women’s Shelters (ANWS — GNWS Asia Regional Secretariat) — Taipei",
-      "zh": "亞洲婦女庇護安置網路 (ANWS 秘書處 / 勵馨基金會) — 台北",
-      "ja": "アジア女性シェルターネットワーク (ANWS — GNWSアジア地域事務局) — 台北"
+      "en": "Asian Network of Women’s Shelters (ANWS, GNWS Asia Regional Secretariat), Taipei",
+      "zh": "亞洲婦女庇護安置網路 (ANWS 秘書處 / 勵馨基金會), 台北",
+      "ja": "アジア女性シェルターネットワーク (ANWS, GNWSアジア地域事務局), 台北"
     },
     "regionDistrict": "Taipei, Taipei, Taiwan",
     "categoryBadge": {
@@ -128640,8 +128640,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Washington, D.C.",
     "website": "https://nnedv.org/",
     "names": {
-      "en": "NNEDV (National Network to End Domestic Violence & WomensLaw.org — GNWS US Hub) — Washington, D.C.",
-      "es": "Red Nacional para Terminar con la Violencia Doméstica (NNEDV y WomensLaw.org) — Washington, D.C."
+      "en": "NNEDV (National Network to End Domestic Violence & WomensLaw.org, GNWS US Hub), Washington, D.C.",
+      "es": "Red Nacional para Terminar con la Violencia Doméstica (NNEDV y WomensLaw.org), Washington, D.C."
     },
     "address": {
       "en": "1325 Massachusetts Ave NW, Suite 800, Washington, DC 20005, USA | Tel: +1 202-543-5566 | US 24/7 National DV Hotline: 1-800-799-SAFE (7233)"
@@ -128656,8 +128656,8 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "NNEDV (National Network to End Domestic Violence & WomensLaw.org — GNWS US Hub) — Washington, D.C.",
-      "es": "Red Nacional para Terminar con la Violencia Doméstica (NNEDV y WomensLaw.org) — Washington, D.C."
+      "en": "NNEDV (National Network to End Domestic Violence & WomensLaw.org, GNWS US Hub), Washington, D.C.",
+      "es": "Red Nacional para Terminar con la Violencia Doméstica (NNEDV y WomensLaw.org), Washington, D.C."
     },
     "regionDistrict": "Washington, D.C., District of Columbia, United States",
     "categoryBadge": {
@@ -128679,8 +128679,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Edmonton",
     "website": "https://acws.ca/",
     "names": {
-      "en": "Alberta Council of Women’s Shelters (ACWS — Founding Host of GNWS) — Edmonton",
-      "fr": "Conseil des Refuges pour Femmes de l’Alberta (ACWS — Fondateur du GNWS) — Edmonton"
+      "en": "Alberta Council of Women’s Shelters (ACWS, Founding Host of GNWS), Edmonton",
+      "fr": "Conseil des Refuges pour Femmes de l’Alberta (ACWS, Fondateur du GNWS), Edmonton"
     },
     "address": {
       "en": "Suite 600, 10310 Jasper Avenue, Edmonton, AB T5J 2W4, Canada | 24/7 Toll-Free Alberta Shelter Line: 1-866-331-3933"
@@ -128695,8 +128695,8 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "Alberta Council of Women’s Shelters (ACWS — Founding Host of GNWS) — Edmonton",
-      "fr": "Conseil des Refuges pour Femmes de l’Alberta (ACWS — Fondateur du GNWS) — Edmonton"
+      "en": "Alberta Council of Women’s Shelters (ACWS, Founding Host of GNWS), Edmonton",
+      "fr": "Conseil des Refuges pour Femmes de l’Alberta (ACWS, Fondateur du GNWS), Edmonton"
     },
     "regionDistrict": "Edmonton, Alberta, Canada",
     "categoryBadge": {
@@ -128718,8 +128718,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Ottawa",
     "website": "https://endvaw.ca/",
     "names": {
-      "en": "Women’s Shelters Canada (Hébergements femmes Canada & ShelterSafe.ca — GNWS Hub) — Ottawa",
-      "fr": "Hébergements femmes Canada (Refuges pour femmes Canada / ShelterSafe.ca) — Ottawa"
+      "en": "Women’s Shelters Canada (Hébergements femmes Canada & ShelterSafe.ca, GNWS Hub), Ottawa",
+      "fr": "Hébergements femmes Canada (Refuges pour femmes Canada / ShelterSafe.ca), Ottawa"
     },
     "address": {
       "en": "85 Albert Street, Suite 1502, Ottawa, ON K1P 6A4, Canada | Tel: +1 613-680-5119 | Interactive Map: https://sheltersafe.ca"
@@ -128734,8 +128734,8 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "Women’s Shelters Canada (Hébergements femmes Canada & ShelterSafe.ca — GNWS Hub) — Ottawa",
-      "fr": "Hébergements femmes Canada (Refuges pour femmes Canada / ShelterSafe.ca) — Ottawa"
+      "en": "Women’s Shelters Canada (Hébergements femmes Canada & ShelterSafe.ca, GNWS Hub), Ottawa",
+      "fr": "Hébergements femmes Canada (Refuges pour femmes Canada / ShelterSafe.ca), Ottawa"
     },
     "regionDistrict": "Ottawa, Ontario, Canada",
     "categoryBadge": {
@@ -128757,8 +128757,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Kahnawake / Montreal",
     "website": "https://www.nacafv.ca/",
     "names": {
-      "en": "National Aboriginal Circle Against Family Violence (NACAFV — GNWS Network of First Nations Women’s Shelters)",
-      "fr": "Cercle National des Autochtones Contre la Violence Familiale (NACAFV — Réseau des Refuges des Premières Nations)"
+      "en": "National Aboriginal Circle Against Family Violence (NACAFV, GNWS Network of First Nations Women’s Shelters)",
+      "fr": "Cercle National des Autochtones Contre la Violence Familiale (NACAFV, Réseau des Refuges des Premières Nations)"
     },
     "address": {
       "en": "Kahnawake Mohawk Territory, QC / Ottawa, ON, Canada | Tel: +1 450-638-2968 | Hope for Wellness 24/7 Indigenous Helpline: 1-855-242-3310"
@@ -128773,8 +128773,8 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "National Aboriginal Circle Against Family Violence (NACAFV — GNWS Network of First Nations Women’s Shelters)",
-      "fr": "Cercle National des Autochtones Contre la Violence Familiale (NACAFV — Réseau des Refuges des Premières Nations)"
+      "en": "National Aboriginal Circle Against Family Violence (NACAFV, GNWS Network of First Nations Women’s Shelters)",
+      "fr": "Cercle National des Autochtones Contre la Violence Familiale (NACAFV, Réseau des Refuges des Premières Nations)"
     },
     "regionDistrict": "Kahnawake / Montreal, Quebec, Canada",
     "categoryBadge": {
@@ -128796,7 +128796,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Lame Deer",
     "website": "https://www.niwrc.org/",
     "names": {
-      "en": "National Indigenous Women’s Resource Center (NIWRC & StrongHearts Native Helpline — GNWS First Nations Partner)",
+      "en": "National Indigenous Women’s Resource Center (NIWRC & StrongHearts Native Helpline, GNWS First Nations Partner)",
       "es": "Centro Nacional de Recursos para Mujeres Indígenas (NIWRC y Línea Nativa StrongHearts)"
     },
     "address": {
@@ -128812,7 +128812,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "National Indigenous Women’s Resource Center (NIWRC & StrongHearts Native Helpline — GNWS First Nations Partner)",
+      "en": "National Indigenous Women’s Resource Center (NIWRC & StrongHearts Native Helpline, GNWS First Nations Partner)",
       "es": "Centro Nacional de Recursos para Mujeres Indígenas (NIWRC y Línea Nativa StrongHearts)"
     },
     "regionDistrict": "Lame Deer, Montana, United States",
@@ -128835,7 +128835,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Canberra",
     "website": "https://wesnet.org.au/",
     "names": {
-      "en": "WESNET (Women’s Services Network Australia — GNWS Oceania Regional Hub)"
+      "en": "WESNET (Women’s Services Network Australia, GNWS Oceania Regional Hub)"
     },
     "address": {
       "en": "Canberra, ACT & Sydney, NSW, Australia | Tel: 1800 WESNET (1800 937 638) | Australia 24/7 DV Helpline (1800RESPECT): 1800 737 732"
@@ -128850,7 +128850,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "WESNET (Women’s Services Network Australia — GNWS Oceania Regional Hub)"
+      "en": "WESNET (Women’s Services Network Australia, GNWS Oceania Regional Hub)"
     },
     "regionDistrict": "Canberra, Australian Capital Territory, Australia",
     "categoryBadge": {
@@ -128872,7 +128872,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Wellington",
     "website": "https://womensrefuge.org.nz/",
     "names": {
-      "en": "Women’s Refuge New Zealand (Ngā Whare Waatea / NCIWR — GNWS Oceania & Indigenous Hub) — Wellington"
+      "en": "Women’s Refuge New Zealand (Ngā Whare Waatea / NCIWR, GNWS Oceania & Indigenous Hub), Wellington"
     },
     "address": {
       "en": "Level 5, 276 Lambton Quay, Wellington 6011, New Zealand | 24/7 Toll-Free Crisis Line: 0800 REFUGE (0800 733 843)"
@@ -128887,7 +128887,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "Women’s Refuge New Zealand (Ngā Whare Waatea / NCIWR — GNWS Oceania & Indigenous Hub) — Wellington"
+      "en": "Women’s Refuge New Zealand (Ngā Whare Waatea / NCIWR, GNWS Oceania & Indigenous Hub), Wellington"
     },
     "regionDistrict": "Wellington, Wellington, New Zealand",
     "categoryBadge": {
@@ -128909,9 +128909,9 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Panama City",
     "website": "https://gnws.org/about-us/who-we-are/",
     "names": {
-      "en": "Red Interamericana de Refugios (RIRE — GNWS Latin America & Caribbean Network)",
-      "es": "Red Interamericana de Refugios (RIRE) y Red Latinoamericana de Casas de Refugio — GNWS",
-      "pt": "Rede Interamericana de Abrigos de Mulheres (RIRE — Rede Latino-Americana GNWS)"
+      "en": "Red Interamericana de Refugios (RIRE, GNWS Latin America & Caribbean Network)",
+      "es": "Red Interamericana de Refugios (RIRE) y Red Latinoamericana de Casas de Refugio, GNWS",
+      "pt": "Rede Interamericana de Abrigos de Mulheres (RIRE, Rede Latino-Americana GNWS)"
     },
     "address": {
       "en": "Panama City, Panama & Mexico City, Mexico | Panama 24/7 INAMU / Ministry of Women Line: 182 | Regional LatAm Network"
@@ -128926,9 +128926,9 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "Red Interamericana de Refugios (RIRE — GNWS Latin America & Caribbean Network)",
-      "es": "Red Interamericana de Refugios (RIRE) y Red Latinoamericana de Casas de Refugio — GNWS",
-      "pt": "Rede Interamericana de Abrigos de Mulheres (RIRE — Rede Latino-Americana GNWS)"
+      "en": "Red Interamericana de Refugios (RIRE, GNWS Latin America & Caribbean Network)",
+      "es": "Red Interamericana de Refugios (RIRE) y Red Latinoamericana de Casas de Refugio, GNWS",
+      "pt": "Rede Interamericana de Abrigos de Mulheres (RIRE, Rede Latino-Americana GNWS)"
     },
     "regionDistrict": "Panama City, Panamá, Panama",
     "categoryBadge": {
@@ -128950,7 +128950,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Johannesburg / Cape Town",
     "website": "https://www.nsmsa.org.za/",
     "names": {
-      "en": "National Shelter Movement of South Africa (NSMSA) & African Network of Women’s Shelters (ANWS-Africa — GNWS)",
+      "en": "National Shelter Movement of South Africa (NSMSA) & African Network of Women’s Shelters (ANWS-Africa, GNWS)",
       "sw": "Mtandao wa Afrika wa Nyumba Salama za Wanawake (ANWS-Africa & NSMSA)",
       "fr": "Réseau Africain des Refuges pour Femmes (ANWS-Afrique & NSMSA)"
     },
@@ -128967,7 +128967,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "National Shelter Movement of South Africa (NSMSA) & African Network of Women’s Shelters (ANWS-Africa — GNWS)",
+      "en": "National Shelter Movement of South Africa (NSMSA) & African Network of Women’s Shelters (ANWS-Africa, GNWS)",
       "sw": "Mtandao wa Afrika wa Nyumba Salama za Wanawake (ANWS-Africa & NSMSA)",
       "fr": "Réseau Africain des Refuges pour Femmes (ANWS-Afrique & NSMSA)"
     },
@@ -128991,11 +128991,11 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Jerusalem & Bnei Brak / Central Israel",
     "website": "https://batmelech.org/",
     "names": {
-      "en": "Bat Melech (בת מלך) — Women’s Shelter SPECIFICALLY for Ultra-Orthodox (Haredi) & Orthodox Jewish Women",
-      "he": "בת מלך — מקלט לנשים מוכות המיועד במיוחד לנשים חרדיות ודתיות",
-      "fr": "Bat Melech (בת מלך) — Refuge SPÉCIFIQUEMENT pour les Femmes Juives Ultra-Orthodoxes (Haredi) et Religieuses",
-      "es": "Bat Melech (בת מלך) — Refugio ESPECÍFICAMENTE para Mujeres Judías Ultraortodoxas (Jaredíes) y Religiosas",
-      "ru": "Бат Мелех (בת מלך) — Убежище СПЕЦИАЛЬНО для ультраортодоксальных (харедим) и религиозных еврейских женщин"
+      "en": "Bat Melech (בת מלך), Women’s Shelter SPECIFICALLY for Ultra-Orthodox (Haredi) & Orthodox Jewish Women",
+      "he": "בת מלך, מקלט לנשים מוכות המיועד במיוחד לנשים חרדיות ודתיות",
+      "fr": "Bat Melech (בת מלך), Refuge SPÉCIFIQUEMENT pour les Femmes Juives Ultra-Orthodoxes (Haredi) et Religieuses",
+      "es": "Bat Melech (בת מלך), Refugio ESPECÍFICAMENTE para Mujeres Judías Ultraortodoxas (Jaredíes) y Religiosas",
+      "ru": "Бат Мелех (בת מלך), Убежище СПЕЦИАЛЬНО для ультраортодоксальных (харедим) и религиозных еврейских женщин"
     },
     "address": {
       "en": "Confidential Shelter Locations in Jerusalem & Central Israel (PO Box 23023, Jerusalem 9123011) | 24/7 Toll-Free Helpline: 1-800-292-333 | WhatsApp: +972 58-651-6103 (058-651-6103) | Office: +972 2-633-8929"
@@ -129010,11 +129010,11 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "Bat Melech (בת מלך) — Women’s Shelter SPECIFICALLY for Ultra-Orthodox (Haredi) & Orthodox Jewish Women",
-      "he": "בת מלך — מקלט לנשים מוכות המיועד במיוחד לנשים חרדיות ודתיות",
-      "fr": "Bat Melech (בת מלך) — Refuge SPÉCIFIQUEMENT pour les Femmes Juives Ultra-Orthodoxes (Haredi) et Religieuses",
-      "es": "Bat Melech (בת מלך) — Refugio ESPECÍFICAMENTE para Mujeres Judías Ultraortodoxas (Jaredíes) y Religiosas",
-      "ru": "Бат Мелех (בת מלך) — Убежище СПЕЦИАЛЬНО для ультраортодоксальных (харедим) и религиозных еврейских женщин"
+      "en": "Bat Melech (בת מלך), Women’s Shelter SPECIFICALLY for Ultra-Orthodox (Haredi) & Orthodox Jewish Women",
+      "he": "בת מלך, מקלט לנשים מוכות המיועד במיוחד לנשים חרדיות ודתיות",
+      "fr": "Bat Melech (בת מלך), Refuge SPÉCIFIQUEMENT pour les Femmes Juives Ultra-Orthodoxes (Haredi) et Religieuses",
+      "es": "Bat Melech (בת מלך), Refugio ESPECÍFICAMENTE para Mujeres Judías Ultraortodoxas (Jaredíes) y Religiosas",
+      "ru": "Бат Мелех (בת מלך), Убежище СПЕЦИАЛЬНО для ультраортодоксальных (харедим) и религиозных еврейских женщин"
     },
     "regionDistrict": "Jerusalem & Bnei Brak / Central Israel, Jerusalem District, Israel",
     "categoryBadge": {
@@ -129036,11 +129036,11 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Jerusalem (Serving Nationwide)",
     "website": "https://www.tahel.org.il/",
     "names": {
-      "en": "Tahel (תהל) — 24/7 Crisis Center SPECIFICALLY for Ultra-Orthodox (Haredi) & Religious Jewish Women (*2511)",
-      "he": "תהל (מרכז סיוע לנשים וילדים דתיים וחרדים) — מוקד חירום 2511* לנשים חרדיות ודתיות",
-      "fr": "Tahel (תהל) — Centre de Crise 24/7 SPÉCIFIQUEMENT pour les Femmes Juives Ultra-Orthodoxes (Haredi) et Religieuses (*2511)",
-      "es": "Tahel (תהל) — Centro de Crisis 24/7 ESPECÍFICAMENTE para Mujeres Judías Ultraortodoxas (Jaredíes) y Religiosas (*2511)",
-      "ru": "Тахель (תהל) — Кризисный центр 24/7 СПЕЦИАЛЬНО для ультраортодоксальных (харедим) и религиозных женщин (*2511)"
+      "en": "Tahel (תהל), 24/7 Crisis Center SPECIFICALLY for Ultra-Orthodox (Haredi) & Religious Jewish Women (*2511)",
+      "he": "תהל (מרכז סיוע לנשים וילדים דתיים וחרדים), מוקד חירום 2511* לנשים חרדיות ודתיות",
+      "fr": "Tahel (תהל), Centre de Crise 24/7 SPÉCIFIQUEMENT pour les Femmes Juives Ultra-Orthodoxes (Haredi) et Religieuses (*2511)",
+      "es": "Tahel (תהל), Centro de Crisis 24/7 ESPECÍFICAMENTE para Mujeres Judías Ultraortodoxas (Jaredíes) y Religiosas (*2511)",
+      "ru": "Тахель (תהל), Кризисный центр 24/7 СПЕЦИАЛЬНО для ультраортодоксальных (харедим) и религиозных женщин (*2511)"
     },
     "address": {
       "en": "Jerusalem (Nationwide Coverage), Israel | 24/7 Religious & Ultra-Orthodox Women’s Emergency Hotline: *2511 | WhatsApp: +972 52-836-1202 | Office: +972 2-673-0002"
@@ -129055,11 +129055,11 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "Tahel (תהל) — 24/7 Crisis Center SPECIFICALLY for Ultra-Orthodox (Haredi) & Religious Jewish Women (*2511)",
-      "he": "תהל (מרכז סיוע לנשים וילדים דתיים וחרדים) — מוקד חירום 2511* לנשים חרדיות ודתיות",
-      "fr": "Tahel (תהל) — Centre de Crise 24/7 SPÉCIFIQUEMENT pour les Femmes Juives Ultra-Orthodoxes (Haredi) et Religieuses (*2511)",
-      "es": "Tahel (תהל) — Centro de Crisis 24/7 ESPECÍFICAMENTE para Mujeres Judías Ultraortodoxas (Jaredíes) y Religiosas (*2511)",
-      "ru": "Тахель (תהל) — Кризисный центр 24/7 СПЕЦИАЛЬНО для ультраортодоксальных (харедим) и религиозных женщин (*2511)"
+      "en": "Tahel (תהל), 24/7 Crisis Center SPECIFICALLY for Ultra-Orthodox (Haredi) & Religious Jewish Women (*2511)",
+      "he": "תהל (מרכז סיוע לנשים וילדים דתיים וחרדים), מוקד חירום 2511* לנשים חרדיות ודתיות",
+      "fr": "Tahel (תהל), Centre de Crise 24/7 SPÉCIFIQUEMENT pour les Femmes Juives Ultra-Orthodoxes (Haredi) et Religieuses (*2511)",
+      "es": "Tahel (תהל), Centro de Crisis 24/7 ESPECÍFICAMENTE para Mujeres Judías Ultraortodoxas (Jaredíes) y Religiosas (*2511)",
+      "ru": "Тахель (תהל), Кризисный центр 24/7 СПЕЦИАЛЬНО для ультраортодоксальных (харедим) и религиозных женщин (*2511)"
     },
     "regionDistrict": "Jerusalem (Serving Nationwide), Jerusalem District, Israel",
     "categoryBadge": {
@@ -129081,9 +129081,9 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Tel Aviv (Nationwide Network)",
     "website": "https://nomoredirectory.org/israel/",
     "names": {
-      "en": "No2Violence (לא. לאלימות נגד נשים) & National Domestic Abuse Shelter Hotline (118 / *6724) — Tel Aviv",
+      "en": "No2Violence (לא. לאלימות נגד נשים) & National Domestic Abuse Shelter Hotline (118 / *6724), Tel Aviv",
       "he": "לא. לאלימות נגד נשים ומוקד 118 הארצי למקלטים לנשים נפגעות אלימות",
-      "ar": "لا للعنف ضد النساء والخط الوطني لملاجئ النساء (118 / *6724) — تل أبيب"
+      "ar": "لا للعنف ضد النساء والخط الوطني لملاجئ النساء (118 / *6724), تل أبيب"
     },
     "address": {
       "en": "Tel Aviv & Nationwide Confidential Shelters, Israel | National DV Hotline: 118 or 1-800-220-000 | No2Violence 24/7 Free Hotline: *6724 or 1-800-353-300"
@@ -129098,9 +129098,9 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "No2Violence (לא. לאלימות נגד נשים) & National Domestic Abuse Shelter Hotline (118 / *6724) — Tel Aviv",
+      "en": "No2Violence (לא. לאלימות נגד נשים) & National Domestic Abuse Shelter Hotline (118 / *6724), Tel Aviv",
       "he": "לא. לאלימות נגד נשים ומוקד 118 הארצי למקלטים לנשים נפגעות אלימות",
-      "ar": "لا للعنف ضد النساء والخط الوطني لملاجئ النساء (118 / *6724) — تل أبيب"
+      "ar": "لا للعنف ضد النساء والخط الوطني لملاجئ النساء (118 / *6724), تل أبيب"
     },
     "regionDistrict": "Tel Aviv (Nationwide Network), Tel Aviv District, Israel",
     "categoryBadge": {
@@ -129122,7 +129122,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Tel Aviv & Jerusalem",
     "website": "https://www.wizo.org/",
     "names": {
-      "en": "WIZO Women’s Shelters & Domestic Violence Helpline (ויצו) — Tel Aviv & Jerusalem",
+      "en": "WIZO Women’s Shelters & Domestic Violence Helpline (ויצו), Tel Aviv & Jerusalem",
       "he": "מקלטי ויצו לנשים נפגעות אלימות וקו הייעוץ הארצי"
     },
     "address": {
@@ -129138,7 +129138,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "WIZO Women’s Shelters & Domestic Violence Helpline (ויצו) — Tel Aviv & Jerusalem",
+      "en": "WIZO Women’s Shelters & Domestic Violence Helpline (ויצו), Tel Aviv & Jerusalem",
       "he": "מקלטי ויצו לנשים נפגעות אלימות וקו הייעוץ הארצי"
     },
     "regionDistrict": "Tel Aviv & Jerusalem, Tel Aviv District, Israel",
@@ -129161,9 +129161,9 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Tel Aviv, Jerusalem, Haifa & Be’er Sheva",
     "website": "https://www.1202.org.il/en/",
     "names": {
-      "en": "Association of Rape Crisis Centers in Israel (ARCCI — 24/7 Women’s Sexual Assault Hotline 1202)",
-      "he": "איגוד מרכזי הסיוע לנפגעות ולנפגעי תקיפה מינית בישראל — מוקד חירום 1202",
-      "ar": "اتحاد مراكز المساعدة لضحايا الاعتداء الجنسي في إسرائيل — خط الطوارئ 1202"
+      "en": "Association of Rape Crisis Centers in Israel (ARCCI, 24/7 Women’s Sexual Assault Hotline 1202)",
+      "he": "איגוד מרכזי הסיוע לנפגעות ולנפגעי תקיפה מינית בישראל, מוקד חירום 1202",
+      "ar": "اتحاد مراكز المساعدة لضحايا الاعتداء الجنسي في إسرائيل, خط الطوارئ 1202"
     },
     "address": {
       "en": "9 regional crisis centers nationwide (Tel Aviv, Jerusalem, Haifa, Nazareth, Be’er Sheva, Ra’anana, Ashdod, Eilat & Kiryat Shmona) | 24/7 Women’s Crisis Line: 1202 | WhatsApp: 052-836-1202"
@@ -129178,9 +129178,9 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "Association of Rape Crisis Centers in Israel (ARCCI — 24/7 Women’s Sexual Assault Hotline 1202)",
-      "he": "איגוד מרכזי הסיוע לנפגעות ולנפגעי תקיפה מינית בישראל — מוקד חירום 1202",
-      "ar": "اتحاد مراكز المساعدة لضحايا الاعتداء الجنسي في إسرائيل — خط الطوارئ 1202"
+      "en": "Association of Rape Crisis Centers in Israel (ARCCI, 24/7 Women’s Sexual Assault Hotline 1202)",
+      "he": "איגוד מרכזי הסיוע לנפגעות ולנפגעי תקיפה מינית בישראל, מוקד חירום 1202",
+      "ar": "اتحاد مراكز المساعدة لضحايا الاعتداء الجنسي في إسرائيل, خط الطوارئ 1202"
     },
     "regionDistrict": "Tel Aviv, Jerusalem, Haifa & Be’er Sheva, Tel Aviv District, Israel",
     "categoryBadge": {
@@ -129202,9 +129202,9 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Nazareth & Haifa",
     "website": "https://nomoredirectory.org/israel/",
     "names": {
-      "en": "Women Against Violence (נשים נגד אלימות / نساء ضد العنف) — Arab Women’s 24-Hour Emergency Hotline & Shelter (Nazareth)",
-      "ar": "جمعية نساء ضد العنف — خط الطوارئ وملجأ النساء العربيات على مدار 24 ساعة (الناصرة)",
-      "he": "עמותת נשים נגד אלימות — קו חירום 24/7 ומקלט לנשים ערביות (נצרת)"
+      "en": "Women Against Violence (נשים נגד אלימות / نساء ضد العنف), Arab Women’s 24-Hour Emergency Hotline & Shelter (Nazareth)",
+      "ar": "جمعية نساء ضد العنف, خط الطوارئ وملجأ النساء العربيات على مدار 24 ساعة (الناصرة)",
+      "he": "עמותת נשים נגד אלימות, קו חירום 24/7 ומקלט לנשים ערביות (נצרת)"
     },
     "address": {
       "en": "Nazareth & Haifa, Israel | 24/7 Arab Women’s Emergency Hotline: 04-656-6813 (+972 4-656-6813) | National DV Line: 118"
@@ -129219,9 +129219,9 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "Women Against Violence (נשים נגד אלימות / نساء ضد العنف) — Arab Women’s 24-Hour Emergency Hotline & Shelter (Nazareth)",
-      "ar": "جمعية نساء ضد العنف — خط الطوارئ وملجأ النساء العربيات على مدار 24 ساعة (الناصرة)",
-      "he": "עמותת נשים נגד אלימות — קו חירום 24/7 ומקלט לנשים ערביות (נצרת)"
+      "en": "Women Against Violence (נשים נגד אלימות / نساء ضد العنف), Arab Women’s 24-Hour Emergency Hotline & Shelter (Nazareth)",
+      "ar": "جمعية نساء ضد العنف, خط الطوارئ وملجأ النساء العربيات على مدار 24 ساعة (الناصرة)",
+      "he": "עמותת נשים נגד אלימות, קו חירום 24/7 ומקלט לנשים ערביות (נצרת)"
     },
     "regionDistrict": "Nazareth & Haifa, Northern District, Israel",
     "categoryBadge": {
@@ -129243,7 +129243,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Tel Aviv (Nationwide)",
     "website": "https://en.eran.org.il/",
     "names": {
-      "en": "ERAN Emotional First Aid (1201) & The Aguda LGBTQ+ Support Center — Tel Aviv",
+      "en": "ERAN Emotional First Aid (1201) & The Aguda LGBTQ+ Support Center, Tel Aviv",
       "he": "ער״ן (עזרה ראשונה נפשית 1201) והאגודה למען הלהט״ב (בית דרור / קו הקשב)"
     },
     "address": {
@@ -129259,7 +129259,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "ERAN Emotional First Aid (1201) & The Aguda LGBTQ+ Support Center — Tel Aviv",
+      "en": "ERAN Emotional First Aid (1201) & The Aguda LGBTQ+ Support Center, Tel Aviv",
       "he": "ער״ן (עזרה ראשונה נפשית 1201) והאגודה למען הלהט״ב (בית דרור / קו הקשב)"
     },
     "regionDistrict": "Tel Aviv (Nationwide), Tel Aviv District, Israel",
@@ -129282,7 +129282,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Tel Aviv",
     "website": "https://www.tasmc.org.il/en/",
     "names": {
-      "en": "Tel Aviv Sourasky Medical Center (Ichilov) & Lis Maternity and Women’s Hospital — Tel Aviv",
+      "en": "Tel Aviv Sourasky Medical Center (Ichilov) & Lis Maternity and Women’s Hospital, Tel Aviv",
       "he": "המרכז הרפואי תל אביב ע״ש סוראסקי (איכילוב) ובית החולים ליס לנשים וליולדות",
       "ar": "مركز تل أبيب سوراسكي الطبي (إيخيلوف) ومستشفى ليس للنساء والولادة"
     },
@@ -129299,7 +129299,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "Tel Aviv Sourasky Medical Center (Ichilov) & Lis Maternity and Women’s Hospital — Tel Aviv",
+      "en": "Tel Aviv Sourasky Medical Center (Ichilov) & Lis Maternity and Women’s Hospital, Tel Aviv",
       "he": "המרכז הרפואי תל אביב ע״ש סוראסקי (איכילוב) ובית החולים ליס לנשים וליולדות",
       "ar": "مركز تل أبيب سوراسكي الطبي (إيخيلوف) ومستشفى ليس للنساء والولادة"
     },
@@ -129323,7 +129323,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Ramat Gan (Tel HaShomer)",
     "website": "https://www.shebaonline.org/",
     "names": {
-      "en": "Chaim Sheba Medical Center at Tel HaShomer (Josef Buchmann Gynecology & Maternity Center) — Ramat Gan",
+      "en": "Chaim Sheba Medical Center at Tel HaShomer (Josef Buchmann Gynecology & Maternity Center), Ramat Gan",
       "he": "המרכז הרפואי שיבא תל השומר (מרכז לנשים ויולדות ע״ש יוסף בוכמן)",
       "ar": "مركز شيبا الطبي في تل هشومير (مركز النساء والولادة)"
     },
@@ -129340,7 +129340,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "Chaim Sheba Medical Center at Tel HaShomer (Josef Buchmann Gynecology & Maternity Center) — Ramat Gan",
+      "en": "Chaim Sheba Medical Center at Tel HaShomer (Josef Buchmann Gynecology & Maternity Center), Ramat Gan",
       "he": "המרכז הרפואי שיבא תל השומר (מרכז לנשים ויולדות ע״ש יוסף בוכמן)",
       "ar": "مركز شيبا الطبي في تل هشومير (مركز النساء والولادة)"
     },
@@ -129364,9 +129364,9 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Bnei Brak",
     "website": "https://www.mhmc.co.il/",
     "names": {
-      "en": "Maayanei Hayeshua Medical Center (מעייני הישועה) — General & Maternity Hospital Specifically Tailored for Ultra-Orthodox (Haredi) Women — Bnei Brak",
-      "he": "המרכז הרפואי מעייני הישועה (בני ברק) — בית חולים כללי ואגף נשים ויולדות באווירה חרדית והלכתית",
-      "fr": "Centre Médical Maayanei Hayeshua — Hôpital et Maternité Spécialement Adapté aux Femmes Juives Ultra-Orthodoxes (Haredi) — Bnei Brak"
+      "en": "Maayanei Hayeshua Medical Center (מעייני הישועה), General & Maternity Hospital Specifically Tailored for Ultra-Orthodox (Haredi) Women, Bnei Brak",
+      "he": "המרכז הרפואי מעייני הישועה (בני ברק), בית חולים כללי ואגף נשים ויולדות באווירה חרדית והלכתית",
+      "fr": "Centre Médical Maayanei Hayeshua, Hôpital et Maternité Spécialement Adapté aux Femmes Juives Ultra-Orthodoxes (Haredi), Bnei Brak"
     },
     "address": {
       "en": "17 Povarsky Street, Bnei Brak 51544, Israel | Tel: +972 3-577-1111 | Emergency: 101"
@@ -129381,9 +129381,9 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "Maayanei Hayeshua Medical Center (מעייני הישועה) — General & Maternity Hospital Specifically Tailored for Ultra-Orthodox (Haredi) Women — Bnei Brak",
-      "he": "המרכז הרפואי מעייני הישועה (בני ברק) — בית חולים כללי ואגף נשים ויולדות באווירה חרדית והלכתית",
-      "fr": "Centre Médical Maayanei Hayeshua — Hôpital et Maternité Spécialement Adapté aux Femmes Juives Ultra-Orthodoxes (Haredi) — Bnei Brak"
+      "en": "Maayanei Hayeshua Medical Center (מעייני הישועה), General & Maternity Hospital Specifically Tailored for Ultra-Orthodox (Haredi) Women, Bnei Brak",
+      "he": "המרכז הרפואי מעייני הישועה (בני ברק), בית חולים כללי ואגף נשים ויולדות באווירה חרדית והלכתית",
+      "fr": "Centre Médical Maayanei Hayeshua, Hôpital et Maternité Spécialement Adapté aux Femmes Juives Ultra-Orthodoxes (Haredi), Bnei Brak"
     },
     "regionDistrict": "Bnei Brak, Tel Aviv District, Israel",
     "categoryBadge": {
@@ -129405,8 +129405,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Petah Tikva",
     "website": "https://hospitals.clalit.co.il/rabin/en/",
     "names": {
-      "en": "Rabin Medical Center (Beilinson & Hasharon) & Helen Schneider Hospital for Women — Petah Tikva",
-      "he": "המרכז הרפואי רבין (בילינסון והשרון) ובית החולים לנשים ע״ש הלן שניידר — פתח תקווה"
+      "en": "Rabin Medical Center (Beilinson & Hasharon) & Helen Schneider Hospital for Women, Petah Tikva",
+      "he": "המרכז הרפואי רבין (בילינסון והשרון) ובית החולים לנשים ע״ש הלן שניידר, פתח תקווה"
     },
     "address": {
       "en": "39 Jabotinsky St, Petah Tikva 4941492, Israel | Tel: +972 3-937-7377 / +972 3-937-6666 | Emergency: 101"
@@ -129421,8 +129421,8 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "Rabin Medical Center (Beilinson & Hasharon) & Helen Schneider Hospital for Women — Petah Tikva",
-      "he": "המרכז הרפואי רבין (בילינסון והשרון) ובית החולים לנשים ע״ש הלן שניידר — פתח תקווה"
+      "en": "Rabin Medical Center (Beilinson & Hasharon) & Helen Schneider Hospital for Women, Petah Tikva",
+      "he": "המרכז הרפואי רבין (בילינסון והשרון) ובית החולים לנשים ע״ש הלן שניידר, פתח תקווה"
     },
     "regionDistrict": "Petah Tikva, Central District, Israel",
     "categoryBadge": {
@@ -129444,9 +129444,9 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Jerusalem (Ein Kerem & Mount Scopus)",
     "website": "https://www.hadassah.org.il/en/",
     "names": {
-      "en": "Hadassah University Medical Center (Ein Kerem & Mount Scopus Maternity Campuses) — Jerusalem",
-      "he": "המרכז הרפואי הדסה (עין כרם והר הצופים) — ירושלים",
-      "ar": "المركز الطبي الجامعي هداسا (عين كارم وجبل المشارف) — القدس"
+      "en": "Hadassah University Medical Center (Ein Kerem & Mount Scopus Maternity Campuses), Jerusalem",
+      "he": "המרכז הרפואי הדסה (עין כרם והר הצופים), ירושלים",
+      "ar": "المركز الطبي الجامعي هداسا (عين كارم وجبل المشارف), القدس"
     },
     "address": {
       "en": "Kalman Ya’akov Man St (Ein Kerem) & Sderot Churchill (Mount Scopus), Jerusalem, Israel | Tel: +972 2-677-7111 / +972 2-584-4111"
@@ -129461,9 +129461,9 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "Hadassah University Medical Center (Ein Kerem & Mount Scopus Maternity Campuses) — Jerusalem",
-      "he": "המרכז הרפואי הדסה (עין כרם והר הצופים) — ירושלים",
-      "ar": "المركز الطبي الجامعي هداسا (عين كارم وجبل المشارف) — القدس"
+      "en": "Hadassah University Medical Center (Ein Kerem & Mount Scopus Maternity Campuses), Jerusalem",
+      "he": "המרכז הרפואי הדסה (עין כרם והר הצופים), ירושלים",
+      "ar": "المركز الطبي الجامعي هداسا (عين كارم وجبل المشارف), القدس"
     },
     "regionDistrict": "Jerusalem (Ein Kerem & Mount Scopus), Jerusalem District, Israel",
     "categoryBadge": {
@@ -129485,9 +129485,9 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Jerusalem",
     "website": "https://www.szmc.org.il/eng/",
     "names": {
-      "en": "Shaare Zedek Medical Center & Bikur Cholim Maternity Campus (שערי צדק — General, Religious & Haredi-Friendly Maternity Hub) — Jerusalem",
-      "he": "המרכז הרפואי שערי צדק ושלוחת ביקור חולים (אגף נשים ויולדות) — ירושלים",
-      "ar": "مركز شعاري تسيديك الطبي — القدس"
+      "en": "Shaare Zedek Medical Center & Bikur Cholim Maternity Campus (שערי צדק, General, Religious & Haredi-Friendly Maternity Hub), Jerusalem",
+      "he": "המרכז הרפואי שערי צדק ושלוחת ביקור חולים (אגף נשים ויולדות), ירושלים",
+      "ar": "مركز شعاري تسيديك الطبي, القدس"
     },
     "address": {
       "en": "12 Shmuel Bait St, Jerusalem 9103102 (and Bikur Cholim Campus, 5 Strauss St, Downtown Jerusalem), Israel | Tel: +972 2-655-5111"
@@ -129502,9 +129502,9 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "Shaare Zedek Medical Center & Bikur Cholim Maternity Campus (שערי צדק — General, Religious & Haredi-Friendly Maternity Hub) — Jerusalem",
-      "he": "המרכז הרפואי שערי צדק ושלוחת ביקור חולים (אגף נשים ויולדות) — ירושלים",
-      "ar": "مركز شعاري تسيديك الطبي — القدس"
+      "en": "Shaare Zedek Medical Center & Bikur Cholim Maternity Campus (שערי צדק, General, Religious & Haredi-Friendly Maternity Hub), Jerusalem",
+      "he": "המרכז הרפואי שערי צדק ושלוחת ביקור חולים (אגף נשים ויולדות), ירושלים",
+      "ar": "مركز شعاري تسيديك الطبي, القدس"
     },
     "regionDistrict": "Jerusalem, Jerusalem District, Israel",
     "categoryBadge": {
@@ -129526,8 +129526,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Netanya (Kiryat Sanz)",
     "website": "https://www.laniado.org.il/en/",
     "names": {
-      "en": "Laniado Hospital — Sanz Medical Center (לניאדו) — General & Maternity Hospital (Ultra-Orthodox / Haredi Halachic & General Care) — Netanya",
-      "he": "בית החולים לניאדו — מרכז רפואי צאנז (אגף נשים ויולדות) — נתניה"
+      "en": "Laniado Hospital, Sanz Medical Center (לניאדו), General & Maternity Hospital (Ultra-Orthodox / Haredi Halachic & General Care), Netanya",
+      "he": "בית החולים לניאדו, מרכז רפואי צאנז (אגף נשים ויולדות), נתניה"
     },
     "address": {
       "en": "16 Divrei Chaim St, Kiryat Sanz, Netanya 42150, Israel | Tel: +972 9-860-4666 / +972 9-860-9200 | Emergency: 101"
@@ -129542,8 +129542,8 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "Laniado Hospital — Sanz Medical Center (לניאדו) — General & Maternity Hospital (Ultra-Orthodox / Haredi Halachic & General Care) — Netanya",
-      "he": "בית החולים לניאדו — מרכז רפואי צאנז (אגף נשים ויולדות) — נתניה"
+      "en": "Laniado Hospital, Sanz Medical Center (לניאדו), General & Maternity Hospital (Ultra-Orthodox / Haredi Halachic & General Care), Netanya",
+      "he": "בית החולים לניאדו, מרכז רפואי צאנז (אגף נשים ויולדות), נתניה"
     },
     "regionDistrict": "Netanya (Kiryat Sanz), Central District, Israel",
     "categoryBadge": {
@@ -129684,9 +129684,9 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Haifa",
     "website": "https://www.rambam.org.il/en/",
     "names": {
-      "en": "Rambam Health Care Campus, Bnai Zion Medical Center & Carmel Medical Center — Haifa",
-      "he": "הקריה הרפואית רמב״ם, המרכז הרפואי בני ציון והמרכז הרפואי כרמל — חיפה",
-      "ar": "مجمع رمبام الطبي، مركز بني تسيون الطبي ومركز الكرمل الطبي — حيفا"
+      "en": "Rambam Health Care Campus, Bnai Zion Medical Center & Carmel Medical Center, Haifa",
+      "he": "הקריה הרפואית רמב״ם, המרכז הרפואי בני ציון והמרכז הרפואי כרמל, חיפה",
+      "ar": "مجمع رمبام الطبي، مركز بني تسيون الطبي ومركز الكرمل الطبي, حيفا"
     },
     "address": {
       "en": "Rambam: 8 HaAliya HaShniya St, Haifa (+972 4-777-2222) | Bnai Zion: 47 Golomb St (+972 4-835-9359) | Carmel: 7 Michal St (+972 4-825-0211)"
@@ -129701,9 +129701,9 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "Rambam Health Care Campus, Bnai Zion Medical Center & Carmel Medical Center — Haifa",
-      "he": "הקריה הרפואית רמב״ם, המרכז הרפואי בני ציון והמרכז הרפואי כרמל — חיפה",
-      "ar": "مجمع رمبام الطبي، مركز بني تسيون الطبي ومركز الكرمل الطبي — حيفا"
+      "en": "Rambam Health Care Campus, Bnai Zion Medical Center & Carmel Medical Center, Haifa",
+      "he": "הקריה הרפואית רמב״ם, המרכז הרפואי בני ציון והמרכז הרפואי כרמל, חיפה",
+      "ar": "مجمع رمبام الطبي، مركز بني تسيون الطبي ومركز الكرمل الطبي, حيفا"
     },
     "regionDistrict": "Haifa, Haifa District, Israel",
     "categoryBadge": {
@@ -129766,8 +129766,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Afula & Tiberias",
     "website": "https://hospitals.clalit.co.il/emek/en/",
     "names": {
-      "en": "Emek Medical Center (Afula) & Tzafon Medical Center (Poriya — Tiberias)",
-      "he": "המרכז הרפואי העמק (עפולה) והמרכז הרפואי צפון (פוריה — טבריה)",
+      "en": "Emek Medical Center (Afula) & Tzafon Medical Center (Poriya, Tiberias)",
+      "he": "המרכז הרפואי העמק (עפולה) והמרכז הרפואי צפון (פוריה, טבריה)",
       "ar": "مركز هعيمك الطبي (العفولة) ومركز تسافون بوريا الطبي (طبريا)"
     },
     "address": {
@@ -129783,8 +129783,8 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "Emek Medical Center (Afula) & Tzafon Medical Center (Poriya — Tiberias)",
-      "he": "המרכז הרפואי העמק (עפולה) והמרכז הרפואי צפון (פוריה — טבריה)",
+      "en": "Emek Medical Center (Afula) & Tzafon Medical Center (Poriya, Tiberias)",
+      "he": "המרכז הרפואי העמק (עפולה) והמרכז הרפואי צפון (פוריה, טבריה)",
       "ar": "مركز هعيمك الطبي (العفولة) ومركز تسافون بوريا الطبي (طبريا)"
     },
     "regionDistrict": "Afula & Tiberias, Northern District, Israel",
@@ -129807,7 +129807,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Nazareth",
     "website": "https://nazarethhospital.com/",
     "names": {
-      "en": "Nazareth Hospitals: EMMS Nazareth Hospital (Scottish), Holy Family Hospital (Italian) & St. Vincent de Paul (French Hospital) — Nazareth",
+      "en": "Nazareth Hospitals: EMMS Nazareth Hospital (Scottish), Holy Family Hospital (Italian) & St. Vincent de Paul (French Hospital), Nazareth",
       "ar": "مستشفيات الناصرة: مستشفى الناصرة (الإنجليزي)، مستشفى العائلة المقدسة (الإيطالي) ومستشفى القديس منصور (الفرنسي)",
       "he": "בתי החולים בנצרת: בית החולים נצרת (האנגלי), בית החולים המשפחה הקדושה (האיטלקי) ובית החולים הצרפתי"
     },
@@ -129824,7 +129824,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "Nazareth Hospitals: EMMS Nazareth Hospital (Scottish), Holy Family Hospital (Italian) & St. Vincent de Paul (French Hospital) — Nazareth",
+      "en": "Nazareth Hospitals: EMMS Nazareth Hospital (Scottish), Holy Family Hospital (Italian) & St. Vincent de Paul (French Hospital), Nazareth",
       "ar": "مستشفيات الناصرة: مستشفى الناصرة (الإنجليزي)، مستشفى العائلة المقدسة (الإيطالي) ومستشفى القديس منصور (الفرنسي)",
       "he": "בתי החולים בנצרת: בית החולים נצרת (האנגלי), בית החולים המשפחה הקדושה (האיטלקי) ובית החולים הצרפתי"
     },
@@ -129848,8 +129848,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Be’er Sheva & Ashkelon",
     "website": "https://hospitals.clalit.co.il/soroka/en/",
     "names": {
-      "en": "Soroka University Medical Center (Saban Birth & Maternity Center — Be’er Sheva) & Barzilai Medical Center (Ashkelon)",
-      "he": "המרכז הרפואי האוניברסיטאי סורוקה (מרכז סבן למיילדות — באר שבע) והמרכז הרפואי ברזילי (אשקלון)",
+      "en": "Soroka University Medical Center (Saban Birth & Maternity Center, Be’er Sheva) & Barzilai Medical Center (Ashkelon)",
+      "he": "המרכז הרפואי האוניברסיטאי סורוקה (מרכז סבן למיילדות, באר שבע) והמרכז הרפואי ברזילי (אשקלון)",
       "ar": "مركز سوروكا الطبي الجامعي (بئر السبع) ومركز برزيلاي الطبي (عسقلان)"
     },
     "address": {
@@ -129865,8 +129865,8 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "Soroka University Medical Center (Saban Birth & Maternity Center — Be’er Sheva) & Barzilai Medical Center (Ashkelon)",
-      "he": "המרכז הרפואי האוניברסיטאי סורוקה (מרכז סבן למיילדות — באר שבע) והמרכז הרפואי ברזילי (אשקלון)",
+      "en": "Soroka University Medical Center (Saban Birth & Maternity Center, Be’er Sheva) & Barzilai Medical Center (Ashkelon)",
+      "he": "המרכז הרפואי האוניברסיטאי סורוקה (מרכז סבן למיילדות, באר שבע) והמרכז הרפואי ברזילי (אשקלון)",
       "ar": "مركز سوروكا الطبي الجامعي (بئر السبع) ومركز برزيلاي الطبي (عسقلان)"
     },
     "regionDistrict": "Be’er Sheva & Ashkelon, Southern District, Israel",
@@ -129889,9 +129889,9 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Eilat",
     "website": "https://hospitals.clalit.co.il/yoseftal/he/",
     "names": {
-      "en": "Yoseftal Medical Center — Eilat",
-      "he": "המרכז הרפואי יוספטל — אילת",
-      "ar": "مركز يوسفتال الطبي — إيلات"
+      "en": "Yoseftal Medical Center, Eilat",
+      "he": "המרכז הרפואי יוספטל, אילת",
+      "ar": "مركز يوسفتال الطبي, إيلات"
     },
     "address": {
       "en": "Yotam Rd, Eilat 88000, Israel | Tel: +972 8-635-8011 | Emergency: 101"
@@ -129906,9 +129906,9 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "Yoseftal Medical Center — Eilat",
-      "he": "המרכז הרפואי יוספטל — אילת",
-      "ar": "مركز يوسفتال الطبي — إيلات"
+      "en": "Yoseftal Medical Center, Eilat",
+      "he": "המרכז הרפואי יוספטל, אילת",
+      "ar": "مركز يوسفتال الطبي, إيلات"
     },
     "regionDistrict": "Eilat, Southern District, Israel",
     "categoryBadge": {
@@ -129930,7 +129930,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Beit Sahour / Bethlehem",
     "website": "https://palestine.unwomen.org/en/digital-library/publications/2018/10/assessment-of-sheltering-services",
     "names": {
-      "en": "Mehwar Center for the Protection and Empowerment of Women and Families (مركز محور لحماية وتمكين المرأة والأسرة) — Bethlehem",
+      "en": "Mehwar Center for the Protection and Empowerment of Women and Families (مركز محور لحماية وتمكين المرأة والأسرة), Bethlehem",
       "ar": "مركز محور لحماية وتمكين المرأة والأسرة (بيت ساحور / بيت لحم)"
     },
     "address": {
@@ -129946,7 +129946,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "Mehwar Center for the Protection and Empowerment of Women and Families (مركز محور لحماية وتمكين المرأة والأسرة) — Bethlehem",
+      "en": "Mehwar Center for the Protection and Empowerment of Women and Families (مركز محور لحماية وتمكين المرأة والأسرة), Bethlehem",
       "ar": "مركز محور لحماية وتمكين المرأة والأسرة (بيت ساحور / بيت لحم)"
     },
     "regionDistrict": "Beit Sahour / Bethlehem, Bethlehem Governorate (West Bank), Palestine",
@@ -129969,8 +129969,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Nablus",
     "website": "https://palestine.unwomen.org/en/digital-library/publications/2018/10/assessment-of-sheltering-services",
     "names": {
-      "en": "Family Defense Society Safe Home (بيت الأمان / بيت الطوارئ — جمعية الدفاع عن الأسرة) — Nablus",
-      "ar": "بيت الأمان لحماية النساء — جمعية الدفاع عن الأسرة (نابلس)"
+      "en": "Family Defense Society Safe Home (بيت الأمان / بيت الطوارئ, جمعية الدفاع عن الأسرة), Nablus",
+      "ar": "بيت الأمان لحماية النساء, جمعية الدفاع عن الأسرة (نابلس)"
     },
     "address": {
       "en": "Nablus, Northern West Bank, Palestine | Tel: +970 9 238 4518 / +970 9 237 6701 | SAWA 24/7 Line: 121 or 164"
@@ -129985,8 +129985,8 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "Family Defense Society Safe Home (بيت الأمان / بيت الطوارئ — جمعية الدفاع عن الأسرة) — Nablus",
-      "ar": "بيت الأمان لحماية النساء — جمعية الدفاع عن الأسرة (نابلس)"
+      "en": "Family Defense Society Safe Home (بيت الأمان / بيت الطوارئ, جمعية الدفاع عن الأسرة), Nablus",
+      "ar": "بيت الأمان لحماية النساء, جمعية الدفاع عن الأسرة (نابلس)"
     },
     "regionDistrict": "Nablus, Nablus Governorate (West Bank), Palestine",
     "categoryBadge": {
@@ -130008,8 +130008,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Jericho",
     "website": "https://www.wclac.org/",
     "names": {
-      "en": "Jericho Emergency Protection House (بيت الطوارئ لحماية النساء — أريحا — WCLAC & MoSD) — Jericho",
-      "ar": "بيت الطوارئ لحماية النساء المعنفات — أريحا (مركز المرأة للإرشاد القانوني والاجتماعي ووزارة التنمية الاجتماعية)"
+      "en": "Jericho Emergency Protection House (بيت الطوارئ لحماية النساء, أريحا, WCLAC & MoSD), Jericho",
+      "ar": "بيت الطوارئ لحماية النساء المعنفات, أريحا (مركز المرأة للإرشاد القانوني والاجتماعي ووزارة التنمية الاجتماعية)"
     },
     "address": {
       "en": "Jericho, West Bank, Palestine | WCLAC Emergency Line: +970 2 295 6146 / 1800-220-100 | Police Family Protection Unit: 100 | SAWA: 121"
@@ -130024,8 +130024,8 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "Jericho Emergency Protection House (بيت الطوارئ لحماية النساء — أريحا — WCLAC & MoSD) — Jericho",
-      "ar": "بيت الطوارئ لحماية النساء المعنفات — أريحا (مركز المرأة للإرشاد القانوني والاجتماعي ووزارة التنمية الاجتماعية)"
+      "en": "Jericho Emergency Protection House (بيت الطوارئ لحماية النساء, أريحا, WCLAC & MoSD), Jericho",
+      "ar": "بيت الطوارئ لحماية النساء المعنفات, أريحا (مركز المرأة للإرشاد القانوني والاجتماعي ووزارة التنمية الاجتماعية)"
     },
     "regionDistrict": "Jericho, Jericho Governorate (West Bank), Palestine",
     "categoryBadge": {
@@ -130047,8 +130047,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Gaza City & Deir al-Balah / Khan Younis",
     "website": "https://palestine.unwomen.org/en/digital-library/publications/2018/10/assessment-of-sheltering-services",
     "names": {
-      "en": "Hayat Center for the Protection and Empowerment of Women and Families (مركز حياة لحماية وتمكين المرأة والأسرة) — Gaza",
-      "ar": "مركز حياة لحماية وتمكين المرأة والأسرة — غزة"
+      "en": "Hayat Center for the Protection and Empowerment of Women and Families (مركز حياة لحماية وتمكين المرأة والأسرة), Gaza",
+      "ar": "مركز حياة لحماية وتمكين المرأة والأسرة, غزة"
     },
     "address": {
       "en": "Al-Rimal, Gaza City & Mobile Displacement Protection Points (Deir al-Balah / Khan Younis), Gaza Strip | Toll-Free Helpline: 1800-171-171 | Tel: +970 8 282 7047 | SAWA: 164 / 121"
@@ -130063,8 +130063,8 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "Hayat Center for the Protection and Empowerment of Women and Families (مركز حياة لحماية وتمكين المرأة والأسرة) — Gaza",
-      "ar": "مركز حياة لحماية وتمكين المرأة والأسرة — غزة"
+      "en": "Hayat Center for the Protection and Empowerment of Women and Families (مركز حياة لحماية وتمكين المرأة والأسرة), Gaza",
+      "ar": "مركز حياة لحماية وتمكين المرأة والأسرة, غزة"
     },
     "regionDistrict": "Gaza City & Deir al-Balah / Khan Younis, Gaza Strip, Palestine",
     "categoryBadge": {
@@ -130086,8 +130086,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Gaza City",
     "website": "https://palestine.unwomen.org/en/digital-library/publications/2018/10/assessment-of-sheltering-services",
     "names": {
-      "en": "Beit Al-Aman Safe Home for Women (بيت الأمان لحماية النساء) & AISHA / Wefaq Women’s Protection Network — Gaza",
-      "ar": "بيت الأمان لحماية النساء وجمعية عايشة لحماية المرأة والطفل وجمعية وفاق — غزة"
+      "en": "Beit Al-Aman Safe Home for Women (بيت الأمان لحماية النساء) & AISHA / Wefaq Women’s Protection Network, Gaza",
+      "ar": "بيت الأمان لحماية النساء وجمعية عايشة لحماية المرأة والطفل وجمعية وفاق, غزة"
     },
     "address": {
       "en": "Gaza City, Khan Younis & Rafah, Gaza Strip | SAWA Toll-Free Line: 164 or 121 | AISHA Helpline: 1800-171-171"
@@ -130102,8 +130102,8 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "Beit Al-Aman Safe Home for Women (بيت الأمان لحماية النساء) & AISHA / Wefaq Women’s Protection Network — Gaza",
-      "ar": "بيت الأمان لحماية النساء وجمعية عايشة لحماية المرأة والطفل وجمعية وفاق — غزة"
+      "en": "Beit Al-Aman Safe Home for Women (بيت الأمان لحماية النساء) & AISHA / Wefaq Women’s Protection Network, Gaza",
+      "ar": "بيت الأمان لحماية النساء وجمعية عايشة لحماية المرأة والطفل وجمعية وفاق, غزة"
     },
     "regionDistrict": "Gaza City, Gaza Strip, Palestine",
     "categoryBadge": {
@@ -130125,7 +130125,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Ramallah, Jerusalem & Hebron",
     "website": "https://www.sawa.ps/",
     "names": {
-      "en": "SAWA (مؤسسة سوا — 121 / 164 Helpline), WCLAC (مركز المرأة للإرشاد القانوني) & PSCCW (مركز الإرشاد النفسي) — Ramallah, Jerusalem & Hebron",
+      "en": "SAWA (مؤسسة سوا, 121 / 164 Helpline), WCLAC (مركز المرأة للإرشاد القانوني) & PSCCW (مركز الإرشاد النفسي), Ramallah, Jerusalem & Hebron",
       "ar": "مؤسسة سوا (خط الطوارئ 121 / 164) ومركز المرأة للإرشاد القانوني والاجتماعي (WCLAC) ومركز الإرشاد النفسي والاجتماعي للمرأة (PSCCW)"
     },
     "address": {
@@ -130141,7 +130141,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "SAWA (مؤسسة سوا — 121 / 164 Helpline), WCLAC (مركز المرأة للإرشاد القانوني) & PSCCW (مركز الإرشاد النفسي) — Ramallah, Jerusalem & Hebron",
+      "en": "SAWA (مؤسسة سوا, 121 / 164 Helpline), WCLAC (مركز المرأة للإرشاد القانوني) & PSCCW (مركز الإرشاد النفسي), Ramallah, Jerusalem & Hebron",
       "ar": "مؤسسة سوا (خط الطوارئ 121 / 164) ومركز المرأة للإرشاد القانوني والاجتماعي (WCLAC) ومركز الإرشاد النفسي والاجتماعي للمرأة (PSCCW)"
     },
     "regionDistrict": "Ramallah, Jerusalem & Hebron, Ramallah, East Jerusalem & Hebron, Palestine",
@@ -130164,9 +130164,9 @@ export const WORLD_CENTERS_DIRECTORY = [
     "city": "Be’er Sheva, Rahat, Lakiya & Unrecognized Negev Bedouin Villages",
     "website": "https://hias.org/news/helping-israels-bedouin-women-strive-better-future/",
     "names": {
-      "en": "Al-Nashmiat (النشميات), Ma’an & HIAS Negev Protection Network — Women’s Shelter & Support SPECIFICALLY for Bedouin Women (Be’er Sheva, Rahat & Lakiya)",
-      "ar": "حركة النشميات ومنتدى المؤسسات النسائية العربية البدوية في النقب (معاً) — ملجأ ودعم مخصص للنساء البدويات في النقب (بئر السبع، رهط واللقية)",
-      "he": "א-נשמיאת, פורום מען וסיוע HIAS בנגב — מענה, מקלט והגנה במיוחד לנשים בדואיות בנגב (באר שבע, רהט, לקיה והכפרים הלא-מוכרים)"
+      "en": "Al-Nashmiat (النشميات), Ma’an & HIAS Negev Protection Network, Women’s Shelter & Support SPECIFICALLY for Bedouin Women (Be’er Sheva, Rahat & Lakiya)",
+      "ar": "حركة النشميات ومنتدى المؤسسات النسائية العربية البدوية في النقب (معاً), ملجأ ودعم مخصص للنساء البدويات في النقب (بئر السبع، رهط واللقية)",
+      "he": "א-נשמיאת, פורום מען וסיוע HIAS בנגב, מענה, מקלט והגנה במיוחד לנשים בדואיות בנגב (באר שבע, רהט, לקיה והכפרים הלא-מוכרים)"
     },
     "address": {
       "en": "65 HaZvi St / Ben-Zvi St 11, Be’er Sheva, Rahat, Lakiya & Unrecognized Negev Villages, Israel | Bedouin Women’s Rights Center (Itach-Ma’aki / Ma’an): +972 8-627-2462 | Maslan Negev 24/7 Arabic/Bedouin Crisis Line: 1202 (+972 8-642-1313) | 24/7 Arabic Shelter Placement Line: 118"
@@ -130181,9 +130181,9 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "name": {
-      "en": "Al-Nashmiat (النشميات), Ma’an & HIAS Negev Protection Network — Women’s Shelter & Support SPECIFICALLY for Bedouin Women (Be’er Sheva, Rahat & Lakiya)",
-      "ar": "حركة النشميات ومنتدى المؤسسات النسائية العربية البدوية في النقب (معاً) — ملجأ ودعم مخصص للنساء البدويات في النقب (بئر السبع، رهط واللقية)",
-      "he": "א-נשמיאת, פורום מען וסיוע HIAS בנגב — מענה, מקלט והגנה במיוחד לנשים בדואיות בנגב (באר שבע, רהט, לקיה והכפרים הלא-מוכרים)"
+      "en": "Al-Nashmiat (النشميات), Ma’an & HIAS Negev Protection Network, Women’s Shelter & Support SPECIFICALLY for Bedouin Women (Be’er Sheva, Rahat & Lakiya)",
+      "ar": "حركة النشميات ومنتدى المؤسسات النسائية العربية البدوية في النقب (معاً), ملجأ ودعم مخصص للنساء البدويات في النقب (بئر السبع، رهط واللقية)",
+      "he": "א-נשמיאת, פורום מען וסיוע HIAS בנגב, מענה, מקלט והגנה במיוחד לנשים בדואיות בנגב (באר שבע, רהט, לקיה והכפרים הלא-מוכרים)"
     },
     "regionDistrict": "Be’er Sheva, Rahat, Lakiya & Unrecognized Negev Bedouin Villages, Southern District (Negev / Naqab), Israel",
     "categoryBadge": {
@@ -130201,7 +130201,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 18.0864,
     "lng": -15.9781,
     "name": {
-      "en": "Nouakchott National Hospital Center (Centre Hospitalier National — CHN) — Nouakchott",
+      "en": "Nouakchott National Hospital Center (Centre Hospitalier National, CHN), Nouakchott",
       "fr": "Centre Hospitalier National de Nouakchott (CHN)",
       "ar": "المركز الاستشفائي الوطني في نواكشوط (CHN)"
     },
@@ -130230,9 +130230,9 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 18.1032,
     "lng": -15.9325,
     "name": {
-      "en": "Sheikh Zayed Hospital (Hôpital Cheikh Zayed) — Nouakchott",
+      "en": "Sheikh Zayed Hospital (Hôpital Cheikh Zayed), Nouakchott",
       "fr": "Hôpital Cheikh Zayed de Nouakchott (Dar Naïm)",
-      "ar": "مستشفى الشيخ زايد — نواكشوط"
+      "ar": "مستشفى الشيخ زايد, نواكشوط"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -130259,9 +130259,9 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 18.0468,
     "lng": -15.9612,
     "name": {
-      "en": "Hospital of Friendship (Hôpital de l’Amitié) — Arafat, Nouakchott",
-      "fr": "Hôpital de l’Amitié d’Arafat — Nouakchott",
-      "ar": "مستشفى الصداقة — عرفات، نواكشوط"
+      "en": "Hospital of Friendship (Hôpital de l’Amitié), Arafat, Nouakchott",
+      "fr": "Hôpital de l’Amitié d’Arafat, Nouakchott",
+      "ar": "مستشفى الصداقة, عرفات، نواكشوط"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -130288,9 +130288,9 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 18.0955,
     "lng": -15.9685,
     "name": {
-      "en": "Military Hospital of Nouakchott, National Eye Hospital & Centre Neuro-Psychiatrique — Nouakchott",
+      "en": "Military Hospital of Nouakchott, National Eye Hospital & Centre Neuro-Psychiatrique, Nouakchott",
       "fr": "Hôpital Militaire de Nouakchott, Centre National d’Ophtalmologie & Centre Neuro-Psychiatrique",
-      "ar": "المستشفى العسكري، المستشفى الوطني للعيون والمركز العصبي النفسي — نواكشوط"
+      "ar": "المستشفى العسكري، المستشفى الوطني للعيون والمركز العصبي النفسي, نواكشوط"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -130317,9 +130317,9 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 18.0998,
     "lng": -15.9942,
     "name": {
-      "en": "Clinique Ibn Sina (Private 24/7 Hospital & Maternity) — Tevragh Zeina, Nouakchott",
-      "fr": "Clinique Ibn Sina — Tevragh Zeina, Nouakchott",
-      "ar": "عيادة ومستشفى ابن سينا — تفرغ زينة، نواكشوط"
+      "en": "Clinique Ibn Sina (Private 24/7 Hospital & Maternity), Tevragh Zeina, Nouakchott",
+      "fr": "Clinique Ibn Sina, Tevragh Zeina, Nouakchott",
+      "ar": "عيادة ومستشفى ابن سينا, تفرغ زينة، نواكشوط"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -130346,9 +130346,9 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 18.1012,
     "lng": -15.9845,
     "name": {
-      "en": "Clinique Chiva, Clinique Kissi & Clinique Ennajda — Tevragh Zeina, Nouakchott",
-      "fr": "Clinique Chiva, Clinique Kissi & Clinique Ennajda — Tevragh Zeina, Nouakchott",
-      "ar": "مصحة الشفاء، مصحة كيسي ومصحة النجدة — تفرغ زينة، نواكشوط"
+      "en": "Clinique Chiva, Clinique Kissi & Clinique Ennajda, Tevragh Zeina, Nouakchott",
+      "fr": "Clinique Chiva, Clinique Kissi & Clinique Ennajda, Tevragh Zeina, Nouakchott",
+      "ar": "مصحة الشفاء، مصحة كيسي ومصحة النجدة, تفرغ زينة، نواكشوط"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -130375,9 +130375,9 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 20.9385,
     "lng": -17.0312,
     "name": {
-      "en": "Nouadhibou Specialty Hospital Center & Hôpital de la Fraternidad — Nouadhibou",
+      "en": "Nouadhibou Specialty Hospital Center & Hôpital de la Fraternidad, Nouadhibou",
       "fr": "Centre Hospitalier des Spécialités de Nouadhibou & Hôpital de la Fraternidad",
-      "ar": "مركز نواذيبو للتخصصات الطبية ومستشفى الإخاء — نواذيبو"
+      "ar": "مركز نواذيبو للتخصصات الطبية ومستشفى الإخاء, نواذيبو"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -130404,7 +130404,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 16.1503,
     "lng": -13.5036,
     "name": {
-      "en": "Kaédi Regional Hospital (Centre Hospitalier Régional de Kaédi) — Gorgol",
+      "en": "Kaédi Regional Hospital (Centre Hospitalier Régional de Kaédi), Gorgol",
       "fr": "Centre Hospitalier Régional de Kaédi (Gorgol)",
       "ar": "المستشفى الجهوي في كيهيدي (غورغول)"
     },
@@ -130433,7 +130433,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 16.5912,
     "lng": -14.2714,
     "name": {
-      "en": "Boghé Regional Hospital & Aleg Regional Hospital — Brakna Region",
+      "en": "Boghé Regional Hospital & Aleg Regional Hospital, Brakna Region",
       "fr": "Hôpital Régional de Boghé & Centre Hospitalier d’Aleg (Brakna)",
       "ar": "مستشفى بوغي الجهوي ومستشفى ألاك الجهوي (لبراكنة)"
     },
@@ -130462,7 +130462,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 16.5138,
     "lng": -15.8053,
     "name": {
-      "en": "Rosso Regional Hospital (Centre Hospitalier Régional de Rosso) — Trarza",
+      "en": "Rosso Regional Hospital (Centre Hospitalier Régional de Rosso), Trarza",
       "fr": "Centre Hospitalier Régional de Rosso (Trarza)",
       "ar": "المستشفى الجهوي في روصو (الترارزة)"
     },
@@ -130549,8 +130549,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -1.2921,
     "lng": 36.789,
     "name": {
-      "en": "UNHCR Kenya Helpline (1517), HAK National GBV Hotline (1195) & GVRC Women’s Recovery Center — Nairobi",
-      "sw": "Simu ya Bure ya UNHCR Kenya (1517), HAK GBV (1195) na Kituo cha GVRC — Nairobi"
+      "en": "UNHCR Kenya Helpline (1517), HAK National GBV Hotline (1195) & GVRC Women’s Recovery Center, Nairobi",
+      "sw": "Simu ya Bure ya UNHCR Kenya (1517), HAK GBV (1195) na Kituo cha GVRC, Nairobi"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -130577,8 +130577,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 3.7167,
     "lng": 34.8667,
     "name": {
-      "en": "UNHCR Kakuma & Kalobeyei Refugee Camp GBV Safe Haven & DRC Helpline (0800 720 414) — Turkana",
-      "sw": "Kituo cha Usalama cha UNHCR na DRC kwa Waathiriwa wa GBV — Kakuma na Kalobeyei"
+      "en": "UNHCR Kakuma & Kalobeyei Refugee Camp GBV Safe Haven & DRC Helpline (0800 720 414), Turkana",
+      "sw": "Kituo cha Usalama cha UNHCR na DRC kwa Waathiriwa wa GBV, Kakuma na Kalobeyei"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -130605,7 +130605,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 0.0512,
     "lng": 40.3125,
     "name": {
-      "en": "UNHCR Dadaab Refugee Complex Women’s Safe Haven & IRC / CARE GBV Support Center — Dadaab",
+      "en": "UNHCR Dadaab Refugee Complex Women’s Safe Haven & IRC / CARE GBV Support Center, Dadaab",
       "so": "Xarunta Badbaadada Haweenka ee UNHCR Dadaab (Xagardheer, Ifo & Dhadhaab)"
     },
     "categoryBadge": {
@@ -130633,8 +130633,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 0.3163,
     "lng": 32.5822,
     "name": {
-      "en": "UNHCR Uganda FRRM GBV Helpline (0800 32 32 32), Sauti (116) & FIDA Women’s Legal Aid — Kampala",
-      "sw": "Simu ya Bure ya UNHCR Uganda (0800 32 32 32) na Msaada wa Kisheria wa FIDA — Kampala"
+      "en": "UNHCR Uganda FRRM GBV Helpline (0800 32 32 32), Sauti (116) & FIDA Women’s Legal Aid, Kampala",
+      "sw": "Simu ya Bure ya UNHCR Uganda (0800 32 32 32) na Msaada wa Kisheria wa FIDA, Kampala"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -130661,8 +130661,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 19.6158,
     "lng": 37.2164,
     "name": {
-      "en": "UNHCR Sudan Interagency Protection & GBV Call Centre (1460) & CVAW / SIHA Women’s Safe Spaces — Port Sudan, Khartoum & Darfur",
-      "ar": "مركز اتصال المفوضية في السودان (1460) ووحدة مكافحة العنف ضد المرأة والمساحات الآمنة — بورتسودان والخرطوم ودارفور"
+      "en": "UNHCR Sudan Interagency Protection & GBV Call Centre (1460) & CVAW / SIHA Women’s Safe Spaces, Port Sudan, Khartoum & Darfur",
+      "ar": "مركز اتصال المفوضية في السودان (1460) ووحدة مكافحة العنف ضد المرأة والمساحات الآمنة, بورتسودان والخرطوم ودارفور"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -130689,8 +130689,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 8.9982,
     "lng": 38.7615,
     "name": {
-      "en": "UNHCR Ethiopia Protection Hotline (+251 905 012823), AWSAD Women’s Sanctuary & Allegtha (6388) — Addis Ababa",
-      "am": "የተባበሩት መንግስታት የስደተኞች ኮሚሽን (UNHCR) እና የሴቶች መጠለያ (AWSAD / 6388) — አዲስ አበባ"
+      "en": "UNHCR Ethiopia Protection Hotline (+251 905 012823), AWSAD Women’s Sanctuary & Allegtha (6388), Addis Ababa",
+      "am": "የተባበሩት መንግስታት የስደተኞች ኮሚሽን (UNHCR) እና የሴቶች መጠለያ (AWSAD / 6388), አዲስ አበባ"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -130745,8 +130745,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -1.9441,
     "lng": 30.0619,
     "name": {
-      "en": "UNHCR Rwanda GBV Protection Line (0788 384 932 / 4433) & Isange One-Stop Center (3512) — Kigali & Refugee Camps",
-      "fr": "Ligne de Protection VBG du HCR Rwanda (0788 384 932 / 4433) & Centre Isange One-Stop (3512) — Kigali & Camps"
+      "en": "UNHCR Rwanda GBV Protection Line (0788 384 932 / 4433) & Isange One-Stop Center (3512), Kigali & Refugee Camps",
+      "fr": "Ligne de Protection VBG du HCR Rwanda (0788 384 932 / 4433) & Centre Isange One-Stop (3512), Kigali & Camps"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -130773,8 +130773,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -3.3822,
     "lng": 29.3644,
     "name": {
-      "en": "UNHCR Burundi VBG Support & Centre Seruka / Save the Children Maisons d’Écoute — Bujumbura & Camps",
-      "fr": "HCR Burundi Soutien VBG, Centre Seruka & Maisons d’Écoute Save the Children — Bujumbura & Camps"
+      "en": "UNHCR Burundi VBG Support & Centre Seruka / Save the Children Maisons d’Écoute, Bujumbura & Camps",
+      "fr": "HCR Burundi Soutien VBG, Centre Seruka & Maisons d’Écoute Save the Children, Bujumbura & Camps"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -130801,8 +130801,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -4.528,
     "lng": 30.652,
     "name": {
-      "en": "UNHCR & IRC Women’s Wellness & GBV Safe Center — Nyarugusu Refugee Camp (Kasulu, Kigoma)",
-      "sw": "Vituo vya Usalama vya Wanawake vya UNHCR na IRC — Nyarugusu, Nduta na Dar es Salaam"
+      "en": "UNHCR & IRC Women’s Wellness & GBV Safe Center, Nyarugusu Refugee Camp (Kasulu, Kigoma)",
+      "sw": "Vituo vya Usalama vya Wanawake vya UNHCR na IRC, Nyarugusu, Nduta na Dar es Salaam"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -130829,8 +130829,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 12.3714,
     "lng": -1.5197,
     "name": {
-      "en": "UNHCR Burkina Faso Ligne Verte VBG (800 01 287) & CONAREF Centres d’Écoute — Ouagadougou, Dori & Bobo-Dioulasso",
-      "fr": "HCR Burkina Faso Ligne Gratuite VBG (800 01 287 / 80 00 11 12) & Centres d’Écoute — Ouagadougou, Dori & Bobo-Dioulasso"
+      "en": "UNHCR Burkina Faso Ligne Verte VBG (800 01 287) & CONAREF Centres d’Écoute, Ouagadougou, Dori & Bobo-Dioulasso",
+      "fr": "HCR Burkina Faso Ligne Gratuite VBG (800 01 287 / 80 00 11 12) & Centres d’Écoute, Ouagadougou, Dori & Bobo-Dioulasso"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -130857,8 +130857,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 12.6392,
     "lng": -8.0029,
     "name": {
-      "en": "UNHCR Mali One-Stop Center VBG (80 00 11 15) & APDF Maison de la Femme — Bamako, Mopti & Gao",
-      "fr": "HCR Mali Guichet Unique VBG (Ligne Verte 80 00 11 15) & Maison de la Femme APDF — Bamako, Mopti & Gao"
+      "en": "UNHCR Mali One-Stop Center VBG (80 00 11 15) & APDF Maison de la Femme, Bamako, Mopti & Gao",
+      "fr": "HCR Mali Guichet Unique VBG (Ligne Verte 80 00 11 15) & Maison de la Femme APDF, Bamako, Mopti & Gao"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -130885,9 +130885,9 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 12.1348,
     "lng": 15.0557,
     "name": {
-      "en": "UNHCR Chad (Tchad) & CNARR Structures Focalisantes VBG & Maisons de la Femme — N’Djamena, Abéché & Adré",
-      "fr": "HCR Tchad, CNARR & Centres d’Écoute VBG — N’Djamena, Abéché, Adré & Goz Beïda",
-      "ar": "المفوضية السامية لشؤون اللاجئين في تشاد ومراكز الاستماع وحماية المرأة — انجمينا وأبشي وأدري"
+      "en": "UNHCR Chad (Tchad) & CNARR Structures Focalisantes VBG & Maisons de la Femme, N’Djamena, Abéché & Adré",
+      "fr": "HCR Tchad, CNARR & Centres d’Écoute VBG, N’Djamena, Abéché, Adré & Goz Beïda",
+      "ar": "المفوضية السامية لشؤون اللاجئين في تشاد ومراكز الاستماع وحماية المرأة, انجمينا وأبشي وأدري"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -130914,8 +130914,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 3.888,
     "lng": 11.509,
     "name": {
-      "en": "UNHCR Cameroon Protection Hub (+237 222 20 29 54) & ALVF / ACAFEJ Women’s Safe Centers — Yaoundé, Douala & Maroua",
-      "fr": "HCR Cameroun Bureau de Protection (+237 222 20 29 54) & Centres d’Écoute VBG ALVF / ACAFEJ — Yaoundé, Douala & Maroua"
+      "en": "UNHCR Cameroon Protection Hub (+237 222 20 29 54) & ALVF / ACAFEJ Women’s Safe Centers, Yaoundé, Douala & Maroua",
+      "fr": "HCR Cameroun Bureau de Protection (+237 222 20 29 54) & Centres d’Écoute VBG ALVF / ACAFEJ, Yaoundé, Douala & Maroua"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -130942,8 +130942,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 4.3612,
     "lng": 18.555,
     "name": {
-      "en": "UNHCR Central African Republic (RCA), UMIRR & AFJC Maisons d’Écoute VBG (1325 / 4040) — Bangui",
-      "fr": "HCR République Centrafricaine, UMIRR & Maisons d’Écoute VBG (1325 / 4040) — Bangui"
+      "en": "UNHCR Central African Republic (RCA), UMIRR & AFJC Maisons d’Écoute VBG (1325 / 4040), Bangui",
+      "fr": "HCR République Centrafricaine, UMIRR & Maisons d’Écoute VBG (1325 / 4040), Bangui"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -130970,7 +130970,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 9.0765,
     "lng": 7.3986,
     "name": {
-      "en": "UNHCR Nigeria GBV Protection Network, Mirabel Centre & WARIF / NAPTIP Helpline (0800 033 3333 / 627) — Abuja, Lagos & Maiduguri"
+      "en": "UNHCR Nigeria GBV Protection Network, Mirabel Centre & WARIF / NAPTIP Helpline (0800 033 3333 / 627), Abuja, Lagos & Maiduguri"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -130997,8 +130997,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 14.6962,
     "lng": -17.4581,
     "name": {
-      "en": "UNHCR Senegal & Green Village Foundation (GVF / Bureau d’Orientation Sociale) & Ligne VBG 116 — Point E, Dakar",
-      "fr": "HCR Sénégal, Green Village Foundation (Bureau d’Orientation Sociale — BOS) & Ligne Verte VBG 116 — Point E, Dakar"
+      "en": "UNHCR Senegal & Green Village Foundation (GVF / Bureau d’Orientation Sociale) & Ligne VBG 116, Point E, Dakar",
+      "fr": "HCR Sénégal, Green Village Foundation (Bureau d’Orientation Sociale, BOS) & Ligne Verte VBG 116, Point E, Dakar"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -131054,9 +131054,9 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 18.1065,
     "lng": -16.0012,
     "name": {
-      "en": "UNHCR Mauritania 24/7 Toll-Free VBG & Protection Green Lines (8000 3000 / 8000 3001 / 8000 3002) — Nouakchott & Mbera",
-      "fr": "HCR Mauritanie Lignes Vertes Gratuites 24/7 Protection & VBG (8000 3000 / 3001 / 3002) — Nouakchott, Nouadhibou & Camp de Mbera",
-      "ar": "الخط الأخضر المجاني للمفوضية في موريتانيا على مدار 24 ساعة (8000 3000 / 8000 3001 / 8000 3002) — نواكشوط ومخيم امبرة"
+      "en": "UNHCR Mauritania 24/7 Toll-Free VBG & Protection Green Lines (8000 3000 / 8000 3001 / 8000 3002), Nouakchott & Mbera",
+      "fr": "HCR Mauritanie Lignes Vertes Gratuites 24/7 Protection & VBG (8000 3000 / 3001 / 3002), Nouakchott, Nouadhibou & Camp de Mbera",
+      "ar": "الخط الأخضر المجاني للمفوضية في موريتانيا على مدار 24 ساعة (8000 3000 / 8000 3001 / 8000 3002), نواكشوط ومخيم امبرة"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -131084,7 +131084,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 31.2001,
     "name": {
       "en": "UNHCR Egypt GBV Network: Etijah 24/7 WhatsApp (01015450440), MSF Sexual Violence Clinic (Giza) & CARE / Refuge Egypt",
-      "ar": "شبكة حماية المرأة للمفوضية في مصر: اتجاه (01015450440)، عيادة أطباء بلا حدود بالمهندسين (01222213181) وهيئة كير — القاهرة والجيزة وأسوان"
+      "ar": "شبكة حماية المرأة للمفوضية في مصر: اتجاه (01015450440)، عيادة أطباء بلا حدود بالمهندسين (01222213181) وهيئة كير, القاهرة والجيزة وأسوان"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -131111,8 +131111,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 32.8872,
     "lng": 13.1913,
     "name": {
-      "en": "UNHCR Libya Tawasul Protection Hotline (1504), Community Day Centers & National VAW Line (1417) — Tripoli & Benghazi",
-      "ar": "خط تواصل للمفوضية في ليبيا (1504) والمراكز المجتمعية وخط دعم المرأة (1417) — طرابلس وبنغازي"
+      "en": "UNHCR Libya Tawasul Protection Hotline (1504), Community Day Centers & National VAW Line (1417), Tripoli & Benghazi",
+      "ar": "خط تواصل للمفوضية في ليبيا (1504) والمراكز المجتمعية وخط دعم المرأة (1417), طرابلس وبنغازي"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -131168,9 +131168,9 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.8485,
     "lng": 10.1815,
     "name": {
-      "en": "UNHCR Tunisia Protection Hub, ATFD / Beity Women’s Shelters & Ligne Verte VBG (1899) — Tunis, Sfax & Zarzis",
-      "fr": "HCR Tunisie, Centres d’Hébergement ATFD / Beity & Ligne Verte 1899 — Tunis, Sfax & Zarzis",
-      "ar": "المفوضية السامية لشؤون اللاجئين في تونس وجمعية النساء الديمقراطيات وبيتي والخط الأخضر (1899) — تونس وصفاقس وجرجيس"
+      "en": "UNHCR Tunisia Protection Hub, ATFD / Beity Women’s Shelters & Ligne Verte VBG (1899), Tunis, Sfax & Zarzis",
+      "fr": "HCR Tunisie, Centres d’Hébergement ATFD / Beity & Ligne Verte 1899, Tunis, Sfax & Zarzis",
+      "ar": "المفوضية السامية لشؤون اللاجئين في تونس وجمعية النساء الديمقراطيات وبيتي والخط الأخضر (1899), تونس وصفاقس وجرجيس"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -131197,7 +131197,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -25.7681,
     "lng": 28.2295,
     "name": {
-      "en": "UNHCR South Africa Toll-Free Helpline (0800 100 030) & National GBV Command Centre (0800 428 428) — Pretoria & Nationwide"
+      "en": "UNHCR South Africa Toll-Free Helpline (0800 100 030) & National GBV Command Centre (0800 428 428), Pretoria & Nationwide"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -131251,7 +131251,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 9.0392,
     "lng": 7.4638,
     "name": {
-      "en": "National Hospital Abuja & University of Abuja Teaching Hospital (Gwagwalada) — Abuja"
+      "en": "National Hospital Abuja & University of Abuja Teaching Hospital (Gwagwalada), Abuja"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -131278,7 +131278,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 6.5176,
     "lng": 3.3539,
     "name": {
-      "en": "Lagos University Teaching Hospital (LUTH), Lagos Island Maternity Hospital & LASUTH (Mirabel Centre) — Lagos"
+      "en": "Lagos University Teaching Hospital (LUTH), Lagos Island Maternity Hospital & LASUTH (Mirabel Centre), Lagos"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -131332,7 +131332,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 5.5369,
     "lng": -0.2274,
     "name": {
-      "en": "Korle-Bu Teaching Hospital, Greater Accra Regional Hospital (Ridge), 37 Military Hospital & UGMC — Accra"
+      "en": "Korle-Bu Teaching Hospital, Greater Accra Regional Hospital (Ridge), 37 Military Hospital & UGMC, Accra"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -131386,7 +131386,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 14.6644,
     "lng": -17.4342,
     "name": {
-      "en": "Hôpital Principal de Dakar, CHU de Fann, Maternité Abass Ndao, HOGGY & Hôpital de Touba — Dakar & Regions",
+      "en": "Hôpital Principal de Dakar, CHU de Fann, Maternité Abass Ndao, HOGGY & Hôpital de Touba, Dakar & Regions",
       "fr": "Hôpital Principal de Dakar, CHU de Fann, Maternité de l’Hôpital Abass Ndao, HOGGY & Hôpital de Touba"
     },
     "categoryBadge": {
@@ -131414,7 +131414,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 5.3484,
     "lng": -3.9876,
     "name": {
-      "en": "CHU de Cocody, CHU de Treichville, CHU de Yopougon, CHU d’Angré, PISAM & CHR de Bouaké / Yamoussoukro — Côte d’Ivoire",
+      "en": "CHU de Cocody, CHU de Treichville, CHU de Yopougon, CHU d’Angré, PISAM & CHR de Bouaké / Yamoussoukro, Côte d’Ivoire",
       "fr": "CHU de Cocody, CHU de Treichville, CHU de Yopougon, CHU d’Angré, PISAM (Abidjan) & CHR de Bouaké / Yamoussoukro"
     },
     "categoryBadge": {
@@ -131442,8 +131442,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 12.6685,
     "lng": -7.9942,
     "name": {
-      "en": "CHU du Point G, CHU Gabriel Touré, Hôpital du Mali & CHU de Kati — Bamako",
-      "fr": "Centre Hospitalier Universitaire du Point G, CHU Gabriel Touré & Hôpital du Mali — Bamako"
+      "en": "CHU du Point G, CHU Gabriel Touré, Hôpital du Mali & CHU de Kati, Bamako",
+      "fr": "Centre Hospitalier Universitaire du Point G, CHU Gabriel Touré & Hôpital du Mali, Bamako"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -131498,8 +131498,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 9.5358,
     "lng": -13.6812,
     "name": {
-      "en": "Donka National University Hospital, CHU Ignace Deen & Sino-Guinean Friendship Hospital — Conakry",
-      "fr": "Hôpital National Donka, CHU Ignace Deen & Hôpital de l’Amitié Sino-Guinéenne — Conakry"
+      "en": "Donka National University Hospital, CHU Ignace Deen & Sino-Guinean Friendship Hospital, Conakry",
+      "fr": "Hôpital National Donka, CHU Ignace Deen & Hôpital de l’Amitié Sino-Guinéenne, Conakry"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -131526,7 +131526,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 8.4844,
     "lng": -13.2145,
     "name": {
-      "en": "Princess Christian Maternity Hospital (PCMH — Cottage Hospital), Connaught Hospital (Freetown) & Makeni / Kenema Government Hospitals"
+      "en": "Princess Christian Maternity Hospital (PCMH, Cottage Hospital), Connaught Hospital (Freetown) & Makeni / Kenema Government Hospitals"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -131553,7 +131553,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 6.2882,
     "lng": -10.7712,
     "name": {
-      "en": "John F. Kennedy Medical Center (JFKMC Maternity Center), Redemption Hospital, ELWA Hospital & St. Joseph’s Catholic Hospital — Monrovia"
+      "en": "John F. Kennedy Medical Center (JFKMC Maternity Center), Redemption Hospital, ELWA Hospital & St. Joseph’s Catholic Hospital, Monrovia"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -131608,7 +131608,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 3.8965,
     "lng": 11.5342,
     "name": {
-      "en": "Hôpital Gynéco-Obstétrique et Pédiatrique de Yaoundé (HGOPY), Yaoundé Central Hospital, CHU de Yaoundé & Douala General / Laquintinie Hospital — Cameroon",
+      "en": "Hôpital Gynéco-Obstétrique et Pédiatrique de Yaoundé (HGOPY), Yaoundé Central Hospital, CHU de Yaoundé & Douala General / Laquintinie Hospital, Cameroon",
       "fr": "Hôpital Gynéco-Obstétrique et Pédiatrique de Yaoundé (HGOPY), Hôpital Central de Yaoundé & Hôpital Général / Laquintinie de Douala"
     },
     "categoryBadge": {
@@ -131664,8 +131664,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -8.8214,
     "lng": 13.2385,
     "name": {
-      "en": "Lucrécia Paím Maternity Hospital (Maternidade Lucrécia Paím), Josina Machel Hospital, Américo Boavida Hospital & Clínica Girassol — Luanda",
-      "pt": "Maternidade Lucrécia Paím, Hospital Josina Machel, Hospital Universitário Américo Boavida & Clínica Sagrada Esperança / Girassol — Luanda"
+      "en": "Lucrécia Paím Maternity Hospital (Maternidade Lucrécia Paím), Josina Machel Hospital, Américo Boavida Hospital & Clínica Girassol, Luanda",
+      "pt": "Maternidade Lucrécia Paím, Hospital Josina Machel, Hospital Universitário Américo Boavida & Clínica Sagrada Esperança / Girassol, Luanda"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -131692,8 +131692,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -1.3011,
     "lng": 36.8072,
     "name": {
-      "en": "Kenyatta National Hospital (KNH), Pumwani Maternity Hospital, Aga Khan University Hospital, Nairobi Hospital & Moi Teaching and Referral Hospital (Eldoret) — Kenya",
-      "sw": "Hospitali ya Taifa ya Kenyatta (KNH), Hospitali ya Uzazi ya Pumwani, Aga Khan na MTRH Eldoret — Kenya"
+      "en": "Kenyatta National Hospital (KNH), Pumwani Maternity Hospital, Aga Khan University Hospital, Nairobi Hospital & Moi Teaching and Referral Hospital (Eldoret), Kenya",
+      "sw": "Hospitali ya Taifa ya Kenyatta (KNH), Hospitali ya Uzazi ya Pumwani, Aga Khan na MTRH Eldoret, Kenya"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -131720,7 +131720,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 0.3542,
     "lng": 32.5635,
     "name": {
-      "en": "Kawempe National Referral Maternity Hospital, Mulago Specialised Women and Neonatal Hospital, Mengo Hospital & St. Mary’s Hospital Lacor (Gulu) — Uganda"
+      "en": "Kawempe National Referral Maternity Hospital, Mulago Specialised Women and Neonatal Hospital, Mengo Hospital & St. Mary’s Hospital Lacor (Gulu), Uganda"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -131747,8 +131747,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -2.5278,
     "lng": 32.9056,
     "name": {
-      "en": "Bugando Medical Centre (BMC) — Zonal Referral & Maternity Hospital (Mwanza, Tanzania)",
-      "sw": "Hospitali ya Taifa Muhimbili (MNH), Aga Khan (Dar es Salaam), Bugando (Mwanza) na KCMC (Moshi) — Tanzania"
+      "en": "Bugando Medical Centre (BMC), Zonal Referral & Maternity Hospital (Mwanza, Tanzania)",
+      "sw": "Hospitali ya Taifa Muhimbili (MNH), Aga Khan (Dar es Salaam), Bugando (Mwanza) na KCMC (Moshi), Tanzania"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -131775,7 +131775,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 9.0138,
     "lng": 38.7522,
     "name": {
-      "en": "Gandhi Memorial Maternity Hospital, Tikur Anbessa (Black Lion) Specialized Hospital, St. Paul’s Hospital Millennium Medical College (Michu Clinic) & Ayder Hospital (Mekelle) — Ethiopia",
+      "en": "Gandhi Memorial Maternity Hospital, Tikur Anbessa (Black Lion) Specialized Hospital, St. Paul’s Hospital Millennium Medical College (Michu Clinic) & Ayder Hospital (Mekelle), Ethiopia",
       "am": "ጋንዲ መታሰቢያ ሆስፒታል (የእናቶች ሆስፒታል)፣ ጥቁር አንበሳ ስፔሻላይዝድ ሆስፒታል፣ ቅዱስ ጳውሎስ ሆስፒታል እና ዓይደር ሆስፒታል"
     },
     "categoryBadge": {
@@ -131803,7 +131803,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -1.9556,
     "lng": 30.0605,
     "name": {
-      "en": "University Teaching Hospital of Kigali (CHUK), King Faisal Hospital, Rwanda Military Hospital (Kanombe) & CHUB (Butare) — Rwanda",
+      "en": "University Teaching Hospital of Kigali (CHUK), King Faisal Hospital, Rwanda Military Hospital (Kanombe) & CHUB (Butare), Rwanda",
       "fr": "Centre Hospitalier Universitaire de Kigali (CHUK), Hôpital Roi Fayçal, Hôpital Militaire de Kanombe & CHUB (Huye)"
     },
     "categoryBadge": {
@@ -131831,7 +131831,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 30.0318,
     "lng": 31.2285,
     "name": {
-      "en": "Cairo University Hospitals (Kasr Al Ainy Maternity Hospital), Ain Shams University Maternity Hospital, El-Shatby Maternity Hospital (Alexandria), As-Salam International & Dar Al Fouad — Egypt",
+      "en": "Cairo University Hospitals (Kasr Al Ainy Maternity Hospital), Ain Shams University Maternity Hospital, El-Shatby Maternity Hospital (Alexandria), As-Salam International & Dar Al Fouad, Egypt",
       "ar": "مستشفيات جامعة القاهرة (مستشفى النساء والتوليد بقصر العيني)، مستشفى الدمرداش للنساء والتوليد (عين شمس) ومستشفى الشاطبي للولادة بالإسكندرية"
     },
     "categoryBadge": {
@@ -131859,7 +131859,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 33.9808,
     "lng": -6.8542,
     "name": {
-      "en": "Maternité Universitaire Souissi & CHU Ibn Sina (Rabat), CHU Ibn Rochd & Maternité Lalla Meryem (Casablanca) & CHU Mohammed VI (Marrakech) — Morocco",
+      "en": "Maternité Universitaire Souissi & CHU Ibn Sina (Rabat), CHU Ibn Rochd & Maternité Lalla Meryem (Casablanca) & CHU Mohammed VI (Marrakech), Morocco",
       "fr": "Maternité Universitaire Souissi & CHU Ibn Sina (Rabat), CHU Ibn Rochd & Maternité Lalla Meryem (Casablanca) & CHU Mohammed VI (Marrakech)",
       "ar": "مستشفى الولادة السويسي والمركز الاستشفائي ابن سينا (الرباط)، مستشفى ابن رشد ومستشفى الولادة للا مريم (الدار البيضاء) ومستشفى محمد السادس (مراكش)"
     },
@@ -131888,7 +131888,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.7618,
     "lng": 3.0552,
     "name": {
-      "en": "CHU Mustapha Pacha, CHU Nafissa Hamoud (Ex-Parnet Women’s & Maternity Hospital), CHU Béni Messous (Algiers) & CHU d’Oran — Algeria",
+      "en": "CHU Mustapha Pacha, CHU Nafissa Hamoud (Ex-Parnet Women’s & Maternity Hospital), CHU Béni Messous (Algiers) & CHU d’Oran, Algeria",
       "fr": "CHU Mustapha Pacha, CHU Nafissa Hamoud (Ex-Parnet Maternité), CHU Béni Messous (Alger) & CHU d’Oran",
       "ar": "المستشفى الجامعي مصطفى باشا، مستشفى نفيسة حمود للأم والطفل (بارني سابقاً) بالجزائر العاصمة والمستشفى الجامعي بوهران"
     },
@@ -131917,7 +131917,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.8012,
     "lng": 10.1615,
     "name": {
-      "en": "Centre de Maternité et de Néonatologie de Tunis (Wassila Bourguiba — La Rabta), Hôpital Charles Nicolle, Hôpital Aziza Othmana (Tunis), CHU Sahloul (Sousse) & CHU Habib Bourguiba (Sfax)",
+      "en": "Centre de Maternité et de Néonatologie de Tunis (Wassila Bourguiba, La Rabta), Hôpital Charles Nicolle, Hôpital Aziza Othmana (Tunis), CHU Sahloul (Sousse) & CHU Habib Bourguiba (Sfax)",
       "fr": "Centre de Maternité et de Néonatologie de Tunis (La Rabta), Hôpital Charles Nicolle (Tunis), CHU Sahloul (Sousse) & CHU Habib Bourguiba (Sfax)",
       "ar": "مركز التوليد وطب الرضع بتونس (وسيلة بورقيبة - الرابطة)، مستشفى شارل نيكول بتونس والمستشفيات الجامعية بسوسة وصفاقس"
     },
@@ -131946,7 +131946,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 32.8635,
     "lng": 13.2248,
     "name": {
-      "en": "Al-Jalaa Maternity and Gynecology Hospital (Tripoli), Tripoli University Hospital (Tripoli Medical Center), Benghazi Medical Center & Misrata Medical Center — Libya",
+      "en": "Al-Jalaa Maternity and Gynecology Hospital (Tripoli), Tripoli University Hospital (Tripoli Medical Center), Benghazi Medical Center & Misrata Medical Center, Libya",
       "ar": "مستشفى الجلاء للنساء والولادة بطرابلس، مستشفى طرابلس الجامعي، مركز بنغازي الطبي ومركز مصراتة الطبي"
     },
     "categoryBadge": {
@@ -131974,7 +131974,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -26.2597,
     "lng": 27.9401,
     "name": {
-      "en": "Chris Hani Baragwanath Academic Hospital (Soweto), Charlotte Maxeke Johannesburg Hospital, Groote Schuur & Mowbray Maternity Hospital (Cape Town) & Inkosi Albert Luthuli Central Hospital (Durban) — South Africa"
+      "en": "Chris Hani Baragwanath Academic Hospital (Soweto), Charlotte Maxeke Johannesburg Hospital, Groote Schuur & Mowbray Maternity Hospital (Cape Town) & Inkosi Albert Luthuli Central Hospital (Durban), South Africa"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -132001,7 +132001,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -17.8012,
     "lng": 31.0458,
     "name": {
-      "en": "Parirenyatwa Group of Hospitals (Mbuya Nehanda Maternity Hospital), Sally Mugabe Central Hospital (Harare) & Mpilo Central Hospital (Bulawayo) — Zimbabwe"
+      "en": "Parirenyatwa Group of Hospitals (Mbuya Nehanda Maternity Hospital), Sally Mugabe Central Hospital (Harare) & Mpilo Central Hospital (Bulawayo), Zimbabwe"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -132028,7 +132028,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -15.4342,
     "lng": 28.3125,
     "name": {
-      "en": "University Teaching Hospital — Women and Newborn Hospital (UTH Lusaka), Levy Mwanawasa University Teaching Hospital, Ndola Teaching Hospital & Kitwe Teaching Hospital — Zambia"
+      "en": "University Teaching Hospital, Women and Newborn Hospital (UTH Lusaka), Levy Mwanawasa University Teaching Hospital, Ndola Teaching Hospital & Kitwe Teaching Hospital, Zambia"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -132055,7 +132055,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -15.8021,
     "lng": 35.0185,
     "name": {
-      "en": "Queen Elizabeth Central Hospital (Chatinkha Maternity Wing — Blantyre) & Kamuzu Central Hospital / Bwaila Maternity (Lilongwe, Malawi) & Maputo / Beira / Nampula Central Hospitals (Mozambique)",
+      "en": "Queen Elizabeth Central Hospital (Chatinkha Maternity Wing, Blantyre) & Kamuzu Central Hospital / Bwaila Maternity (Lilongwe, Malawi) & Maputo / Beira / Nampula Central Hospitals (Mozambique)",
       "pt": "Hospital Central de Maputo, Beira e Nampula (Moçambique) & Queen Elizabeth / Kamuzu Central Hospitals (Malawi)"
     },
     "categoryBadge": {
@@ -132597,7 +132597,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 13.4667,
     "lng": 22.2,
     "name": {
-      "en": "UNHCR, HIAS & APLFT Women's Safe Spaces — Adré, Farchana, Bredjing & Treguine Refugee Camps"
+      "en": "UNHCR, HIAS & APLFT Women's Safe Spaces, Adré, Farchana, Bredjing & Treguine Refugee Camps"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -132624,7 +132624,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 15.1167,
     "lng": 22.25,
     "name": {
-      "en": "UNHCR, HIAS & CRT Women's Safe Spaces — Iriba, Guéréda, Touloum, Iridimi, Am Nabak & Milé Camps"
+      "en": "UNHCR, HIAS & CRT Women's Safe Spaces, Iriba, Guéréda, Touloum, Iridimi, Am Nabak & Milé Camps"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -132651,7 +132651,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 12.2236,
     "lng": 21.4144,
     "name": {
-      "en": "UNHCR, HIAS & APLFT Safe Spaces — Goz Beïda, Djabal, Goz Amir & Zabout Refugee Camps (Sila)"
+      "en": "UNHCR, HIAS & APLFT Safe Spaces, Goz Beïda, Djabal, Goz Amir & Zabout Refugee Camps (Sila)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -132678,7 +132678,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 7.9286,
     "lng": 16.6389,
     "name": {
-      "en": "UNHCR & APLFT Espaces Sûrs — Goré, Maro, Amboko, Dosseye, Gondjé & Belom Camps (Southern Chad)"
+      "en": "UNHCR & APLFT Espaces Sûrs, Goré, Maro, Amboko, Dosseye, Gondjé & Belom Camps (Southern Chad)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -132705,7 +132705,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 13.5333,
     "lng": 14.3167,
     "name": {
-      "en": "UNHCR, UNFPA & CRT Safe Spaces — Baga Sola, Bol & Dar es Salam Camp (Lake Chad Basin)"
+      "en": "UNHCR, UNFPA & CRT Safe Spaces, Baga Sola, Bol & Dar es Salam Camp (Lake Chad Basin)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -133024,12 +133024,12 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "algeria-unhcr-tindouf-rabouni-sahrawi-camps-gbv",
-    "regionDistrict": "Algeria (Tindouf — Rabouni, Smara, Laayoune, Awserd & Boujdour Camps)",
+    "regionDistrict": "Algeria (Tindouf, Rabouni, Smara, Laayoune, Awserd & Boujdour Camps)",
     "type": "safe-haven",
     "lat": 27.5833,
     "lng": -8.0333,
     "name": {
-      "en": "UNHCR & NUSW (Unión Nacional de Mujeres Saharauis) Casas de la Mujer — Tindouf Refugee Camps"
+      "en": "UNHCR & NUSW (Unión Nacional de Mujeres Saharauis) Casas de la Mujer, Tindouf Refugee Camps"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -133078,7 +133078,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "algeria-dakhla-camp-sahrawi-hospital-safe-space",
-    "regionDistrict": "Algeria (Dakhla Sahrawi Refugee Camp — Tindouf South-East)",
+    "regionDistrict": "Algeria (Dakhla Sahrawi Refugee Camp, Tindouf South-East)",
     "type": "safe-haven",
     "lat": 27.046,
     "lng": -6.835,
@@ -133240,7 +133240,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "algeria-eph-illizi-djanet-in-amenas",
-    "regionDistrict": "Algeria (Illizi, Djanet & In Amenas — Tassili n'Ajjer)",
+    "regionDistrict": "Algeria (Illizi, Djanet & In Amenas, Tassili n'Ajjer)",
     "type": "hospital",
     "lat": 26.4833,
     "lng": 8.4667,
@@ -133294,7 +133294,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "algeria-eph-ouargla-ghardaia-touggourt-el-oued",
-    "regionDistrict": "Algeria (Ouargla, Ghardaïa, Touggourt & El Oued — Northern Sahara)",
+    "regionDistrict": "Algeria (Ouargla, Ghardaïa, Touggourt & El Oued, Northern Sahara)",
     "type": "hospital",
     "lat": 31.95,
     "lng": 5.3333,
@@ -133402,7 +133402,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "mauritania-zouerate-fderik-bir-moghrein-tiris-zemmour",
-    "regionDistrict": "Mauritania (Zouerate, Fdérik & Bir Moghrein — Tiris Zemmour)",
+    "regionDistrict": "Mauritania (Zouerate, Fdérik & Bir Moghrein, Tiris Zemmour)",
     "type": "hospital",
     "lat": 22.7354,
     "lng": -12.4713,
@@ -133429,7 +133429,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "mauritania-tidjikja-tagant-akjoujt-inchiri",
-    "regionDistrict": "Mauritania (Tidjikja & Akjoujt — Tagant & Inchiri)",
+    "regionDistrict": "Mauritania (Tidjikja & Akjoujt, Tagant & Inchiri)",
     "type": "hospital",
     "lat": 18.5564,
     "lng": -11.4271,
@@ -133456,7 +133456,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "mauritania-aioun-el-atrouss-hodh-el-gharbi",
-    "regionDistrict": "Mauritania (Aïoun el-Atrouss & Tintane — Hodh El Gharbi)",
+    "regionDistrict": "Mauritania (Aïoun el-Atrouss & Tintane, Hodh El Gharbi)",
     "type": "hospital",
     "lat": 16.6614,
     "lng": -9.6149,
@@ -133483,12 +133483,12 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "mauritania-unhcr-mbera-camp-bassikounou-safe-haven",
-    "regionDistrict": "Mauritania (Mbera Refugee Camp & Bassikounou — Hodh Ech Chargui)",
+    "regionDistrict": "Mauritania (Mbera Refugee Camp & Bassikounou, Hodh Ech Chargui)",
     "type": "safe-haven",
     "lat": 15.8622,
     "lng": -5.9564,
     "name": {
-      "en": "UNHCR, LWF & AMSME Espaces Sûrs — Camp de Réfugiés de Mbéra & Bassikounou"
+      "en": "UNHCR, LWF & AMSME Espaces Sûrs, Camp de Réfugiés de Mbéra & Bassikounou"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -133564,7 +133564,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "mali-kidal-tessalit-aguelhok-csref-maternity",
-    "regionDistrict": "Mali (Kidal, Tessalit & Aguelhok — Adrar des Ifoghas)",
+    "regionDistrict": "Mali (Kidal, Tessalit & Aguelhok, Adrar des Ifoghas)",
     "type": "hospital",
     "lat": 18.4411,
     "lng": 1.4078,
@@ -133726,7 +133726,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "niger-agadez-chr-unhcr-guichet-unique-safe-haven",
-    "regionDistrict": "Niger (Agadez & Tchirozérine — Aïr Region)",
+    "regionDistrict": "Niger (Agadez & Tchirozérine, Aïr Region)",
     "type": "safe-haven",
     "lat": 16.9733,
     "lng": 7.9911,
@@ -133753,7 +133753,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "niger-arlit-assamaka-hospital-migrant-protection",
-    "regionDistrict": "Niger (Arlit & Assamaka — Northern Agadez)",
+    "regionDistrict": "Niger (Arlit & Assamaka, Northern Agadez)",
     "type": "hospital",
     "lat": 18.7369,
     "lng": 7.3853,
@@ -133775,12 +133775,12 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Provides hospital maternity care in Arlit and emergency medical/GBV protection for women and girls along the northern Assamaka–Arlit route."
+      "en": "Provides hospital maternity care in Arlit and emergency medical/GBV protection for women and girls along the northern Assamaka, Arlit route."
     }
   },
   {
     "id": "niger-dirkou-bilma-kawer-oasis-hospital",
-    "regionDistrict": "Niger (Dirkou & Bilma — Kawar Oasis / Ténéré)",
+    "regionDistrict": "Niger (Dirkou & Bilma, Kawar Oasis / Ténéré)",
     "type": "hospital",
     "lat": 18.9689,
     "lng": 12.8939,
@@ -133807,7 +133807,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "niger-tahoua-chr-csme-abalak-intikane-unhcr",
-    "regionDistrict": "Niger (Tahoua, Abalak, Tassara & Intikane — Central Niger)",
+    "regionDistrict": "Niger (Tahoua, Abalak, Tassara & Intikane, Central Niger)",
     "type": "safe-haven",
     "lat": 14.8888,
     "lng": 5.2692,
@@ -133834,7 +133834,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "niger-abalak-tanout-central-sahel-hospitals",
-    "regionDistrict": "Niger (Abalak & Tanout — Central Sahel)",
+    "regionDistrict": "Niger (Abalak & Tanout, Central Sahel)",
     "type": "hospital",
     "lat": 15.4508,
     "lng": 6.2792,
@@ -133942,7 +133942,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "libya-sabha-medical-center-unhcr-fezzan-safe-space",
-    "regionDistrict": "Libya (Sabha / Sebha & Brak al-Shati — Fezzan)",
+    "regionDistrict": "Libya (Sabha / Sebha & Brak al-Shati, Fezzan)",
     "type": "safe-haven",
     "lat": 27.0377,
     "lng": 14.4283,
@@ -133969,7 +133969,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "libya-ubari-ghat-hospital-maternity-fezzan",
-    "regionDistrict": "Libya (Ubari & Ghat — Southwestern Fezzan)",
+    "regionDistrict": "Libya (Ubari & Ghat, Southwestern Fezzan)",
     "type": "hospital",
     "lat": 26.5903,
     "lng": 12.7751,
@@ -133996,7 +133996,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "libya-ghat-general-hospital-safe-space",
-    "regionDistrict": "Libya (Ghat — Algerian/Nigerien Border Oasis)",
+    "regionDistrict": "Libya (Ghat, Algerian/Nigerien Border Oasis)",
     "type": "hospital",
     "lat": 24.9633,
     "lng": 10.18,
@@ -134023,7 +134023,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "libya-murzuq-traghen-umm-al-aranib-fezzan",
-    "regionDistrict": "Libya (Murzuq, Traghen & Al Qatrun — Southern Fezzan)",
+    "regionDistrict": "Libya (Murzuq, Traghen & Al Qatrun, Southern Fezzan)",
     "type": "hospital",
     "lat": 25.9155,
     "lng": 13.9184,
@@ -134050,7 +134050,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "libya-kufra-attia-al-kaseh-hospital-unhcr-sudan-response",
-    "regionDistrict": "Libya (Kufra & Tazerbo — Southeastern Sahara)",
+    "regionDistrict": "Libya (Kufra & Tazerbo, Southeastern Sahara)",
     "type": "safe-haven",
     "lat": 24.1989,
     "lng": 23.2909,
@@ -134077,7 +134077,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "libya-jufra-hun-waddan-sokna-hospital",
-    "regionDistrict": "Libya (Al Jufra — Hun, Waddan & Sokna)",
+    "regionDistrict": "Libya (Al Jufra, Hun, Waddan & Sokna)",
     "type": "hospital",
     "lat": 29.1268,
     "lng": 15.9477,
@@ -134104,7 +134104,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "libya-ghadames-nalut-gharyan-jabal-nafusa",
-    "regionDistrict": "Libya (Ghadames, Nalut & Gharyan — Western Interior)",
+    "regionDistrict": "Libya (Ghadames, Nalut & Gharyan, Western Interior)",
     "type": "hospital",
     "lat": 30.1337,
     "lng": 9.5007,
@@ -134158,7 +134158,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "egypt-kharga-dakhla-farafra-new-valley-hospitals",
-    "regionDistrict": "Egypt (Kharga, Dakhla & Farafra Oases — New Valley / Al Wadi Al Jadid)",
+    "regionDistrict": "Egypt (Kharga, Dakhla & Farafra Oases, New Valley / Al Wadi Al Jadid)",
     "type": "hospital",
     "lat": 25.4474,
     "lng": 30.546,
@@ -134212,7 +134212,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "egypt-aswan-university-hospital-unhcr-sudan-response",
-    "regionDistrict": "Egypt (Aswan, Kom Ombo, Edfu & Abu Simbel — Upper Egypt / Nubia)",
+    "regionDistrict": "Egypt (Aswan, Kom Ombo, Edfu & Abu Simbel, Upper Egypt / Nubia)",
     "type": "safe-haven",
     "lat": 24.0889,
     "lng": 32.8998,
@@ -134239,7 +134239,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "egypt-luxor-qena-sohag-assiut-minya-upper-egypt",
-    "regionDistrict": "Egypt (Luxor, Qena, Sohag, Assiut & Minya — Upper Egypt Nile Valley)",
+    "regionDistrict": "Egypt (Luxor, Qena, Sohag, Assiut & Minya, Upper Egypt Nile Valley)",
     "type": "hospital",
     "lat": 27.1783,
     "lng": 31.1859,
@@ -134266,7 +134266,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "sudan-dongola-wadi-halfa-merowe-northern-state",
-    "regionDistrict": "Sudan (Dongola, Wadi Halfa & Merowe — Northern State)",
+    "regionDistrict": "Sudan (Dongola, Wadi Halfa & Merowe, Northern State)",
     "type": "hospital",
     "lat": 19.1698,
     "lng": 30.4749,
@@ -134293,7 +134293,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "sudan-atbara-ed-damer-shendi-river-nile",
-    "regionDistrict": "Sudan (Atbara, Ed Damer & Shendi — River Nile State)",
+    "regionDistrict": "Sudan (Atbara, Ed Damer & Shendi, River Nile State)",
     "type": "hospital",
     "lat": 17.7022,
     "lng": 33.9864,
@@ -134320,7 +134320,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "sudan-el-fasher-zamzam-camp-north-darfur",
-    "regionDistrict": "Sudan (El Fasher & Zamzam IDP Camp — North Darfur)",
+    "regionDistrict": "Sudan (El Fasher & Zamzam IDP Camp, North Darfur)",
     "type": "safe-haven",
     "lat": 13.6279,
     "lng": 25.3494,
@@ -134347,7 +134347,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "sudan-nyala-el-geneina-zalingei-darfur-hospitals",
-    "regionDistrict": "Sudan (Nyala, El Geneina & Zalingei — South, West & Central Darfur)",
+    "regionDistrict": "Sudan (Nyala, El Geneina & Zalingei, South, West & Central Darfur)",
     "type": "hospital",
     "lat": 12.0489,
     "lng": 24.8807,
@@ -134374,7 +134374,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "sudan-el-obeid-kadugli-kosti-kordofan-white-nile",
-    "regionDistrict": "Sudan (El Obeid, Kadugli & Kosti/Rabak — Kordofan & White Nile)",
+    "regionDistrict": "Sudan (El Obeid, Kadugli & Kosti/Rabak, Kordofan & White Nile)",
     "type": "hospital",
     "lat": 13.1842,
     "lng": 30.2167,
@@ -134455,7 +134455,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "algeria-eph-bordj-badji-mokhtar",
-    "regionDistrict": "Algeria (Bordj Badji Mokhtar — Tanezrouft South)",
+    "regionDistrict": "Algeria (Bordj Badji Mokhtar, Tanezrouft South)",
     "type": "hospital",
     "lat": 21.3289,
     "lng": 0.9542,
@@ -134482,7 +134482,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "algeria-eph-in-guezzam-hoggar-south",
-    "regionDistrict": "Algeria (In Guezzam — Niger Border)",
+    "regionDistrict": "Algeria (In Guezzam, Niger Border)",
     "type": "hospital",
     "lat": 19.5686,
     "lng": 5.7722,
@@ -134509,7 +134509,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "algeria-eph-ghardaia-ehs-mere-enfant",
-    "regionDistrict": "Algeria (Ghardaïa — M'Zab Valley)",
+    "regionDistrict": "Algeria (Ghardaïa, M'Zab Valley)",
     "type": "hospital",
     "lat": 32.4909,
     "lng": 3.6735,
@@ -134536,7 +134536,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "algeria-eph-in-amenas-tassili",
-    "regionDistrict": "Algeria (In Amenas — Illizi North)",
+    "regionDistrict": "Algeria (In Amenas, Illizi North)",
     "type": "hospital",
     "lat": 28.0486,
     "lng": 9.5469,
@@ -134590,7 +134590,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "mauritania-bir-moghrein-medical-center",
-    "regionDistrict": "Mauritania (Bir Moghrein — Far North Tiris Zemmour)",
+    "regionDistrict": "Mauritania (Bir Moghrein, Far North Tiris Zemmour)",
     "type": "hospital",
     "lat": 25.2264,
     "lng": -11.5806,
@@ -134617,7 +134617,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "mauritania-akjoujt-hopital-inchiri",
-    "regionDistrict": "Mauritania (Akjoujt — Inchiri)",
+    "regionDistrict": "Mauritania (Akjoujt, Inchiri)",
     "type": "hospital",
     "lat": 19.7466,
     "lng": -14.3853,
@@ -134639,12 +134639,12 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Regional hospital serving Akjoujt and the Inchiri region along the Nouakchott–Atar highway."
+      "en": "Regional hospital serving Akjoujt and the Inchiri region along the Nouakchott, Atar highway."
     }
   },
   {
     "id": "mali-taoudenni-araouane-northern-outreach",
-    "regionDistrict": "Mali (Taoudenni & Araouane — Far North)",
+    "regionDistrict": "Mali (Taoudenni & Araouane, Far North)",
     "type": "hospital",
     "lat": 18.9044,
     "lng": -3.5283,
@@ -134671,7 +134671,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "mali-tessalit-aguelhok-kidal-north",
-    "regionDistrict": "Mali (Tessalit — Far-North Kidal)",
+    "regionDistrict": "Mali (Tessalit, Far-North Kidal)",
     "type": "hospital",
     "lat": 20.1986,
     "lng": 1.0114,
@@ -134725,7 +134725,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "niger-assamaka-in-gall-agadez-west",
-    "regionDistrict": "Niger (In-Gall & Tchintabaraden — Western Aïr / Azawagh)",
+    "regionDistrict": "Niger (In-Gall & Tchintabaraden, Western Aïr / Azawagh)",
     "type": "hospital",
     "lat": 16.7867,
     "lng": 6.9342,
@@ -134752,7 +134752,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "niger-goure-tanout-nguigmi-east-corridor",
-    "regionDistrict": "Niger (Gouré & N'Guigmi — Eastern Corridor)",
+    "regionDistrict": "Niger (Gouré & N'Guigmi, Eastern Corridor)",
     "type": "hospital",
     "lat": 13.9836,
     "lng": 10.2703,
@@ -134774,12 +134774,12 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "District referral hospitals and maternity centers along the Zinder–Gouré–Diffa–N'Guigmi eastern corridor."
+      "en": "District referral hospitals and maternity centers along the Zinder, Gouré, Diffa, N'Guigmi eastern corridor."
     }
   },
   {
     "id": "libya-tazerbo-jalu-awjila-cyrenaica-desert",
-    "regionDistrict": "Libya (Jalu, Awjila & Tazerbo Oases — Al Wahat)",
+    "regionDistrict": "Libya (Jalu, Awjila & Tazerbo Oases, Al Wahat)",
     "type": "hospital",
     "lat": 29.0331,
     "lng": 21.5469,
@@ -134806,7 +134806,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "libya-al-qatrun-southern-border-fezzan",
-    "regionDistrict": "Libya (Al Qatrun — Southern Fezzan Border)",
+    "regionDistrict": "Libya (Al Qatrun, Southern Fezzan Border)",
     "type": "hospital",
     "lat": 24.9508,
     "lng": 14.6331,
@@ -134833,7 +134833,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "chad-faya-largeau-borkou-ennedi-tibesti",
-    "regionDistrict": "Chad (Faya-Largeau, Fada & Bardaï — Borkou, Ennedi & Tibesti)",
+    "regionDistrict": "Chad (Faya-Largeau, Fada & Bardaï, Borkou, Ennedi & Tibesti)",
     "type": "hospital",
     "lat": 17.9258,
     "lng": 19.1042,
@@ -134860,7 +134860,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "chad-fada-am-djarras-ennedi",
-    "regionDistrict": "Chad (Fada & Amdjarass — Ennedi-Ouest & Ennedi-Est)",
+    "regionDistrict": "Chad (Fada & Amdjarass, Ennedi-Ouest & Ennedi-Est)",
     "type": "hospital",
     "lat": 17.1853,
     "lng": 21.5811,
@@ -134887,12 +134887,12 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "chad-oure-cassoni-amdjarass-unhcr-safe-haven",
-    "regionDistrict": "Chad (Ouré Cassoni Refugee Camp & Amdjarass — Ennedi-Est)",
+    "regionDistrict": "Chad (Ouré Cassoni Refugee Camp & Amdjarass, Ennedi-Est)",
     "type": "safe-haven",
     "lat": 16.0125,
     "lng": 22.956,
     "name": {
-      "en": "UNHCR, HIAS & CRT Women's Safe Space — Camp de Réfugiés d'Ouré Cassoni (Cariari / Amdjarass)"
+      "en": "UNHCR, HIAS & CRT Women's Safe Space, Camp de Réfugiés d'Ouré Cassoni (Cariari / Amdjarass)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -134914,7 +134914,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "chad-mao-moussoro-kanem-bahr-el-ghazal",
-    "regionDistrict": "Chad (Mao & Moussoro — Kanem & Bahr el Gazel)",
+    "regionDistrict": "Chad (Mao & Moussoro, Kanem & Bahr el Gazel)",
     "type": "hospital",
     "lat": 14.1212,
     "lng": 15.3103,
@@ -134941,7 +134941,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "egypt-dakhla-farafra-western-desert-hospital",
-    "regionDistrict": "Egypt (Dakhla & Farafra Oases — Western Desert)",
+    "regionDistrict": "Egypt (Dakhla & Farafra Oases, Western Desert)",
     "type": "hospital",
     "lat": 25.495,
     "lng": 28.978,
@@ -134990,17 +134990,17 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Emergency hospital and humanitarian safe space at Abu Simbel and the Egypt–Sudan border crossings supporting displaced women and families."
+      "en": "Emergency hospital and humanitarian safe space at Abu Simbel and the Egypt, Sudan border crossings supporting displaced women and families."
     }
   },
   {
     "id": "mozambique-unicef-maputo-av-zimbabwe",
-    "regionDistrict": "Mozambique (Maputo — Sommerschield)",
+    "regionDistrict": "Mozambique (Maputo, Sommerschield)",
     "type": "safe-haven",
     "lat": -25.9550301,
     "lng": 32.5944453,
     "name": {
-      "en": "UNICEF Mozambique — Child & Maternal Protection / GBV Response"
+      "en": "UNICEF Mozambique, Child & Maternal Protection / GBV Response"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -135022,12 +135022,12 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "mozambique-iom-maputo-rua-joseph-kizerbo",
-    "regionDistrict": "Mozambique (Maputo — Sommerschield)",
+    "regionDistrict": "Mozambique (Maputo, Sommerschield)",
     "type": "safe-haven",
     "lat": -25.9539909,
     "lng": 32.5936767,
     "name": {
-      "en": "IOM Mozambique — Anti-Trafficking, Migrant & Displaced Women's Protection"
+      "en": "IOM Mozambique, Anti-Trafficking, Migrant & Displaced Women's Protection"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -135049,12 +135049,12 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "mozambique-unhcr-maputo-rua-pereira-marinho",
-    "regionDistrict": "Mozambique (Maputo — Sommerschield)",
+    "regionDistrict": "Mozambique (Maputo, Sommerschield)",
     "type": "safe-haven",
     "lat": -25.9571843,
     "lng": 32.594664,
     "name": {
-      "en": "UNHCR Mozambique (ACNUR) — Refugee & Displaced Women's SGBV Protection"
+      "en": "UNHCR Mozambique (ACNUR), Refugee & Displaced Women's SGBV Protection"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -135081,7 +135081,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -25.9665,
     "lng": 32.5812,
     "name": {
-      "en": "MULEIDE (Mulher, Lei e Desenvolvimento), WLSA Moçambique & Fórum Mulher — Maputo Legal & Crisis Shelter Network"
+      "en": "MULEIDE (Mulher, Lei e Desenvolvimento), WLSA Moçambique & Fórum Mulher, Maputo Legal & Crisis Shelter Network"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -135103,7 +135103,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "mozambique-beira-cai-muleide-sofala",
-    "regionDistrict": "Mozambique (Beira & Dondo — Sofala Province)",
+    "regionDistrict": "Mozambique (Beira & Dondo, Sofala Province)",
     "type": "safe-haven",
     "lat": -19.8316,
     "lng": 34.837,
@@ -135130,12 +135130,12 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "mozambique-pemba-muleide-unhcr-cabo-delgado-safe-space",
-    "regionDistrict": "Mozambique (Pemba, Montepuez & Metuge — Cabo Delgado)",
+    "regionDistrict": "Mozambique (Pemba, Montepuez & Metuge, Cabo Delgado)",
     "type": "safe-haven",
     "lat": -12.9732,
     "lng": 40.5178,
     "name": {
-      "en": "UNHCR, UNFPA & MULEIDE Espaços Seguros para Mulheres e Raparigas — Pemba & Metuge (Cabo Delgado)"
+      "en": "UNHCR, UNFPA & MULEIDE Espaços Seguros para Mulheres e Raparigas, Pemba & Metuge (Cabo Delgado)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -135184,12 +135184,12 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "mozambique-hospital-central-beira-sofala",
-    "regionDistrict": "Mozambique (Beira — Sofala Province)",
+    "regionDistrict": "Mozambique (Beira, Sofala Province)",
     "type": "hospital",
     "lat": -19.8364,
     "lng": 34.8519,
     "name": {
-      "en": "Hospital Central da Beira (HCB) — Maternidade & Ginecologia"
+      "en": "Hospital Central da Beira (HCB), Maternidade & Ginecologia"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -135216,7 +135216,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -15.1208,
     "lng": 39.2625,
     "name": {
-      "en": "Hospital Central de Nampula (HCN) — Maternidade & Saúde Materno-Infantil"
+      "en": "Hospital Central de Nampula (HCN), Maternidade & Saúde Materno-Infantil"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -135238,7 +135238,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "mozambique-hospital-central-quelimane-zambezia",
-    "regionDistrict": "Mozambique (Quelimane & Mocuba — Zambézia Province)",
+    "regionDistrict": "Mozambique (Quelimane & Mocuba, Zambézia Province)",
     "type": "hospital",
     "lat": -17.8764,
     "lng": 36.8872,
@@ -135265,7 +135265,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "mozambique-hospital-provincial-tete-moatize",
-    "regionDistrict": "Mozambique (Tete & Moatize — Tete Province)",
+    "regionDistrict": "Mozambique (Tete & Moatize, Tete Province)",
     "type": "hospital",
     "lat": -16.1564,
     "lng": 33.5867,
@@ -135292,7 +135292,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "mozambique-hospital-provincial-chimoio-manica",
-    "regionDistrict": "Mozambique (Chimoio — Manica Province)",
+    "regionDistrict": "Mozambique (Chimoio, Manica Province)",
     "type": "hospital",
     "lat": -19.1164,
     "lng": 33.4833,
@@ -135319,7 +135319,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "mozambique-hospital-provincial-pemba-cabo-delgado",
-    "regionDistrict": "Mozambique (Pemba — Cabo Delgado Province)",
+    "regionDistrict": "Mozambique (Pemba, Cabo Delgado Province)",
     "type": "hospital",
     "lat": -12.9692,
     "lng": 40.5056,
@@ -135508,12 +135508,12 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "gabon-unfpa-libreville-maternal-gbv",
-    "regionDistrict": "Gabon (Libreville — Batterie IV / Haut de Gué-Gué)",
+    "regionDistrict": "Gabon (Libreville, Batterie IV / Haut de Gué-Gué)",
     "type": "safe-haven",
     "lat": 0.4381625,
     "lng": 9.4187031,
     "name": {
-      "en": "UNFPA Gabon — Maternal Health, Family Planning & VBG Safe Space Coordination"
+      "en": "UNFPA Gabon, Maternal Health, Family Planning & VBG Safe Space Coordination"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -135540,7 +135540,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 0.4251835,
     "lng": 9.4515921,
     "name": {
-      "en": "ONG RGEDD — Women's Community Resilience & Social Development"
+      "en": "ONG RGEDD, Women's Community Resilience & Social Development"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -135562,12 +135562,12 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "gabon-ong-aurore-refuge-pour-elles-port-gentil",
-    "regionDistrict": "Gabon (Port-Gentil — Ogooué-Maritime)",
+    "regionDistrict": "Gabon (Port-Gentil, Ogooué-Maritime)",
     "type": "safe-haven",
     "lat": -0.7145,
     "lng": 8.7785,
     "name": {
-      "en": "ONG Aurore — Centre d'Accueil et d'Hébergement d'Urgence 'Un Refuge Pour Elles' (Port-Gentil)"
+      "en": "ONG Aurore, Centre d'Accueil et d'Hébergement d'Urgence 'Un Refuge Pour Elles' (Port-Gentil)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -135643,7 +135643,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "senegal-maison-femme-camp-thiaroye-gare",
-    "regionDistrict": "Senegal (Dakar — Thiaroye / Pikine)",
+    "regionDistrict": "Senegal (Dakar, Thiaroye / Pikine)",
     "type": "safe-haven",
     "lat": 14.7581013,
     "lng": -17.3732567,
@@ -135670,12 +135670,12 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "senegal-maison-rose-unies-vers-elle-pikine-guediawaye",
-    "regionDistrict": "Senegal (Dakar — Guédiawaye / Pikine)",
+    "regionDistrict": "Senegal (Dakar, Guédiawaye / Pikine)",
     "type": "safe-haven",
     "lat": 14.7691255,
     "lng": -17.387584,
     "name": {
-      "en": "LA MAISON ROSE (Association Unies Vers'Elle Sénégal — Pikine / Guédiawaye)"
+      "en": "LA MAISON ROSE (Association Unies Vers'Elle Sénégal, Pikine / Guédiawaye)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -135697,7 +135697,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "senegal-centre-ginddi-front-de-terre-dakar",
-    "regionDistrict": "Senegal (Dakar — Front de Terre)",
+    "regionDistrict": "Senegal (Dakar, Front de Terre)",
     "type": "safe-haven",
     "lat": 14.7297265,
     "lng": -17.4449419,
@@ -135724,7 +135724,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "senegal-samu-social-ouakam-dakar",
-    "regionDistrict": "Senegal (Dakar — Ouakam)",
+    "regionDistrict": "Senegal (Dakar, Ouakam)",
     "type": "safe-haven",
     "lat": 14.7279371,
     "lng": -17.4924548,
@@ -135751,12 +135751,12 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "senegal-plan-international-keur-gorgui-dakar",
-    "regionDistrict": "Senegal (Dakar — Cité Keur Gorgui)",
+    "regionDistrict": "Senegal (Dakar, Cité Keur Gorgui)",
     "type": "safe-haven",
     "lat": 14.7131128,
     "lng": -17.4671611,
     "name": {
-      "en": "Plan International Sénégal — Girls' Rights, Anti-FGM & Child Marriage Protection"
+      "en": "Plan International Sénégal, Girls' Rights, Anti-FGM & Child Marriage Protection"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -135778,12 +135778,12 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "senegal-unicef-wcaro-sco-almadies-dakar",
-    "regionDistrict": "Senegal (Dakar — Almadies)",
+    "regionDistrict": "Senegal (Dakar, Almadies)",
     "type": "safe-haven",
     "lat": 14.744496,
     "lng": -17.5206298,
     "name": {
-      "en": "UNICEF WCARO & Senegal Country Office — Maternal, Child & Girl Protection"
+      "en": "UNICEF WCARO & Senegal Country Office, Maternal, Child & Girl Protection"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -135805,12 +135805,12 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "senegal-unhcr-mco-dakar",
-    "regionDistrict": "Senegal (Dakar — Mermoz / Fann)",
+    "regionDistrict": "Senegal (Dakar, Mermoz / Fann)",
     "type": "safe-haven",
     "lat": 14.7022271,
     "lng": -17.4756991,
     "name": {
-      "en": "Sénégal UNHCR Multi-Country Office (MCO) — Refugee Women's SGBV Protection"
+      "en": "Sénégal UNHCR Multi-Country Office (MCO), Refugee Women's SGBV Protection"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -135832,12 +135832,12 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "senegal-iom-rue-leo-frobenius-dakar",
-    "regionDistrict": "Senegal (Dakar — Almadies / Ngor)",
+    "regionDistrict": "Senegal (Dakar, Almadies / Ngor)",
     "type": "safe-haven",
     "lat": 14.738586,
     "lng": -17.5135987,
     "name": {
-      "en": "International Organization for Migration (IOM Senegal) — Counter-Trafficking & Migrant Women's Protection"
+      "en": "International Organization for Migration (IOM Senegal), Counter-Trafficking & Migrant Women's Protection"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -135859,12 +135859,12 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "senegal-speak-up-africa-rue-jules-ferry-dakar",
-    "regionDistrict": "Senegal (Dakar — Plateau)",
+    "regionDistrict": "Senegal (Dakar, Plateau)",
     "type": "safe-haven",
     "lat": 14.6665552,
     "lng": -17.4331355,
     "name": {
-      "en": "Speak Up Africa (Voix EssentiELLES — Women's Health & Anti-GBV Leadership)"
+      "en": "Speak Up Africa (Voix EssentiELLES, Women's Health & Anti-GBV Leadership)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -135886,12 +135886,12 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "senegal-acdev-action-developpement-pikine",
-    "regionDistrict": "Senegal (Dakar — Pikine)",
+    "regionDistrict": "Senegal (Dakar, Pikine)",
     "type": "safe-haven",
     "lat": 14.7561253,
     "lng": -17.3957777,
     "name": {
-      "en": "ACDEV — Action et Développement Sénégal (Reproductive Health & GBV Prevention)"
+      "en": "ACDEV, Action et Développement Sénégal (Reproductive Health & GBV Prevention)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -135918,7 +135918,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 14.6909175,
     "lng": -17.4588468,
     "name": {
-      "en": "Social Change Factory — Young Women's Leadership & Civic Protection"
+      "en": "Social Change Factory, Young Women's Leadership & Civic Protection"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -135940,7 +135940,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "senegal-centre-kullimaaro-ziguinchor-casamance",
-    "regionDistrict": "Senegal (Ziguinchor — Casamance)",
+    "regionDistrict": "Senegal (Ziguinchor, Casamance)",
     "type": "safe-haven",
     "lat": 12.5645,
     "lng": -16.2735,
@@ -136021,7 +136021,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "gambia-center-for-victims-of-human-rights-violation",
-    "regionDistrict": "The Gambia (Kanifing / Kotu — Greater Banjul)",
+    "regionDistrict": "The Gambia (Kanifing / Kotu, Greater Banjul)",
     "type": "safe-haven",
     "lat": 13.4419017,
     "lng": -16.7165847,
@@ -136048,7 +136048,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "gambia-staelle-jonhson-womens-shelter-soma",
-    "regionDistrict": "The Gambia (Soma / Mansa Konko — Lower River Region)",
+    "regionDistrict": "The Gambia (Soma / Mansa Konko, Lower River Region)",
     "type": "safe-haven",
     "lat": 13.443182,
     "lng": -15.310139,
@@ -136075,12 +136075,12 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "gambia-mco-gamco-brikama-new-town",
-    "regionDistrict": "The Gambia (Brikama — West Coast Region)",
+    "regionDistrict": "The Gambia (Brikama, West Coast Region)",
     "type": "safe-haven",
     "lat": 13.2887689,
     "lng": -16.6573513,
     "name": {
-      "en": "MCO (GAMCO) — The Gambia (Brikama Women & Community Support)"
+      "en": "MCO (GAMCO), The Gambia (Brikama Women & Community Support)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -136102,7 +136102,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "gambia-bakoteh-shelter-kanifing",
-    "regionDistrict": "The Gambia (Bakoteh — Kanifing Municipality)",
+    "regionDistrict": "The Gambia (Bakoteh, Kanifing Municipality)",
     "type": "safe-haven",
     "lat": 13.4335369,
     "lng": -16.6996431,
@@ -136264,7 +136264,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "gambia-bansang-hospital-central-river",
-    "regionDistrict": "The Gambia (Bansang — Central River Region)",
+    "regionDistrict": "The Gambia (Bansang, Central River Region)",
     "type": "hospital",
     "lat": 13.4333,
     "lng": -14.65,
@@ -136291,7 +136291,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "gambia-basse-district-hospital-upper-river",
-    "regionDistrict": "The Gambia (Basse Santa Su — Upper River Region)",
+    "regionDistrict": "The Gambia (Basse Santa Su, Upper River Region)",
     "type": "hospital",
     "lat": 13.3106,
     "lng": -14.2147,
@@ -136345,7 +136345,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "guinea-bissau-planeamento-familiar-aguibef-bissau",
-    "regionDistrict": "Guinea-Bissau (Bissau — Downtown)",
+    "regionDistrict": "Guinea-Bissau (Bissau, Downtown)",
     "type": "safe-haven",
     "lat": 11.8620631,
     "lng": -15.5820829,
@@ -136377,7 +136377,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 11.8667543,
     "lng": -15.605212,
     "name": {
-      "en": "Sede Nacional ONG-NADEL (Núcleo de Acção para o Desenvolvimento Local — Anti-FGM & Girls' Protection)"
+      "en": "Sede Nacional ONG-NADEL (Núcleo de Acção para o Desenvolvimento Local, Anti-FGM & Girls' Protection)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -136404,7 +136404,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 11.8744229,
     "lng": -15.6190982,
     "name": {
-      "en": "ONG Nova Esperança — Guiné-Bissau (Women-Led Community & Vulnerable Women's Support)"
+      "en": "ONG Nova Esperança, Guiné-Bissau (Women-Led Community & Vulnerable Women's Support)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -136431,7 +136431,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 11.8560232,
     "lng": -15.5862979,
     "name": {
-      "en": "Shelter For Life International — Guinea-Bissau"
+      "en": "Shelter For Life International, Guinea-Bissau"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -136453,7 +136453,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "guinea-bissau-imvf-vida-humanite-inclusion-bissau",
-    "regionDistrict": "Guinea-Bissau (Bissau — Av. da Unidade Africana & Rua Vitorino Costa)",
+    "regionDistrict": "Guinea-Bissau (Bissau, Av. da Unidade Africana & Rua Vitorino Costa)",
     "type": "safe-haven",
     "lat": 11.8655659,
     "lng": -15.5867655,
@@ -136507,7 +136507,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "guinea-bissau-asad-swissaid-prsp-nova-mentalidade-bissau",
-    "regionDistrict": "Guinea-Bissau (Bissau — Penha-Brá & Centro)",
+    "regionDistrict": "Guinea-Bissau (Bissau, Penha-Brá & Centro)",
     "type": "safe-haven",
     "lat": 11.8685787,
     "lng": -15.6106831,
@@ -136534,12 +136534,12 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "guinea-bissau-casa-emanuel-hefel-bissau",
-    "regionDistrict": "Guinea-Bissau (Bissau — Hefel / Av. Combatentes)",
+    "regionDistrict": "Guinea-Bissau (Bissau, Hefel / Av. Combatentes)",
     "type": "safe-haven",
     "lat": 11.8855751,
     "lng": -15.6412209,
     "name": {
-      "en": "Casa Emanuel — Maternal-Child Medical Center & Safe Sanctuary (Bissau)"
+      "en": "Casa Emanuel, Maternal-Child Medical Center & Safe Sanctuary (Bissau)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -136588,12 +136588,12 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "guinea-bissau-na-rota-dos-povos-catio-tombali",
-    "regionDistrict": "Guinea-Bissau (Catió — Tombali Region)",
+    "regionDistrict": "Guinea-Bissau (Catió, Tombali Region)",
     "type": "safe-haven",
     "lat": 11.2852852,
     "lng": -15.2521368,
     "name": {
-      "en": "Na Rota dos Povos — ONG Casa Voluntários (Catió Maternal & Women's Protection)"
+      "en": "Na Rota dos Povos, ONG Casa Voluntários (Catió Maternal & Women's Protection)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -136647,7 +136647,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 11.8615,
     "lng": -15.5815,
     "name": {
-      "en": "Hospital Nacional Simão Mendes (HNSM — Maternidade Nacional) & Hospital Militar Principal"
+      "en": "Hospital Nacional Simão Mendes (HNSM, Maternidade Nacional) & Hospital Militar Principal"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -136669,7 +136669,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "guinea-bissau-hospital-cumura-hospital-bor-bissau",
-    "regionDistrict": "Guinea-Bissau (Cumura & Bór — Biombo / Greater Bissau)",
+    "regionDistrict": "Guinea-Bissau (Cumura & Bór, Biombo / Greater Bissau)",
     "type": "hospital",
     "lat": 11.868,
     "lng": -15.665,
@@ -136804,7 +136804,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "cabo-verde-mindelo-kawasaki-shelter-icieg",
-    "regionDistrict": "Cabo Verde (Mindelo — São Vicente Island)",
+    "regionDistrict": "Cabo Verde (Mindelo, São Vicente Island)",
     "type": "safe-haven",
     "lat": 16.8810413,
     "lng": -24.9732708,
@@ -136836,7 +136836,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 41.8344955,
     "lng": -71.4243354,
     "name": {
-      "en": "Sojourner House (Domestic Violence, Sexual Assault & Human Trafficking Shelter — Providence)"
+      "en": "Sojourner House (Domestic Violence, Sexual Assault & Human Trafficking Shelter, Providence)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -136858,7 +136858,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "madagascar-toamasina-centre-vonjy-cecj-east",
-    "regionDistrict": "Madagascar (Toamasina / Tamatave — Atsinanana)",
+    "regionDistrict": "Madagascar (Toamasina / Tamatave, Atsinanana)",
     "type": "safe-haven",
     "lat": -18.1445,
     "lng": 49.3985,
@@ -136885,7 +136885,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "madagascar-mahajanga-centre-vonjy-cecj-northwest",
-    "regionDistrict": "Madagascar (Mahajanga / Majunga — Boeny)",
+    "regionDistrict": "Madagascar (Mahajanga / Majunga, Boeny)",
     "type": "safe-haven",
     "lat": -15.7167,
     "lng": 46.3167,
@@ -136912,7 +136912,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "madagascar-nosy-be-centre-vonjy-diana",
-    "regionDistrict": "Madagascar (Nosy Be / Hell-Ville — Diana)",
+    "regionDistrict": "Madagascar (Nosy Be / Hell-Ville, Diana)",
     "type": "safe-haven",
     "lat": -13.4005,
     "lng": 48.271,
@@ -136939,7 +136939,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "madagascar-toliara-centre-vonjy-cecj-southwest",
-    "regionDistrict": "Madagascar (Toliara / Tuléar — Atsimo-Andrefana)",
+    "regionDistrict": "Madagascar (Toliara / Tuléar, Atsimo-Andrefana)",
     "type": "safe-haven",
     "lat": -23.35,
     "lng": 43.6667,
@@ -136966,7 +136966,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "madagascar-taolagnaro-fort-dauphin-centre-vonjy-southeast",
-    "regionDistrict": "Madagascar (Taolagnaro / Fort-Dauphin — Anosy)",
+    "regionDistrict": "Madagascar (Taolagnaro / Fort-Dauphin, Anosy)",
     "type": "safe-haven",
     "lat": -25.0319,
     "lng": 46.9925,
@@ -136993,7 +136993,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "madagascar-fianarantsoa-antsirabe-cecj-shelter",
-    "regionDistrict": "Madagascar (Fianarantsoa & Antsirabe — Southern Highlands)",
+    "regionDistrict": "Madagascar (Fianarantsoa & Antsirabe, Southern Highlands)",
     "type": "safe-haven",
     "lat": -21.4527,
     "lng": 47.0857,
@@ -137020,12 +137020,12 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "madagascar-chu-antsiranana-diego-suarez-north",
-    "regionDistrict": "Madagascar (Antsiranana / Diego-Suarez — Diana, Far North)",
+    "regionDistrict": "Madagascar (Antsiranana / Diego-Suarez, Diana, Far North)",
     "type": "hospital",
     "lat": -12.2787,
     "lng": 49.2917,
     "name": {
-      "en": "CHU Tanambao I d'Antsiranana (Diego-Suarez) — Maternité & Gynécologie"
+      "en": "CHU Tanambao I d'Antsiranana (Diego-Suarez), Maternité & Gynécologie"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -137047,7 +137047,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "madagascar-chrr-sambava-antalaha-sava-northeast",
-    "regionDistrict": "Madagascar (Sambava & Antalaha — SAVA Region, Northeast)",
+    "regionDistrict": "Madagascar (Sambava & Antalaha, SAVA Region, Northeast)",
     "type": "hospital",
     "lat": -14.2667,
     "lng": 50.1667,
@@ -137074,7 +137074,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "madagascar-chrr-antsohihy-sofia-northwest",
-    "regionDistrict": "Madagascar (Antsohihy — Sofia Region)",
+    "regionDistrict": "Madagascar (Antsohihy, Sofia Region)",
     "type": "hospital",
     "lat": -14.8796,
     "lng": 47.9875,
@@ -137101,7 +137101,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "madagascar-chu-mahajanga-androva-mahabibo",
-    "regionDistrict": "Madagascar (Mahajanga — Boeny Region)",
+    "regionDistrict": "Madagascar (Mahajanga, Boeny Region)",
     "type": "hospital",
     "lat": -15.722,
     "lng": 46.311,
@@ -137128,7 +137128,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "madagascar-chrr-maevatanana-betsiboka",
-    "regionDistrict": "Madagascar (Maevatanana — Betsiboka Region)",
+    "regionDistrict": "Madagascar (Maevatanana, Betsiboka Region)",
     "type": "hospital",
     "lat": -16.95,
     "lng": 46.8333,
@@ -137155,7 +137155,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "madagascar-chrr-maintirano-melaky-west",
-    "regionDistrict": "Madagascar (Maintirano — Melaky Region, West Coast)",
+    "regionDistrict": "Madagascar (Maintirano, Melaky Region, West Coast)",
     "type": "hospital",
     "lat": -18.0635,
     "lng": 44.0286,
@@ -137182,7 +137182,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "madagascar-chrr-ambatondrazaka-alaotra-mangoro",
-    "regionDistrict": "Madagascar (Ambatondrazaka & Moramanga — Alaotra-Mangoro)",
+    "regionDistrict": "Madagascar (Ambatondrazaka & Moramanga, Alaotra-Mangoro)",
     "type": "hospital",
     "lat": -17.8333,
     "lng": 48.4167,
@@ -137209,7 +137209,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "madagascar-chu-toamasina-analakininina-morafeno",
-    "regionDistrict": "Madagascar (Toamasina / Tamatave — East Coast)",
+    "regionDistrict": "Madagascar (Toamasina / Tamatave, East Coast)",
     "type": "hospital",
     "lat": -18.1492,
     "lng": 49.4023,
@@ -137236,7 +137236,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "madagascar-chrr-fenoarivo-atsinanana-sainte-marie",
-    "regionDistrict": "Madagascar (Fenoarivo Atsinanana / Fénérive-Est — Analanjirofo)",
+    "regionDistrict": "Madagascar (Fenoarivo Atsinanana / Fénérive-Est, Analanjirofo)",
     "type": "hospital",
     "lat": -17.3808,
     "lng": 49.4083,
@@ -137263,7 +137263,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "madagascar-chrr-tsiroanomandidy-bongolava",
-    "regionDistrict": "Madagascar (Tsiroanomandidy — Bongolava Region)",
+    "regionDistrict": "Madagascar (Tsiroanomandidy, Bongolava Region)",
     "type": "hospital",
     "lat": -18.7697,
     "lng": 46.0465,
@@ -137290,7 +137290,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "madagascar-chrr-antsirabe-andranomadio-salfa",
-    "regionDistrict": "Madagascar (Antsirabe — Vakinankaratra)",
+    "regionDistrict": "Madagascar (Antsirabe, Vakinankaratra)",
     "type": "hospital",
     "lat": -19.8659,
     "lng": 47.0333,
@@ -137317,7 +137317,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "madagascar-chrr-morondava-menabe-west",
-    "regionDistrict": "Madagascar (Morondava — Menabe Region, West Coast)",
+    "regionDistrict": "Madagascar (Morondava, Menabe Region, West Coast)",
     "type": "hospital",
     "lat": -20.2887,
     "lng": 44.3178,
@@ -137344,7 +137344,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "madagascar-chrr-ambositra-amoroni-mania",
-    "regionDistrict": "Madagascar (Ambositra — Amoron'i Mania)",
+    "regionDistrict": "Madagascar (Ambositra, Amoron'i Mania)",
     "type": "hospital",
     "lat": -20.5303,
     "lng": 47.2434,
@@ -137371,7 +137371,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "madagascar-chu-fianarantsoa-tambohobe-andrainjato",
-    "regionDistrict": "Madagascar (Fianarantsoa — Haute Matsiatra)",
+    "regionDistrict": "Madagascar (Fianarantsoa, Haute Matsiatra)",
     "type": "hospital",
     "lat": -21.442,
     "lng": 47.088,
@@ -137398,7 +137398,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "madagascar-chrr-manakara-farafangana-southeast",
-    "regionDistrict": "Madagascar (Manakara & Farafangana — Southeast Coast)",
+    "regionDistrict": "Madagascar (Manakara & Farafangana, Southeast Coast)",
     "type": "hospital",
     "lat": -22.1486,
     "lng": 48.0106,
@@ -137425,7 +137425,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "madagascar-chrr-ihosy-ihorombe-south-central",
-    "regionDistrict": "Madagascar (Ihosy — Ihorombe Region)",
+    "regionDistrict": "Madagascar (Ihosy, Ihorombe Region)",
     "type": "hospital",
     "lat": -22.4029,
     "lng": 46.1258,
@@ -137452,7 +137452,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "madagascar-chu-toliara-mitsinjo-betanimena",
-    "regionDistrict": "Madagascar (Toliara / Tuléar — Atsimo-Andrefana)",
+    "regionDistrict": "Madagascar (Toliara / Tuléar, Atsimo-Andrefana)",
     "type": "hospital",
     "lat": -23.354,
     "lng": 43.67,
@@ -137479,7 +137479,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "madagascar-chrr-ambovombe-androy-deep-south",
-    "regionDistrict": "Madagascar (Ambovombe — Androy Region, Deep South)",
+    "regionDistrict": "Madagascar (Ambovombe, Androy Region, Deep South)",
     "type": "hospital",
     "lat": -25.1784,
     "lng": 46.0872,
@@ -137506,7 +137506,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "comoros-moroni-service-ecoute-vbg-grande-comore",
-    "regionDistrict": "Comoros (Moroni — Grande Comore / Ngazidja)",
+    "regionDistrict": "Comoros (Moroni, Grande Comore / Ngazidja)",
     "type": "safe-haven",
     "lat": -11.7022,
     "lng": 43.2551,
@@ -137533,7 +137533,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "comoros-moroni-chn-el-maarouf-mitsamiouli-hospital",
-    "regionDistrict": "Comoros (Moroni & Mitsamiouli — Grande Comore)",
+    "regionDistrict": "Comoros (Moroni & Mitsamiouli, Grande Comore)",
     "type": "hospital",
     "lat": -11.7081,
     "lng": 43.2536,
@@ -137560,7 +137560,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "comoros-anjouan-mutsamudu-domoni-service-ecoute-vbg",
-    "regionDistrict": "Comoros (Mutsamudu & Domoni — Anjouan / Ndzuwani Island)",
+    "regionDistrict": "Comoros (Mutsamudu & Domoni, Anjouan / Ndzuwani Island)",
     "type": "safe-haven",
     "lat": -12.1645,
     "lng": 44.3965,
@@ -137587,7 +137587,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "comoros-anjouan-chr-hombo-mutsamudu-domoni-hospital",
-    "regionDistrict": "Comoros (Mutsamudu & Domoni — Anjouan Island)",
+    "regionDistrict": "Comoros (Mutsamudu & Domoni, Anjouan Island)",
     "type": "hospital",
     "lat": -12.1685,
     "lng": 44.4015,
@@ -137614,7 +137614,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "comoros-moheli-fomboni-service-ecoute-chr-hospital",
-    "regionDistrict": "Comoros (Fomboni & Nioumachoua — Mohéli / Mwali Island)",
+    "regionDistrict": "Comoros (Fomboni & Nioumachoua, Mohéli / Mwali Island)",
     "type": "safe-haven",
     "lat": -12.28,
     "lng": 43.7425,
@@ -137673,7 +137673,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -20.1915,
     "lng": 57.4725,
     "name": {
-      "en": "SOS Femmes Mauritius — Domestic Violence Women's Shelter & 24/7 Helpline"
+      "en": "SOS Femmes Mauritius, Domestic Violence Women's Shelter & 24/7 Helpline"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -137722,7 +137722,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "mauritius-jeetoo-hospital-port-louis-ssrn-pamplemousses",
-    "regionDistrict": "Mauritius (Port Louis & Pamplemousses — North)",
+    "regionDistrict": "Mauritius (Port Louis & Pamplemousses, North)",
     "type": "hospital",
     "lat": -20.1654,
     "lng": 57.5042,
@@ -137749,7 +137749,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "mauritius-victoria-hospital-candos-wellkin-moka",
-    "regionDistrict": "Mauritius (Quatre Bornes / Candos & Moka — Central Plateau)",
+    "regionDistrict": "Mauritius (Quatre Bornes / Candos & Moka, Central Plateau)",
     "type": "hospital",
     "lat": -20.2736,
     "lng": 57.4728,
@@ -137776,12 +137776,12 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "mauritius-nehru-hospital-rose-belle-flacq-hospital",
-    "regionDistrict": "Mauritius (Rose Belle & Centre de Flacq — South & East)",
+    "regionDistrict": "Mauritius (Rose Belle & Centre de Flacq, South & East)",
     "type": "hospital",
     "lat": -20.4042,
     "lng": 57.5967,
     "name": {
-      "en": "Jawaharlal Nehru Hospital (Rose Belle — South) & Bruno Cheong Hospital (Centre de Flacq — East)"
+      "en": "Jawaharlal Nehru Hospital (Rose Belle, South) & Bruno Cheong Hospital (Centre de Flacq, East)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -137803,7 +137803,7 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "mauritius-rodrigues-queen-elizabeth-hospital-port-mathurin",
-    "regionDistrict": "Mauritius (Rodrigues Island — Port Mathurin / Crève Coeur)",
+    "regionDistrict": "Mauritius (Rodrigues Island, Port Mathurin / Crève Coeur)",
     "type": "hospital",
     "lat": -19.6872,
     "lng": 63.4189,
@@ -137835,7 +137835,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -3.655,
     "lng": 30.785,
     "name": {
-      "en": "UNHCR, IRC & DRC Women’s Wellness & GBV Safe Center — Nduta Refugee Camp (Kibondo)"
+      "en": "UNHCR, IRC & DRC Women’s Wellness & GBV Safe Center, Nduta Refugee Camp (Kibondo)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -137862,7 +137862,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -3.6585,
     "lng": 30.7885,
     "name": {
-      "en": "Nduta Refugee Camp Main Maternity & Referral Hospital (MSF / TRCS — Kibondo)"
+      "en": "Nduta Refugee Camp Main Maternity & Referral Hospital (MSF / TRCS, Kibondo)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -137889,7 +137889,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -4.5315,
     "lng": 30.6555,
     "name": {
-      "en": "Nyarugusu Refugee Camp Main Maternity & Referral Hospital (TRCS / MSF — Kasulu)"
+      "en": "Nyarugusu Refugee Camp Main Maternity & Referral Hospital (TRCS / MSF, Kasulu)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -137997,7 +137997,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -6.7512,
     "lng": 39.2825,
     "name": {
-      "en": "UNHCR Tanzania Country Office & WLAC Refugee Women’s Protection Center — Dar es Salaam"
+      "en": "UNHCR Tanzania Country Office & WLAC Refugee Women’s Protection Center, Dar es Salaam"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -138024,7 +138024,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -6.7797,
     "lng": 39.2528,
     "name": {
-      "en": "Mwananyamala Regional Referral Hospital — Maternity & One-Stop GBV Center (Kinondoni, Dar es Salaam)"
+      "en": "Mwananyamala Regional Referral Hospital, Maternity & One-Stop GBV Center (Kinondoni, Dar es Salaam)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -138051,7 +138051,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -6.8239,
     "lng": 39.2522,
     "name": {
-      "en": "Amana Regional Referral Hospital — Maternity & One-Stop GBV Center (Ilala, Dar es Salaam)"
+      "en": "Amana Regional Referral Hospital, Maternity & One-Stop GBV Center (Ilala, Dar es Salaam)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -138078,7 +138078,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -6.8617,
     "lng": 39.2614,
     "name": {
-      "en": "Temeke Regional Referral Hospital — Maternity & One-Stop GBV Center (Temeke, Dar es Salaam)"
+      "en": "Temeke Regional Referral Hospital, Maternity & One-Stop GBV Center (Temeke, Dar es Salaam)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -138105,7 +138105,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -6.7689,
     "lng": 39.2478,
     "name": {
-      "en": "Hubert Kairuki Memorial University Hospital (HKMU — Maternity & OB/GYN, Mikocheni, Dar es Salaam)"
+      "en": "Hubert Kairuki Memorial University Hospital (HKMU, Maternity & OB/GYN, Mikocheni, Dar es Salaam)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -138159,7 +138159,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -6.7715,
     "lng": 39.2275,
     "name": {
-      "en": "Marie Stopes Tanzania — Mwenge Maternity & Women’s Hospital"
+      "en": "Marie Stopes Tanzania, Mwenge Maternity & Women’s Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -138213,7 +138213,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -2.5186,
     "lng": 32.9012,
     "name": {
-      "en": "Sekou Toure Regional Referral Hospital — Maternity & One-Stop GBV Center (Mwanza)"
+      "en": "Sekou Toure Regional Referral Hospital, Maternity & One-Stop GBV Center (Mwanza)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -138240,7 +138240,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -6.2125,
     "lng": 35.8095,
     "name": {
-      "en": "Benjamin Mkapa Hospital (BMH) — Zonal Referral & Maternity Hospital (Dodoma)"
+      "en": "Benjamin Mkapa Hospital (BMH), Zonal Referral & Maternity Hospital (Dodoma)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -138267,7 +138267,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -6.1789,
     "lng": 35.7469,
     "name": {
-      "en": "Dodoma Regional Referral Hospital — Maternity & One-Stop GBV Center (Dodoma)"
+      "en": "Dodoma Regional Referral Hospital, Maternity & One-Stop GBV Center (Dodoma)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -138321,7 +138321,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -3.3208,
     "lng": 37.3289,
     "name": {
-      "en": "Kilimanjaro Christian Medical Centre (KCMC) — Zonal Maternity & Reproductive Health Hospital (Moshi)"
+      "en": "Kilimanjaro Christian Medical Centre (KCMC), Zonal Maternity & Reproductive Health Hospital (Moshi)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -138348,7 +138348,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -3.3506,
     "lng": 37.3408,
     "name": {
-      "en": "Mawenzi Regional Referral Hospital — Maternity & One-Stop GBV Center (Moshi, Kilimanjaro)"
+      "en": "Mawenzi Regional Referral Hospital, Maternity & One-Stop GBV Center (Moshi, Kilimanjaro)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -138402,7 +138402,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -3.3686,
     "lng": 36.6881,
     "name": {
-      "en": "Mount Meru Regional Referral Hospital — Maternity & One-Stop GBV Center (Arusha)"
+      "en": "Mount Meru Regional Referral Hospital, Maternity & One-Stop GBV Center (Arusha)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -138464,7 +138464,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "+255 784 363 818",
     "emergencyHotline": "112 / 116",
     "address": {
-      "en": "Ngaramtoni, Arusha–Namanga Road, Arusha Region, Tanzania"
+      "en": "Ngaramtoni, Arusha, Namanga Road, Arusha Region, Tanzania"
     },
     "services": {
       "en": [
@@ -138473,7 +138473,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Selian Lutheran Hospital in Ngaramtoni along the Arusha–Namanga Road."
+      "en": "Selian Lutheran Hospital in Ngaramtoni along the Arusha, Namanga Road."
     }
   },
   {
@@ -138483,7 +138483,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -6.1695,
     "lng": 39.1905,
     "name": {
-      "en": "Mnazi Mmoja Referral Hospital — Maternity & One-Stop GBV Center (Stone Town, Zanzibar)"
+      "en": "Mnazi Mmoja Referral Hospital, Maternity & One-Stop GBV Center (Stone Town, Zanzibar)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -138591,7 +138591,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -8.9065,
     "lng": 33.4562,
     "name": {
-      "en": "Mbeya Zonal Referral Hospital (MZRH) — Meta Maternity Wing & One-Stop GBV Center (Mbeya)"
+      "en": "Mbeya Zonal Referral Hospital (MZRH), Meta Maternity Wing & One-Stop GBV Center (Mbeya)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -138618,7 +138618,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -6.8278,
     "lng": 37.6592,
     "name": {
-      "en": "Morogoro Regional Referral Hospital — Maternity & One-Stop GBV Center (Morogoro)"
+      "en": "Morogoro Regional Referral Hospital, Maternity & One-Stop GBV Center (Morogoro)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -138645,7 +138645,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -8.1336,
     "lng": 36.6815,
     "name": {
-      "en": "St. Francis Referral Hospital — Maternal & Reproductive Health Center (Ifakara, Morogoro)"
+      "en": "St. Francis Referral Hospital, Maternal & Reproductive Health Center (Ifakara, Morogoro)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -138672,7 +138672,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -5.0689,
     "lng": 39.1045,
     "name": {
-      "en": "Bombo Regional Referral Hospital — Maternity & One-Stop GBV Center (Tanga)"
+      "en": "Bombo Regional Referral Hospital, Maternity & One-Stop GBV Center (Tanga)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -138699,7 +138699,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -7.7715,
     "lng": 35.6945,
     "name": {
-      "en": "Iringa Regional Referral Hospital — Maternity & One-Stop GBV Center (Iringa)"
+      "en": "Iringa Regional Referral Hospital, Maternity & One-Stop GBV Center (Iringa)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -138726,7 +138726,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -5.0185,
     "lng": 32.8045,
     "name": {
-      "en": "Kitete Regional Referral Hospital — Maternity & One-Stop GBV Center (Tabora)"
+      "en": "Kitete Regional Referral Hospital, Maternity & One-Stop GBV Center (Tabora)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -138807,7 +138807,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -10.2736,
     "lng": 40.1828,
     "name": {
-      "en": "Ligula Regional Referral Hospital — Maternity & One-Stop GBV Center (Mtwara)"
+      "en": "Ligula Regional Referral Hospital, Maternity & One-Stop GBV Center (Mtwara)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -138834,7 +138834,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -10.4835,
     "lng": 39.0325,
     "name": {
-      "en": "St. Benedict’s Ndanda Referral Hospital — Maternity & Obstetric Center (Masasi, Mtwara)"
+      "en": "St. Benedict’s Ndanda Referral Hospital, Maternity & Obstetric Center (Masasi, Mtwara)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -138861,7 +138861,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -1.3315,
     "lng": 31.8125,
     "name": {
-      "en": "Bukoba Regional Referral Hospital — Maternity & One-Stop GBV Center (Kagera)"
+      "en": "Bukoba Regional Referral Hospital, Maternity & One-Stop GBV Center (Kagera)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -138888,7 +138888,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -1.8481,
     "lng": 34.7008,
     "name": {
-      "en": "Hope for Girls and Women in Tanzania (HGWT) — Mugumu Safe House"
+      "en": "Hope for Girls and Women in Tanzania (HGWT), Mugumu Safe House"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -138915,7 +138915,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -1.7686,
     "lng": 33.9631,
     "name": {
-      "en": "Hope for Girls and Women in Tanzania (HGWT) — Kiabakari / Musoma Safe House"
+      "en": "Hope for Girls and Women in Tanzania (HGWT), Kiabakari / Musoma Safe House"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -138932,7 +138932,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Located at Kiabakari along the Musoma–Butiama Road, Mara Region."
+      "en": "Located at Kiabakari along the Musoma, Butiama Road, Mara Region."
     }
   },
   {
@@ -139023,7 +139023,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -7.9667,
     "lng": 31.6167,
     "name": {
-      "en": "Sumbawanga Regional Referral Hospital — Maternity & One-Stop GBV Center (Rukwa)"
+      "en": "Sumbawanga Regional Referral Hospital, Maternity & One-Stop GBV Center (Rukwa)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -139050,7 +139050,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 32.7525,
     "lng": 35.5412,
     "name": {
-      "en": "Tzafon Medical Center (Poriya Hospital) — Maternity & Women’s Division (Tiberias)"
+      "en": "Tzafon Medical Center (Poriya Hospital), Maternity & Women’s Division (Tiberias)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -139077,7 +139077,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 31.6628,
     "lng": 34.5582,
     "name": {
-      "en": "Barzilai University Medical Center — Obstetrics, Maternity & Women’s Health (Ashkelon)"
+      "en": "Barzilai University Medical Center, Obstetrics, Maternity & Women’s Health (Ashkelon)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -139104,7 +139104,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 31.7945,
     "lng": 35.2312,
     "name": {
-      "en": "WCLAC (Women’s Centre for Legal Aid and Counselling) & Juzoor Protection Hub — East Jerusalem"
+      "en": "WCLAC (Women’s Centre for Legal Aid and Counselling) & Juzoor Protection Hub, East Jerusalem"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -139131,7 +139131,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 31.5326,
     "lng": 35.0998,
     "name": {
-      "en": "WCLAC Hebron & Family Defense / Red Crescent Women’s Protection Center — Hebron (Al-Khalil)"
+      "en": "WCLAC Hebron & Family Defense / Red Crescent Women’s Protection Center, Hebron (Al-Khalil)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -139158,7 +139158,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 31.3462,
     "lng": 34.295,
     "name": {
-      "en": "UNFPA / Wefaq & AISHA Women’s Safe Space & Al-Aqsa / Nasser Maternity Triage — Deir al-Balah & Khan Younis"
+      "en": "UNFPA / Wefaq & AISHA Women’s Safe Space & Al-Aqsa / Nasser Maternity Triage, Deir al-Balah & Khan Younis"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -139185,7 +139185,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 31.3925,
     "lng": 34.7542,
     "name": {
-      "en": "Ma’an — Forum of Arab Bedouin Women’s Organizations & Rahat Women’s Crisis Center (Rahat, Negev)"
+      "en": "Ma’an, Forum of Arab Bedouin Women’s Organizations & Rahat Women’s Crisis Center (Rahat, Negev)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -139212,7 +139212,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 17.0515,
     "lng": -13.9125,
     "name": {
-      "en": "Centre Hospitalier Régional d’Aleg — Maternité & Urgences (Aleg, Brakna)"
+      "en": "Centre Hospitalier Régional d’Aleg, Maternité & Urgences (Aleg, Brakna)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -139239,7 +139239,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 15.1585,
     "lng": -12.1842,
     "name": {
-      "en": "Centre Hospitalier Régional de Sélibabi — Maternité & Antenne VBG (Guidimaka)"
+      "en": "Centre Hospitalier Régional de Sélibabi, Maternité & Antenne VBG (Guidimaka)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -139266,7 +139266,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 3.7845,
     "lng": 34.7385,
     "name": {
-      "en": "UNHCR, DRC & IRC Women’s Safe Center & Maternity Health Center — Kalobeyei Settlement (Turkana)"
+      "en": "UNHCR, DRC & IRC Women’s Safe Center & Maternity Health Center, Kalobeyei Settlement (Turkana)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -139274,7 +139274,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "+254 800 720 414",
     "emergencyHotline": "1517 / 1195",
     "address": {
-      "en": "Kalobeyei Village 1–3, Turkana West, Turkana County, Kenya"
+      "en": "Kalobeyei Village 1-3, Turkana West, Turkana County, Kenya"
     },
     "services": {
       "en": [
@@ -139320,7 +139320,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 0.5115,
     "lng": 35.2805,
     "name": {
-      "en": "Moi Teaching and Referral Hospital (MTRH) — Riley Mother and Baby Hospital & GBV Center (Eldoret)"
+      "en": "Moi Teaching and Referral Hospital (MTRH), Riley Mother and Baby Hospital & GBV Center (Eldoret)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -139347,7 +139347,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -4.0458,
     "lng": 39.6712,
     "name": {
-      "en": "Coast General Teaching and Referral Hospital — Maternity & GBV Recovery Center (Mombasa)"
+      "en": "Coast General Teaching and Referral Hospital, Maternity & GBV Recovery Center (Mombasa)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -139401,7 +139401,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 3.465,
     "lng": 31.245,
     "name": {
-      "en": "UNHCR, IRC & DRC Women’s Safe Space & Yumbe Regional Referral Hospital — Bidi Bidi Settlement"
+      "en": "UNHCR, IRC & DRC Women’s Safe Space & Yumbe Regional Referral Hospital, Bidi Bidi Settlement"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -139409,7 +139409,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "",
     "emergencyHotline": "0800 32 32 32 / 116",
     "address": {
-      "en": "Bidi Bidi Zones 1–5 & Yumbe Town, West Nile, Northern Uganda"
+      "en": "Bidi Bidi Zones 1-5 & Yumbe Town, West Nile, Northern Uganda"
     },
     "services": {
       "en": [
@@ -139428,7 +139428,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 0.3545,
     "lng": 31.0825,
     "name": {
-      "en": "UNHCR, ALIGHT & MTI Women’s Safe Space & Bujubuli Maternity Health Center — Kyaka II Settlement"
+      "en": "UNHCR, ALIGHT & MTI Women’s Safe Space & Bujubuli Maternity Health Center, Kyaka II Settlement"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -139455,7 +139455,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 2.7685,
     "lng": 32.2515,
     "name": {
-      "en": "St. Mary’s Hospital Lacor — Obstetrics, Gynecology & Maternity Center (Gulu, Northern Uganda)"
+      "en": "St. Mary’s Hospital Lacor, Obstetrics, Gynecology & Maternity Center (Gulu, Northern Uganda)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -139482,7 +139482,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 3.0215,
     "lng": 30.9105,
     "name": {
-      "en": "Arua Regional Referral Hospital — Maternity & West Nile GBV Recovery Center (Arua)"
+      "en": "Arua Regional Referral Hospital, Maternity & West Nile GBV Recovery Center (Arua)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -139590,7 +139590,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 13.5085,
     "lng": 39.4885,
     "name": {
-      "en": "Ayder Comprehensive Specialized Hospital — Maternity, Fistula & One-Stop GBV Center (Mekelle, Tigray)"
+      "en": "Ayder Comprehensive Specialized Hospital, Maternity, Fistula & One-Stop GBV Center (Mekelle, Tigray)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -139617,7 +139617,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 11.1345,
     "lng": 39.6365,
     "name": {
-      "en": "Dessie Comprehensive Specialized Hospital — Maternity & One-Stop GBV Center (Dessie, Amhara)"
+      "en": "Dessie Comprehensive Specialized Hospital, Maternity & One-Stop GBV Center (Dessie, Amhara)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -139671,7 +139671,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -2.2985,
     "lng": 30.8245,
     "name": {
-      "en": "UNHCR, Save the Children & Isange One-Stop GBV Safe Center — Mahama Refugee Camp & Kirehe Hospital"
+      "en": "UNHCR, Save the Children & Isange One-Stop GBV Safe Center, Mahama Refugee Camp & Kirehe Hospital"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -139698,7 +139698,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -2.1285,
     "lng": 29.3625,
     "name": {
-      "en": "UNHCR & Isange One-Stop GBV Safe Center — Kiziba Refugee Camp & Kibuye Referral Hospital (Karongi)"
+      "en": "UNHCR & Isange One-Stop GBV Safe Center, Kiziba Refugee Camp & Kibuye Referral Hospital (Karongi)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -139725,7 +139725,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -2.6115,
     "lng": 29.7425,
     "name": {
-      "en": "University Teaching Hospital of Butare (CHUB — Huye) & Isange One-Stop GBV Center (Southern Rwanda)"
+      "en": "University Teaching Hospital of Butare (CHUB, Huye) & Isange One-Stop GBV Center (Southern Rwanda)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -139779,7 +139779,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -3.4745,
     "lng": 30.2485,
     "name": {
-      "en": "UNHCR & Maison d’Écoute VBG — Bwagiriza/Kavumu Refugee Camps & Hôpital de Ruyigi (Eastern Burundi)"
+      "en": "UNHCR & Maison d’Écoute VBG, Bwagiriza/Kavumu Refugee Camps & Hôpital de Ruyigi (Eastern Burundi)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -139833,7 +139833,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 13.5825,
     "lng": -2.4215,
     "name": {
-      "en": "CHU Régional d’Ouahigouya — Maternité & Espace Sûr VBG (Ouahigouya, Nord)"
+      "en": "CHU Régional d’Ouahigouya, Maternité & Espace Sûr VBG (Ouahigouya, Nord)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -139860,7 +139860,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 10.5925,
     "lng": 14.3185,
     "name": {
-      "en": "UNHCR & ALVF Women’s Safe Center — Minawao Refugee Camp & Maroua Regional Hospital (Far North Cameroon)"
+      "en": "UNHCR & ALVF Women’s Safe Center, Minawao Refugee Camp & Maroua Regional Hospital (Far North Cameroon)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -139914,7 +139914,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 5.9631,
     "lng": 10.1591,
     "name": {
-      "en": "Bamenda Regional Hospital & Mbingo Baptist Hospital — Maternity & Women’s Protection (North-West Cameroon)"
+      "en": "Bamenda Regional Hospital & Mbingo Baptist Hospital, Maternity & Women’s Protection (North-West Cameroon)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -139941,7 +139941,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 4.0185,
     "lng": 9.2085,
     "name": {
-      "en": "Limbe Regional Hospital (Mile 1 Hospital) — Obstetrics, Gynecology & Maternity (South-West Cameroon)"
+      "en": "Limbe Regional Hospital (Mile 1 Hospital), Obstetrics, Gynecology & Maternity (South-West Cameroon)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -139995,7 +139995,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 5.9345,
     "lng": 15.5965,
     "name": {
-      "en": "Hôpital Préfectoral de Bouar — Maternité & Maison d’Écoute VBG (Nana-Mambéré, CAR)"
+      "en": "Hôpital Préfectoral de Bouar, Maternité & Maison d’Écoute VBG (Nana-Mambéré, CAR)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -140022,7 +140022,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 4.3785,
     "lng": 18.5625,
     "name": {
-      "en": "CHU Communautaire de Bangui, CHU Maman Elisabeth Domitien & Hôpital de l’Amitié — Maternité (Bangui, CAR)"
+      "en": "CHU Communautaire de Bangui, CHU Maman Elisabeth Domitien & Hôpital de l’Amitié, Maternité (Bangui, CAR)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -140103,7 +140103,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 11.9785,
     "lng": 8.5542,
     "name": {
-      "en": "Aminu Kano Teaching Hospital (AKTH) & Murtala Muhammad Specialist Hospital — Maternity & Waraka SARC (Kano)"
+      "en": "Aminu Kano Teaching Hospital (AKTH) & Murtala Muhammad Specialist Hospital, Maternity & Waraka SARC (Kano)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -140184,7 +140184,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 9.3895,
     "lng": -0.8235,
     "name": {
-      "en": "Tamale Teaching Hospital (TTH) — Obstetrics, Gynecology & DOVVSU One-Stop Center (Tamale, Ghana)"
+      "en": "Tamale Teaching Hospital (TTH), Obstetrics, Gynecology & DOVVSU One-Stop Center (Tamale, Ghana)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -140211,7 +140211,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 5.1315,
     "lng": -1.2795,
     "name": {
-      "en": "Cape Coast Teaching Hospital (CCTH) — Obstetrics & Maternity Center (Cape Coast, Ghana)"
+      "en": "Cape Coast Teaching Hospital (CCTH), Obstetrics & Maternity Center (Cape Coast, Ghana)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -140238,7 +140238,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 6.6015,
     "lng": 0.4825,
     "name": {
-      "en": "Ho Teaching Hospital — Maternal, Neonatal & Reproductive Health Center (Ho, Volta Region, Ghana)"
+      "en": "Ho Teaching Hospital, Maternal, Neonatal & Reproductive Health Center (Ho, Volta Region, Ghana)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -140265,7 +140265,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 14.8585,
     "lng": -15.8825,
     "name": {
-      "en": "CHU Matlaboul Fawzaini & Hôpital Cheikh Ahmadoul Khadim — Maternité (Touba, Diourbel, Senegal)"
+      "en": "CHU Matlaboul Fawzaini & Hôpital Cheikh Ahmadoul Khadim, Maternité (Touba, Diourbel, Senegal)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -140292,7 +140292,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 7.6942,
     "lng": -5.0315,
     "name": {
-      "en": "Centre Hospitalier Universitaire (CHU) de Bouaké — Maternité & Clinique AIBEF (Bouaké, Côte d’Ivoire)"
+      "en": "Centre Hospitalier Universitaire (CHU) de Bouaké, Maternité & Clinique AIBEF (Bouaké, Côte d’Ivoire)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -140373,7 +140373,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 7.2345,
     "lng": -8.9815,
     "name": {
-      "en": "Ganta United Methodist Hospital — Maternity & One-Stop GBV Center (Ganta, Nimba County, Liberia)"
+      "en": "Ganta United Methodist Hospital, Maternity & One-Stop GBV Center (Ganta, Nimba County, Liberia)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -140400,7 +140400,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 6.1375,
     "lng": 1.2185,
     "name": {
-      "en": "CHU Sylvanus Olympio, CHU Campus & Hôpital Dogta-Lafiè — Maternité & Gynécologie (Lomé, Togo)"
+      "en": "CHU Sylvanus Olympio, CHU Campus & Hôpital Dogta-Lafiè, Maternité & Gynécologie (Lomé, Togo)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -140427,7 +140427,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 11.1525,
     "lng": 42.8885,
     "name": {
-      "en": "UNHCR & UNFD Cellule d’Écoute VBG — Camps d’Ali Addeh & Holl Holl (Ali Sabieh, Djibouti)"
+      "en": "UNHCR & UNFD Cellule d’Écoute VBG, Camps d’Ali Addeh & Holl Holl (Ali Sabieh, Djibouti)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -140481,7 +140481,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 34.6815,
     "lng": -1.9085,
     "name": {
-      "en": "CHU Mohammed VI d’Oujda — Hôpital Mère-Enfant & Cellule de Prise en Charge des Femmes (Oujda)"
+      "en": "CHU Mohammed VI d’Oujda, Hôpital Mère-Enfant & Cellule de Prise en Charge des Femmes (Oujda)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -140508,7 +140508,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 31.6625,
     "lng": -7.9925,
     "name": {
-      "en": "CHU Mohammed VI de Marrakech — Hôpital Mère-Enfant (Marrakech, Morocco)"
+      "en": "CHU Mohammed VI de Marrakech, Hôpital Mère-Enfant (Marrakech, Morocco)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -140535,7 +140535,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 35.6915,
     "lng": -0.6415,
     "name": {
-      "en": "CHU d’Oran (Dr. Benzerdjeb) & EHS Mère-Enfant Nouar Fadéla — Maternité (Oran, Algeria)"
+      "en": "CHU d’Oran (Dr. Benzerdjeb) & EHS Mère-Enfant Nouar Fadéla, Maternité (Oran, Algeria)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -140562,7 +140562,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 35.8315,
     "lng": 10.6085,
     "name": {
-      "en": "CHU Farhat Hached & CHU Sahloul de Sousse — Centre de Maternité et de Néonatologie (Sousse, Tunisia)"
+      "en": "CHU Farhat Hached & CHU Sahloul de Sousse, Centre de Maternité et de Néonatologie (Sousse, Tunisia)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -140589,7 +140589,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 34.7405,
     "lng": 10.7495,
     "name": {
-      "en": "CHU Hédi Chaker & CHU Habib Bourguiba de Sfax — Service de Gynécologie-Obstétrique (Sfax, Tunisia)"
+      "en": "CHU Hédi Chaker & CHU Habib Bourguiba de Sfax, Service de Gynécologie-Obstétrique (Sfax, Tunisia)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -140670,7 +140670,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 32.3685,
     "lng": 15.0925,
     "name": {
-      "en": "Misrata Medical Center — Obstetrics, Gynecology & Maternity Hospital (Misrata, Libya)"
+      "en": "Misrata Medical Center, Obstetrics, Gynecology & Maternity Hospital (Misrata, Libya)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -140697,7 +140697,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -12.9715,
     "lng": 28.6365,
     "name": {
-      "en": "Ndola Teaching Hospital — Maternity & Coordinated GBV One-Stop Center (Ndola, Copperbelt, Zambia)"
+      "en": "Ndola Teaching Hospital, Maternity & Coordinated GBV One-Stop Center (Ndola, Copperbelt, Zambia)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -140724,7 +140724,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -12.8055,
     "lng": 28.2125,
     "name": {
-      "en": "Kitwe Teaching Hospital — Obstetrics, Gynecology & GBV One-Stop Center (Kitwe, Copperbelt, Zambia)"
+      "en": "Kitwe Teaching Hospital, Obstetrics, Gynecology & GBV One-Stop Center (Kitwe, Copperbelt, Zambia)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -140805,7 +140805,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -21.1715,
     "lng": 27.5125,
     "name": {
-      "en": "Nyangabgwe Referral Hospital — Maternity & Women’s Shelter Referral (Francistown, Botswana)"
+      "en": "Nyangabgwe Referral Hospital, Maternity & Women’s Shelter Referral (Francistown, Botswana)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -140940,7 +140940,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -1.5645,
     "lng": 13.2015,
     "name": {
-      "en": "Centre Médical Marcel Abéké (COMILOG) & Centre Médical de Moanda — Maternité (Haut-Ogooué, Gabon)"
+      "en": "Centre Médical Marcel Abéké (COMILOG) & Centre Médical de Moanda, Maternité (Haut-Ogooué, Gabon)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -140967,7 +140967,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -2.2125,
     "lng": 11.4645,
     "name": {
-      "en": "Hôpital Évangélique de Bongolo — Maternité & Chirurgie Gynécologique (Lébamba, Ngounié, Gabon)"
+      "en": "Hôpital Évangélique de Bongolo, Maternité & Chirurgie Gynécologique (Lébamba, Ngounié, Gabon)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -140994,7 +140994,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 0.5685,
     "lng": 12.8585,
     "name": {
-      "en": "Centre Hospitalier Régional Omar Bongo Ondimba de Makokou — Maternité (Ogooué-Ivindo, Gabon)"
+      "en": "Centre Hospitalier Régional Omar Bongo Ondimba de Makokou, Maternité (Ogooué-Ivindo, Gabon)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -141021,7 +141021,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 13.5285,
     "lng": 21.5615,
     "name": {
-      "en": "UNHCR, HIAS & APLFT Women’s Safe Spaces — Farchana, Bredjing & Treguine Refugee Camps (Ouaddaï, Chad)"
+      "en": "UNHCR, HIAS & APLFT Women’s Safe Spaces, Farchana, Bredjing & Treguine Refugee Camps (Ouaddaï, Chad)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -141048,7 +141048,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 14.5085,
     "lng": 22.0865,
     "name": {
-      "en": "UNHCR, HIAS & CRT Women’s Safe Spaces — Guéréda, Kounoungou & Milé Camps (Wadi Fira, Chad)"
+      "en": "UNHCR, HIAS & CRT Women’s Safe Spaces, Guéréda, Kounoungou & Milé Camps (Wadi Fira, Chad)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -141075,7 +141075,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 8.9125,
     "lng": 17.5515,
     "name": {
-      "en": "Hôpital Provincial de Koumra — Maternité & Cellule VBG (Mandoul, Southern Chad)"
+      "en": "Hôpital Provincial de Koumra, Maternité & Cellule VBG (Mandoul, Southern Chad)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -141102,7 +141102,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 9.3975,
     "lng": 16.3015,
     "name": {
-      "en": "Hôpital Provincial de Laï — Maternité & Santé Mère-Enfant (Tandjilé, Chad)"
+      "en": "Hôpital Provincial de Laï, Maternité & Santé Mère-Enfant (Tandjilé, Chad)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -141129,7 +141129,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 8.6515,
     "lng": 16.8515,
     "name": {
-      "en": "Hôpital Provincial de Doba — Maternité & Gynécologie (Logone Oriental, Southern Chad)"
+      "en": "Hôpital Provincial de Doba, Maternité & Gynécologie (Logone Oriental, Southern Chad)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -141156,7 +141156,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 9.3645,
     "lng": 14.9085,
     "name": {
-      "en": "Hôpital Provincial de Pala — Maternité & Urgences Obstétricales (Mayo-Kebbi Ouest, Chad)"
+      "en": "Hôpital Provincial de Pala, Maternité & Urgences Obstétricales (Mayo-Kebbi Ouest, Chad)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -141183,7 +141183,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 11.0385,
     "lng": 20.2835,
     "name": {
-      "en": "Hôpital Provincial d’Am Timan (MSF Supported) — Maternité (Salamat, Southeastern Chad)"
+      "en": "Hôpital Provincial d’Am Timan (MSF Supported), Maternité (Salamat, Southeastern Chad)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -141210,7 +141210,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 13.2155,
     "lng": 18.3385,
     "name": {
-      "en": "Hôpital Provincial d’Ati — Maternité & Santé Mère-Enfant (Batha, Central Chad)"
+      "en": "Hôpital Provincial d’Ati, Maternité & Santé Mère-Enfant (Batha, Central Chad)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -141237,7 +141237,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 14.5325,
     "lng": 20.9245,
     "name": {
-      "en": "Hôpital Provincial de Biltine — Maternité & Prise en Charge VBG (Wadi Fira, Eastern Chad)"
+      "en": "Hôpital Provincial de Biltine, Maternité & Prise en Charge VBG (Wadi Fira, Eastern Chad)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -141264,7 +141264,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 12.2815,
     "lng": -14.2235,
     "name": {
-      "en": "Hospital Regional de Gabú (Hospital Walt Disney) — Maternidade & Centro de Apoio à Mulher (Gabú)"
+      "en": "Hospital Regional de Gabú (Hospital Walt Disney), Maternidade & Centro de Apoio à Mulher (Gabú)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -141291,7 +141291,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 12.0735,
     "lng": -15.3185,
     "name": {
-      "en": "Hospital Regional de Mansôa — Maternidade & Saúde Materno-Infantil (Oio, Guinea-Bissau)"
+      "en": "Hospital Regional de Mansôa, Maternidade & Saúde Materno-Infantil (Oio, Guinea-Bissau)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -141318,7 +141318,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 11.2985,
     "lng": -15.8335,
     "name": {
-      "en": "Hospital Marcelino Banca de Bubaque — Maternidade das Ilhas Bijagós (Bubaque, Guinea-Bissau)"
+      "en": "Hospital Marcelino Banca de Bubaque, Maternidade das Ilhas Bijagós (Bubaque, Guinea-Bissau)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -141345,7 +141345,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -14.8995,
     "lng": 50.2785,
     "name": {
-      "en": "Hôpital Be d’Antalaha (CHRD Antalaha) — Maternité & CECJ SAVA (Antalaha, Madagascar)"
+      "en": "Hôpital Be d’Antalaha (CHRD Antalaha), Maternité & CECJ SAVA (Antalaha, Madagascar)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -141372,7 +141372,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -18.9485,
     "lng": 48.2295,
     "name": {
-      "en": "Hôpital de District (CHRD) de Moramanga — Maternité & CECJ Moramanga (Alaotra-Mangoro, Madagascar)"
+      "en": "Hôpital de District (CHRD) de Moramanga, Maternité & CECJ Moramanga (Alaotra-Mangoro, Madagascar)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -141399,7 +141399,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -16.9925,
     "lng": 49.8525,
     "name": {
-      "en": "Hôpital d’Ambodifotatra — Maternité de l’Île Sainte-Marie (Nosy Boraha, Madagascar)"
+      "en": "Hôpital d’Ambodifotatra, Maternité de l’Île Sainte-Marie (Nosy Boraha, Madagascar)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -141426,7 +141426,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -22.8215,
     "lng": 47.8285,
     "name": {
-      "en": "Centre Hospitalier de Référence Régionale (CHRR) de Farafangana — Maternité & CECJ (Southeast Madagascar)"
+      "en": "Centre Hospitalier de Référence Régionale (CHRR) de Farafangana, Maternité & CECJ (Southeast Madagascar)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -141453,7 +141453,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -11.3885,
     "lng": 43.2895,
     "name": {
-      "en": "Pôle Sanitaire de Mitsamiouli — Maternité & Urgences du Nord (Grande Comore, Comoros)"
+      "en": "Pôle Sanitaire de Mitsamiouli, Maternité & Urgences du Nord (Grande Comore, Comoros)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -141507,7 +141507,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -20.1045,
     "lng": 57.5715,
     "name": {
-      "en": "Sir Seewoosagur Ramgoolam National (SSRN) Hospital — Maternity & OB/GYN (Pamplemousses, Mauritius)"
+      "en": "Sir Seewoosagur Ramgoolam National (SSRN) Hospital, Maternity & OB/GYN (Pamplemousses, Mauritius)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -141534,7 +141534,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -20.2285,
     "lng": 57.5015,
     "name": {
-      "en": "Wellkin Hospital (C-Care Moka) — Maternity, Neonatal ICU & Women’s Centre (Moka, Mauritius)"
+      "en": "Wellkin Hospital (C-Care Moka), Maternity, Neonatal ICU & Women’s Centre (Moka, Mauritius)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -141561,7 +141561,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -20.1915,
     "lng": 57.7165,
     "name": {
-      "en": "Dr. Bruno Cheong Hospital (Flacq Hospital) — Maternity & Family Support Bureau (Centre de Flacq, Mauritius)"
+      "en": "Dr. Bruno Cheong Hospital (Flacq Hospital), Maternity & Family Support Bureau (Centre de Flacq, Mauritius)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -141646,7 +141646,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 119.8872,
     "regionDistrict": "Labuan Bajo, West Manggarai, Flores, East Nusa Tenggara, Indonesia",
     "name": {
-      "en": "Rumah Perlindungan Perempuan dan Anak Santa Theresia (St. Theresa Women’s Shelter — Holy Spirit Sisters / SSpS)"
+      "en": "Rumah Perlindungan Perempuan dan Anak Santa Theresia (St. Theresa Women’s Shelter, Holy Spirit Sisters / SSpS)"
     },
     "address": {
       "en": "Labuan Bajo, Kecamatan Komodo, Kabupaten Manggarai Barat, Pulau Flores, East Nusa Tenggara, Indonesia"
@@ -141675,7 +141675,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 122.2128,
     "regionDistrict": "Maumere, Sikka, Flores, East Nusa Tenggara, Indonesia",
     "name": {
-      "en": "TRUK-F (Tim Relawan untuk Kemanusiaan Flores — Holy Spirit Sisters / SSpS Women’s Crisis Shelter Maumere)"
+      "en": "TRUK-F (Tim Relawan untuk Kemanusiaan Flores, Holy Spirit Sisters / SSpS Women’s Crisis Shelter Maumere)"
     },
     "address": {
       "en": "Jl. Jend. Ahmad Yani, Kota Baru, Alok Timur, Maumere, Kabupaten Sikka, Pulau Flores, East Nusa Tenggara 86111, Indonesia"
@@ -141733,7 +141733,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 106.8075,
     "regionDistrict": "Jagakarsa, South Jakarta, Indonesia",
     "name": {
-      "en": "Yayasan Puan Amal Hayati — Pesantren Women’s Crisis Center & Safe Shelter (Ciganjur, South Jakarta)"
+      "en": "Yayasan Puan Amal Hayati, Pesantren Women’s Crisis Center & Safe Shelter (Ciganjur, South Jakarta)"
     },
     "address": {
       "en": "Jl. Warung Silah No. 10, Ciganjur, Kec. Jagakarsa, Kota Jakarta Selatan, DKI Jakarta 12630, Indonesia"
@@ -141791,7 +141791,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 108.3258,
     "regionDistrict": "Indramayu, West Java, Indonesia",
     "name": {
-      "en": "Puan Amal Hayati & UNFPA Women’s Crisis Center & Safe Shelter — Indramayu"
+      "en": "Puan Amal Hayati & UNFPA Women’s Crisis Center & Safe Shelter, Indramayu"
     },
     "address": {
       "en": "Kabupaten Indramayu, West Java, Indonesia"
@@ -141820,7 +141820,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 112.7428,
     "regionDistrict": "Bangkalan, Madura, East Java, Indonesia",
     "name": {
-      "en": "Puan Amal Hayati Women’s Crisis Center & Safe Shelter — Bangkalan (Madura Island)"
+      "en": "Puan Amal Hayati Women’s Crisis Center & Safe Shelter, Bangkalan (Madura Island)"
     },
     "address": {
       "en": "Kabupaten Bangkalan, Pulau Madura, East Java, Indonesia"
@@ -141849,7 +141849,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 113.6995,
     "regionDistrict": "Jember, East Java, Indonesia",
     "name": {
-      "en": "Puan Amal Hayati Women’s Crisis Center & Safe Shelter — Jember"
+      "en": "Puan Amal Hayati Women’s Crisis Center & Safe Shelter, Jember"
     },
     "address": {
       "en": "Kabupaten Jember, East Java, Indonesia"
@@ -141878,7 +141878,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 106.8705,
     "regionDistrict": "Kramat Jati, East Jakarta, Indonesia",
     "name": {
-      "en": "Pusat Pelayanan Terpadu (PPT) Bunga Tanjung — RS Polri Dr. Soekanto Kramat Jati (One-Stop GBV & Maternal Hospital)"
+      "en": "Pusat Pelayanan Terpadu (PPT) Bunga Tanjung, RS Polri Dr. Soekanto Kramat Jati (One-Stop GBV & Maternal Hospital)"
     },
     "address": {
       "en": "Jl. Raya Bogor, Kramat Jati, Kota Jakarta Timur, DKI Jakarta 13510, Indonesia"
@@ -141907,7 +141907,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 106.8229,
     "regionDistrict": "Gambir, Central Jakarta, Indonesia",
     "name": {
-      "en": "SAPA 129 (Sahabat Perempuan dan Anak — KemenPPPA National 24/7 Women’s Crisis & Shelter Dispatch)"
+      "en": "SAPA 129 (Sahabat Perempuan dan Anak, KemenPPPA National 24/7 Women’s Crisis & Shelter Dispatch)"
     },
     "address": {
       "en": "Jl. Medan Merdeka Barat No. 15, Gambir, Kota Jakarta Pusat, DKI Jakarta 10110, Indonesia"
@@ -141937,18 +141937,18 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 106.8351,
     "regionDistrict": "Menteng, Central Jakarta, Indonesia",
     "name": {
-      "en": "Komnas Perempuan (National Commission on Violence Against Women — Menteng)"
+      "en": "Komnas Perempuan (National Commission on Violence Against Women, Menteng)"
     },
     "address": {
       "en": "Jl. Latuharhary No. 4B, Menteng, Kota Jakarta Pusat, DKI Jakarta 10310, Indonesia"
     },
     "phone": "+62 21 390 3963",
     "emergencyHotline": "129 / +62 21 390 3963",
-    "openHours": "Mon–Fri 9 AM–5 PM (24/7 Referral via 129)",
+    "openHours": "Mon, Fri 9 AM, 5 PM (24/7 Referral via 129)",
     "services": {
       "en": [
         "Women’s Safe Haven / Support Center",
-        "Hours: Mon–Fri 9 AM–5 PM (24/7 Referral via 129)",
+        "Hours: Mon, Fri 9 AM, 5 PM (24/7 Referral via 129)",
         "Call ahead to confirm shelter availability, intake hours, and current services."
       ]
     },
@@ -141967,18 +141967,18 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 106.8421,
     "regionDistrict": "Pasar Minggu, South Jakarta, Indonesia",
     "name": {
-      "en": "Yayasan Pulih (Pulih Foundation — Psychological Trauma Recovery & GBV Crisis Center)"
+      "en": "Yayasan Pulih (Pulih Foundation, Psychological Trauma Recovery & GBV Crisis Center)"
     },
     "address": {
       "en": "Jl. Teluk Peleng No. 63A, Komplek Rawa Bambu 1, Pasar Minggu, Kota Jakarta Selatan, DKI Jakarta 12520, Indonesia"
     },
     "phone": "+62 811-843-6633 / +62 21 7884 2580",
     "emergencyHotline": "129 / +62 811-843-6633",
-    "openHours": "Mon–Sat 8 AM–5 PM (WhatsApp Crisis Line)",
+    "openHours": "Mon, Sat 8 AM, 5 PM (WhatsApp Crisis Line)",
     "services": {
       "en": [
         "Women’s Safe Haven / Support Center",
-        "Hours: Mon–Sat 8 AM–5 PM (WhatsApp Crisis Line)",
+        "Hours: Mon, Sat 8 AM, 5 PM (WhatsApp Crisis Line)",
         "Call ahead to confirm shelter availability, intake hours, and current services."
       ]
     },
@@ -142086,7 +142086,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 112.2335,
     "regionDistrict": "Jombang, East Java, Indonesia",
     "name": {
-      "en": "Women’s Crisis Center (WCC) Jombang — Safe Shelter & Legal Advocacy Center"
+      "en": "Women’s Crisis Center (WCC) Jombang, Safe Shelter & Legal Advocacy Center"
     },
     "address": {
       "en": "Jl. Pattimura III No. 10, Sengon, Kec. Jombang, Kabupaten Jombang, East Java 61419, Indonesia"
@@ -142146,7 +142146,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 112.6326,
     "regionDistrict": "Malang, East Java, Indonesia",
     "name": {
-      "en": "WCC Dian Mutiara — Women’s Crisis Center & Shelter (Malang, East Java)"
+      "en": "WCC Dian Mutiara, Women’s Crisis Center & Shelter (Malang, East Java)"
     },
     "address": {
       "en": "Kota Malang, East Java, Indonesia"
@@ -142175,7 +142175,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 108.5523,
     "regionDistrict": "Cirebon, West Java, Indonesia",
     "name": {
-      "en": "WCC Mawar Balqis — Women’s Crisis Center & Pesantren Shelter (Cirebon, West Java)"
+      "en": "WCC Mawar Balqis, Women’s Crisis Center & Pesantren Shelter (Cirebon, West Java)"
     },
     "address": {
       "en": "Jl. KH. Masduki Ali, Kebonturi, Arjawinangun, Kabupaten Cirebon, West Java 45162, Indonesia"
@@ -142233,7 +142233,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 110.8122,
     "regionDistrict": "Surakarta (Solo), Central Java, Indonesia",
     "name": {
-      "en": "SPEK-HAM (Solidaritas Perempuan untuk Kemanusiaan dan Hak Asasi Manusia — Surakarta / Solo)"
+      "en": "SPEK-HAM (Solidaritas Perempuan untuk Kemanusiaan dan Hak Asasi Manusia, Surakarta / Solo)"
     },
     "address": {
       "en": "Kota Surakarta (Solo), Central Java, Indonesia"
@@ -142263,7 +142263,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 110.4381,
     "regionDistrict": "Semarang, Central Java, Indonesia",
     "name": {
-      "en": "LRC-KJHAM (Legal Resources Center untuk Keadilan Jender dan Hak Asasi Manusia — Semarang)"
+      "en": "LRC-KJHAM (Legal Resources Center untuk Keadilan Jender dan Hak Asasi Manusia, Semarang)"
     },
     "address": {
       "en": "Kota Semarang, Central Java, Indonesia"
@@ -142351,7 +142351,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 95.3238,
     "regionDistrict": "Banda Aceh, Aceh, Sumatra, Indonesia",
     "name": {
-      "en": "Flower Aceh & LBH APIK Aceh — Women’s Crisis & Safe Shelter Center (Banda Aceh)"
+      "en": "Flower Aceh & LBH APIK Aceh, Women’s Crisis & Safe Shelter Center (Banda Aceh)"
     },
     "address": {
       "en": "Jl. T. Iskandar, Lambhuk, Kec. Ulee Kareng, Kota Banda Aceh, Aceh 23118, Indonesia"
@@ -142380,7 +142380,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 98.6756,
     "regionDistrict": "Medan, North Sumatra, Indonesia",
     "name": {
-      "en": "HAPSARI & LBH APIK Medan — Women’s Crisis Center & Safe Shelter (Medan, North Sumatra)"
+      "en": "HAPSARI & LBH APIK Medan, Women’s Crisis Center & Safe Shelter (Medan, North Sumatra)"
     },
     "address": {
       "en": "Kota Medan, North Sumatra, Indonesia"
@@ -142438,7 +142438,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 102.2608,
     "regionDistrict": "Bengkulu, Sumatra, Indonesia",
     "name": {
-      "en": "WCC Cahaya Perempuan — Women’s Crisis Center & Safe Shelter (Bengkulu)"
+      "en": "WCC Cahaya Perempuan, Women’s Crisis Center & Safe Shelter (Bengkulu)"
     },
     "address": {
       "en": "Jl. Kapuas Raya No. 79, Lingkar Barat, Kec. Gading Cempaka, Kota Bengkulu, Bengkulu 38225, Indonesia"
@@ -142467,7 +142467,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 104.7754,
     "regionDistrict": "Palembang, South Sumatra, Indonesia",
     "name": {
-      "en": "Women’s Crisis Center (WCC) Palembang — Safe Shelter & Advocacy Center (South Sumatra)"
+      "en": "Women’s Crisis Center (WCC) Palembang, Safe Shelter & Advocacy Center (South Sumatra)"
     },
     "address": {
       "en": "Kota Palembang, South Sumatra, Indonesia"
@@ -142496,7 +142496,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 105.2612,
     "regionDistrict": "Bandar Lampung, Lampung, Sumatra, Indonesia",
     "name": {
-      "en": "Lembaga Advokasi Perempuan DAMAR — Women’s Crisis Center & Shelter (Bandar Lampung)"
+      "en": "Lembaga Advokasi Perempuan DAMAR, Women’s Crisis Center & Shelter (Bandar Lampung)"
     },
     "address": {
       "en": "Kota Bandar Lampung, Lampung, Indonesia"
@@ -142641,7 +142641,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 124.8421,
     "regionDistrict": "Manado, North Sulawesi, Indonesia",
     "name": {
-      "en": "Swara Parangpuan Sulawesi Utara — Women’s Crisis Center & Safe Shelter (Manado)"
+      "en": "Swara Parangpuan Sulawesi Utara, Women’s Crisis Center & Safe Shelter (Manado)"
     },
     "address": {
       "en": "Kota Manado, North Sulawesi, Indonesia"
@@ -142670,7 +142670,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 128.1814,
     "regionDistrict": "Ambon, Maluku, Indonesia",
     "name": {
-      "en": "Yayasan Gasira & LAPPAN Maluku — Women’s Crisis Center & Safe Haven (Ambon, Maluku)"
+      "en": "Yayasan Gasira & LAPPAN Maluku, Women’s Crisis Center & Safe Haven (Ambon, Maluku)"
     },
     "address": {
       "en": "Kota Ambon, Maluku, Indonesia"
@@ -142816,7 +142816,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 106.8473,
     "regionDistrict": "Senen, Central Jakarta, Indonesia",
     "name": {
-      "en": "RSUPN Dr. Cipto Mangunkusumo (RSCM) — Kiara Mother & Child Center & Kintani OB/GYN"
+      "en": "RSUPN Dr. Cipto Mangunkusumo (RSCM), Kiara Mother & Child Center & Kintani OB/GYN"
     },
     "address": {
       "en": "Jl. Pangeran Diponegoro No. 71, Kenari, Kec. Senen, Kota Jakarta Pusat, DKI Jakarta 10430, Indonesia"
@@ -142876,7 +142876,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 106.8378,
     "regionDistrict": "Senen, Central Jakarta, Indonesia",
     "name": {
-      "en": "RSPAD Gatot Soebroto — Obstetrics, Gynecology & Emergency Center (Central Jakarta)"
+      "en": "RSPAD Gatot Soebroto, Obstetrics, Gynecology & Emergency Center (Central Jakarta)"
     },
     "address": {
       "en": "Jl. Abdul Rahman Saleh No. 24, Senen, Kota Jakarta Pusat, DKI Jakarta 10410, Indonesia"
@@ -142905,7 +142905,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 106.7958,
     "regionDistrict": "Cilandak, South Jakarta, Indonesia",
     "name": {
-      "en": "RSUP Fatmawati — Maternal, Perinatal & Emergency Referral Hospital (South Jakarta)"
+      "en": "RSUP Fatmawati, Maternal, Perinatal & Emergency Referral Hospital (South Jakarta)"
     },
     "address": {
       "en": "Jl. RS Fatmawati Raya No. 4, Cilandak Barat, Kec. Cilandak, Kota Jakarta Selatan, DKI Jakarta 12430, Indonesia"
@@ -142934,7 +142934,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 106.8835,
     "regionDistrict": "Pulo Gadung, East Jakarta, Indonesia",
     "name": {
-      "en": "RSUP Persahabatan — Maternal & General National Referral Hospital (East Jakarta)"
+      "en": "RSUP Persahabatan, Maternal & General National Referral Hospital (East Jakarta)"
     },
     "address": {
       "en": "Jl. Persahabatan Raya No. 1, Rawamangun, Kec. Pulo Gadung, Kota Jakarta Timur, DKI Jakarta 13230, Indonesia"
@@ -142963,7 +142963,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 106.7815,
     "regionDistrict": "Pondok Indah, South Jakarta, Indonesia",
     "name": {
-      "en": "RS Pondok Indah (RSPI Pondok Indah — Maternity & Women’s Health Center)"
+      "en": "RS Pondok Indah (RSPI Pondok Indah, Maternity & Women’s Health Center)"
     },
     "address": {
       "en": "Jl. Metro Duta Kav. UE, Pondok Indah, Kec. Kebayoran Lama, Kota Jakarta Selatan, DKI Jakarta 12310, Indonesia"
@@ -143021,7 +143021,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 106.8682,
     "regionDistrict": "Jatinegara, East Jakarta, Indonesia",
     "name": {
-      "en": "RS Premier Jatinegara — Obstetrics, Gynecology & Emergency Hospital (East Jakarta)"
+      "en": "RS Premier Jatinegara, Obstetrics, Gynecology & Emergency Hospital (East Jakarta)"
     },
     "address": {
       "en": "Jl. Jatinegara Timur No. 85-87, Bali Mester, Kec. Jatinegara, Kota Jakarta Timur, DKI Jakarta 13310, Indonesia"
@@ -143050,7 +143050,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 106.7235,
     "regionDistrict": "Bintaro, South Tangerang, Banten, Indonesia",
     "name": {
-      "en": "RS Premier Bintaro — Maternity & Women’s Health Center (South Tangerang, Banten)"
+      "en": "RS Premier Bintaro, Maternity & Women’s Health Center (South Tangerang, Banten)"
     },
     "address": {
       "en": "Jl. M.H. Thamrin No. 1, Pondok Jaya, Pondok Aren, Kota Tangerang Selatan, Banten 15224, Indonesia"
@@ -143079,7 +143079,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 106.6698,
     "regionDistrict": "BSD Serpong, South Tangerang, Banten, Indonesia",
     "name": {
-      "en": "Eka Hospital BSD — Maternal & Perinatal Center (Serpong, South Tangerang, Banten)"
+      "en": "Eka Hospital BSD, Maternal & Perinatal Center (Serpong, South Tangerang, Banten)"
     },
     "address": {
       "en": "Central Business District Lot IX, BSD City, Lengkong Gudang, Kec. Serpong, Kota Tangerang Selatan, Banten 15321, Indonesia"
@@ -143108,7 +143108,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 106.6095,
     "regionDistrict": "Karawaci, Tangerang, Banten, Indonesia",
     "name": {
-      "en": "Siloam Hospitals Lippo Village — Maternity & Teaching Hospital (Karawaci, Tangerang, Banten)"
+      "en": "Siloam Hospitals Lippo Village, Maternity & Teaching Hospital (Karawaci, Tangerang, Banten)"
     },
     "address": {
       "en": "Jl. Siloam No. 6, Bencongan, Kec. Kelapa Dua, Lippo Karawaci, Tangerang, Banten 15811, Indonesia"
@@ -143137,7 +143137,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 106.1618,
     "regionDistrict": "Serang, Banten, Indonesia",
     "name": {
-      "en": "RSUD Banten — Provincial Maternal & Emergency Referral Hospital (Serang, Banten)"
+      "en": "RSUD Banten, Provincial Maternal & Emergency Referral Hospital (Serang, Banten)"
     },
     "address": {
       "en": "Jl. Syekh Nawawi Al-Bantani, Banjarsari, Kec. Cipocok Jaya, Kota Serang, Banten 42123, Indonesia"
@@ -143166,7 +143166,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 107.5986,
     "regionDistrict": "Bandung, West Java, Indonesia",
     "name": {
-      "en": "RSUP Dr. Hasan Sadikin (RSHS Bandung — West Java National Maternal & Teaching Hospital)"
+      "en": "RSUP Dr. Hasan Sadikin (RSHS Bandung, West Java National Maternal & Teaching Hospital)"
     },
     "address": {
       "en": "Jl. Pasteur No. 38, Pasteur, Kec. Sukajadi, Kota Bandung, West Java 40161, Indonesia"
@@ -143224,7 +143224,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 106.7782,
     "regionDistrict": "Bogor, West Java, Indonesia",
     "name": {
-      "en": "RSUD Kota Bogor — Regional Maternity & Emergency Referral Hospital (Bogor, West Java)"
+      "en": "RSUD Kota Bogor, Regional Maternity & Emergency Referral Hospital (Bogor, West Java)"
     },
     "address": {
       "en": "Jl. Dr. Sumeru No. 120, Menteng, Kec. Bogor Barat, Kota Bogor, West Java 16112, Indonesia"
@@ -143253,7 +143253,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 106.8051,
     "regionDistrict": "Bogor, West Java, Indonesia",
     "name": {
-      "en": "RS PMI Bogor (Indonesian Red Cross Hospital Bogor — Maternal & Emergency Care)"
+      "en": "RS PMI Bogor (Indonesian Red Cross Hospital Bogor, Maternal & Emergency Care)"
     },
     "address": {
       "en": "Jl. Raya Pajajaran No. 80, Tegallega, Kec. Bogor Tengah, Kota Bogor, West Java 16143, Indonesia"
@@ -143282,7 +143282,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 108.5542,
     "regionDistrict": "Cirebon, West Java, Indonesia",
     "name": {
-      "en": "RSUD Gunung Jati Cirebon — Regional Maternal & OB/GYN Hospital (Cirebon, West Java)"
+      "en": "RSUD Gunung Jati Cirebon, Regional Maternal & OB/GYN Hospital (Cirebon, West Java)"
     },
     "address": {
       "en": "Jl. Kesambi No. 56, Draja, Kec. Kesambi, Kota Cirebon, West Java 45134, Indonesia"
@@ -143311,7 +143311,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 108.2225,
     "regionDistrict": "Tasikmalaya, West Java, Indonesia",
     "name": {
-      "en": "RSUD dr. Soekardjo Tasikmalaya — Maternal & PONEK Referral Hospital (Tasikmalaya, West Java)"
+      "en": "RSUD dr. Soekardjo Tasikmalaya, Maternal & PONEK Referral Hospital (Tasikmalaya, West Java)"
     },
     "address": {
       "en": "Jl. Rumah Sakit No. 33, Empangsari, Kec. Tawang, Kota Tasikmalaya, West Java 46113, Indonesia"
@@ -143340,7 +143340,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 110.4075,
     "regionDistrict": "Semarang, Central Java, Indonesia",
     "name": {
-      "en": "RSUP Dr. Kariadi Semarang — Central Java National Teaching & Maternal Hospital"
+      "en": "RSUP Dr. Kariadi Semarang, Central Java National Teaching & Maternal Hospital"
     },
     "address": {
       "en": "Jl. Dr. Sutomo No. 16, Randusari, Kec. Semarang Selatan, Kota Semarang, Central Java 50244, Indonesia"
@@ -143369,7 +143369,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 110.3733,
     "regionDistrict": "Sleman / Yogyakarta, Special Region of Yogyakarta, Indonesia",
     "name": {
-      "en": "RSUP Dr. Sardjito Yogyakarta — UGM National Teaching & Perinatal Referral Hospital"
+      "en": "RSUP Dr. Sardjito Yogyakarta, UGM National Teaching & Perinatal Referral Hospital"
     },
     "address": {
       "en": "Jl. Kesehatan No. 1, Sekip, Sinduadi, Kec. Mlati, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55284, Indonesia"
@@ -143398,7 +143398,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 110.3776,
     "regionDistrict": "Yogyakarta, Special Region of Yogyakarta, Indonesia",
     "name": {
-      "en": "RS Bethesda Yogyakarta — Maternity & General Referral Hospital (Gondokusuman, Yogyakarta)"
+      "en": "RS Bethesda Yogyakarta, Maternity & General Referral Hospital (Gondokusuman, Yogyakarta)"
     },
     "address": {
       "en": "Jl. Jend. Sudirman No. 70, Kotabaru, Kec. Gondokusuman, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55224, Indonesia"
@@ -143427,7 +143427,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 110.3765,
     "regionDistrict": "Yogyakarta, Special Region of Yogyakarta, Indonesia",
     "name": {
-      "en": "RS Panti Rapih Yogyakarta — Catholic Maternity & General Hospital (Caturtunggal, Yogyakarta)"
+      "en": "RS Panti Rapih Yogyakarta, Catholic Maternity & General Hospital (Caturtunggal, Yogyakarta)"
     },
     "address": {
       "en": "Jl. Cik Di Tiro No. 30, Samirono, Terban, Kec. Gondokusuman, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55223, Indonesia"
@@ -143456,7 +143456,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 110.8415,
     "regionDistrict": "Surakarta (Solo), Central Java, Indonesia",
     "name": {
-      "en": "RSUD Dr. Moewardi Surakarta — Maternal & OB/GYN Referral Hospital (Solo, Central Java)"
+      "en": "RSUD Dr. Moewardi Surakarta, Maternal & OB/GYN Referral Hospital (Solo, Central Java)"
     },
     "address": {
       "en": "Jl. Kolonel Sutarto No. 132, Jebres, Kec. Jebres, Kota Surakarta, Central Java 57126, Indonesia"
@@ -143485,7 +143485,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 109.2665,
     "regionDistrict": "Purwokerto, Banyumas, Central Java, Indonesia",
     "name": {
-      "en": "RSUD Prof. Dr. Margono Soekarjo Purwokerto — Southern Central Java Maternal Referral"
+      "en": "RSUD Prof. Dr. Margono Soekarjo Purwokerto, Southern Central Java Maternal Referral"
     },
     "address": {
       "en": "Jl. Dr. Gumbreg No. 1, Kebontebu, Berkoh, Kec. Purwokerto Selatan, Kabupaten Banyumas, Central Java 53146, Indonesia"
@@ -143514,7 +143514,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 112.7582,
     "regionDistrict": "Surabaya, East Java, Indonesia",
     "name": {
-      "en": "RSUD Dr. Soetomo Surabaya — Eastern Indonesia Central Teaching & Maternal Hospital"
+      "en": "RSUD Dr. Soetomo Surabaya, Eastern Indonesia Central Teaching & Maternal Hospital"
     },
     "address": {
       "en": "Jl. Mayjen Prof. Dr. Moestopo No. 6-8, Airlangga, Kec. Gubeng, Kota Surabaya, East Java 60286, Indonesia"
@@ -143543,7 +143543,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 112.7845,
     "regionDistrict": "Mulyorejo, Surabaya, East Java, Indonesia",
     "name": {
-      "en": "RS Universitas Airlangga (RS UNAIR Surabaya — Maternal & Perinatal Teaching Hospital)"
+      "en": "RS Universitas Airlangga (RS UNAIR Surabaya, Maternal & Perinatal Teaching Hospital)"
     },
     "address": {
       "en": "Kampus C UNAIR, Jl. Dharmahusada Permai, Mulyorejo, Kota Surabaya, East Java 60115, Indonesia"
@@ -143601,7 +143601,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 112.6315,
     "regionDistrict": "Malang, East Java, Indonesia",
     "name": {
-      "en": "RSUD Dr. Saiful Anwar Malang — Maternal & Perinatal Referral Hospital (Malang, East Java)"
+      "en": "RSUD Dr. Saiful Anwar Malang, Maternal & Perinatal Referral Hospital (Malang, East Java)"
     },
     "address": {
       "en": "Jl. Jaksa Agung Suprapto No. 2, Klojen, Kec. Klojen, Kota Malang, East Java 65112, Indonesia"
@@ -143630,7 +143630,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 113.7152,
     "regionDistrict": "Jember, East Java, Indonesia",
     "name": {
-      "en": "RSUD Dr. Soebandi Jember — Eastern Java Maternal & Emergency Referral Hospital"
+      "en": "RSUD Dr. Soebandi Jember, Eastern Java Maternal & Emergency Referral Hospital"
     },
     "address": {
       "en": "Jl. Dr. Soebandi No. 124, Patrang, Kabupaten Jember, East Java 68111, Indonesia"
@@ -143659,7 +143659,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 112.2352,
     "regionDistrict": "Jombang, East Java, Indonesia",
     "name": {
-      "en": "RSUD Kabupaten Jombang — PONEK Maternity & PPT Crisis Hospital (Jombang, East Java)"
+      "en": "RSUD Kabupaten Jombang, PONEK Maternity & PPT Crisis Hospital (Jombang, East Java)"
     },
     "address": {
       "en": "Jl. KH. Wahid Hasyim No. 52, Kepanjen, Kec. Jombang, Kabupaten Jombang, East Java 61416, Indonesia"
@@ -143688,7 +143688,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 95.3378,
     "regionDistrict": "Banda Aceh, Aceh, Sumatra, Indonesia",
     "name": {
-      "en": "RSUD dr. Zainoel Abidin Banda Aceh — Aceh Provincial Referral Hospital"
+      "en": "RSUD dr. Zainoel Abidin Banda Aceh, Aceh Provincial Referral Hospital"
     },
     "address": {
       "en": "Jl. Tgk. Mohd. Daud Beureueh No. 108, Bandar Baru, Kec. Kuta Alam, Kota Banda Aceh, Aceh 24415, Indonesia"
@@ -143746,7 +143746,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 98.6085,
     "regionDistrict": "Medan, North Sumatra, Indonesia",
     "name": {
-      "en": "RSUP H. Adam Malik Medan — North Sumatra National Maternal & Teaching Referral Hospital"
+      "en": "RSUP H. Adam Malik Medan, North Sumatra National Maternal & Teaching Referral Hospital"
     },
     "address": {
       "en": "Jl. Bunga Lau No. 17, Kemenangan Tani, Kec. Medan Tuntungan, Kota Medan, North Sumatra 20136, Indonesia"
@@ -143804,7 +143804,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 100.3668,
     "regionDistrict": "Padang, West Sumatra, Indonesia",
     "name": {
-      "en": "RSUP Dr. M. Djamil Padang — West Sumatra National Maternal & Obstetric Referral Hospital"
+      "en": "RSUP Dr. M. Djamil Padang, West Sumatra National Maternal & Obstetric Referral Hospital"
     },
     "address": {
       "en": "Jl. Perintis Kemerdekaan, Sawahan Timur, Kec. Padang Timur, Kota Padang, West Sumatra 25129, Indonesia"
@@ -143862,7 +143862,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 101.4515,
     "regionDistrict": "Pekanbaru, Riau, Sumatra, Indonesia",
     "name": {
-      "en": "RSUD Arifin Achmad Pekanbaru — Riau Provincial Maternal & Emergency Referral Hospital"
+      "en": "RSUD Arifin Achmad Pekanbaru, Riau Provincial Maternal & Emergency Referral Hospital"
     },
     "address": {
       "en": "Jl. Diponegoro No. 2, Sumahilang, Kec. Pekanbaru Kota, Kota Pekanbaru, Riau 28156, Indonesia"
@@ -143891,7 +143891,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 101.4192,
     "regionDistrict": "Pekanbaru, Riau, Sumatra, Indonesia",
     "name": {
-      "en": "Eka Hospital Pekanbaru — JCI-Accredited Maternal & General Hospital (Pekanbaru, Riau)"
+      "en": "Eka Hospital Pekanbaru, JCI-Accredited Maternal & General Hospital (Pekanbaru, Riau)"
     },
     "address": {
       "en": "Jl. Soekarno-Hatta KM 6.5, Tangkerang Barat, Kec. Marpoyan Damai, Kota Pekanbaru, Riau 28282, Indonesia"
@@ -143920,7 +143920,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 104.0042,
     "regionDistrict": "Sekupang, Batam, Riau Islands, Indonesia",
     "name": {
-      "en": "RS Badan Pengusahaan (RSBP) Batam — Riau Islands Public Referral & Maternity Hospital"
+      "en": "RS Badan Pengusahaan (RSBP) Batam, Riau Islands Public Referral & Maternity Hospital"
     },
     "address": {
       "en": "Jl. Dr. Cipto Mangunkusumo No. 1, Tanjung Pinggir, Kec. Sekupang, Kota Batam, Kepulauan Riau 29428, Indonesia"
@@ -143949,7 +143949,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 104.0412,
     "regionDistrict": "Lubuk Baja, Batam, Riau Islands, Indonesia",
     "name": {
-      "en": "RS Awal Bros Botania & Batam — Maternity & Women’s Care Center (Batam, Riau Islands)"
+      "en": "RS Awal Bros Botania & Batam, Maternity & Women’s Care Center (Batam, Riau Islands)"
     },
     "address": {
       "en": "Jl. Gajah Mada Kav. 1, Baloi Indah, Kec. Lubuk Baja, Kota Batam, Kepulauan Riau 29432, Indonesia"
@@ -143978,7 +143978,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 103.5805,
     "regionDistrict": "Jambi, Sumatra, Indonesia",
     "name": {
-      "en": "RSUD Raden Mattaher Jambi — Provincial Maternal & Emergency Referral Hospital"
+      "en": "RSUD Raden Mattaher Jambi, Provincial Maternal & Emergency Referral Hospital"
     },
     "address": {
       "en": "Jl. Letjen Suprapto No. 31, Telanaipura, Kota Jambi, Jambi 36361, Indonesia"
@@ -144007,7 +144007,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 102.3185,
     "regionDistrict": "Bengkulu, Sumatra, Indonesia",
     "name": {
-      "en": "RSUD Dr. M. Yunus Bengkulu — Provincial Maternal & Obstetric Referral Hospital"
+      "en": "RSUD Dr. M. Yunus Bengkulu, Provincial Maternal & Obstetric Referral Hospital"
     },
     "address": {
       "en": "Jl. Bhayangkara, Sidomulyo, Kec. Gading Cempaka, Kota Bengkulu, Bengkulu 38211, Indonesia"
@@ -144036,7 +144036,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 104.7495,
     "regionDistrict": "Palembang, South Sumatra, Indonesia",
     "name": {
-      "en": "RSUP Dr. Mohammad Hoesin Palembang — South Sumatra National Maternal Referral Hospital"
+      "en": "RSUP Dr. Mohammad Hoesin Palembang, South Sumatra National Maternal Referral Hospital"
     },
     "address": {
       "en": "Jl. Jend. Sudirman KM 3.5, Sekip Jaya, Kec. Kemuning, Kota Palembang, South Sumatra 30126, Indonesia"
@@ -144065,7 +144065,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 106.1145,
     "regionDistrict": "Pangkalpinang, Bangka Belitung Islands, Indonesia",
     "name": {
-      "en": "RSUD Depati Hamzah Pangkalpinang — Bangka Belitung Maternal & Referral Hospital"
+      "en": "RSUD Depati Hamzah Pangkalpinang, Bangka Belitung Maternal & Referral Hospital"
     },
     "address": {
       "en": "Jl. Soekarno Hatta, Bukitbesar, Kec. Girimaya, Kota Pangkalpinang, Kepulauan Bangka Belitung 33684, Indonesia"
@@ -144094,7 +144094,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 105.2586,
     "regionDistrict": "Bandar Lampung, Lampung, Sumatra, Indonesia",
     "name": {
-      "en": "RSUD Dr. H. Abdul Moeloek Bandar Lampung — Lampung Provincial Maternal Referral Hospital"
+      "en": "RSUD Dr. H. Abdul Moeloek Bandar Lampung, Lampung Provincial Maternal Referral Hospital"
     },
     "address": {
       "en": "Jl. Dr. Rivai No. 6, Penengahan, Kec. Tj. Karang Pusat, Kota Bandar Lampung, Lampung 35112, Indonesia"
@@ -144123,7 +144123,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 105.2768,
     "regionDistrict": "Way Halim, Bandar Lampung, Lampung, Indonesia",
     "name": {
-      "en": "RS Urip Sumoharjo Bandar Lampung — Maternity & General Hospital"
+      "en": "RS Urip Sumoharjo Bandar Lampung, Maternity & General Hospital"
     },
     "address": {
       "en": "Jl. Urip Sumoharjo No. 200, Gunung Sulah, Kec. Way Halim, Kota Bandar Lampung, Lampung 35132, Indonesia"
@@ -144152,7 +144152,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 115.2128,
     "regionDistrict": "Denpasar, Bali, Indonesia",
     "name": {
-      "en": "RSUP Prof. Dr. I.G.N.G. Ngoerah (Sanglah Hospital Denpasar — Bali National Maternal & Trauma Referral)"
+      "en": "RSUP Prof. Dr. I.G.N.G. Ngoerah (Sanglah Hospital Denpasar, Bali National Maternal & Trauma Referral)"
     },
     "address": {
       "en": "Jl. Diponegoro, Dauh Puri Klod, Kec. Denpasar Barat, Kota Denpasar, Bali 80113, Indonesia"
@@ -144210,7 +144210,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 115.1818,
     "regionDistrict": "Kuta, Badung, Bali, Indonesia",
     "name": {
-      "en": "BIMC Hospital Kuta — 24/7 Emergency & Women’s Medical Center (Badung, Bali)"
+      "en": "BIMC Hospital Kuta, 24/7 Emergency & Women’s Medical Center (Badung, Bali)"
     },
     "address": {
       "en": "Jl. Bypass Ngurah Rai No. 100X, Kuta, Kabupaten Badung, Bali 80361, Indonesia"
@@ -144239,7 +144239,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 116.1432,
     "regionDistrict": "Mataram, Lombok, West Nusa Tenggara, Indonesia",
     "name": {
-      "en": "RSUD Provinsi Nusa Tenggara Barat (RSUD NTB) — Mataram, Lombok Maternal Referral"
+      "en": "RSUD Provinsi Nusa Tenggara Barat (RSUD NTB), Mataram, Lombok Maternal Referral"
     },
     "address": {
       "en": "Jl. Prabu Rangkasari, Dasan Cermen, Kec. Sandubaya, Kota Mataram, West Nusa Tenggara 83232, Indonesia"
@@ -144268,7 +144268,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 119.8835,
     "regionDistrict": "Labuan Bajo, West Manggarai, Flores, East Nusa Tenggara, Indonesia",
     "name": {
-      "en": "Siloam Hospitals Labuan Bajo — 24/7 Maternal & Emergency Hospital (West Flores)"
+      "en": "Siloam Hospitals Labuan Bajo, 24/7 Maternal & Emergency Hospital (West Flores)"
     },
     "address": {
       "en": "Jl. Gabriel Gampur, Gorontalo, Kec. Komodo, Labuan Bajo, Kabupaten Manggarai Barat, East Nusa Tenggara 86754, Indonesia"
@@ -144297,7 +144297,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 119.8942,
     "regionDistrict": "Labuan Bajo, West Manggarai, Flores, East Nusa Tenggara, Indonesia",
     "name": {
-      "en": "RSUD Komodo Labuan Bajo — West Manggarai Public Maternal Referral Hospital (Flores)"
+      "en": "RSUD Komodo Labuan Bajo, West Manggarai Public Maternal Referral Hospital (Flores)"
     },
     "address": {
       "en": "Jl. Trans Flores, Desa Golo Bilas, Kec. Komodo, Labuan Bajo, Kabupaten Manggarai Barat, East Nusa Tenggara, Indonesia"
@@ -144326,7 +144326,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 120.4682,
     "regionDistrict": "Ruteng, Manggarai, Flores, East Nusa Tenggara, Indonesia",
     "name": {
-      "en": "RSUD dr. Ben Mboi Ruteng — Central Flores Public Maternal Hospital (Manggarai)"
+      "en": "RSUD dr. Ben Mboi Ruteng, Central Flores Public Maternal Hospital (Manggarai)"
     },
     "address": {
       "en": "Jl. Dr. Soetomo No. 1, Watu, Kec. Langke Rembong, Ruteng, Kabupaten Manggarai, East Nusa Tenggara 86511, Indonesia"
@@ -144355,10 +144355,10 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 120.3825,
     "regionDistrict": "Cancar, Manggarai, Flores, East Nusa Tenggara, Indonesia",
     "name": {
-      "en": "RS St. Rafael Cancar — SSpS Catholic Sisters Maternity & General Hospital (Manggarai, Flores)"
+      "en": "RS St. Rafael Cancar, SSpS Catholic Sisters Maternity & General Hospital (Manggarai, Flores)"
     },
     "address": {
-      "en": "Jl. Raya Ruteng–Labuan Bajo, Cancar, Kec. Ruteng, Kabupaten Manggarai, Pulau Flores, East Nusa Tenggara, Indonesia"
+      "en": "Jl. Raya Ruteng, Labuan Bajo, Cancar, Kec. Ruteng, Kabupaten Manggarai, Pulau Flores, East Nusa Tenggara, Indonesia"
     },
     "phone": "+62 385 21401",
     "emergencyHotline": "112 / 119",
@@ -144384,7 +144384,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 122.2165,
     "regionDistrict": "Maumere, Sikka, Flores, East Nusa Tenggara, Indonesia",
     "name": {
-      "en": "RSUD dr. T. C. Hillers Maumere — East Flores Maternal & Emergency Referral Hospital"
+      "en": "RSUD dr. T. C. Hillers Maumere, East Flores Maternal & Emergency Referral Hospital"
     },
     "address": {
       "en": "Jl. Wairklau No. 1, Kota Uneng, Kec. Alok, Maumere, Kabupaten Sikka, Pulau Flores, East Nusa Tenggara 86113, Indonesia"
@@ -144413,7 +144413,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 120.2645,
     "regionDistrict": "Waingapu, East Sumba, East Nusa Tenggara, Indonesia",
     "name": {
-      "en": "RSUD Umbu Rara Meha Waingapu — East Sumba Maternal & Emergency Referral Hospital"
+      "en": "RSUD Umbu Rara Meha Waingapu, East Sumba Maternal & Emergency Referral Hospital"
     },
     "address": {
       "en": "Jl. Adam Malik No. 54, Kambajawa, Kec. Kota Waingapu, Kabupaten Sumba Timur, East Nusa Tenggara 87116, Indonesia"
@@ -144442,7 +144442,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 119.2345,
     "regionDistrict": "Tambolaka / Waitabula, Southwest Sumba, East Nusa Tenggara, Indonesia",
     "name": {
-      "en": "RS Karitas Waitabula — Southwest Sumba Maternity & General Hospital"
+      "en": "RS Karitas Waitabula, Southwest Sumba Maternity & General Hospital"
     },
     "address": {
       "en": "Jl. Bulgur No. 1, Waitabula, Kota Tambolaka, Kabupaten Sumba Barat Daya, East Nusa Tenggara 87255, Indonesia"
@@ -144471,7 +144471,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 109.3492,
     "regionDistrict": "Pontianak, West Kalimantan, Indonesia",
     "name": {
-      "en": "RSUD Dr. Soedarso Pontianak — West Kalimantan Provincial Maternal Referral Hospital"
+      "en": "RSUD Dr. Soedarso Pontianak, West Kalimantan Provincial Maternal Referral Hospital"
     },
     "address": {
       "en": "Jl. Dr. Soedarso No. 1, Bangka Belitung Laut, Kec. Pontianak Tenggara, Kota Pontianak, West Kalimantan 78124, Indonesia"
@@ -144529,7 +144529,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 113.9182,
     "regionDistrict": "Palangka Raya, Central Kalimantan, Indonesia",
     "name": {
-      "en": "RSUD dr. Doris Sylvanus Palangka Raya — Central Kalimantan Maternal Referral Hospital"
+      "en": "RSUD dr. Doris Sylvanus Palangka Raya, Central Kalimantan Maternal Referral Hospital"
     },
     "address": {
       "en": "Jl. Tambun Bungai No. 4, Langkai, Kec. Pahandut, Kota Palangka Raya, Central Kalimantan 73111, Indonesia"
@@ -144558,7 +144558,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 114.6028,
     "regionDistrict": "Banjarmasin, South Kalimantan, Indonesia",
     "name": {
-      "en": "RSUD Ulin Banjarmasin — South Kalimantan Provincial Teaching & Maternal Hospital"
+      "en": "RSUD Ulin Banjarmasin, South Kalimantan Provincial Teaching & Maternal Hospital"
     },
     "address": {
       "en": "Jl. A. Yani KM 2.5 No. 43, Sungai Baru, Kec. Banjarmasin Tengah, Kota Banjarmasin, South Kalimantan 70233, Indonesia"
@@ -144587,7 +144587,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 117.1452,
     "regionDistrict": "Samarinda, East Kalimantan, Indonesia",
     "name": {
-      "en": "RSUD Abdul Wahab Sjahranie Samarinda — East Kalimantan Provincial Maternal Referral"
+      "en": "RSUD Abdul Wahab Sjahranie Samarinda, East Kalimantan Provincial Maternal Referral"
     },
     "address": {
       "en": "Jl. Palang Merah Indonesia No. 1, Sidodadi, Kec. Samarinda Ulu, Kota Samarinda, East Kalimantan 75123, Indonesia"
@@ -144616,7 +144616,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 116.8685,
     "regionDistrict": "Balikpapan, East Kalimantan, Indonesia",
     "name": {
-      "en": "RSUD Dr. Kanujoso Djatiwibowo Balikpapan — East Kalimantan Maternal & Trauma Referral"
+      "en": "RSUD Dr. Kanujoso Djatiwibowo Balikpapan, East Kalimantan Maternal & Trauma Referral"
     },
     "address": {
       "en": "Jl. MT. Haryono No. 656, Batu Ampar, Kec. Balikpapan Utara, Kota Balikpapan, East Kalimantan 76115, Indonesia"
@@ -144645,7 +144645,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 116.7025,
     "regionDistrict": "Sepaku / Nusantara (IKN), North Penajam Paser, East Kalimantan, Indonesia",
     "name": {
-      "en": "RSUP Ibu Kota Nusantara (IKN) & RSUD Sepaku — Nusantara Capital Maternal Hospital"
+      "en": "RSUP Ibu Kota Nusantara (IKN) & RSUD Sepaku, Nusantara Capital Maternal Hospital"
     },
     "address": {
       "en": "Kawasan Inti Pusat Pemerintahan (KIPP) Ibu Kota Nusantara, Sepaku, Penajam Paser Utara, East Kalimantan, Indonesia"
@@ -144674,7 +144674,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 117.5912,
     "regionDistrict": "Tarakan, North Kalimantan, Indonesia",
     "name": {
-      "en": "RSUD dr. H. Jusuf SK Tarakan — North Kalimantan Provincial Maternal Referral Hospital"
+      "en": "RSUD dr. H. Jusuf SK Tarakan, North Kalimantan Provincial Maternal Referral Hospital"
     },
     "address": {
       "en": "Jl. Pulau Irian No. 1, Kp. Satu Skip, Kec. Tarakan Tengah, Kota Tarakan, North Kalimantan 77113, Indonesia"
@@ -144703,7 +144703,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 119.4935,
     "regionDistrict": "Tamalanrea, Makassar, South Sulawesi, Indonesia",
     "name": {
-      "en": "RSUP Dr. Wahidin Sudirohusodo Makassar — Eastern Indonesia Central Referral Hospital"
+      "en": "RSUP Dr. Wahidin Sudirohusodo Makassar, Eastern Indonesia Central Referral Hospital"
     },
     "address": {
       "en": "Jl. Perintis Kemerdekaan KM 11, Tamalanrea, Kota Makassar, South Sulawesi 90245, Indonesia"
@@ -144761,7 +144761,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 118.8895,
     "regionDistrict": "Mamuju, West Sulawesi, Indonesia",
     "name": {
-      "en": "RSUD Provinsi Sulawesi Barat — Mamuju Maternal & Emergency Referral Hospital"
+      "en": "RSUD Provinsi Sulawesi Barat, Mamuju Maternal & Emergency Referral Hospital"
     },
     "address": {
       "en": "Jl. RE Martadinata, Simboro, Kec. Simboro Dan Kepulauan, Kabupaten Mamuju, West Sulawesi 91512, Indonesia"
@@ -144790,7 +144790,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 119.8835,
     "regionDistrict": "Palu, Central Sulawesi, Indonesia",
     "name": {
-      "en": "RSUD Undata Palu — Central Sulawesi Provincial Maternal & Referral Hospital"
+      "en": "RSUD Undata Palu, Central Sulawesi Provincial Maternal & Referral Hospital"
     },
     "address": {
       "en": "Jl. RE. Martadinata, Tondo, Kec. Mantikulore, Kota Palu, Central Sulawesi 94119, Indonesia"
@@ -144819,7 +144819,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 122.5125,
     "regionDistrict": "Kendari, Southeast Sulawesi, Indonesia",
     "name": {
-      "en": "RSUD Bahteramas Kendari — Southeast Sulawesi Provincial Maternal Referral Hospital"
+      "en": "RSUD Bahteramas Kendari, Southeast Sulawesi Provincial Maternal Referral Hospital"
     },
     "address": {
       "en": "Jl. Kapten Piere Tendean No. 50, Watubangga, Kec. Baruga, Kota Kendari, Southeast Sulawesi 93116, Indonesia"
@@ -144848,7 +144848,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 123.0815,
     "regionDistrict": "Gorontalo, Sulawesi, Indonesia",
     "name": {
-      "en": "RSUD Prof. Dr. H. Aloei Saboe — Gorontalo Provincial Maternal Referral Hospital"
+      "en": "RSUD Prof. Dr. H. Aloei Saboe, Gorontalo Provincial Maternal Referral Hospital"
     },
     "address": {
       "en": "Jl. Prof. Dr. H. Aloei Saboe No. 92, Wongkaditi, Kota Utara, Kota Gorontalo, Gorontalo 96115, Indonesia"
@@ -144877,7 +144877,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 124.8085,
     "regionDistrict": "Manado, North Sulawesi, Indonesia",
     "name": {
-      "en": "RSUP Prof. Dr. R. D. Kandou Manado — North Sulawesi National Maternal Referral Hospital"
+      "en": "RSUP Prof. Dr. R. D. Kandou Manado, North Sulawesi National Maternal Referral Hospital"
     },
     "address": {
       "en": "Jl. Raya Tanawangko No. 56, Malalayang Satu Barat, Kec. Malalayang, Kota Manado, North Sulawesi 95163, Indonesia"
@@ -144906,7 +144906,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 128.1652,
     "regionDistrict": "Nusaniwe, Ambon, Maluku, Indonesia",
     "name": {
-      "en": "RSUD Dr. M. Haulussy Ambon — Maluku Provincial Maternal Referral Hospital"
+      "en": "RSUD Dr. M. Haulussy Ambon, Maluku Provincial Maternal Referral Hospital"
     },
     "address": {
       "en": "Jl. Dr. Kayadoe, Benteng, Kec. Nusaniwe, Kota Ambon, Maluku 97116, Indonesia"
@@ -144935,7 +144935,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 128.1782,
     "regionDistrict": "Sirimau, Ambon, Maluku, Indonesia",
     "name": {
-      "en": "RS Al-Fatah Ambon — Maternity & General Hospital (Sirimau, Ambon, Maluku)"
+      "en": "RS Al-Fatah Ambon, Maternity & General Hospital (Sirimau, Ambon, Maluku)"
     },
     "address": {
       "en": "Jl. Sultan Babullah No. 2, Honipopu, Kec. Sirimau, Kota Ambon, Maluku 97126, Indonesia"
@@ -144964,7 +144964,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 127.3815,
     "regionDistrict": "Ternate, North Maluku, Indonesia",
     "name": {
-      "en": "RSUD Dr. H. Chasan Boesoirie Ternate — North Maluku Provincial Maternal Hospital"
+      "en": "RSUD Dr. H. Chasan Boesoirie Ternate, North Maluku Provincial Maternal Hospital"
     },
     "address": {
       "en": "Jl. Cempaka, Tanah Tinggi Barat, Kec. Ternate Selatan, Kota Ternate, North Maluku 97722, Indonesia"
@@ -144993,7 +144993,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 131.3012,
     "regionDistrict": "Sorong, Southwest Papua, Indonesia",
     "name": {
-      "en": "RSUD Sele Be Solu Sorong — Southwest Papua Maternal & Emergency Referral Hospital"
+      "en": "RSUD Sele Be Solu Sorong, Southwest Papua Maternal & Emergency Referral Hospital"
     },
     "address": {
       "en": "Jl. Klamono KM 12, Klawuyuk, Kec. Sorong Timur, Kota Sorong, Southwest Papua 98417, Indonesia"
@@ -145022,7 +145022,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 134.0625,
     "regionDistrict": "Manokwari, West Papua, Indonesia",
     "name": {
-      "en": "RSUD Provinsi Papua Barat — Manokwari Maternal & Referral Hospital (West Papua)"
+      "en": "RSUD Provinsi Papua Barat, Manokwari Maternal & Referral Hospital (West Papua)"
     },
     "address": {
       "en": "Jl. Bhayangkara, Sowi, Distrik Manokwari Selatan, Kabupaten Manokwari, West Papua 98315, Indonesia"
@@ -145051,7 +145051,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 136.8852,
     "regionDistrict": "Timika, Mimika, Central Papua, Indonesia",
     "name": {
-      "en": "RS Mitra Masyarakat (RSMM) Timika — Central Papua Maternal & General Hospital"
+      "en": "RS Mitra Masyarakat (RSMM) Timika, Central Papua Maternal & General Hospital"
     },
     "address": {
       "en": "Jl. Caritas No. 1, Timika Jaya, Distrik Mimika Baru, Kabupaten Mimika, Central Papua 99963, Indonesia"
@@ -145080,7 +145080,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 136.8615,
     "regionDistrict": "Timika, Mimika, Central Papua, Indonesia",
     "name": {
-      "en": "RSUD Kabupaten Mimika — Public Maternal & Emergency Referral Hospital (Timika, Central Papua)"
+      "en": "RSUD Kabupaten Mimika, Public Maternal & Emergency Referral Hospital (Timika, Central Papua)"
     },
     "address": {
       "en": "Jl. Yos Sudarso KM 4, Mawokauw Jaya, Distrik Wania, Timika, Kabupaten Mimika, Central Papua 99910, Indonesia"
@@ -145109,7 +145109,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 138.9512,
     "regionDistrict": "Wamena, Jayawijaya, Highland Papua, Indonesia",
     "name": {
-      "en": "RSUD Wamena — Highland Papua Maternal & Emergency Referral Hospital (Jayawijaya)"
+      "en": "RSUD Wamena, Highland Papua Maternal & Emergency Referral Hospital (Jayawijaya)"
     },
     "address": {
       "en": "Jl. Trikora No. 9, Wamena Kota, Distrik Wamena, Kabupaten Jayawijaya, Papua Pegunungan 99511, Indonesia"
@@ -145138,7 +145138,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lng": 140.4018,
     "regionDistrict": "Merauke, South Papua, Indonesia",
     "name": {
-      "en": "RSUD Merauke — South Papua Maternal & Emergency Referral Hospital"
+      "en": "RSUD Merauke, South Papua Maternal & Emergency Referral Hospital"
     },
     "address": {
       "en": "Jl. Soekarjo Wiryopranoto No. 1, Maro, Distrik Merauke, Kabupaten Merauke, South Papua 99613, Indonesia"
@@ -145320,7 +145320,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 41.8744,
     "lng": -87.6694,
     "name": {
-      "en": "Rush University Medical Center (Family Birth Center — Chicago)"
+      "en": "Rush University Medical Center (Family Birth Center, Chicago)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -145337,7 +145337,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Rush University Medical Center (Family Birth Center — Chicago) at 1620 West Harrison Street, Chicago, IL 60612, United States. Tel: +1 312-942-5000."
+      "en": "Rush University Medical Center (Family Birth Center, Chicago) at 1620 West Harrison Street, Chicago, IL 60612, United States. Tel: +1 312-942-5000."
     },
     "pertinentCenters": {
       "en": [
@@ -145353,7 +145353,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 29.9347,
     "lng": -90.1019,
     "name": {
-      "en": "Ochsner Baptist — A Campus of Ochsner Medical Center (Perkins Women’s Pavilion — New Orleans)"
+      "en": "Ochsner Baptist, A Campus of Ochsner Medical Center (Perkins Women’s Pavilion, New Orleans)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -145370,7 +145370,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Ochsner Baptist — A Campus of Ochsner Medical Center (Perkins Women’s Pavilion — New Orleans) at 2700 Napoleon Avenue, New Orleans, LA 70115, United States. Tel: +1 504-899-9311."
+      "en": "Ochsner Baptist, A Campus of Ochsner Medical Center (Perkins Women’s Pavilion, New Orleans) at 2700 Napoleon Avenue, New Orleans, LA 70115, United States. Tel: +1 504-899-9311."
     },
     "pertinentCenters": {
       "en": [
@@ -145386,7 +145386,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 35.2211,
     "lng": -80.8381,
     "name": {
-      "en": "Safe Alliance — Clyde & Ethel Dickson Domestic Violence Shelter (Charlotte)"
+      "en": "Safe Alliance, Clyde & Ethel Dickson Domestic Violence Shelter (Charlotte)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -145403,7 +145403,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Safe Alliance — Clyde & Ethel Dickson Domestic Violence Shelter (Charlotte) at 601 East 5th Street, Suite 400, Charlotte, NC 28202, United States. Tel: +1 704-332-2513 / 24/7 Greater Charlotte Hope Line: +1 980-771-4673."
+      "en": "Safe Alliance, Clyde & Ethel Dickson Domestic Violence Shelter (Charlotte) at 601 East 5th Street, Suite 400, Charlotte, NC 28202, United States. Tel: +1 704-332-2513 / 24/7 Greater Charlotte Hope Line: +1 980-771-4673."
     }
   },
   {
@@ -145413,7 +145413,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 40.7422,
     "lng": -73.9739,
     "name": {
-      "en": "NYU Langone Health — Tisch Hospital (Manhattan)"
+      "en": "NYU Langone Health, Tisch Hospital (Manhattan)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -145430,7 +145430,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "NYU Langone Health — Tisch Hospital (Manhattan) at 550 First Avenue, New York, NY 10016, United States. Tel: +1 212-263-7300."
+      "en": "NYU Langone Health, Tisch Hospital (Manhattan) at 550 First Avenue, New York, NY 10016, United States. Tel: +1 212-263-7300."
     },
     "pertinentCenters": {
       "en": [
@@ -145446,7 +145446,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 39.9511,
     "lng": -75.1636,
     "name": {
-      "en": "Women Against Abuse — Safe Haven Domestic Violence Shelters (Philadelphia)"
+      "en": "Women Against Abuse, Safe Haven Domestic Violence Shelters (Philadelphia)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -145463,7 +145463,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Women Against Abuse — Safe Haven Domestic Violence Shelters (Philadelphia) at 100 South Broad Street, Suite 1341, Philadelphia, PA 19110, United States. Tel: +1 215-386-1280 / 24/7 Philadelphia DV Hotline: 1-866-723-3014."
+      "en": "Women Against Abuse, Safe Haven Domestic Violence Shelters (Philadelphia) at 100 South Broad Street, Suite 1341, Philadelphia, PA 19110, United States. Tel: +1 215-386-1280 / 24/7 Philadelphia DV Hotline: 1-866-723-3014."
     }
   },
   {
@@ -145473,7 +145473,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 35.1419,
     "lng": -90.0319,
     "name": {
-      "en": "Regional One Health (Sheldon B. Korones Newborn Center — Memphis)"
+      "en": "Regional One Health (Sheldon B. Korones Newborn Center, Memphis)"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -145490,7 +145490,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Regional One Health (Sheldon B. Korones Newborn Center — Memphis) at 877 Jefferson Avenue, Memphis, TN 38103, United States. Tel: +1 901-545-7100."
+      "en": "Regional One Health (Sheldon B. Korones Newborn Center, Memphis) at 877 Jefferson Avenue, Memphis, TN 38103, United States. Tel: +1 901-545-7100."
     },
     "pertinentCenters": {
       "en": [
@@ -145506,7 +145506,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 30.2308,
     "lng": -97.6997,
     "name": {
-      "en": "The SAFE Alliance (Stop Abuse For Everyone — Austin Women & Children’s Shelter)"
+      "en": "The SAFE Alliance (Stop Abuse For Everyone, Austin Women & Children’s Shelter)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -145523,7 +145523,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "The SAFE Alliance (Stop Abuse For Everyone — Austin Women & Children’s Shelter) at 1515 Grove Boulevard, Austin, TX 78741, United States. Tel: +1 512-267-7233 (24/7 SAFEline)."
+      "en": "The SAFE Alliance (Stop Abuse For Everyone, Austin Women & Children’s Shelter) at 1515 Grove Boulevard, Austin, TX 78741, United States. Tel: +1 512-267-7233 (24/7 SAFEline)."
     }
   },
   {
@@ -145560,7 +145560,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 38.0319,
     "lng": -78.5006,
     "name": {
-      "en": "UVA Health University Medical Center (Labor & Delivery — Charlottesville)"
+      "en": "UVA Health University Medical Center (Labor & Delivery, Charlottesville)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -145577,7 +145577,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "UVA Health University Medical Center (Labor & Delivery — Charlottesville) at 1215 Lee Street, Charlottesville, VA 22903, United States. Tel: +1 434-924-0000."
+      "en": "UVA Health University Medical Center (Labor & Delivery, Charlottesville) at 1215 Lee Street, Charlottesville, VA 22903, United States. Tel: +1 434-924-0000."
     },
     "pertinentCenters": {
       "en": [

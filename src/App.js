@@ -20,7 +20,7 @@ import {
   isRtlLanguage,
   cleanBackLabel
 } from './data/translations.js?v=445';
-import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=447';
+import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=452';
 import { AGE_SPECIFIC_ISSUES, getEducationTopicIssues } from './data/healthContent.js?v=429';
 import { fetchLiveCentersNearPoint, isInvalidFacilityName } from './data/liveOverpassDiscovery.js?v=446';
 import { getImmediateCrisisInfoForArea, getRegionalEmergencyNumberForClinic } from './data/emergencyHotlinesByArea.js?v=437';
@@ -809,6 +809,11 @@ export default function App() {
         }
       }
     }
+    rawTitle = rawTitle
+      .replace(/\(([^()]*[—–][^()]*)\)/g, (_, inner) => `(${inner.replace(/\s*[—–]\s*/g, ', ')})`)
+      .replace(/\s*[—–]\s*/g, ', ')
+      .replace(/,\s*,+/g, ',')
+      .trim();
     const cleanPhone = String(enrichedPhoneById[c.id] || c.phone || extractedPhone || '').trim();
     const rawHotline = String(c.emergencyHotline || '').trim();
     const cleanHotline = rawHotline && rawHotline !== cleanPhone ? rawHotline : '';

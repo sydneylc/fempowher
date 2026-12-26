@@ -546,6 +546,12 @@ export default function DatabasePage1({
         { className: 'w-full space-y-6' },
         [
           {
+            name: 'Sweden National Board of Health and Welfare (Socialstyrelsen), 1177.se & Swedish Pregnancy Register (Graviditetsregistret)',
+            url: 'https://www.socialstyrelsen.se/statistik-och-data/register/medicinska-fodelseregistret/',
+            description:
+              'Sweden’s National Board of Health and Welfare (Socialstyrelsen Medical Birth Register), the national 1177.se healthcare directory (https://www.1177.se/barn--gravid/forlossning/), and the Swedish Pregnancy Register (https://www.graviditetsregistret.se) provide official verification, street addresses, and direct phone numbers for all 45 active delivery wards (Förlossningskliniker) and specialist women’s clinics across Sweden’s 21 regions.'
+          },
+          {
             name: 'Portugal Ministry of Health (SNS Transparency Portal), ERS & Maternidades Abertas',
             url: 'https://transparencia.sns.gov.pt/explore/dataset/partos-e-cesarianas/information/',
             description:

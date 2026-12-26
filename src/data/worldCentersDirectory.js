@@ -11071,34 +11071,6 @@ export const WORLD_CENTERS_DIRECTORY = [
     }
   },
   {
-    "id": "world-hosp-89",
-    "regionDistrict": "Stockholm, Sweden",
-    "type": "hospital",
-    "lat": 59.329,
-    "lng": 18.068,
-    "name": {
-      "en": "Karolinska University Hospital, Women’s Health (Stockholm, Sweden)"
-    },
-    "categoryBadge": {
-      "en": "Women’s / Maternity Facility"
-    },
-    "phone": "+46 8 767 9862",
-    "emergencyHotline": "112 / 020-50-50-50",
-    "address": {
-      "en": "Stockholm, Sweden"
-    },
-    "services": {
-      "en": [
-        "Women’s Health, Maternity & OB/GYN Facility",
-        "Call ahead to confirm current hours, emergency intake, and available services."
-      ]
-    },
-    "directionsText": {
-      "en": "Main Women’s & Maternity Hospital serving Stockholm, Sweden. Tap Get Directions for route."
-    },
-    "offersObgyn": true
-  },
-  {
     "id": "world-safe-89",
     "regionDistrict": "Stockholm, Sweden",
     "type": "safe-haven",
@@ -103066,22 +103038,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Blekingesjukhuset Karlskrona"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
-    "phone": "",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "phone": "+46 455 73 46 43",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Karlskrona, Blekinge County, Sweden"
+      "en": "Akutvägen, 371 41 Karlskrona, Blekinge County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Women's Clinic (Förlossning & Kvinnoklinik, Region Blekinge)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Karlskrona, Blekinge County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Blekingesjukhuset Karlskrona at Akutvägen, 371 41 Karlskrona, Blekinge County, Sweden. Tel: +46 455 73 46 43."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-2",
@@ -103120,22 +103094,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Falu lasarett (Falun Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 23 49 20 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Falun, Dalarna County, Sweden"
+      "en": "Lasarettsvägen, 791 82 Falun, Dalarna County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Women's Clinic (Förlossning & Kvinnosjukvård, Region Dalarna)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Falun, Dalarna County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Falu lasarett (Falun Hospital) at Lasarettsvägen, 791 82 Falun, Dalarna County, Sweden. Tel: +46 23 49 20 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-4",
@@ -103255,22 +103231,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Visby lasarett (Visby Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 498 26 80 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Visby, Gotland County, Sweden"
+      "en": "S:t Göransgatan 5, 621 84 Visby, Gotland County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Maternity Unit (Förlossning & BB, Region Gotland)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Visby, Gotland County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Visby lasarett (Visby Hospital) at S:t Göransgatan 5, 621 84 Visby, Gotland County, Sweden. Tel: +46 498 26 80 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-10",
@@ -103282,22 +103260,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Gävle sjukhus (Gävle Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 26 15 40 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Gävle, Gävleborg County, Sweden"
+      "en": "Lasarettsvägen 5, 803 24 Gävle, Gävleborg County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Women's Clinic (Förlossningsavdelning, Region Gävleborg)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Gävle, Gävleborg County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Gävle sjukhus (Gävle Hospital) at Lasarettsvägen 5, 803 24 Gävle, Gävleborg County, Sweden. Tel: +46 26 15 40 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-11",
@@ -103309,22 +103289,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Hudiksvalls sjukhus (Sjukhuset i Hudiksvall)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 650 920 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Hudiksvall, Gävleborg County, Sweden"
+      "en": "Kungsgatan 33, 824 43 Hudiksvall, Gävleborg County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Women's Clinic (Förlossningsavdelning, Region Gävleborg)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Hudiksvall, Gävleborg County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Hudiksvalls sjukhus (Sjukhuset i Hudiksvall) at Kungsgatan 33, 824 43 Hudiksvall, Gävleborg County, Sweden. Tel: +46 650 920 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-12",
@@ -103417,22 +103399,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Hallands sjukhus Halmstad (Halmstad Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 35 13 10 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Halmstad, Halland County, Sweden"
+      "en": "Lasarettsvägen, 302 33 Halmstad, Halland County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Women's Clinic (Förlossningsavdelning, Region Halland)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Halmstad, Halland County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Hallands sjukhus Halmstad (Halmstad Hospital) at Lasarettsvägen, 302 33 Halmstad, Halland County, Sweden. Tel: +46 35 13 10 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-16",
@@ -103444,22 +103428,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Hallands sjukhus Varberg (Varberg Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 340 48 10 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Varberg, Halland County, Sweden"
+      "en": "Träslövsvägen 68, 432 37 Varberg, Halland County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Women's Clinic (Förlossningsavdelning, Region Halland)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Varberg, Halland County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Hallands sjukhus Varberg (Varberg Hospital) at Träslövsvägen 68, 432 37 Varberg, Halland County, Sweden. Tel: +46 340 48 10 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-17",
@@ -103498,22 +103484,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Östersunds sjukhus (Östersund Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 63 15 30 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Östersund, Jämtland County, Sweden"
+      "en": "Kyrkgatan 16, 831 83 Östersund, Jämtland County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Women's Clinic (Förlossningsavdelning, Region Jämtland Härjedalen)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Östersund, Jämtland County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Östersunds sjukhus (Östersund Hospital) at Kyrkgatan 16, 831 83 Östersund, Jämtland County, Sweden. Tel: +46 63 15 30 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-19",
@@ -103525,22 +103513,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Länssjukhuset Ryhov (County Hospital Ryhov)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
-    "phone": "",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "phone": "+46 10 242 14 25",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Jönköping, Jönköping County, Sweden"
+      "en": "Sjukhusgatan, 551 85 Jönköping, Jönköping County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Women's Clinic (Förlossning & Kvinnoklinik, Region Jönköpings län)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Jönköping, Jönköping County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Länssjukhuset Ryhov (County Hospital Ryhov) at Sjukhusgatan, 551 85 Jönköping, Jönköping County, Sweden. Tel: +46 10 242 14 25."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-20",
@@ -103552,22 +103542,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Höglandssjukhuset Eksjö (Eksjö Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
-    "phone": "",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "phone": "+46 10 243 58 00",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Eksjö, Jönköping County, Sweden"
+      "en": "Västanågatan 9, 575 81 Eksjö, Jönköping County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Maternity Unit (Förlossning, Region Jönköpings län)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Eksjö, Jönköping County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Höglandssjukhuset Eksjö (Eksjö Hospital) at Västanågatan 9, 575 81 Eksjö, Jönköping County, Sweden. Tel: +46 10 243 58 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-21",
@@ -103579,22 +103571,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Värnamo sjukhus (Värnamo Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
-    "phone": "",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "phone": "+46 10 244 73 50",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Värnamo, Jönköping County, Sweden"
+      "en": "Doktorsgatan 5, 331 52 Värnamo, Jönköping County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Maternity Unit (Förlossningsavdelning, Region Jönköpings län)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Värnamo, Jönköping County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Värnamo sjukhus (Värnamo Hospital) at Doktorsgatan 5, 331 52 Värnamo, Jönköping County, Sweden. Tel: +46 10 244 73 50."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-22",
@@ -103606,22 +103600,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Länssjukhuset i Kalmar (Kalmar County Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 480 810 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Kalmar, Kalmar County, Sweden"
+      "en": "Lasarettsvägen 8, 392 44 Kalmar, Kalmar County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Women's Clinic (Förlossningen, Region Kalmar län)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Kalmar, Kalmar County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Länssjukhuset i Kalmar (Kalmar County Hospital) at Lasarettsvägen 8, 392 44 Kalmar, Kalmar County, Sweden. Tel: +46 480 810 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-23",
@@ -103633,22 +103629,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Västerviks sjukhus (Västervik Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 490 860 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Västervik, Kalmar County, Sweden"
+      "en": "Östra Kyrkogatan 48, 593 30 Västervik, Kalmar County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Women's Clinic (Förlossningen, Region Kalmar län)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Västervik, Kalmar County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Västerviks sjukhus (Västervik Hospital) at Östra Kyrkogatan 48, 593 30 Västervik, Kalmar County, Sweden. Tel: +46 490 860 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-24",
@@ -103687,22 +103685,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Centrallasarettet Växjö (Central Hospital Växjö)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 470 58 80 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Växjö, Kronoberg County, Sweden"
+      "en": "Strandvägen 8, 352 34 Växjö, Kronoberg County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Women's Clinic (Förlossning & Kvinnoklinik, Region Kronoberg)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Växjö, Kronoberg County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Centrallasarettet Växjö (Central Hospital Växjö) at Strandvägen 8, 352 34 Växjö, Kronoberg County, Sweden. Tel: +46 470 58 80 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-26",
@@ -103741,22 +103741,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Sunderby sjukhus (Sunderby Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 920 28 20 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Södra Sunderbyn (Luleå / Boden), Norrbotten County, Sweden"
+      "en": "Sjukhusvägen 10, 954 42 Södra Sunderbyn, Luleå, Norrbotten County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & OB/GYN Department (Förlossning, Region Norrbotten)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Södra Sunderbyn (Luleå / Boden), Norrbotten County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Sunderby sjukhus (Sunderby Hospital) at Sjukhusvägen 10, 954 42 Södra Sunderbyn, Luleå, Norrbotten County, Sweden. Tel: +46 920 28 20 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-28",
@@ -103768,22 +103770,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Gällivare sjukhus (Gällivare Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 970 190 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Gällivare, Norrbotten County, Sweden"
+      "en": "Källgatan 14, 982 34 Gällivare, Norrbotten County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Maternity Unit (Förlossningen, Region Norrbotten)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Gällivare, Norrbotten County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Gällivare sjukhus (Gällivare Hospital) at Källgatan 14, 982 34 Gällivare, Norrbotten County, Sweden. Tel: +46 970 190 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-29",
@@ -103876,22 +103880,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Skånes universitetssjukhus Malmö (Skåne University Hospital Malmö)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 40 33 10 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Malmö, Skåne County, Sweden"
+      "en": "Tora Kjellgrens gata 17, 214 28 Malmö, Skåne County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & University OB/GYN Clinic (SUS Malmö, Region Skåne)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Malmö, Skåne County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Skånes universitetssjukhus Malmö (Skåne University Hospital Malmö) at Tora Kjellgrens gata 17, 214 28 Malmö, Skåne County, Sweden. Tel: +46 40 33 10 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-33",
@@ -103903,22 +103909,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Skånes universitetssjukhus Lund (Skåne University Hospital Lund)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 46 17 10 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Lund, Skåne County, Sweden"
+      "en": "Klinikgatan 15, 221 85 Lund, Skåne County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & University OB/GYN Clinic (SUS Lund, Region Skåne)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Lund, Skåne County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Skånes universitetssjukhus Lund (Skåne University Hospital Lund) at Klinikgatan 15, 221 85 Lund, Skåne County, Sweden. Tel: +46 46 17 10 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-34",
@@ -103930,22 +103938,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Helsingborgs lasarett (Helsingborg Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 42 406 10 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Helsingborg, Skåne County, Sweden"
+      "en": "Charlotte Yhlens gata 10, 252 23 Helsingborg, Skåne County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Women's Clinic (Förlossning, Region Skåne)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Helsingborg, Skåne County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Helsingborgs lasarett (Helsingborg Hospital) at Charlotte Yhlens gata 10, 252 23 Helsingborg, Skåne County, Sweden. Tel: +46 42 406 10 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-35",
@@ -103957,22 +103967,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Centralsjukhuset Kristianstad (Kristianstad Central Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 44 309 10 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Kristianstad, Skåne County, Sweden"
+      "en": "J A Hedlunds väg 5, 291 33 Kristianstad, Skåne County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Women's Clinic (Förlossning, Region Skåne)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Kristianstad, Skåne County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Centralsjukhuset Kristianstad (Kristianstad Central Hospital) at J A Hedlunds väg 5, 291 33 Kristianstad, Skåne County, Sweden. Tel: +46 44 309 10 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-36",
@@ -104092,22 +104104,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Lasarettet i Ystad (Ystad Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 411 99 50 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Ystad, Skåne County, Sweden"
+      "en": "Kristianstadsvägen 3A, 271 82 Ystad, Skåne County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward, Maternity & Neonatal Unit (Förlossning & BB, Region Skåne)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Ystad, Skåne County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Lasarettet i Ystad (Ystad Hospital) at Kristianstadsvägen 3A, 271 82 Ystad, Skåne County, Sweden. Tel: +46 411 99 50 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-41",
@@ -104146,22 +104160,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Karolinska Universitetssjukhuset Solna (Karolinska University Hospital Solna)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
-    "phone": "",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "phone": "+46 8 123 742 17",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Solna, Stockholm County, Sweden"
+      "en": "Anna Steckséns gata 33, 171 64 Solna, Stockholm County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & High-Risk Obstetrics (BB Karolinska Solna, Region Stockholm)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Solna, Stockholm County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Karolinska Universitetssjukhuset Solna (Karolinska University Hospital Solna) at Anna Steckséns gata 33, 171 64 Solna, Stockholm County, Sweden. Tel: +46 8 123 742 17."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-43",
@@ -104173,22 +104189,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Karolinska Universitetssjukhuset Huddinge (Karolinska University Hospital Huddinge)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 8 123 800 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Huddinge, Stockholm County, Sweden"
+      "en": "Hälsovägen 13, 141 57 Huddinge, Stockholm County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Women's Clinic (BB Karolinska Huddinge, Region Stockholm)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Huddinge, Stockholm County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Karolinska Universitetssjukhuset Huddinge (Karolinska University Hospital Huddinge) at Hälsovägen 13, 141 57 Huddinge, Stockholm County, Sweden. Tel: +46 8 123 800 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-44",
@@ -104200,22 +104218,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Södersjukhuset (Sös, Stockholm South General Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 8 123 610 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Södermalm, Stockholm, Stockholm County, Sweden"
+      "en": "Sjukhusbacken 12, 118 83 Stockholm, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Women's Clinic (Förlossningen Södersjukhuset, Region Stockholm)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Södermalm, Stockholm, Stockholm County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Södersjukhuset (Sös, Stockholm South General Hospital) at Sjukhusbacken 12, 118 83 Stockholm, Sweden. Tel: +46 8 123 610 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-45",
@@ -104227,22 +104247,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Danderyds sjukhus (Danderyd Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
-    "phone": "+46 8 123 550 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "phone": "+46 8 123 550 00 / Delivery: +46 8 123 558 31",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Danderyd, Stockholm County, Sweden"
+      "en": "Entrévägen 4, 182 88 Danderyd, Stockholm County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Women's Clinic (BB Danderyd, Region Stockholm)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Danderyd, Stockholm County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Danderyds sjukhus (Danderyd Hospital) at Entrévägen 4, 182 88 Danderyd, Stockholm County, Sweden. Tel: +46 8 123 550 00 / Delivery: +46 8 123 558 31."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-46",
@@ -104254,22 +104276,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Capio Sankt Görans Sjukhus (Saint Göran Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
-    "phone": "+46 8 587 010 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "phone": "+46 8 587 010 00 / Delivery: +46 8 587 020 00",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Kungsholmen, Stockholm, Stockholm County, Sweden"
+      "en": "Sankt Göransplan 1, 112 81 Stockholm, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Maternity Clinic (BB S:t Göran, Region Stockholm)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Kungsholmen, Stockholm, Stockholm County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Capio Sankt Görans Sjukhus (Saint Göran Hospital) at Sankt Göransplan 1, 112 81 Stockholm, Sweden. Tel: +46 8 587 010 00 / Delivery: +46 8 587 020 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-47",
@@ -104308,22 +104332,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Södertälje sjukhus (Södertälje Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 8 123 240 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Södertälje, Stockholm County, Sweden"
+      "en": "Rosenborgsgatan 10, 152 86 Södertälje, Stockholm County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Maternity Unit (Förlossningen, Region Stockholm)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Södertälje, Stockholm County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Södertälje sjukhus (Södertälje Hospital) at Rosenborgsgatan 10, 152 86 Södertälje, Stockholm County, Sweden. Tel: +46 8 123 240 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-50",
@@ -104686,22 +104712,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Mälarsjukhuset Eskilstuna (Mälarsjukhuset Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 16 10 30 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Eskilstuna, Södermanland County, Sweden"
+      "en": "Sveavägen 35, 631 88 Eskilstuna, Södermanland County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Women's Clinic (Förlossningsavdelning, Region Sörmland)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Eskilstuna, Södermanland County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Mälarsjukhuset Eskilstuna (Mälarsjukhuset Hospital) at Sveavägen 35, 631 88 Eskilstuna, Södermanland County, Sweden. Tel: +46 16 10 30 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-64",
@@ -104713,22 +104741,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Nyköpings lasarett (Nyköping Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 155 24 50 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Nyköping, Södermanland County, Sweden"
+      "en": "Länsmansvägen 6, 611 85 Nyköping, Södermanland County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward, BB & Gynecology Clinic (Förlossning & Kvinnoklinik, Region Sörmland)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Nyköping, Södermanland County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Nyköpings lasarett (Nyköping Hospital) at Länsmansvägen 6, 611 85 Nyköping, Södermanland County, Sweden. Tel: +46 155 24 50 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-65",
@@ -104794,22 +104824,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Akademiska sjukhuset (Uppsala University Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 18 611 00 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Uppsala, Uppsala County, Sweden"
+      "en": "Sjukhusvägen 14, 753 09 Uppsala, Uppsala County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & University Women's Clinic (Förlossningsavdelning, Region Uppsala)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Uppsala, Uppsala County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Akademiska sjukhuset (Uppsala University Hospital) at Sjukhusvägen 14, 753 09 Uppsala, Uppsala County, Sweden. Tel: +46 18 611 00 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-68",
@@ -104848,22 +104880,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Centralsjukhuset Karlstad (Central Hospital Karlstad / CSK)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 10 831 50 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Karlstad, Värmland County, Sweden"
+      "en": "Rosenborgsgatan 9, 652 30 Karlstad, Värmland County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Women's Clinic (Förlossning & Kvinnoklinik, Region Värmland)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Karlstad, Värmland County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Centralsjukhuset Karlstad (Central Hospital Karlstad / CSK) at Rosenborgsgatan 9, 652 30 Karlstad, Värmland County, Sweden. Tel: +46 10 831 50 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-70",
@@ -104983,22 +105017,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Norrlands universitetssjukhus (Norrland University Hospital / NUS)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 90 785 00 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Umeå, Västerbotten County, Sweden"
+      "en": "Akutvägen 3, 901 85 Umeå, Västerbotten County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & University OB/GYN Clinic (Förlossning NUS, Region Västerbotten)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Umeå, Västerbotten County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Norrlands universitetssjukhus (Norrland University Hospital / NUS) at Akutvägen 3, 901 85 Umeå, Västerbotten County, Sweden. Tel: +46 90 785 00 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-75",
@@ -105010,22 +105046,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Skellefteå lasarett (Skellefteå Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 910 77 10 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Skellefteå, Västerbotten County, Sweden"
+      "en": "Syster Esters gata 9, 931 86 Skellefteå, Västerbotten County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Women's Clinic (Förlossning, Region Västerbotten)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Skellefteå, Västerbotten County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Skellefteå lasarett (Skellefteå Hospital) at Syster Esters gata 9, 931 86 Skellefteå, Västerbotten County, Sweden. Tel: +46 910 77 10 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-76",
@@ -105037,22 +105075,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Lycksele lasarett (Lycksele Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 950 390 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Lycksele, Västerbotten County, Sweden"
+      "en": "Hedlundavägen 20, 921 82 Lycksele, Västerbotten County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Delivery Ward & Maternity Unit (Region Västerbotten - call ahead to confirm seasonal staffing)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Lycksele, Västerbotten County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Lycksele lasarett (Lycksele Hospital) at Hedlundavägen 20, 921 82 Lycksele, Västerbotten County, Sweden. Tel: +46 950 390 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-77",
@@ -105064,22 +105104,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Sundsvalls sjukhus (Länssjukhuset Sundsvall-Härnösand)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 60 18 10 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Sundsvall, Västernorrland County, Sweden"
+      "en": "Kungsvägen 30, 856 40 Sundsvall, Västernorrland County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Women's Clinic (Förlossning, Region Västernorrland)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Sundsvall, Västernorrland County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Sundsvalls sjukhus (Länssjukhuset Sundsvall-Härnösand) at Kungsvägen 30, 856 40 Sundsvall, Västernorrland County, Sweden. Tel: +46 60 18 10 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-78",
@@ -105091,22 +105133,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Örnsköldsviks sjukhus (Örnsköldsvik Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 660 890 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Örnsköldsvik, Västernorrland County, Sweden"
+      "en": "Storgatan 64, 891 89 Örnsköldsvik, Västernorrland County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Maternity Unit (Förlossning & BB, Region Västernorrland)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Örnsköldsvik, Västernorrland County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Örnsköldsviks sjukhus (Örnsköldsvik Hospital) at Storgatan 64, 891 89 Örnsköldsvik, Västernorrland County, Sweden. Tel: +46 660 890 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-79",
@@ -105145,22 +105189,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Västmanlands sjukhus Västerås (Västerås Central Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
-    "phone": "",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "phone": "+46 21 17 31 16",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Västerås, Västmanland County, Sweden"
+      "en": "Utmarksgatan 10, 721 89 Västerås, Västmanland County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Women's Clinic (Förlossning, Region Västmanland)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Västerås, Västmanland County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Västmanlands sjukhus Västerås (Västerås Central Hospital) at Utmarksgatan 10, 721 89 Västerås, Västmanland County, Sweden. Tel: +46 21 17 31 16."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-81",
@@ -105280,21 +105326,22 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Sahlgrenska Universitetssjukhuset, Östra Sjukhuset (Women’s & Maternity Clinic)"
     },
     "categoryBadge": {
-      "en": "Women’s / Maternity Facility"
+      "en": "Women's / Maternity Facility"
     },
-    "phone": "",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "phone": "+46 31 343 12 50",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Gothenburg, Västra Götaland County, Sweden"
+      "en": "Diagnosvägen 11, 416 85 Gothenburg, Västra Götaland County, Sweden"
     },
     "services": {
       "en": [
-        "Women’s Health, Maternity & OB/GYN Facility",
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & University Women's Clinic (Sahlgrenska Östra, Västra Götaland)",
         "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Gothenburg, Västra Götaland County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
+      "en": "Sahlgrenska Universitetssjukhuset, Östra Sjukhuset (Women’s & Maternity Clinic) at Diagnosvägen 11, 416 85 Gothenburg, Västra Götaland County, Sweden. Tel: +46 31 343 12 50."
     },
     "offersObgyn": true
   },
@@ -105362,22 +105409,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Södra Älvsborgs Sjukhus Borås (SÄS Borås)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
-    "phone": "",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "phone": "+46 33 616 31 00",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Borås, Västra Götaland County, Sweden"
+      "en": "Brämhultsvägen 53, 501 82 Borås, Västra Götaland County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Women's Clinic (Förlossning SÄS Borås, Västra Götaland)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Borås, Västra Götaland County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Södra Älvsborgs Sjukhus Borås (SÄS Borås) at Brämhultsvägen 53, 501 82 Borås, Västra Götaland County, Sweden. Tel: +46 33 616 31 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-89",
@@ -105416,22 +105465,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Norra Älvsborgs Länssjukhus (NÄL Trollhättan)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
-    "phone": "",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "phone": "+46 10 435 03 60",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Trollhättan, Västra Götaland County, Sweden"
+      "en": "Lärketorpsvägen 20, 461 85 Trollhättan, Västra Götaland County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Women's Clinic (Förlossning NÄL, Västra Götaland)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Trollhättan, Västra Götaland County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Norra Älvsborgs Länssjukhus (NÄL Trollhättan) at Lärketorpsvägen 20, 461 85 Trollhättan, Västra Götaland County, Sweden. Tel: +46 10 435 03 60."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-91",
@@ -105470,22 +105521,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Skaraborgs Sjukhus Skövde (SkaS Skövde)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 500 43 10 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Skövde, Västra Götaland County, Sweden"
+      "en": "Lövängsvägen 1, 541 85 Skövde, Västra Götaland County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Women's Clinic (Förlossning SkaS Skövde, Västra Götaland)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Skövde, Västra Götaland County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Skaraborgs Sjukhus Skövde (SkaS Skövde) at Lövängsvägen 1, 541 85 Skövde, Västra Götaland County, Sweden. Tel: +46 500 43 10 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-93",
@@ -105578,22 +105631,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Alingsås lasarett (Alingsås Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Hospital & Gynecology Clinic"
     },
     "phone": "+46 322 22 60 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Alingsås, Västra Götaland County, Sweden"
+      "en": "Södra Ringgatan 30, 441 83 Alingsås, Västra Götaland County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health & Gynecology Facility",
+        "Sweden 1177: Specialist Gynecology Clinic (Gynekologimottagning, no delivery ward; deliveries referred regionally)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Alingsås, Västra Götaland County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Alingsås lasarett (Alingsås Hospital) at Södra Ringgatan 30, 441 83 Alingsås, Västra Götaland County, Sweden. Tel: +46 322 22 60 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-97",
@@ -105605,22 +105660,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Kungälvs sjukhus (Kungälv Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Hospital & Gynecology Clinic"
     },
     "phone": "+46 303 980 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Kungälv, Västra Götaland County, Sweden"
+      "en": "Lasarettsgatan 1, 442 83 Kungälv, Västra Götaland County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health & Gynecology Facility",
+        "Sweden 1177: Specialist Gynecology Clinic (Gynekologimottagning, no delivery ward; deliveries referred to Östra/NÄL)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Kungälv, Västra Götaland County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Kungälvs sjukhus (Kungälv Hospital) at Lasarettsgatan 1, 442 83 Kungälv, Västra Götaland County, Sweden. Tel: +46 303 980 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-98",
@@ -105794,22 +105851,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Universitetssjukhuset Örebro (Örebro University Hospital / USÖ)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 19 602 10 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Örebro, Örebro County, Sweden"
+      "en": "Södra Grev Rosengatan, 701 85 Örebro, Örebro County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & University Women's Clinic (Förlossning USÖ, Region Örebro län)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Örebro, Örebro County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Universitetssjukhuset Örebro (Örebro University Hospital / USÖ) at Södra Grev Rosengatan, 701 85 Örebro, Örebro County, Sweden. Tel: +46 19 602 10 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-105",
@@ -105848,22 +105907,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Lindesbergs lasarett (Lindesberg Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Hospital & Gynecology Clinic"
     },
     "phone": "+46 581 850 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Lindesberg, Örebro County, Sweden"
+      "en": "Stentäppsgatan 6, 711 82 Lindesberg, Örebro County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health & Gynecology Facility",
+        "Sweden 1177: Specialist Gynecology Clinic (Gynekologimottagning, no delivery ward; deliveries referred to Örebro USÖ)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Lindesberg, Örebro County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Lindesbergs lasarett (Lindesberg Hospital) at Stentäppsgatan 6, 711 82 Lindesberg, Örebro County, Sweden. Tel: +46 581 850 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-107",
@@ -105875,22 +105936,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Universitetssjukhuset i Linköping (Linköping University Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
     "phone": "+46 10 103 00 00",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Linköping, Östergötland County, Sweden"
+      "en": "Universitetssjukhuset, 581 85 Linköping, Östergötland County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & University Women's Clinic (Förlossning US, Region Östergötland)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Linköping, Östergötland County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Universitetssjukhuset i Linköping (Linköping University Hospital) at Universitetssjukhuset, 581 85 Linköping, Östergötland County, Sweden. Tel: +46 10 103 00 00."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-108",
@@ -105902,22 +105965,24 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Vrinnevisjukhuset (Vrinnevi Hospital)"
     },
     "categoryBadge": {
-      "en": "Hospital"
+      "en": "Women's / Maternity Facility"
     },
-    "phone": "",
-    "emergencyHotline": "112 (Emergency) / 1177 (Vårdguiden) / 020-50-50-50 (Kvinnofridslinjen)",
+    "phone": "+46 10 105 98 81",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
     "address": {
-      "en": "Norrköping, Östergötland County, Sweden"
+      "en": "Gamla Övägen 25, 601 82 Norrköping, Östergötland County, Sweden"
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Women's Clinic (Förlossning Vrinnevisjukhuset, Region Östergötland)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Active Hospital in Norrköping, Östergötland County, Sweden (Wikipedia List of hospitals in Sweden). Tap Get Directions for route."
-    }
+      "en": "Vrinnevisjukhuset (Vrinnevi Hospital) at Gamla Övägen 25, 601 82 Norrköping, Östergötland County, Sweden. Tel: +46 10 105 98 81."
+    },
+    "offersObgyn": true
   },
   {
     "id": "sweden-wiki-hosp-109",
@@ -272668,6 +272733,35 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Trofa Saúde Gaia at Rua Fernão de Magalhães 2, 4400-629 Vila Nova de Gaia, Portugal. Tel: +351 220 439 600."
+    }
+  },
+  {
+    "id": "eu-se-1177-bb-stockholm",
+    "regionDistrict": "Danderyd, Stockholm County, Sweden",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 59.3924,
+    "lng": 18.0372,
+    "name": {
+      "en": "BB Stockholm (Danderyd Delivery Clinic)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+46 8 123 578 88",
+    "emergencyHotline": "112 / 1177 (Healthcare Guide) / 020-50 50 50 (Kvinnofridslinjen)",
+    "address": {
+      "en": "Entrévägen 2, 182 88 Danderyd, Stockholm County, Sweden"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Sweden 1177 & Socialstyrelsen: Active Delivery Ward & Maternity Clinic (BB Stockholm, Region Stockholm)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "BB Stockholm (Danderyd Delivery Clinic) at Entrévägen 2, 182 88 Danderyd, Stockholm County, Sweden. Tel: +46 8 123 578 88."
     }
   }
 ];

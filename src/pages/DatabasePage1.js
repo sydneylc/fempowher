@@ -8,7 +8,7 @@
  */
 
 import React, { useState } from 'https://esm.sh/react@18.3.1';
-import { getRegionalEmergencyNumberForClinic as defaultGetRegionalEmergency } from '../data/emergencyHotlinesByArea.js?v=434';
+import { getRegionalEmergencyNumberForClinic as defaultGetRegionalEmergency } from '../data/emergencyHotlinesByArea.js?v=440';
 
 const h = React.createElement;
 

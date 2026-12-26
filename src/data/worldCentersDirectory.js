@@ -8,7 +8,7 @@
  */
 
 // Global Women's Safe Havens, Maternity & OB/GYN Hospitals Directory
-// Total Verified Individual Global & Rural Centers: 5602
+// Total Verified Individual Global & Rural Centers: 5637
 export const WORLD_CENTERS_DIRECTORY = [
   {
     "id": "world-hosp-1",
@@ -15747,34 +15747,6 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Main Women’s & Maternity Hospital serving Istanbul / Ankara, Turkey. Tap Get Directions for route."
-    }
-  },
-  {
-    "id": "world-safe-159",
-    "regionDistrict": "Istanbul / Ankara, Turkey",
-    "type": "safe-haven",
-    "lat": 41.0105,
-    "lng": 28.9755,
-    "name": {
-      "en": "Mor Çatı Women’s Shelter Foundation & ŞÖNİM (Istanbul / Ankara, Turkey)"
-    },
-    "categoryBadge": {
-      "en": "Women’s Safe Haven & Domestic Abuse Shelter"
-    },
-    "phone": "",
-    "emergencyHotline": "112 / 183",
-    "address": {
-      "en": "Istanbul / Ankara, Turkey"
-    },
-    "services": {
-      "en": [
-        "24/7 Confidential Domestic Abuse & GBV Safe Shelter",
-        "Emergency Sanctuary, Counseling & Legal Protection",
-        "Direct OB/GYN & Maternal Hospital Escort"
-      ]
-    },
-    "directionsText": {
-      "en": "Women’s Safe Haven serving Istanbul / Ankara, Turkey. Call 112 / 183 for 24/7 safe intake."
     }
   },
   {
@@ -70849,34 +70821,6 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Etlik Zübeyde Hanım Women’s Hospital) serving Istanbul, Ankara & Izmir, Turkey. Tap Get Directions for route."
-    }
-  },
-  {
-    "id": "lila-safe-1796",
-    "regionDistrict": "Istanbul, Ankara & Izmir, Turkey",
-    "type": "safe-haven",
-    "lat": 41.0181,
-    "lng": 29.0239,
-    "name": {
-      "en": "Mor Çatı Women’s Shelter Foundation (Mor Çatı Kadın Sığınağı Vakfı) & ŞÖNİM"
-    },
-    "categoryBadge": {
-      "en": "GNWS Verified Women’s Shelter & 24/7 Helpline"
-    },
-    "phone": "+1 617 783 4493",
-    "emergencyHotline": "183 (Alo 183 24/7 Social Support) / +90 212 292 52 31 (Mor Çatı) / +90 212 656 96 96 (TKDF)",
-    "address": {
-      "en": "Istanbul, Ankara & Izmir, Turkey"
-    },
-    "services": {
-      "en": [
-        "GNWS & UN Women Vetted Confidential Domestic & Sexual Violence Shelter",
-        "24/7 Trauma-Informed Crisis Helpline, Emergency Safe Housing & Free Legal Advocacy",
-        "Direct Escort to National Maternity & OB/GYN Hospitals"
-      ]
-    },
-    "directionsText": {
-      "en": "Verified Women’s Safe Haven serving Istanbul, Ankara & Izmir, Turkey. Call 183 (Alo 183 24/7 Social Support) / +90 212 292 52 31 (Mor Çatı) / +90 212 656 96 96 (TKDF) for 24/7 confidential support."
     }
   },
   {
@@ -158511,5 +158455,1087 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "Eşrefpaşa Hospital located in 315, İzmir, Türkiye. Tel: +90 232 293 80 00."
     },
     "website": "https://esrefpasahastanesi.izmir.bel.tr/"
+  },
+  {
+    "id": "turkey-safe-ist-morcati",
+    "regionDistrict": "Beyoğlu, Istanbul, Türkiye",
+    "type": "safe-haven",
+    "lat": 41.0412,
+    "lng": 28.9866,
+    "name": {
+      "en": "Mor Çatı Women’s Shelter Foundation"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "+90 212 292 52 32",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Cumhuriyet Apartmanı, Kocatepe, Cumhuriyet Cd. No:17 Kat:5 D:11, 34437 Beyoğlu/İstanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Mor Çatı Women’s Shelter Foundation at Cumhuriyet Apartmanı, Kocatepe, Cumhuriyet Cd. No:17 Kat:5 D:11, 34437 Beyoğlu/İstanbul, Türkiye. Tel: +90 212 292 52 32."
+    },
+    "website": "https://morcati.org.tr/",
+    "openHours": "Mon-Fri 9:30 AM - 5:30 PM"
+  },
+  {
+    "id": "turkey-safe-ist-sefkatder",
+    "regionDistrict": "Beyoğlu, Istanbul, Türkiye",
+    "type": "safe-haven",
+    "lat": 41.0315,
+    "lng": 28.981,
+    "name": {
+      "en": "Şefkat-Der"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "+90 212 244 85 97",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Firuzağa, Borazan Sk. No:3, 34425 Beyoğlu/İstanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Şefkat-Der at Firuzağa, Borazan Sk. No:3, 34425 Beyoğlu/İstanbul, Türkiye. Tel: +90 212 244 85 97."
+    },
+    "website": "http://www.sefkatder.org/",
+    "openHours": "Open 24 hours"
+  },
+  {
+    "id": "turkey-safe-ist-istekadin",
+    "regionDistrict": "Bahçelievler, Istanbul, Türkiye",
+    "type": "safe-haven",
+    "lat": 41.0018,
+    "lng": 28.8672,
+    "name": {
+      "en": "İşte Kadın Derneği"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "+90 212 502 42 34",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bahçelievler, İzzettin Çalışlar Cd. No:44/6, 34180 Bahçelievler/İstanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "İşte Kadın Derneği at Bahçelievler, İzzettin Çalışlar Cd. No:44/6, 34180 Bahçelievler/İstanbul, Türkiye. Tel: +90 212 502 42 34."
+    }
+  },
+  {
+    "id": "turkey-safe-ist-wwhr",
+    "regionDistrict": "Beyoğlu, Istanbul, Türkiye",
+    "type": "safe-haven",
+    "lat": 41.0359,
+    "lng": 28.989,
+    "name": {
+      "en": "Kadının İnsan Hakları Yeni Çözümler Derneği (Women for Women’s Human Rights)"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "+90 212 251 00 29",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ağa Çırağı Sk. Pamir Apartmanı No:7/7 Kat:2, Gümüşsuyu Cd., 34437 Beyoğlu/İstanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Kadının İnsan Hakları Yeni Çözümler Derneği (Women for Women’s Human Rights) at Ağa Çırağı Sk. Pamir Apartmanı No:7/7 Kat:2, Gümüşsuyu Cd., 34437 Beyoğlu/İstanbul, Türkiye. Tel: +90 212 251 00 29."
+    },
+    "website": "http://www.kadinininsanhaklari.org/",
+    "openHours": "Opens 9:30 AM Mon"
+  },
+  {
+    "id": "turkey-safe-ist-sokaklambasi",
+    "regionDistrict": "Fatih, Istanbul, Türkiye",
+    "type": "safe-haven",
+    "lat": 41.0031,
+    "lng": 28.9268,
+    "name": {
+      "en": "Sokak Lambası Yardımlaşma ve Dayanışma Derneği"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "+90 212 588 08 79",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Silivrikapı, Öksüzce Cami Sk. No:5 D:B, 34107 Fatih/İstanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Sokak Lambası Yardımlaşma ve Dayanışma Derneği at Silivrikapı, Öksüzce Cami Sk. No:5 D:B, 34107 Fatih/İstanbul, Türkiye. Tel: +90 212 588 08 79."
+    },
+    "website": "https://sokaklambasi.vercel.app/",
+    "openHours": "Opens 2:00 PM"
+  },
+  {
+    "id": "turkey-safe-ist-hakinsani",
+    "regionDistrict": "Fatih, Istanbul, Türkiye",
+    "type": "safe-haven",
+    "lat": 41.0199,
+    "lng": 28.9482,
+    "name": {
+      "en": "Hak İnsani Yardım Derneği"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "+90 212 212 51 51",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ali Kuşçu, Eski Mutaflar Cd. No:5, 34083 Fatih/İstanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Hak İnsani Yardım Derneği at Ali Kuşçu, Eski Mutaflar Cd. No:5, 34083 Fatih/İstanbul, Türkiye. Tel: +90 212 212 51 51."
+    },
+    "website": "http://www.hakinsaniyardim.org.tr/",
+    "openHours": "Opens 8:00 AM"
+  },
+  {
+    "id": "turkey-safe-ist-womenchildforum",
+    "regionDistrict": "Fatih, Istanbul, Türkiye",
+    "type": "safe-haven",
+    "lat": 41.0168,
+    "lng": 28.9438,
+    "name": {
+      "en": "Women and Child Forum (منتدى المرأة والطفل)"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "+90 537 910 44 41",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Hırka-i Şerif, Akşemsettin Cd. No:62, 34091 Fatih/İstanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Women and Child Forum (منتدى المرأة والطفل) at Hırka-i Şerif, Akşemsettin Cd. No:62, 34091 Fatih/İstanbul, Türkiye. Tel: +90 537 910 44 41."
+    },
+    "website": "https://www.facebook.com/kadin.c.forum/",
+    "openHours": "Opens 8:00 AM"
+  },
+  {
+    "id": "turkey-safe-ist-afghanwomen",
+    "regionDistrict": "Zeytinburnu, Istanbul, Türkiye",
+    "type": "safe-haven",
+    "lat": 40.9922,
+    "lng": 28.8981,
+    "name": {
+      "en": "Afganistanlı Kadınlar Sosyal Kültürel Ve Yardımlaşma Derneği"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Sümer, 29/14. Sk. No:9A, 34025 Zeytinburnu/İstanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Afganistanlı Kadınlar Sosyal Kültürel Ve Yardımlaşma Derneği at Sümer, 29/14. Sk. No:9A, 34025 Zeytinburnu/İstanbul, Türkiye."
+    },
+    "openHours": "Opens 10:00 AM Mon"
+  },
+  {
+    "id": "turkey-safe-ist-nisva",
+    "regionDistrict": "Fatih, Istanbul, Türkiye",
+    "type": "safe-haven",
+    "lat": 41.0211,
+    "lng": 28.9495,
+    "name": {
+      "en": "Nisva Derneği (جمعية نِسْوَة)"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "+90 552 570 87 71",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Ali Kuşçu, Boyacı Kapısı Sk. No:1 D:A, 34083 Fatih/İstanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Nisva Derneği (جمعية نِسْوَة) at Ali Kuşçu, Boyacı Kapısı Sk. No:1 D:A, 34083 Fatih/İstanbul, Türkiye. Tel: +90 552 570 87 71."
+    },
+    "openHours": "Opens 10:00 AM"
+  },
+  {
+    "id": "turkey-safe-ist-gocmenkadinlar",
+    "regionDistrict": "Şişli, Istanbul, Türkiye",
+    "type": "safe-haven",
+    "lat": 41.062,
+    "lng": 28.9818,
+    "name": {
+      "en": "Uluslararası Göçmen Kadınlar Dayanışma Derneği"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "+90 555 101 64 63",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Halide Edip Adıvar Mah., Çifte Cevizler Cd., Kınalı Sk. No:1 Daire:4, Şişli/İstanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Uluslararası Göçmen Kadınlar Dayanışma Derneği at Halide Edip Adıvar Mah., Çifte Cevizler Cd., Kınalı Sk. No:1 Daire:4, Şişli/İstanbul, Türkiye. Tel: +90 555 101 64 63."
+    }
+  },
+  {
+    "id": "turkey-safe-ist-morkader",
+    "regionDistrict": "Pendik, Istanbul, Türkiye",
+    "type": "safe-haven",
+    "lat": 40.9038,
+    "lng": 29.2768,
+    "name": {
+      "en": "Morkader İstanbul Kadın Dayanışma Derneği"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Sülüntepe, Mevlana Cd. No:203, 34909 Pendik/İstanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Morkader İstanbul Kadın Dayanışma Derneği at Sülüntepe, Mevlana Cd. No:203, 34909 Pendik/İstanbul, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-safe-ist-refugeealliance",
+    "regionDistrict": "Fatih, Istanbul, Türkiye",
+    "type": "safe-haven",
+    "lat": 41.0085,
+    "lng": 28.9532,
+    "name": {
+      "en": "Refugee Alliance Istanbul"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "+90 542 264 53 80",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Bostan, Küçük Odalar Sk. No:14, 34130 Fatih/İstanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Refugee Alliance Istanbul at Bostan, Küçük Odalar Sk. No:14, 34130 Fatih/İstanbul, Türkiye. Tel: +90 542 264 53 80."
+    },
+    "openHours": "Open 24 hours"
+  },
+  {
+    "id": "turkey-safe-ist-ihd",
+    "regionDistrict": "Beyoğlu, Istanbul, Türkiye",
+    "type": "safe-haven",
+    "lat": 41.0345,
+    "lng": 28.9822,
+    "name": {
+      "en": "Human Rights Association Istanbul Branch (İHD İstanbul)"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "+90 212 244 44 23",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Katip Mustafa Çelebi, Çukurlu Çeşme Sk., 34433 Beyoğlu/İstanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Human Rights Association Istanbul Branch (İHD İstanbul) at Katip Mustafa Çelebi, Çukurlu Çeşme Sk., 34433 Beyoğlu/İstanbul, Türkiye. Tel: +90 212 244 44 23."
+    },
+    "website": "http://www.ihdistanbul.org/",
+    "openHours": "Opens 10:00 AM"
+  },
+  {
+    "id": "turkey-safe-ist-sevgidayanisma",
+    "regionDistrict": "Zeytinburnu, Istanbul, Türkiye",
+    "type": "safe-haven",
+    "lat": 40.9964,
+    "lng": 28.9022,
+    "name": {
+      "en": "Sevgi Ve Dayanışma Derneği Aş Evi"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "+90 212 558 00 59",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Yeşiltepe, 58. Blv. & 56. Sk. No:1, 34020 Zeytinburnu/İstanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Sevgi Ve Dayanışma Derneği Aş Evi at Yeşiltepe, 58. Blv. & 56. Sk. No:1, 34020 Zeytinburnu/İstanbul, Türkiye. Tel: +90 212 558 00 59."
+    },
+    "openHours": "Opens 9:00 AM"
+  },
+  {
+    "id": "turkey-safe-ist-istanbulandi",
+    "regionDistrict": "Fatih, Istanbul, Türkiye",
+    "type": "safe-haven",
+    "lat": 41.002,
+    "lng": 28.9301,
+    "name": {
+      "en": "Istanbul&I"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Akşen Ap., Koca Mustafapaşa, Silivrikapı Cd. No:27, 34107 Fatih/İstanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Istanbul&I at Akşen Ap., Koca Mustafapaşa, Silivrikapı Cd. No:27, 34107 Fatih/İstanbul, Türkiye."
+    },
+    "website": "https://istanbulandi.org.tr/",
+    "openHours": "Opens 10:00 AM"
+  },
+  {
+    "id": "turkey-safe-ist-yardimhane",
+    "regionDistrict": "Üsküdar, Istanbul, Türkiye",
+    "type": "safe-haven",
+    "lat": 41.0235,
+    "lng": 29.0152,
+    "name": {
+      "en": "Yardımhane Derneği"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "+90 216 343 75 75",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Üsküdar/İstanbul, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Yardımhane Derneği at Üsküdar/İstanbul, Türkiye. Tel: +90 216 343 75 75."
+    },
+    "openHours": "Opens 9:00 AM"
+  },
+  {
+    "id": "turkey-safe-gaz-hayatnisa",
+    "regionDistrict": "Şahinbey, Gaziantep, Türkiye",
+    "type": "safe-haven",
+    "lat": 37.0498,
+    "lng": 37.369,
+    "name": {
+      "en": "Gaziantep Women’s Life Association (جمعية حياة نساء غازي عينتاب)"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "+90 537 864 29 88",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "23 Nisan, 82025. Sk., 27000 Şahinbey/Gaziantep, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Gaziantep Women’s Life Association (جمعية حياة نساء غازي عينتاب) at 23 Nisan, 82025. Sk., 27000 Şahinbey/Gaziantep, Türkiye. Tel: +90 537 864 29 88."
+    },
+    "openHours": "Opens 8:30 AM"
+  },
+  {
+    "id": "turkey-safe-gaz-daruleman",
+    "regionDistrict": "Şehitkamil, Gaziantep, Türkiye",
+    "type": "safe-haven",
+    "lat": 37.0715,
+    "lng": 37.3592,
+    "name": {
+      "en": "Dar-ül Eman Derneği Gaziantep"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Pancarlı, Nükhet-Celal Ersoy Cd., 27090 Şehitkamil/Gaziantep, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Dar-ül Eman Derneği Gaziantep at Pancarlı, Nükhet-Celal Ersoy Cd., 27090 Şehitkamil/Gaziantep, Türkiye."
+    },
+    "openHours": "Opens 9:00 AM Mon"
+  },
+  {
+    "id": "turkey-safe-gaz-sada",
+    "regionDistrict": "Şahinbey, Gaziantep, Türkiye",
+    "type": "safe-haven",
+    "lat": 37.0587,
+    "lng": 37.3821,
+    "name": {
+      "en": "SADA Kadın Gelişim ve Dayanışma Merkezi"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Alaybey, Güzelce Sk. No:48, 27010 Şahinbey/Gaziantep, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "SADA Kadın Gelişim ve Dayanışma Merkezi at Alaybey, Güzelce Sk. No:48, 27010 Şahinbey/Gaziantep, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-safe-gaz-wsa",
+    "regionDistrict": "Şehitkamil, Gaziantep, Türkiye",
+    "type": "safe-haven",
+    "lat": 37.0681,
+    "lng": 37.3672,
+    "name": {
+      "en": "Woman Support Association (WSA)"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "+90 531 760 45 59",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Sarıgüllük, 61011. Sk. No:3, 27060 Şehitkamil/Gaziantep, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Woman Support Association (WSA) at Sarıgüllük, 61011. Sk. No:3, 27060 Şehitkamil/Gaziantep, Türkiye. Tel: +90 531 760 45 59."
+    },
+    "website": "http://www.wsa.ngo/",
+    "openHours": "Opens 9:00 AM Mon"
+  },
+  {
+    "id": "turkey-safe-gaz-hayrat",
+    "regionDistrict": "Şehitkamil, Gaziantep, Türkiye",
+    "type": "safe-haven",
+    "lat": 37.0748,
+    "lng": 37.3728,
+    "name": {
+      "en": "Hayrat İnsani Yardım Derneği Gaziantep"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Mücahitler, Ali Fuat Cebesoy Blv. No:12/D, 27000 Şehitkamil/Gaziantep, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Hayrat İnsani Yardım Derneği Gaziantep at Mücahitler, Ali Fuat Cebesoy Blv. No:12/D, 27000 Şehitkamil/Gaziantep, Türkiye."
+    },
+    "website": "https://www.hayratyardim.org/",
+    "openHours": "Opens 8:30 AM"
+  },
+  {
+    "id": "turkey-safe-gaz-mavihilal",
+    "regionDistrict": "Şehitkamil, Gaziantep, Türkiye",
+    "type": "safe-haven",
+    "lat": 37.0952,
+    "lng": 37.391,
+    "name": {
+      "en": "Mavi Hilal İnsani Yardım Derneği"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "+90 533 598 90 27",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Onat Kutlar, 55070. Cd. No:144, 27590 Şehitkamil/Gaziantep, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Mavi Hilal İnsani Yardım Derneği at Onat Kutlar, 55070. Cd. No:144, 27590 Şehitkamil/Gaziantep, Türkiye. Tel: +90 533 598 90 27."
+    },
+    "website": "https://www.mavihilal.tr/",
+    "openHours": "Opens 9:00 AM"
+  },
+  {
+    "id": "turkey-safe-gaz-paylas",
+    "regionDistrict": "Şehitkamil, Gaziantep, Türkiye",
+    "type": "safe-haven",
+    "lat": 37.0695,
+    "lng": 37.3765,
+    "name": {
+      "en": "Paylaş İnsani Yardım Derneği"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "+90 549 580 27 27",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "İncilipınar Mah., 36001. Sk., Gökseven İş Merkezi Kat:4 Daire:41, 27090 Şehitkamil/Gaziantep, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Paylaş İnsani Yardım Derneği at İncilipınar Mah., 36001. Sk., Gökseven İş Merkezi Kat:4 Daire:41, 27090 Şehitkamil/Gaziantep, Türkiye. Tel: +90 549 580 27 27."
+    },
+    "openHours": "Opens 10:30 AM"
+  },
+  {
+    "id": "turkey-safe-gaz-buyuksehiryardim",
+    "regionDistrict": "Şahinbey, Gaziantep, Türkiye",
+    "type": "safe-haven",
+    "lat": 37.0642,
+    "lng": 37.3745,
+    "name": {
+      "en": "Gaziantep Büyükşehir Yardım Gönüllüleri Derneği"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Alleben, 27090 Şahinbey/Gaziantep, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Gaziantep Büyükşehir Yardım Gönüllüleri Derneği at Alleben, 27090 Şahinbey/Gaziantep, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-safe-gaz-ihh",
+    "regionDistrict": "Şehitkamil, Gaziantep, Türkiye",
+    "type": "safe-haven",
+    "lat": 37.0725,
+    "lng": 37.3712,
+    "name": {
+      "en": "İHH İnsani Yardım Vakfı Gaziantep Şubesi"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "+90 342 324 33 83",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Değirmiçem, Ali Fuat Cebesoy Blv. No:23/A, 27090 Şehitkamil/Gaziantep, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "İHH İnsani Yardım Vakfı Gaziantep Şubesi at Değirmiçem, Ali Fuat Cebesoy Blv. No:23/A, 27090 Şehitkamil/Gaziantep, Türkiye. Tel: +90 342 324 33 83."
+    },
+    "website": "http://www.instagram.com/gaziantepihh",
+    "openHours": "Opens 8:00 AM"
+  },
+  {
+    "id": "turkey-safe-gaz-srd",
+    "regionDistrict": "Şehitkamil, Gaziantep, Türkiye",
+    "type": "safe-haven",
+    "lat": 37.0702,
+    "lng": 37.3568,
+    "name": {
+      "en": "Sosyal Refah Derneği (SRD)"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "+90 342 340 03 42",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Pancarlı, 22047. Sk. 2-12, 27060 Şehitkamil/Gaziantep, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Sosyal Refah Derneği (SRD) at Pancarlı, 22047. Sk. 2-12, 27060 Şehitkamil/Gaziantep, Türkiye. Tel: +90 342 340 03 42."
+    },
+    "openHours": "Opens 9:00 AM Mon"
+  },
+  {
+    "id": "turkey-safe-gaz-imh",
+    "regionDistrict": "Şahinbey, Gaziantep, Türkiye",
+    "type": "safe-haven",
+    "lat": 37.0435,
+    "lng": 37.3782,
+    "name": {
+      "en": "İnsan Ve Medeniyet Hareketi Gaziantep Derneği"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "+90 342 211 19 55",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Saçaklı, Bedri Aynı Cd. No:6, 27300 Şahinbey/Gaziantep, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "İnsan Ve Medeniyet Hareketi Gaziantep Derneği at Saçaklı, Bedri Aynı Cd. No:6, 27300 Şahinbey/Gaziantep, Türkiye. Tel: +90 342 211 19 55."
+    },
+    "openHours": "Open 24 hours"
+  },
+  {
+    "id": "turkey-safe-gaz-kadinlardernegi",
+    "regionDistrict": "Şehitkamil, Gaziantep, Türkiye",
+    "type": "safe-haven",
+    "lat": 37.0672,
+    "lng": 37.3645,
+    "name": {
+      "en": "Kadınlar Derneği (Gaziantep)"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Sarıgüllük, 61027. Sk., 27060 Şehitkamil/Gaziantep, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Kadınlar Derneği (Gaziantep) at Sarıgüllük, 61027. Sk., 27060 Şehitkamil/Gaziantep, Türkiye."
+    }
+  },
+  {
+    "id": "turkey-safe-gaz-beklenen",
+    "regionDistrict": "Şehitkamil, Gaziantep, Türkiye",
+    "type": "safe-haven",
+    "lat": 37.0885,
+    "lng": 37.3865,
+    "name": {
+      "en": "Beklenen İnsani Yardım Derneği"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "+90 342 329 47 02",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Mevlana, 50118. Sk. No:2, 27590 Şehitkamil/Gaziantep, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Beklenen İnsani Yardım Derneği at Mevlana, 50118. Sk. No:2, 27590 Şehitkamil/Gaziantep, Türkiye. Tel: +90 342 329 47 02."
+    },
+    "openHours": "Open 24 hours"
+  },
+  {
+    "id": "turkey-safe-gaz-yetis",
+    "regionDistrict": "Şehitkamil, Gaziantep, Türkiye",
+    "type": "safe-haven",
+    "lat": 37.0518,
+    "lng": 37.4105,
+    "name": {
+      "en": "Yetiş Uluslararası İnsani Yardım Derneği"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "+90 536 561 00 27",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Şirinevler, Abdulkadir Yüksel Devlet Hastanesi Acil Karşısı, 27080 Şehitkamil/Gaziantep, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Yetiş Uluslararası İnsani Yardım Derneği at Şirinevler, Abdulkadir Yüksel Devlet Hastanesi Acil Karşısı, 27080 Şehitkamil/Gaziantep, Türkiye. Tel: +90 536 561 00 27."
+    },
+    "website": "https://www.yetis.org.tr/",
+    "openHours": "Opens 9:00 AM Mon"
+  },
+  {
+    "id": "turkey-safe-gaz-hoperevival",
+    "regionDistrict": "Şehitkamil, Gaziantep, Türkiye",
+    "type": "safe-haven",
+    "lat": 37.071,
+    "lng": 37.375,
+    "name": {
+      "en": "Hope Revival Organization"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "+90 342 215 13 99",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Gökseven İş Merkezi, Değirmiçem, Şht. Mehmet Sait Elçi Sk. No:4 Office:23, 27090 Şehitkamil/Gaziantep, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Hope Revival Organization at Gökseven İş Merkezi, Değirmiçem, Şht. Mehmet Sait Elçi Sk. No:4 Office:23, 27090 Şehitkamil/Gaziantep, Türkiye. Tel: +90 342 215 13 99."
+    },
+    "openHours": "Opens 9:00 AM Mon"
+  },
+  {
+    "id": "turkey-safe-gaz-yardimvakfi",
+    "regionDistrict": "Şehitkamil, Gaziantep, Türkiye",
+    "type": "safe-haven",
+    "lat": 37.0758,
+    "lng": 37.3701,
+    "name": {
+      "en": "Gaziantep Yardım Vakfı"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Mücahitler, Şht. M. Engin Özdinç Sk. No:1, 27090 Şehitkamil/Gaziantep, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Gaziantep Yardım Vakfı at Mücahitler, Şht. M. Engin Özdinç Sk. No:1, 27090 Şehitkamil/Gaziantep, Türkiye."
+    },
+    "website": "http://gaziantepyardimvakfi.org/"
+  },
+  {
+    "id": "turkey-safe-gaz-sydv",
+    "regionDistrict": "Şehitkamil, Gaziantep, Türkiye",
+    "type": "safe-haven",
+    "lat": 37.0704,
+    "lng": 37.3738,
+    "name": {
+      "en": "Gaziantep Sosyal Dayanışma ve Yardımlaşma Vakfı"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "+90 444 27 70",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Değirmiçem, 36016. Cd. Hükümet Konağı Binası No:15, 27090 Şehitkamil/Gaziantep, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Gaziantep Sosyal Dayanışma ve Yardımlaşma Vakfı at Değirmiçem, 36016. Cd. Hükümet Konağı Binası No:15, 27090 Şehitkamil/Gaziantep, Türkiye. Tel: +90 444 27 70."
+    },
+    "openHours": "Opens 8:00 AM"
+  },
+  {
+    "id": "turkey-safe-gaz-kagidem",
+    "regionDistrict": "Şehitkamil, Gaziantep, Türkiye",
+    "type": "safe-haven",
+    "lat": 37.1055,
+    "lng": 37.3812,
+    "name": {
+      "en": "Kadın Girişimci Destek Merkezi (KAGİDEM)"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "+90 342 241 10 40",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Burak, 0634 Nolu Sk. No:6, 27000 Şehitkamil/Gaziantep, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Kadın Girişimci Destek Merkezi (KAGİDEM) at Burak, 0634 Nolu Sk. No:6, 27000 Şehitkamil/Gaziantep, Türkiye. Tel: +90 342 241 10 40."
+    },
+    "website": "https://kagidem.com/",
+    "openHours": "Opens 9:00 AM Mon"
+  },
+  {
+    "id": "turkey-safe-ank-kdv",
+    "regionDistrict": "Çankaya, Ankara, Türkiye",
+    "type": "safe-haven",
+    "lat": 39.9218,
+    "lng": 32.8594,
+    "name": {
+      "en": "Women’s Solidarity Foundation (Kadın Dayanışma Vakfı)"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "+90 312 430 40 05",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Kültür, Mithatpaşa Cd. 61/12, 06420 Çankaya/Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Women’s Solidarity Foundation (Kadın Dayanışma Vakfı) at Kültür, Mithatpaşa Cd. 61/12, 06420 Çankaya/Ankara, Türkiye. Tel: +90 312 430 40 05."
+    },
+    "website": "http://www.kadindayanismavakfi.org.tr/",
+    "openHours": "Opens 10:00 AM Mon"
+  },
+  {
+    "id": "turkey-safe-ank-ulussefkatevi",
+    "regionDistrict": "Altındağ, Ankara, Türkiye",
+    "type": "safe-haven",
+    "lat": 39.9396,
+    "lng": 32.8622,
+    "name": {
+      "en": "Ankara Büyükşehir Belediyesi Ulus Şefkat Evi"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "+90 312 309 82 06",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Kale, Füruzağa Sk. No:11, 06240 Altındağ/Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Ankara Büyükşehir Belediyesi Ulus Şefkat Evi at Kale, Füruzağa Sk. No:11, 06240 Altındağ/Ankara, Türkiye. Tel: +90 312 309 82 06."
+    }
+  },
+  {
+    "id": "turkey-safe-ank-aile",
+    "regionDistrict": "Altındağ, Ankara, Türkiye",
+    "type": "safe-haven",
+    "lat": 39.9412,
+    "lng": 32.8562,
+    "name": {
+      "en": "Aile ve Sosyal Hizmetler Ankara İl Müdürlüğü (ŞÖNİM Referral)"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven, Shelter & Protection Center"
+    },
+    "phone": "+90 312 418 66 62",
+    "emergencyHotline": "112 / ALO 183",
+    "address": {
+      "en": "Hacı Bayram, Anafartalar Cd. No:70, 06050 Altındağ/Ankara, Türkiye"
+    },
+    "services": {
+      "en": [
+        "Women’s Safe Haven, Shelter & Crisis Support",
+        "Confidential Protection, Legal & Psychosocial Guidance",
+        "Humanitarian Assistance & Referral Support"
+      ]
+    },
+    "directionsText": {
+      "en": "Aile ve Sosyal Hizmetler Ankara İl Müdürlüğü (ŞÖNİM Referral) at Hacı Bayram, Anafartalar Cd. No:70, 06050 Altındağ/Ankara, Türkiye. Tel: +90 312 418 66 62."
+    },
+    "website": "https://www.aile.gov.tr/Ankara",
+    "openHours": "Opens 8:00 AM Mon"
   }
 ];

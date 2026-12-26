@@ -8,7 +8,7 @@
  */
 
 // Global Women's Safe Havens, Maternity & OB/GYN Hospitals Directory
-// Total Verified Individual Global & Rural Centers: 5696
+// Total Verified Individual Global & Rural Centers: 5715
 export const WORLD_CENTERS_DIRECTORY = [
   {
     "id": "world-hosp-1",
@@ -158190,6 +158190,617 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Located at 859 Winter Street, Lucedale, MS 39452, USA. Tel: +1 601-947-3161. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-clinic-womens-pavilion-annex",
+    "regionDistrict": "Hattiesburg, Mississippi, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 31.32351,
+    "lng": -89.36389,
+    "name": {
+      "en": "Women’s Pavilion, Annex"
+    },
+    "categoryBadge": {
+      "en": "Women’s Health Clinic"
+    },
+    "phone": "+1 601-268-9393",
+    "website": "https://www.womenspavilion.com/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "5003 Hardy St Ste 350, Hattiesburg, MS 39402, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 7:40 AM - 5:00 PM; Fri 7:40 AM - 1:00 PM",
+        "Call ahead to confirm hours and appointments.",
+        "Specialty: Obstetrics & Gynecology Clinic"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 5003 Hardy St Ste 350, Hattiesburg, MS 39402, USA. Tel: +1 601-268-9393. Tap Get Directions for live route & distance."
+    },
+    "openHours": "Mon-Thu 7:40 AM - 5:00 PM; Fri 7:40 AM - 1:00 PM"
+  },
+  {
+    "id": "ms-clinic-womens-pavilion-hattiesburg",
+    "regionDistrict": "Hattiesburg, Mississippi, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 31.31744,
+    "lng": -89.3748,
+    "name": {
+      "en": "Women’s Pavilion, Hattiesburg"
+    },
+    "categoryBadge": {
+      "en": "Women’s Health Clinic"
+    },
+    "phone": "+1 601-268-9393",
+    "website": "https://www.womenspavilion.com/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "6524 US Hwy 98 West, Hattiesburg, MS 39402, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 7:40 AM - 5:00 PM; Fri 7:40 AM - 1:00 PM",
+        "Call ahead to confirm hours and appointments.",
+        "Specialty: Obstetrics & Gynecology Clinic"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 6524 US Hwy 98 West, Hattiesburg, MS 39402, USA. Tel: +1 601-268-9393. Tap Get Directions for live route & distance."
+    },
+    "openHours": "Mon-Thu 7:40 AM - 5:00 PM; Fri 7:40 AM - 1:00 PM"
+  },
+  {
+    "id": "ms-clinic-womens-pavilion-ellisville",
+    "regionDistrict": "Ellisville, Mississippi, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 31.61847,
+    "lng": -89.21055,
+    "name": {
+      "en": "Women’s Pavilion, Ellisville"
+    },
+    "categoryBadge": {
+      "en": "Women’s Health Clinic"
+    },
+    "phone": "+1 601-268-9393",
+    "website": "https://www.womenspavilion.com/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1242 Highway 29 North, Ellisville, MS 39437, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 7:40 AM - 5:00 PM; Fri 7:40 AM - 1:00 PM",
+        "Call ahead to confirm hours and appointments.",
+        "Specialty: Obstetrics & Gynecology Clinic"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1242 Highway 29 North, Ellisville, MS 39437, USA. Tel: +1 601-268-9393. Tap Get Directions for live route & distance."
+    },
+    "openHours": "Mon-Thu 7:40 AM - 5:00 PM; Fri 7:40 AM - 1:00 PM"
+  },
+  {
+    "id": "ms-clinic-choctaw-health-center",
+    "regionDistrict": "Philadelphia, Mississippi, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 32.75779,
+    "lng": -89.10816,
+    "name": {
+      "en": "Choctaw Health Center"
+    },
+    "categoryBadge": {
+      "en": "Women’s Health Clinic"
+    },
+    "phone": "+1 601-389-4500",
+    "website": "https://www.choctawhealthcenter.org/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "210 Hospital Circle, Philadelphia, MS 39350, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm hours and appointments.",
+        "Deliveries and high-risk OB are referred externally.",
+        "Specialty: Women’s Wellness Clinic (Outpatient GYN & low-risk prenatal care; Mississippi Band of Choctaw Indians)"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 210 Hospital Circle, Philadelphia, MS 39350, USA. Tel: +1 601-389-4500. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-se-lackey-forest",
+    "regionDistrict": "Forest, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 32.36578,
+    "lng": -89.47089,
+    "name": {
+      "en": "S.E. Lackey Memorial Hospital"
+    },
+    "categoryBadge": {
+      "en": "Hospital & Women’s Wellness"
+    },
+    "phone": "+1 601-469-4151",
+    "website": "https://www.lackeymemorialhospital.com/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "330 North Broad Street, Forest, MS 39074, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and appointments.",
+        "Specialty: Routine GYN, cancer screenings, menopause, fertility counseling, menstrual disorders & minimally invasive GYN surgery (laparoscopy, hysteroscopy)"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 330 North Broad Street, Forest, MS 39074, USA. Tel: +1 601-469-4151. Tap Get Directions for live route & distance."
+    },
+    "pertinentCenters": {
+      "en": [
+        "505 Women’s Health (On-Campus Dedicated OB-GYN)",
+        "Visiting Southeast Urogyn (Pelvic Floor & Urogynecology)"
+      ]
+    }
+  },
+  {
+    "id": "ms-hosp-baptist-leake-carthage",
+    "regionDistrict": "Carthage, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 32.7356,
+    "lng": -89.5145,
+    "name": {
+      "en": "Baptist Medical Center - Leake"
+    },
+    "categoryBadge": {
+      "en": "Hospital & Women’s Wellness"
+    },
+    "phone": "+1 601-267-1100",
+    "website": "https://www.baptistonline.org/locations/leake",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1100 Highway 16 East, Carthage, MS 39051, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm clinic hours and satellite OB-GYN schedule.",
+        "Specialty: On-campus GYN & prenatal care with weekly visiting OB-GYN"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1100 Highway 16 East, Carthage, MS 39051, USA. Tel: +1 601-267-1100. Tap Get Directions for live route & distance."
+    },
+    "pertinentCenters": {
+      "en": [
+        "Baptist Medical Group - Carthage Primary Care (GYN & Prenatal Care)",
+        "Weekly Satellite Board-Certified OB-GYN & NP Visits (Mississippi Baptist Medical Center, Jackson)"
+      ]
+    }
+  },
+  {
+    "id": "ms-hosp-baptist-attala-kosciusko",
+    "regionDistrict": "Kosciusko, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 33.06601,
+    "lng": -89.58491,
+    "name": {
+      "en": "Baptist Medical Center - Attala"
+    },
+    "categoryBadge": {
+      "en": "Hospital & Women’s Wellness"
+    },
+    "phone": "+1 662-289-4311",
+    "website": "https://www.baptistonline.org/locations/attala",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "220 Highway 12 West, Kosciusko, MS 39090, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm clinic hours and appointments.",
+        "Specialty: Routine GYN, prenatal & obstetric clinic care"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 220 Highway 12 West, Kosciusko, MS 39090, USA. Tel: +1 662-289-4311. Tap Get Directions for live route & distance."
+    },
+    "pertinentCenters": {
+      "en": [
+        "Baptist Medical Group - Kosciusko Primary Care (On Campus)"
+      ]
+    }
+  },
+  {
+    "id": "ms-hosp-baptist-yazoo",
+    "regionDistrict": "Yazoo City, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 32.85823,
+    "lng": -90.40369,
+    "name": {
+      "en": "Baptist Medical Center - Yazoo"
+    },
+    "categoryBadge": {
+      "en": "Hospital & Women’s Wellness"
+    },
+    "phone": "+1 662-746-2261",
+    "website": "https://www.baptistonline.org/locations/yazoo",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "823 Grand Avenue, Yazoo City, MS 39194, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm visiting specialist clinic days and appointments.",
+        "Specialty: Rotating visiting OB-GYN specialty clinics on campus"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 823 Grand Avenue, Yazoo City, MS 39194, USA. Tel: +1 662-746-2261. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-north-sunflower-ruleville",
+    "regionDistrict": "Ruleville, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 33.7338,
+    "lng": -90.54673,
+    "name": {
+      "en": "North Sunflower Medical Center"
+    },
+    "categoryBadge": {
+      "en": "Hospital & Women’s Wellness"
+    },
+    "phone": "+1 662-756-2711",
+    "website": "https://www.northsunflower.com/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "840 N. Oak Avenue, Ruleville, MS 38771, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm hours and appointments.",
+        "Specialty: Local OB-GYN, women’s health & annual GYN screenings"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 840 N. Oak Avenue, Ruleville, MS 38771, USA. Tel: +1 662-756-2711. Tap Get Directions for live route & distance."
+    },
+    "pertinentCenters": {
+      "en": [
+        "Sunflower Diagnostic Center (3D Mammography, Ultrasounds, Bone Density)",
+        "Mississippi Free/Low-Cost Breast & Cervical Cancer Program"
+      ]
+    }
+  },
+  {
+    "id": "ms-hosp-copiah-county-hazlehurst",
+    "regionDistrict": "Hazlehurst, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 31.87127,
+    "lng": -90.41998,
+    "name": {
+      "en": "Copiah County Medical Center"
+    },
+    "categoryBadge": {
+      "en": "Hospital & Women’s Wellness"
+    },
+    "phone": "+1 601-574-7000",
+    "website": "https://www.myccmc.org/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "27190 Highway 28, Hazlehurst, MS 39083, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm rotating specialty clinic days and appointments.",
+        "Specialty: Rotating OB-GYN specialty clinics at hospital clinics"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 27190 Highway 28, Hazlehurst, MS 39083, USA. Tel: +1 601-574-7000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-ummc-holmes-county-lexington",
+    "regionDistrict": "Lexington, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 33.11807,
+    "lng": -90.01839,
+    "name": {
+      "en": "UMMC Holmes County (Holmes County Hospital)"
+    },
+    "categoryBadge": {
+      "en": "Hospital & Women’s Wellness"
+    },
+    "phone": "+1 662-834-1321",
+    "website": "https://www.umc.edu/holmescounty/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "239 Bowling Green Road, Lexington, MS 39095, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm consultation days; surgeries and deliveries are referred to UMMC Wiser in Jackson.",
+        "Specialty: Outpatient OB-GYN consultations & basic preventive care via UMMC network staff"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 239 Bowling Green Road, Lexington, MS 39095, USA. Tel: +1 662-834-1321. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-monroe-regional-aberdeen",
+    "regionDistrict": "Aberdeen, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 33.82123,
+    "lng": -88.54055,
+    "name": {
+      "en": "Monroe Regional Hospital"
+    },
+    "categoryBadge": {
+      "en": "Hospital & Women’s Wellness"
+    },
+    "phone": "+1 662-369-2455",
+    "website": "https://www.monroeregionalhospital.com/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "400 S. Chestnut St., Aberdeen, MS 39730, USA"
+    },
+    "services": {
+      "en": [
+        "Well-woman clinic only (no GYN surgery department); call ahead for hours and appointments.",
+        "Specialty: Primary Care & Women’s Wellness"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 400 S. Chestnut St., Aberdeen, MS 39730, USA. Tel: +1 662-369-2455. Tap Get Directions for live route & distance."
+    },
+    "pertinentCenters": {
+      "en": [
+        "MRH Medical Group - Primary Care & Women’s Wellness"
+      ]
+    }
+  },
+  {
+    "id": "ms-hosp-simpson-general-mendenhall",
+    "regionDistrict": "Mendenhall, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 31.96874,
+    "lng": -89.88804,
+    "name": {
+      "en": "Simpson General Hospital"
+    },
+    "categoryBadge": {
+      "en": "Hospital & Women’s Wellness"
+    },
+    "phone": "+1 601-847-2221",
+    "website": "https://www.simpsongeneral.com/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1842 Simpson Highway 149, Mendenhall, MS 39114, USA"
+    },
+    "services": {
+      "en": [
+        "Well-woman clinic only (no GYN surgery department); call ahead for hours and appointments.",
+        "Specialty: Foundational women’s health (preventive exams, contraception & STI/STD screenings)"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1842 Simpson Highway 149, Mendenhall, MS 39114, USA. Tel: +1 601-847-2221. Tap Get Directions for live route & distance."
+    },
+    "pertinentCenters": {
+      "en": [
+        "SGH Medical Clinic"
+      ]
+    }
+  },
+  {
+    "id": "ms-hosp-winston-medical-louisville",
+    "regionDistrict": "Louisville, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 33.12452,
+    "lng": -89.03701,
+    "name": {
+      "en": "Winston Medical Center"
+    },
+    "categoryBadge": {
+      "en": "Hospital & Women’s Wellness"
+    },
+    "phone": "+1 662-773-6211",
+    "website": "https://www.winstonmedical.org/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "17550 East Main Street, Louisville, MS 39339, USA"
+    },
+    "services": {
+      "en": [
+        "Well-woman clinic only (no GYN surgery department); call ahead for hours and appointments.",
+        "Specialty: Well-woman exams, preventive screenings & hospital ultrasound/MRI diagnostics"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 17550 East Main Street, Louisville, MS 39339, USA. Tel: +1 662-773-6211. Tap Get Directions for live route & distance."
+    },
+    "pertinentCenters": {
+      "en": [
+        "Winston Medical Clinic"
+      ]
+    }
+  },
+  {
+    "id": "ms-hosp-ochsner-laird-union",
+    "regionDistrict": "Union, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 32.57503,
+    "lng": -89.10509,
+    "name": {
+      "en": "Ochsner Laird Hospital"
+    },
+    "categoryBadge": {
+      "en": "Hospital & Women’s Wellness"
+    },
+    "phone": "+1 601-774-8214",
+    "website": "https://www.ochsner.org/locations/ochsner-laird-hospital",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "25117 Highway 15, Union, MS 39365, USA"
+    },
+    "services": {
+      "en": [
+        "Well-woman clinic only (specialty GYN referred to Ochsner Rush / Meridian); call ahead for hours.",
+        "Specialty: Routine women’s wellness exams"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 25117 Highway 15, Union, MS 39365, USA. Tel: +1 601-774-8214. Tap Get Directions for live route & distance."
+    },
+    "pertinentCenters": {
+      "en": [
+        "Ochsner Health Center - Union"
+      ]
+    }
+  },
+  {
+    "id": "ms-hosp-ochsner-scott-morton",
+    "regionDistrict": "Morton, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 32.34328,
+    "lng": -89.67139,
+    "name": {
+      "en": "Ochsner Scott Regional"
+    },
+    "categoryBadge": {
+      "en": "Hospital & Women’s Wellness"
+    },
+    "phone": "+1 601-732-6301",
+    "website": "https://www.ochsner.org/locations/ochsner-scott-regional",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "317 Highway 13 South, Morton, MS 39117, USA"
+    },
+    "services": {
+      "en": [
+        "Well-woman clinic only (specialty GYN referred within Ochsner); call ahead for hours.",
+        "Specialty: Annual women’s wellness visits & screenings"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 317 Highway 13 South, Morton, MS 39117, USA. Tel: +1 601-732-6301. Tap Get Directions for live route & distance."
+    },
+    "pertinentCenters": {
+      "en": [
+        "Ochsner Health Center - Morton"
+      ]
+    }
+  },
+  {
+    "id": "ms-hosp-tallahatchie-general-charleston",
+    "regionDistrict": "Charleston, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 34.00439,
+    "lng": -90.05874,
+    "name": {
+      "en": "Tallahatchie General Hospital"
+    },
+    "categoryBadge": {
+      "en": "Hospital & Women’s Wellness"
+    },
+    "phone": "+1 662-647-5535",
+    "website": "https://www.mytgh.com/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "141 Dr. T.T. Lewis Circle, Charleston, MS 38921, USA"
+    },
+    "services": {
+      "en": [
+        "Well-woman & mammogram coordination only (no GYN surgery department); call ahead for hours.",
+        "Specialty: Routine annual women’s wellness exams & screening mammogram coordination"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 141 Dr. T.T. Lewis Circle, Charleston, MS 38921, USA. Tel: +1 662-647-5535. Tap Get Directions for live route & distance."
+    },
+    "pertinentCenters": {
+      "en": [
+        "Charleston Clinic"
+      ]
+    }
+  },
+  {
+    "id": "ms-hosp-field-health-centreville",
+    "regionDistrict": "Centreville, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 31.089,
+    "lng": -91.0558,
+    "name": {
+      "en": "Field Health System"
+    },
+    "categoryBadge": {
+      "en": "Hospital & Women’s Wellness"
+    },
+    "phone": "+1 601-890-0500",
+    "website": "https://www.fhsms.org/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "178 Highway 24 East, Centreville, MS 39631, USA"
+    },
+    "services": {
+      "en": [
+        "Primary care & mammography only (specialty GYN referred out); call ahead for hours.",
+        "Specialty: Primary care clinic & accredited on-site mammography"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 178 Highway 24 East, Centreville, MS 39631, USA. Tel: +1 601-890-0500. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-highland-hills-senatobia",
+    "regionDistrict": "Senatobia, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 34.62504,
+    "lng": -89.95523,
+    "name": {
+      "en": "Highland Hills Medical Center"
+    },
+    "categoryBadge": {
+      "en": "Hospital & Women’s Wellness"
+    },
+    "phone": "+1 662-612-0311",
+    "website": "https://www.highlandhillsmedicalcenter.com/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "401 Getwell Drive, Senatobia, MS 38668, USA"
+    },
+    "services": {
+      "en": [
+        "Primary care & diagnostics only (specialty GYN referred out); call ahead for hours.",
+        "Specialty: Primary care clinics, on-site mammography & ultrasounds"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 401 Getwell Drive, Senatobia, MS 38668, USA. Tel: +1 662-612-0311. Tap Get Directions for live route & distance."
     }
   }
 ];

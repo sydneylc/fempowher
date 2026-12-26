@@ -497,6 +497,12 @@ export const NATIONAL_CRISIS_DIRECTORY = {
       'CIG Informação a Vítimas de Violência Doméstica: Call 800 202 148 or SMS 3060 (24/7 Free)'
     ]
   },
+  bulgaria: {
+    emergencyNumber: '112 (Single National Emergency)',
+    crisisLines: [
+      'National Domestic Violence Helpline (Animus Association): Call 0800 1 86 76 or +359 2 981 7686 (24/7 Free)'
+    ]
+  },
   turkey: {
     emergencyNumber: '112 (Single National Emergency)',
     crisisLines: [

@@ -8,7 +8,7 @@
  */
 
 import React, { useState } from 'https://esm.sh/react@18.3.1';
-import { getRegionalEmergencyNumberForClinic as defaultGetRegionalEmergency } from '../data/emergencyHotlinesByArea.js?v=465';
+import { getRegionalEmergencyNumberForClinic as defaultGetRegionalEmergency } from '../data/emergencyHotlinesByArea.js?v=467';
 
 const h = React.createElement;
 
@@ -545,6 +545,12 @@ export default function DatabasePage1({
         'div',
         { className: 'w-full space-y-6' },
         [
+          {
+            name: 'Bulgaria Ministry of Health, NHIS (НЗИС), IAMN & NHIF (НЗОК): Public Hospital Register',
+            url: 'https://opendata.his.bg/hospitals',
+            description:
+              'Bulgaria’s National Health Information System (NHIS / НЗИС) Open Data Portal (https://opendata.his.bg/hospitals and https://opendata.his.bg/lzibph), the Ministry of Health (https://www.mh.government.bg), the Executive Agency for Medical Supervision (IAMN, https://iamn.bg), and the National Health Insurance Fund (NHIF, https://www.nhif.bg) publish the official licensed inpatient hospital registry filtered for Obstetrics & Gynecology (specialty 1001) and Neonatology (1037) across Bulgaria.'
+          },
           {
             name: 'Sweden National Board of Health and Welfare (Socialstyrelsen), 1177.se & Swedish Pregnancy Register (Graviditetsregistret)',
             url: 'https://www.socialstyrelsen.se/statistik-och-data/register/medicinska-fodelseregistret/',

@@ -8,7 +8,7 @@
  */
 
 // Global Women's Safe Havens, Maternity & OB/GYN Hospitals Directory
-// Total Verified Individual Global & Rural Centers: 9636
+// Total Verified Individual Global & Rural Centers: 9778
 export const WORLD_CENTERS_DIRECTORY = [
   {
     "id": "world-hosp-1",
@@ -11539,27 +11539,28 @@ export const WORLD_CENTERS_DIRECTORY = [
     "id": "world-hosp-98",
     "regionDistrict": "Sofia, Bulgaria",
     "type": "hospital",
-    "lat": 42.697,
-    "lng": 23.321,
+    "lat": 42.683473,
+    "lng": 23.31176,
     "name": {
       "en": "Maichin Dom University Obstetrics & Gynecology Hospital (Sofia, Bulgaria)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
     },
-    "phone": "+359 2 256 8164",
-    "emergencyHotline": "112 / 0800-1-86-76",
+    "phone": "+359 9172233",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
     "address": {
       "en": "Sofia, Bulgaria"
     },
     "services": {
       "en": [
-        "Women’s Health, Maternity & OB/GYN Facility",
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (240 OB/GYN beds)",
         "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Main Women’s & Maternity Hospital serving Sofia, Bulgaria. Tap Get Directions for route."
+      "en": "Maichin Dom University Obstetrics & Gynecology Hospital (Sofia, Bulgaria) at Sofia, Bulgaria. Tel: +359 9172233."
     },
     "offersObgyn": true
   },
@@ -70794,34 +70795,6 @@ export const WORLD_CENTERS_DIRECTORY = [
     "directionsText": {
       "en": "Functioning Hospital (Polizu (Bucharest)) serving Bucharest, Romania & Sofia, Bulgaria. Tap Get Directions for route."
     }
-  },
-  {
-    "id": "lila-hosp-1813-u3",
-    "regionDistrict": "Bucharest, Romania & Sofia, Bulgaria",
-    "type": "hospital",
-    "lat": 44.4558,
-    "lng": 26.085,
-    "name": {
-      "en": "Maichin Dom National Obstetrics Hospital (Майчин дом Sofia)"
-    },
-    "categoryBadge": {
-      "en": "Women’s / Maternity Facility"
-    },
-    "phone": "",
-    "emergencyHotline": "0800 500 333 (Romania 24/7) / 0800 1 86 76 (Animus Bulgaria)",
-    "address": {
-      "en": "Bucharest, Romania & Sofia, Bulgaria"
-    },
-    "services": {
-      "en": [
-        "Women’s Health, Maternity & OB/GYN Facility",
-        "Call ahead to confirm current hours, emergency intake, and available services."
-      ]
-    },
-    "directionsText": {
-      "en": "Functioning Hospital (Maichin Dom National Obstetrics Hospital (Майчин дом Sofia)) serving Bucharest, Romania & Sofia, Bulgaria. Tap Get Directions for route."
-    },
-    "offersObgyn": true
   },
   {
     "id": "lila-safe-1813",
@@ -272762,6 +272735,4153 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "BB Stockholm (Danderyd Delivery Clinic) at Entrévägen 2, 182 88 Danderyd, Stockholm County, Sweden. Tel: +46 8 123 578 88."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2826211001",
+    "regionDistrict": "Yambol, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.487837,
+    "lng": 26.516601,
+    "name": {
+      "en": "MBAL Sv. Panteleymon - Yambol (МБАЛ Св. Пантелеймон - Ямбол)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 878 951 540",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Panyot Hitov 30, 8600 Yambol, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (14 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Sv. Panteleymon - Yambol (МБАЛ Св. Пантелеймон - Ямбол) at Panyot Hitov 30, 8600 Yambol, Bulgaria. Tel: +359 878 951 540."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0610211001",
+    "regionDistrict": "Vratsa, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.196252,
+    "lng": 23.558605,
+    "name": {
+      "en": "MBAL - Hristo Botev (МБАЛ - Христо Ботев)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 92 923 039",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "bul. 2-ri yuni 66, 3001 Vratsa, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (31 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Hristo Botev (МБАЛ - Христо Ботев) at bul. 2-ri yuni 66, 3001 Vratsa, Bulgaria. Tel: +359 92 923 039."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2201212059",
+    "regionDistrict": "Sofia, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.675241,
+    "lng": 23.289474,
+    "name": {
+      "en": "SBALGAR - d - r Malinov (СБАЛГАР - д-р Малинов)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 882 098 557",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (14 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "SBALGAR - d - r Malinov (СБАЛГАР - д-р Малинов) at Sofia, Bulgaria. Tel: +359 882 098 557."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2301212022",
+    "regionDistrict": "Sofia, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.712976,
+    "lng": 23.312742,
+    "name": {
+      "en": "SBALOZ - Sofia oblast (СБАЛОЗ - София област)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 2 801 3923",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health & Gynecologic Oncology Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Gynecologic Oncology & OB/GYN (NHIS Specialty 1001) (12 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "SBALOZ - Sofia oblast (СБАЛОЗ - София област) at Sofia, Bulgaria. Tel: +359 2 801 3923."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2431211024",
+    "regionDistrict": "Stara Zagora, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.4258,
+    "lng": 25.625,
+    "name": {
+      "en": "MBAL Niamed (МБАЛ Ниамед)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 42 611 611",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "ul. Gen. Stoletov 103, Stara Zagora, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (20 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Niamed (МБАЛ Ниамед) at ul. Gen. Stoletov 103, Stara Zagora, Bulgaria. Tel: +359 42 611 611."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2201212008",
+    "regionDistrict": "Sofia, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.706219,
+    "lng": 23.318381,
+    "name": {
+      "en": "Vtora SAGBAL Sheynovo (Втора САГБАЛ Шейново)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 2 943 3141",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "bul. Hristo Botev 120, 1202 Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (108 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Vtora SAGBAL Sheynovo (Втора САГБАЛ Шейново) at bul. Hristo Botev 120, 1202 Sofia, Bulgaria. Tel: +359 2 943 3141."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0306911012",
+    "regionDistrict": "Varna, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.197767,
+    "lng": 27.91342,
+    "name": {
+      "en": "MBAL - Varna kam VMA (МБАЛ-Варна към ВМА)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 52 386 201",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Varna, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (10 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Varna kam VMA (МБАЛ-Варна към ВМА) at Varna, Bulgaria. Tel: +359 52 386 201."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2020212015",
+    "regionDistrict": "Sliven, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.692301,
+    "lng": 26.343327,
+    "name": {
+      "en": "SAGBAL Eva (САГБАЛ Ева)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 44 630 101",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Sliven, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (48 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "SAGBAL Eva (САГБАЛ Ева) at Sliven, Bulgaria. Tel: +359 44 630 101."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2201211067",
+    "regionDistrict": "Sofia, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.65521,
+    "lng": 23.38557,
+    "name": {
+      "en": "Adzhibadem Siti Klinik UMBAL Tokuda (Аджибадем Сити Клиник УМБАЛ Токуда)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 2 403 4000",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "bul. Tsarigradsko shose 66A, 1784 Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (48 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Adzhibadem Siti Klinik UMBAL Tokuda (Аджибадем Сити Клиник УМБАЛ Токуда) at bul. Tsarigradsko shose 66A, 1784 Sofia, Bulgaria. Tel: +359 2 403 4000."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2201911043",
+    "regionDistrict": "Sofia, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.712958,
+    "lng": 23.317397,
+    "name": {
+      "en": "Natsionalna mnogoprofilna transportna bolnitsa Tsar Boris III (Национална многопрофилна транспортна болница Цар Борис III)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 2 935 5485",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "bul. Knyaginya Mariya Luiza 106, Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (7 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Natsionalna mnogoprofilna transportna bolnitsa Tsar Boris III (Национална многопрофилна транспортна болница Цар Борис III) at bul. Knyaginya Mariya Luiza 106, Sofia, Bulgaria. Tel: +359 2 935 5485."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2201911041",
+    "regionDistrict": "Sofia, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.693587,
+    "lng": 23.308615,
+    "name": {
+      "en": "Meditsinski institut - MVR (Медицински институт - МВР)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 2 982 1300",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "bul. Gen. Skobelev 79, 1606 Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (5 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Meditsinski institut - MVR (Медицински институт - МВР) at bul. Gen. Skobelev 79, 1606 Sofia, Bulgaria. Tel: +359 2 982 1300."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0828211001",
+    "regionDistrict": "Dobrich, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.562453,
+    "lng": 27.816992,
+    "name": {
+      "en": "MBAL - Dobrich (МБАЛ - Добрич)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 58 600 160",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Dobrich, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (28 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Dobrich (МБАЛ - Добрич) at Dobrich, Bulgaria. Tel: +359 58 600 160."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0921211003",
+    "regionDistrict": "Momchilgrad, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.530638,
+    "lng": 25.412361,
+    "name": {
+      "en": "MBAL Sergey Rostovtsev (МБАЛ Сергей Ростовцев)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 887 249 682",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Stefan Karadzha 1, 6800 Momchilgrad, Kardzhali, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (12 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Sergey Rostovtsev (МБАЛ Сергей Ростовцев) at Stefan Karadzha 1, 6800 Momchilgrad, Kardzhali, Bulgaria. Tel: +359 887 249 682."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0404334009",
+    "regionDistrict": "Veliko Tarnovo, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.078075,
+    "lng": 25.595546,
+    "name": {
+      "en": "Kokmpleksen onkologichen tsentar - Veliko Tarnovo (Кокмплексен онкологичен център - Велико Търново)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 62 620 249",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Veliko Tarnovo, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health & Gynecologic Oncology Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Gynecologic Oncology & OB/GYN (NHIS Specialty 1001) (24 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Kokmpleksen onkologichen tsentar - Veliko Tarnovo (Кокмплексен онкологичен център - Велико Търново) at Veliko Tarnovo, Bulgaria. Tel: +359 62 620 249."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2201211109",
+    "regionDistrict": "Sofia, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.66377,
+    "lng": 23.311072,
+    "name": {
+      "en": "MBAL Lozenets (МБАЛ Лозенец)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 2 960 7223",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Kozyak 1, 1407 Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (15 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Lozenets (МБАЛ Лозенец) at Kozyak 1, 1407 Sofia, Bulgaria. Tel: +359 2 960 7223."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0103211015",
+    "regionDistrict": "Blagoevgrad, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.023425,
+    "lng": 23.089585,
+    "name": {
+      "en": "MBAL Puls (МБАЛ Пулс)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 73 882 020",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Blagoevgrad, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (32 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Puls (МБАЛ Пулс) at Blagoevgrad, Bulgaria. Tel: +359 73 882 020."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1622211031",
+    "regionDistrict": "Plovdiv, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.138412,
+    "lng": 24.739976,
+    "name": {
+      "en": "MBAL Med Layn Klinik (МБАЛ Мед Лайн Клиник)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 878 656 684",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Филип Македонски, Plovdiv, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (10 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Med Layn Klinik (МБАЛ Мед Лайн Клиник) at Филип Македонски, Plovdiv, Bulgaria. Tel: +359 878 656 684."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1202211002",
+    "regionDistrict": "Berkovitsa, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.237316,
+    "lng": 23.128853,
+    "name": {
+      "en": "MBAL Berkovitsa (МБАЛ Берковица)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 95 388 015",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "3500 Berkovitsa, Montana, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (13 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Berkovitsa (МБАЛ Берковица) at 3500 Berkovitsa, Montana, Bulgaria. Tel: +359 95 388 015."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2318211005",
+    "regionDistrict": "Etropole, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.839307,
+    "lng": 24.000005,
+    "name": {
+      "en": "MBAL prof. d - r Aleksandar Gerchev - Etropole (МБАЛ проф. д-р Александър Герчев - Етрополе)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 72 063 685",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Etropole, Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (12 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL prof. d - r Aleksandar Gerchev - Etropole (МБАЛ проф. д-р Александър Герчев - Етрополе) at Etropole, Sofia, Bulgaria. Tel: +359 72 063 685."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2609211002",
+    "regionDistrict": "Dimitrovgrad, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.201484,
+    "lng": 24.338083,
+    "name": {
+      "en": "MBAL Sveta Ekaterina - Dimitrovgrad (МБАЛ Света Екатерина - Димитровград)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 887 738 209",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Dimitrovgrad, Haskovo, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (18 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Sveta Ekaterina - Dimitrovgrad (МБАЛ Света Екатерина - Димитровград) at Dimitrovgrad, Haskovo, Bulgaria. Tel: +359 887 738 209."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1319211015",
+    "regionDistrict": "Pazardzhik, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.184028,
+    "lng": 24.341963,
+    "name": {
+      "en": "Meditsinska struktura Zdrave, gr. Pazardzhik kam UMBAL Palmed (Медицинска структура Здраве, гр. Пазарджик към УМБАЛ Пълмед)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 34 406 133",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Pazardzhik, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (23 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Meditsinska struktura Zdrave, gr. Pazardzhik kam UMBAL Palmed (Медицинска структура Здраве, гр. Пазарджик към УМБАЛ Пълмед) at Pazardzhik, Bulgaria. Tel: +359 34 406 133."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1622211037",
+    "regionDistrict": "Plovdiv, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.137841,
+    "lng": 24.717648,
+    "name": {
+      "en": "UMBAL Palmed , gr. Plovdiv ( s filial Zdrave , gr. Pazardzhik) (УМБАЛ Пълмед , гр. Пловдив ( с филиал Здраве , гр. Пазарджик))"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 32 607 300",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Perushtitsa 1, 4000 Plovdiv, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (36 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "UMBAL Palmed , gr. Plovdiv ( s filial Zdrave , gr. Pazardzhik) (УМБАЛ Пълмед , гр. Пловдив ( с филиал Здраве , гр. Пазарджик)) at Perushtitsa 1, 4000 Plovdiv, Bulgaria. Tel: +359 32 607 300."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1827211001",
+    "regionDistrict": "Ruse, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.858351,
+    "lng": 25.961274,
+    "name": {
+      "en": "UMBAL Kanev (УМБАЛ Канев)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 82 887 223",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Ruse, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (52 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "UMBAL Kanev (УМБАЛ Канев) at Ruse, Bulgaria. Tel: +359 82 887 223."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2431211026",
+    "regionDistrict": "Stara Zagora, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.423397,
+    "lng": 25.635543,
+    "name": {
+      "en": "MBAL TRAKIYa (МБАЛ ТРАКИЯ)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 42 988 988",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Stara Zagora, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (24 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL TRAKIYa (МБАЛ ТРАКИЯ) at Stara Zagora, Bulgaria. Tel: +359 42 988 988."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1622211003",
+    "regionDistrict": "Plovdiv, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.136245,
+    "lng": 24.742932,
+    "name": {
+      "en": "MBAL Sv. Mina - Plovdiv (МБАЛ Св. Мина - Пловдив)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 32 654 800",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Ivan Vazov, 4000 Plovdiv, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (41 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Sv. Mina - Plovdiv (МБАЛ Св. Мина - Пловдив) at Ivan Vazov, 4000 Plovdiv, Bulgaria. Tel: +359 32 654 800."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1827211019",
+    "regionDistrict": "Ruse, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.850043,
+    "lng": 25.99128,
+    "name": {
+      "en": "UMBAL Medika Ruse (УМБАЛ Медика Русе)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 885 009 089",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Ruse, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (25 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "UMBAL Medika Ruse (УМБАЛ Медика Русе) at Ruse, Bulgaria. Tel: +359 885 009 089."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1931211001",
+    "regionDistrict": "Silistra, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 44.11051,
+    "lng": 27.263609,
+    "name": {
+      "en": "MBAL - Silistra (МБАЛ - Силистра)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 86 818 446",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Silistra, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (25 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Silistra (МБАЛ - Силистра) at Silistra, Bulgaria. Tel: +359 86 818 446."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1319211013",
+    "regionDistrict": "Pazardzhik, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.189997,
+    "lng": 24.333105,
+    "name": {
+      "en": "MBAL Higiya (МБАЛ Хигия)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Pazardzhik, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (31 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Higiya (МБАЛ Хигия) at Pazardzhik, Bulgaria."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0204211032",
+    "regionDistrict": "Burgas, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.463352,
+    "lng": 27.420723,
+    "name": {
+      "en": "MBAL Burgasmed (МБАЛ Бургасмед)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 892 222 800",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Burgas, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (32 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Burgasmed (МБАЛ Бургасмед) at Burgas, Bulgaria. Tel: +359 892 222 800."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2431211029",
+    "regionDistrict": "Stara Zagora, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.116397,
+    "lng": 25.698779,
+    "name": {
+      "en": "MBAL - Meditsinski kompleks Sveti Ivan Rilski , klon Stara Zagora (МБАЛ - Медицински комплекс Свети Иван Рилски , клон Стара Загора)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 42 919 402",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Stara Zagora, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (15 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Meditsinski kompleks Sveti Ivan Rilski , klon Stara Zagora (МБАЛ - Медицински комплекс Свети Иван Рилски , клон Стара Загора) at Stara Zagora, Bulgaria. Tel: +359 42 919 402."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2201211064",
+    "regionDistrict": "Sofia, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.711354,
+    "lng": 23.314228,
+    "name": {
+      "en": "MBAL - Sveta Sofia (МБАЛ - Света София)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 2 818 4666",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (35 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Sveta Sofia (МБАЛ - Света София) at Sofia, Bulgaria. Tel: +359 2 818 4666."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1622212030",
+    "regionDistrict": "Plovdiv, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.134659,
+    "lng": 24.709469,
+    "name": {
+      "en": "Universitetska SBALAG Selena (Университетска СБАЛАГ Селена)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 32 648 020",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Plovdiv, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (80 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Universitetska SBALAG Selena (Университетска СБАЛАГ Селена) at Plovdiv, Bulgaria. Tel: +359 32 648 020."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2020211016",
+    "regionDistrict": "Sliven, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.680476,
+    "lng": 26.311373,
+    "name": {
+      "en": "MBAL Hadzhi Dimitar (МБАЛ Хаджи Димитър)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 44 618 502",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Sliven, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (23 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Hadzhi Dimitar (МБАЛ Хаджи Димитър) at Sliven, Bulgaria. Tel: +359 44 618 502."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2201211003",
+    "regionDistrict": "Sofia, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.690092,
+    "lng": 23.307367,
+    "name": {
+      "en": "UMBALSM N. I. Pirogov (УМБАЛСМ Н. И. Пирогов)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 2 915 4211",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "bul. Gen. Totleben 21, Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (15 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "UMBALSM N. I. Pirogov (УМБАЛСМ Н. И. Пирогов) at bul. Gen. Totleben 21, Sofia, Bulgaria. Tel: +359 2 915 4211."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1048211002",
+    "regionDistrict": "Dupnitsa, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.261861,
+    "lng": 23.113955,
+    "name": {
+      "en": "MBAL Sveti Ivan Rilski (МБАЛ Свети Иван Рилски)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 888 199 218",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Dupnitsa, Kyustendil, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (21 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Sveti Ivan Rilski (МБАЛ Свети Иван Рилски) at Dupnitsa, Kyustendil, Bulgaria. Tel: +359 888 199 218."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2201211035",
+    "regionDistrict": "Sofia, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.659485,
+    "lng": 23.284314,
+    "name": {
+      "en": "Peta MBAL - Sofia (Пета МБАЛ - София)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 2 926 8105",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (35 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Peta MBAL - Sofia (Пета МБАЛ - София) at Sofia, Bulgaria. Tel: +359 2 926 8105."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1119211004",
+    "regionDistrict": "Lukovit, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.212727,
+    "lng": 24.161271,
+    "name": {
+      "en": "MBAL - Lukovit (МБАЛ - Луковит)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 69 752 330",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Lukovit, Lovech, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (11 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Lukovit (МБАЛ - Луковит) at Lukovit, Lovech, Bulgaria. Tel: +359 69 752 330."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1308211017",
+    "regionDistrict": "Velingrad, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.019007,
+    "lng": 23.987381,
+    "name": {
+      "en": "MBAL Zdrave - Velingrad (МБАЛ Здраве - Велинград)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 899 999 727",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Velingrad, Pazardzhik, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (59 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Zdrave - Velingrad (МБАЛ Здраве - Велинград) at Velingrad, Pazardzhik, Bulgaria. Tel: +359 899 999 727."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0204334013",
+    "regionDistrict": "Burgas, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.513567,
+    "lng": 27.466071,
+    "name": {
+      "en": "KOTs - Burgas (КОЦ - Бургас)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 56 866 402",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Burgas, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health & Gynecologic Oncology Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Gynecologic Oncology & OB/GYN (NHIS Specialty 1001) (10 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "KOTs - Burgas (КОЦ - Бургас) at Burgas, Bulgaria. Tel: +359 56 866 402."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0111211004",
+    "regionDistrict": "Gotse Delchev, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.575954,
+    "lng": 23.732499,
+    "name": {
+      "en": "MBAL - Ivan Skenderov , Gotse Delchev (МБАЛ - Иван Скендеров , Гоце Делчев)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 886 073 400",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Gotse Delchev, Blagoevgrad, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (21 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Ivan Skenderov , Gotse Delchev (МБАЛ - Иван Скендеров , Гоце Делчев) at Gotse Delchev, Blagoevgrad, Bulgaria. Tel: +359 886 073 400."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2201211001",
+    "regionDistrict": "Sofia, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.657863,
+    "lng": 23.2858,
+    "name": {
+      "en": "UMBAL Sveta Anna Sofia (УМБАЛ Света Анна София)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 2 975 9222",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (26 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "UMBAL Sveta Anna Sofia (УМБАЛ Света Анна София) at Sofia, Bulgaria. Tel: +359 2 975 9222."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1622211002",
+    "regionDistrict": "Plovdiv, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.136908,
+    "lng": 24.757087,
+    "name": {
+      "en": "UMBAL - Plovdiv (УМБАЛ - Пловдив)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 32 961 813",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Plovdiv, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (36 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "UMBAL - Plovdiv (УМБАЛ - Пловдив) at Plovdiv, Bulgaria. Tel: +359 32 961 813."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0204211027",
+    "regionDistrict": "Burgas, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.605916,
+    "lng": 27.38579,
+    "name": {
+      "en": "UMBAL Deva Mariya (УМБАЛ Дева Мария)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 56 896 262",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Burgas, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (30 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "UMBAL Deva Mariya (УМБАЛ Дева Мария) at Burgas, Bulgaria. Tel: +359 56 896 262."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1934211002",
+    "regionDistrict": "Tutrakan, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 44.04596,
+    "lng": 26.616277,
+    "name": {
+      "en": "MBAL - Tutrakan (МБАЛ - Тутракан)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 86 661 938",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "7600 Tutrakan, Silistra, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (30 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Tutrakan (МБАЛ - Тутракан) at 7600 Tutrakan, Silistra, Bulgaria. Tel: +359 86 661 938."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1539211012",
+    "regionDistrict": "Knezha, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.485835,
+    "lng": 24.079287,
+    "name": {
+      "en": "MBAL - Knezha (МБАЛ - Кнежа)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 91 327 501",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Knezha, Pleven, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (17 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Knezha (МБАЛ - Кнежа) at Knezha, Pleven, Bulgaria. Tel: +359 91 327 501."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1319211014",
+    "regionDistrict": "Pazardzhik, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.188375,
+    "lng": 24.334591,
+    "name": {
+      "en": "MBAL Higiya - Sever (МБАЛ Хигия - Север)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 34 446 935",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Pazardzhik, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (3 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Higiya - Sever (МБАЛ Хигия - Север) at Pazardzhik, Bulgaria. Tel: +359 34 446 935."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1308211004",
+    "regionDistrict": "Velingrad, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.017385,
+    "lng": 23.988867,
+    "name": {
+      "en": "MBAL - Velingrad (МБАЛ - Велинград)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 893 663 210",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Velingrad, Pazardzhik, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (23 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Velingrad (МБАЛ - Велинград) at Velingrad, Pazardzhik, Bulgaria. Tel: +359 893 663 210."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0306212026",
+    "regionDistrict": "Varna, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.196145,
+    "lng": 27.914906,
+    "name": {
+      "en": "SBALOZ D - r Marko Antonov Markov - Varna (СБАЛОЗ Д-р Марко Антонов Марков - Варна)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 52 975 888",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Varna, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health & Gynecologic Oncology Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Gynecologic Oncology & OB/GYN (NHIS Specialty 1001) (10 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "SBALOZ D - r Marko Antonov Markov - Varna (СБАЛОЗ Д-р Марко Антонов Марков - Варна) at Varna, Bulgaria. Tel: +359 52 975 888."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0306211002",
+    "regionDistrict": "Varna, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.198039,
+    "lng": 27.910321,
+    "name": {
+      "en": "MBAL Sveta Anna - Varna (МБАЛ Света Анна - Варна)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 52 648 257",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Varna, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (50 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Sveta Anna - Varna (МБАЛ Света Анна - Варна) at Varna, Bulgaria. Tel: +359 52 648 257."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0204211001",
+    "regionDistrict": "Burgas, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.511945,
+    "lng": 27.467557,
+    "name": {
+      "en": "UMBAL - Burgas (УМБАЛ - Бургас)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 56 810 547",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Burgas, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (45 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "UMBAL - Burgas (УМБАЛ - Бургас) at Burgas, Bulgaria. Tel: +359 56 810 547."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0916211001",
+    "regionDistrict": "Kardzhali, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.646129,
+    "lng": 25.37512,
+    "name": {
+      "en": "MBAL - d - r Atanas Dafovski (МБАЛ - д-р Атанас Дафовски)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 36 168 295",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "6600 Kardzhali, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (23 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - d - r Atanas Dafovski (МБАЛ - д-р Атанас Дафовски) at 6600 Kardzhali, Bulgaria. Tel: +359 36 168 295."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0217211004",
+    "regionDistrict": "Pomorie, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.564129,
+    "lng": 27.637602,
+    "name": {
+      "en": "MBAL - Pomorie (МБАЛ - Поморие)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 8901152020890115203",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Pomorie, Burgas, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (20 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Pomorie (МБАЛ - Поморие) at Pomorie, Burgas, Bulgaria. Tel: +359 8901152020890115203."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1524211001",
+    "regionDistrict": "Pleven, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.558988,
+    "lng": 27.636992,
+    "name": {
+      "en": "UMBAL - d - r Georgi Stranski (УМБАЛ - д-р Георги Странски)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 64 886 444",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Pleven, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (60 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "UMBAL - d - r Georgi Stranski (УМБАЛ - д-р Георги Странски) at Pleven, Bulgaria. Tel: +359 64 886 444."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1524211019",
+    "regionDistrict": "Pleven, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.44071,
+    "lng": 24.591164,
+    "name": {
+      "en": "UMBAL Sv. Marina - Pleven (УМБАЛ Св. Марина - Плевен)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 70 020 006",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Pleven, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (48 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "UMBAL Sv. Marina - Pleven (УМБАЛ Св. Марина - Плевен) at Pleven, Bulgaria. Tel: +359 70 020 006."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1537211002",
+    "regionDistrict": "Cherven bryag, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.273327,
+    "lng": 24.086279,
+    "name": {
+      "en": "MBAL - Cherven bryag (МБАЛ - Червен бряг)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 65 992 766",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Cherven bryag, Pleven, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (10 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Cherven bryag (МБАЛ - Червен бряг) at Cherven bryag, Pleven, Bulgaria. Tel: +359 65 992 766."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0140211003",
+    "regionDistrict": "Sandanski, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.570698,
+    "lng": 23.285243,
+    "name": {
+      "en": "MBAL Yugozapadna bolnitsa (МБАЛ Югозападна болница)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 74 201 016",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Sandanski, Blagoevgrad, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (23 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Yugozapadna bolnitsa (МБАЛ Югозападна болница) at Sandanski, Blagoevgrad, Bulgaria. Tel: +359 74 201 016."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0137211002",
+    "regionDistrict": "Razlog, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.890917,
+    "lng": 23.469042,
+    "name": {
+      "en": "MBAL - Razlog (МБАЛ - Разлог)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 898 775 092",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Razlog, Blagoevgrad, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (22 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Razlog (МБАЛ - Разлог) at Razlog, Blagoevgrad, Bulgaria. Tel: +359 898 775 092."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0103211001",
+    "regionDistrict": "Blagoevgrad, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.025879,
+    "lng": 23.092846,
+    "name": {
+      "en": "MBAL - Blagoevgrad (МБАЛ - Благоевград)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 1738292329",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Slavyanska 60, Blagoevgrad, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (31 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Blagoevgrad (МБАЛ - Благоевград) at Slavyanska 60, Blagoevgrad, Bulgaria. Tel: +359 1738292329."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1623211007",
+    "regionDistrict": "Parvomay, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.091669,
+    "lng": 25.214571,
+    "name": {
+      "en": "MBAL - Parvomay (МБАЛ - Първомай)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 33 663 165",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "ul. Knyaz Boris І 51, Parvomay, Plovdiv, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (23 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Parvomay (МБАЛ - Първомай) at ul. Knyaz Boris І 51, Parvomay, Plovdiv, Bulgaria. Tel: +359 33 663 165."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1622212041",
+    "regionDistrict": "Plovdiv, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.150818,
+    "lng": 24.743227,
+    "name": {
+      "en": "SBALAG Toraks D - r Sava Boyadzhiev (СБАЛАГ Торакс Д-р Сава Бояджиев)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 32 621 620",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Plovdiv, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (21 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "SBALAG Toraks D - r Sava Boyadzhiev (СБАЛАГ Торакс Д-р Сава Бояджиев) at Plovdiv, Bulgaria. Tel: +359 32 621 620."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1622211036",
+    "regionDistrict": "Plovdiv, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.1449,
+    "lng": 24.7503,
+    "name": {
+      "en": "MBAL Trimontsium (МБАЛ Тримонциум)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 32 663 900",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Plovdiv, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Trimontsium (МБАЛ Тримонциум) at Plovdiv, Bulgaria. Tel: +359 32 663 900."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0915211004",
+    "regionDistrict": "Krumovgrad, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.465473,
+    "lng": 25.646752,
+    "name": {
+      "en": "MBAL - Zhivot+ (МБАЛ - Живот+)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 36 417 271",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "6900 Krumovgrad, Kardzhali, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (12 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Zhivot+ (МБАЛ - Живот+) at 6900 Krumovgrad, Kardzhali, Bulgaria. Tel: +359 36 417 271."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0902211002",
+    "regionDistrict": "Ardino, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.579938,
+    "lng": 25.134946,
+    "name": {
+      "en": "MBAL - Ardino (МБАЛ - Ардино)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 36 514 204",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Orlovi skali, 6750 Ardino, Kardzhali, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (10 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Ardino (МБАЛ - Ардино) at Orlovi skali, 6750 Ardino, Kardzhali, Bulgaria. Tel: +359 36 514 204."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1524211014",
+    "regionDistrict": "Pleven, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.411413,
+    "lng": 24.616788,
+    "name": {
+      "en": "MBAL Avis - Medika (МБАЛ Авис - Медика)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 64 909 093",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Kosta Hadzhipakev 9, Pleven, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (26 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Avis - Medika (МБАЛ Авис - Медика) at Kosta Hadzhipakev 9, Pleven, Bulgaria. Tel: +359 64 909 093."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1521211004",
+    "regionDistrict": "Nikopol, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.7052,
+    "lng": 24.8952,
+    "name": {
+      "en": "MBAL - Nikopol (МБАЛ - Никопол)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 65 412 518",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Nikopol, Pleven, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (10 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Nikopol (МБАЛ - Никопол) at Nikopol, Pleven, Bulgaria. Tel: +359 65 412 518."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1516211003",
+    "regionDistrict": "Levski, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.365916,
+    "lng": 25.134252,
+    "name": {
+      "en": "MBAL - Levski (МБАЛ - Левски)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 65 080 008",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Nikola Vaptsarov 80, Levski, Pleven, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (14 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Levski (МБАЛ - Левски) at Nikola Vaptsarov 80, Levski, Pleven, Bulgaria. Tel: +359 65 080 008."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2634211015",
+    "regionDistrict": "Haskovo, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.190269,
+    "lng": 24.330006,
+    "name": {
+      "en": "MBAL Higiya (МБАЛ Хигия)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 38 606 212",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Haskovo, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (7 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Higiya (МБАЛ Хигия) at Haskovo, Bulgaria. Tel: +359 38 606 212."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1319211001",
+    "regionDistrict": "Pazardzhik, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.184878,
+    "lng": 24.340217,
+    "name": {
+      "en": "MBAL - Pazardzhik (МБАЛ - Пазарджик)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 34 408 601",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Pazardzhik, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (30 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Pazardzhik (МБАЛ - Пазарджик) at Pazardzhik, Bulgaria. Tel: +359 34 408 601."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1622211004",
+    "regionDistrict": "Plovdiv, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.121547,
+    "lng": 24.750203,
+    "name": {
+      "en": "MBAL Sveti Panteleymon (МБАЛ Свети Пантелеймон)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 32 603 981",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "bul. Nikola Vaptsarov 9, Plovdiv, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (12 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Sveti Panteleymon (МБАЛ Свети Пантелеймон) at bul. Nikola Vaptsarov 9, Plovdiv, Bulgaria. Tel: +359 32 603 981."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1432211001",
+    "regionDistrict": "Pernik, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.611232,
+    "lng": 23.036326,
+    "name": {
+      "en": "MBAL Rahila Angelova (МБАЛ Рахила Ангелова)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 76 601 360",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Pernik, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (30 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Rahila Angelova (МБАЛ Рахила Ангелова) at Pernik, Bulgaria. Tel: +359 76 601 360."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1622211001",
+    "regionDistrict": "Plovdiv, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.138103,
+    "lng": 24.712897,
+    "name": {
+      "en": "UMBAL Sveti Georgi (УМБАЛ Свети Георги)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 32 602 911",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "bul. Peshtersko shose 66, Plovdiv, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (84 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "UMBAL Sveti Georgi (УМБАЛ Свети Георги) at bul. Peshtersko shose 66, Plovdiv, Bulgaria. Tel: +359 32 602 911."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2201212088",
+    "regionDistrict": "Sofia, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.659757,
+    "lng": 23.281215,
+    "name": {
+      "en": "SBAL po akushero - ginekologichna i reproduktivna meditsina Sofia (СБАЛ по акушеро-гинекологична и репродуктивна медицина София)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 70 018 586",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (30 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "SBAL po akushero - ginekologichna i reproduktivna meditsina Sofia (СБАЛ по акушеро-гинекологична и репродуктивна медицина София) at Sofia, Bulgaria. Tel: +359 70 018 586."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2201212086",
+    "regionDistrict": "Sofia, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.655575,
+    "lng": 23.371406,
+    "name": {
+      "en": "SBALOZ Prof. d - r Marin Mushmov (СБАЛОЗ Проф. д-р Марин Мушмов)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 2 975 3950",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health & Gynecologic Oncology Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Gynecologic Oncology & OB/GYN (NHIS Specialty 1001)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "SBALOZ Prof. d - r Marin Mushmov (СБАЛОЗ Проф. д-р Марин Мушмов) at Sofia, Bulgaria. Tel: +359 2 975 3950."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2020911006",
+    "regionDistrict": "Sliven, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.676229,
+    "lng": 26.336245,
+    "name": {
+      "en": "MBAL - Sliven kam VMA - Sofia (МБАЛ - Сливен към ВМА - София)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 44 667 166",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Sliven, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (7 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Sliven kam VMA - Sofia (МБАЛ - Сливен към ВМА - София) at Sliven, Bulgaria. Tel: +359 44 667 166."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2201214020",
+    "regionDistrict": "Sofia, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.6558,
+    "lng": 23.3563,
+    "name": {
+      "en": "Universitetska SBAL po onkologiya (Университетска СБАЛ по онкология)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 2 807 6201",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "ul. Plovdivsko pole 6, Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health & Gynecologic Oncology Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Gynecologic Oncology & OB/GYN (NHIS Specialty 1001) (30 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Universitetska SBAL po onkologiya (Университетска СБАЛ по онкология) at ul. Plovdivsko pole 6, Sofia, Bulgaria. Tel: +359 2 807 6201."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2201212061",
+    "regionDistrict": "Sofia, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.700069,
+    "lng": 23.287613,
+    "name": {
+      "en": "SAGBAL D - r Shterev (САГБАЛ Д-р Щерев)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 2 920 0901",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (53 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "SAGBAL D - r Shterev (САГБАЛ Д-р Щерев) at Sofia, Bulgaria. Tel: +359 2 920 0901."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2201212038",
+    "regionDistrict": "Sofia, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.659408,
+    "lng": 23.336362,
+    "name": {
+      "en": "SBAL Sveti Lazar (СБАЛ Свети Лазар)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 2 962 2005",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (19 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "SBAL Sveti Lazar (СБАЛ Свети Лазар) at Sofia, Bulgaria. Tel: +359 2 962 2005."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1726211001",
+    "regionDistrict": "Razgrad, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.531043,
+    "lng": 26.534782,
+    "name": {
+      "en": "MBAL Sv. Ivan Rilski - Razgrad (МБАЛ Св. Иван Рилски - Разград)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 84 624 554",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Razgrad, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (20 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Sv. Ivan Rilski - Razgrad (МБАЛ Св. Иван Рилски - Разград) at Razgrad, Bulgaria. Tel: +359 84 624 554."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1716211003",
+    "regionDistrict": "Kubrat, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.792617,
+    "lng": 26.500603,
+    "name": {
+      "en": "MBAL - Kubrat (МБАЛ - Кубрат)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 84 873 223",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Kubrat, Razgrad, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (12 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Kubrat (МБАЛ - Кубрат) at Kubrat, Razgrad, Bulgaria. Tel: +359 84 873 223."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1827334009",
+    "regionDistrict": "Ruse, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.858163,
+    "lng": 25.962077,
+    "name": {
+      "en": "KOTs - Ruse (КОЦ - Русе)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 82 819 911",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Ruse, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health & Gynecologic Oncology Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Gynecologic Oncology & OB/GYN (NHIS Specialty 1001)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "KOTs - Ruse (КОЦ - Русе) at Ruse, Bulgaria. Tel: +359 82 819 911."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2634211001",
+    "regionDistrict": "Haskovo, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.936867,
+    "lng": 25.56592,
+    "name": {
+      "en": "MBAL - Haskovo (МБАЛ - Хасково)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 38 606 999",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Edinstvo, Haskovo, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (25 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Haskovo (МБАЛ - Хасково) at Edinstvo, Haskovo, Bulgaria. Tel: +359 38 606 999."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0306211030",
+    "regionDistrict": "Varna, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.200085,
+    "lng": 27.916444,
+    "name": {
+      "en": "MBAL Maychin dom - Varna (МБАЛ Майчин дом - Варна)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 885 862 212",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Varna, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (30 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Maychin dom - Varna (МБАЛ Майчин дом - Варна) at Varna, Bulgaria. Tel: +359 885 862 212."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1229211001",
+    "regionDistrict": "Montana, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.403447,
+    "lng": 23.235512,
+    "name": {
+      "en": "MBAL D - r Stamen Iliev (МБАЛ Д-р Стамен Илиев)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 96 305 150",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Montana, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (30 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL D - r Stamen Iliev (МБАЛ Д-р Стамен Илиев) at Montana, Bulgaria. Tel: +359 96 305 150."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2201911042",
+    "regionDistrict": "Sofia, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.661803,
+    "lng": 23.287338,
+    "name": {
+      "en": "Voennomeditsinska akademiya, MBAL - Sofia (Военномедицинска академия, МБАЛ - София)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 2926000",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (30 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Voennomeditsinska akademiya, MBAL - Sofia (Военномедицинска академия, МБАЛ - София) at Sofia, Bulgaria. Tel: +359 2926000."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2201211091",
+    "regionDistrict": "Sofia, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.667168,
+    "lng": 23.363923,
+    "name": {
+      "en": "UMBAL Sofiamed (УМБАЛ Софиямед)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 895 555 074",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "bul. D-r G. M. Dimitrov 16, 1797 Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (25 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "UMBAL Sofiamed (УМБАЛ Софиямед) at bul. D-r G. M. Dimitrov 16, 1797 Sofia, Bulgaria. Tel: +359 895 555 074."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1910211003",
+    "regionDistrict": "Dulovo, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.821143,
+    "lng": 27.146906,
+    "name": {
+      "en": "MBAL - Dulovo (МБАЛ - Дулово)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 882 254 316",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Rozova dolina 37, 7650 Dulovo, Silistra, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (12 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Dulovo (МБАЛ - Дулово) at Rozova dolina 37, 7650 Dulovo, Silistra, Bulgaria. Tel: +359 882 254 316."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0627211002",
+    "regionDistrict": "Mezdra, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.147961,
+    "lng": 23.708876,
+    "name": {
+      "en": "MBAL - Mezdra (МБАЛ - Мездра)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 91 092 600",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Mezdra, Vratsa, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (11 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Mezdra (МБАЛ - Мездра) at Mezdra, Vratsa, Bulgaria. Tel: +359 91 092 600."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0620211004",
+    "regionDistrict": "Kozloduy, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.114775,
+    "lng": 25.700265,
+    "name": {
+      "en": "MBAL Sveti Ivan Rilski - Kozloduy (МБАЛ Свети Иван Рилски - Козлодуй)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 878 638 037",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Kozloduy, Vratsa, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (15 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Sveti Ivan Rilski - Kozloduy (МБАЛ Свети Иван Рилски - Козлодуй) at Kozloduy, Vratsa, Bulgaria. Tel: +359 878 638 037."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0610334010",
+    "regionDistrict": "Vratsa, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.193714,
+    "lng": 23.570062,
+    "name": {
+      "en": "KOTs - Vratsa (КОЦ - Враца)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 92 622 549",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "bul. 2-ri yuni 96A, 3000 Vratsa, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health & Gynecologic Oncology Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Gynecologic Oncology & OB/GYN (NHIS Specialty 1001) (5 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "KOTs - Vratsa (КОЦ - Враца) at bul. 2-ri yuni 96A, 3000 Vratsa, Bulgaria. Tel: +359 92 622 549."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2201211085",
+    "regionDistrict": "Sofia, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.655152,
+    "lng": 23.283548,
+    "name": {
+      "en": "MBAL Sveti Pantaleymon - Sofia (МБАЛ Свети Панталеймон - София)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 2 974 1000",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Sveti Pantaleymon - Sofia (МБАЛ Свети Панталеймон - София) at Sofia, Bulgaria. Tel: +359 2 974 1000."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0306212008",
+    "regionDistrict": "Varna, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.193434,
+    "lng": 27.912654,
+    "name": {
+      "en": "Spetsializirana bolnitsa po akusherstvo i ginekologiya za aktivno lechenie Prof. d - r Dimitar Stamatov - Varna (Специализирана болница по акушерство и гинекология за активно лечение Проф. д-р Димитър Стаматов - Варна)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 52 609 682",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Varna, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (80 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Spetsializirana bolnitsa po akusherstvo i ginekologiya za aktivno lechenie Prof. d - r Dimitar Stamatov - Varna (Специализирана болница по акушерство и гинекология за активно лечение Проф. д-р Димитър Стаматов - Варна) at Varna, Bulgaria. Tel: +359 52 609 682."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2201212007",
+    "regionDistrict": "Sofia, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.663636,
+    "lng": 23.281674,
+    "name": {
+      "en": "Parva SAGBAL Sveta Sofia (Първа САГБАЛ Света София)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 2 447 0211",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (92 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Parva SAGBAL Sveta Sofia (Първа САГБАЛ Света София) at Sofia, Bulgaria. Tel: +359 2 447 0211."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1524211020",
+    "regionDistrict": "Pleven, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.417,
+    "lng": 24.6167,
+    "name": {
+      "en": "MBAL Sartse i Mozak (МБАЛ Сърце и Мозък)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 887 756 800",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "ul. Pierre Curie 2, Pleven, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (60 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Sartse i Mozak (МБАЛ Сърце и Мозък) at ul. Pierre Curie 2, Pleven, Bulgaria. Tel: +359 887 756 800."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2020211001",
+    "regionDistrict": "Sliven, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.67552,
+    "lng": 26.325379,
+    "name": {
+      "en": "MBAL d - r Ivan Seliminski - Sliven (МБАЛ д-р Иван Селимински - Сливен)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 44 611 701",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Geo Milev, 8800 Sliven, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (30 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL d - r Ivan Seliminski - Sliven (МБАЛ д-р Иван Селимински - Сливен) at Geo Milev, 8800 Sliven, Bulgaria. Tel: +359 44 611 701."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1804211002",
+    "regionDistrict": "Byala, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.458548,
+    "lng": 25.748157,
+    "name": {
+      "en": "MBAL Yuliya Vrevska - Byala (МБАЛ Юлия Вревска - Бяла)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 81 771 236",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Byala, Ruse, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (10 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Yuliya Vrevska - Byala (МБАЛ Юлия Вревска - Бяла) at Byala, Ruse, Bulgaria. Tel: +359 81 771 236."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2016211002",
+    "regionDistrict": "Nova Zagora, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.494653,
+    "lng": 26.020896,
+    "name": {
+      "en": "MBAL Sv. Petka Balgarska (МБАЛ Св. Петка Българска)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 884 332 133",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "8900 Nova Zagora, Sliven, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (10 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Sv. Petka Balgarska (МБАЛ Св. Петка Българска) at 8900 Nova Zagora, Sliven, Bulgaria. Tel: +359 884 332 133."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1224211003",
+    "regionDistrict": "Lom, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.827501,
+    "lng": 23.232748,
+    "name": {
+      "en": "MBAL - Sveti Nikolay Chudotvorets - Lom (МБАЛ - Свети Николай Чудотворец - Лом)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 97 160 051",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Lom, Montana, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (16 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Sveti Nikolay Chudotvorets - Lom (МБАЛ - Свети Николай Чудотворец - Лом) at Lom, Montana, Bulgaria. Tel: +359 97 160 051."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0608211003",
+    "regionDistrict": "Byala Slatina, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.478089,
+    "lng": 23.929071,
+    "name": {
+      "en": "MBAL - Byala Slatina (МБАЛ - Бяла Слатина)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Byala Slatina, Vratsa, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (15 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Byala Slatina (МБАЛ - Бяла Слатина) at Byala Slatina, Vratsa, Bulgaria."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0729211003",
+    "regionDistrict": "Sevlievo, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.028848,
+    "lng": 25.089415,
+    "name": {
+      "en": "MBAL D - r Stoycho Hristov (МБАЛ Д-р Стойчо Христов)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 67 538 333",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Sevlievo, Gabrovo, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (13 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL D - r Stoycho Hristov (МБАЛ Д-р Стойчо Христов) at Sevlievo, Gabrovo, Bulgaria. Tel: +359 67 538 333."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2131211001",
+    "regionDistrict": "Smolyan, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.573571,
+    "lng": 24.718814,
+    "name": {
+      "en": "MBAL D - r Bratan Shukerov (МБАЛ Д-р Братан Шукеров)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 30 162 395",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "bul. Bulgaria 2, 4700 Smolyan, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (28 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL D - r Bratan Shukerov (МБАЛ Д-р Братан Шукеров) at bul. Bulgaria 2, 4700 Smolyan, Bulgaria. Tel: +359 30 162 395."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2116211003",
+    "regionDistrict": "Madan, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.498548,
+    "lng": 24.943284,
+    "name": {
+      "en": "MBAL - Prof. d - r Konstantin Chilov (МБАЛ - Проф. д-р Константин Чилов)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 887 227 102",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Perelik 9, 4900 Madan, Smolyan, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (10 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Prof. d - r Konstantin Chilov (МБАЛ - Проф. д-р Константин Чилов) at Perelik 9, 4900 Madan, Smolyan, Bulgaria. Tel: +359 887 227 102."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2111211002",
+    "regionDistrict": "Zlatograd, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.378131,
+    "lng": 25.096134,
+    "name": {
+      "en": "MBAL Prof. d - r Asen Shopov (МБАЛ Проф. д-р Асен Шопов)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 30 712 021",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Zlatograd, Smolyan, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (7 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Prof. d - r Asen Shopov (МБАЛ Проф. д-р Асен Шопов) at Zlatograd, Smolyan, Bulgaria. Tel: +359 30 712 021."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2109211004",
+    "regionDistrict": "Devin, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.7433,
+    "lng": 24.4,
+    "name": {
+      "en": "MBAL - Devin (МБАЛ - Девин)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 879 905 733",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Devin, Smolyan, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (5 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Devin (МБАЛ - Девин) at Devin, Smolyan, Bulgaria. Tel: +359 879 905 733."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0705211001",
+    "regionDistrict": "Gabrovo, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.871253,
+    "lng": 25.307234,
+    "name": {
+      "en": "MBAL D - r Tota Venkova (МБАЛ Д-р Тота Венкова)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 66 800 243",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Gabrovo, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (20 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL D - r Tota Venkova (МБАЛ Д-р Тота Венкова) at Gabrovo, Bulgaria. Tel: +359 66 800 243."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2201211082",
+    "regionDistrict": "Sofia, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.681875,
+    "lng": 23.245394,
+    "name": {
+      "en": "MBAL Serdika (МБАЛ Сердика)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 2 488 9999",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "bul. Prezident Linkaln 128, Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (15 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Serdika (МБАЛ Сердика) at bul. Prezident Linkaln 128, Sofia, Bulgaria. Tel: +359 2 488 9999."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2343211008",
+    "regionDistrict": "Svoge, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.964178,
+    "lng": 23.340132,
+    "name": {
+      "en": "MBAL - Svoge (МБАЛ - Своге)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 72 622 577",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Staroselska 4, Svoge, Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (10 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Svoge (МБАЛ - Своге) at Staroselska 4, Svoge, Sofia, Bulgaria. Tel: +359 72 622 577."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2339211009",
+    "regionDistrict": "Samokov, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.335892,
+    "lng": 23.552067,
+    "name": {
+      "en": "MBAL - Samokov (МБАЛ - Самоков)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 722 098 110",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Makedoniya 49, Samokov, Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (22 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Samokov (МБАЛ - Самоков) at Makedoniya 49, Samokov, Sofia, Bulgaria. Tel: +359 722 098 110."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0509211001",
+    "regionDistrict": "Vidin, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.997255,
+    "lng": 22.877007,
+    "name": {
+      "en": "MBAL Sveta Petka (МБАЛ Света Петка)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 94 606 025",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Tsar Simeon Veliki 119, 3701 Vidin, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (17 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Sveta Petka (МБАЛ Света Петка) at Tsar Simeon Veliki 119, 3701 Vidin, Bulgaria. Tel: +359 94 606 025."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2320211006",
+    "regionDistrict": "Ihtiman, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.433611,
+    "lng": 23.824956,
+    "name": {
+      "en": "MBAL - Ihtiman (МБАЛ - Ихтиман)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 72 482 164",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Shipka 30, Ihtiman, Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (17 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Ihtiman (МБАЛ - Ихтиман) at Shipka 30, Ihtiman, Sofia, Bulgaria. Tel: +359 72 482 164."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0501211002",
+    "regionDistrict": "Belogradchik, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.626222,
+    "lng": 22.692104,
+    "name": {
+      "en": "MBAL Profesor doktor Georgi Zlatarski (МБАЛ Професор доктор Георги Златарски)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 93 653 360",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Hristo Botev 34, Belogradchik, Vidin, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (10 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Profesor doktor Georgi Zlatarski (МБАЛ Професор доктор Георги Златарски) at Hristo Botev 34, Belogradchik, Vidin, Bulgaria. Tel: +359 93 653 360."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2307211002",
+    "regionDistrict": "Botevgrad, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.907976,
+    "lng": 23.801872,
+    "name": {
+      "en": "MBAL - Botevgrad (МБАЛ - Ботевград)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 72 369 400",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Botevgrad, Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (20 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Botevgrad (МБАЛ - Ботевград) at Botevgrad, Sofia, Bulgaria. Tel: +359 72 369 400."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1134211002",
+    "regionDistrict": "Troyan, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.891073,
+    "lng": 24.707554,
+    "name": {
+      "en": "MBAL - Troyan (МБАЛ - Троян)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 67 062 022",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Radetski 30, 5600 Troyan, Lovech, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (21 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Troyan (МБАЛ - Троян) at Radetski 30, 5600 Troyan, Lovech, Bulgaria. Tel: +359 67 062 022."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1133211003",
+    "regionDistrict": "Teteven, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.920054,
+    "lng": 24.255155,
+    "name": {
+      "en": "MBAL - Teteven - d - r Angel Peshev (МБАЛ - Тетевен - д-р Ангел Пешев)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 67 853 311",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Teteven, Lovech, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Teteven - d - r Angel Peshev (МБАЛ - Тетевен - д-р Ангел Пешев) at Teteven, Lovech, Bulgaria. Tel: +359 67 853 311."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2436211004",
+    "regionDistrict": "Chirpan, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.198274,
+    "lng": 25.328935,
+    "name": {
+      "en": "MBAL - Chirpan (МБАЛ - Чирпан)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 41 694 163",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Chirpan, Stara Zagora, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (13 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Chirpan (МБАЛ - Чирпан) at Chirpan, Stara Zagora, Bulgaria. Tel: +359 41 694 163."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2431211002",
+    "regionDistrict": "Stara Zagora, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.423932,
+    "lng": 25.611694,
+    "name": {
+      "en": "UMBAL - Prof. d - r Stoyan Kirkovich (УМБАЛ - Проф. д-р Стоян Киркович)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 42 698 508",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Stara Zagora, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (40 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "UMBAL - Prof. d - r Stoyan Kirkovich (УМБАЛ - Проф. д-р Стоян Киркович) at Stara Zagora, Bulgaria. Tel: +359 42 698 508."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2535211001",
+    "regionDistrict": "Targovishte, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.242372,
+    "lng": 26.562143,
+    "name": {
+      "en": "MBAL - Targovishte (МБАЛ - Търговище)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 60 168 888",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Targovishte, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (33 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Targovishte (МБАЛ - Търговище) at Targovishte, Bulgaria. Tel: +359 60 168 888."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2201211078",
+    "regionDistrict": "Sofia, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.708356,
+    "lng": 23.249251,
+    "name": {
+      "en": "MBAL Lyulin (МБАЛ Люлин)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 878 308 007",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (5 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Lyulin (МБАЛ Люлин) at Sofia, Bulgaria. Tel: +359 878 308 007."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2431334012",
+    "regionDistrict": "Stara Zagora, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.424,
+    "lng": 25.6345,
+    "name": {
+      "en": "KOTs - Stara Zagora (КОЦ - Стара Загора)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 42 627 125",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "ul. Dr. Todor Stoyanovich 15, Stara Zagora, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health & Gynecologic Oncology Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Gynecologic Oncology & OB/GYN (NHIS Specialty 1001) (11 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "KOTs - Stara Zagora (КОЦ - Стара Загора) at ul. Dr. Todor Stoyanovich 15, Stara Zagora, Bulgaria. Tel: +359 42 627 125."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2412211003",
+    "regionDistrict": "Kazanlak, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.620789,
+    "lng": 25.403332,
+    "name": {
+      "en": "MBAL D - r Hristo Stambolski (МБАЛ Д-р Христо Стамболски)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 43 168 333",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Starozagorska 16, 6102 Kazanlak, Stara Zagora, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (29 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL D - r Hristo Stambolski (МБАЛ Д-р Христо Стамболски) at Starozagorska 16, 6102 Kazanlak, Stara Zagora, Bulgaria. Tel: +359 43 168 333."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1118211001",
+    "regionDistrict": "Lovech, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.132647,
+    "lng": 24.706314,
+    "name": {
+      "en": "MBAL - Prof. d - r Paraskev Stoyanov (МБАЛ - Проф. д-р Параскев Стоянов)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 68 667 444",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Sayko Saev 27, 5500 Lovech, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (10 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Prof. d - r Paraskev Stoyanov (МБАЛ - Проф. д-р Параскев Стоянов) at Sayko Saev 27, 5500 Lovech, Bulgaria. Tel: +359 68 667 444."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2407211005",
+    "regionDistrict": "Galabovo, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.14,
+    "lng": 25.855,
+    "name": {
+      "en": "MBAL Galabovo (МБАЛ Гълъбово)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 886 002 280",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Galabovo, Stara Zagora, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Galabovo (МБАЛ Гълъбово) at Galabovo, Stara Zagora, Bulgaria. Tel: +359 886 002 280."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2522211003",
+    "regionDistrict": "Omurtag, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.100206,
+    "lng": 26.416205,
+    "name": {
+      "en": "MBAL - Omurtag (МБАЛ - Омуртаг)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 885 478 401",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Omurtag, Targovishte, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (22 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Omurtag (МБАЛ - Омуртаг) at Omurtag, Targovishte, Bulgaria. Tel: +359 885 478 401."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2201211060",
+    "regionDistrict": "Sofia, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.656287,
+    "lng": 23.320544,
+    "name": {
+      "en": "MBAL Vita (МБАЛ Вита)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 2 452 2000",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Filip Kutev 10, Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (43 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Vita (МБАЛ Вита) at Filip Kutev 10, Sofia, Bulgaria. Tel: +359 2 452 2000."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2201211063",
+    "regionDistrict": "Sofia, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.684838,
+    "lng": 23.246115,
+    "name": {
+      "en": "MBAL - Doverie (МБАЛ - Доверие)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 2 403 6100",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (21 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Doverie (МБАЛ - Доверие) at Sofia, Bulgaria. Tel: +359 2 403 6100."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1048211009",
+    "regionDistrict": "Dupnitsa, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.267445,
+    "lng": 23.114657,
+    "name": {
+      "en": "MBAL Sv. Ivan Rilski - 2003 (МБАЛ Св. Иван Рилски - 2003)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 70 159 500",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Dupnitsa, Kyustendil, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (20 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Sv. Ivan Rilski - 2003 (МБАЛ Св. Иван Рилски - 2003) at Dupnitsa, Kyustendil, Bulgaria. Tel: +359 70 159 500."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0817211003",
+    "regionDistrict": "Kavarna, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.425028,
+    "lng": 28.339391,
+    "name": {
+      "en": "MBAL - Kavarna (МБАЛ - Каварна)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 57 083 161",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Vasil Levski 36, Kavarna, Dobrich, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Kavarna (МБАЛ - Каварна) at Vasil Levski 36, Kavarna, Dobrich, Bulgaria. Tel: +359 57 083 161."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2628211004",
+    "regionDistrict": "Svilengrad, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.765492,
+    "lng": 26.204598,
+    "name": {
+      "en": "MBAL - Svilengrad (МБАЛ - Свиленград)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 37 974 073",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Svilengrad, Haskovo, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (22 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Svilengrad (МБАЛ - Свиленград) at Svilengrad, Haskovo, Bulgaria. Tel: +359 37 974 073."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0404211001",
+    "regionDistrict": "Veliko Tarnovo, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.075153,
+    "lng": 25.614016,
+    "name": {
+      "en": "Mnogoprofilna oblastna bolnitsa za aktivno lechenie D - r Stefan Cherkezov (Многопрофилна областна болница за активно лечение Д-р Стефан Черкезов)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 62 640 916",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Veliko Tarnovo, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (24 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Mnogoprofilna oblastna bolnitsa za aktivno lechenie D - r Stefan Cherkezov (Многопрофилна областна болница за активно лечение Д-р Стефан Черкезов) at Veliko Tarnovo, Bulgaria. Tel: +359 62 640 916."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1029211001",
+    "regionDistrict": "Kyustendil, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.278948,
+    "lng": 22.701155,
+    "name": {
+      "en": "MBAL - d - r Nikola Vasilev (МБАЛ - д-р Никола Василев)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 78 550 261",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "1, 2500 Kyustendil, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (30 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - d - r Nikola Vasilev (МБАЛ - д-р Никола Василев) at 1, 2500 Kyustendil, Bulgaria. Tel: +359 78 550 261."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0406211002",
+    "regionDistrict": "Gorna Oryahovitsa, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.116669,
+    "lng": 25.69568,
+    "name": {
+      "en": "MBAL Sv. Ivan Rilski Gorna Oryahovitsa (МБАЛ Св. Иван Рилски Горна Оряховица)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 878 746 480",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Gorna Oryahovitsa, Veliko Tarnovo, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (22 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Sv. Ivan Rilski Gorna Oryahovitsa (МБАЛ Св. Иван Рилски Горна Оряховица) at Gorna Oryahovitsa, Veliko Tarnovo, Bulgaria. Tel: +359 878 746 480."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0803211002",
+    "regionDistrict": "Balchik, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.410542,
+    "lng": 28.159428,
+    "name": {
+      "en": "MBAL - Balchik (МБАЛ - Балчик)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 57 972 238",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Balchik, Dobrich, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (11 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Balchik (МБАЛ - Балчик) at Balchik, Dobrich, Bulgaria. Tel: +359 57 972 238."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-0103212016",
+    "regionDistrict": "Blagoevgrad, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.0209,
+    "lng": 23.0943,
+    "name": {
+      "en": "SBAL po onkologiya Sveti Mina (СБАЛ по онкология Свети Мина)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 73 882 857",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "ul. Slaviyanska 60, Blagoevgrad, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health & Gynecologic Oncology Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Gynecologic Oncology & OB/GYN (NHIS Specialty 1001) (6 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "SBAL po onkologiya Sveti Mina (СБАЛ по онкология Свети Мина) at ul. Slaviyanska 60, Blagoevgrad, Bulgaria. Tel: +359 73 882 857."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2633211003",
+    "regionDistrict": "Harmanli, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.923075,
+    "lng": 25.9004,
+    "name": {
+      "en": "MBAL - Harmanli (МБАЛ - Харманли)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Harmanli, Haskovo, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (12 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Harmanli (МБАЛ - Харманли) at Harmanli, Haskovo, Bulgaria."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2730334007",
+    "regionDistrict": "Shumen, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.27557,
+    "lng": 26.916591,
+    "name": {
+      "en": "KOTs - Shumen (КОЦ - Шумен)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 54 800 832",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Vasil Aprilov 63, 9705 Shumen, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health & Gynecologic Oncology Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Gynecologic Oncology & OB/GYN (NHIS Specialty 1001) (14 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "KOTs - Shumen (КОЦ - Шумен) at Vasil Aprilov 63, 9705 Shumen, Bulgaria. Tel: +359 54 800 832."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2730211001",
+    "regionDistrict": "Shumen, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 43.273948,
+    "lng": 26.918077,
+    "name": {
+      "en": "MBAL - Shumen (МБАЛ - Шумен)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 54 800 733",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Vasil Aprilov 63, 9705 Shumen, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (35 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Shumen (МБАЛ - Шумен) at Vasil Aprilov 63, 9705 Shumen, Bulgaria. Tel: +359 54 800 733."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2826211008",
+    "regionDistrict": "Yambol, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.483867,
+    "lng": 26.496396,
+    "name": {
+      "en": "MBAL Sv. Yoan Rilski (МБАЛ Св. Йоан Рилски)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 46 633 031",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Balgarka 2, 8600 Yambol, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (25 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Sv. Yoan Rilski (МБАЛ Св. Йоан Рилски) at Balgarka 2, 8600 Yambol, Bulgaria. Tel: +359 46 633 031."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-2201211094",
+    "regionDistrict": "Sofia, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.688802,
+    "lng": 23.274488,
+    "name": {
+      "en": "MBAL za zhensko zdrave - Nadezhda (МБАЛ за женско здраве - Надежда)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 882 449 370",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Blaga vest 3, Sofia, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (63 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL za zhensko zdrave - Nadezhda (МБАЛ за женско здраве - Надежда) at Blaga vest 3, Sofia, Bulgaria. Tel: +359 882 449 370."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1432211013",
+    "regionDistrict": "Lyulin, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.557366,
+    "lng": 27.638478,
+    "name": {
+      "en": "MBAL SVETI GEORGI - PERNIK (МБАЛ СВЕТИ ГЕОРГИ-ПЕРНИК)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Lyulin, Pernik, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (10 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL SVETI GEORGI - PERNIK (МБАЛ СВЕТИ ГЕОРГИ-ПЕРНИК) at Lyulin, Pernik, Bulgaria."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1626211048",
+    "regionDistrict": "Branipole, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.0925,
+    "lng": 24.7536,
+    "name": {
+      "en": "MBAL Park Hospital (МБАЛ Парк Хоспитал)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 879 606 042",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Branipole, Plovdiv, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics & Gynecology (NHIS Specialty 1001) (16 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL Park Hospital (МБАЛ Парк Хоспитал) at Branipole, Plovdiv, Bulgaria. Tel: +359 879 606 042."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1601211005",
+    "regionDistrict": "Asenovgrad, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.016018,
+    "lng": 24.880374,
+    "name": {
+      "en": "MBAL - Asenovgrad (МБАЛ - Асеновград)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 33 120 450",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Asenovgrad, Plovdiv, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (25 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Asenovgrad (МБАЛ - Асеновград) at Asenovgrad, Plovdiv, Bulgaria. Tel: +359 33 120 450."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1613211006",
+    "regionDistrict": "Karlovo, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.64517,
+    "lng": 24.798852,
+    "name": {
+      "en": "MBAL D - r Kiro Popov (МБАЛ Д-р Киро Попов)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 33 590 801",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Karlovo, Plovdiv, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (16 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL D - r Kiro Popov (МБАЛ Д-р Киро Попов) at Karlovo, Plovdiv, Bulgaria. Tel: +359 33 590 801."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1320211002",
+    "regionDistrict": "Panagyurishte, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.493462,
+    "lng": 24.185424,
+    "name": {
+      "en": "MBAL - Uni Hospital (МБАЛ - Уни Хоспитал)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 35 788 516",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "Georgi Benkovski 100, 4500 Panagyurishte, Pazardzhik, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Obstetrics, Gynecology (NHIS 1001) & Neonatology (NHIS 1037) (13 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MBAL - Uni Hospital (МБАЛ - Уни Хоспитал) at Georgi Benkovski 100, 4500 Panagyurishte, Pazardzhik, Bulgaria. Tel: +359 35 788 516."
+    }
+  },
+  {
+    "id": "eu-bg-nhis-1622334019",
+    "regionDistrict": "Plovdiv, Bulgaria",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 42.158315,
+    "lng": 24.717651,
+    "name": {
+      "en": "KOTs - Plovdiv (КОЦ - Пловдив)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+359 32 643 831",
+    "emergencyHotline": "112 / 0800 1 86 76 (Animus 24/7 Domestic Violence Helpline)",
+    "address": {
+      "en": "bul. Bulgaria, 4000 Plovdiv, Bulgaria"
+    },
+    "services": {
+      "en": [
+        "Women's Health & Gynecologic Oncology Facility",
+        "Bulgaria Ministry of Health / NHIS (НЗИС): Licensed Gynecologic Oncology & OB/GYN (NHIS Specialty 1001) (19 OB/GYN beds)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "KOTs - Plovdiv (КОЦ - Пловдив) at bul. Bulgaria, 4000 Plovdiv, Bulgaria. Tel: +359 32 643 831."
     }
   }
 ];

@@ -8,7 +8,7 @@
  */
 
 // Global Women's Safe Havens, Maternity & OB/GYN Hospitals Directory
-// Total Verified Individual Global & Rural Centers: 5665
+// Total Verified Individual Global & Rural Centers: 5696
 export const WORLD_CENTERS_DIRECTORY = [
   {
     "id": "world-hosp-1",
@@ -86402,72 +86402,6 @@ export const WORLD_CENTERS_DIRECTORY = [
     }
   },
   {
-    "id": "usa-hosp-4036",
-    "regionDistrict": "Jackson, Mississippi, USA",
-    "type": "hospital",
-    "lat": 32.3276,
-    "lng": -90.1753,
-    "name": {
-      "en": "University of Mississippi Medical Center, Wiser Hospital for Women & Infants"
-    },
-    "categoryBadge": {
-      "en": "Women’s / Maternity Facility"
-    },
-    "phone": "+1 601-984-1000",
-    "emergencyHotline": "911 / 1-800-799-SAFE (7233) / 1-833-TLC-MAMA",
-    "address": {
-      "en": "2500 North State Street, Jackson, MS 39216, United States"
-    },
-    "services": {
-      "en": [
-        "Women’s Health, Maternity & OB/GYN Facility",
-        "Call ahead to confirm current hours, emergency intake, and available services."
-      ]
-    },
-    "directionsText": {
-      "en": "University of Mississippi Medical Center, Wiser Hospital for Women & Infants at 2500 North State Street, Jackson, MS 39216, United States."
-    },
-    "pertinentCenters": {
-      "en": [
-        "State’s Only Dedicated Women’s Hospital & Level IV NICU",
-        "24/7 Obstetrical Emergency, High-Risk Maternal-Fetal Medicine & Gynecology"
-      ]
-    }
-  },
-  {
-    "id": "usa-hosp-4036-u2",
-    "regionDistrict": "Greenville (Mississippi Delta), Mississippi, USA",
-    "type": "hospital",
-    "lat": 33.4019,
-    "lng": -91.0339,
-    "name": {
-      "en": "Delta Health, The Medical Center (Greenville)"
-    },
-    "categoryBadge": {
-      "en": "Hospital"
-    },
-    "phone": "",
-    "emergencyHotline": "911 / 1-800-799-SAFE (7233) / 1-833-TLC-MAMA",
-    "address": {
-      "en": "1400 East Union Street, Greenville, MS 38703, United States"
-    },
-    "services": {
-      "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
-      ]
-    },
-    "directionsText": {
-      "en": "Delta Health, The Medical Center (Greenville) at 1400 East Union Street, Greenville, MS 38703, United States."
-    },
-    "pertinentCenters": {
-      "en": [
-        "Labor & Delivery, Obstetrics & Gynecology",
-        "Mississippi Delta Regional Maternal Triage"
-      ]
-    }
-  },
-  {
     "id": "usa-safe-4036",
     "regionDistrict": "Pearl / Jackson, Mississippi, USA",
     "type": "safe-haven",
@@ -155706,6 +155640,966 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Located at 2230 4th Ave N, Birmingham, AL 35203, USA. Tel: +1 205-323-4277. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-ummc-wiser",
+    "regionDistrict": "Jackson, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 32.32877,
+    "lng": -90.17556,
+    "name": {
+      "en": "University of Mississippi Medical Center / Wiser Hospital for Women and Infants"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 601-984-1000",
+    "website": "https://www.umc.edu/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2500 North State Street, Jackson, MS 39216, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2500 North State Street, Jackson, MS 39216, USA. Tel: +1 601-984-1000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-mbmc-jackson",
+    "regionDistrict": "Jackson, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 32.31427,
+    "lng": -90.17833,
+    "name": {
+      "en": "Mississippi Baptist Medical Center"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 601-968-1000",
+    "website": "https://www.baptistonline.org/locations/jackson",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1225 North State Street, Jackson, MS 39202, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1225 North State Street, Jackson, MS 39202, USA. Tel: +1 601-968-1000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-st-dominic",
+    "regionDistrict": "Jackson, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 32.3338,
+    "lng": -90.1656,
+    "name": {
+      "en": "St. Dominic - Jackson Memorial Hospital"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 601-200-2000",
+    "website": "https://www.stdom.com/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "969 Lakeland Drive, Jackson, MS 39216, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 969 Lakeland Drive, Jackson, MS 39216, USA. Tel: +1 601-200-2000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-merit-river-oaks",
+    "regionDistrict": "Flowood, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 32.3291,
+    "lng": -90.10681,
+    "name": {
+      "en": "Merit Health River Oaks"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 601-932-1030",
+    "website": "https://www.merithealthriveroaks.com/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1030 River Oaks Drive, Flowood, MS 39232, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1030 River Oaks Drive, Flowood, MS 39232, USA. Tel: +1 601-932-1030. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-merit-central",
+    "regionDistrict": "Jackson, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 32.28681,
+    "lng": -90.25519,
+    "name": {
+      "en": "Merit Health Central"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 601-376-1000",
+    "website": "https://www.merithealthcentral.com/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1850 Chadwick Drive, Jackson, MS 39204, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Core labor & delivery and well-baby nursery remain open; NICU closed so high-risk deliveries under 35 weeks are redirected.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1850 Chadwick Drive, Jackson, MS 39204, USA. Tel: +1 601-376-1000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-nmmc-tupelo",
+    "regionDistrict": "Tupelo, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 34.24429,
+    "lng": -88.71736,
+    "name": {
+      "en": "North Mississippi Medical Center"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 662-377-3000",
+    "website": "https://www.nmhs.net/locations/north-mississippi-medical-center-tupelo/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "830 South Gloster Street, Tupelo, MS 38801, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 830 South Gloster Street, Tupelo, MS 38801, USA. Tel: +1 662-377-3000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-nmmc-gilmore-amory",
+    "regionDistrict": "Amory, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 33.97493,
+    "lng": -88.47748,
+    "name": {
+      "en": "North Mississippi Medical Center - Gilmore Amory"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 662-256-7111",
+    "website": "https://www.nmhs.net/locations/north-mississippi-medical-center-gilmore-amory/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1105 Earl Frye Boulevard, Amory, MS 38821, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1105 Earl Frye Boulevard, Amory, MS 38821, USA. Tel: +1 662-256-7111. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-nmmc-west-point",
+    "regionDistrict": "West Point, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 33.6213,
+    "lng": -88.6502,
+    "name": {
+      "en": "North Mississippi Medical Center - West Point (Clay County Medical Corporation)"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 662-495-2300",
+    "website": "https://www.nmhs.net/locations/north-mississippi-medical-center-west-point/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "150 Medical Center Drive, West Point, MS 39773, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 150 Medical Center Drive, West Point, MS 39773, USA. Tel: +1 662-495-2300. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-bmh-desoto",
+    "regionDistrict": "Southaven, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 34.97177,
+    "lng": -89.99658,
+    "name": {
+      "en": "Baptist Memorial Hospital - DeSoto"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 662-772-4000",
+    "website": "https://www.baptistonline.org/locations/desoto",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "7601 Southcrest Parkway, Southaven, MS 38671, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 7601 Southcrest Parkway, Southaven, MS 38671, USA. Tel: +1 662-772-4000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-methodist-olive-branch",
+    "regionDistrict": "Olive Branch, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 34.9388,
+    "lng": -89.8115,
+    "name": {
+      "en": "Methodist Olive Branch Hospital"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 662-932-9000",
+    "website": "https://www.methodisthealth.org/locations/methodist-olive-branch-hospital/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "4250 Bethel Road, Olive Branch, MS 38654, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 4250 Bethel Road, Olive Branch, MS 38654, USA. Tel: +1 662-932-9000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-bmh-north-ms",
+    "regionDistrict": "Oxford, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 34.35029,
+    "lng": -89.53084,
+    "name": {
+      "en": "Baptist Memorial Hospital - North Mississippi"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 662-636-1000",
+    "website": "https://www.baptistonline.org/locations/north-mississippi",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1100 Belk Boulevard, Oxford, MS 38655, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1100 Belk Boulevard, Oxford, MS 38655, USA. Tel: +1 662-636-1000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-bmh-union-county",
+    "regionDistrict": "New Albany, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 34.49936,
+    "lng": -89.02608,
+    "name": {
+      "en": "Baptist Memorial Hospital - Union County"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 662-538-7631",
+    "website": "https://www.baptistonline.org/locations/union-county",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "200 Highway 30 West, New Albany, MS 38652, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 200 Highway 30 West, New Albany, MS 38652, USA. Tel: +1 662-538-7631. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-bmh-golden-triangle",
+    "regionDistrict": "Columbus, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 33.52564,
+    "lng": -88.42899,
+    "name": {
+      "en": "Baptist Memorial Hospital - Golden Triangle"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 662-244-1000",
+    "website": "https://www.baptistonline.org/locations/golden-triangle",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2520 Fifth Street North, Columbus, MS 39705, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2520 Fifth Street North, Columbus, MS 39705, USA. Tel: +1 662-244-1000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-magnolia-corinth",
+    "regionDistrict": "Corinth, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 34.9163,
+    "lng": -88.5326,
+    "name": {
+      "en": "Magnolia Regional Health Center"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 662-293-1000",
+    "website": "https://www.mrhc.org/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "611 Alcorn Drive, Corinth, MS 38834, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 611 Alcorn Drive, Corinth, MS 38834, USA. Tel: +1 662-293-1000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-och-starkville",
+    "regionDistrict": "Starkville, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 33.47501,
+    "lng": -88.82039,
+    "name": {
+      "en": "OCH Regional Medical Center"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 662-323-4320",
+    "website": "https://www.och.org/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "400 Hospital Road, Starkville, MS 39759, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 400 Hospital Road, Starkville, MS 39759, USA. Tel: +1 662-323-4320. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-ummc-grenada",
+    "regionDistrict": "Grenada, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 33.7654,
+    "lng": -89.8152,
+    "name": {
+      "en": "University of Mississippi Medical Center - Grenada"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 662-227-7000",
+    "website": "https://www.umc.edu/grenada/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "960 J.K. Avent Drive, Grenada, MS 38901, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 960 J.K. Avent Drive, Grenada, MS 38901, USA. Tel: +1 662-227-7000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-bolivar-cleveland",
+    "regionDistrict": "Cleveland, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 33.74754,
+    "lng": -90.70925,
+    "name": {
+      "en": "Bolivar Medical Center"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 662-846-0061",
+    "website": "https://www.bolivarmedical.com/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "901 E. Sunflower Road, Cleveland, MS 38732, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 901 E. Sunflower Road, Cleveland, MS 38732, USA. Tel: +1 662-846-0061. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-northwest-ms-clarksdale",
+    "regionDistrict": "Clarksdale, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 34.19709,
+    "lng": -90.55187,
+    "name": {
+      "en": "Northwest Mississippi Regional Medical Center"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 662-627-3211",
+    "website": "https://www.northwestmsregional.com/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1970 Hospital Drive, Clarksdale, MS 38614, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1970 Hospital Drive, Clarksdale, MS 38614, USA. Tel: +1 662-627-3211. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-delta-health-greenville",
+    "regionDistrict": "Greenville, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 33.40998,
+    "lng": -91.03529,
+    "name": {
+      "en": "Delta Health System - The Medical Center"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 662-378-3783",
+    "website": "https://www.deltahealthsystem.org/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1400 E. Union Street, Greenville, MS 38703, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Maintains labor & delivery with UMMC support; NICU closed in 2023.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1400 E. Union Street, Greenville, MS 38703, USA. Tel: +1 662-378-3783. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-south-sunflower-indianola",
+    "regionDistrict": "Indianola, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 33.45729,
+    "lng": -90.65012,
+    "name": {
+      "en": "South Sunflower County Hospital"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 662-887-5235",
+    "website": "https://www.southsunflower.com/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "121 East Baker Street, Indianola, MS 38751, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 121 East Baker Street, Indianola, MS 38751, USA. Tel: +1 662-887-5235. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-merit-river-region",
+    "regionDistrict": "Vicksburg, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 32.37483,
+    "lng": -90.8274,
+    "name": {
+      "en": "Merit Health River Region"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 601-883-5000",
+    "website": "https://www.merithealthriverregion.com/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2100 Highway 61 North, Vicksburg, MS 39183, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2100 Highway 61 North, Vicksburg, MS 39183, USA. Tel: +1 601-883-5000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-merit-natchez",
+    "regionDistrict": "Natchez, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 31.5297,
+    "lng": -91.38772,
+    "name": {
+      "en": "Merit Health Natchez"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 601-443-2100",
+    "website": "https://www.merithealthnatchez.com/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "54 Seargent Prentiss Drive, Natchez, MS 39120, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Main campus offers labor & delivery; separate community campus closed L&D.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 54 Seargent Prentiss Drive, Natchez, MS 39120, USA. Tel: +1 601-443-2100. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-forrest-general",
+    "regionDistrict": "Hattiesburg, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 31.35274,
+    "lng": -89.34205,
+    "name": {
+      "en": "Forrest General Hospital"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 601-288-7000",
+    "website": "https://www.forrestgeneral.org/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "6051 U.S. Highway 49, Hattiesburg, MS 39401, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 6051 U.S. Highway 49, Hattiesburg, MS 39401, USA. Tel: +1 601-288-7000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-merit-wesley",
+    "regionDistrict": "Hattiesburg, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 31.32352,
+    "lng": -89.36384,
+    "name": {
+      "en": "Merit Health Wesley"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 601-268-8000",
+    "website": "https://www.merithealthwesley.com/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "5001 Hardy Street, Hattiesburg, MS 39402, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 5001 Hardy Street, Hattiesburg, MS 39402, USA. Tel: +1 601-268-8000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-south-central-laurel",
+    "regionDistrict": "Laurel, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 31.68583,
+    "lng": -89.14078,
+    "name": {
+      "en": "South Central Regional Medical Center"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 601-426-4000",
+    "website": "https://scrmc.com/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1220 Jefferson Street, Laurel, MS 39440, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1220 Jefferson Street, Laurel, MS 39440, USA. Tel: +1 601-426-4000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-anderson-meridian",
+    "regionDistrict": "Meridian, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 32.37085,
+    "lng": -88.69908,
+    "name": {
+      "en": "Anderson Regional Medical Center"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 601-553-6000",
+    "website": "https://www.baptistonline.org/locations/anderson",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2124 14th Street, Meridian, MS 39301, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2124 14th Street, Meridian, MS 39301, USA. Tel: +1 601-553-6000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-ochsner-rush-meridian",
+    "regionDistrict": "Meridian, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 32.37004,
+    "lng": -88.69775,
+    "name": {
+      "en": "Ochsner Rush Hospital"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 601-483-0011",
+    "website": "https://www.ochsner.org/locations/ochsner-rush-medical-center",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1314 19th Avenue, Meridian, MS 39301, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1314 19th Avenue, Meridian, MS 39301, USA. Tel: +1 601-483-0011. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-southwest-ms-mccomb",
+    "regionDistrict": "McComb, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 31.25221,
+    "lng": -90.47245,
+    "name": {
+      "en": "Southwest Mississippi Regional Medical Center"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 601-249-5500",
+    "website": "https://www.smrmc.com/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "215 Marion Avenue, McComb, MS 39648, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 215 Marion Avenue, McComb, MS 39648, USA. Tel: +1 601-249-5500. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-kings-daughters-brookhaven",
+    "regionDistrict": "Brookhaven, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 31.57573,
+    "lng": -90.45671,
+    "name": {
+      "en": "King’s Daughters Medical Center"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 601-833-6011",
+    "website": "https://www.kdmc.org/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "427 Highway 51 North, Brookhaven, MS 39601, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 427 Highway 51 North, Brookhaven, MS 39601, USA. Tel: +1 601-833-6011. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-memorial-gulfport",
+    "regionDistrict": "Gulfport, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 30.36697,
+    "lng": -89.11475,
+    "name": {
+      "en": "Memorial Hospital at Gulfport"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 228-867-4000",
+    "website": "https://wearememorial.com/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "4500 13th Street, Gulfport, MS 39501, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 4500 13th Street, Gulfport, MS 39501, USA. Tel: +1 228-867-4000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-singing-river-pascagoula",
+    "regionDistrict": "Pascagoula, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 30.37495,
+    "lng": -88.53211,
+    "name": {
+      "en": "Singing River Health System (Pascagoula)"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 228-809-5000",
+    "website": "https://singingriverhealthsystem.com/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2809 Denny Avenue, Pascagoula, MS 39581, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2809 Denny Avenue, Pascagoula, MS 39581, USA. Tel: +1 228-809-5000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-highland-picayune",
+    "regionDistrict": "Picayune, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 30.55136,
+    "lng": -89.66368,
+    "name": {
+      "en": "Highland Community Hospital"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 601-358-9400",
+    "website": "https://www.highlandch.com/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "130 Highland Parkway, Picayune, MS 39466, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 130 Highland Parkway, Picayune, MS 39466, USA. Tel: +1 601-358-9400. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "ms-hosp-george-regional-lucedale",
+    "regionDistrict": "Lucedale, Mississippi, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 30.92187,
+    "lng": -88.59287,
+    "name": {
+      "en": "George Regional Health System"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 601-947-3161",
+    "website": "https://www.georgeregional.com/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "859 Winter Street, Lucedale, MS 39452, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Labor & Delivery"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 859 Winter Street, Lucedale, MS 39452, USA. Tel: +1 601-947-3161. Tap Get Directions for live route & distance."
     }
   }
 ];

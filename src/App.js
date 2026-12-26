@@ -2848,7 +2848,7 @@ export default function App() {
                         )
                       );
                     })()
-                  )
+                  ),
                   selectedPertinentCenters.length > 0 &&
                     h(
                       'ul',

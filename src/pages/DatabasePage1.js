@@ -546,6 +546,12 @@ export default function DatabasePage1({
         { className: 'w-full space-y-6' },
         [
           {
+            name: 'Greece Ministry of Health (moh.gov.gr) & EOPYY National Contact Point (eu-healthcare.eopyy.gov.gr)',
+            url: 'https://eu-healthcare.eopyy.gov.gr/',
+            description:
+              'Greece’s Ministry of Health (https://www.moh.gov.gr) and the National Organization for the Provision of Health Services (EOPYY, https://healthservices.eopyy.gov.gr and https://eu-healthcare.eopyy.gov.gr) maintain the official directories of public ESY hospitals with Obstetrics & Gynecology (Μαιευτική - Γυναικολογία) clinics across all 7 Regional Health Authorities (ΥΠΕ), Aegean and Ionian islands, and Crete, alongside major licensed private maternity hospitals.'
+          },
+          {
             name: 'Bulgaria Ministry of Health, NHIS (НЗИС), IAMN & NHIF (НЗОК): Public Hospital Register',
             url: 'https://opendata.his.bg/hospitals',
             description:

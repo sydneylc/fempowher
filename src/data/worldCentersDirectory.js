@@ -8,7 +8,7 @@
  */
 
 // Global Women's Safe Havens, Maternity & OB/GYN Hospitals Directory
-// Total Verified Individual Global & Rural Centers: 9778
+// Total Verified Individual Global & Rural Centers: 9857
 export const WORLD_CENTERS_DIRECTORY = [
   {
     "id": "world-hosp-1",
@@ -11014,34 +11014,6 @@ export const WORLD_CENTERS_DIRECTORY = [
     "directionsText": {
       "en": "Women’s Safe Haven serving Milan / Naples, Italy. Call 118 / 1522 for 24/7 safe intake."
     }
-  },
-  {
-    "id": "world-hosp-88",
-    "regionDistrict": "Athens, Greece",
-    "type": "hospital",
-    "lat": 37.983,
-    "lng": 23.727,
-    "name": {
-      "en": "Alexandra General & Maternity Hospital Athens (Athens, Greece)"
-    },
-    "categoryBadge": {
-      "en": "Women’s / Maternity Facility"
-    },
-    "phone": "+30 21 3206 1863",
-    "emergencyHotline": "166 / 15900",
-    "address": {
-      "en": "Athens, Greece"
-    },
-    "services": {
-      "en": [
-        "Women’s Health, Maternity & OB/GYN Facility",
-        "Call ahead to confirm current hours, emergency intake, and available services."
-      ]
-    },
-    "directionsText": {
-      "en": "Main Women’s & Maternity Hospital serving Athens, Greece. Tap Get Directions for route."
-    },
-    "offersObgyn": true
   },
   {
     "id": "world-safe-88",
@@ -70964,27 +70936,28 @@ export const WORLD_CENTERS_DIRECTORY = [
     "id": "lila-hosp-1815",
     "regionDistrict": "Athens, Greece",
     "type": "hospital",
-    "lat": 37.9819,
-    "lng": 23.7586,
+    "lat": 37.980131,
+    "lng": 23.75528,
     "name": {
-      "en": "Alexandra General & Maternity Hospital"
+      "en": "Alexandra General & Maternity Hospital (Γ.Ν.Α. Αλεξάνδρα)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
     },
-    "phone": "+30 21 3216 2000",
-    "emergencyHotline": "15900 (24/7 SOS Violence Against Women Helpline Greece)",
+    "phone": "+30 213 216 2000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
     "address": {
-      "en": "Athens, Greece"
+      "en": "80 Vasilissis Sofias Ave & 2-4 Lourou, 115 28 Athens, Greece"
     },
     "services": {
       "en": [
-        "Women’s Health, Maternity & OB/GYN Facility",
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public Maternity & OB/GYN Hospital (1st YPE Attica, 1st NKUA OB/GYN Clinic)",
         "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Alexandra General & Maternity Hospital) serving Athens, Greece. Tap Get Directions for route."
+      "en": "Alexandra General & Maternity Hospital (Γ.Ν.Α. Αλεξάνδρα) at 80 Vasilissis Sofias Ave & 2-4 Lourou, 115 28 Athens, Greece. Tel: +30 213 216 2000."
     },
     "offersObgyn": true
   },
@@ -70992,27 +70965,28 @@ export const WORLD_CENTERS_DIRECTORY = [
     "id": "lila-hosp-1815-u2",
     "regionDistrict": "Athens, Greece",
     "type": "hospital",
-    "lat": 37.9844,
-    "lng": 23.7611,
+    "lat": 37.984957,
+    "lng": 23.755898,
     "name": {
-      "en": "Elena Venizelou Maternity Hospital"
+      "en": "Elena Venizelou Maternity Hospital (Γ.Ν.Μ. Έλενα Βενιζέλου)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
     },
-    "phone": "",
-    "emergencyHotline": "15900 (24/7 SOS Violence Against Women Helpline Greece)",
+    "phone": "+30 213 205 1000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
     "address": {
-      "en": "Athens, Greece"
+      "en": "2 Pl. Elenas Venizelou, Ampelokipoi, 115 21 Athens, Greece"
     },
     "services": {
       "en": [
-        "Women’s Health, Maternity & OB/GYN Facility",
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public Dedicated Maternity & Gynecology Hospital (1st YPE Attica)",
         "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Elena Venizelou Maternity Hospital) serving Athens, Greece. Tap Get Directions for route."
+      "en": "Elena Venizelou Maternity Hospital (Γ.Ν.Μ. Έλενα Βενιζέλου) at 2 Pl. Elenas Venizelou, Ampelokipoi, 115 21 Athens, Greece. Tel: +30 213 205 1000."
     },
     "offersObgyn": true
   },
@@ -276882,6 +276856,2326 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "KOTs - Plovdiv (КОЦ - Пловдив) at bul. Bulgaria, 4000 Plovdiv, Bulgaria. Tel: +359 32 643 831."
+    }
+  },
+  {
+    "id": "eu-gr-moh-attikon-university-general-hospital",
+    "regionDistrict": "Chaidari, Athens, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.01711,
+    "lng": 23.667148,
+    "name": {
+      "en": "Attikon University General Hospital (Π.Γ.Ν. Αττικόν)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 210 583 1000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "1 Rimini St, Chaidari, 124 61 Athens, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY University Hospital with OB/GYN Clinic (1st YPE Attica, 3rd NKUA OB/GYN Clinic)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Attikon University General Hospital (Π.Γ.Ν. Αττικόν) at 1 Rimini St, Chaidari, 124 61 Athens, Greece. Tel: +30 210 583 1000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-aretaieio-university-hospital",
+    "regionDistrict": "Athens, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 37.979506,
+    "lng": 23.754804,
+    "name": {
+      "en": "Aretaieio University Hospital (Αρεταίειο Νοσοκομείο)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 210 728 6000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "76 Vasilissis Sofias Ave, 115 28 Athens, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: University Hospital with Maternity & OB/GYN Clinic (2nd NKUA OB/GYN Clinic, Athens)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Aretaieio University Hospital (Αρεταίειο Νοσοκομείο) at 76 Vasilissis Sofias Ave, 115 28 Athens, Greece. Tel: +30 210 728 6000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-hippokratio-general-hospital-of-athens",
+    "regionDistrict": "Athens, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 37.983692,
+    "lng": 23.759759,
+    "name": {
+      "en": "Hippokratio General Hospital of Athens (Γ.Ν.Α. Ιπποκράτειο)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 213 208 8000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "114 Vasilissis Sofias Ave, 115 27 Athens, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Department (1st YPE Attica)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hippokratio General Hospital of Athens (Γ.Ν.Α. Ιπποκράτειο) at 114 Vasilissis Sofias Ave, 115 27 Athens, Greece. Tel: +30 213 208 8000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-konstantopouleio-general-hospital-agia-olga",
+    "regionDistrict": "Nea Ionia, Athens, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.037891,
+    "lng": 23.758008,
+    "name": {
+      "en": "Konstantopouleio General Hospital Agia Olga (Γ.Ν. Νέας Ιωνίας)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 213 205 7000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "3-5 Theodorou Konstantopoulou St, Nea Ionia, 142 33 Athens, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Department (1st YPE Attica)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Konstantopouleio General Hospital Agia Olga (Γ.Ν. Νέας Ιωνίας) at 3-5 Theodorou Konstantopoulou St, Nea Ionia, 142 33 Athens, Greece. Tel: +30 213 205 7000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-evangelismos-general-hospital",
+    "regionDistrict": "Athens, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 37.97776,
+    "lng": 23.747779,
+    "name": {
+      "en": "Evangelismos General Hospital (Γ.Ν.Α. Ο Ευαγγελισμός)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 213 204 1000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "45-47 Ypsilantou St, Kolonaki, 106 76 Athens, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with Gynecology Department (1st YPE Attica)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Evangelismos General Hospital (Γ.Ν.Α. Ο Ευαγγελισμός) at 45-47 Ypsilantou St, Kolonaki, 106 76 Athens, Greece. Tel: +30 213 204 1000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-elpis-general-hospital-of-athens",
+    "regionDistrict": "Athens, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 37.989988,
+    "lng": 23.755389,
+    "name": {
+      "en": "Elpis General Hospital of Athens (Γ.Ν.Α. Η Ελπίς)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 213 203 9000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "7 Dimitsanas St, Ampelokipoi, 115 22 Athens, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with Gynecology Department (1st YPE Attica)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Elpis General Hospital of Athens (Γ.Ν.Α. Η Ελπίς) at 7 Dimitsanas St, Ampelokipoi, 115 22 Athens, Greece. Tel: +30 213 203 9000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-tzaneio-general-hospital-of-piraeus",
+    "regionDistrict": "Piraeus, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 37.934166,
+    "lng": 23.645901,
+    "name": {
+      "en": "Tzaneio General Hospital of Piraeus (Γ.Ν. Πειραιά Τζάνειο)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 213 208 1000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "1 Afentouli Ave & Zanni St, 185 36 Piraeus, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (2nd YPE Piraeus & Aegean)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Tzaneio General Hospital of Piraeus (Γ.Ν. Πειραιά Τζάνειο) at 1 Afentouli Ave & Zanni St, 185 36 Piraeus, Greece. Tel: +30 213 208 1000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-nikaia-general-hospital-agios-panteleimon",
+    "regionDistrict": "Nikaia, Piraeus, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 37.972013,
+    "lng": 23.662835,
+    "name": {
+      "en": "Nikaia General Hospital Agios Panteleimon (Γ.Ν. Νίκαιας)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 213 207 7000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "3 D. Mantouvalou St, Nikaia, 184 54 Piraeus, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (2nd YPE Piraeus & Aegean)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Nikaia General Hospital Agios Panteleimon (Γ.Ν. Νίκαιας) at 3 D. Mantouvalou St, Nikaia, 184 54 Piraeus, Greece. Tel: +30 213 207 7000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-thriasio-general-hospital-of-elefsina",
+    "regionDistrict": "Elefsina, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.071725,
+    "lng": 23.532613,
+    "name": {
+      "en": "Thriasio General Hospital of Elefsina (Γ.Ν. Ελευσίνας Θριάσιο)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 213 202 8000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "G. Gennimata Ave, Magoula, 190 18 Elefsina, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Department (2nd YPE Piraeus & Aegean)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Thriasio General Hospital of Elefsina (Γ.Ν. Ελευσίνας Θριάσιο) at G. Gennimata Ave, Magoula, 190 18 Elefsina, Greece. Tel: +30 213 202 8000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-rhodes-general-hospital-andreas-papandreou",
+    "regionDistrict": "Rhodes, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 36.418256,
+    "lng": 28.192006,
+    "name": {
+      "en": "Rhodes General Hospital Andreas Papandreou (Γ.Ν. Ρόδου)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2241 360 000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "1 Christiaan Barnard St, Agioi Apostoloi, 851 33 Rhodes, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public Island Hospital with OB/GYN Clinic (2nd YPE Piraeus & Aegean)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Rhodes General Hospital Andreas Papandreou (Γ.Ν. Ρόδου) at 1 Christiaan Barnard St, Agioi Apostoloi, 851 33 Rhodes, Greece. Tel: +30 2241 360 000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-chios-general-hospital-skylitseio",
+    "regionDistrict": "Chios, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.384048,
+    "lng": 26.137653,
+    "name": {
+      "en": "Chios General Hospital Skylitseio (Γ.Ν. Χίου Σκυλίτσειο)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2271 350 100",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "2 Elenas Venizelou St, 821 31 Chios, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public Island Hospital with OB/GYN Department (2nd YPE Piraeus & Aegean)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Chios General Hospital Skylitseio (Γ.Ν. Χίου Σκυλίτσειο) at 2 Elenas Venizelou St, 821 31 Chios, Greece. Tel: +30 2271 350 100."
+    }
+  },
+  {
+    "id": "eu-gr-moh-mytilene-general-hospital-vostaneio",
+    "regionDistrict": "Mytilene, Lesvos, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 39.091237,
+    "lng": 26.548842,
+    "name": {
+      "en": "Mytilene General Hospital Vostaneio (Γ.Ν. Μυτιλήνης Βοστάνειο)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2251 057 700",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "48 Efstratiou Vostani St, 811 32 Mytilene, Lesvos, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public Island Hospital with OB/GYN & Neonatal Unit (2nd YPE Piraeus & Aegean)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Mytilene General Hospital Vostaneio (Γ.Ν. Μυτιλήνης Βοστάνειο) at 48 Efstratiou Vostani St, 811 32 Mytilene, Lesvos, Greece. Tel: +30 2251 057 700."
+    }
+  },
+  {
+    "id": "eu-gr-moh-samos-general-hospital-agios-panteleimon",
+    "regionDistrict": "Samos, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 37.761781,
+    "lng": 26.969796,
+    "name": {
+      "en": "Samos General Hospital Agios Panteleimon (Γ.Ν. Σάμου)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2273 351 300",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "17 Syntagmatarchi Kefalopoulou St, 831 00 Vathy, Samos, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public Island Hospital with OB/GYN Clinic (2nd YPE Piraeus & Aegean)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Samos General Hospital Agios Panteleimon (Γ.Ν. Σάμου) at 17 Syntagmatarchi Kefalopoulou St, 831 00 Vathy, Samos, Greece. Tel: +30 2273 351 300."
+    }
+  },
+  {
+    "id": "eu-gr-moh-syros-general-hospital-vardakeio-proio",
+    "regionDistrict": "Ermoupoli, Syros, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 37.438442,
+    "lng": 24.935166,
+    "name": {
+      "en": "Syros General Hospital Vardakeio & Proio (Γ.Ν. Σύρου)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2281 360 500",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "2 Georgiou Papandreou St, 841 00 Ermoupoli, Syros, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public Cyclades General Hospital with OB/GYN Department (2nd YPE)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Syros General Hospital Vardakeio & Proio (Γ.Ν. Σύρου) at 2 Georgiou Papandreou St, 841 00 Ermoupoli, Syros, Greece. Tel: +30 2281 360 500."
+    }
+  },
+  {
+    "id": "eu-gr-moh-kos-general-hospital-hippocrates",
+    "regionDistrict": "Kos, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 36.892244,
+    "lng": 27.291494,
+    "name": {
+      "en": "Kos General Hospital Hippocrates (Γ.Ν.-Κ.Υ. Κω)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2242 360 200",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "34 Ippokratous St, 853 00 Kos, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public Island Hospital with OB/GYN Department (2nd YPE Piraeus & Aegean)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Kos General Hospital Hippocrates (Γ.Ν.-Κ.Υ. Κω) at 34 Ippokratous St, 853 00 Kos, Greece. Tel: +30 2242 360 200."
+    }
+  },
+  {
+    "id": "eu-gr-moh-kalymnos-general-hospital-vouvaleio",
+    "regionDistrict": "Kalymnos, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 36.957213,
+    "lng": 26.972562,
+    "name": {
+      "en": "Kalymnos General Hospital Vouvaleio (Γ.Ν.-Κ.Υ. Καλύμνου)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2243 361 900",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Chora, 852 00 Kalymnos, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public Island Hospital with OB/GYN Department (2nd YPE Piraeus & Aegean)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Kalymnos General Hospital Vouvaleio (Γ.Ν.-Κ.Υ. Καλύμνου) at Chora, 852 00 Kalymnos, Greece. Tel: +30 2243 361 900."
+    }
+  },
+  {
+    "id": "eu-gr-moh-lemnos-general-hospital",
+    "regionDistrict": "Myrina, Lemnos, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 39.875492,
+    "lng": 25.065784,
+    "name": {
+      "en": "Lemnos General Hospital (Γ.Ν.-Κ.Υ. Λήμνου)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2254 350 400",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "12 Ifaistou St, 814 00 Myrina, Lemnos, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public Island Hospital with OB/GYN Department (2nd YPE Piraeus & Aegean)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Lemnos General Hospital (Γ.Ν.-Κ.Υ. Λήμνου) at 12 Ifaistou St, 814 00 Myrina, Lemnos, Greece. Tel: +30 2254 350 400."
+    }
+  },
+  {
+    "id": "eu-gr-moh-santorini-general-hospital-of-thira",
+    "regionDistrict": "Santorini, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 36.407899,
+    "lng": 25.441476,
+    "name": {
+      "en": "Santorini General Hospital of Thira (Γ.Ν. Θήρας)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2286 035 300",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Karterados, 847 00 Thira, Santorini, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public Island Hospital with OB/GYN Clinic (2nd YPE Piraeus & Aegean)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Santorini General Hospital of Thira (Γ.Ν. Θήρας) at Karterados, 847 00 Thira, Santorini, Greece. Tel: +30 2286 035 300."
+    }
+  },
+  {
+    "id": "eu-gr-moh-naxos-general-hospital",
+    "regionDistrict": "Naxos, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 37.102475,
+    "lng": 25.380628,
+    "name": {
+      "en": "Naxos General Hospital (Γ.Ν.-Κ.Υ. Νάξου)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2285 360 500",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Glinado / Elli Area, 843 00 Naxos, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public Island Hospital with OB/GYN Department (2nd YPE Piraeus & Aegean)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Naxos General Hospital (Γ.Ν.-Κ.Υ. Νάξου) at Glinado / Elli Area, 843 00 Naxos, Greece. Tel: +30 2285 360 500."
+    }
+  },
+  {
+    "id": "eu-gr-moh-hippokratio-general-hospital-of-thessaloniki",
+    "regionDistrict": "Thessaloniki, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 40.61294,
+    "lng": 22.962035,
+    "name": {
+      "en": "Hippokratio General Hospital of Thessaloniki (Γ.Ν.Θ. Ιπποκράτειο)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 231 331 2000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "49 Konstantinoupoleos St, 546 42 Thessaloniki, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public Hospital with 2nd & 3rd AUTH OB/GYN Clinics (4th YPE)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hippokratio General Hospital of Thessaloniki (Γ.Ν.Θ. Ιπποκράτειο) at 49 Konstantinoupoleos St, 546 42 Thessaloniki, Greece. Tel: +30 231 331 2000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-papageorgiou-general-hospital-of-thessaloniki",
+    "regionDistrict": "Thessaloniki, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 40.675953,
+    "lng": 22.963012,
+    "name": {
+      "en": "Papageorgiou General Hospital of Thessaloniki (Γ.Ν.Θ. Παπαγεωργίου)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 231 332 3000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Ring Road, Nea Efkarpia, 564 03 Thessaloniki, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public Hospital with 1st AUTH OB/GYN Clinic & Neonatal Unit (3rd YPE)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Papageorgiou General Hospital of Thessaloniki (Γ.Ν.Θ. Παπαγεωργίου) at Ring Road, Nea Efkarpia, 564 03 Thessaloniki, Greece. Tel: +30 231 332 3000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-ahepa-university-general-hospital",
+    "regionDistrict": "Thessaloniki, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 40.629267,
+    "lng": 22.960925,
+    "name": {
+      "en": "AHEPA University General Hospital (Π.Γ.Ν.Θ. ΑΧΕΠΑ)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 231 330 3110",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "1 Stilponos Kyriakidi St, 546 36 Thessaloniki, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY University General Hospital with Gynecology Services (4th YPE)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "AHEPA University General Hospital (Π.Γ.Ν.Θ. ΑΧΕΠΑ) at 1 Stilponos Kyriakidi St, 546 36 Thessaloniki, Greece. Tel: +30 231 330 3110."
+    }
+  },
+  {
+    "id": "eu-gr-moh-alexandroupolis-university-general-hospital",
+    "regionDistrict": "Alexandroupolis, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 40.861739,
+    "lng": 25.802517,
+    "name": {
+      "en": "Alexandroupolis University General Hospital (Π.Γ.Ν. Αλεξανδρούπολης)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2551 351 000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "6th km Alexandroupolis-Makri, Dragana, 681 00 Alexandroupolis, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY University Hospital with OB/GYN Clinic (4th YPE Macedonia & Thrace)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Alexandroupolis University General Hospital (Π.Γ.Ν. Αλεξανδρούπολης) at 6th km Alexandroupolis-Makri, Dragana, 681 00 Alexandroupolis, Greece. Tel: +30 2551 351 000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-kavala-general-hospital-agios-silas",
+    "regionDistrict": "Kavala, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 40.938422,
+    "lng": 24.377839,
+    "name": {
+      "en": "Kavala General Hospital Agios Silas (Γ.Ν. Καβάλας)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 251 350 1100",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Agios Silas, 655 00 Kavala, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (4th YPE Macedonia & Thrace)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Kavala General Hospital Agios Silas (Γ.Ν. Καβάλας) at Agios Silas, 655 00 Kavala, Greece. Tel: +30 251 350 1100."
+    }
+  },
+  {
+    "id": "eu-gr-moh-drama-general-hospital",
+    "regionDistrict": "Drama, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.158782,
+    "lng": 24.148917,
+    "name": {
+      "en": "Drama General Hospital (Γ.Ν. Δράμας)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2521 350 400",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Terma Ippokratous, 661 32 Drama, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (4th YPE Macedonia & Thrace)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Drama General Hospital (Γ.Ν. Δράμας) at Terma Ippokratous, 661 32 Drama, Greece. Tel: +30 2521 350 400."
+    }
+  },
+  {
+    "id": "eu-gr-moh-xanthi-general-hospital",
+    "regionDistrict": "Xanthi, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.12377,
+    "lng": 24.867986,
+    "name": {
+      "en": "Xanthi General Hospital (Γ.Ν. Ξάνθης)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2541 351 100",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Neapoli, 671 00 Xanthi, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (4th YPE Macedonia & Thrace)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Xanthi General Hospital (Γ.Ν. Ξάνθης) at Neapoli, 671 00 Xanthi, Greece. Tel: +30 2541 351 100."
+    }
+  },
+  {
+    "id": "eu-gr-moh-komotini-general-hospital-sismanogleio",
+    "regionDistrict": "Komotini, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.113792,
+    "lng": 25.31685,
+    "name": {
+      "en": "Komotini General Hospital Sismanogleio (Γ.Ν. Κομοτηνής)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2531 351 100",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "45 Sismanoglou St, 691 33 Komotini, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (4th YPE Macedonia & Thrace)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Komotini General Hospital Sismanogleio (Γ.Ν. Κομοτηνής) at 45 Sismanoglou St, 691 33 Komotini, Greece. Tel: +30 2531 351 100."
+    }
+  },
+  {
+    "id": "eu-gr-moh-serres-general-hospital",
+    "regionDistrict": "Serres, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.089982,
+    "lng": 23.582668,
+    "name": {
+      "en": "Serres General Hospital (Γ.Ν. Σερρών)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2321 351 500",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "3rd km Serres-Drama National Rd, 621 00 Serres, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (4th YPE Macedonia & Thrace)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Serres General Hospital (Γ.Ν. Σερρών) at 3rd km Serres-Drama National Rd, 621 00 Serres, Greece. Tel: +30 2321 351 500."
+    }
+  },
+  {
+    "id": "eu-gr-moh-kilkis-general-hospital",
+    "regionDistrict": "Kilkis, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 40.990158,
+    "lng": 22.866198,
+    "name": {
+      "en": "Kilkis General Hospital (Γ.Ν. Κιλκίς)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2341 351 400",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "1 Nosokomeiou St, 611 00 Kilkis, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (4th YPE Macedonia & Thrace)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Kilkis General Hospital (Γ.Ν. Κιλκίς) at 1 Nosokomeiou St, 611 00 Kilkis, Greece. Tel: +30 2341 351 400."
+    }
+  },
+  {
+    "id": "eu-gr-moh-chalkidiki-general-hospital",
+    "regionDistrict": "Polygyros, Chalkidiki, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 40.384462,
+    "lng": 23.445154,
+    "name": {
+      "en": "Chalkidiki General Hospital (Γ.Ν. Χαλκιδικής)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2371 350 100",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "5 Ippokratous St, 631 00 Polygyros, Chalkidiki, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (4th YPE Macedonia & Thrace)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Chalkidiki General Hospital (Γ.Ν. Χαλκιδικής) at 5 Ippokratous St, 631 00 Polygyros, Chalkidiki, Greece. Tel: +30 2371 350 100."
+    }
+  },
+  {
+    "id": "eu-gr-moh-veria-general-hospital-of-imathia",
+    "regionDistrict": "Veria, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 40.503504,
+    "lng": 22.216064,
+    "name": {
+      "en": "Veria General Hospital of Imathia (Γ.Ν. Ημαθίας Βέροιας)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2331 351 100",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Synoikismos Papagou, 591 32 Veria, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (3rd YPE Macedonia)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Veria General Hospital of Imathia (Γ.Ν. Ημαθίας Βέροιας) at Synoikismos Papagou, 591 32 Veria, Greece. Tel: +30 2331 351 100."
+    }
+  },
+  {
+    "id": "eu-gr-moh-katerini-general-hospital",
+    "regionDistrict": "Katerini, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 40.294057,
+    "lng": 22.44511,
+    "name": {
+      "en": "Katerini General Hospital (Γ.Ν. Κατερίνης)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2351 350 200",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "6th km Katerini-Aronas, Neo Keramidi, 601 00 Katerini, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (3rd YPE Macedonia)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Katerini General Hospital (Γ.Ν. Κατερίνης) at 6th km Katerini-Aronas, Neo Keramidi, 601 00 Katerini, Greece. Tel: +30 2351 350 200."
+    }
+  },
+  {
+    "id": "eu-gr-moh-edessa-general-hospital-of-pella",
+    "regionDistrict": "Edessa, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 40.790909,
+    "lng": 22.042425,
+    "name": {
+      "en": "Edessa General Hospital of Pella (Γ.Ν. Έδεσσας)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2381 350 100",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Terma Egnatias, 582 00 Edessa, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (3rd YPE Macedonia)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Edessa General Hospital of Pella (Γ.Ν. Έδεσσας) at Terma Egnatias, 582 00 Edessa, Greece. Tel: +30 2381 350 100."
+    }
+  },
+  {
+    "id": "eu-gr-moh-giannitsa-general-hospital-of-pella",
+    "regionDistrict": "Giannitsa, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 40.790825,
+    "lng": 22.421547,
+    "name": {
+      "en": "Giannitsa General Hospital of Pella (Γ.Ν. Γιαννιτσών)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2382 350 200",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Terma Semertzidi, 581 00 Giannitsa, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (3rd YPE Macedonia)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Giannitsa General Hospital of Pella (Γ.Ν. Γιαννιτσών) at Terma Semertzidi, 581 00 Giannitsa, Greece. Tel: +30 2382 350 200."
+    }
+  },
+  {
+    "id": "eu-gr-moh-kozani-general-hospital-mamatseio",
+    "regionDistrict": "Kozani, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 40.307065,
+    "lng": 21.78613,
+    "name": {
+      "en": "Kozani General Hospital Mamatseio (Γ.Ν. Κοζάνης Μαμάτσειο)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2461 352 600",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "1 K. Mamatsiou St, 501 31 Kozani, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (3rd YPE Macedonia)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Kozani General Hospital Mamatseio (Γ.Ν. Κοζάνης Μαμάτσειο) at 1 K. Mamatsiou St, 501 31 Kozani, Greece. Tel: +30 2461 352 600."
+    }
+  },
+  {
+    "id": "eu-gr-moh-ptolemaida-general-hospital-bodosakeio",
+    "regionDistrict": "Ptolemaida, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 40.544162,
+    "lng": 21.656063,
+    "name": {
+      "en": "Ptolemaida General Hospital Bodosakeio (Γ.Ν. Πτολεμαΐδας)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2463 351 100",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Thesi Kouri, 502 00 Ptolemaida, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (3rd YPE Macedonia)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Ptolemaida General Hospital Bodosakeio (Γ.Ν. Πτολεμαΐδας) at Thesi Kouri, 502 00 Ptolemaida, Greece. Tel: +30 2463 351 100."
+    }
+  },
+  {
+    "id": "eu-gr-moh-kastoria-general-hospital",
+    "regionDistrict": "Kastoria, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 40.504905,
+    "lng": 21.280758,
+    "name": {
+      "en": "Kastoria General Hospital (Γ.Ν. Καστοριάς)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2467 350 600",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "33 Mavriotissis St, 521 00 Kastoria, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (3rd YPE Macedonia)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Kastoria General Hospital (Γ.Ν. Καστοριάς) at 33 Mavriotissis St, 521 00 Kastoria, Greece. Tel: +30 2467 350 600."
+    }
+  },
+  {
+    "id": "eu-gr-moh-florina-general-hospital-eleni-th-dimitriou",
+    "regionDistrict": "Florina, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 40.78517,
+    "lng": 21.409328,
+    "name": {
+      "en": "Florina General Hospital Eleni Th. Dimitriou (Γ.Ν. Φλώρινας)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2385 350 100",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "9 Egnatias St, 531 00 Florina, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (3rd YPE Macedonia)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Florina General Hospital Eleni Th. Dimitriou (Γ.Ν. Φλώρινας) at 9 Egnatias St, 531 00 Florina, Greece. Tel: +30 2385 350 100."
+    }
+  },
+  {
+    "id": "eu-gr-moh-grevena-general-hospital",
+    "regionDistrict": "Grevena, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 40.08828,
+    "lng": 21.437008,
+    "name": {
+      "en": "Grevena General Hospital (Γ.Ν. Γρεβενών)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2462 350 100",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Periochi Stratopedou, 511 00 Grevena, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (3rd YPE Macedonia)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Grevena General Hospital (Γ.Ν. Γρεβενών) at Periochi Stratopedou, 511 00 Grevena, Greece. Tel: +30 2462 350 100."
+    }
+  },
+  {
+    "id": "eu-gr-moh-university-general-hospital-of-larissa",
+    "regionDistrict": "Larissa, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 39.611949,
+    "lng": 22.386578,
+    "name": {
+      "en": "University General Hospital of Larissa (Π.Γ.Ν. Λάρισας)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 241 350 1000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Mezourlo Ring Rd, 411 10 Larissa, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY University Hospital with OB/GYN Clinic (5th YPE Thessaly & Central Greece)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "University General Hospital of Larissa (Π.Γ.Ν. Λάρισας) at Mezourlo Ring Rd, 411 10 Larissa, Greece. Tel: +30 241 350 1000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-general-hospital-of-larissa-koutlimbaneio",
+    "regionDistrict": "Larissa, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 39.642518,
+    "lng": 22.421636,
+    "name": {
+      "en": "General Hospital of Larissa Koutlimbaneio (Γ.Ν. Λάρισας)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 241 350 4100",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "1 Tsakalof St, 412 21 Larissa, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Department (5th YPE)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "General Hospital of Larissa Koutlimbaneio (Γ.Ν. Λάρισας) at 1 Tsakalof St, 412 21 Larissa, Greece. Tel: +30 241 350 4100."
+    }
+  },
+  {
+    "id": "eu-gr-moh-volos-general-hospital-achillopouleio",
+    "regionDistrict": "Volos, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 39.352516,
+    "lng": 22.961015,
+    "name": {
+      "en": "Volos General Hospital Achillopouleio (Γ.Ν. Βόλου)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2421 351 000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "134 Polymeri St, 382 22 Volos, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (5th YPE Thessaly & Central Greece)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Volos General Hospital Achillopouleio (Γ.Ν. Βόλου) at 134 Polymeri St, 382 22 Volos, Greece. Tel: +30 2421 351 000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-trikala-general-hospital",
+    "regionDistrict": "Trikala, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 39.546878,
+    "lng": 21.772316,
+    "name": {
+      "en": "Trikala General Hospital (Γ.Ν. Τρικάλων)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2431 350 100",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "56 Karditsis St, 421 31 Trikala, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (5th YPE Thessaly & Central Greece)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Trikala General Hospital (Γ.Ν. Τρικάλων) at 56 Karditsis St, 421 31 Trikala, Greece. Tel: +30 2431 350 100."
+    }
+  },
+  {
+    "id": "eu-gr-moh-karditsa-general-hospital",
+    "regionDistrict": "Karditsa, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 39.351696,
+    "lng": 21.905293,
+    "name": {
+      "en": "Karditsa General Hospital (Γ.Ν. Καρδίτσας)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2441 351 200",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Terma Tavropou, 431 00 Karditsa, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (5th YPE Thessaly & Central Greece)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Karditsa General Hospital (Γ.Ν. Καρδίτσας) at Terma Tavropou, 431 00 Karditsa, Greece. Tel: +30 2441 351 200."
+    }
+  },
+  {
+    "id": "eu-gr-moh-lamia-general-hospital",
+    "regionDistrict": "Lamia, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.928633,
+    "lng": 22.423461,
+    "name": {
+      "en": "Lamia General Hospital (Γ.Ν. Λαμίας)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2231 356 000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Terma Papasiopoulou, 351 00 Lamia, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (5th YPE Thessaly & Central Greece)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Lamia General Hospital (Γ.Ν. Λαμίας) at Terma Papasiopoulou, 351 00 Lamia, Greece. Tel: +30 2231 356 000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-chalkida-general-hospital",
+    "regionDistrict": "Chalkida, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.460157,
+    "lng": 23.616946,
+    "name": {
+      "en": "Chalkida General Hospital (Γ.Ν. Χαλκίδας)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2221 355 700",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Thesi Vathrovouni, 341 00 Chalkida, Evia, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (5th YPE Thessaly & Central Greece)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Chalkida General Hospital (Γ.Ν. Χαλκίδας) at Thesi Vathrovouni, 341 00 Chalkida, Evia, Greece. Tel: +30 2221 355 700."
+    }
+  },
+  {
+    "id": "eu-gr-moh-livadeia-general-hospital",
+    "regionDistrict": "Livadeia, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.446257,
+    "lng": 22.882925,
+    "name": {
+      "en": "Livadeia General Hospital (Γ.Ν. Λιβαδειάς)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2261 350 400",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Terma Agiou Vlasiou, 321 31 Livadeia, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Department (5th YPE)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Livadeia General Hospital (Γ.Ν. Λιβαδειάς) at Terma Agiou Vlasiou, 321 31 Livadeia, Greece. Tel: +30 2261 350 400."
+    }
+  },
+  {
+    "id": "eu-gr-moh-university-general-hospital-of-patras-rio",
+    "regionDistrict": "Patras, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.294987,
+    "lng": 21.794785,
+    "name": {
+      "en": "University General Hospital of Patras Rio (Π.Γ.Ν. Πατρών)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 261 360 3000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Rio, 265 04 Patras, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY University Hospital with OB/GYN Clinic & NICU (6th YPE)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "University General Hospital of Patras Rio (Π.Γ.Ν. Πατρών) at Rio, 265 04 Patras, Greece. Tel: +30 261 360 3000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-patras-general-hospital-agios-andreas",
+    "regionDistrict": "Patras, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.234697,
+    "lng": 21.747875,
+    "name": {
+      "en": "Patras General Hospital Agios Andreas (Γ.Ν. Πατρών Άγιος Ανδρέας)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 261 360 1000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "37 Kalavryton St, 263 35 Patras, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Department (6th YPE)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Patras General Hospital Agios Andreas (Γ.Ν. Πατρών Άγιος Ανδρέας) at 37 Kalavryton St, 263 35 Patras, Greece. Tel: +30 261 360 1000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-university-general-hospital-of-ioannina",
+    "regionDistrict": "Ioannina, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 39.621602,
+    "lng": 20.841225,
+    "name": {
+      "en": "University General Hospital of Ioannina (Π.Γ.Ν. Ιωαννίνων)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2651 099 111",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Stavros Niarchos Ave, 455 00 Ioannina, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY University Hospital with OB/GYN Clinic & NICU (6th YPE)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "University General Hospital of Ioannina (Π.Γ.Ν. Ιωαννίνων) at Stavros Niarchos Ave, 455 00 Ioannina, Greece. Tel: +30 2651 099 111."
+    }
+  },
+  {
+    "id": "eu-gr-moh-ioannina-general-hospital-g-chatzikosta",
+    "regionDistrict": "Ioannina, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 39.681869,
+    "lng": 20.826167,
+    "name": {
+      "en": "Ioannina General Hospital G. Chatzikosta (Γ.Ν. Ιωαννίνων Χατζηκώστα)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2651 366 111",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Makrygianni Ave, 454 45 Ioannina, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with Gynecology Clinic (6th YPE)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Ioannina General Hospital G. Chatzikosta (Γ.Ν. Ιωαννίνων Χατζηκώστα) at Makrygianni Ave, 454 45 Ioannina, Greece. Tel: +30 2651 366 111."
+    }
+  },
+  {
+    "id": "eu-gr-moh-kalamata-general-hospital-of-messinia",
+    "regionDistrict": "Kalamata, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 37.068107,
+    "lng": 22.061208,
+    "name": {
+      "en": "Kalamata General Hospital of Messinia (Γ.Ν. Καλαμάτας)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2721 363 000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Antikalamos, 241 00 Kalamata, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (6th YPE)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Kalamata General Hospital of Messinia (Γ.Ν. Καλαμάτας) at Antikalamos, 241 00 Kalamata, Greece. Tel: +30 2721 363 000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-tripoli-panarkadiko-general-hospital",
+    "regionDistrict": "Tripoli, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 37.512143,
+    "lng": 22.362953,
+    "name": {
+      "en": "Tripoli Panarkadiko General Hospital (Παναρκαδικό Γ.Ν. Τρίπολης)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 271 360 1700",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Terma Erythrou Stavrou, 221 00 Tripoli, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (6th YPE)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Tripoli Panarkadiko General Hospital (Παναρκαδικό Γ.Ν. Τρίπολης) at Terma Erythrou Stavrou, 221 00 Tripoli, Greece. Tel: +30 271 360 1700."
+    }
+  },
+  {
+    "id": "eu-gr-moh-corinth-general-hospital",
+    "regionDistrict": "Corinth, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 37.940159,
+    "lng": 22.949371,
+    "name": {
+      "en": "Corinth General Hospital (Γ.Ν. Κορίνθου)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2741 361 400",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "53 Athinon Ave, 201 00 Corinth, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (6th YPE)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Corinth General Hospital (Γ.Ν. Κορίνθου) at 53 Athinon Ave, 201 00 Corinth, Greece. Tel: +30 2741 361 400."
+    }
+  },
+  {
+    "id": "eu-gr-moh-argos-general-hospital-of-argolida",
+    "regionDistrict": "Argos, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 37.643507,
+    "lng": 22.728054,
+    "name": {
+      "en": "Argos General Hospital of Argolida (Γ.Ν. Άργους)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2751 360 100",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "191 Korinthou St, 212 31 Argos, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Department (6th YPE)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Argos General Hospital of Argolida (Γ.Ν. Άργους) at 191 Korinthou St, 212 31 Argos, Greece. Tel: +30 2751 360 100."
+    }
+  },
+  {
+    "id": "eu-gr-moh-sparta-general-hospital-of-lakonia",
+    "regionDistrict": "Sparta, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 37.087268,
+    "lng": 22.419828,
+    "name": {
+      "en": "Sparta General Hospital of Lakonia (Γ.Ν. Σπάρτης)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2731 028 671",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "231 00 Sparta, Lakonia, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (6th YPE)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Sparta General Hospital of Lakonia (Γ.Ν. Σπάρτης) at 231 00 Sparta, Lakonia, Greece. Tel: +30 2731 028 671."
+    }
+  },
+  {
+    "id": "eu-gr-moh-pyrgos-general-hospital-of-ilia",
+    "regionDistrict": "Pyrgos, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 37.683301,
+    "lng": 21.423631,
+    "name": {
+      "en": "Pyrgos General Hospital of Ilia (Γ.Ν. Πύργου)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2621 361 100",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Syntriada, 271 31 Pyrgos, Ilia, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (6th YPE)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Pyrgos General Hospital of Ilia (Γ.Ν. Πύργου) at Syntriada, 271 31 Pyrgos, Ilia, Greece. Tel: +30 2621 361 100."
+    }
+  },
+  {
+    "id": "eu-gr-moh-corfu-general-hospital",
+    "regionDistrict": "Corfu, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 39.643628,
+    "lng": 19.850804,
+    "name": {
+      "en": "Corfu General Hospital (Γ.Ν. Κέρκυρας)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2661 360 400",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Kontokali, 491 00 Corfu, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public Ionian Island Hospital with OB/GYN Clinic (6th YPE)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Corfu General Hospital (Γ.Ν. Κέρκυρας) at Kontokali, 491 00 Corfu, Greece. Tel: +30 2661 360 400."
+    }
+  },
+  {
+    "id": "eu-gr-moh-kefalonia-general-hospital",
+    "regionDistrict": "Argostoli, Kefalonia, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.169772,
+    "lng": 20.492111,
+    "name": {
+      "en": "Kefalonia General Hospital (Γ.Ν. Κεφαλληνίας)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2671 361 100",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "17 Souidias St, 281 00 Argostoli, Kefalonia, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public Ionian Island Hospital with OB/GYN Clinic (6th YPE)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Kefalonia General Hospital (Γ.Ν. Κεφαλληνίας) at 17 Souidias St, 281 00 Argostoli, Kefalonia, Greece. Tel: +30 2671 361 100."
+    }
+  },
+  {
+    "id": "eu-gr-moh-zakynthos-general-hospital-agios-dionysios",
+    "regionDistrict": "Zakynthos, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 37.78439,
+    "lng": 20.875843,
+    "name": {
+      "en": "Zakynthos General Hospital Agios Dionysios (Γ.Ν. Ζακύνθου)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2695 360 500",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Gaitani, 291 00 Zakynthos, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public Ionian Island Hospital with OB/GYN Clinic (6th YPE)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Zakynthos General Hospital Agios Dionysios (Γ.Ν. Ζακύνθου) at Gaitani, 291 00 Zakynthos, Greece. Tel: +30 2695 360 500."
+    }
+  },
+  {
+    "id": "eu-gr-moh-agrinio-general-hospital",
+    "regionDistrict": "Agrinio, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.590036,
+    "lng": 21.417331,
+    "name": {
+      "en": "Agrinio General Hospital (Γ.Ν. Αγρινίου)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2641 361 100",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "301 31 Agrinio, Aitoloakarnania, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (6th YPE)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Agrinio General Hospital (Γ.Ν. Αγρινίου) at 301 31 Agrinio, Aitoloakarnania, Greece. Tel: +30 2641 361 100."
+    }
+  },
+  {
+    "id": "eu-gr-moh-arta-general-hospital",
+    "regionDistrict": "Arta, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 39.147739,
+    "lng": 20.99463,
+    "name": {
+      "en": "Arta General Hospital (Γ.Ν. Άρτας)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2681 361 444",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Lofos Peranthis, 471 32 Arta, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (6th YPE)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Arta General Hospital (Γ.Ν. Άρτας) at Lofos Peranthis, 471 32 Arta, Greece. Tel: +30 2681 361 444."
+    }
+  },
+  {
+    "id": "eu-gr-moh-preveza-general-hospital",
+    "regionDistrict": "Preveza, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.965321,
+    "lng": 20.753818,
+    "name": {
+      "en": "Preveza General Hospital (Γ.Ν. Πρέβεζας)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2682 361 390",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "2 Selefkias St, 481 00 Preveza, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (6th YPE)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Preveza General Hospital (Γ.Ν. Πρέβεζας) at 2 Selefkias St, 481 00 Preveza, Greece. Tel: +30 2682 361 390."
+    }
+  },
+  {
+    "id": "eu-gr-moh-lefkada-general-hospital",
+    "regionDistrict": "Lefkada, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.826096,
+    "lng": 20.697242,
+    "name": {
+      "en": "Lefkada General Hospital (Γ.Ν. Λευκάδας)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2645 360 200",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Filosofon St, 311 00 Lefkada, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public Ionian Island Hospital with OB/GYN Clinic (6th YPE)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Lefkada General Hospital (Γ.Ν. Λευκάδας) at Filosofon St, 311 00 Lefkada, Greece. Tel: +30 2645 360 200."
+    }
+  },
+  {
+    "id": "eu-gr-moh-university-general-hospital-of-heraklion-pagni",
+    "regionDistrict": "Heraklion, Crete, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 35.303897,
+    "lng": 25.083408,
+    "name": {
+      "en": "University General Hospital of Heraklion PAGNI (ΠΑΓΝΗ)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 281 340 2111",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Voutes-Stavrakia Junction, 711 10 Heraklion, Crete, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY University Hospital with OB/GYN Clinic & NICU (7th YPE Crete)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "University General Hospital of Heraklion PAGNI (ΠΑΓΝΗ) at Voutes-Stavrakia Junction, 711 10 Heraklion, Crete, Greece. Tel: +30 281 340 2111."
+    }
+  },
+  {
+    "id": "eu-gr-moh-venizeleio-pananeio-general-hospital-of-heraklio",
+    "regionDistrict": "Heraklion, Crete, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 35.306127,
+    "lng": 25.15603,
+    "name": {
+      "en": "Venizeleio-Pananeio General Hospital of Heraklion (Γ.Ν.Η. Βενιζέλειο)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 281 340 8000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Knossou Ave, 714 09 Heraklion, Crete, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (7th YPE Crete)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Venizeleio-Pananeio General Hospital of Heraklion (Γ.Ν.Η. Βενιζέλειο) at Knossou Ave, 714 09 Heraklion, Crete, Greece. Tel: +30 281 340 8000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-chania-general-hospital-agios-georgios",
+    "regionDistrict": "Chania, Crete, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 35.478925,
+    "lng": 24.016354,
+    "name": {
+      "en": "Chania General Hospital Agios Georgios (Γ.Ν. Χανίων)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2821 342 000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Mournies, 733 00 Chania, Crete, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (7th YPE Crete)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Chania General Hospital Agios Georgios (Γ.Ν. Χανίων) at Mournies, 733 00 Chania, Crete, Greece. Tel: +30 2821 342 000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-rethymno-general-hospital",
+    "regionDistrict": "Rethymno, Crete, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 35.365123,
+    "lng": 24.471449,
+    "name": {
+      "en": "Rethymno General Hospital (Γ.Ν. Ρεθύμνου)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2831 342 100",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "17 Trantalidou St, 741 00 Rethymno, Crete, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (7th YPE Crete)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Rethymno General Hospital (Γ.Ν. Ρεθύμνου) at 17 Trantalidou St, 741 00 Rethymno, Crete, Greece. Tel: +30 2831 342 100."
+    }
+  },
+  {
+    "id": "eu-gr-moh-agios-nikolaos-general-hospital-of-lasithi",
+    "regionDistrict": "Agios Nikolaos, Crete, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 35.194344,
+    "lng": 25.713557,
+    "name": {
+      "en": "Agios Nikolaos General Hospital of Lasithi (Γ.Ν. Αγίου Νικολάου)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 2841 343 000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Konstantinou Palaiologou & Knossou, 721 00 Agios Nikolaos, Crete, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: ESY Public General Hospital with OB/GYN Clinic (7th YPE Crete)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Agios Nikolaos General Hospital of Lasithi (Γ.Ν. Αγίου Νικολάου) at Konstantinou Palaiologou & Knossou, 721 00 Agios Nikolaos, Crete, Greece. Tel: +30 2841 343 000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-iaso-maternity-general-hospital",
+    "regionDistrict": "Marousi, Athens, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.0294,
+    "lng": 23.8078,
+    "name": {
+      "en": "IASO Maternity & General Hospital (ΙΑΣΩ)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 210 618 4000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "37-39 Kifisias Ave, Marousi, 151 23 Athens, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: Private Maternity, Gynecology & NICU Hospital (Athens)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "IASO Maternity & General Hospital (ΙΑΣΩ) at 37-39 Kifisias Ave, Marousi, 151 23 Athens, Greece. Tel: +30 210 618 4000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-mitera-maternity-gynecology-children-s-hospital",
+    "regionDistrict": "Marousi, Athens, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.029016,
+    "lng": 23.789122,
+    "name": {
+      "en": "MITERA Maternity, Gynecology & Children's Hospital (ΜΗΤΕΡΑ)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 210 686 9000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "6 Erythrou Stavrou St & Kifisias Ave, Marousi, 151 23 Athens, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: Private Maternity, Gynecology & Pediatric Hospital (HHG Group, Athens)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "MITERA Maternity, Gynecology & Children's Hospital (ΜΗΤΕΡΑ) at 6 Erythrou Stavrou St & Kifisias Ave, Marousi, 151 23 Athens, Greece. Tel: +30 210 686 9000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-rea-maternity-gynecology-hospital",
+    "regionDistrict": "Palaio Faliro, Athens, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 37.9409,
+    "lng": 23.6925,
+    "name": {
+      "en": "REA Maternity & Gynecology Hospital (ΡΕΑ)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 210 949 5000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "383 Syggrou Ave & 17 Pentelis St, Palaio Faliro, 175 64 Athens, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: Private Maternity, Gynecology & NICU Hospital (Athens)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "REA Maternity & Gynecology Hospital (ΡΕΑ) at 383 Syggrou Ave & 17 Pentelis St, Palaio Faliro, 175 64 Athens, Greece. Tel: +30 210 949 5000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-leto-general-maternity-gynecology-hospital",
+    "regionDistrict": "Athens, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 37.998711,
+    "lng": 23.767541,
+    "name": {
+      "en": "LETO General, Maternity & Gynecology Hospital (ΛΗΤΩ)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 210 690 2000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "7-13 Mouson St, Ampelokipoi, 115 24 Athens, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: Private Maternity & Gynecology Hospital (HHG Group, Athens)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "LETO General, Maternity & Gynecology Hospital (ΛΗΤΩ) at 7-13 Mouson St, Ampelokipoi, 115 24 Athens, Greece. Tel: +30 210 690 2000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-gaia-maternity-gynecology-clinic",
+    "regionDistrict": "Marousi, Athens, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.043205,
+    "lng": 23.805642,
+    "name": {
+      "en": "GAIA Maternity & Gynecology Clinic (ΓΑΙΑ / Ιατρικό Αθηνών)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 210 699 1000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "9 Distomou St, Marousi, 151 25 Athens, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: Private Maternity & Gynecology Clinic (Athens Medical Group)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "GAIA Maternity & Gynecology Clinic (ΓΑΙΑ / Ιατρικό Αθηνών) at 9 Distomou St, Marousi, 151 25 Athens, Greece. Tel: +30 210 699 1000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-euroclinic-athens",
+    "regionDistrict": "Athens, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 37.986366,
+    "lng": 23.758458,
+    "name": {
+      "en": "Euroclinic Athens (Ευρωκλινική Αθηνών)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 210 641 6600",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "7-9 Athanasiadou St, 115 21 Athens, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: Private General Hospital with Gynecology Department (Athens)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Euroclinic Athens (Ευρωκλινική Αθηνών) at 7-9 Athanasiadou St, 115 21 Athens, Greece. Tel: +30 210 641 6600."
+    }
+  },
+  {
+    "id": "eu-gr-moh-genesis-maternity-gynecology-hospital",
+    "regionDistrict": "Thessaloniki, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 40.605008,
+    "lng": 23.003785,
+    "name": {
+      "en": "Genesis Maternity & Gynecology Hospital (ΓΕΝΕΣΙΣ Θεσσαλονίκης)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 231 098 4000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Terma 17is Noemvri, Pylaia, 555 35 Thessaloniki, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: Private Maternity, Gynecology & Surgical Hospital (Thessaloniki)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Genesis Maternity & Gynecology Hospital (ΓΕΝΕΣΙΣ Θεσσαλονίκης) at Terma 17is Noemvri, Pylaia, 555 35 Thessaloniki, Greece. Tel: +30 231 098 4000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-interbalkan-medical-center",
+    "regionDistrict": "Thessaloniki, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 40.547495,
+    "lng": 22.987605,
+    "name": {
+      "en": "Interbalkan Medical Center (Ιατρικό Διαβαλκανικό Θεσσαλονίκης)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 231 040 0000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "10 Asklipiou St, Pylaia, 570 01 Thessaloniki, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: Private General & Maternity Hospital (Athens Medical Group, Thessaloniki)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Interbalkan Medical Center (Ιατρικό Διαβαλκανικό Θεσσαλονίκης) at 10 Asklipiou St, Pylaia, 570 01 Thessaloniki, Greece. Tel: +30 231 040 0000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-iaso-thessalias",
+    "regionDistrict": "Larissa, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 39.58768,
+    "lng": 22.46905,
+    "name": {
+      "en": "IASO Thessalias (ΙΑΣΩ Θεσσαλίας)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 241 099 6000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "8th km Old National Rd Larissa-Athens, 415 00 Larissa, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: Private General & Maternity Hospital (Larissa, Thessaly)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "IASO Thessalias (ΙΑΣΩ Θεσσαλίας) at 8th km Old National Rd Larissa-Athens, 415 00 Larissa, Greece. Tel: +30 241 099 6000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-olympion-general-clinic",
+    "regionDistrict": "Patras, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.26355,
+    "lng": 21.759535,
+    "name": {
+      "en": "Olympion General Clinic (Ολύμπιον Θεραπευτήριο)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 261 046 4000",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "Volou & Meilichou St, Kato Sychaina, 264 43 Patras, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: Private General Hospital with OB/GYN Department (Patras)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Olympion General Clinic (Ολύμπιον Θεραπευτήριο) at Volou & Meilichou St, Kato Sychaina, 264 43 Patras, Greece. Tel: +30 261 046 4000."
+    }
+  },
+  {
+    "id": "eu-gr-moh-creta-interclinic-mitera-crete",
+    "regionDistrict": "Heraklion, Crete, Greece",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 35.335143,
+    "lng": 25.120646,
+    "name": {
+      "en": "Creta InterClinic / Mitera Crete (Μητέρα Κρήτης)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+30 281 037 3800",
+    "emergencyHotline": "112 / 166 (EKAB Ambulance) / 15900 (SOS Women's Crisis Line)",
+    "address": {
+      "en": "63 Minoos Ave, 713 04 Heraklion, Crete, Greece"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Greece Ministry of Health & EOPYY: Private General & Gynecology Hospital (HHG Group, Heraklion)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Creta InterClinic / Mitera Crete (Μητέρα Κρήτης) at 63 Minoos Ave, 713 04 Heraklion, Crete, Greece. Tel: +30 281 037 3800."
     }
   }
 ];

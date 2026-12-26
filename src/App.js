@@ -20,7 +20,7 @@ import {
   isRtlLanguage,
   cleanBackLabel
 } from './data/translations.js?v=445';
-import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=453';
+import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=455';
 import { AGE_SPECIFIC_ISSUES, getEducationTopicIssues } from './data/healthContent.js?v=429';
 import { fetchLiveCentersNearPoint, isInvalidFacilityName } from './data/liveOverpassDiscovery.js?v=446';
 import { getImmediateCrisisInfoForArea, getRegionalEmergencyNumberForClinic } from './data/emergencyHotlinesByArea.js?v=437';
@@ -2029,7 +2029,11 @@ export default function App() {
       }).addTo(lg);
 
       const cName = getCleanClinicTitleAndPhone(clinic).cleanTitle;
-      pinMarker.bindTooltip(`${cName}`, { direction: 'top', offset: [0, -Math.max(8, anchorPx + 2)] });
+      const safeNameHtml = cName.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      const tooltipHtml = isWomensHealthFacility(clinic)
+        ? `<span style="display:inline-flex;align-items:center;gap:5px;"><span>${safeNameHtml}</span><svg viewBox="30.5 2.5 14.8 27.0" width="8.5" height="15" style="display:inline-block;flex-shrink:0;overflow:visible;" aria-hidden="true"><path d="${PREGNANT_WOMAN_SVG_PATH}" fill="#9F133A" fill-rule="evenodd"/></svg></span>`
+        : safeNameHtml;
+      pinMarker.bindTooltip(tooltipHtml, { direction: 'top', offset: [0, -Math.max(8, anchorPx + 2)] });
 
       pinMarker.on('click', () => {
         setSelectedClinic(clinic);
@@ -2738,7 +2742,7 @@ export default function App() {
                       'h3',
                       { className: 'text-base sm:text-lg font-extrabold leading-snug', style: { color: '#9F133A'} },
                       cleanTitle,
-                      hasWomensHealthInTitle(selectedClinic) &&
+                      (hasWomensHealthInTitle(selectedClinic) || Boolean(selectedClinic.offersObgyn)) &&
                         renderMaroonPregnantIcon(18, { marginInlineStart: '6px', verticalAlign: 'text-bottom' })
                     )
                   ),

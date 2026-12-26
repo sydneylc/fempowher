@@ -356,7 +356,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.33409,
     "lng": -71.0769,
     "name": {
-      "en": "Rosie’s Place (Women’s Sanctuary & Shelter, Boston)"
+      "en": "Rosie’s Place"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -383,7 +383,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.30989,
     "lng": -71.08262,
     "name": {
-      "en": "Casa Myrna (Domestic Violence Shelters & SafeLink 24/7 Statewide Hotline)"
+      "en": "Casa Myrna"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -626,7 +626,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 41.6356,
     "lng": -70.9289,
     "name": {
-      "en": "The Women’s Center (Domestic Abuse & Crisis Treatment Center, New Bedford)"
+      "en": "The Women’s Center"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -869,7 +869,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -33.4312,
     "lng": -70.6484,
     "name": {
-      "en": "Hospital Clínico San Borja Arriarán (Maternidad & Ginecología)"
+      "en": "Hospital Clínico San Borja Arriarán"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -887,7 +887,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Av. Santa Rosa 1234, Santiago, Región Metropolitana, Chile."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "latam-dir-hosp-2",
@@ -896,7 +897,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -33.4584,
     "lng": -70.6212,
     "name": {
-      "en": "Hospital Dr. Luis Tisné Brousse (Maternidad Cordillera Oriente)"
+      "en": "Hospital Dr. Luis Tisné Brousse"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -914,7 +915,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Av. Las Torres 5150, Peñalolén, Santiago, Región Metropolitana, Chile."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "latam-dir-safe-9",
@@ -1307,7 +1309,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 4.6218,
     "lng": -74.0692,
     "name": {
-      "en": "Clínica Profamilia Bogotá Piloto (Salud Sexual y Reproductiva)"
+      "en": "Clínica Profamilia Bogotá Piloto"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -1325,7 +1327,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Calle 34 # 14-52, Teusaquillo, Bogotá 110311, Colombia."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "latam-dir-hosp-7",
@@ -2949,7 +2952,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -12.0528,
     "lng": -77.0224,
     "name": {
-      "en": "Instituto Nacional Materno Perinatal (Maternidad de Lima)"
+      "en": "Instituto Nacional Materno Perinatal"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -2967,7 +2970,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Jr. Santa Rosa 941, Cercado de Lima, Lima 15001, Peru."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "peru-minsa-hosp-2",
@@ -31801,7 +31805,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 45.7567,
     "lng": 126.6424,
     "name": {
-      "en": "Harbin Red Cross Central Hospital (Maternity & OB/GYN)"
+      "en": "Harbin Red Cross Central Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -31819,7 +31823,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Harbin Red Cross Central Hospital (Maternity & OB/GYN)) serving Harbin, Heilongjiang, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-hosp-817-u2",
@@ -34798,7 +34803,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 36.6171,
     "lng": 101.7782,
     "name": {
-      "en": "Qinghai Red Cross Hospital (OB/GYN)"
+      "en": "Qinghai Red Cross Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -34816,7 +34821,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Qinghai Red Cross Hospital (OB/GYN)) serving Xining, Qinghai, China. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "china-hosp-863-u2",
@@ -58371,7 +58377,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 5.305,
     "lng": -3.9993,
     "name": {
-      "en": "Polyclinique PISAM (Maternité & Gynécologie Abidjan)"
+      "en": "Polyclinique PISAM"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -58389,7 +58395,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Polyclinique PISAM (Maternité & Gynécologie Abidjan)) serving Abidjan (Treichville, Yopougon & Angré), Côte d’Ivoire. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "civ-safe-1538",
@@ -60963,7 +60970,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 6.4969,
     "lng": 2.6289,
     "name": {
-      "en": "CHUD-OP, Centre Hospitalier Universitaire Départemental de l’Ouémé et du Plateau (Maternité Porto-Novo)"
+      "en": "CHUD-OP, Centre Hospitalier Universitaire Départemental de l’Ouémé et du Plateau"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -60981,7 +60988,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Zone/Departmental Hospital serving Porto-Novo, Ouémé Department (Capital), Benin. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ben-safe-1654",
@@ -61638,7 +61646,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 9.3372,
     "lng": 2.6303,
     "name": {
-      "en": "CHUD-B/A, Centre Hospitalier Universitaire Départemental du Borgou et de l’Alibori (Maternité Parakou)"
+      "en": "CHUD-B/A, Centre Hospitalier Universitaire Départemental du Borgou et de l’Alibori"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -61656,7 +61664,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Maternity & Zone/Departmental Hospital serving Parakou, Borgou Department (Northern Benin), Benin. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "ben-safe-1663",
@@ -65985,7 +65994,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -4.2767,
     "lng": 15.2662,
     "name": {
-      "en": "CHU de Brazzaville (Maternité)"
+      "en": "CHU de Brazzaville"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -66003,7 +66012,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (CHU de Brazzaville (Maternité)) serving Brazzaville & Pointe-Noire, Republic of the Congo. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1772-u2",
@@ -68280,7 +68290,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 41.7099,
     "lng": 44.793,
     "name": {
-      "en": "Chachava Clinic (Obstetrics & Gynecology Institute)"
+      "en": "Chachava Clinic"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -68298,7 +68308,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Chachava Clinic (Obstetrics & Gynecology Institute)) serving Tbilisi, Georgia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-hosp-1797-u2",
@@ -70225,7 +70236,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 14.6203,
     "lng": -90.5561,
     "name": {
-      "en": "Hospital Roosevelt, Departamento de Ginecología y Obstetricia (Maternidad Guatemala)"
+      "en": "Hospital Roosevelt, Departamento de Ginecología y Obstetricia"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -70243,7 +70254,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving Guatemala City, Guatemala. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1817",
@@ -70549,7 +70561,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 9.9225,
     "lng": -84.0819,
     "name": {
-      "en": "Hospital de las Mujeres Dr. Adolfo Carit Eva (Maternidad Carit, San José)"
+      "en": "Hospital de las Mujeres Dr. Adolfo Carit Eva"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -70567,7 +70579,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "National Women’s & Maternity Hospital serving San José, Costa Rica. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "lila-safe-1821",
@@ -76898,7 +76911,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -7.1195,
     "lng": -34.845,
     "name": {
-      "en": "Instituto Cândida Vargas (Maternidade João Pessoa)"
+      "en": "Instituto Cândida Vargas"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -76916,7 +76929,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Instituto Cândida Vargas (Maternidade João Pessoa)) serving João Pessoa & Campina Grande, PB, Brazil. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-hosp-3016-u2",
@@ -78761,7 +78775,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 10.9685,
     "lng": -74.7813,
     "name": {
-      "en": "Hospital Niño Jesús de Barranquilla (Maternidad)"
+      "en": "Hospital Niño Jesús de Barranquilla"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -78779,7 +78793,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Hospital Niño Jesús de Barranquilla (Maternidad)) serving Barranquilla, Cartagena & Santa Marta (Caribbean Coast), Colombia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "sam-hosp-3038-u2",
@@ -83729,7 +83744,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 39.7428,
     "lng": -104.9733,
     "name": {
-      "en": "SafeHouse Denver (Domestic Violence Emergency Shelter & Counseling)"
+      "en": "SafeHouse Denver"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -84209,7 +84224,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 27.9469,
     "lng": -82.4708,
     "name": {
-      "en": "The Spring of Tampa Bay (Domestic Violence Safe Shelter, Tampa)"
+      "en": "The Spring of Tampa Bay"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -85919,7 +85934,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 30.2375,
     "lng": -92.0369,
     "name": {
-      "en": "Faith House of Acadiana (Domestic Violence Crisis Shelter, Lafayette)"
+      "en": "Faith House of Acadiana"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -86045,7 +86060,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.6589,
     "lng": -70.2533,
     "name": {
-      "en": "Through These Doors (Domestic Violence Resource Center, Portland)"
+      "en": "Through These Doors"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -87044,7 +87059,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 41.2892,
     "lng": -95.9997,
     "name": {
-      "en": "Catholic Charities, The Shelter (Domestic Violence Safe Haven Omaha)"
+      "en": "Catholic Charities, The Shelter"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -87635,7 +87650,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 35.0889,
     "lng": -106.6347,
     "name": {
-      "en": "S.A.F.E. House (Domestic Violence Sanctuary, Albuquerque)"
+      "en": "S.A.F.E. House"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -88355,7 +88370,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 41.5028,
     "lng": -81.6213,
     "name": {
-      "en": "Cleveland Clinic (Obstetrics & Gynecology Institute)"
+      "en": "Cleveland Clinic"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -88379,7 +88394,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Family Birthing Services, Fetal Care Center & High-Risk Maternal-Fetal Medicine",
         "Comprehensive Gynecology, Endometriosis & Fibroid Center"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4048-u2",
@@ -88421,7 +88437,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 39.9942,
     "lng": -83.0183,
     "name": {
-      "en": "The Ohio State University Wexner Medical Center (Maternity Center, Columbus)"
+      "en": "The Ohio State University Wexner Medical Center"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -88445,7 +88461,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Labor & Delivery, High-Risk Maternal-Fetal Medicine & Level III NICU",
         "Department of Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4048-u4",
@@ -88814,7 +88831,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 45.5625,
     "lng": -122.6744,
     "name": {
-      "en": "Bradley Angle & Raphael House of Portland (Domestic Violence Shelters)"
+      "en": "Bradley Angle & Raphael House of Portland"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -88994,7 +89011,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 41.8345,
     "lng": -71.4243,
     "name": {
-      "en": "Sojourner House (Domestic Violence & Sexual Assault Safe Shelter, Providence)"
+      "en": "Sojourner House"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -89441,7 +89458,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 35.9628,
     "lng": -83.9219,
     "name": {
-      "en": "YWCA Knoxville & the Tennessee Valley (Domestic Violence & Housing Services)"
+      "en": "YWCA Knoxville & the Tennessee Valley"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -89894,7 +89911,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 40.7716,
     "lng": -111.838,
     "name": {
-      "en": "University of Utah Hospital (Maternal & Newborn Care)"
+      "en": "University of Utah Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -89918,7 +89935,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Labor & Delivery, High-Risk Maternal-Fetal Medicine & Level III NICU",
         "Department of Obstetrics and Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4059-u2",
@@ -89987,7 +90005,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 40.6122,
     "lng": -111.9392,
     "name": {
-      "en": "South Valley Services (Domestic Violence Shelter, West Jordan)"
+      "en": "South Valley Services"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -90014,7 +90032,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 44.4795,
     "lng": -73.1958,
     "name": {
-      "en": "University of Vermont Medical Center (Birthing Center, Burlington)"
+      "en": "University of Vermont Medical Center"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -90038,7 +90056,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Birthing Center, High-Risk Maternal-Fetal Medicine, Nurse-Midwifery & Level III NICU",
         "Department of Obstetrics, Gynecology & Reproductive Sciences"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4060-u2",
@@ -90380,7 +90399,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 47.6661,
     "lng": -117.4264,
     "name": {
-      "en": "YWCA Spokane (Domestic Violence Safe Shelter & Family Justice Center)"
+      "en": "YWCA Spokane"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -90473,7 +90492,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 38.4067,
     "lng": -82.4269,
     "name": {
-      "en": "Marshall Health, Cabell Huntington Hospital (Maternity & Perinatal Center)"
+      "en": "Marshall Health, Cabell Huntington Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -90497,7 +90516,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Perinatal Center, Labor & Delivery & Hoops Family Children’s Level III NICU",
         "Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4063",
@@ -90626,7 +90646,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 43.0425,
     "lng": -87.9278,
     "name": {
-      "en": "Aurora Sinai Medical Center (Women’s Health & Birthing Center, Milwaukee)"
+      "en": "Aurora Sinai Medical Center"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -90650,7 +90670,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Birthing Center, Certified Nurse-Midwifery & Level III NICU",
         "Aurora Healing & Advocacy Services (24/7 Sexual Assault & DV Triage)"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-safe-4064",
@@ -90713,7 +90734,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.8492,
     "lng": -106.3149,
     "name": {
-      "en": "Banner Wyoming Medical Center (Maternal & Family Birth Center, Casper)"
+      "en": "Banner Wyoming Medical Center"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -90737,7 +90758,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Family Birth Center, Labor & Delivery & Special Care Nursery",
         "Central Wyoming Obstetrics & Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-hosp-4065-u2",
@@ -90812,7 +90834,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.8606,
     "lng": -106.2719,
     "name": {
-      "en": "Self Help Center (Domestic Violence & Sexual Assault Shelter, Casper)"
+      "en": "Self Help Center"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -91382,7 +91404,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -33.8211,
     "lng": 151.1892,
     "name": {
-      "en": "Royal North Shore Hospital (Maternity & Neonatal ICU)"
+      "en": "Royal North Shore Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -91400,7 +91422,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Royal North Shore Hospital (Maternity & Neonatal ICU)) serving St Leonards & Northern Beaches (North Sydney), NSW, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5003-u2",
@@ -91652,7 +91675,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -33.9195,
     "lng": 150.9288,
     "name": {
-      "en": "Liverpool Hospital (Maternity & Perinatal Center)"
+      "en": "Liverpool Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -91670,7 +91693,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Liverpool Hospital (Maternity & Perinatal Center)) serving Liverpool, Campbelltown & Bankstown (South Western Sydney), NSW, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5005-u2",
@@ -92111,7 +92135,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -33.4214,
     "lng": 151.3396,
     "name": {
-      "en": "Gosford Hospital (Maternity Services)"
+      "en": "Gosford Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -92129,7 +92153,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Gosford Hospital (Maternity Services)) serving Gosford & Wyong (Central Coast), NSW, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5009-u2",
@@ -92516,7 +92541,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -30.3175,
     "lng": 153.0936,
     "name": {
-      "en": "Coffs Harbour Health Campus (Maternity)"
+      "en": "Coffs Harbour Health Campus"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -92534,7 +92559,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Coffs Harbour Health Campus (Maternity)) serving Coffs Harbour, Port Macquarie & Taree (Mid North Coast), NSW, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5012-u2",
@@ -92651,7 +92677,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -31.0736,
     "lng": 150.9261,
     "name": {
-      "en": "Tamworth Rural Referral Hospital (Maternity Unit)"
+      "en": "Tamworth Rural Referral Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -92669,7 +92695,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Tamworth Rural Referral Hospital (Maternity Unit)) serving Tamworth, Armidale & Moree (New England / North West), NSW, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5013-u2",
@@ -92786,7 +92813,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -32.2386,
     "lng": 148.6228,
     "name": {
-      "en": "Dubbo Hospital (Maternity & Perinatal Service)"
+      "en": "Dubbo Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -92804,7 +92831,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Dubbo Hospital (Maternity & Perinatal Service)) serving Dubbo, Orange, Bathurst & Bourke (Western NSW), NSW, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5014-u2",
@@ -92948,7 +92976,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -35.1189,
     "lng": 147.3578,
     "name": {
-      "en": "Wagga Wagga Base Hospital (Maternity)"
+      "en": "Wagga Wagga Base Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -92966,7 +92994,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Wagga Wagga Base Hospital (Maternity)) serving Wagga Wagga, Griffith & Albury (Murrumbidgee / Riverina), NSW, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5015-u2",
@@ -93002,7 +93031,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -35.1164,
     "lng": 147.3603,
     "name": {
-      "en": "Albury Wodonga Health (Maternity)"
+      "en": "Albury Wodonga Health"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -93020,7 +93049,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Albury Wodonga Health (Maternity)) serving Wagga Wagga, Griffith & Albury (Murrumbidgee / Riverina), NSW, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-safe-5015",
@@ -93704,7 +93734,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -37.7567,
     "lng": 144.8183,
     "name": {
-      "en": "Werribee Mercy Hospital (Maternity)"
+      "en": "Werribee Mercy Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -93722,7 +93752,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Werribee Mercy Hospital (Maternity)) serving St Albans, Footscray & Werribee (Western Melbourne), VIC, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-safe-5021",
@@ -94595,7 +94626,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -27.0842,
     "lng": 152.9508,
     "name": {
-      "en": "Caboolture Hospital (Maternity Unit)"
+      "en": "Caboolture Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -94613,7 +94644,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Caboolture Hospital (Maternity Unit)) serving Chermside, Caboolture & Redcliffe (Moreton Bay / Metro North), QLD, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5030-u2",
@@ -94703,7 +94735,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -27.6697,
     "lng": 153.1333,
     "name": {
-      "en": "Logan Hospital (Maternity & Birthing Unit)"
+      "en": "Logan Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -94721,7 +94753,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Logan Hospital (Maternity & Birthing Unit)) serving Logan, Ipswich & Redland (Metro South / West Moreton), QLD, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5031-u2",
@@ -94838,7 +94871,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -27.9597,
     "lng": 153.3814,
     "name": {
-      "en": "Gold Coast University Hospital (Maternity & Newborn Unit)"
+      "en": "Gold Coast University Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -94856,7 +94889,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Gold Coast University Hospital (Maternity & Newborn Unit)) serving Southport (Gold Coast), QLD, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5032-u2",
@@ -94919,7 +94953,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -27.9572,
     "lng": 153.3789,
     "name": {
-      "en": "Domestic Violence Prevention Centre Gold Coast (24/7 Women’s Refuge)"
+      "en": "Domestic Violence Prevention Centre Gold Coast"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -95081,7 +95115,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -27.5694,
     "lng": 151.9469,
     "name": {
-      "en": "Toowoomba Hospital (Maternity Unit)"
+      "en": "Toowoomba Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -95099,7 +95133,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Toowoomba Hospital (Maternity Unit)) serving Toowoomba, Warwick & Stanthorpe (Darling Downs), QLD, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5034-u2",
@@ -95297,7 +95332,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -23.3806,
     "lng": 150.4969,
     "name": {
-      "en": "Rockhampton Hospital (Maternity Unit)"
+      "en": "Rockhampton Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -95315,7 +95350,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Rockhampton Hospital (Maternity Unit)) serving Rockhampton, Gladstone & Emerald (Central Queensland), QLD, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5036-u2",
@@ -95486,7 +95522,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -21.1481,
     "lng": 149.1561,
     "name": {
-      "en": "Mackay Base Hospital (Women’s Health Unit)"
+      "en": "Mackay Base Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -95504,7 +95540,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Mackay Base Hospital (Women’s Health Unit)) serving Mackay & Proserpine (Whitsunday), QLD, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5037-u2",
@@ -95729,7 +95766,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -16.9125,
     "lng": 145.7689,
     "name": {
-      "en": "Cairns Hospital (Maternity & Gynaecology Unit)"
+      "en": "Cairns Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -95747,7 +95784,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Cairns Hospital (Maternity & Gynaecology Unit)) serving Cairns, Innisfail & Atherton (Far North Queensland), QLD, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5039-u2",
@@ -96566,7 +96604,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -31.8881,
     "lng": 116.0197,
     "name": {
-      "en": "Private Hospital (Maternity)"
+      "en": "Private Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -96584,7 +96622,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Private Hospital (Maternity)) serving Midland & Armadale (East Metro Perth), WA, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5045-u3",
@@ -97727,7 +97766,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -37.8136,
     "lng": 140.7681,
     "name": {
-      "en": "Mount Gambier and Districts Health Service (Maternity)"
+      "en": "Mount Gambier and Districts Health Service"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -97745,7 +97784,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Mount Gambier and Districts Health Service (Maternity)) serving Mount Gambier, Berri (Riverland) & Murray Bridge, SA, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5054-u2",
@@ -98348,7 +98388,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -12.3619,
     "lng": 130.8869,
     "name": {
-      "en": "Royal Darwin Hospital (Maternity & Top End Perinatal Service)"
+      "en": "Royal Darwin Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -98366,7 +98406,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Royal Darwin Hospital (Maternity & Top End Perinatal Service)) serving Tiwi (Darwin) & Palmerston, NT, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5059-u2",
@@ -98510,7 +98551,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -14.465,
     "lng": 132.2633,
     "name": {
-      "en": "Katherine Hospital (Maternity)"
+      "en": "Katherine Hospital"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -98528,7 +98569,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital (Katherine Hospital (Maternity)) serving Katherine, Nhulunbuy (East Arnhem Land) & Tennant Creek (Barkly), NT, Australia. Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "aus-hosp-5060-u2",
@@ -98915,7 +98957,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -34.5844,
     "lng": -58.4064,
     "name": {
-      "en": "Hospital General de Agudos Bernardino Rivadavia (Maternidad Peralta Ramos)"
+      "en": "Hospital General de Agudos Bernardino Rivadavia"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -98933,7 +98975,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital in Recoleta, Buenos Aires (CABA), Argentina (Wikipedia List of hospitals in Argentina). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "arg-wiki-hosp-6007",
@@ -99239,7 +99282,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -34.6347,
     "lng": -58.4044,
     "name": {
-      "en": "Hospital Materno Infantil Ramón Sardá (Maternidad Sardá)"
+      "en": "Hospital Materno Infantil Ramón Sardá"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -99257,7 +99300,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital in Parque Patricios, Buenos Aires (CABA), Argentina (Wikipedia List of hospitals in Argentina). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "arg-wiki-hosp-6019",
@@ -99590,7 +99634,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -34.6069,
     "lng": -58.4342,
     "name": {
-      "en": "Hospital Municipal de Oncología María Curie (Ginecología Oncológica)"
+      "en": "Hospital Municipal de Oncología María Curie"
     },
     "categoryBadge": {
       "en": "Hospital"
@@ -99608,7 +99652,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital in Caballito, Buenos Aires (CABA), Argentina (Wikipedia List of hospitals in Argentina). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "arg-wiki-hosp-6033",
@@ -99779,7 +99824,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -34.5958,
     "lng": -58.4022,
     "name": {
-      "en": "Sanatorio Otamendi y Miroli (Maternidad)"
+      "en": "Sanatorio Otamendi y Miroli"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -99797,7 +99842,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital in Recoleta, Buenos Aires (CABA), Argentina (Wikipedia List of hospitals in Argentina). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "arg-wiki-hosp-6045",
@@ -99806,7 +99852,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -34.5764,
     "lng": -58.4067,
     "name": {
-      "en": "Sanatorio Mater Dei (Maternidad)"
+      "en": "Sanatorio Mater Dei"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -99824,7 +99870,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital in Palermo Chico, Buenos Aires (CABA), Argentina (Wikipedia List of hospitals in Argentina). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "arg-wiki-hosp-6046",
@@ -99860,7 +99907,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -34.5997,
     "lng": -58.4056,
     "name": {
-      "en": "Sanatorio Finochietto (Maternidad)"
+      "en": "Sanatorio Finochietto"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -99878,7 +99925,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital in Balvanera, Buenos Aires (CABA), Argentina (Wikipedia List of hospitals in Argentina). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "arg-wiki-hosp-6048",
@@ -100832,7 +100880,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -32.9997,
     "lng": -60.6467,
     "name": {
-      "en": "Hospital Dr. Roque Sáenz Peña (Maternidad Sur Rosario)"
+      "en": "Hospital Dr. Roque Sáenz Peña"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -100850,7 +100898,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Functioning Hospital in Rosario, Provincia de Santa Fe, Argentina (Wikipedia List of hospitals in Argentina). Tap Get Directions for route."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "arg-wiki-hosp-6085",
@@ -125529,7 +125578,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -5.9475,
     "lng": 29.1947,
     "name": {
-      "en": "Hôpital Général de Référence de Kalemie (Maternité & Prise en Charge VBG)"
+      "en": "Hôpital Général de Référence de Kalemie"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -125547,7 +125596,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Avenue de l’Hôpital 1, Ville de Kalemie, Tanganyika."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "drc-tang-kalemie-2",
@@ -127080,7 +127130,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -4.3365,
     "lng": 15.2988,
     "name": {
-      "en": "Hôpital du Cinquantenaire de Kinshasa (Maternité & Gynécologie)"
+      "en": "Hôpital du Cinquantenaire de Kinshasa"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -127098,7 +127148,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Avenue de la Libération, Commune de Kasa-Vubu, Kinshasa."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "drc-wiki-kin-ngaliema",
@@ -127135,7 +127186,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -4.3512,
     "lng": 15.3395,
     "name": {
-      "en": "Hôpital Saint-Joseph de Kinshasa (Maternité & Centre Fistule, Limete)"
+      "en": "Hôpital Saint-Joseph de Kinshasa"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -127154,7 +127205,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     "directionsText": {
       "en": "Avenue de la Foire n° 1811/104, entre la 14ème et 15ème Rue, Limete Résidentiel, Kinshasa."
     },
-    "website": "https://hopitalsaintjosephkinshasa.org"
+    "website": "https://hopitalsaintjosephkinshasa.org",
+    "offersObgyn": true
   },
   {
     "id": "drc-wiki-kin-nganda",
@@ -127163,7 +127215,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -4.3318,
     "lng": 15.2712,
     "name": {
-      "en": "Centre Hospitalier Nganda (Maternité, Gynécologie & Oncologie Féminine, Kintambo, Kinshasa)"
+      "en": "Centre Hospitalier Nganda"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -127181,7 +127233,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Quartier Nganda, Commune de Kintambo, Kinshasa."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "drc-wiki-kin-hj-cmk-bondeko",
@@ -127356,7 +127409,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -11.6645,
     "lng": 27.4882,
     "name": {
-      "en": "Hôpital Provincial Général de Référence Jason Sendwe (Maternité, Lubumbashi)"
+      "en": "Hôpital Provincial Général de Référence Jason Sendwe"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -127374,7 +127427,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Avenue Sendwe, Ville de Lubumbashi, Haut-Katanga."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "drc-wiki-kisantu-saint-luc",
@@ -127492,7 +127546,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -4.2835,
     "lng": 15.2442,
     "name": {
-      "en": "Hôpital de Base de Makélékélé (Maternité, Brazzaville)"
+      "en": "Hôpital de Base de Makélékélé"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -127510,7 +127564,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Avenue Fulbert Youlou, Arrondissement 1 Makélékélé, Brazzaville."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "roc-wiki-pnr-loandjili",
@@ -127519,7 +127574,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -4.7562,
     "lng": 11.8595,
     "name": {
-      "en": "Hôpital Général de Loandjili (Maternité & Gynécologie, Pointe-Noire)"
+      "en": "Hôpital Général de Loandjili"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -127537,7 +127592,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Route Nationale N° 1, Quartier Loandjili, Pointe-Noire, Republic of the Congo."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "roc-wiki-pnr-tie-tie",
@@ -127546,7 +127602,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -4.7885,
     "lng": 11.8842,
     "name": {
-      "en": "Hôpital de Base de Tié-Tié (Maternité, Pointe-Noire)"
+      "en": "Hôpital de Base de Tié-Tié"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -127564,7 +127620,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Arrondissement 3 Tié-Tié, Pointe-Noire, Republic of the Congo."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "roc-wiki-dolisie-hopital",
@@ -127573,7 +127630,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": -4.1983,
     "lng": 12.6666,
     "name": {
-      "en": "Hôpital Général de Dolisie & Hôpital de Base de Dolisie (Maternité, Niari)"
+      "en": "Hôpital Général de Dolisie & Hôpital de Base de Dolisie"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -127591,7 +127648,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Ville de Dolisie, Département du Niari, Republic of the Congo."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "roc-wiki-plateaux-djambala-gamboma-abala",
@@ -127654,7 +127712,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 1.618,
     "lng": 18.0598,
     "name": {
-      "en": "Hôpital de Référence d’Impfondo (Maternité, Département de la Likouala)"
+      "en": "Hôpital de Référence d’Impfondo"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -127672,7 +127730,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Ville d’Impfondo, Département de la Likouala, Republic of the Congo."
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "roc-wiki-pool-bouenza-kinkala-madingou",
@@ -135841,7 +135900,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 14.7561253,
     "lng": -17.3957777,
     "name": {
-      "en": "ACDEV, Action et Développement Sénégal (Reproductive Health & GBV Prevention)"
+      "en": "ACDEV, Action et Développement Sénégal"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -136786,7 +136845,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 41.8344955,
     "lng": -71.4243354,
     "name": {
-      "en": "Sojourner House (Domestic Violence, Sexual Assault & Human Trafficking Shelter, Providence)"
+      "en": "Sojourner House"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -145510,7 +145569,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 38.0319,
     "lng": -78.5006,
     "name": {
-      "en": "UVA Health University Medical Center (Labor & Delivery, Charlottesville)"
+      "en": "UVA Health University Medical Center"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
@@ -145534,7 +145593,8 @@ export const WORLD_CENTERS_DIRECTORY = [
         "Labor & Delivery, High-Risk Maternal-Fetal Medicine, Midwifery & Level IV NICU",
         "Department of Obstetrics and Gynecology"
       ]
-    }
+    },
+    "offersObgyn": true
   },
   {
     "id": "usa-va-sentara-norfolk",
@@ -153875,7 +153935,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.4665,
     "lng": -70.9462,
     "name": {
-      "en": "Lynn Community Health Center (OB/GYN & Women’s Health)"
+      "en": "Lynn Community Health Center"
     },
     "categoryBadge": {
       "en": "Community Health Center & OB/GYN Clinic"
@@ -153965,7 +154025,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.3385,
     "lng": -71.0734,
     "name": {
-      "en": "South End Community Health Center / NeighborHealth (Women’s Health)"
+      "en": "South End Community Health Center / NeighborHealth"
     },
     "categoryBadge": {
       "en": "Community Health Center & OB/GYN Clinic"
@@ -153995,7 +154055,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.3446,
     "lng": -71.0987,
     "name": {
-      "en": "Fenway Health (Gynecology, Obstetrics & Reproductive Health)"
+      "en": "Fenway Health"
     },
     "categoryBadge": {
       "en": "Community Health Center & OB/GYN Clinic"
@@ -154055,7 +154115,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.2901,
     "lng": -71.0714,
     "name": {
-      "en": "Codman Square Health Center (OB/GYN & Women’s Health)"
+      "en": "Codman Square Health Center"
     },
     "categoryBadge": {
       "en": "Community Health Center & OB/GYN Clinic"
@@ -154085,7 +154145,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.3046,
     "lng": -71.0588,
     "name": {
-      "en": "DotHouse Health (Women’s Health & OB/GYN Clinic)"
+      "en": "DotHouse Health"
     },
     "categoryBadge": {
       "en": "Community Health Center & OB/GYN Clinic"
@@ -154115,7 +154175,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.3326,
     "lng": -71.0924,
     "name": {
-      "en": "Whittier Street Health Center (OB/GYN Department)"
+      "en": "Whittier Street Health Center"
     },
     "categoryBadge": {
       "en": "Community Health Center & OB/GYN Clinic"
@@ -154145,7 +154205,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.2712,
     "lng": -71.0933,
     "name": {
-      "en": "Mattapan Community Health Center (Women’s Health)"
+      "en": "Mattapan Community Health Center"
     },
     "categoryBadge": {
       "en": "Community Health Center & OB/GYN Clinic"
@@ -154175,7 +154235,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.3627,
     "lng": -71.1422,
     "name": {
-      "en": "Charles River Community Health (OB/GYN & Women’s Health)"
+      "en": "Charles River Community Health"
     },
     "categoryBadge": {
       "en": "Community Health Center & OB/GYN Clinic"
@@ -154205,7 +154265,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.3077,
     "lng": -71.0699,
     "name": {
-      "en": "Bowdoin Street Health Center (Women’s Health Clinic)"
+      "en": "Bowdoin Street Health Center"
     },
     "categoryBadge": {
       "en": "Community Health Center & OB/GYN Clinic"
@@ -154235,7 +154295,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.3168,
     "lng": -71.0664,
     "name": {
-      "en": "Upham’s Corner Health Center (OB/GYN & Women’s Health)"
+      "en": "Upham’s Corner Health Center"
     },
     "categoryBadge": {
       "en": "Community Health Center & OB/GYN Clinic"
@@ -154265,7 +154325,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.6416,
     "lng": -71.3106,
     "name": {
-      "en": "Lowell Community Health Center (OB/GYN & Family Planning)"
+      "en": "Lowell Community Health Center"
     },
     "categoryBadge": {
       "en": "Community Health Center & OB/GYN Clinic"
@@ -154295,7 +154355,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.7107,
     "lng": -71.1604,
     "name": {
-      "en": "Greater Lawrence Family Health Center (Women’s Health & OB/GYN)"
+      "en": "Greater Lawrence Family Health Center"
     },
     "categoryBadge": {
       "en": "Community Health Center & OB/GYN Clinic"
@@ -154325,7 +154385,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.0837,
     "lng": -71.0195,
     "name": {
-      "en": "Brockton Neighborhood Health Center (OB/GYN Department)"
+      "en": "Brockton Neighborhood Health Center"
     },
     "categoryBadge": {
       "en": "Community Health Center & OB/GYN Clinic"
@@ -154355,7 +154415,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 42.2602,
     "lng": -71.8114,
     "name": {
-      "en": "Family Health Center of Worcester (Maternal & OB/GYN Clinic)"
+      "en": "Family Health Center of Worcester"
     },
     "categoryBadge": {
       "en": "Community Health Center & OB/GYN Clinic"

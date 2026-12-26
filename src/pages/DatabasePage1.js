@@ -546,6 +546,30 @@ export default function DatabasePage1({
         { className: 'w-full space-y-6' },
         [
           {
+            name: 'French Ministry of Health (DREES) & ANS FINESS: Liste des Maternités de France',
+            url: 'https://data.gouv.fr/datasets/la-liste-des-maternites-de-france-de-2000-a-2024',
+            description:
+              'The French Ministry of Health Directorate for Research, Studies, Evaluation and Statistics (DREES) and the National Digital Health Agency (ANS FINESS) publish the official registry of certified maternity hospitals across Metropolitan France and French overseas territories, including Type 1, 2A, 2B, and 3 maternity levels, verified street addresses, phone numbers, and exact geolocation.'
+          },
+          {
+            name: 'German Federal Ministry of Health (BMG): Bundes-Klinik-Atlas',
+            url: 'https://bundes-klinik-atlas.de',
+            description:
+              'The German Federal Ministry of Health (Bundesministerium für Gesundheit) maintains the official Bundes-Klinik-Atlas hospital transparency directory, providing verified nationwide listings, addresses, phone numbers, coordinates, and official clinical department designations for Obstetrics & Gynecology (Frauenheilkunde und Geburtshilfe) across Germany.'
+          },
+          {
+            name: 'Spanish Ministry of Health: REGCESS & Catálogo Nacional de Hospitales (CNH)',
+            url: 'https://www.sanidad.gob.es/estadEstudios/sistInfSanit/centrosServicios/centrosAPUrgExtraH_cnh/Hospitales/home.htm',
+            description:
+              'Spain’s Ministry of Health publishes the Registro General de Centros, Servicios y Establecimientos Sanitarios (REGCESS) and the Catálogo Nacional de Hospitales (CNH), providing official hospital addresses, direct phone numbers, and authorized care units including Obstetrics (U.25), Gynecology (U.26), Midwifery (U.3), and Neonatal Intensive Care (U.23) across Spain, geocoded with Spain’s National Geographic Institute (IGN CartoCiudad).'
+          },
+          {
+            name: 'UK Care Quality Commission (CQC), Public Health Scotland (NHS) & NHS Wales',
+            url: 'https://www.cqc.org.uk/about-us/transparency/using-cqc-data',
+            description:
+              'The UK Care Quality Commission (CQC) HSCA Active Locations open dataset identifies acute hospitals and birth centres in England regulated for Maternity and Midwifery Services, paired with Public Health Scotland (https://www.opendata.nhs.scot) and NHS Wales hospital directories for verified maternity coverage across England, Scotland, and Wales.'
+          },
+          {
             name: 'U.S. Centers for Medicare & Medicaid Services (CMS): Birthing-Friendly Hospitals & Hospital General Information',
             url: 'https://data.cms.gov/provider-data/birthing-friendly-hospitals-and-health-systems',
             description:

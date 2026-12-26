@@ -8,7 +8,7 @@
  */
 
 // Global Women's Safe Havens, Maternity & OB/GYN Hospitals Directory
-// Total Verified Individual Global & Rural Centers: 5625
+// Total Verified Individual Global & Rural Centers: 5665
 export const WORLD_CENTERS_DIRECTORY = [
   {
     "id": "world-hosp-1",
@@ -82280,72 +82280,6 @@ export const WORLD_CENTERS_DIRECTORY = [
     }
   },
   {
-    "id": "usa-hosp-4001",
-    "regionDistrict": "Birmingham, Alabama, USA",
-    "type": "hospital",
-    "lat": 33.5059,
-    "lng": -86.8031,
-    "name": {
-      "en": "UAB Women & Infants Center (University of Alabama at Birmingham Hospital)"
-    },
-    "categoryBadge": {
-      "en": "Women’s / Maternity Facility"
-    },
-    "phone": "+1 205-934-4011",
-    "emergencyHotline": "911 / 1-800-799-SAFE (7233) / 1-833-TLC-MAMA",
-    "address": {
-      "en": "1700 6th Avenue South, Birmingham, AL 35233, United States"
-    },
-    "services": {
-      "en": [
-        "Women’s Health, Maternity & OB/GYN Facility",
-        "Call ahead to confirm current hours, emergency intake, and available services."
-      ]
-    },
-    "directionsText": {
-      "en": "UAB Women & Infants Center (University of Alabama at Birmingham Hospital) at 1700 6th Avenue South, Birmingham, AL 35233, United States."
-    },
-    "pertinentCenters": {
-      "en": [
-        "UAB Women & Infants Center & Regional Neonatal ICU",
-        "24/7 High-Risk Obstetrics, Maternal-Fetal Medicine & Gynecologic Oncology"
-      ]
-    }
-  },
-  {
-    "id": "usa-hosp-4001-u2",
-    "regionDistrict": "Huntsville, Alabama, USA",
-    "type": "hospital",
-    "lat": 34.7214,
-    "lng": -86.5794,
-    "name": {
-      "en": "Huntsville Hospital for Women & Children"
-    },
-    "categoryBadge": {
-      "en": "Women’s / Maternity Facility"
-    },
-    "phone": "",
-    "emergencyHotline": "911 / 1-800-799-SAFE (7233) / 1-833-TLC-MAMA",
-    "address": {
-      "en": "245 Governors Drive SE, Huntsville, AL 35801, United States"
-    },
-    "services": {
-      "en": [
-        "Women’s Health, Maternity & OB/GYN Facility",
-        "Call ahead to confirm current hours, emergency intake, and available services."
-      ]
-    },
-    "directionsText": {
-      "en": "Huntsville Hospital for Women & Children at 245 Governors Drive SE, Huntsville, AL 35801, United States."
-    },
-    "pertinentCenters": {
-      "en": [
-        "Women & Children’s Maternity Center & Labor and Delivery",
-        "Regional Perinatal Center & Level III NICU"
-      ]
-    }
-  },
-  {
     "id": "usa-safe-4001",
     "regionDistrict": "Birmingham, Alabama, USA",
     "type": "safe-haven",
@@ -82370,72 +82304,6 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "YWCA Central Alabama, Domestic Violence Safe Haven & Crisis Center (Birmingham) at 309 23rd Street North, Birmingham, AL 35203, United States."
-    }
-  },
-  {
-    "id": "usa-hosp-4002",
-    "regionDistrict": "Mobile, Alabama, USA",
-    "type": "hospital",
-    "lat": 30.6944,
-    "lng": -88.0789,
-    "name": {
-      "en": "USA Health Children’s & Women’s Hospital (Mobile)"
-    },
-    "categoryBadge": {
-      "en": "Women’s / Maternity Facility"
-    },
-    "phone": "+1 251-415-1000",
-    "emergencyHotline": "911 / 1-800-799-SAFE (7233) / 1-833-TLC-MAMA",
-    "address": {
-      "en": "1700 Center Street, Mobile, AL 36604, United States"
-    },
-    "services": {
-      "en": [
-        "Women’s Health, Maternity & OB/GYN Facility",
-        "Call ahead to confirm current hours, emergency intake, and available services."
-      ]
-    },
-    "directionsText": {
-      "en": "USA Health Children’s & Women’s Hospital (Mobile) at 1700 Center Street, Mobile, AL 36604, United States."
-    },
-    "pertinentCenters": {
-      "en": [
-        "Labor & Delivery, High-Risk Obstetrics & Level III NICU",
-        "Center for Women’s Health & Gynecologic Specialties"
-      ]
-    }
-  },
-  {
-    "id": "usa-hosp-4002-u2",
-    "regionDistrict": "Selma, Alabama, USA",
-    "type": "hospital",
-    "lat": 32.414,
-    "lng": -87.0542,
-    "name": {
-      "en": "Vaughan Regional Medical Center (Selma Black Belt)"
-    },
-    "categoryBadge": {
-      "en": "Hospital"
-    },
-    "phone": "",
-    "emergencyHotline": "911 / 1-800-799-SAFE (7233) / 1-833-TLC-MAMA",
-    "address": {
-      "en": "1015 Medical Center Parkway, Selma, AL 36701, United States"
-    },
-    "services": {
-      "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
-      ]
-    },
-    "directionsText": {
-      "en": "Vaughan Regional Medical Center (Selma Black Belt) at 1015 Medical Center Parkway, Selma, AL 36701, United States."
-    },
-    "pertinentCenters": {
-      "en": [
-        "Family Birth Center & Obstetrical Triage",
-        "Rural Black Belt Maternal & Gynecological Care"
-      ]
     }
   },
   {
@@ -154528,6 +154396,1316 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Located at 15 Riverside Ave, Bristol, CT 06010, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-andalusia-regional-hospital",
+    "regionDistrict": "Andalusia, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 31.29714,
+    "lng": -86.49547,
+    "name": {
+      "en": "Andalusia Health"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 334-222-8466",
+    "website": "https://www.andalusiahealth.com",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "849 South Three Notch St., Andalusia, AL 36420, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 849 South Three Notch St., Andalusia, AL 36420, USA. Tel: +1 334-222-8466. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-athens-limestone-hospital-2",
+    "regionDistrict": "Athens, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 34.80413,
+    "lng": -86.9789,
+    "name": {
+      "en": "Athens-Limestone Hospital"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 256-233-9292",
+    "website": "https://www.athenslimestonehospital.com",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "700 West Market Street, Athens, AL 35612, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 700 West Market Street, Athens, AL 35612, USA. Tel: +1 256-233-9292. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-south-baldwin-regional-medical-center",
+    "regionDistrict": "Foley, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 30.42586,
+    "lng": -87.68404,
+    "name": {
+      "en": "Baldwin Health"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 251-949-3400",
+    "website": "https://www.southbaldwinrmc.com",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1613 North McKenzie Street, Foley, AL 36535, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1613 North McKenzie Street, Foley, AL 36535, USA. Tel: +1 251-949-3400. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-brookwood-medical-center",
+    "regionDistrict": "Birmingham, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 33.46412,
+    "lng": -86.77672,
+    "name": {
+      "en": "Baptist Health Brookwood Hospital"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 205-877-1000",
+    "website": "https://www.brookwoodbaptistmedicalcenter.com",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2010 Brookwood Medical Center Drive, Birmingham, AL 35209, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Neonatal Intensive Care, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2010 Brookwood Medical Center Drive, Birmingham, AL 35209, USA. Tel: +1 205-877-1000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-northeast-alabama-regional-medical-center-2",
+    "regionDistrict": "Anniston, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 33.65565,
+    "lng": -85.82357,
+    "name": {
+      "en": "Baptist Health Calhoun Hospital"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 256-235-5121",
+    "website": "https://www.rmccares.org",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "400 East 10th Street, Anniston, AL 36202-2208, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 400 East 10th Street, Anniston, AL 36202-2208, USA. Tel: +1 256-235-5121. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-princeton-baptist-medical-center",
+    "regionDistrict": "Birmingham, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 33.49839,
+    "lng": -86.84746,
+    "name": {
+      "en": "Baptist Health Princeton Hospital"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 205-783-3000",
+    "website": "https://www.princetonbaptistmedicalcenter.com",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "701 Princeton Avenue S.W., Birmingham, AL 35211, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 701 Princeton Avenue S.W., Birmingham, AL 35211, USA. Tel: +1 205-783-3000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-shelby-baptist-medical-center",
+    "regionDistrict": "Alabaster, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 33.25296,
+    "lng": -86.81354,
+    "name": {
+      "en": "Baptist Health Shelby Hospital"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 205-620-8100",
+    "website": "https://www.shelbybaptistmedicalcenter.com",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1000 First Street North, Alabaster, AL 35007-0488, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Neonatal Intensive Care, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1000 First Street North, Alabaster, AL 35007-0488, USA. Tel: +1 205-620-8100. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-walker-baptist-medical-center",
+    "regionDistrict": "Jasper, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 33.8424,
+    "lng": -87.23574,
+    "name": {
+      "en": "Baptist Health Walker Hospital"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 205-387-4000",
+    "website": "https://www.walkerbaptistmedicalcenter.com",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3400 Highway 78 Bypass, Jasper, AL 35502, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3400 Highway 78 Bypass, Jasper, AL 35502, USA. Tel: +1 205-387-4000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-baptish-medical-center-east",
+    "regionDistrict": "Montgomery, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 32.37616,
+    "lng": -86.17464,
+    "name": {
+      "en": "Baptist Medical Center East"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 334-277-8330",
+    "website": "https://www.baptistfirst.org",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "400 Taylor Road, Montgomery, AL 36124-1267, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Neonatal Intensive Care, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 400 Taylor Road, Montgomery, AL 36124-1267, USA. Tel: +1 334-277-8330. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-baptist-medical-center-south",
+    "regionDistrict": "Montgomery, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 32.32747,
+    "lng": -86.27706,
+    "name": {
+      "en": "Baptist Medical Center South"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 334-288-2100",
+    "website": "https://www.baptistfirst.org",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2105 E. South Boulevard, Montgomery, AL 36111-0010, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Neonatal Intensive Care, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2105 E. South Boulevard, Montgomery, AL 36111-0010, USA. Tel: +1 334-288-2100. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-bibb-medical-center",
+    "regionDistrict": "Centreville, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 32.95124,
+    "lng": -87.14808,
+    "name": {
+      "en": "Bibb Medical Center"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 205-926-4881",
+    "website": "https://www.bibbmedicalcenter.com",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "208 Pierson Avenue, Centreville, AL 35042, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 208 Pierson Avenue, Centreville, AL 35042, USA. Tel: +1 205-926-4881. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-coosa-valley-medical-center",
+    "regionDistrict": "Sylacauga, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 33.16472,
+    "lng": -86.25536,
+    "name": {
+      "en": "Coosa Valley Medical Center"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 256-401-4000",
+    "website": "https://www.cvhealth.net",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "315 West Hickory Street, Sylacauga, AL 35150, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 315 West Hickory Street, Sylacauga, AL 35150, USA. Tel: +1 256-401-4000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-crestwood-medical-center",
+    "regionDistrict": "Huntsville, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 34.69197,
+    "lng": -86.5726,
+    "name": {
+      "en": "Crestwood Medical Center"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 256-429-5000",
+    "website": "https://www.crestwoodmedcenter.com",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "One Hospital Drive, Huntsville, AL 35801, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Neonatal Intensive Care, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at One Hospital Drive, Huntsville, AL 35801, USA. Tel: +1 256-429-5000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-cullman-regional-medical-center",
+    "regionDistrict": "Cullman, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 34.20116,
+    "lng": -86.80522,
+    "name": {
+      "en": "Cullman Regional Medical Center"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 256-737-2000",
+    "website": "https://cullmanregional.com/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1912 Alabama Highway 157, Cullman, AL 35058, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Neonatal Intensive Care, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1912 Alabama Highway 157, Cullman, AL 35058, USA. Tel: +1 256-737-2000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-d-w-mcmillan-memorial-hospital",
+    "regionDistrict": "Brewton, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 31.12695,
+    "lng": -87.07317,
+    "name": {
+      "en": "D. W. McMillan Memorial Hospital"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 251-867-8061",
+    "website": "https://www.dwmmh.org",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1301 Belleville Avenue, Brewton, AL 36427, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1301 Belleville Avenue, Brewton, AL 36427, USA. Tel: +1 251-867-8061. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-dch-regional-medical-center",
+    "regionDistrict": "Tuscaloosa, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 33.20453,
+    "lng": -87.52682,
+    "name": {
+      "en": "DCH Regional Medical Center"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 205-759-7111",
+    "website": "https://www.dchsystem.com",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "809 University Boulevard East, Tuscaloosa, AL 35401, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Neonatal Intensive Care, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 809 University Boulevard East, Tuscaloosa, AL 35401, USA. Tel: +1 205-759-7111. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-decatur-morgan-hospital",
+    "regionDistrict": "Decatur, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 34.59082,
+    "lng": -86.97184,
+    "name": {
+      "en": "Decatur Morgan Hospital"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 256-973-2000",
+    "website": "https://www.decaturmorganhospital.net",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1201 Seventh Street, S.E., Decatur, AL 35609-2239, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Neonatal Intensive Care, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1201 Seventh Street, S.E., Decatur, AL 35609-2239, USA. Tel: +1 256-973-2000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-dekalb-regional-medical-center",
+    "regionDistrict": "Fort Payne, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 34.44148,
+    "lng": -85.75663,
+    "name": {
+      "en": "DeKalb Regional Medical Center"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 256-845-3150",
+    "website": "https://www.dekalbregional.com",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "200 Medical Center Drive, Fort Payne, AL 35968-1608, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 200 Medical Center Drive, Fort Payne, AL 35968-1608, USA. Tel: +1 256-845-3150. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-east-alabama-medical-center",
+    "regionDistrict": "Opelika, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 32.63864,
+    "lng": -85.40412,
+    "name": {
+      "en": "East Alabama Medical Center"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 334-749-3411",
+    "website": "https://www.eamc.org",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2000 Pepperell Parkway, Opelika, AL 36801, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Neonatal Intensive Care, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2000 Pepperell Parkway, Opelika, AL 36801, USA. Tel: +1 334-749-3411. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-flowers-hospital",
+    "regionDistrict": "Dothan, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 31.2375,
+    "lng": -85.4571,
+    "name": {
+      "en": "Flowers Hospital"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 334-793-5000",
+    "website": "https://www.flowershospital.com/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "4370 W Main St., Dothan, AL 36305, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 4370 W Main St., Dothan, AL 36305, USA. Tel: +1 334-793-5000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-grandview-medical-center",
+    "regionDistrict": "Birmingham, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 33.43329,
+    "lng": -86.71762,
+    "name": {
+      "en": "Grandview Medical Center"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 205-971-1000",
+    "website": "https://www.grandviewhealth.com",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3690 Grandview Parkway, Birmingham, AL 35243, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Neonatal Intensive Care, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3690 Grandview Parkway, Birmingham, AL 35243, USA. Tel: +1 205-971-1000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-helen-keller-hospital",
+    "regionDistrict": "Sheffield, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 34.74594,
+    "lng": -87.69989,
+    "name": {
+      "en": "Helen Keller Hospital"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 256-386-4196",
+    "website": "https://www.helenkeller.com",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1300 South Montgomery Avenue, Sheffield, AL 35660, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1300 South Montgomery Avenue, Sheffield, AL 35660, USA. Tel: +1 256-386-4196. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-highlands-medical-center",
+    "regionDistrict": "Scottsboro, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 34.66172,
+    "lng": -86.04746,
+    "name": {
+      "en": "Highlands Medical Center"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 256-259-4444",
+    "website": "https://www.highlandsmedcenter.com",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "380 Woods Cove Road, Scottsboro, AL 35768, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 380 Woods Cove Road, Scottsboro, AL 35768, USA. Tel: +1 256-259-4444. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-huntsville-hospital",
+    "regionDistrict": "Huntsville, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 34.72119,
+    "lng": -86.58153,
+    "name": {
+      "en": "Huntsville Hospital"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 256-265-1000",
+    "website": "https://www.huntsvillehospital.org",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "101 Sivley Road, Huntsville, AL 35801, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Neonatal Intensive Care, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 101 Sivley Road, Huntsville, AL 35801, USA. Tel: +1 256-265-1000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-jackson-hospital",
+    "regionDistrict": "Montgomery, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 32.36697,
+    "lng": -86.28494,
+    "name": {
+      "en": "Jackson Hospital"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 334-293-8000",
+    "website": "https://www.jackson.org",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1725 Pine Street, Montgomery, AL 36106, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1725 Pine Street, Montgomery, AL 36106, USA. Tel: +1 334-293-8000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-madison-hospital",
+    "regionDistrict": "Madison, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 34.74746,
+    "lng": -86.76456,
+    "name": {
+      "en": "Madison Hospital"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 256-265-2012",
+    "website": "https://www.madisonalhospital.org",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "8375 Highway 72 West, Madison, AL 35758, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 8375 Highway 72 West, Madison, AL 35758, USA. Tel: +1 256-265-2012. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-marshall-medical-center-north",
+    "regionDistrict": "Guntersville, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 34.36484,
+    "lng": -86.42167,
+    "name": {
+      "en": "Marshall Medical Center North"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 256-571-8000",
+    "website": "https://www.mmcenters.com/index./php/facilities/marshall",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "8000 Alabama Highway 69, Guntersville, AL 35976, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 8000 Alabama Highway 69, Guntersville, AL 35976, USA. Tel: +1 256-571-8000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-marshall-medical-center-south",
+    "regionDistrict": "Boaz, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 34.22155,
+    "lng": -86.16035,
+    "name": {
+      "en": "Marshall Medical Center South"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 256-593-8310",
+    "website": "https://www.mmcenters.com/index.php/facilities/marshall_south",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2505 US Hwy. 431, Boaz, AL 35957-0758, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2505 US Hwy. 431, Boaz, AL 35957-0758, USA. Tel: +1 256-593-8310. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-medical-center-enterprise",
+    "regionDistrict": "Enterprise, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 31.31859,
+    "lng": -85.85511,
+    "name": {
+      "en": "Medical Center Enterprise"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 334-347-0584",
+    "website": "https://www.mcehospital.com",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "400 North Edwards Street, Enterprise, AL 36330, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 400 North Edwards Street, Enterprise, AL 36330, USA. Tel: +1 334-347-0584. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-mobile-infirmary-medical-center",
+    "regionDistrict": "Mobile, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 30.69664,
+    "lng": -88.08086,
+    "name": {
+      "en": "Mobile Infirmary Medical Center"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 251-435-2400",
+    "website": "https://www.infirmaryhealth.org",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "5 Mobile Infirmary Circle, Mobile, AL 36652, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Neonatal Intensive Care, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 5 Mobile Infirmary Circle, Mobile, AL 36652, USA. Tel: +1 251-435-2400. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-north-al-coffee",
+    "regionDistrict": "Florence, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 34.80266,
+    "lng": -87.65264,
+    "name": {
+      "en": "North Alabama Medical Center"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 256-629-1000",
+    "website": "https://www.namccares.com",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1701 Veterans Drive, Florence, AL 35630, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1701 Veterans Drive, Florence, AL 35630, USA. Tel: +1 256-629-1000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-north-baldwin-infirmary-2",
+    "regionDistrict": "Bay Minette, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 30.90363,
+    "lng": -87.78486,
+    "name": {
+      "en": "North Baldwin Infirmary"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 251-937-5521",
+    "website": "https://www.infirmaryhealth.org",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1815 Hand Avenue, Bay Minette, AL 36507, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1815 Hand Avenue, Bay Minette, AL 36507, USA. Tel: +1 251-937-5521. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-northport-medical-center",
+    "regionDistrict": "Northport, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 33.2341,
+    "lng": -87.57019,
+    "name": {
+      "en": "Northport Medical Center"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 205-333-4500",
+    "website": "https://www.dchsystem.com",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2700 Hospital Drive, Northport, AL 35476, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Neonatal Intensive Care, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2700 Hospital Drive, Northport, AL 35476, USA. Tel: +1 205-333-4500. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-russell-medical-center",
+    "regionDistrict": "Alexander City, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 32.93073,
+    "lng": -85.96973,
+    "name": {
+      "en": "Russell Medical"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 256-329-7100",
+    "website": "https://russellcares.com/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3316 U.S. 280, Alexander City, AL 35010, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3316 U.S. 280, Alexander City, AL 35010, USA. Tel: +1 256-329-7100. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-southeast-alabama-medical-center",
+    "regionDistrict": "Dothan, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 31.21622,
+    "lng": -85.36286,
+    "name": {
+      "en": "Southeast Health"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 334-793-8111",
+    "website": "https://www.southeasthealth.org/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1108 Ross Clark Circle, Dothan, AL 36301, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Neonatal Intensive Care, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1108 Ross Clark Circle, Dothan, AL 36301, USA. Tel: +1 334-793-8111. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-springhill-medical-center",
+    "regionDistrict": "Mobile, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 30.685,
+    "lng": -88.1315,
+    "name": {
+      "en": "Springhill Medical Center"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 251-344-9630",
+    "website": "https://www.springhillmedicalcenter.com",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3719 Dauphin Street, Mobile, AL 36608, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3719 Dauphin Street, Mobile, AL 36608, USA. Tel: +1 251-344-9630. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-thomas-hospital",
+    "regionDistrict": "Fairhope, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 30.51902,
+    "lng": -87.88928,
+    "name": {
+      "en": "Thomas Hospital"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 251-928-2375",
+    "website": "https://www.infirmaryhealth.org",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "750 Morphy Avenue, Fairhope, AL 36532, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 750 Morphy Avenue, Fairhope, AL 36532, USA. Tel: +1 251-928-2375. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-medical-west-an-affiliate-of-the-uab-health-system",
+    "regionDistrict": "Bessemer, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 33.3728,
+    "lng": -86.99103,
+    "name": {
+      "en": "UAB Medical West"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 205-481-7000",
+    "website": "https://www.medicalwesthospital.org",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "995 9th Avenue, S.W., Bessemer, AL 35022, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 995 9th Avenue, S.W., Bessemer, AL 35022, USA. Tel: +1 205-481-7000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-st-vincents-birmingham",
+    "regionDistrict": "Birmingham, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 33.50754,
+    "lng": -86.78923,
+    "name": {
+      "en": "UAB St. Vincent's Birmingham"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 205-939-7000",
+    "website": "https://uabstvincents.org/",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "810 St. Vincent's Drive, Birmingham, AL 35205, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Neonatal Intensive Care, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 810 St. Vincent's Drive, Birmingham, AL 35205, USA. Tel: +1 205-939-7000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-university-of-alabama-hospital",
+    "regionDistrict": "Birmingham, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 33.50615,
+    "lng": -86.80187,
+    "name": {
+      "en": "University of Alabama Hospital"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 205-934-4444",
+    "website": "https://www.uabmedicine.org",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1802 6th Avenue South, Birmingham, AL 35233, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Neonatal Intensive Care, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1802 6th Avenue South, Birmingham, AL 35233, USA. Tel: +1 205-934-4444. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-usa-childrens-and-womens-hospital",
+    "regionDistrict": "Mobile, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 30.69748,
+    "lng": -88.07782,
+    "name": {
+      "en": "USA Health Children's & Women's Hospital"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 251-415-1000",
+    "website": "https://www.usahealthsystem.com/usacwh",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1700 Center Street, Mobile, AL 36604, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Neonatal Intensive Care, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1700 Center Street, Mobile, AL 36604, USA. Tel: +1 251-415-1000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-providence-hospital",
+    "regionDistrict": "Mobile, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 30.67922,
+    "lng": -88.19894,
+    "name": {
+      "en": "USA Health Providence Hospital"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 251-633-1000",
+    "website": "https://www.usahealthsystem.com/locations/providence",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "6801 Airport Boulevard, Mobile, AL 36608, USA"
+    },
+    "services": {
+      "en": [
+        "Emergency Department",
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Birthing / LDRP Rooms, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 6801 Airport Boulevard, Mobile, AL 36608, USA. Tel: +1 251-633-1000. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "alaha-hosp-vaughan-regional-medical-center",
+    "regionDistrict": "Selma, Alabama, USA",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 32.42953,
+    "lng": -87.0559,
+    "name": {
+      "en": "Vaughan Regional Medical Center"
+    },
+    "categoryBadge": {
+      "en": "Obstetrics & Maternity Hospital"
+    },
+    "phone": "+1 334-418-4100",
+    "website": "https://www.vaughanregional.com",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1015 Medical Center Parkway, Selma, AL 36701, USA"
+    },
+    "services": {
+      "en": [
+        "Call ahead to confirm current hours and emergency intake.",
+        "Specialty: Obstetrics, Women’s Health Services"
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1015 Medical Center Parkway, Selma, AL 36701, USA. Tel: +1 334-418-4100. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "al-safe-firstlight-birmingham",
+    "regionDistrict": "Birmingham, Alabama, USA",
+    "type": "safe-haven",
+    "lat": 33.5205,
+    "lng": -86.8058,
+    "name": {
+      "en": "First Light Shelter"
+    },
+    "categoryBadge": {
+      "en": "Women’s Safe Haven"
+    },
+    "phone": "+1 205-323-4277",
+    "website": "https://www.firstlightshelter.org/",
+    "openHours": "Open 24 hours",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2230 4th Ave N, Birmingham, AL 35203, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Open 24 hours",
+        "Women’s Safe Haven / Emergency Shelter",
+        "Call ahead to confirm shelter availability and intake."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2230 4th Ave N, Birmingham, AL 35203, USA. Tel: +1 205-323-4277. Tap Get Directions for live route & distance."
     }
   }
 ];

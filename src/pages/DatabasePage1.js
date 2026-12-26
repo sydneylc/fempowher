@@ -523,6 +523,12 @@ export default function DatabasePage1({
         { className: 'w-full space-y-6' },
         [
           {
+            name: 'Alabama Hospital Association (AlaHA): Hospital Directory',
+            url: 'https://www.alaha.org/hospital-directory/',
+            description:
+              'The Alabama Hospital Association maintains the official statewide directory of Alabama hospitals, verified street addresses, direct phone numbers, and clinical service programs including Obstetrics, Birthing / LDRP Rooms, Neonatal Intensive Care, and Emergency Departments.'
+          },
+          {
             name: 'NO MORE Global Directory: FGM Resources & Gender-Based Violence Support',
             url: 'https://nomoredirectory.org/fgm/',
             description:

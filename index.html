@@ -150,24 +150,23 @@
         }
       }
 
-      .fpw-quick-exit-btn {
-        transition: background 0.18s ease, padding 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+      .fpw-quick-exit-dock:hover {
+        box-shadow: 0 0 14px rgba(159, 19, 58, 0.48) !important;
       }
       .fpw-quick-exit-btn:hover {
-        padding-inline: 10px !important;
         filter: brightness(1.12);
-        box-shadow: 0 0 18px rgba(159, 19, 58, 0.55) !important;
       }
-      .fpw-quick-exit-btn:focus-visible {
-        outline: 3px solid #FEACEC;
-        outline-offset: 2px;
+      .fpw-quick-exit-notnow:hover {
+        background: #FEACEC !important;
+      }
+      .fpw-quick-exit-btn:focus-visible,
+      .fpw-quick-exit-notnow:focus-visible {
+        outline: 2px solid #FEACEC;
+        outline-offset: -2px;
       }
 
       /* Phone-Only Responsive Rules (max-width: 639px) — ZERO effect on laptop/desktop screens (640px+) */
       @media (max-width: 639px) {
-        .fpw-quick-exit-btn {
-          padding: 9px 5px !important;
-        }
         .fpw-app-shell {
           height: 100dvh !important;
           max-height: 100dvh !important;
@@ -225,7 +224,7 @@
 
       import React from 'https://esm.sh/react@18.3.1';
       import { createRoot } from 'https://esm.sh/react-dom@18.3.1/client';
-      import App from './src/App.js?v=449';
+      import App from './src/App.js?v=450';
 
       const root = createRoot(document.getElementById('root'));
       root.render(React.createElement(App));

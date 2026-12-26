@@ -108,7 +108,7 @@ import WorldviewHomePage from './pages/WorldviewHomePage.js?v=429';
 import BeingAWomanInHomePage from './pages/BeingAWomanInHomePage.js?v=429';
 import AnonBeingAWomanWorldViewPage from './pages/AnonBeingAWomanWorldViewPage.js?v=429';
 import YourProfileHomePage1 from './pages/YourProfileHomePage1.js?v=429';
-import QuickExitBtn1 from './pages/QuickExitBtn1.js?v=445';
+import QuickExitBtn1 from './pages/QuickExitBtn1.js?v=450';
 
 const h = React.createElement;
 

@@ -7,11 +7,18 @@
  * written permission is strictly prohibited.
  */
 
-import React, { useEffect, useRef } from 'https://esm.sh/react@18.3.1';
+import React, { useState, useEffect, useRef } from 'https://esm.sh/react@18.3.1';
 
 const h = React.createElement;
 
 export default function QuickExitBtn1({ label, isRtl, onBeforeExit }) {
+  // 'expanded' = compact Quick Exit! + Not now attached at bottom
+  // 'slinked'  = auto-tucked smaller tab peeking out after idle
+  // 'sliver'   = ultra-slim sliver after user clicks "Not now"
+  const [dockState, setDockState] = useState('expanded');
+  const [isHovered, setIsHovered] = useState(false);
+  const dismissedByNotNowRef = useRef(false);
+  const idleTimerRef = useRef(null);
   const lastEscRef = useRef(0);
   const onBeforeExitRef = useRef(onBeforeExit);
   onBeforeExitRef.current = onBeforeExit;
@@ -48,6 +55,21 @@ export default function QuickExitBtn1({ label, isRtl, onBeforeExit }) {
     }
   };
 
+  // Auto-slink away after 5.5s of no interaction
+  const scheduleAutoSlink = () => {
+    if (idleTimerRef.current) clearTimeout(idleTimerRef.current);
+    idleTimerRef.current = setTimeout(() => {
+      setDockState(dismissedByNotNowRef.current ? 'sliver' : 'slinked');
+    }, 5500);
+  };
+
+  useEffect(() => {
+    scheduleAutoSlink();
+    return () => {
+      if (idleTimerRef.current) clearTimeout(idleTimerRef.current);
+    };
+  }, []);
+
   useEffect(() => {
     const handleKeyDown = (e) => {
       if (e.key === 'Escape') {
@@ -64,17 +86,55 @@ export default function QuickExitBtn1({ label, isRtl, onBeforeExit }) {
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, []);
 
-  const displayLabel = (label || 'Quick Exit').toUpperCase();
+  const baseText = (label || 'Quick Exit').trim();
+  const displayLabel = baseText.endsWith('!') ? baseText : `${baseText}!`;
+
+  const isExpanded = dockState === 'expanded' || isHovered;
+  const isSliver = !isExpanded && dockState === 'sliver';
+
+  const handleMouseEnter = () => {
+    if (idleTimerRef.current) clearTimeout(idleTimerRef.current);
+    setIsHovered(true);
+  };
+
+  const handleMouseLeave = () => {
+    setIsHovered(false);
+    if (dismissedByNotNowRef.current) {
+      setDockState('sliver');
+    } else {
+      scheduleAutoSlink();
+    }
+  };
+
+  const handleNotNowClick = (e) => {
+    e.stopPropagation();
+    if (idleTimerRef.current) clearTimeout(idleTimerRef.current);
+    dismissedByNotNowRef.current = true;
+    setIsHovered(false);
+    setDockState('sliver');
+  };
+
+  const handleMainClick = (e) => {
+    // If collapsed (e.g., on touch screens without hover), first tap pops it out
+    if (!isExpanded) {
+      e.preventDefault();
+      if (idleTimerRef.current) clearTimeout(idleTimerRef.current);
+      setIsHovered(true);
+      setDockState('expanded');
+      return;
+    }
+    triggerQuickExit();
+  };
+
+  const borderRadiusSide = isRtl ? '0 8px 8px 0' : '8px 0 0 8px';
 
   return h(
-    'button',
+    'div',
     {
-      type: 'button',
       id: 'QuickExitBtn1',
-      className: 'fpw-quick-exit-btn select-none cursor-pointer',
-      onClick: triggerQuickExit,
-      'aria-label': 'Quick Exit — leave this site immediately',
-      title: 'Quick Exit (click or press Esc twice)',
+      className: 'fpw-quick-exit-dock select-none',
+      onMouseEnter: handleMouseEnter,
+      onMouseLeave: handleMouseLeave,
       style: {
         position: 'fixed',
         top: '50%',
@@ -82,53 +142,99 @@ export default function QuickExitBtn1({ label, isRtl, onBeforeExit }) {
         right: isRtl ? 'auto' : 0,
         left: isRtl ? 0 : 'auto',
         zIndex: 99999,
-        background: 'linear-gradient(180deg, #6E0926 0%, #9F133A 100%)',
-        color: '#FFFFFF',
-        border: '2px solid #FEACEC',
-        borderRight: isRtl ? '2px solid #FEACEC' : 'none',
-        borderLeft: isRtl ? 'none' : '2px solid #FEACEC',
-        borderRadius: isRtl ? '0 10px 10px 0' : '10px 0 0 10px',
-        boxShadow: isRtl
-          ? '3px 0 14px rgba(110, 9, 38, 0.38)'
-          : '-3px 0 14px rgba(110, 9, 38, 0.38)',
-        padding: '12px 7px',
         display: 'flex',
         flexDirection: 'column',
-        alignItems: 'center',
-        justifyContent: 'center',
-        gap: '6px'
+        alignItems: 'stretch',
+        overflow: 'hidden',
+        borderRadius: borderRadiusSide,
+        border: '1.5px solid #FEACEC',
+        borderRight: isRtl ? '1.5px solid #FEACEC' : 'none',
+        borderLeft: isRtl ? 'none' : '1.5px solid #FEACEC',
+        boxShadow: isRtl
+          ? '2px 0 10px rgba(110, 9, 38, 0.32)'
+          : '-2px 0 10px rgba(110, 9, 38, 0.32)',
+        transition: 'all 0.24s cubic-bezier(0.22, 1, 0.36, 1)',
+        opacity: isSliver ? 0.72 : isExpanded ? 1 : 0.88
       }
     },
+    // Main Quick Exit! button (or slim peeking tab / sliver when tucked away)
     h(
-      'svg',
+      'button',
       {
-        width: '14',
-        height: '14',
-        viewBox: '0 0 24 24',
-        fill: 'none',
-        stroke: '#FEACEC',
-        strokeWidth: '2.2',
-        strokeLinecap: 'round',
-        strokeLinejoin: 'round',
-        'aria-hidden': 'true'
-      },
-      h('path', { d: 'M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4' }),
-      h('polyline', { points: '16 17 21 12 16 7' }),
-      h('line', { x1: '21', y1: '12', x2: '9', y2: '12' })
-    ),
-    h(
-      'span',
-      {
+        type: 'button',
+        className: 'fpw-quick-exit-btn cursor-pointer',
+        onClick: handleMainClick,
+        'aria-label': 'Quick Exit - leave this site immediately',
+        title: isExpanded
+          ? 'Quick Exit! (click or press Esc twice)'
+          : 'Hover to open Quick Exit',
         style: {
-          writingMode: 'vertical-rl',
-          textOrientation: 'mixed',
-          fontSize: '11px',
-          fontWeight: 800,
-          letterSpacing: '0.12em',
-          lineHeight: 1
+          background: 'linear-gradient(180deg, #6E0926 0%, #9F133A 100%)',
+          color: '#FFFFFF',
+          border: 'none',
+          padding: isSliver ? '22px 4px' : isExpanded ? '9px 5px' : '7px 3px',
+          minWidth: isSliver ? '8px' : 'auto',
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          transition: 'all 0.24s cubic-bezier(0.22, 1, 0.36, 1)'
         }
       },
-      displayLabel
-    )
+      !isSliver &&
+        h(
+          'span',
+          {
+            style: {
+              writingMode: 'vertical-rl',
+              textOrientation: 'mixed',
+              fontSize: isExpanded ? '10px' : '8.5px',
+              fontWeight: 800,
+              letterSpacing: isExpanded ? '0.07em' : '0.05em',
+              lineHeight: 1,
+              whiteSpace: 'nowrap',
+              transition: 'font-size 0.22s ease'
+            }
+          },
+          isExpanded ? displayLabel : baseText
+        )
+    ),
+    // Attached small "Not now" button at the bottom when popped out
+    isExpanded &&
+      h(
+        'button',
+        {
+          type: 'button',
+          className: 'fpw-quick-exit-notnow cursor-pointer',
+          onClick: handleNotNowClick,
+          'aria-label': 'Hide Quick Exit into a small side sliver for now',
+          title: 'Tuck Quick Exit away to a small sliver (hover to bring back)',
+          style: {
+            background: '#FFF0FA',
+            color: '#9F133A',
+            border: 'none',
+            borderTop: '1px solid #FEACEC',
+            padding: '5px 3px',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            transition: 'background 0.16s ease'
+          }
+        },
+        h(
+          'span',
+          {
+            style: {
+              writingMode: 'vertical-rl',
+              textOrientation: 'mixed',
+              fontSize: '8px',
+              fontWeight: 800,
+              letterSpacing: '0.04em',
+              lineHeight: 1,
+              whiteSpace: 'nowrap'
+            }
+          },
+          'Not now'
+        )
+      )
   );
 }

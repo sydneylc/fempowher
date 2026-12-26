@@ -8,9 +8,9 @@
  */
 
 import React, { useState } from 'https://esm.sh/react@18.3.1';
-import { ALL_NATIONS_ON_EARTH } from './DatabasePage1.js?v=439';
-import { HELPLINE_TOPICS, HELPLINES_BY_NATION } from '../data/helplinesDirectoryData.js?v=439';
-import { getRegionalEmergencyNumberForClinic as defaultGetRegionalEmergency } from '../data/emergencyHotlinesByArea.js?v=437';
+import { ALL_NATIONS_ON_EARTH } from './DatabasePage1.js?v=440';
+import { HELPLINES_BY_NATION } from '../data/helplinesDirectoryData.js?v=441';
+import { getRegionalEmergencyNumberForClinic as defaultGetRegionalEmergency } from '../data/emergencyHotlinesByArea.js?v=440';
 
 const h = React.createElement;
 
@@ -48,9 +48,10 @@ export default function HelplinesPage1({
 
   const getTopicsForNation = (nation) => {
     const nationObj = HELPLINES_BY_NATION[nation];
-    if (!nationObj) return HELPLINE_TOPICS;
-    const keys = Object.keys(nationObj);
-    return keys.length > 0 ? keys : HELPLINE_TOPICS;
+    if (!nationObj) return [];
+    return Object.keys(nationObj).filter(
+      (topic) => Array.isArray(nationObj[topic]) && nationObj[topic].length > 0
+    );
   };
 
   const getFoundationsForNationTopic = (nation, topic) => {
@@ -124,7 +125,7 @@ export default function HelplinesPage1({
                 h(
                   'a',
                   {
-                    href: `tel:${String(foundation.phone).split('/')[0].trim()}`,
+                    href: `tel:${String(foundation.phone).split('/')[0].replace(/\(0\)/g, '').replace(/[^+\d]/g, '')}`,
                     className: 'underline hover:opacity-80',
                     style: { color: '#CF366C' }
                   },
@@ -273,50 +274,39 @@ export default function HelplinesPage1({
             },
             nation
           ),
-          h(
-            'div',
-            {
-              className: 'w-full flex flex-col items-start space-y-4 pl-1 sm:pl-2'
-            },
-            topics.map((topic) => {
-              const secKey = `${nation}-${topic}`;
-              const isOpen = !!openSection[secKey];
-              const foundations = getFoundationsForNationTopic(nation, topic);
-              const labelText = foundations.length > 0 ? `${topic} (${foundations.length})` : topic;
+          topics.length > 0 &&
+            h(
+              'div',
+              {
+                className: 'w-full flex flex-col items-start space-y-4 pl-1 sm:pl-2'
+              },
+              topics.map((topic) => {
+                const secKey = `${nation}-${topic}`;
+                const isOpen = !!openSection[secKey];
+                const foundations = getFoundationsForNationTopic(nation, topic);
+                const labelText = `${topic} (${foundations.length})`;
 
-              return h(
-                React.Fragment,
-                { key: secKey },
-                h(
-                  'h3',
-                  {
-                    onClick: () => toggleSection(secKey),
-                    className: 'text-lg sm:text-xl font-bold tracking-wide underline',
-                    style: subHeadingStyle
-                  },
-                  labelText
-                ),
-                isOpen &&
+                return h(
+                  React.Fragment,
+                  { key: secKey },
                   h(
-                    'div',
-                    { className: 'w-full space-y-3 py-2' },
-                    foundations.length > 0
-                      ? foundations.map((f) => renderFoundationCard(f, nation))
-                      : h(
-                          'div',
-                          {
-                            className: 'w-full bg-white rounded-2xl p-4 border-2 text-center text-xs sm:text-sm font-semibold',
-                            style: { borderColor: '#FEACEC', color: '#7A1634' }
-                          },
-                          `No ${topic} foundations listed yet for ${nation}. Region's Emergency Number: ${resolveEmerg({
-                            regionDistrict: nation,
-                            address: { en: nation }
-                          })}`
-                        )
-                  )
-              );
-            })
-          )
+                    'h3',
+                    {
+                      onClick: () => toggleSection(secKey),
+                      className: 'text-lg sm:text-xl font-bold tracking-wide underline',
+                      style: subHeadingStyle
+                    },
+                    labelText
+                  ),
+                  isOpen &&
+                    h(
+                      'div',
+                      { className: 'w-full space-y-3 py-2' },
+                      foundations.map((f) => renderFoundationCard(f, nation))
+                    )
+                );
+              })
+            )
         );
       })
     ),

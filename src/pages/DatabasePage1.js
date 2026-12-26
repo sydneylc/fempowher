@@ -546,6 +546,12 @@ export default function DatabasePage1({
         { className: 'w-full space-y-6' },
         [
           {
+            name: 'Portugal Ministry of Health (SNS Transparency Portal), ERS & Maternidades Abertas',
+            url: 'https://transparencia.sns.gov.pt/explore/dataset/partos-e-cesarianas/information/',
+            description:
+              'Portugal’s Serviço Nacional de Saúde (SNS) Transparency Portal publishes the official Partos e Cesarianas hospital birthing dataset across mainland Unidades Locais de Saúde (ULS), complemented by regional health services in Madeira (SESARAM) and the Azores (SRS), the Entidade Reguladora da Saúde (https://www.ers.pt) licensed hospital registry for private maternity hospitals, and https://maternidadesabertas.pt.'
+          },
+          {
             name: 'French Ministry of Health (DREES) & ANS FINESS: Liste des Maternités de France',
             url: 'https://data.gouv.fr/datasets/la-liste-des-maternites-de-france-de-2000-a-2024',
             description:

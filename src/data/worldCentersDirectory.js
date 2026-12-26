@@ -8,7 +8,7 @@
  */
 
 // Global Women's Safe Havens, Maternity & OB/GYN Hospitals Directory
-// Total Verified Individual Global & Rural Centers: 9580
+// Total Verified Individual Global & Rural Centers: 9636
 export const WORLD_CENTERS_DIRECTORY = [
   {
     "id": "world-hosp-1",
@@ -10852,34 +10852,6 @@ export const WORLD_CENTERS_DIRECTORY = [
     "directionsText": {
       "en": "Women’s Safe Haven serving Barcelona, Catalonia, Spain. Call 112 / 900-900-120 for 24/7 safe intake."
     }
-  },
-  {
-    "id": "world-hosp-85",
-    "regionDistrict": "Lisbon, Portugal",
-    "type": "hospital",
-    "lat": 38.722,
-    "lng": -9.139,
-    "name": {
-      "en": "Maternidade Dr. Alfredo da Costa (Lisbon, Portugal)"
-    },
-    "categoryBadge": {
-      "en": "Women’s / Maternity Facility"
-    },
-    "phone": "+351 21 493 6360",
-    "emergencyHotline": "112 / 800-202-148",
-    "address": {
-      "en": "Maternidade Dr. Alfredo da Costa, Lisbon, Portugal"
-    },
-    "services": {
-      "en": [
-        "Women’s Health, Maternity & OB/GYN Facility",
-        "Call ahead to confirm current hours, emergency intake, and available services."
-      ]
-    },
-    "directionsText": {
-      "en": "Main Women’s & Maternity Hospital serving Lisbon, Portugal. Tap Get Directions for route."
-    },
-    "offersObgyn": true
   },
   {
     "id": "world-safe-85",
@@ -70169,57 +70141,59 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "lila-hosp-1806",
-    "regionDistrict": "Lisbon & Porto, Portugal",
+    "regionDistrict": "Lisbon, Portugal",
     "type": "hospital",
-    "lat": 38.7289,
-    "lng": -9.1419,
+    "lat": 38.732628,
+    "lng": -9.147454,
     "name": {
-      "en": "Maternidade Dr. Alfredo da Costa (Lisbon)"
+      "en": "Maternidade Dr. Alfredo da Costa (ULS de São José)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
     },
-    "phone": "+351 21 318 4000",
-    "emergencyHotline": "800 202 148 (24/7 CIG DV Line) / 116 006 (APAV)",
+    "phone": "+351 213 184 000",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
     "address": {
-      "en": "Lisbon & Porto, Portugal"
+      "en": "Rua Viriato, 1069-089 Lisboa, Portugal"
     },
     "services": {
       "en": [
-        "Women’s Health, Maternity & OB/GYN Facility",
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS de São José)",
         "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Maternidade Dr. Alfredo da Costa (Lisbon)) serving Lisbon & Porto, Portugal. Tap Get Directions for route."
+      "en": "Maternidade Dr. Alfredo da Costa (ULS de São José) at Rua Viriato, 1069-089 Lisboa, Portugal. Tel: +351 213 184 000."
     },
     "offersObgyn": true
   },
   {
     "id": "lila-hosp-1806-u2",
-    "regionDistrict": "Lisbon & Porto, Portugal",
+    "regionDistrict": "Porto, Portugal",
     "type": "hospital",
-    "lat": 38.7314,
-    "lng": -9.1394,
+    "lat": 41.151709,
+    "lng": -8.623655,
     "name": {
-      "en": "Centro Materno-Infantil do Norte"
+      "en": "Centro Materno-Infantil do Norte (CMIN, ULS de Santo António)"
     },
     "categoryBadge": {
       "en": "Women’s / Maternity Facility"
     },
-    "phone": "",
-    "emergencyHotline": "800 202 148 (24/7 CIG DV Line) / 116 006 (APAV)",
+    "phone": "+351 222 077 500",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
     "address": {
-      "en": "Lisbon & Porto, Portugal"
+      "en": "Largo da Maternidade de Júlio Dinis, 4050-371 Porto, Portugal"
     },
     "services": {
       "en": [
-        "Women’s Health, Maternity & OB/GYN Facility",
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS de Santo António)",
         "Call ahead to confirm current hours, emergency intake, and available services."
       ]
     },
     "directionsText": {
-      "en": "Functioning Hospital (Centro Materno-Infantil do Norte) serving Lisbon & Porto, Portugal. Tap Get Directions for route."
+      "en": "Centro Materno-Infantil do Norte (CMIN, ULS de Santo António) at Largo da Maternidade de Júlio Dinis, 4050-371 Porto, Portugal. Tel: +351 222 077 500."
     },
     "offersObgyn": true
   },
@@ -271041,6 +271015,1659 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Neath Port Talbot Hospital at Baglan Way, Port Talbot, SA12 7BX, Wales, United Kingdom. Tel: +44 1639 862000."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-de-santa-maria-uls-de-santa-maria",
+    "regionDistrict": "Lisbon, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.74787,
+    "lng": -9.160962,
+    "name": {
+      "en": "Hospital de Santa Maria (ULS de Santa Maria)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 217 805 000",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Avenida Professor Egas Moniz, 1649-035 Lisboa, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS de Santa Maria)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital de Santa Maria (ULS de Santa Maria) at Avenida Professor Egas Moniz, 1649-035 Lisboa, Portugal. Tel: +351 217 805 000."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-de-sao-francisco-xavier-uls-de-lisboa-o",
+    "regionDistrict": "Lisbon, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.707404,
+    "lng": -9.217696,
+    "name": {
+      "en": "Hospital de São Francisco Xavier (ULS de Lisboa Ocidental)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 210 431 000",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Estrada do Forte do Alto do Duque, 1449-005 Lisboa, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS de Lisboa Ocidental)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital de São Francisco Xavier (ULS de Lisboa Ocidental) at Estrada do Forte do Alto do Duque, 1449-005 Lisboa, Portugal. Tel: +351 210 431 000."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-garcia-de-orta-uls-de-almada-seixal",
+    "regionDistrict": "Almada, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.67386,
+    "lng": -9.176778,
+    "name": {
+      "en": "Hospital Garcia de Orta (ULS de Almada-Seixal)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 212 940 294",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Avenida Torrado da Silva, 2805-267 Almada, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS de Almada-Seixal)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital Garcia de Orta (ULS de Almada-Seixal) at Avenida Torrado da Silva, 2805-267 Almada, Portugal. Tel: +351 212 940 294."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-prof-doutor-fernando-fonseca-uls-de-ama",
+    "regionDistrict": "Amadora, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.743165,
+    "lng": -9.246474,
+    "name": {
+      "en": "Hospital Prof. Doutor Fernando Fonseca (ULS de Amadora/Sintra)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 214 348 200",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "IC 19, 2720-276 Amadora, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS de Amadora/Sintra)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital Prof. Doutor Fernando Fonseca (ULS de Amadora/Sintra) at IC 19, 2720-276 Amadora, Portugal. Tel: +351 214 348 200."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-beatriz-angelo-uls-de-loures-odivelas",
+    "regionDistrict": "Loures, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.821518,
+    "lng": -9.176448,
+    "name": {
+      "en": "Hospital Beatriz Ângelo (ULS de Loures-Odivelas)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 219 847 200",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Avenida Carlos Teixeira 3, 2674-514 Loures, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS de Loures-Odivelas)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital Beatriz Ângelo (ULS de Loures-Odivelas) at Avenida Carlos Teixeira 3, 2674-514 Loures, Portugal. Tel: +351 219 847 200."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-de-cascais-dr-jose-de-almeida",
+    "regionDistrict": "Cascais, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.730083,
+    "lng": -9.418456,
+    "name": {
+      "en": "Hospital de Cascais Dr. José de Almeida"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 214 653 000",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Avenida Brigadeiro Victor Novais Gonçalves, 2755-009 Alcabideche, Cascais, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public-Private Partnership Maternity Hospital",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital de Cascais Dr. José de Almeida at Avenida Brigadeiro Victor Novais Gonçalves, 2755-009 Alcabideche, Cascais, Portugal. Tel: +351 214 653 000."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-de-sao-bernardo-uls-da-arrabida",
+    "regionDistrict": "Setúbal, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.528863,
+    "lng": -8.880451,
+    "name": {
+      "en": "Hospital de São Bernardo (ULS da Arrábida)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 265 549 000",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Rua Camilo Castelo Branco, 2910-446 Setúbal, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS da Arrábida)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital de São Bernardo (ULS da Arrábida) at Rua Camilo Castelo Branco, 2910-446 Setúbal, Portugal. Tel: +351 265 549 000."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-de-nossa-senhora-do-rosario-uls-do-arco",
+    "regionDistrict": "Barreiro, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.65482,
+    "lng": -9.057205,
+    "name": {
+      "en": "Hospital de Nossa Senhora do Rosário (ULS do Arco Ribeirinho)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 212 147 300",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Avenida Movimento das Forças Armadas, 2834-003 Barreiro, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS do Arco Ribeirinho)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital de Nossa Senhora do Rosário (ULS do Arco Ribeirinho) at Avenida Movimento das Forças Armadas, 2834-003 Barreiro, Portugal. Tel: +351 212 147 300."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-de-vila-franca-de-xira-uls-do-estuario-",
+    "regionDistrict": "Vila Franca de Xira, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.977416,
+    "lng": -8.985163,
+    "name": {
+      "en": "Hospital de Vila Franca de Xira (ULS do Estuário do Tejo)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 263 006 500",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Estrada Nacional N.º 1, Povos, 2600-009 Vila Franca de Xira, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS do Estuário do Tejo)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital de Vila Franca de Xira (ULS do Estuário do Tejo) at Estrada Nacional N.º 1, Povos, 2600-009 Vila Franca de Xira, Portugal. Tel: +351 263 006 500."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-distrital-de-santarem-uls-da-leziria",
+    "regionDistrict": "Santarém, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 39.241059,
+    "lng": -8.696691,
+    "name": {
+      "en": "Hospital Distrital de Santarém (ULS da Lezíria)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 243 300 200",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Avenida Bernardo Santareno, 2005-177 Santarém, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS da Lezíria)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital Distrital de Santarém (ULS da Lezíria) at Avenida Bernardo Santareno, 2005-177 Santarém, Portugal. Tel: +351 243 300 200."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-dr-manoel-constancio-uls-do-medio-tejo-",
+    "regionDistrict": "Abrantes, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 39.456167,
+    "lng": -8.198655,
+    "name": {
+      "en": "Hospital Dr. Manoel Constâncio (ULS do Médio Tejo, Abrantes)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 241 360 700",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Largo Eng.º Bioucas, 2200-202 Abrantes, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS do Médio Tejo)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital Dr. Manoel Constâncio (ULS do Médio Tejo, Abrantes) at Largo Eng.º Bioucas, 2200-202 Abrantes, Portugal. Tel: +351 241 360 700."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-distrital-das-caldas-da-rainha-uls-do-o",
+    "regionDistrict": "Caldas da Rainha, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 39.404403,
+    "lng": -9.130116,
+    "name": {
+      "en": "Hospital Distrital das Caldas da Rainha (ULS do Oeste)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 262 830 300",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Rua Diário de Notícias, 2500-176 Caldas da Rainha, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS do Oeste)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital Distrital das Caldas da Rainha (ULS do Oeste) at Rua Diário de Notícias, 2500-176 Caldas da Rainha, Portugal. Tel: +351 262 830 300."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-de-santo-andre-uls-da-regiao-de-leiria",
+    "regionDistrict": "Leiria, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 39.743612,
+    "lng": -8.795098,
+    "name": {
+      "en": "Hospital de Santo André (ULS da Região de Leiria)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 244 817 000",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Rua das Olhalvas, Pousos, 2410-197 Leiria, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS da Região de Leiria)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital de Santo André (ULS da Região de Leiria) at Rua das Olhalvas, Pousos, 2410-197 Leiria, Portugal. Tel: +351 244 817 000."
+    }
+  },
+  {
+    "id": "eu-pt-mat-maternidade-bissaya-barreto-uls-de-coimbra",
+    "regionDistrict": "Coimbra, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 40.21207,
+    "lng": -8.414963,
+    "name": {
+      "en": "Maternidade Bissaya Barreto (ULS de Coimbra)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 239 480 400",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Rua Augusta, 3000-061 Coimbra, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS de Coimbra)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Maternidade Bissaya Barreto (ULS de Coimbra) at Rua Augusta, 3000-061 Coimbra, Portugal. Tel: +351 239 480 400."
+    }
+  },
+  {
+    "id": "eu-pt-mat-maternidade-dr-daniel-de-matos-uls-de-coimbra",
+    "regionDistrict": "Coimbra, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 40.207894,
+    "lng": -8.411657,
+    "name": {
+      "en": "Maternidade Dr. Daniel de Matos (ULS de Coimbra)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 239 403 060",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Rua Dr. Miguel Torga, 3030-165 Coimbra, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS de Coimbra)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Maternidade Dr. Daniel de Matos (ULS de Coimbra) at Rua Dr. Miguel Torga, 3030-165 Coimbra, Portugal. Tel: +351 239 403 060."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-infante-d-pedro-uls-da-regiao-de-aveiro",
+    "regionDistrict": "Aveiro, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 40.634575,
+    "lng": -8.654698,
+    "name": {
+      "en": "Hospital Infante D. Pedro (ULS da Região de Aveiro)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 234 378 300",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Avenida Artur Ravara, 3814-501 Aveiro, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS da Região de Aveiro)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital Infante D. Pedro (ULS da Região de Aveiro) at Avenida Artur Ravara, 3814-501 Aveiro, Portugal. Tel: +351 234 378 300."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-de-sao-teotonio-uls-de-viseu-dao-lafoes",
+    "regionDistrict": "Viseu, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 40.650324,
+    "lng": -7.90636,
+    "name": {
+      "en": "Hospital de São Teotónio (ULS de Viseu Dão-Lafões)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 232 420 500",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Avenida Rei D. Duarte, 3504-509 Viseu, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS de Viseu Dão-Lafões)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital de São Teotónio (ULS de Viseu Dão-Lafões) at Avenida Rei D. Duarte, 3504-509 Viseu, Portugal. Tel: +351 232 420 500."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-sousa-martins-uls-da-guarda",
+    "regionDistrict": "Guarda, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 40.531883,
+    "lng": -7.27568,
+    "name": {
+      "en": "Hospital Sousa Martins (ULS da Guarda)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 271 200 200",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Avenida Rainha Dona Amélia, 6300-858 Guarda, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS da Guarda)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital Sousa Martins (ULS da Guarda) at Avenida Rainha Dona Amélia, 6300-858 Guarda, Portugal. Tel: +351 271 200 200."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-pero-da-covilha-uls-da-cova-da-beira",
+    "regionDistrict": "Covilhã, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 40.266569,
+    "lng": -7.492393,
+    "name": {
+      "en": "Hospital Pêro da Covilhã (ULS da Cova da Beira)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 275 330 000",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Alameda Pêro da Covilhã, Quinta do Alvito, 6200-251 Covilhã, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS da Cova da Beira)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital Pêro da Covilhã (ULS da Cova da Beira) at Alameda Pêro da Covilhã, Quinta do Alvito, 6200-251 Covilhã, Portugal. Tel: +351 275 330 000."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-amato-lusitano-uls-de-castelo-branco",
+    "regionDistrict": "Castelo Branco, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 39.822828,
+    "lng": -7.499915,
+    "name": {
+      "en": "Hospital Amato Lusitano (ULS de Castelo Branco)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 272 000 272",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Avenida Pedro Álvares Cabral, 6000-085 Castelo Branco, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS de Castelo Branco)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital Amato Lusitano (ULS de Castelo Branco) at Avenida Pedro Álvares Cabral, 6000-085 Castelo Branco, Portugal. Tel: +351 272 000 272."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-de-sao-joao-uls-de-sao-joao",
+    "regionDistrict": "Porto, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.181196,
+    "lng": -8.601103,
+    "name": {
+      "en": "Hospital de São João (ULS de São João)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 225 512 100",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Alameda Professor Hernâni Monteiro, 4202-451 Porto, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS de São João)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital de São João (ULS de São João) at Alameda Professor Hernâni Monteiro, 4202-451 Porto, Portugal. Tel: +351 225 512 100."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-pedro-hispano-uls-de-matosinhos",
+    "regionDistrict": "Matosinhos, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.182313,
+    "lng": -8.662945,
+    "name": {
+      "en": "Hospital Pedro Hispano (ULS de Matosinhos)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 229 391 000",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Rua Dr. Eduardo Torres, 4464-513 Senhora da Hora, Matosinhos, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS de Matosinhos)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital Pedro Hispano (ULS de Matosinhos) at Rua Dr. Eduardo Torres, 4464-513 Senhora da Hora, Matosinhos, Portugal. Tel: +351 229 391 000."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-eduardo-santos-silva-uls-de-gaia-espinh",
+    "regionDistrict": "Vila Nova de Gaia, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.104664,
+    "lng": -8.592418,
+    "name": {
+      "en": "Hospital Eduardo Santos Silva (ULS de Gaia/Espinho)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 227 865 100",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Rua Conceição Fernandes, 4434-502 Vila Nova de Gaia, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS de Vila Nova de Gaia/Espinho)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital Eduardo Santos Silva (ULS de Gaia/Espinho) at Rua Conceição Fernandes, 4434-502 Vila Nova de Gaia, Portugal. Tel: +351 227 865 100."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-de-sao-sebastiao-uls-de-entre-douro-e-v",
+    "regionDistrict": "Santa Maria da Feira, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 40.930509,
+    "lng": -8.546783,
+    "name": {
+      "en": "Hospital de São Sebastião (ULS de Entre Douro e Vouga)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 256 379 700",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Rua Dr. Cândido de Pinho, 4520-211 Santa Maria da Feira, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS de Entre Douro e Vouga)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital de São Sebastião (ULS de Entre Douro e Vouga) at Rua Dr. Cândido de Pinho, 4520-211 Santa Maria da Feira, Portugal. Tel: +351 256 379 700."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-da-povoa-de-varzim-uls-da-povoa-de-varz",
+    "regionDistrict": "Póvoa de Varzim, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.382944,
+    "lng": -8.758771,
+    "name": {
+      "en": "Hospital da Póvoa de Varzim (ULS da Póvoa de Varzim/Vila do Conde)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 252 690 600",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Largo da Misericórdia, 4490-421 Póvoa de Varzim, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS da Póvoa de Varzim/Vila do Conde)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital da Póvoa de Varzim (ULS da Póvoa de Varzim/Vila do Conde) at Largo da Misericórdia, 4490-421 Póvoa de Varzim, Portugal. Tel: +351 252 690 600."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-de-sao-joao-de-deus-uls-do-medio-ave-fa",
+    "regionDistrict": "Vila Nova de Famalicão, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.412768,
+    "lng": -8.522423,
+    "name": {
+      "en": "Hospital de São João de Deus (ULS do Médio Ave, Famalicão)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 252 300 800",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Rua de Cupertino de Miranda, 4760-124 Vila Nova de Famalicão, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS do Médio Ave)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital de São João de Deus (ULS do Médio Ave, Famalicão) at Rua de Cupertino de Miranda, 4760-124 Vila Nova de Famalicão, Portugal. Tel: +351 252 300 800."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-padre-americo-uls-do-tamega-e-sousa-pen",
+    "regionDistrict": "Penafiel, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.196875,
+    "lng": -8.308815,
+    "name": {
+      "en": "Hospital Padre Américo (ULS do Tâmega e Sousa, Penafiel)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 255 714 000",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Avenida do Hospital Padre Américo 210, Guilhufe, 4560-136 Penafiel, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS do Tâmega e Sousa)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital Padre Américo (ULS do Tâmega e Sousa, Penafiel) at Avenida do Hospital Padre Américo 210, Guilhufe, 4560-136 Penafiel, Portugal. Tel: +351 255 714 000."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-da-senhora-da-oliveira-uls-do-alto-ave-",
+    "regionDistrict": "Guimarães, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.442326,
+    "lng": -8.30554,
+    "name": {
+      "en": "Hospital da Senhora da Oliveira (ULS do Alto Ave, Guimarães)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 253 540 330",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Rua dos Cutileiros, Creixomil, 4835-044 Guimarães, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS do Alto Ave)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital da Senhora da Oliveira (ULS do Alto Ave, Guimarães) at Rua dos Cutileiros, Creixomil, 4835-044 Guimarães, Portugal. Tel: +351 253 540 330."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-de-braga-uls-de-braga",
+    "regionDistrict": "Braga, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.567689,
+    "lng": -8.399388,
+    "name": {
+      "en": "Hospital de Braga (ULS de Braga)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 253 027 000",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Lugar das Sete Fontes, São Victor, 4710-243 Braga, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS de Braga)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital de Braga (ULS de Braga) at Lugar das Sete Fontes, São Victor, 4710-243 Braga, Portugal. Tel: +351 253 027 000."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-de-santa-luzia-uls-do-alto-minho",
+    "regionDistrict": "Viana do Castelo, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.69689,
+    "lng": -8.832852,
+    "name": {
+      "en": "Hospital de Santa Luzia (ULS do Alto Minho)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 258 802 100",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Estrada de Santa Luzia, 4904-858 Viana do Castelo, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS do Alto Minho)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital de Santa Luzia (ULS do Alto Minho) at Estrada de Santa Luzia, 4904-858 Viana do Castelo, Portugal. Tel: +351 258 802 100."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-de-sao-pedro-uls-de-tras-os-montes-e-al",
+    "regionDistrict": "Vila Real, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.310331,
+    "lng": -7.760103,
+    "name": {
+      "en": "Hospital de São Pedro (ULS de Trás-os-Montes e Alto Douro)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 259 300 500",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Avenida da Noruega, Lordelo, 5000-508 Vila Real, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS de Trás-os-Montes e Alto Douro)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital de São Pedro (ULS de Trás-os-Montes e Alto Douro) at Avenida da Noruega, Lordelo, 5000-508 Vila Real, Portugal. Tel: +351 259 300 500."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-distrital-de-braganca-uls-do-nordeste",
+    "regionDistrict": "Bragança, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.802452,
+    "lng": -6.768198,
+    "name": {
+      "en": "Hospital Distrital de Bragança (ULS do Nordeste)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 273 310 800",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Avenida Abade de Baçal, 5301-852 Bragança, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS do Nordeste)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital Distrital de Bragança (ULS do Nordeste) at Avenida Abade de Baçal, 5301-852 Bragança, Portugal. Tel: +351 273 310 800."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-dr-jose-maria-grande-uls-do-alto-alente",
+    "regionDistrict": "Portalegre, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 39.300218,
+    "lng": -7.427868,
+    "name": {
+      "en": "Hospital Dr. José Maria Grande (ULS do Alto Alentejo)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 245 301 000",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Avenida de Santo António, 7301-853 Portalegre, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS do Alto Alentejo)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital Dr. José Maria Grande (ULS do Alto Alentejo) at Avenida de Santo António, 7301-853 Portalegre, Portugal. Tel: +351 245 301 000."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-do-espirito-santo-uls-do-alentejo-centr",
+    "regionDistrict": "Évora, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.56919,
+    "lng": -7.902063,
+    "name": {
+      "en": "Hospital do Espírito Santo (ULS do Alentejo Central)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 266 740 100",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Largo do Senhor da Pobreza, 7000-811 Évora, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS do Alentejo Central)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital do Espírito Santo (ULS do Alentejo Central) at Largo do Senhor da Pobreza, 7000-811 Évora, Portugal. Tel: +351 266 740 100."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-jose-joaquim-fernandes-uls-do-baixo-ale",
+    "regionDistrict": "Beja, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.013806,
+    "lng": -7.869755,
+    "name": {
+      "en": "Hospital José Joaquim Fernandes (ULS do Baixo Alentejo)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 284 310 200",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Rua Dr. António Fernando Covas Lima, 7801-849 Beja, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS do Baixo Alentejo)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital José Joaquim Fernandes (ULS do Baixo Alentejo) at Rua Dr. António Fernando Covas Lima, 7801-849 Beja, Portugal. Tel: +351 284 310 200."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-de-faro-uls-do-algarve",
+    "regionDistrict": "Faro, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 37.024698,
+    "lng": -7.928798,
+    "name": {
+      "en": "Hospital de Faro (ULS do Algarve)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 289 891 100",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Rua Leão Penedo, 8000-386 Faro, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS do Algarve)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital de Faro (ULS do Algarve) at Rua Leão Penedo, 8000-386 Faro, Portugal. Tel: +351 289 891 100."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-de-portimao-uls-do-algarve",
+    "regionDistrict": "Portimão, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 37.155391,
+    "lng": -8.539398,
+    "name": {
+      "en": "Hospital de Portimão (ULS do Algarve)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 282 450 300",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Sítio do Poço Seco, 8500-338 Portimão, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): SNS Public Maternity Hospital (ULS do Algarve)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital de Portimão (ULS do Algarve) at Sítio do Poço Seco, 8500-338 Portimão, Portugal. Tel: +351 282 450 300."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-dr-nelio-mendonca-sesaram-funchal",
+    "regionDistrict": "Funchal, Madeira, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 32.64814,
+    "lng": -16.924466,
+    "name": {
+      "en": "Hospital Dr. Nélio Mendonça (SESARAM, Funchal)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 291 705 600",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Avenida Luís de Camões 57, 9004-514 Funchal, Madeira, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): Public Regional Maternity Hospital (SESARAM, Autonomous Region of Madeira)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital Dr. Nélio Mendonça (SESARAM, Funchal) at Avenida Luís de Camões 57, 9004-514 Funchal, Madeira, Portugal. Tel: +351 291 705 600."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-do-divino-espirito-santo-hdes-ponta-del",
+    "regionDistrict": "Ponta Delgada, Azores, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 37.751556,
+    "lng": -25.676489,
+    "name": {
+      "en": "Hospital do Divino Espírito Santo (HDES, Ponta Delgada)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 296 203 000",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Avenida D. Manuel I, 9500-370 Ponta Delgada, Azores, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): Public Regional Maternity Hospital (SRS Azores, São Miguel Island)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital do Divino Espírito Santo (HDES, Ponta Delgada) at Avenida D. Manuel I, 9500-370 Ponta Delgada, Azores, Portugal. Tel: +351 296 203 000."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-de-santo-espirito-da-ilha-terceira-hsei",
+    "regionDistrict": "Angra do Heroísmo, Azores, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.668575,
+    "lng": -27.219995,
+    "name": {
+      "en": "Hospital de Santo Espírito da Ilha Terceira (HSEIT)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 295 403 200",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Canada do Breado, 9700-049 Angra do Heroísmo, Azores, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): Public Regional Maternity Hospital (SRS Azores, Terceira Island)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital de Santo Espírito da Ilha Terceira (HSEIT) at Canada do Breado, 9700-049 Angra do Heroísmo, Azores, Portugal. Tel: +351 295 403 200."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-da-horta-faial",
+    "regionDistrict": "Horta, Azores, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.530983,
+    "lng": -28.635906,
+    "name": {
+      "en": "Hospital da Horta (Faial)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 292 201 000",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Estrada Príncipe Alberto do Mónaco, 9900-038 Horta, Azores, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): Public Regional Maternity Hospital (SRS Azores, Faial Island)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital da Horta (Faial) at Estrada Príncipe Alberto do Mónaco, 9900-038 Horta, Azores, Portugal. Tel: +351 292 201 000."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-cuf-descobertas",
+    "regionDistrict": "Lisbon, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.758053,
+    "lng": -9.099,
+    "name": {
+      "en": "Hospital CUF Descobertas"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 210 025 200",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Rua Mário Botas, Parque das Nações, 1998-018 Lisboa, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): ERS-Licensed Private Maternity & OB/GYN Hospital (CUF)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital CUF Descobertas at Rua Mário Botas, Parque das Nações, 1998-018 Lisboa, Portugal. Tel: +351 210 025 200."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-cuf-tejo",
+    "regionDistrict": "Lisbon, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.703467,
+    "lng": -9.173154,
+    "name": {
+      "en": "Hospital CUF Tejo"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 211 648 700",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Avenida José Manuel de Mello 171, 1350-352 Lisboa, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): ERS-Licensed Private Maternity & OB/GYN Hospital (CUF)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital CUF Tejo at Avenida José Manuel de Mello 171, 1350-352 Lisboa, Portugal. Tel: +351 211 648 700."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-cuf-porto",
+    "regionDistrict": "Porto, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.175954,
+    "lng": -8.669079,
+    "name": {
+      "en": "Hospital CUF Porto"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 220 039 000",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Estrada da Circunvalação 14341, 4100-180 Porto, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): ERS-Licensed Private Maternity & OB/GYN Hospital (CUF)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital CUF Porto at Estrada da Circunvalação 14341, 4100-180 Porto, Portugal. Tel: +351 220 039 000."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-particular-de-gambelas-cuf-faro-hpa-sau",
+    "regionDistrict": "Faro, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 37.045211,
+    "lng": -7.968076,
+    "name": {
+      "en": "Hospital Particular de Gambelas (CUF Faro / HPA Saúde)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 282 420 400",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Urbanização Casal de Gambelas, Lote 2, 8005-226 Faro, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): ERS-Licensed Private Maternity & OB/GYN Hospital (CUF / HPA Saúde)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital Particular de Gambelas (CUF Faro / HPA Saúde) at Urbanização Casal de Gambelas, Lote 2, 8005-226 Faro, Portugal. Tel: +351 282 420 400."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-particular-do-algarve-alvor-cuf-alvor-h",
+    "regionDistrict": "Portimão, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 37.130666,
+    "lng": -8.582174,
+    "name": {
+      "en": "Hospital Particular do Algarve Alvor (CUF Alvor / HPA Saúde)"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 282 420 400",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Sítio Cruz da Bota, Lote 27, Estrada de Alvor, 8500-322 Portimão, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): ERS-Licensed Private Maternity & OB/GYN Hospital (CUF / HPA Saúde)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital Particular do Algarve Alvor (CUF Alvor / HPA Saúde) at Sítio Cruz da Bota, Lote 27, Estrada de Alvor, 8500-322 Portimão, Portugal. Tel: +351 282 420 400."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-cuf-madeira",
+    "regionDistrict": "Funchal, Madeira, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 32.647726,
+    "lng": -16.941732,
+    "name": {
+      "en": "Hospital CUF Madeira"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 291 003 300",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Avenida Mário Soares 143, 9000-783 Funchal, Madeira, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): ERS-Licensed Private Maternity & OB/GYN Hospital (CUF)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital CUF Madeira at Avenida Mário Soares 143, 9000-783 Funchal, Madeira, Portugal. Tel: +351 291 003 300."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-da-luz-lisboa",
+    "regionDistrict": "Lisbon, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.756159,
+    "lng": -9.192444,
+    "name": {
+      "en": "Hospital da Luz Lisboa"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 217 104 400",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Avenida Lusíada 100, 1500-650 Lisboa, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): ERS-Licensed Private Maternity & OB/GYN Hospital (Luz Saúde)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital da Luz Lisboa at Avenida Lusíada 100, 1500-650 Lisboa, Portugal. Tel: +351 217 104 400."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-da-luz-arrabida",
+    "regionDistrict": "Vila Nova de Gaia, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.141037,
+    "lng": -8.635555,
+    "name": {
+      "en": "Hospital da Luz Arrábida"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 223 776 800",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Praceta Henrique Moreira 150, 4400-346 Vila Nova de Gaia, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): ERS-Licensed Private Maternity & OB/GYN Hospital (Luz Saúde)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital da Luz Arrábida at Praceta Henrique Moreira 150, 4400-346 Vila Nova de Gaia, Portugal. Tel: +351 223 776 800."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-da-luz-guimaraes",
+    "regionDistrict": "Guimarães, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.433188,
+    "lng": -8.323385,
+    "name": {
+      "en": "Hospital da Luz Guimarães"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 253 420 300",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Alameda dos Desportos, Santiago de Candoso, 4835-235 Guimarães, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): ERS-Licensed Private Maternity & OB/GYN Hospital (Luz Saúde)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital da Luz Guimarães at Alameda dos Desportos, Santiago de Candoso, 4835-235 Guimarães, Portugal. Tel: +351 253 420 300."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-da-luz-povoa-de-varzim",
+    "regionDistrict": "Póvoa de Varzim, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.394451,
+    "lng": -8.76411,
+    "name": {
+      "en": "Hospital da Luz Póvoa de Varzim"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 252 690 900",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Rua Dom Manuel I 183, 4490-592 Póvoa de Varzim, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): ERS-Licensed Private Maternity & OB/GYN Hospital (Luz Saúde)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital da Luz Póvoa de Varzim at Rua Dom Manuel I 183, 4490-592 Póvoa de Varzim, Portugal. Tel: +351 252 690 900."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-da-luz-vila-real",
+    "regionDistrict": "Vila Real, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.295854,
+    "lng": -7.746696,
+    "name": {
+      "en": "Hospital da Luz Vila Real"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 259 043 970",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Avenida Carvalho Araújo 55, 5000-657 Vila Real, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): ERS-Licensed Private Maternity & OB/GYN Hospital (Luz Saúde)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital da Luz Vila Real at Avenida Carvalho Araújo 55, 5000-657 Vila Real, Portugal. Tel: +351 259 043 970."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-lusiadas-lisboa",
+    "regionDistrict": "Lisbon, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 38.749609,
+    "lng": -9.178894,
+    "name": {
+      "en": "Hospital Lusíadas Lisboa"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 217 704 040",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Rua Abílio Mendes 12, 1500-458 Lisboa, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): ERS-Licensed Private Maternity & OB/GYN Hospital (Lusíadas Saúde)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital Lusíadas Lisboa at Rua Abílio Mendes 12, 1500-458 Lisboa, Portugal. Tel: +351 217 704 040."
+    }
+  },
+  {
+    "id": "eu-pt-mat-hospital-lusiadas-porto",
+    "regionDistrict": "Porto, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.1565,
+    "lng": -8.625778,
+    "name": {
+      "en": "Hospital Lusíadas Porto"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 226 056 450",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Avenida da Boavista 171, 4050-115 Porto, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): ERS-Licensed Private Maternity & OB/GYN Hospital (Lusíadas Saúde)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Hospital Lusíadas Porto at Avenida da Boavista 171, 4050-115 Porto, Portugal. Tel: +351 226 056 450."
+    }
+  },
+  {
+    "id": "eu-pt-mat-trofa-saude-hospital-da-trofa",
+    "regionDistrict": "Trofa, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.343883,
+    "lng": -8.548946,
+    "name": {
+      "en": "Trofa Saúde Hospital da Trofa"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 252 409 100",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Rua António Sá Couto de Araújo 105, 4785-263 Trofa, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): ERS-Licensed Private Maternity & OB/GYN Hospital (Trofa Saúde)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Trofa Saúde Hospital da Trofa at Rua António Sá Couto de Araújo 105, 4785-263 Trofa, Portugal. Tel: +351 252 409 100."
+    }
+  },
+  {
+    "id": "eu-pt-mat-trofa-saude-braga-sul",
+    "regionDistrict": "Braga, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.524575,
+    "lng": -8.413468,
+    "name": {
+      "en": "Trofa Saúde Braga Sul"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 253 680 200",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Lugar da Igreja 61, 4715-196 Braga, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): ERS-Licensed Private Maternity & OB/GYN Hospital (Trofa Saúde)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Trofa Saúde Braga Sul at Lugar da Igreja 61, 4715-196 Braga, Portugal. Tel: +351 253 680 200."
+    }
+  },
+  {
+    "id": "eu-pt-mat-trofa-saude-gaia",
+    "regionDistrict": "Vila Nova de Gaia, Portugal",
+    "type": "hospital",
+    "offersObgyn": true,
+    "lat": 41.120756,
+    "lng": -8.617985,
+    "name": {
+      "en": "Trofa Saúde Gaia"
+    },
+    "categoryBadge": {
+      "en": "Women's / Maternity Facility"
+    },
+    "phone": "+351 220 439 600",
+    "emergencyHotline": "112 / 808 24 24 24 (SNS 24) / 800 202 148 (Domestic Violence)",
+    "address": {
+      "en": "Rua Fernão de Magalhães 2, 4400-629 Vila Nova de Gaia, Portugal"
+    },
+    "services": {
+      "en": [
+        "Women's Health, Maternity & OB/GYN Facility",
+        "Portugal Ministry of Health (SNS / ERS): ERS-Licensed Private Maternity & OB/GYN Hospital (Trofa Saúde)",
+        "Call ahead to confirm current hours, emergency intake, and available services."
+      ]
+    },
+    "directionsText": {
+      "en": "Trofa Saúde Gaia at Rua Fernão de Magalhães 2, 4400-629 Vila Nova de Gaia, Portugal. Tel: +351 220 439 600."
     }
   }
 ];

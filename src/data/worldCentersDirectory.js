@@ -153940,7 +153940,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": [
         "Routine, non-emergent OB/GYN & Women’s Health Clinic (Community Health Center)",
         "Prenatal visits, gynecological exams, reproductive health & family planning",
-        "Not a 24/7 emergency room - call ahead for clinic hours and appointments."
+        "Call ahead to confirm hours and appointments."
       ]
     },
     "directionsText": {
@@ -153970,7 +153970,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": [
         "Routine, non-emergent OB/GYN & Women’s Health Clinic (Community Health Center)",
         "Prenatal visits, gynecological exams, reproductive health & family planning",
-        "Not a 24/7 emergency room - call ahead for clinic hours and appointments."
+        "Call ahead to confirm hours and appointments."
       ]
     },
     "directionsText": {
@@ -154000,7 +154000,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": [
         "Routine, non-emergent OB/GYN & Women’s Health Clinic (Community Health Center)",
         "Prenatal visits, gynecological exams, reproductive health & family planning",
-        "Not a 24/7 emergency room - call ahead for clinic hours and appointments."
+        "Call ahead to confirm hours and appointments."
       ]
     },
     "directionsText": {
@@ -154030,7 +154030,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": [
         "Routine, non-emergent OB/GYN & Women’s Health Clinic (Community Health Center)",
         "Prenatal visits, gynecological exams, reproductive health & family planning",
-        "Not a 24/7 emergency room - call ahead for clinic hours and appointments."
+        "Call ahead to confirm hours and appointments."
       ]
     },
     "directionsText": {
@@ -154060,7 +154060,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": [
         "Routine, non-emergent OB/GYN & Women’s Health Clinic (Community Health Center)",
         "Prenatal visits, gynecological exams, reproductive health & family planning",
-        "Not a 24/7 emergency room - call ahead for clinic hours and appointments."
+        "Call ahead to confirm hours and appointments."
       ]
     },
     "directionsText": {
@@ -154090,7 +154090,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": [
         "Routine, non-emergent OB/GYN & Women’s Health Clinic (Community Health Center)",
         "Prenatal visits, gynecological exams, reproductive health & family planning",
-        "Not a 24/7 emergency room - call ahead for clinic hours and appointments."
+        "Call ahead to confirm hours and appointments."
       ]
     },
     "directionsText": {
@@ -154120,7 +154120,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": [
         "Routine, non-emergent OB/GYN & Women’s Health Clinic (Community Health Center)",
         "Prenatal visits, gynecological exams, reproductive health & family planning",
-        "Not a 24/7 emergency room - call ahead for clinic hours and appointments."
+        "Call ahead to confirm hours and appointments."
       ]
     },
     "directionsText": {
@@ -154150,7 +154150,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": [
         "Routine, non-emergent OB/GYN & Women’s Health Clinic (Community Health Center)",
         "Prenatal visits, gynecological exams, reproductive health & family planning",
-        "Not a 24/7 emergency room - call ahead for clinic hours and appointments."
+        "Call ahead to confirm hours and appointments."
       ]
     },
     "directionsText": {
@@ -154180,7 +154180,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": [
         "Routine, non-emergent OB/GYN & Women’s Health Clinic (Community Health Center)",
         "Prenatal visits, gynecological exams, reproductive health & family planning",
-        "Not a 24/7 emergency room - call ahead for clinic hours and appointments."
+        "Call ahead to confirm hours and appointments."
       ]
     },
     "directionsText": {
@@ -154210,7 +154210,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": [
         "Routine, non-emergent OB/GYN & Women’s Health Clinic (Community Health Center)",
         "Prenatal visits, gynecological exams, reproductive health & family planning",
-        "Not a 24/7 emergency room - call ahead for clinic hours and appointments."
+        "Call ahead to confirm hours and appointments."
       ]
     },
     "directionsText": {
@@ -154240,7 +154240,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": [
         "Routine, non-emergent OB/GYN & Women’s Health Clinic (Community Health Center)",
         "Prenatal visits, gynecological exams, reproductive health & family planning",
-        "Not a 24/7 emergency room - call ahead for clinic hours and appointments."
+        "Call ahead to confirm hours and appointments."
       ]
     },
     "directionsText": {
@@ -154270,7 +154270,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": [
         "Routine, non-emergent OB/GYN & Women’s Health Clinic (Community Health Center)",
         "Prenatal visits, gynecological exams, reproductive health & family planning",
-        "Not a 24/7 emergency room - call ahead for clinic hours and appointments."
+        "Call ahead to confirm hours and appointments."
       ]
     },
     "directionsText": {
@@ -154300,7 +154300,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": [
         "Routine, non-emergent OB/GYN & Women’s Health Clinic (Community Health Center)",
         "Prenatal visits, gynecological exams, reproductive health & family planning",
-        "Not a 24/7 emergency room - call ahead for clinic hours and appointments."
+        "Call ahead to confirm hours and appointments."
       ]
     },
     "directionsText": {
@@ -154330,7 +154330,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": [
         "Routine, non-emergent OB/GYN & Women’s Health Clinic (Community Health Center)",
         "Prenatal visits, gynecological exams, reproductive health & family planning",
-        "Not a 24/7 emergency room - call ahead for clinic hours and appointments."
+        "Call ahead to confirm hours and appointments."
       ]
     },
     "directionsText": {
@@ -154360,7 +154360,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": [
         "Routine, non-emergent OB/GYN & Women’s Health Clinic (Community Health Center)",
         "Prenatal visits, gynecological exams, reproductive health & family planning",
-        "Not a 24/7 emergency room - call ahead for clinic hours and appointments."
+        "Call ahead to confirm hours and appointments."
       ]
     },
     "directionsText": {
@@ -154390,7 +154390,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": [
         "Routine, non-emergent OB/GYN & Women’s Health Clinic (Community Health Center)",
         "Prenatal visits, gynecological exams, reproductive health & family planning",
-        "Not a 24/7 emergency room - call ahead for clinic hours and appointments."
+        "Call ahead to confirm hours and appointments."
       ]
     },
     "directionsText": {
@@ -154420,7 +154420,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": [
         "Routine, non-emergent OB/GYN & Women’s Health Clinic (Community Health Center)",
         "Prenatal visits, gynecological exams, reproductive health & family planning",
-        "Not a 24/7 emergency room - call ahead for clinic hours and appointments."
+        "Call ahead to confirm hours and appointments."
       ]
     },
     "directionsText": {
@@ -154451,7 +154451,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": [
         "Specialty: Obstetrics & Gynecology",
         "Hours: Mon-Fri 8:30 AM - 5:00 PM",
-        "Not a 24/7 emergency room - call ahead to confirm hours and appointments."
+        "Call ahead to confirm hours and appointments."
       ]
     },
     "directionsText": {
@@ -154482,7 +154482,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": [
         "Specialty: Obstetrics & Gynecology",
         "Hours: Mon, Tue, Thu, Fri 8:30 AM - 5:00 PM; Wed 8:30 AM - 7:00 PM",
-        "Not a 24/7 emergency room - call ahead to confirm hours and appointments."
+        "Call ahead to confirm hours and appointments."
       ]
     },
     "directionsText": {
@@ -154513,7 +154513,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": [
         "Specialty: Obstetrics & Gynecology",
         "Hours: Mon-Fri 9:00 AM - 5:00 PM",
-        "Not a 24/7 emergency room - call ahead to confirm hours and appointments."
+        "Call ahead to confirm hours and appointments."
       ]
     },
     "directionsText": {

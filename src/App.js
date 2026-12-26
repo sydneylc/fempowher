@@ -20,7 +20,7 @@ import {
   isRtlLanguage,
   cleanBackLabel
 } from './data/translations.js?v=445';
-import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=446';
+import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=447';
 import { AGE_SPECIFIC_ISSUES, getEducationTopicIssues } from './data/healthContent.js?v=429';
 import { fetchLiveCentersNearPoint, isInvalidFacilityName } from './data/liveOverpassDiscovery.js?v=446';
 import { getImmediateCrisisInfoForArea, getRegionalEmergencyNumberForClinic } from './data/emergencyHotlinesByArea.js?v=437';
@@ -2770,9 +2770,13 @@ export default function App() {
                   },
                   h(
                     'div',
-                    { className: 'font-bold'},
-                    selectedClinic.address?.[lang] || selectedClinic.address?.en || (typeof selectedClinic.address === 'string' ? selectedClinic.address : ''),
-                    ' (',
+                    { className: 'font-bold leading-snug' },
+                    selectedClinic.address?.[lang] || selectedClinic.address?.en || (typeof selectedClinic.address === 'string' ? selectedClinic.address : '')
+                  ),
+                  h(
+                    'div',
+                    { className: 'font-semibold opacity-90', style: { color: '#7A1634' } },
+                    '(',
                     h(
                       'bdi',
                       null,
@@ -2819,33 +2823,70 @@ export default function App() {
                 ),
                 h(
                   'div',
-                  { className: 'mt-2.5'},
+                  { className: 'mt-2.5' },
                   h(
                     'ul',
-                    { className: 'space-y-1'},
-                    (selectedClinic.services?.[lang] || selectedClinic.services?.en || (Array.isArray(selectedClinic.services) ? selectedClinic.services : [])).map((srv, idx) => {
-                      const enSrv = selectedClinic.services?.en?.[idx] || '';
-                      const combinedSrv = `${srv || ''} ${enSrv}`;
-                      const isDisclaimerLine = /call ahead|not yet verified|not individually verified|does not|not an ob|unverified|confirm/i.test(combinedSrv);
-                      const isFemaleHealthLine = !isDisclaimerLine && MATERNITY_NAME_REGEX.test(combinedSrv);
-                      return h(
-                        'li',
-                        { key: idx, className: 'text-xs flex items-center gap-1.5 font-bold', style: { color: '#9F133A'} },
-                        isFemaleHealthLine
-                          ? renderMaroonPregnantIcon(15)
-                          : h('span', { style: { color: '#CF366C'} }, '-'),
-                        h('span', null, srv)
+                    { className: 'space-y-1.5' },
+                    (() => {
+                      const rawSvcs =
+                        selectedClinic.services?.[lang] ||
+                        selectedClinic.services?.en ||
+                        (Array.isArray(selectedClinic.services) ? selectedClinic.services : []);
+                      const decorated = rawSvcs.map((srv, idx) => {
+                        const enSrv = selectedClinic.services?.en?.[idx] || '';
+                        const combinedSrv = `${srv || ''} ${enSrv}`;
+                        const isDisclaimerLine = /call ahead|not yet verified|not individually verified|does not|not an ob|unverified|confirm/i.test(combinedSrv);
+                        const isFemaleHealthLine = !isDisclaimerLine && MATERNITY_NAME_REGEX.test(combinedSrv);
+                        return { srv, idx, isFemaleHealthLine };
+                      });
+                      // Place regular bullets first and any maternity-icon bullet cleanly at the bottom
+                      const ordered = [
+                        ...decorated.filter((item) => !item.isFemaleHealthLine),
+                        ...decorated.filter((item) => item.isFemaleHealthLine)
+                      ];
+                      return ordered.map(({ srv, idx, isFemaleHealthLine }) =>
+                        h(
+                          'li',
+                          {
+                            key: idx,
+                            className: 'text-xs flex items-start gap-2 font-bold leading-snug',
+                            style: { color: '#9F133A' }
+                          },
+                          h(
+                            'span',
+                            {
+                              className: 'w-4 shrink-0 flex items-center justify-center',
+                              style: { marginTop: isFemaleHealthLine ? '1px' : '0px', color: '#CF366C' }
+                            },
+                            isFemaleHealthLine ? renderMaroonPregnantIcon(14) : '•'
+                          ),
+                          h('span', { className: 'flex-1' }, srv)
+                        )
                       );
-                    })
+                    })()
                   )
                 ),
                 h(
                   'div',
                   {
-                    className: 'mt-2.5 text-xs p-2.5 rounded-xl border font-bold',
-                    style: { backgroundColor: '#FFF0FA', borderColor: '#CF366C', color: '#9F133A'}
+                    className: 'mt-2.5 text-xs p-2.5 rounded-xl border font-bold leading-snug space-y-1',
+                    style: { backgroundColor: '#FFF0FA', borderColor: '#CF366C', color: '#9F133A' }
                   },
-                  selectedClinic.directionsText?.[lang] || selectedClinic.directionsText?.en || selectedClinic.details?.en || ''
+                  (() => {
+                    const rawDir =
+                      selectedClinic.directionsText?.[lang] ||
+                      selectedClinic.directionsText?.en ||
+                      selectedClinic.details?.en ||
+                      '';
+                    const tapMatch = rawDir.match(/^(.*?\.)\s*(Tap Get Directions.*)$/i);
+                    if (tapMatch) {
+                      return [
+                        h('div', { key: 'loc' }, tapMatch[1].trim()),
+                        h('div', { key: 'tap', style: { color: '#CF366C' } }, tapMatch[2].trim())
+                      ];
+                    }
+                    return rawDir;
+                  })()
                 ),
                 h(
                   'div',

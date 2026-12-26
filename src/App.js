@@ -39,7 +39,8 @@ import AnonPage1 from './pages/AnonPage1.js?v=429';
 import TOTAL_ANON_CONFIG from './pages/TotalAnon.js?v=429';
 import FemPowHerPreBoardingBPage from './pages/FemPowHerPreBoardingBPage.js?v=429';
 import MapLegend1 from './pages/MapLegend1.js?v=429';
-import DatabasePage1 from './pages/DatabasePage1.js?v=434';
+import DatabasePage1 from './pages/DatabasePage1.js?v=439';
+import HelplinesPage1 from './pages/HelplinesPage1.js?v=439';
 import MyBodyandHealthHomePage1 from './pages/MyBodyandHealthHomePage1.js?v=429';
 import { findClosestGeoPlace, resolveMultilingualAlias } from './pages/SmartSearchBtn1.js?v=435';
 import MyBodyHomePage from './pages/MyBodyHomePage.js?v=429';
@@ -3975,6 +3976,11 @@ export default function App() {
           extractContactLines,
           extractOpenHours,
           getRegionalEmergencyNumberForClinic
+        }),
+
+      activeTab === 'HelplinesPage1' &&
+        h(HelplinesPage1, {
+          getRegionalEmergencyNumberForClinic
         })
     ),
 
@@ -4005,7 +4011,8 @@ export default function App() {
         { id: 'profile', title: t.tabProfile, isProfile: true }
       ].map((tab, idx) => {
         const active =
-          activeTab === tab.id || (tab.id === 'map' && activeTab === 'DatabasePage1');
+          activeTab === tab.id ||
+          (tab.id === 'map' && (activeTab === 'DatabasePage1' || activeTab === 'HelplinesPage1'));
         const tabButton = h(
           'button',
           {
@@ -4061,7 +4068,7 @@ export default function App() {
               h(
                 'div',
                 {
-                  className: 'absolute bottom-full left-0 right-0 pb-1.5 px-1.5 z-50 flex flex-col items-center'
+                  className: 'absolute bottom-full left-0 right-0 pb-1.5 px-1.5 z-50 flex flex-col items-center gap-1.5'
                 },
                 h(
                   'button',
@@ -4079,6 +4086,23 @@ export default function App() {
                     }
                   },
                   'Database'
+                ),
+                h(
+                  'button',
+                  {
+                    type: 'button',
+                    onClick: (e) => {
+                      e.stopPropagation();
+                      setActiveTab('HelplinesPage1');
+                      setIsMapHover(false);
+                    },
+                    className: 'w-full py-2.5 px-3 rounded-xl font-bold text-xs sm:text-sm text-white shadow-xl transition cursor-pointer text-center',
+                    style: {
+                      background: 'linear-gradient(135deg, #8F1034 0%, #CF366C 100%)',
+                      border: '2px solid #FEACEC'
+                    }
+                  },
+                  'Helplines'
                 )
               ),
             tabButton

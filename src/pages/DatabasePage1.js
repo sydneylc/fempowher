@@ -523,6 +523,12 @@ export default function DatabasePage1({
         { className: 'w-full space-y-6' },
         [
           {
+            name: 'NO MORE Global Directory: FGM Resources & Gender-Based Violence Support',
+            url: 'https://nomoredirectory.org/fgm/',
+            description:
+              'The NO MORE Global Directory compiles verified international support foundations, counseling centers, specialized medical clinics, and helplines for women and girls affected by female genital mutilation (FGM), domestic violence, and sexual assault. Their FGM Resources catalog powers FemPowHer’s initial FGM listings in the Global Helplines Directory.'
+          },
+          {
             name: 'Lila.help — Global Directory of Helplines & Women’s Shelters',
             url: 'https://lila.help',
             description:

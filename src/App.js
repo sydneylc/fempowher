@@ -1988,15 +1988,17 @@ export default function App() {
       const isSelected = selectedClinic?.id === clinic.id;
       const isSafeHaven = isSafeHavenFacility(clinic);
       const isClinic = isClinicFacility(clinic);
-      const computedSize = Math.round(sizes[idx] * 0.9 * 10) / 10;
-      const sizePx = isSelected ? Math.max(22, computedSize + 6) : Math.max(6.0, computedSize);
+      const computedSize = Math.round(sizes[idx] * (isClinic ? 0.65 : 0.9) * 10) / 10;
+      const sizePx = isSelected
+        ? Math.max(isClinic ? 17 : 22, computedSize + (isClinic ? 4 : 6))
+        : Math.max(isClinic ? 5.2 : 6.0, computedSize);
       const anchorPx = sizePx / 2;
 
       const renderLatLng = map.unproject([pts[idx].x, pts[idx].y], currentZoom);
 
-      // Hand-drawn style SVG Red Cross = Hospitals (#E30B52) & Clinics/Health Centers (darker bright red #8F0019)
+      // Hand-drawn style SVG Red Cross = Hospitals (#E30B52) & smaller slightly darker bright red Clinics (#C4082C)
       // Hand-drawn style SVG Small Heart = Women Safe Havens (#CF366C)
-      const crossFill = isClinic ? '#8F0019' : '#E30B52';
+      const crossFill = isClinic ? '#C4082C' : '#E30B52';
       const pinHtml = isSafeHaven
         ? `<div class="fempowher-map-pin-inner" style="width:${sizePx}px;height:${sizePx}px;display:flex;align-items:center;justify-content:center;cursor:pointer;">
             <svg viewBox="0 0 32 32" width="${sizePx}" height="${sizePx}" style="display:block;overflow:visible;">

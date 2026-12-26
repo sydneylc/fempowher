@@ -134,8 +134,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -169,8 +169,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -204,8 +204,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -239,8 +239,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -274,8 +274,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -309,8 +309,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -344,8 +344,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -1334,8 +1334,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -83476,8 +83476,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -83510,8 +83510,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -83544,8 +83544,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -83632,8 +83632,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -83666,8 +83666,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -83700,8 +83700,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -83788,8 +83788,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -83822,8 +83822,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -83937,8 +83937,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -83971,8 +83971,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -84092,8 +84092,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -84153,8 +84153,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -84336,8 +84336,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -84492,8 +84492,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -84553,8 +84553,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -84587,8 +84587,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -84675,8 +84675,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -84770,8 +84770,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -84804,8 +84804,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -84953,8 +84953,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -84987,8 +84987,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -85021,8 +85021,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -85353,8 +85353,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -85448,8 +85448,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -85516,8 +85516,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -85577,8 +85577,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -85611,8 +85611,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -85733,8 +85733,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -85767,8 +85767,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -85828,8 +85828,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -85862,8 +85862,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -86018,8 +86018,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -86106,8 +86106,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -86140,8 +86140,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -86174,8 +86174,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -86296,8 +86296,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -86418,8 +86418,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -86452,8 +86452,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -86547,8 +86547,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -86913,8 +86913,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -87035,8 +87035,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -87069,8 +87069,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -87157,8 +87157,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -87191,8 +87191,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -87381,8 +87381,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -87679,8 +87679,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -87713,8 +87713,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -87801,8 +87801,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -87835,8 +87835,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -87869,8 +87869,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -87991,8 +87991,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -88106,8 +88106,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -88140,8 +88140,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -88174,8 +88174,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -88269,8 +88269,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -88303,8 +88303,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -88364,8 +88364,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -88398,8 +88398,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -88432,8 +88432,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -88527,8 +88527,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -88561,8 +88561,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -88595,8 +88595,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -88771,8 +88771,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -88927,8 +88927,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -89273,8 +89273,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -89490,8 +89490,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -89673,8 +89673,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -89822,8 +89822,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -89944,8 +89944,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -90154,8 +90154,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -90188,8 +90188,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -90283,8 +90283,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -90371,8 +90371,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -90553,8 +90553,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -90858,8 +90858,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -91197,8 +91197,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -91353,8 +91353,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -91387,8 +91387,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -91942,8 +91942,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -92057,8 +92057,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -92091,8 +92091,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -92152,8 +92152,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -92186,8 +92186,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -100743,8 +100743,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -146561,8 +146561,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -146595,8 +146595,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -146629,8 +146629,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -146812,8 +146812,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -146873,8 +146873,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {
@@ -146995,8 +146995,8 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "services": {
       "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
+        "Call ahead to confirm current hours and emergency intake.",
+        "Women’s Health, Maternity & OB/GYN Facility"
       ]
     },
     "directionsText": {

@@ -282,14 +282,14 @@ function buildFacilityObject(id, cLat, cLng, rawName, tags = {}, regionLabel = '
   const facilityType = classifyFacility(properName, tags);
   const isSafeHaven = facilityType === 'safe-haven';
   const isClinic = facilityType === 'clinic';
-  const isContiguousUS = cLat >= 24.5 && cLat <= 49.5 && cLng >= -125.0 && cLng <= -66.5;
-  const isVettedEurope = cLat >= 35.0 && cLat <= 71.5 && cLng >= -11.0 && cLng <= 32.0;
+  const isExplicitHealthPost =
+    tags.amenity === 'health_post' || tags.healthcare === 'health_post';
 
-  // In the contiguous US and vetted European countries (where FemPowHer loads official Ministry of Health
-  // hospitals and vetted clinics), do not inject unvetted live OpenStreetMap standalone clinic / private
-  // doctor-office nodes (which frequently lack phones/hours or include holistic/solo practices like MVZ offices).
-  // Rural developing-world health posts remain active.
-  if (isClinic && (isContiguousUS || isVettedEurope)) {
+  // Globally block unvetted live OpenStreetMap standalone clinics, solo midwife offices,
+  // and private/holistic doctor practices (which frequently lack phones/hours or pull in
+  // unverified practices worldwide). Only vetted directory clinics, real hospitals,
+  // explicit rural health_post facilities, and women's safe shelters are shown.
+  if (isClinic && !isExplicitHealthPost) {
     return null;
   }
   const isObgyn =
@@ -542,20 +542,19 @@ async function fetchNominatimRuralFallback(lat, lng, radiusKm = 45, regionLabel 
 }
 
 export async function fetchLiveCentersNearPoint(lat, lng, radiusMeters = 45000, regionLabel = 'Local Area') {
-  const cacheKey = `v465:${lat.toFixed(2)},${lng.toFixed(2)},${radiusMeters}`;
+  const cacheKey = `v466:${lat.toFixed(2)},${lng.toFixed(2)},${radiusMeters}`;
   if (overpassCache.has(cacheKey)) {
     return overpassCache.get(cacheKey);
   }
 
-  // Strictly query ONLY verified hospital, birthing_center, midwife, OB/GYN specialty,
-  // rural health_post, and women's shelter tags. Never query generic amenity=clinic or
-  // healthcare=clinic/centre (which pull in medspas, Botox/laser studios, chiropractors, etc.).
+  // Globally query ONLY real hospitals, explicit rural health_post facilities, and
+  // women's shelters. Never query generic clinics, solo doctor offices, midwives, or
+  // standalone healthcare:speciality nodes (which pull unvetted private/holistic offices).
   const query = `
     [out:json][timeout:12];
     (
-      nwr["amenity"~"^(hospital|birthing_center|health_post)$"](around:${radiusMeters},${lat},${lng});
-      nwr["healthcare"~"^(hospital|birthing_center|midwife|health_post)$"](around:${radiusMeters},${lat},${lng});
-      nwr["healthcare:speciality"~"gynaecology|obstetrics|maternity"](around:${radiusMeters},${lat},${lng});
+      nwr["amenity"~"^(hospital|health_post)$"](around:${radiusMeters},${lat},${lng});
+      nwr["healthcare"~"^(hospital|health_post)$"](around:${radiusMeters},${lat},${lng});
       nwr["social_facility"~"^(shelter|women)$"]["social_facility:for"~"woman|women|girl|victim|abuse|gbv|mother"](around:${radiusMeters},${lat},${lng});
       nwr["community_centre:for"~"woman|women|girl|victim|abuse|gbv"](around:${radiusMeters},${lat},${lng});
     );

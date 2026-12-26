@@ -2735,23 +2735,7 @@ export default function App() {
                       cleanTitle,
                       hasWomensHealthInTitle(selectedClinic) &&
                         renderMaroonPregnantIcon(18, { marginInlineStart: '6px', verticalAlign: 'text-bottom' })
-                    ),
-                    selectedPertinentCenters.length > 0 &&
-                      h(
-                        'div',
-                        { className: 'mt-1 space-y-0.5' },
-                        selectedPertinentCenters.map((centerName, cIdx) =>
-                          h(
-                            'div',
-                            {
-                              key: cIdx,
-                              className: 'text-xs font-bold leading-snug',
-                              style: { color: '#CF366C' }
-                            },
-                            `• ${centerName}`
-                          )
-                        )
-                      )
+                    )
                   ),
                   h(
                     'button',
@@ -2865,6 +2849,27 @@ export default function App() {
                       );
                     })()
                   )
+                  selectedPertinentCenters.length > 0 &&
+                    h(
+                      'ul',
+                      { className: 'mt-2 space-y-1.5' },
+                      selectedPertinentCenters.map((centerName, cIdx) =>
+                        h(
+                          'li',
+                          {
+                            key: `pc-${cIdx}`,
+                            className: 'text-xs flex items-start gap-2 font-bold leading-snug',
+                            style: { color: '#CF366C' }
+                          },
+                          h(
+                            'span',
+                            { className: 'w-4 shrink-0 flex items-center justify-center', style: { color: '#CF366C' } },
+                            '•'
+                          ),
+                          h('span', { className: 'flex-1' }, centerName)
+                        )
+                      )
+                    )
                 ),
                 h(
                   'div',
@@ -2878,14 +2883,26 @@ export default function App() {
                       selectedClinic.directionsText?.en ||
                       selectedClinic.details?.en ||
                       '';
-                    const tapMatch = rawDir.match(/^(.*?\.)\s*(Tap Get Directions.*)$/i);
+                    // Cleanly split address/location, Tel:/Phone:, and Tap Get Directions onto separate lines
+                    // and bind "Tel:" to its phone number with a non-breaking space so "Tel:" never orphans alone.
+                    let mainPart = rawDir;
+                    let tapPart = '';
+                    let telPart = '';
+                    const tapMatch = mainPart.match(/^(.*?)\s*(Tap Get Directions.*)$/i);
                     if (tapMatch) {
-                      return [
-                        h('div', { key: 'loc' }, tapMatch[1].trim()),
-                        h('div', { key: 'tap', style: { color: '#CF366C' } }, tapMatch[2].trim())
-                      ];
+                      mainPart = tapMatch[1].trim();
+                      tapPart = tapMatch[2].trim();
                     }
-                    return rawDir;
+                    const telMatch = mainPart.match(/^(.*?)\s*((?:Tel|Phone|Hotline)\s*:\s*.+)$/i);
+                    if (telMatch) {
+                      mainPart = telMatch[1].trim();
+                      telPart = telMatch[2].trim().replace(/((?:Tel|Phone|Hotline):)\s+/gi, '$1\u00A0');
+                    }
+                    const lines = [];
+                    if (mainPart) lines.push(h('div', { key: 'loc' }, mainPart));
+                    if (telPart) lines.push(h('div', { key: 'tel', style: { color: '#CF366C' } }, telPart));
+                    if (tapPart) lines.push(h('div', { key: 'tap', style: { color: '#CF366C' } }, tapPart));
+                    return lines.length > 0 ? lines : rawDir;
                   })()
                 ),
                 h(

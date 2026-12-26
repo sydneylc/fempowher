@@ -20,10 +20,10 @@ import {
   isRtlLanguage,
   cleanBackLabel
 } from './data/translations.js?v=445';
-import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=464';
+import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=465';
 import { AGE_SPECIFIC_ISSUES, getEducationTopicIssues } from './data/healthContent.js?v=429';
-import { fetchLiveCentersNearPoint, isInvalidFacilityName } from './data/liveOverpassDiscovery.js?v=446';
-import { getImmediateCrisisInfoForArea, getRegionalEmergencyNumberForClinic } from './data/emergencyHotlinesByArea.js?v=437';
+import { fetchLiveCentersNearPoint, isInvalidFacilityName } from './data/liveOverpassDiscovery.js?v=465';
+import { getImmediateCrisisInfoForArea, getRegionalEmergencyNumberForClinic } from './data/emergencyHotlinesByArea.js?v=465';
 import {
   resolveUserNationVariables,
   getBeingAWomanContent,
@@ -39,7 +39,7 @@ import AnonPage1 from './pages/AnonPage1.js?v=429';
 import TOTAL_ANON_CONFIG from './pages/TotalAnon.js?v=429';
 import FemPowHerPreBoardingBPage from './pages/FemPowHerPreBoardingBPage.js?v=429';
 import MapLegend1 from './pages/MapLegend1.js?v=429';
-import DatabasePage1 from './pages/DatabasePage1.js?v=464';
+import DatabasePage1 from './pages/DatabasePage1.js?v=465';
 import HelplinesPage1 from './pages/HelplinesPage1.js?v=441';
 import MyBodyandHealthHomePage1 from './pages/MyBodyandHealthHomePage1.js?v=429';
 import { findClosestGeoPlace, resolveMultilingualAlias } from './pages/SmartSearchBtn1.js?v=435';

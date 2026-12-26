@@ -229214,7 +229214,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.130733,
     "lng": 8.686735,
     "name": {
-      "en": "Bürgerhospital und Clementine Kinderhospital gGmbH - Bürgerhospital Frankfurt am Main"
+      "en": "Bürgerhospital und Clementine Kinderhospital - Bürgerhospital Frankfurt am Main"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -229232,7 +229232,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Bürgerhospital und Clementine Kinderhospital gGmbH - Bürgerhospital Frankfurt am Main at Nibelungenallee 37-41, 60318 Frankfurt am Main, Germany. Tel: +49 (0)69/15000."
+      "en": "Bürgerhospital und Clementine Kinderhospital - Bürgerhospital Frankfurt am Main at Nibelungenallee 37-41, 60318 Frankfurt am Main, Germany. Tel: +49 (0)69/15000."
     }
   },
   {
@@ -229243,7 +229243,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.158093,
     "lng": 6.420086,
     "name": {
-      "en": "Städtische Kliniken Mönchengladbach GmbH"
+      "en": "Städtische Kliniken Mönchengladbach"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -229261,7 +229261,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Städtische Kliniken Mönchengladbach GmbH at Hubertusstraße 100, 41239 Mönchengladbach, Germany. Tel: +49 (0)2166/394-0."
+      "en": "Städtische Kliniken Mönchengladbach at Hubertusstraße 100, 41239 Mönchengladbach, Germany. Tel: +49 (0)2166/394-0."
     }
   },
   {
@@ -229330,7 +229330,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 48.154142,
     "lng": 11.532669,
     "name": {
-      "en": "Rotkreuzklinikum München gGmbH"
+      "en": "Rotkreuzklinikum München"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -229348,7 +229348,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Rotkreuzklinikum München gGmbH at Nymphenburger Straße 163, 80634 München, Germany. Tel: +49 (0)89/13030."
+      "en": "Rotkreuzklinikum München at Nymphenburger Straße 163, 80634 München, Germany. Tel: +49 (0)89/13030."
     }
   },
   {
@@ -229388,7 +229388,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.558687,
     "lng": 10.030158,
     "name": {
-      "en": "Kath. Marienkrankenhaus gGmbH"
+      "en": "Kath. Marienkrankenhaus"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -229406,7 +229406,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Kath. Marienkrankenhaus gGmbH at Alfredstraße 9, 22087 Hamburg, Germany. Tel: +49 (0)40/2546-0."
+      "en": "Kath. Marienkrankenhaus at Alfredstraße 9, 22087 Hamburg, Germany. Tel: +49 (0)40/2546-0."
     }
   },
   {
@@ -229620,7 +229620,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.153964,
     "lng": 9.191269,
     "name": {
-      "en": "SLK-Kliniken Heilbronn GmbH- Klinikum am Gesundbrunnen Heilbronn"
+      "en": "SLK-Kliniken Heilbronn - Klinikum am Gesundbrunnen Heilbronn"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -229638,7 +229638,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "SLK-Kliniken Heilbronn GmbH- Klinikum am Gesundbrunnen Heilbronn at Am Gesundbrunnen 20-26, 74078 Heilbronn, Germany. Tel: +49 (0)7131/49-0."
+      "en": "SLK-Kliniken Heilbronn - Klinikum am Gesundbrunnen Heilbronn at Am Gesundbrunnen 20-26, 74078 Heilbronn, Germany. Tel: +49 (0)7131/49-0."
     }
   },
   {
@@ -229678,7 +229678,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.524481,
     "lng": 13.438961,
     "name": {
-      "en": "Vivantes - Netzwerk fuer Gesundheit GmbH Klinikum im Friedrichshain"
+      "en": "Vivantes - Netzwerk fuer Gesundheit Klinikum im Friedrichshain"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -229696,7 +229696,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Vivantes - Netzwerk fuer Gesundheit GmbH Klinikum im Friedrichshain at Landsberger Allee 49, 10249 Berlin, Germany. Tel: +49 (0)30/130-10."
+      "en": "Vivantes - Netzwerk fuer Gesundheit Klinikum im Friedrichshain at Landsberger Allee 49, 10249 Berlin, Germany. Tel: +49 (0)30/130-10."
     }
   },
   {
@@ -229707,7 +229707,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.718586,
     "lng": 8.759052,
     "name": {
-      "en": "St. Vincenz-Kliniken GmbH Vincenz"
+      "en": "St. Vincenz-Kliniken Vincenz"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -229725,7 +229725,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "St. Vincenz-Kliniken GmbH Vincenz at Am Busdorf 2, 33098 Paderborn, Germany. Tel: +49 (0)5251/860."
+      "en": "St. Vincenz-Kliniken Vincenz at Am Busdorf 2, 33098 Paderborn, Germany. Tel: +49 (0)5251/860."
     }
   },
   {
@@ -229736,7 +229736,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.445465,
     "lng": 7.033164,
     "name": {
-      "en": "Elisabeth-Krankenhaus Essen GmbH"
+      "en": "Elisabeth-Krankenhaus Essen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -229754,7 +229754,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Elisabeth-Krankenhaus Essen GmbH at Klara-Kopp-Weg 1, 45138 Essen, Ruhr, Germany. Tel: +49 (0)201/897-0."
+      "en": "Elisabeth-Krankenhaus Essen at Klara-Kopp-Weg 1, 45138 Essen, Ruhr, Germany. Tel: +49 (0)201/897-0."
     }
   },
   {
@@ -229794,7 +229794,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 48.7699,
     "lng": 11.378404,
     "name": {
-      "en": "Klinikum Ingolstadt GmbH"
+      "en": "Klinikum Ingolstadt"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -229812,7 +229812,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Ingolstadt GmbH at Krumenauerstraße 25, 85049 Ingolstadt, Donau, Germany. Tel: +49 (0)841/880-0."
+      "en": "Klinikum Ingolstadt at Krumenauerstraße 25, 85049 Ingolstadt, Donau, Germany. Tel: +49 (0)841/880-0."
     }
   },
   {
@@ -229881,7 +229881,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.874027,
     "lng": 8.646875,
     "name": {
-      "en": "Klinikum Darmstadt GmbH"
+      "en": "Klinikum Darmstadt"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -229899,7 +229899,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Darmstadt GmbH at Grafenstraße 9, 64283 Darmstadt, Germany. Tel: +49 (0)6151/107-0."
+      "en": "Klinikum Darmstadt at Grafenstraße 9, 64283 Darmstadt, Germany. Tel: +49 (0)6151/107-0."
     }
   },
   {
@@ -229910,7 +229910,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.017178,
     "lng": 8.373054,
     "name": {
-      "en": "Städtisches Klinikum Karlsruhe gGmbH"
+      "en": "Städtisches Klinikum Karlsruhe"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -229928,7 +229928,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Städtisches Klinikum Karlsruhe gGmbH at Moltkestraße 90, 76133 Karlsruhe, Baden, Germany. Tel: +49 (0)721/974-0."
+      "en": "Städtisches Klinikum Karlsruhe at Moltkestraße 90, 76133 Karlsruhe, Baden, Germany. Tel: +49 (0)721/974-0."
     }
   },
   {
@@ -230084,7 +230084,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.754481,
     "lng": 6.630994,
     "name": {
-      "en": "Klinikum Mutterhaus der Borromäerinnen gGmbH"
+      "en": "Klinikum Mutterhaus der Borromäerinnen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -230102,7 +230102,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Mutterhaus der Borromäerinnen gGmbH at Feldstraße 16, 54290 Trier, Germany. Tel: +49 (0)651/9470."
+      "en": "Klinikum Mutterhaus der Borromäerinnen at Feldstraße 16, 54290 Trier, Germany. Tel: +49 (0)651/9470."
     }
   },
   {
@@ -230142,7 +230142,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.10794,
     "lng": 8.543833,
     "name": {
-      "en": "Klinikum Frankfurt Höchst GmbH"
+      "en": "Klinikum Frankfurt Höchst"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -230160,7 +230160,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Frankfurt Höchst GmbH at Gotenstraße 6-8, 65929 Frankfurt am Main, Germany. Tel: +49 (0)69/3106-0."
+      "en": "Klinikum Frankfurt Höchst at Gotenstraße 6-8, 65929 Frankfurt am Main, Germany. Tel: +49 (0)69/3106-0."
     }
   },
   {
@@ -230258,7 +230258,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.960632,
     "lng": 7.648671,
     "name": {
-      "en": "St. Franziskus-Hospital GmbH"
+      "en": "St. Franziskus-Hospital"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -230276,7 +230276,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "St. Franziskus-Hospital GmbH at Hohenzollernring 70, 48145 Münster, Westfalen, Germany. Tel: +49 (0)251/935-0."
+      "en": "St. Franziskus-Hospital at Hohenzollernring 70, 48145 Münster, Westfalen, Germany. Tel: +49 (0)251/935-0."
     }
   },
   {
@@ -230432,7 +230432,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.274636,
     "lng": 10.502998,
     "name": {
-      "en": "Städtisches Klinikum Braunschweig gGmbH Celler Straße"
+      "en": "Städtisches Klinikum Braunschweig Celler Straße"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -230450,7 +230450,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Städtisches Klinikum Braunschweig gGmbH Celler Straße at Celler Straße 38, 38114 Braunschweig, Germany. Tel: +49 (0)531/595-0."
+      "en": "Städtisches Klinikum Braunschweig Celler Straße at Celler Straße 38, 38114 Braunschweig, Germany. Tel: +49 (0)531/595-0."
     }
   },
   {
@@ -230490,7 +230490,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 48.151521,
     "lng": 11.596061,
     "name": {
-      "en": "Frauenklinik Dr. Geisenhofer GmbH"
+      "en": "Frauenklinik Dr. Geisenhofer"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -230508,7 +230508,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Frauenklinik Dr. Geisenhofer GmbH at Hirschauer Straße 6, 80538 München, Germany. Tel: +49 (0)89/3831-0."
+      "en": "Frauenklinik Dr. Geisenhofer at Hirschauer Straße 6, 80538 München, Germany. Tel: +49 (0)89/3831-0."
     }
   },
   {
@@ -230548,7 +230548,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.319886,
     "lng": 6.565842,
     "name": {
-      "en": "Helios Klinikum Krefeld gGmbH"
+      "en": "Helios Klinikum Krefeld"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -230566,7 +230566,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Helios Klinikum Krefeld gGmbH at Lutherplatz 40, 47805 Krefeld, Germany. Tel: +49 (0)2151/320."
+      "en": "Helios Klinikum Krefeld at Lutherplatz 40, 47805 Krefeld, Germany. Tel: +49 (0)2151/320."
     }
   },
   {
@@ -230635,7 +230635,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 48.170563,
     "lng": 11.577624,
     "name": {
-      "en": "München Klinik gGmbH - Schwabing"
+      "en": "München Klinik - Schwabing"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -230653,7 +230653,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "München Klinik gGmbH - Schwabing at Kölner Platz 1, 80804 München, Germany. Tel: +49 (0)89/3068-2201."
+      "en": "München Klinik - Schwabing at Kölner Platz 1, 80804 München, Germany. Tel: +49 (0)89/3068-2201."
     }
   },
   {
@@ -230693,7 +230693,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.303198,
     "lng": 12.378562,
     "name": {
-      "en": "St. Elisabeth-Krankenhaus Leipzig gGmbH"
+      "en": "St. Elisabeth-Krankenhaus Leipzig"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -230711,7 +230711,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "St. Elisabeth-Krankenhaus Leipzig gGmbH at Biedermannstraße 84, 04277 Leipzig, Germany. Tel: +49 (0)341/3959-0."
+      "en": "St. Elisabeth-Krankenhaus Leipzig at Biedermannstraße 84, 04277 Leipzig, Germany. Tel: +49 (0)341/3959-0."
     }
   },
   {
@@ -230809,7 +230809,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.92395,
     "lng": 6.897684,
     "name": {
-      "en": "St. Elisabeth-Krankenhaus GmbH"
+      "en": "St. Elisabeth-Krankenhaus"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -230827,7 +230827,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "St. Elisabeth-Krankenhaus GmbH at Werthmannstr. 1, 50935 Köln, Germany. Tel: +49 (0)221/4677-0."
+      "en": "St. Elisabeth-Krankenhaus at Werthmannstr. 1, 50935 Köln, Germany. Tel: +49 (0)221/4677-0."
     }
   },
   {
@@ -231041,7 +231041,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.924398,
     "lng": 6.919052,
     "name": {
-      "en": "Universitätsklinikum Köln (AöR)"
+      "en": "Universitätsklinikum Köln"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -231059,7 +231059,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Universitätsklinikum Köln (AöR) at Kerpener Str. 62, 50937 Köln, Germany. Tel: +49 (0)221/478-0."
+      "en": "Universitätsklinikum Köln at Kerpener Str. 62, 50937 Köln, Germany. Tel: +49 (0)221/478-0."
     }
   },
   {
@@ -231070,7 +231070,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 48.086437,
     "lng": 11.555641,
     "name": {
-      "en": "München Klinik gGmbH - Harlaching"
+      "en": "München Klinik - Harlaching"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -231088,7 +231088,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "München Klinik gGmbH - Harlaching at Sanatoriumsplatz 2, 81545 München, Germany. Tel: +49 (0)89/6210-0."
+      "en": "München Klinik - Harlaching at Sanatoriumsplatz 2, 81545 München, Germany. Tel: +49 (0)89/6210-0."
     }
   },
   {
@@ -231215,7 +231215,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.240543,
     "lng": 10.395881,
     "name": {
-      "en": "Städtisches Klinikum Lüneburg gGmbH"
+      "en": "Städtisches Klinikum Lüneburg"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -231233,7 +231233,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Städtisches Klinikum Lüneburg gGmbH at Bögelstraße 1, 21339 Lüneburg, Germany. Tel: +49 (0)4131/77-0."
+      "en": "Städtisches Klinikum Lüneburg at Bögelstraße 1, 21339 Lüneburg, Germany. Tel: +49 (0)4131/77-0."
     }
   },
   {
@@ -231273,7 +231273,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.47423,
     "lng": 6.866135,
     "name": {
-      "en": "Ev. Krankenhaus Oberhausen GmbH"
+      "en": "Ev. Krankenhaus Oberhausen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -231291,7 +231291,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Ev. Krankenhaus Oberhausen GmbH at Virchowstr. 20, 46047 Oberhausen, Rheinland, Germany. Tel: +49 (0)208/8810."
+      "en": "Ev. Krankenhaus Oberhausen at Virchowstr. 20, 46047 Oberhausen, Rheinland, Germany. Tel: +49 (0)208/8810."
     }
   },
   {
@@ -231447,7 +231447,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.47088,
     "lng": 9.937646,
     "name": {
-      "en": "Helios Mariahilf Klinikum GmbH"
+      "en": "Helios Mariahilf Klinikum"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -231465,7 +231465,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Helios Mariahilf Klinikum GmbH at Stader Straße 203c, 21075 Hamburg, Germany. Tel: +49 (0)40/790060."
+      "en": "Helios Mariahilf Klinikum at Stader Straße 203c, 21075 Hamburg, Germany. Tel: +49 (0)40/790060."
     }
   },
   {
@@ -231476,7 +231476,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.725877,
     "lng": 8.286904,
     "name": {
-      "en": "St. Marienhospital Vechta gemeinnützige GmbH"
+      "en": "St. Marienhospital Vechta"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -231494,7 +231494,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "St. Marienhospital Vechta gemeinnützige GmbH at Marienstraße 6-8, 49377 Vechta, Germany. Tel: +49 (0)4441/99-0."
+      "en": "St. Marienhospital Vechta at Marienstraße 6-8, 49377 Vechta, Germany. Tel: +49 (0)4441/99-0."
     }
   },
   {
@@ -231505,7 +231505,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.485216,
     "lng": 7.222675,
     "name": {
-      "en": "Augusta-Kranken-Anstalt gGmbH - Betriebsstelle Bochum-Mitte"
+      "en": "Augusta-Kranken-Anstalt - Betriebsstelle Bochum-Mitte"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -231523,7 +231523,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Augusta-Kranken-Anstalt gGmbH - Betriebsstelle Bochum-Mitte at Bergstr. 26, 44791 Bochum, Germany. Tel: +49 (0)234/517-0."
+      "en": "Augusta-Kranken-Anstalt - Betriebsstelle Bochum-Mitte at Bergstr. 26, 44791 Bochum, Germany. Tel: +49 (0)234/517-0."
     }
   },
   {
@@ -231563,7 +231563,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 47.732831,
     "lng": 10.30235,
     "name": {
-      "en": "Klinikverbund Allgäu gGmbH - Klinikum Kempten"
+      "en": "Klinikverbund Allgäu - Klinikum Kempten"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -231581,7 +231581,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikverbund Allgäu gGmbH - Klinikum Kempten at Robert-Weixler-Straße 50, 87439 Kempten (Allgäu), Germany. Tel: +49 (0)831/530-0."
+      "en": "Klinikverbund Allgäu - Klinikum Kempten at Robert-Weixler-Straße 50, 87439 Kempten (Allgäu), Germany. Tel: +49 (0)831/530-0."
     }
   },
   {
@@ -231592,7 +231592,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.013456,
     "lng": 8.525701,
     "name": {
-      "en": "Evangelisches Klinikum Bethel gGmbH"
+      "en": "Evangelisches Klinikum Bethel"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -231610,7 +231610,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Evangelisches Klinikum Bethel gGmbH at Burgsteig 13, 33617 Bielefeld, Germany. Tel: +49 (0)521/772-77000."
+      "en": "Evangelisches Klinikum Bethel at Burgsteig 13, 33617 Bielefeld, Germany. Tel: +49 (0)521/772-77000."
     }
   },
   {
@@ -231824,7 +231824,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.649786,
     "lng": 8.320514,
     "name": {
-      "en": "Klinikum Worms gGmbH"
+      "en": "Klinikum Worms"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -231842,7 +231842,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Worms gGmbH at Gabriel-von-Seidl-Straße 81, 67550 Worms, Germany. Tel: +49 (0)6241/501-0."
+      "en": "Klinikum Worms at Gabriel-von-Seidl-Straße 81, 67550 Worms, Germany. Tel: +49 (0)6241/501-0."
     }
   },
   {
@@ -231998,7 +231998,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.205684,
     "lng": 9.182054,
     "name": {
-      "en": "Main-Kinzig-Kliniken gGmbH Gelnhausen"
+      "en": "Main-Kinzig-Kliniken Gelnhausen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -232016,7 +232016,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Main-Kinzig-Kliniken gGmbH Gelnhausen at Herzbachweg 14, 63571 Gelnhausen, Germany. Tel: +49 (0)6051/87-0."
+      "en": "Main-Kinzig-Kliniken Gelnhausen at Herzbachweg 14, 63571 Gelnhausen, Germany. Tel: +49 (0)6051/87-0."
     }
   },
   {
@@ -232027,7 +232027,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.112105,
     "lng": 8.217822,
     "name": {
-      "en": "Klinikum Oldenburg AöR"
+      "en": "Klinikum Oldenburg"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -232045,7 +232045,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Oldenburg AöR at Rahel-Straus-Straße 10, 26133 Oldenburg(Oldb), Germany. Tel: +49 (0)441/403-0."
+      "en": "Klinikum Oldenburg at Rahel-Straus-Straße 10, 26133 Oldenburg(Oldb), Germany. Tel: +49 (0)441/403-0."
     }
   },
   {
@@ -232114,7 +232114,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.27736,
     "lng": 8.00371,
     "name": {
-      "en": "Klinikum Osnabrück GmbH"
+      "en": "Klinikum Osnabrück"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -232132,7 +232132,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Osnabrück GmbH at Am Finkenhügel 1, 49076 Osnabrück, Germany. Tel: +49 (0)541/405-0."
+      "en": "Klinikum Osnabrück at Am Finkenhügel 1, 49076 Osnabrück, Germany. Tel: +49 (0)541/405-0."
     }
   },
   {
@@ -232172,7 +232172,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.355981,
     "lng": 7.564584,
     "name": {
-      "en": "Gemeinschaftsklinikum Mittelrhein gGmbH Kemperhof"
+      "en": "Gemeinschaftsklinikum Mittelrhein Kemperhof"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -232190,7 +232190,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Gemeinschaftsklinikum Mittelrhein gGmbH Kemperhof at Koblenzer Str. 115-155, 56073 Koblenz, Germany. Tel: +49 (0)261/4990."
+      "en": "Gemeinschaftsklinikum Mittelrhein Kemperhof at Koblenzer Str. 115-155, 56073 Koblenz, Germany. Tel: +49 (0)261/4990."
     }
   },
   {
@@ -232288,7 +232288,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.463039,
     "lng": 13.345513,
     "name": {
-      "en": "Vivantes - Netzwerk fuer Gesundheit GmbH Auguste-Viktoria-Klinikum"
+      "en": "Vivantes - Netzwerk fuer Gesundheit Auguste-Viktoria-Klinikum"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -232306,7 +232306,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Vivantes - Netzwerk fuer Gesundheit GmbH Auguste-Viktoria-Klinikum at Rubensstraße 125, 12157 Berlin, Germany. Tel: +49 (0)30/130-10."
+      "en": "Vivantes - Netzwerk fuer Gesundheit Auguste-Viktoria-Klinikum at Rubensstraße 125, 12157 Berlin, Germany. Tel: +49 (0)30/130-10."
     }
   },
   {
@@ -232317,7 +232317,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.359112,
     "lng": 9.814378,
     "name": {
-      "en": "Vinzenzkrankenhaus Hannover GmbH"
+      "en": "Vinzenzkrankenhaus Hannover"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -232335,7 +232335,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Vinzenzkrankenhaus Hannover GmbH at Lange-Feld-Straße 31, 30559 Hannover, Germany. Tel: +49 (0)511/950-0."
+      "en": "Vinzenzkrankenhaus Hannover at Lange-Feld-Straße 31, 30559 Hannover, Germany. Tel: +49 (0)511/950-0."
     }
   },
   {
@@ -232375,7 +232375,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.49134,
     "lng": 13.29134,
     "name": {
-      "en": "Martin-Luther-Krankenhausbetriebs GmbH"
+      "en": "Martin-Luther-Krankenhausbetriebs"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -232393,7 +232393,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Martin-Luther-Krankenhausbetriebs GmbH at Caspar-Theyß-Straße 27-31, 14193 Berlin, Germany. Tel: +49 (0)30/8955-2011."
+      "en": "Martin-Luther-Krankenhausbetriebs at Caspar-Theyß-Straße 27-31, 14193 Berlin, Germany. Tel: +49 (0)30/8955-2011."
     }
   },
   {
@@ -232433,7 +232433,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 48.690486,
     "lng": 9.650622,
     "name": {
-      "en": "ALB FILS KLINIKUM GmbH"
+      "en": "ALB FILS KLINIKUM"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -232451,7 +232451,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "ALB FILS KLINIKUM GmbH at Eichertstraße 3, 73035 Göppingen, Germany. Tel: +49 (0)7161/64-0."
+      "en": "ALB FILS KLINIKUM at Eichertstraße 3, 73035 Göppingen, Germany. Tel: +49 (0)7161/64-0."
     }
   },
   {
@@ -232491,7 +232491,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.314017,
     "lng": 9.462657,
     "name": {
-      "en": "AGAPLESION DIAKONIE KLINIKEN KASSEL gemeinnützige GmbH"
+      "en": "AGAPLESION DIAKONIE KLINIKEN KASSEL"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -232509,7 +232509,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "AGAPLESION DIAKONIE KLINIKEN KASSEL gemeinnützige GmbH at Herkulesstraße 34, 34119 Kassel, Hess, Germany. Tel: +49 (0)561/1002-0."
+      "en": "AGAPLESION DIAKONIE KLINIKEN KASSEL at Herkulesstraße 34, 34119 Kassel, Hess, Germany. Tel: +49 (0)561/1002-0."
     }
   },
   {
@@ -232520,7 +232520,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 48.888559,
     "lng": 8.711673,
     "name": {
-      "en": "Helios Klinikum Pforzheim GmbH"
+      "en": "Helios Klinikum Pforzheim"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -232538,7 +232538,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Helios Klinikum Pforzheim GmbH at Kanzlerstraße 2-6, 75175 Pforzheim, Germany. Tel: +49 (0)7231/9690."
+      "en": "Helios Klinikum Pforzheim at Kanzlerstraße 2-6, 75175 Pforzheim, Germany. Tel: +49 (0)7231/9690."
     }
   },
   {
@@ -232636,7 +232636,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.932868,
     "lng": 7.614611,
     "name": {
-      "en": "Ludgerus-Kliniken Münster GmbH Clemenshospital"
+      "en": "Ludgerus-Kliniken Münster Clemenshospital"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -232654,7 +232654,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Ludgerus-Kliniken Münster GmbH Clemenshospital at Düesbergweg 124, 48153 Münster, Westfalen, Germany. Tel: +49 (0)251/976-0."
+      "en": "Ludgerus-Kliniken Münster Clemenshospital at Düesbergweg 124, 48153 Münster, Westfalen, Germany. Tel: +49 (0)251/976-0."
     }
   },
   {
@@ -232665,7 +232665,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.994088,
     "lng": 11.011599,
     "name": {
-      "en": "Helios Klinikum Erfurt GmbH"
+      "en": "Helios Klinikum Erfurt"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -232683,7 +232683,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Helios Klinikum Erfurt GmbH at Nordhäuser Straße 74, 99089 Erfurt, Germany. Tel: +49 (0)361/7810."
+      "en": "Helios Klinikum Erfurt at Nordhäuser Straße 74, 99089 Erfurt, Germany. Tel: +49 (0)361/7810."
     }
   },
   {
@@ -232723,7 +232723,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.441965,
     "lng": 7.030423,
     "name": {
-      "en": "KEM I Evang. Kliniken Essen-Mitte gGmbH Huyssens-Stiftung in Essen-Huttrop"
+      "en": "KEM I Evang. Kliniken Essen-Mitte Huyssens-Stiftung in Essen-Huttrop"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -232741,7 +232741,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "KEM I Evang. Kliniken Essen-Mitte gGmbH Huyssens-Stiftung in Essen-Huttrop at Henricistr. 92, 45136 Essen, Ruhr, Germany. Tel: +49 (0)201/174-11316."
+      "en": "KEM I Evang. Kliniken Essen-Mitte Huyssens-Stiftung in Essen-Huttrop at Henricistr. 92, 45136 Essen, Ruhr, Germany. Tel: +49 (0)201/174-11316."
     }
   },
   {
@@ -232868,7 +232868,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 54.790534,
     "lng": 9.426069,
     "name": {
-      "en": "Malteser Fördeklinikum St. Katharina Standort Knuthstraße gGmbH"
+      "en": "Malteser Fördeklinikum St. Katharina Standort Knuthstraße"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -232886,7 +232886,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Malteser Fördeklinikum St. Katharina Standort Knuthstraße gGmbH at Knuthstraße 1, 24939 Flensburg, Germany. Tel: +49 (0)461/8120."
+      "en": "Malteser Fördeklinikum St. Katharina Standort Knuthstraße at Knuthstraße 1, 24939 Flensburg, Germany. Tel: +49 (0)461/8120."
     }
   },
   {
@@ -232955,7 +232955,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.12603,
     "lng": 8.638246,
     "name": {
-      "en": "St. Elisabethen- Krankenhaus Frankfurt"
+      "en": "St. Elisabethen - Krankenhaus Frankfurt"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -232973,7 +232973,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "St. Elisabethen- Krankenhaus Frankfurt at Ginnheimer Straße 3, 60487 Frankfurt am Main, Germany. Tel: +49 (0)69/7939-0."
+      "en": "St. Elisabethen - Krankenhaus Frankfurt at Ginnheimer Straße 3, 60487 Frankfurt am Main, Germany. Tel: +49 (0)69/7939-0."
     }
   },
   {
@@ -233042,7 +233042,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.425496,
     "lng": 8.000108,
     "name": {
-      "en": "Klinikum Hochsauerland GmbH Karolinen-Hospital"
+      "en": "Klinikum Hochsauerland Karolinen-Hospital"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -233060,7 +233060,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Hochsauerland GmbH Karolinen-Hospital at Stolte Ley 5-17, 59759 Arnsberg, Westfalen, Germany. Tel: +49 (0)2932/9520."
+      "en": "Klinikum Hochsauerland Karolinen-Hospital at Stolte Ley 5-17, 59759 Arnsberg, Westfalen, Germany. Tel: +49 (0)2932/9520."
     }
   },
   {
@@ -233071,7 +233071,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.524757,
     "lng": 7.316119,
     "name": {
-      "en": "Bonifatius Hospital Lingen gGmbH"
+      "en": "Bonifatius Hospital Lingen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -233089,7 +233089,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Bonifatius Hospital Lingen gGmbH at Wilhelmstraße 13, 49808 Lingen(Ems), Germany. Tel: +49 (0)591/910-0."
+      "en": "Bonifatius Hospital Lingen at Wilhelmstraße 13, 49808 Lingen(Ems), Germany. Tel: +49 (0)591/910-0."
     }
   },
   {
@@ -233129,7 +233129,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.047261,
     "lng": 13.761894,
     "name": {
-      "en": "Krankenhaus St. Joseph-Stift Dresden GmbH"
+      "en": "Krankenhaus St. Joseph-Stift Dresden"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -233147,7 +233147,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Krankenhaus St. Joseph-Stift Dresden GmbH at Wintergartenstraße 15/17, 01307 Dresden, Germany. Tel: +49 (0)351/4440-0."
+      "en": "Krankenhaus St. Joseph-Stift Dresden at Wintergartenstraße 15/17, 01307 Dresden, Germany. Tel: +49 (0)351/4440-0."
     }
   },
   {
@@ -233216,7 +233216,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.212523,
     "lng": 8.618134,
     "name": {
-      "en": "Hochtaunus-Kliniken gGmbH Bad Homburg"
+      "en": "Hochtaunus-Kliniken Bad Homburg"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -233234,7 +233234,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Hochtaunus-Kliniken gGmbH Bad Homburg at Zeppelinstraße 20, 61352 Bad Homburg v d Höhe, Germany. Tel: +49 (0)6172/14-0."
+      "en": "Hochtaunus-Kliniken Bad Homburg at Zeppelinstraße 20, 61352 Bad Homburg v d Höhe, Germany. Tel: +49 (0)6172/14-0."
     }
   },
   {
@@ -233245,7 +233245,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.49534,
     "lng": 7.101418,
     "name": {
-      "en": "Marienhospital Gelsenkirchen GmbH"
+      "en": "Marienhospital Gelsenkirchen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -233263,7 +233263,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Marienhospital Gelsenkirchen GmbH at Virchowstraße 135, 45886 Gelsenkirchen, Germany. Tel: +49 (0)209/172-0."
+      "en": "Marienhospital Gelsenkirchen at Virchowstraße 135, 45886 Gelsenkirchen, Germany. Tel: +49 (0)209/172-0."
     }
   },
   {
@@ -233303,7 +233303,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.1335,
     "lng": 8.922372,
     "name": {
-      "en": "Klinikum Hanau GmbH"
+      "en": "Klinikum Hanau"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -233321,7 +233321,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Hanau GmbH at Leimenstraße 20, 63450 Hanau, Germany. Tel: +49 (0)6181/2960."
+      "en": "Klinikum Hanau at Leimenstraße 20, 63450 Hanau, Germany. Tel: +49 (0)6181/2960."
     }
   },
   {
@@ -233390,7 +233390,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.651229,
     "lng": 11.40659,
     "name": {
-      "en": "Helios Kliniken Schwerin GmbH"
+      "en": "Helios Kliniken Schwerin"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -233408,7 +233408,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Helios Kliniken Schwerin GmbH at Wismarsche Straße 393-397, 19055 Schwerin, Mecklenburg, Germany. Tel: +49 (0)385/5200."
+      "en": "Helios Kliniken Schwerin at Wismarsche Straße 393-397, 19055 Schwerin, Mecklenburg, Germany. Tel: +49 (0)385/5200."
     }
   },
   {
@@ -233506,7 +233506,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.494627,
     "lng": 13.40902,
     "name": {
-      "en": "Vivantes - Netzwerk fuer Gesundheit GmbH Klinikum Am Urban"
+      "en": "Vivantes - Netzwerk fuer Gesundheit Klinikum Am Urban"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -233524,7 +233524,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Vivantes - Netzwerk fuer Gesundheit GmbH Klinikum Am Urban at Dieffenbachstraße 1, 10967 Berlin, Germany. Tel: +49 (0)30/130-10."
+      "en": "Vivantes - Netzwerk fuer Gesundheit Klinikum Am Urban at Dieffenbachstraße 1, 10967 Berlin, Germany. Tel: +49 (0)30/130-10."
     }
   },
   {
@@ -233680,7 +233680,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.65459,
     "lng": 9.811319,
     "name": {
-      "en": "Regio Kliniken GmbH Klinikum Pinneberg"
+      "en": "Regio Kliniken Klinikum Pinneberg"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -233698,7 +233698,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Regio Kliniken GmbH Klinikum Pinneberg at Fahltskamp 74, 25421 Pinneberg, Germany. Tel: +49 (0)4121/798-9090."
+      "en": "Regio Kliniken Klinikum Pinneberg at Fahltskamp 74, 25421 Pinneberg, Germany. Tel: +49 (0)4121/798-9090."
     }
   },
   {
@@ -233709,7 +233709,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.631419,
     "lng": 13.511302,
     "name": {
-      "en": "Helios Klinikum Berlin-Buch GmbH"
+      "en": "Helios Klinikum Berlin-Buch"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -233727,7 +233727,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Helios Klinikum Berlin-Buch GmbH at Schwanebecker Chaussee 50, 13125 Berlin, Germany. Tel: +49 (0)30/94010."
+      "en": "Helios Klinikum Berlin-Buch at Schwanebecker Chaussee 50, 13125 Berlin, Germany. Tel: +49 (0)30/94010."
     }
   },
   {
@@ -233738,7 +233738,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.126395,
     "lng": 8.700473,
     "name": {
-      "en": "Kreiskliniken Herford-Bünde AöR Klinikum Herford"
+      "en": "Kreiskliniken Herford-Bünde Klinikum Herford"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -233756,7 +233756,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Kreiskliniken Herford-Bünde AöR Klinikum Herford at Schwarzenmoorstraße 70, 32049 Herford, Germany. Tel: +49 (0)5221/94-0."
+      "en": "Kreiskliniken Herford-Bünde Klinikum Herford at Schwarzenmoorstraße 70, 32049 Herford, Germany. Tel: +49 (0)5221/94-0."
     }
   },
   {
@@ -233767,7 +233767,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.124632,
     "lng": 9.741652,
     "name": {
-      "en": "DIAK Klinikum Landkreis Schwäbisch Hall gGmbH"
+      "en": "DIAK Klinikum Landkreis Schwäbisch Hall"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -233785,7 +233785,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "DIAK Klinikum Landkreis Schwäbisch Hall gGmbH at Diakoniestraße 10, 74523 Schwäbisch Hall, Germany. Tel: +49 (0)791/7530."
+      "en": "DIAK Klinikum Landkreis Schwäbisch Hall at Diakoniestraße 10, 74523 Schwäbisch Hall, Germany. Tel: +49 (0)791/7530."
     }
   },
   {
@@ -233796,7 +233796,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.776222,
     "lng": 6.043888,
     "name": {
-      "en": "Universitätsklinikum Aachen AöR Uniklinikum | Hauptgebäude"
+      "en": "Universitätsklinikum Aachen Uniklinikum | Hauptgebäude"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -233814,7 +233814,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Universitätsklinikum Aachen AöR Uniklinikum | Hauptgebäude at Pauwelsstraße 30, 52074 Aachen, Germany. Tel: +49 (0)241/80-0."
+      "en": "Universitätsklinikum Aachen Uniklinikum | Hauptgebäude at Pauwelsstraße 30, 52074 Aachen, Germany. Tel: +49 (0)241/80-0."
     }
   },
   {
@@ -233912,7 +233912,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 48.277715,
     "lng": 8.857532,
     "name": {
-      "en": "Zollernalb Klinikum gGmbH Balingen"
+      "en": "Zollernalb Klinikum Balingen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -233930,7 +233930,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Zollernalb Klinikum gGmbH Balingen at Tübinger Straße 30, 72336 Balingen, Germany. Tel: +49 (0)7433/90922001."
+      "en": "Zollernalb Klinikum Balingen at Tübinger Straße 30, 72336 Balingen, Germany. Tel: +49 (0)7433/90922001."
     }
   },
   {
@@ -233941,7 +233941,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.655638,
     "lng": 6.611575,
     "name": {
-      "en": "Marien-Hospital gGmbH"
+      "en": "Marien-Hospital"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -233959,7 +233959,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Marien-Hospital gGmbH at Pastor-Janßen-Straße 2-38, 46483 Wesel am Rhein, Germany. Tel: +49 (0)281/1040."
+      "en": "Marien-Hospital at Pastor-Janßen-Straße 2-38, 46483 Wesel am Rhein, Germany. Tel: +49 (0)281/1040."
     }
   },
   {
@@ -233999,7 +233999,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.416586,
     "lng": 6.761754,
     "name": {
-      "en": "Evangelisches Krankenhaus BETHESDA gGmbH"
+      "en": "Evangelisches Krankenhaus BETHESDA"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -234017,7 +234017,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Evangelisches Krankenhaus BETHESDA gGmbH at Heerstr. 219, 47053 Duisburg, Germany. Tel: +49 (0)203/60080."
+      "en": "Evangelisches Krankenhaus BETHESDA at Heerstr. 219, 47053 Duisburg, Germany. Tel: +49 (0)203/60080."
     }
   },
   {
@@ -234028,7 +234028,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.773302,
     "lng": 6.136408,
     "name": {
-      "en": "Katholischen Karl-Leisner-Klinikum gGmbH - Standort St.-Antonius Hospital Kleve"
+      "en": "Katholischen Karl-Leisner-Klinikum - Standort St.-Antonius Hospital Kleve"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -234046,7 +234046,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Katholischen Karl-Leisner-Klinikum gGmbH - Standort St.-Antonius Hospital Kleve at Albersallee 5-7, 47533 Kleve, Niederrhein, Germany. Tel: +49 (0)2821/4900."
+      "en": "Katholischen Karl-Leisner-Klinikum - Standort St.-Antonius Hospital Kleve at Albersallee 5-7, 47533 Kleve, Niederrhein, Germany. Tel: +49 (0)2821/4900."
     }
   },
   {
@@ -234057,7 +234057,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.129391,
     "lng": 11.616834,
     "name": {
-      "en": "Universitätsklinikum Magdeburg A.ö.R. - Gerhart-Hauptmann-Straße"
+      "en": "Universitätsklinikum Magdeburg - Gerhart-Hauptmann-Straße"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -234075,7 +234075,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Universitätsklinikum Magdeburg A.ö.R. - Gerhart-Hauptmann-Straße at Gerhart-Hauptmann-Straße 35, 39108 Magdeburg, Germany. Tel: +49 (0)391/67-01."
+      "en": "Universitätsklinikum Magdeburg - Gerhart-Hauptmann-Straße at Gerhart-Hauptmann-Straße 35, 39108 Magdeburg, Germany. Tel: +49 (0)391/67-01."
     }
   },
   {
@@ -234086,7 +234086,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.581515,
     "lng": 7.048549,
     "name": {
-      "en": "Sankt Marien-Hospital Buer GmbH"
+      "en": "Sankt Marien-Hospital Buer"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -234104,7 +234104,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Sankt Marien-Hospital Buer GmbH at Mühlenstraße 5-9, 45894 Gelsenkirchen, Germany. Tel: +49 (0)209/364-0."
+      "en": "Sankt Marien-Hospital Buer at Mühlenstraße 5-9, 45894 Gelsenkirchen, Germany. Tel: +49 (0)209/364-0."
     }
   },
   {
@@ -234144,7 +234144,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.247063,
     "lng": 10.972733,
     "name": {
-      "en": "Sana Kliniken Oberfranken Coburg GmbH"
+      "en": "Sana Kliniken Oberfranken Coburg"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -234162,7 +234162,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Sana Kliniken Oberfranken Coburg GmbH at Ketschendorfer Straße 33, 96450 Coburg, Germany. Tel: +49 (0)9561/22-0."
+      "en": "Sana Kliniken Oberfranken Coburg at Ketschendorfer Straße 33, 96450 Coburg, Germany. Tel: +49 (0)9561/22-0."
     }
   },
   {
@@ -234202,7 +234202,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.540745,
     "lng": 9.943151,
     "name": {
-      "en": "AGAPLESION Krankenhaus Neu-Bethlehem gGmbH"
+      "en": "AGAPLESION Krankenhaus Neu-Bethlehem"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -234220,7 +234220,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "AGAPLESION Krankenhaus Neu-Bethlehem gGmbH at Humboldtallee 8, 37073 Göttingen, Niedersachs, Germany. Tel: +49 (0)551/494-0."
+      "en": "AGAPLESION Krankenhaus Neu-Bethlehem at Humboldtallee 8, 37073 Göttingen, Niedersachs, Germany. Tel: +49 (0)551/494-0."
     }
   },
   {
@@ -234289,7 +234289,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.354271,
     "lng": 7.587126,
     "name": {
-      "en": "Katholisches Klinikum Koblenz Montabaur gGmbH Standort Koblenz"
+      "en": "Katholisches Klinikum Koblenz Montabaur Standort Koblenz"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -234307,7 +234307,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Katholisches Klinikum Koblenz Montabaur gGmbH Standort Koblenz at Kardinal-Krementz-Straße 1, 56073 Koblenz am Rhein, Germany. Tel: +49 (0)261/496-0."
+      "en": "Katholisches Klinikum Koblenz Montabaur Standort Koblenz at Kardinal-Krementz-Straße 1, 56073 Koblenz am Rhein, Germany. Tel: +49 (0)261/496-0."
     }
   },
   {
@@ -234318,7 +234318,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.014345,
     "lng": 8.544199,
     "name": {
-      "en": "Klinikum Bielefeld gem. GmbH Mitte"
+      "en": "Klinikum Bielefeld gem. Mitte"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -234336,7 +234336,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Bielefeld gem. GmbH Mitte at Teutoburger Straße 50, 33604 Bielefeld, Germany. Tel: +49 (0)521/581-0."
+      "en": "Klinikum Bielefeld gem. Mitte at Teutoburger Straße 50, 33604 Bielefeld, Germany. Tel: +49 (0)521/581-0."
     }
   },
   {
@@ -234405,7 +234405,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.125808,
     "lng": 8.745809,
     "name": {
-      "en": "DIAKO Ev. Diakonie-Krankenhaus gemeinnützige GmbH"
+      "en": "DIAKO Ev. Diakonie-Krankenhaus"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -234423,7 +234423,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "DIAKO Ev. Diakonie-Krankenhaus gemeinnützige GmbH at Gröpelinger Heerstraße 406, 28239 Bremen, Germany. Tel: +49 (0)421/6102-0."
+      "en": "DIAKO Ev. Diakonie-Krankenhaus at Gröpelinger Heerstraße 406, 28239 Bremen, Germany. Tel: +49 (0)421/6102-0."
     }
   },
   {
@@ -234434,7 +234434,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.157545,
     "lng": 11.582456,
     "name": {
-      "en": "KLINIKUM MAGDEBURG gGmbH"
+      "en": "KLINIKUM MAGDEBURG"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -234452,7 +234452,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "KLINIKUM MAGDEBURG gGmbH at Birkenallee 34, 39130 Magdeburg, Germany. Tel: +49 (0)391/7910."
+      "en": "KLINIKUM MAGDEBURG at Birkenallee 34, 39130 Magdeburg, Germany. Tel: +49 (0)391/7910."
     }
   },
   {
@@ -234492,7 +234492,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.835429,
     "lng": 10.774409,
     "name": {
-      "en": "Harzklinikum Dorothea Christiane Erxleben GmbH Harzklinikum, Standort Wernigerode"
+      "en": "Harzklinikum Dorothea Christiane Erxleben Harzklinikum, Standort Wernigerode"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -234510,7 +234510,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Harzklinikum Dorothea Christiane Erxleben GmbH Harzklinikum, Standort Wernigerode at Ilsenburger Straße 15, 38855 Wernigerode, Germany. Tel: +49 (0)3946/9090."
+      "en": "Harzklinikum Dorothea Christiane Erxleben Harzklinikum, Standort Wernigerode at Ilsenburger Straße 15, 38855 Wernigerode, Germany. Tel: +49 (0)3946/9090."
     }
   },
   {
@@ -234521,7 +234521,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.606482,
     "lng": 7.191815,
     "name": {
-      "en": "Stiftungsklinikum Proselis gGmbH Prosper-Hospital"
+      "en": "Stiftungsklinikum Proselis Prosper-Hospital"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -234539,7 +234539,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Stiftungsklinikum Proselis gGmbH Prosper-Hospital at Mühlenstraße 27, 45659 Recklinghausen, Westfalen, Germany. Tel: +49 (0)2361/54-0."
+      "en": "Stiftungsklinikum Proselis Prosper-Hospital at Mühlenstraße 27, 45659 Recklinghausen, Westfalen, Germany. Tel: +49 (0)2361/54-0."
     }
   },
   {
@@ -234666,7 +234666,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.185502,
     "lng": 7.069405,
     "name": {
-      "en": "Städtisches Klinikum Solingen gemeinnützige GmbH"
+      "en": "Städtisches Klinikum Solingen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -234684,7 +234684,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Städtisches Klinikum Solingen gemeinnützige GmbH at Gotenstraße 1, 42653 Solingen, Germany. Tel: +49 (0)212/5470."
+      "en": "Städtisches Klinikum Solingen at Gotenstraße 1, 42653 Solingen, Germany. Tel: +49 (0)212/5470."
     }
   },
   {
@@ -234695,7 +234695,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.421239,
     "lng": 8.682239,
     "name": {
-      "en": "Klinik Sankt Elisabeth Heidelberg gGmbH"
+      "en": "Klinik Sankt Elisabeth Heidelberg"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -234713,7 +234713,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinik Sankt Elisabeth Heidelberg gGmbH at Max-Reger-Straße 7, 69121 Heidelberg, Neckar, Germany. Tel: +49 (0)6221/488-0."
+      "en": "Klinik Sankt Elisabeth Heidelberg at Max-Reger-Straße 7, 69121 Heidelberg, Neckar, Germany. Tel: +49 (0)6221/488-0."
     }
   },
   {
@@ -234782,7 +234782,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.496605,
     "lng": 10.548191,
     "name": {
-      "en": "HELIOS Klinikum Gifhorn GmbH"
+      "en": "HELIOS Klinikum Gifhorn"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -234800,7 +234800,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "HELIOS Klinikum Gifhorn GmbH at Campus 6, 38518 Gifhorn, Germany. Tel: +49 (0)5371/870."
+      "en": "HELIOS Klinikum Gifhorn at Campus 6, 38518 Gifhorn, Germany. Tel: +49 (0)5371/870."
     }
   },
   {
@@ -234869,7 +234869,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.712826,
     "lng": 7.131837,
     "name": {
-      "en": "Johanniter GmbH, Johanniter-Krankenhaus"
+      "en": "Johanniter, Johanniter-Krankenhaus"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -234887,7 +234887,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Johanniter GmbH, Johanniter-Krankenhaus at Johanniterstr. 3, 53113 Bonn, Germany. Tel: +49 (0)228/5430."
+      "en": "Johanniter, Johanniter-Krankenhaus at Johanniterstr. 3, 53113 Bonn, Germany. Tel: +49 (0)228/5430."
     }
   },
   {
@@ -234898,7 +234898,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.413582,
     "lng": 12.546369,
     "name": {
-      "en": "Universitätsklinikum Brandenburg an der Havel GmbH"
+      "en": "Universitätsklinikum Brandenburg an der Havel"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -234916,7 +234916,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Universitätsklinikum Brandenburg an der Havel GmbH at Hochstr. 29, 14770 Brandenburg an der Havel, Germany. Tel: +49 (0)3381/4110."
+      "en": "Universitätsklinikum Brandenburg an der Havel at Hochstr. 29, 14770 Brandenburg an der Havel, Germany. Tel: +49 (0)3381/4110."
     }
   },
   {
@@ -234927,7 +234927,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.221066,
     "lng": 6.996766,
     "name": {
-      "en": "Klinikum saarbrücken gGmbH"
+      "en": "Klinikum saarbrücken"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -234945,7 +234945,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum saarbrücken gGmbH at Winterberg 1, 66119 Saarbrücken, Germany. Tel: +49 (0)681/9630."
+      "en": "Klinikum saarbrücken at Winterberg 1, 66119 Saarbrücken, Germany. Tel: +49 (0)681/9630."
     }
   },
   {
@@ -234985,7 +234985,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 54.132942,
     "lng": 10.601059,
     "name": {
-      "en": "AMEOS Krankenhausgesellschaft Ostholstein mbH Klinikum Eutin"
+      "en": "AMEOS Krankenhausgesellschaft Ostholstein Klinikum Eutin"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -235003,7 +235003,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "AMEOS Krankenhausgesellschaft Ostholstein mbH Klinikum Eutin at Hospitalstraße 22, 23701 Eutin, Germany. Tel: +49 (0)4521/7870."
+      "en": "AMEOS Krankenhausgesellschaft Ostholstein Klinikum Eutin at Hospitalstraße 22, 23701 Eutin, Germany. Tel: +49 (0)4521/7870."
     }
   },
   {
@@ -235014,7 +235014,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 48.476334,
     "lng": 8.404714,
     "name": {
-      "en": "Krankenhäuser Landkreis Freudenstadt gGmbH"
+      "en": "Krankenhäuser Landkreis Freudenstadt"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -235032,7 +235032,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Krankenhäuser Landkreis Freudenstadt gGmbH at Karl-v.-Hahn-Straße 100, 72250 Freudenstadt, Germany. Tel: +49 (0)7441/54-0."
+      "en": "Krankenhäuser Landkreis Freudenstadt at Karl-v.-Hahn-Straße 100, 72250 Freudenstadt, Germany. Tel: +49 (0)7441/54-0."
     }
   },
   {
@@ -235072,7 +235072,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.137062,
     "lng": 11.600403,
     "name": {
-      "en": "Krankenhaus St. Marienstift Magdeburg GmbH"
+      "en": "Krankenhaus St. Marienstift Magdeburg"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -235090,7 +235090,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Krankenhaus St. Marienstift Magdeburg GmbH at Harsdorfer Straße 30, 39110 Magdeburg, Germany. Tel: +49 (0)391/7262-115."
+      "en": "Krankenhaus St. Marienstift Magdeburg at Harsdorfer Straße 30, 39110 Magdeburg, Germany. Tel: +49 (0)391/7262-115."
     }
   },
   {
@@ -235188,7 +235188,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.442744,
     "lng": 7.065397,
     "name": {
-      "en": "Euregio-Klinik Albert-Schweitzer-Straße GmbH"
+      "en": "Euregio-Klinik Albert-Schweitzer-Straße"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -235206,7 +235206,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Euregio-Klinik Albert-Schweitzer-Straße GmbH at Albert-Schweitzer-Straße 10, 48527 Nordhorn, Germany. Tel: +49 (0)5921/84-0."
+      "en": "Euregio-Klinik Albert-Schweitzer-Straße at Albert-Schweitzer-Straße 10, 48527 Nordhorn, Germany. Tel: +49 (0)5921/84-0."
     }
   },
   {
@@ -235246,7 +235246,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.641471,
     "lng": 10.151569,
     "name": {
-      "en": "Evangelisches Amalie Sieveking -Krankenhaus gGmbH"
+      "en": "Evangelisches Amalie Sieveking - Krankenhaus"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -235264,7 +235264,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Evangelisches Amalie Sieveking -Krankenhaus gGmbH at Haselkamp 33, 22359 Hamburg, Germany. Tel: +49 (0)40/64411-0."
+      "en": "Evangelisches Amalie Sieveking - Krankenhaus at Haselkamp 33, 22359 Hamburg, Germany. Tel: +49 (0)40/64411-0."
     }
   },
   {
@@ -235478,7 +235478,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.023234,
     "lng": 8.523211,
     "name": {
-      "en": "Katholische Hospitalvereinigung Ostwestfalen gGmbH Bielefeld Franziskus Hospital"
+      "en": "Katholische Hospitalvereinigung Ostwestfalen Bielefeld Franziskus Hospital"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -235496,7 +235496,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Katholische Hospitalvereinigung Ostwestfalen gGmbH Bielefeld Franziskus Hospital at Kiskerstrassse 26, 33615 Bielefeld, Germany. Tel: +49 (0)521/589-0."
+      "en": "Katholische Hospitalvereinigung Ostwestfalen Bielefeld Franziskus Hospital at Kiskerstrassse 26, 33615 Bielefeld, Germany. Tel: +49 (0)521/589-0."
     }
   },
   {
@@ -235507,7 +235507,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.762184,
     "lng": 6.095329,
     "name": {
-      "en": "Marienhospital Aachen GmbH"
+      "en": "Marienhospital Aachen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -235525,7 +235525,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Marienhospital Aachen GmbH at Zeise 4, 52066 Aachen, Germany. Tel: +49 (0)241/6006-0."
+      "en": "Marienhospital Aachen at Zeise 4, 52066 Aachen, Germany. Tel: +49 (0)241/6006-0."
     }
   },
   {
@@ -235594,7 +235594,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.990031,
     "lng": 7.137549,
     "name": {
-      "en": "Evangelisches Krankenhaus Bergisch Gladbach gGmbH"
+      "en": "Evangelisches Krankenhaus Bergisch Gladbach"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -235612,7 +235612,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Evangelisches Krankenhaus Bergisch Gladbach gGmbH at Ferrenbergstraße 24, 51465 Bergisch Gladbach, Germany. Tel: +49 (0)2202/122-0."
+      "en": "Evangelisches Krankenhaus Bergisch Gladbach at Ferrenbergstraße 24, 51465 Bergisch Gladbach, Germany. Tel: +49 (0)2202/122-0."
     }
   },
   {
@@ -235768,7 +235768,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 54.199695,
     "lng": 9.080427,
     "name": {
-      "en": "Westküstenkliniken Brunsbüttel und Heide gGmbH Standort Heide"
+      "en": "Westküstenkliniken Brunsbüttel und Heide Standort Heide"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -235786,7 +235786,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Westküstenkliniken Brunsbüttel und Heide gGmbH Standort Heide at Esmarchstraße 50, 25746 Heide, Holst, Germany. Tel: +49 (0)481/785-0."
+      "en": "Westküstenkliniken Brunsbüttel und Heide Standort Heide at Esmarchstraße 50, 25746 Heide, Holst, Germany. Tel: +49 (0)481/785-0."
     }
   },
   {
@@ -235826,7 +235826,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.094192,
     "lng": 8.756854,
     "name": {
-      "en": "Sana Klinikum Offenbach GmbH"
+      "en": "Sana Klinikum Offenbach"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -235844,7 +235844,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Sana Klinikum Offenbach GmbH at Starkenburgring 66, 63069 Offenbach am Main, Germany. Tel: +49 (0)69/84050."
+      "en": "Sana Klinikum Offenbach at Starkenburgring 66, 63069 Offenbach am Main, Germany. Tel: +49 (0)69/84050."
     }
   },
   {
@@ -235855,7 +235855,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.235825,
     "lng": 6.78536,
     "name": {
-      "en": "Marien Hospital Düsseldorf GmbH"
+      "en": "Marien Hospital Düsseldorf"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -235873,7 +235873,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Marien Hospital Düsseldorf GmbH at Rochusstraße 2, 40479 Düsseldorf, Germany. Tel: +49 (0)211/44000."
+      "en": "Marien Hospital Düsseldorf at Rochusstraße 2, 40479 Düsseldorf, Germany. Tel: +49 (0)211/44000."
     }
   },
   {
@@ -235884,7 +235884,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 48.14485,
     "lng": 11.454206,
     "name": {
-      "en": "Helios Klinikum München West GmbH"
+      "en": "Helios Klinikum München West"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -235902,7 +235902,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Helios Klinikum München West GmbH at Steinerweg 5, 81241 München, Germany. Tel: +49 (0)89/88920."
+      "en": "Helios Klinikum München West at Steinerweg 5, 81241 München, Germany. Tel: +49 (0)89/88920."
     }
   },
   {
@@ -235942,7 +235942,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.882742,
     "lng": 8.381512,
     "name": {
-      "en": "Katholische Hospitalvereinigung Ostwestfalen gGmbH Bielefeld Sankt Elisabeth Hospital Gütersloh"
+      "en": "Katholische Hospitalvereinigung Ostwestfalen Bielefeld Sankt Elisabeth Hospital Gütersloh"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -235960,7 +235960,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Katholische Hospitalvereinigung Ostwestfalen gGmbH Bielefeld Sankt Elisabeth Hospital Gütersloh at Stadtring Kattenstroth 130, 33332 Gütersloh, Germany. Tel: +49 (0)521/589-0."
+      "en": "Katholische Hospitalvereinigung Ostwestfalen Bielefeld Sankt Elisabeth Hospital Gütersloh at Stadtring Kattenstroth 130, 33332 Gütersloh, Germany. Tel: +49 (0)521/589-0."
     }
   },
   {
@@ -235971,7 +235971,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.688817,
     "lng": 7.292885,
     "name": {
-      "en": "Johannes Kliniken Emsland gGmbH Krankenhaus Ludmillenstift"
+      "en": "Johannes Kliniken Emsland Krankenhaus Ludmillenstift"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -235989,7 +235989,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Johannes Kliniken Emsland gGmbH Krankenhaus Ludmillenstift at Ludmillenstraße 4-6, 49716 Meppen, Germany. Tel: +49 (0)5931/152-0."
+      "en": "Johannes Kliniken Emsland Krankenhaus Ludmillenstift at Ludmillenstraße 4-6, 49716 Meppen, Germany. Tel: +49 (0)5931/152-0."
     }
   },
   {
@@ -236000,7 +236000,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.96144,
     "lng": 11.322626,
     "name": {
-      "en": "Sophien- und Hufeland-Klinikum gGmbH"
+      "en": "Sophien - und Hufeland-Klinikum"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -236018,7 +236018,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Sophien- und Hufeland-Klinikum gGmbH at Henry-van-de-Velde-Straße 2, 99425 Weimar, Thüringen, Germany. Tel: +49 (0)3643/57-0."
+      "en": "Sophien - und Hufeland-Klinikum at Henry-van-de-Velde-Straße 2, 99425 Weimar, Thüringen, Germany. Tel: +49 (0)3643/57-0."
     }
   },
   {
@@ -236029,7 +236029,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 47.671435,
     "lng": 9.188467,
     "name": {
-      "en": "Klinikum Konstanz GmbH"
+      "en": "Klinikum Konstanz"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -236047,7 +236047,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Konstanz GmbH at Mainaustraße 35, 78464 Konstanz, Germany. Tel: +49 (0)7531/801-0."
+      "en": "Klinikum Konstanz at Mainaustraße 35, 78464 Konstanz, Germany. Tel: +49 (0)7531/801-0."
     }
   },
   {
@@ -236145,7 +236145,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 48.095396,
     "lng": 11.656508,
     "name": {
-      "en": "München Klinik gGmbH - Neuperlach"
+      "en": "München Klinik - Neuperlach"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -236163,7 +236163,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "München Klinik gGmbH - Neuperlach at Oskar-Maria-Graf-Ring 51, 81737 München, Germany. Tel: +49 (0)89/6794-0."
+      "en": "München Klinik - Neuperlach at Oskar-Maria-Graf-Ring 51, 81737 München, Germany. Tel: +49 (0)89/6794-0."
     }
   },
   {
@@ -236319,7 +236319,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.579146,
     "lng": 8.668328,
     "name": {
-      "en": "St. Josefs Krankenhaus Balserische Stiftung gemeinnützige GmbH"
+      "en": "St. Josefs Krankenhaus Balserische Stiftung"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -236337,7 +236337,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "St. Josefs Krankenhaus Balserische Stiftung gemeinnützige GmbH at Wilhelmstraße 7, 35392 Gießen, Lahn, Germany. Tel: +49 (0)641/7002-0."
+      "en": "St. Josefs Krankenhaus Balserische Stiftung at Wilhelmstraße 7, 35392 Gießen, Lahn, Germany. Tel: +49 (0)641/7002-0."
     }
   },
   {
@@ -236406,7 +236406,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.589849,
     "lng": 13.308975,
     "name": {
-      "en": "Vivantes - Netzwerk fuer Gesundheit GmbH Humboldt-Klinikum"
+      "en": "Vivantes - Netzwerk fuer Gesundheit Humboldt-Klinikum"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -236424,7 +236424,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Vivantes - Netzwerk fuer Gesundheit GmbH Humboldt-Klinikum at Am Nordgraben 2, 13509 Berlin, Germany. Tel: +49 (0)30/130-10."
+      "en": "Vivantes - Netzwerk fuer Gesundheit Humboldt-Klinikum at Am Nordgraben 2, 13509 Berlin, Germany. Tel: +49 (0)30/130-10."
     }
   },
   {
@@ -236435,7 +236435,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.89766,
     "lng": 8.383385,
     "name": {
-      "en": "Klinikum Gütersloh gemeinnützige GmbH"
+      "en": "Klinikum Gütersloh"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -236453,7 +236453,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Gütersloh gemeinnützige GmbH at Reckenberger Straße 19, 33332 Gütersloh, Germany. Tel: +49 (0)5241/8300."
+      "en": "Klinikum Gütersloh at Reckenberger Straße 19, 33332 Gütersloh, Germany. Tel: +49 (0)5241/8300."
     }
   },
   {
@@ -236522,7 +236522,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.044825,
     "lng": 8.592883,
     "name": {
-      "en": "Delme Klinikum Delmenhorst GmbH"
+      "en": "Delme Klinikum Delmenhorst"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -236540,7 +236540,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Delme Klinikum Delmenhorst GmbH at Wildeshauser Straße 92, 27753 Delmenhorst, Germany. Tel: +49 (0)4221/99-3."
+      "en": "Delme Klinikum Delmenhorst at Wildeshauser Straße 92, 27753 Delmenhorst, Germany. Tel: +49 (0)4221/99-3."
     }
   },
   {
@@ -236580,7 +236580,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.628414,
     "lng": 8.625203,
     "name": {
-      "en": "Kreiskrankenhaus Bergstraße gGmbH"
+      "en": "Kreiskrankenhaus Bergstraße"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -236598,7 +236598,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Kreiskrankenhaus Bergstraße gGmbH at Viernheimer Straße 2, 64646 Heppenheim(Bergstraße), Germany. Tel: +49 (0)6252/701-0."
+      "en": "Kreiskrankenhaus Bergstraße at Viernheimer Straße 2, 64646 Heppenheim(Bergstraße), Germany. Tel: +49 (0)6252/701-0."
     }
   },
   {
@@ -236638,7 +236638,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.150609,
     "lng": 8.513597,
     "name": {
-      "en": "Kliniken des Main-Taunus-Kreises GmbH, Standort Bad Soden am Taunus"
+      "en": "Kliniken des Main-Taunus-Kreises, Standort Bad Soden am Taunus"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -236656,7 +236656,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Kliniken des Main-Taunus-Kreises GmbH, Standort Bad Soden am Taunus at Kronberger Straße 36, 65812 Bad Soden am Taunus, Germany. Tel: +49 (0)6192/983."
+      "en": "Kliniken des Main-Taunus-Kreises, Standort Bad Soden am Taunus at Kronberger Straße 36, 65812 Bad Soden am Taunus, Germany. Tel: +49 (0)6192/983."
     }
   },
   {
@@ -236667,7 +236667,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.677743,
     "lng": 8.617555,
     "name": {
-      "en": "St. Vincenz-Kliniken GmbH Josefs"
+      "en": "St. Vincenz-Kliniken Josefs"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -236685,7 +236685,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "St. Vincenz-Kliniken GmbH Josefs at Dr.-Krismann-Straße 12, 33154 Salzkotten, Germany. Tel: +49 (0)5258/86100."
+      "en": "St. Vincenz-Kliniken Josefs at Dr.-Krismann-Straße 12, 33154 Salzkotten, Germany. Tel: +49 (0)5258/86100."
     }
   },
   {
@@ -236725,7 +236725,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 48.111633,
     "lng": 9.779115,
     "name": {
-      "en": "Sana Kliniken Landkreis Biberach GmbH"
+      "en": "Sana Kliniken Landkreis Biberach"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -236743,7 +236743,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Sana Kliniken Landkreis Biberach GmbH at Marie-Curie-Straße 4, 88400 Biberach an der Riß, Germany. Tel: +49 (0)7351/55-5001."
+      "en": "Sana Kliniken Landkreis Biberach at Marie-Curie-Straße 4, 88400 Biberach an der Riß, Germany. Tel: +49 (0)7351/55-5001."
     }
   },
   {
@@ -236783,7 +236783,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.258362,
     "lng": 10.545156,
     "name": {
-      "en": "Krankenhaus Marienstift gGmbH"
+      "en": "Krankenhaus Marienstift"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -236801,7 +236801,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Krankenhaus Marienstift gGmbH at Helmstedter Straße 35, 38102 Braunschweig, Germany. Tel: +49 (0)531/7011-0."
+      "en": "Krankenhaus Marienstift at Helmstedter Straße 35, 38102 Braunschweig, Germany. Tel: +49 (0)531/7011-0."
     }
   },
   {
@@ -236812,7 +236812,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 54.065914,
     "lng": 9.992159,
     "name": {
-      "en": "FEK - Friedrich-Ebert-Krankenhaus Neumünster GmbH"
+      "en": "FEK - Friedrich-Ebert-Krankenhaus Neumünster"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -236830,7 +236830,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "FEK - Friedrich-Ebert-Krankenhaus Neumünster GmbH at Friesenstraße 11, 24534 Neumünster, Germany. Tel: +49 (0)4321/405-0."
+      "en": "FEK - Friedrich-Ebert-Krankenhaus Neumünster at Friesenstraße 11, 24534 Neumünster, Germany. Tel: +49 (0)4321/405-0."
     }
   },
   {
@@ -236870,7 +236870,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.806362,
     "lng": 7.879177,
     "name": {
-      "en": "Diakonie Klinikum Kirchen gGmbH"
+      "en": "Diakonie Klinikum Kirchen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -236888,7 +236888,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Diakonie Klinikum Kirchen gGmbH at Bahnhofstraße 24, 57548 Kirchen(Sieg), Germany."
+      "en": "Diakonie Klinikum Kirchen at Bahnhofstraße 24, 57548 Kirchen(Sieg), Germany."
     }
   },
   {
@@ -236957,7 +236957,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.941368,
     "lng": 7.009345,
     "name": {
-      "en": "Evangelisches Krankenhaus Kalk gGmbH"
+      "en": "Evangelisches Krankenhaus Kalk"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -236975,7 +236975,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Evangelisches Krankenhaus Kalk gGmbH at Buchforststraße 2, 51103 Köln, Germany. Tel: +49 (0)221/8289-0."
+      "en": "Evangelisches Krankenhaus Kalk at Buchforststraße 2, 51103 Köln, Germany. Tel: +49 (0)221/8289-0."
     }
   },
   {
@@ -237015,7 +237015,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.562437,
     "lng": 9.674081,
     "name": {
-      "en": "Herz-Jesu-Krankenhaus Fulda gGmbH"
+      "en": "Herz-Jesu-Krankenhaus Fulda"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -237033,7 +237033,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Herz-Jesu-Krankenhaus Fulda gGmbH at Buttlarstraße 74, 36039 Fulda, Germany. Tel: +49 (0)661/159573."
+      "en": "Herz-Jesu-Krankenhaus Fulda at Buttlarstraße 74, 36039 Fulda, Germany. Tel: +49 (0)661/159573."
     }
   },
   {
@@ -237044,7 +237044,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.461717,
     "lng": 13.160882,
     "name": {
-      "en": "Gemeinschaftskrankenhaus Havelhöhe gGmbH"
+      "en": "Gemeinschaftskrankenhaus Havelhöhe"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -237062,7 +237062,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Gemeinschaftskrankenhaus Havelhöhe gGmbH at Kladower Damm 221, 14089 Berlin, Germany. Tel: +49 (0)30/36501-0."
+      "en": "Gemeinschaftskrankenhaus Havelhöhe at Kladower Damm 221, 14089 Berlin, Germany. Tel: +49 (0)30/36501-0."
     }
   },
   {
@@ -237131,7 +237131,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.198902,
     "lng": 6.425375,
     "name": {
-      "en": "Johanniter GmbH-Ev. Krankenhaus Bethesda Mönchengladbach"
+      "en": "Johanniter-Ev. Krankenhaus Bethesda Mönchengladbach"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -237149,7 +237149,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Johanniter GmbH-Ev. Krankenhaus Bethesda Mönchengladbach at Ludwig-Weber-Straße 15, 41061 Mönchengladbach, Germany. Tel: +49 (0)2161/9810."
+      "en": "Johanniter-Ev. Krankenhaus Bethesda Mönchengladbach at Ludwig-Weber-Straße 15, 41061 Mönchengladbach, Germany. Tel: +49 (0)2161/9810."
     }
   },
   {
@@ -237160,7 +237160,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 48.518456,
     "lng": 11.498788,
     "name": {
-      "en": "Ilmtalklinik GmbH Pfaffenhofen"
+      "en": "Ilmtalklinik Pfaffenhofen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -237178,7 +237178,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Ilmtalklinik GmbH Pfaffenhofen at Krankenhausstraße 70, 85276 Pfaffenhofen an der Ilm, Germany. Tel: +49 (0)8441/79-0."
+      "en": "Ilmtalklinik Pfaffenhofen at Krankenhausstraße 70, 85276 Pfaffenhofen an der Ilm, Germany. Tel: +49 (0)8441/79-0."
     }
   },
   {
@@ -237189,7 +237189,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.517306,
     "lng": 6.844844,
     "name": {
-      "en": "AMEOS Krankenhausgesellschaft Oberhausen mbH"
+      "en": "AMEOS Krankenhausgesellschaft Oberhausen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -237207,7 +237207,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "AMEOS Krankenhausgesellschaft Oberhausen mbH at Wilhelmstr. 34, 46145 Oberhausen, Rheinland, Germany. Tel: +49 (0)208/6950."
+      "en": "AMEOS Krankenhausgesellschaft Oberhausen at Wilhelmstr. 34, 46145 Oberhausen, Rheinland, Germany. Tel: +49 (0)208/6950."
     }
   },
   {
@@ -237247,7 +237247,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.592775,
     "lng": 6.650274,
     "name": {
-      "en": "Kreiskrankenhaus Mechernich GmbH Krankenhaus"
+      "en": "Kreiskrankenhaus Mechernich Krankenhaus"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -237265,7 +237265,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Kreiskrankenhaus Mechernich GmbH Krankenhaus at St.-Elisabeth-Straße 2-6, 53894 Mechernich, Germany. Tel: +49 (0)2443/17-1002."
+      "en": "Kreiskrankenhaus Mechernich Krankenhaus at St.-Elisabeth-Straße 2-6, 53894 Mechernich, Germany. Tel: +49 (0)2443/17-1002."
     }
   },
   {
@@ -237276,7 +237276,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 47.887934,
     "lng": 10.611206,
     "name": {
-      "en": "Kliniken Ostallgäu-Kaufbeuren, AöR des Landkreises Ostallgäu und der Stadt Kaufbeuren - Klinikum Kaufbeuren"
+      "en": "Kliniken Ostallgäu-Kaufbeuren des Landkreises Ostallgäu und der Stadt Kaufbeuren - Klinikum Kaufbeuren"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -237294,7 +237294,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Kliniken Ostallgäu-Kaufbeuren, AöR des Landkreises Ostallgäu und der Stadt Kaufbeuren - Klinikum Kaufbeuren at Dr.-Gutermann-Straße 2, 87600 Kaufbeuren, Germany. Tel: +49 (0)8341/42-0."
+      "en": "Kliniken Ostallgäu-Kaufbeuren des Landkreises Ostallgäu und der Stadt Kaufbeuren - Klinikum Kaufbeuren at Dr.-Gutermann-Straße 2, 87600 Kaufbeuren, Germany. Tel: +49 (0)8341/42-0."
     }
   },
   {
@@ -237305,7 +237305,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.135373,
     "lng": 8.912376,
     "name": {
-      "en": "St. Vinzenz-Krankenhaus Hanau gGmbH"
+      "en": "St. Vinzenz-Krankenhaus Hanau"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -237323,7 +237323,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "St. Vinzenz-Krankenhaus Hanau gGmbH at Am Frankfurter Tor 25, 63450 Hanau, Germany. Tel: +49 (0)6181/2720."
+      "en": "St. Vinzenz-Krankenhaus Hanau at Am Frankfurter Tor 25, 63450 Hanau, Germany. Tel: +49 (0)6181/2720."
     }
   },
   {
@@ -237334,7 +237334,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.229167,
     "lng": 7.445381,
     "name": {
-      "en": "Borromäus Hospital Leer gGmbH"
+      "en": "Borromäus Hospital Leer"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -237352,7 +237352,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Borromäus Hospital Leer gGmbH at Kirchstraße 61-67, 26789 Leer(Ostfriesland), Germany. Tel: +49 (0)491/850."
+      "en": "Borromäus Hospital Leer at Kirchstraße 61-67, 26789 Leer(Ostfriesland), Germany. Tel: +49 (0)491/850."
     }
   },
   {
@@ -237479,7 +237479,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.722951,
     "lng": 12.434323,
     "name": {
-      "en": "Heinrich-Braun-Kinikum gemeinnützige GmbH Standort Zwickau"
+      "en": "Heinrich-Braun-Kinikum Standort Zwickau"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -237497,7 +237497,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Heinrich-Braun-Kinikum gemeinnützige GmbH Standort Zwickau at Karl-Keil-Straße 35, 08060 Zwickau, Germany. Tel: +49 (0)375/51-0."
+      "en": "Heinrich-Braun-Kinikum Standort Zwickau at Karl-Keil-Straße 35, 08060 Zwickau, Germany. Tel: +49 (0)375/51-0."
     }
   },
   {
@@ -237508,7 +237508,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.424696,
     "lng": 6.882789,
     "name": {
-      "en": "Ev. Krankenhaus Mülheim GmbH"
+      "en": "Ev. Krankenhaus Mülheim"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -237526,7 +237526,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Ev. Krankenhaus Mülheim GmbH at Wertgasse 30, 45468 Mülheim an der Ruhr, Germany. Tel: +49 (0)208/3090."
+      "en": "Ev. Krankenhaus Mülheim at Wertgasse 30, 45468 Mülheim an der Ruhr, Germany. Tel: +49 (0)208/3090."
     }
   },
   {
@@ -237595,7 +237595,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.26475,
     "lng": 9.105278,
     "name": {
-      "en": "AGAPLESION EV KLINIKUM SCHAUMBURG gGmbH"
+      "en": "AGAPLESION EV KLINIKUM SCHAUMBURG"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -237613,7 +237613,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "AGAPLESION EV KLINIKUM SCHAUMBURG gGmbH at Zum Schaumburger Klinikum 1, 31683 Obernkirchen, Germany. Tel: +49 (0)5724/9580-0."
+      "en": "AGAPLESION EV KLINIKUM SCHAUMBURG at Zum Schaumburger Klinikum 1, 31683 Obernkirchen, Germany. Tel: +49 (0)5724/9580-0."
     }
   },
   {
@@ -237653,7 +237653,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.399,
     "lng": 7.581995,
     "name": {
-      "en": "Nardini Klinikum GmbH St. Johannis Landstuhl"
+      "en": "Nardini Klinikum St. Johannis Landstuhl"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -237671,7 +237671,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Nardini Klinikum GmbH St. Johannis Landstuhl at Nardinistraße 30, 66849 Landstuhl, Germany. Tel: +49 (0)6332/820."
+      "en": "Nardini Klinikum St. Johannis Landstuhl at Nardinistraße 30, 66849 Landstuhl, Germany. Tel: +49 (0)6332/820."
     }
   },
   {
@@ -237740,7 +237740,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.52503,
     "lng": 8.806201,
     "name": {
-      "en": "Asklepios Klinik Lich GmbH"
+      "en": "Asklepios Klinik Lich"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -237758,7 +237758,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Asklepios Klinik Lich GmbH at Goethestraße 4, 35423 Lich, Hess, Germany. Tel: +49 (0)6404/81-0."
+      "en": "Asklepios Klinik Lich at Goethestraße 4, 35423 Lich, Hess, Germany. Tel: +49 (0)6404/81-0."
     }
   },
   {
@@ -237914,7 +237914,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.875932,
     "lng": 9.713605,
     "name": {
-      "en": "Klinikum Bad Hersfeld GmbH"
+      "en": "Klinikum Bad Hersfeld"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -237932,7 +237932,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Bad Hersfeld GmbH at Seilerweg 29, 36251 Bad Hersfeld, Germany. Tel: +49 (0)6621/880."
+      "en": "Klinikum Bad Hersfeld at Seilerweg 29, 36251 Bad Hersfeld, Germany. Tel: +49 (0)6621/880."
     }
   },
   {
@@ -237943,7 +237943,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.557756,
     "lng": 10.397241,
     "name": {
-      "en": "HELIOS Klinikum Meiningen GmbH"
+      "en": "HELIOS Klinikum Meiningen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -237961,7 +237961,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "HELIOS Klinikum Meiningen GmbH at Bergstraße 3, 98617 Meiningen, Germany. Tel: +49 (0)3693/900."
+      "en": "HELIOS Klinikum Meiningen at Bergstraße 3, 98617 Meiningen, Germany. Tel: +49 (0)3693/900."
     }
   },
   {
@@ -238030,7 +238030,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.112178,
     "lng": 8.675174,
     "name": {
-      "en": "Katholische Hospitalvereinigung Ostwestfalen gGmbH Bielefeld Mathilden Hospital"
+      "en": "Katholische Hospitalvereinigung Ostwestfalen Bielefeld Mathilden Hospital"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -238048,7 +238048,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Katholische Hospitalvereinigung Ostwestfalen gGmbH Bielefeld Mathilden Hospital at Renntormauer 1-3, 32052 Herford, Germany. Tel: +49 (0)521/589-0."
+      "en": "Katholische Hospitalvereinigung Ostwestfalen Bielefeld Mathilden Hospital at Renntormauer 1-3, 32052 Herford, Germany. Tel: +49 (0)521/589-0."
     }
   },
   {
@@ -238117,7 +238117,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.743078,
     "lng": 13.24215,
     "name": {
-      "en": "Oberhavel Kliniken GmbH Standort Oranienburg"
+      "en": "Oberhavel Kliniken Standort Oranienburg"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -238135,7 +238135,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Oberhavel Kliniken GmbH Standort Oranienburg at Robert-Koch-Straße 2-12, 16515 Oranienburg, Germany. Tel: +49 (0)3301/66-0."
+      "en": "Oberhavel Kliniken Standort Oranienburg at Robert-Koch-Straße 2-12, 16515 Oranienburg, Germany. Tel: +49 (0)3301/66-0."
     }
   },
   {
@@ -238204,7 +238204,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 48.538457,
     "lng": 12.138002,
     "name": {
-      "en": "Klinikum Landshut Anstalt des öffentlichen Rechts der Stadt Landshut"
+      "en": "Klinikum Landshut der Stadt Landshut"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -238222,7 +238222,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Landshut Anstalt des öffentlichen Rechts der Stadt Landshut at Robert-Koch-Straße 1, 84034 Landshut, Isar, Germany. Tel: +49 (0)871/6980."
+      "en": "Klinikum Landshut der Stadt Landshut at Robert-Koch-Straße 1, 84034 Landshut, Isar, Germany. Tel: +49 (0)871/6980."
     }
   },
   {
@@ -238320,7 +238320,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.134369,
     "lng": 12.504942,
     "name": {
-      "en": "Sana Kliniken Leipziger Land GmbH Klinikum Borna"
+      "en": "Sana Kliniken Leipziger Land Klinikum Borna"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -238338,7 +238338,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Sana Kliniken Leipziger Land GmbH Klinikum Borna at Rudolf-Virchow-Straße 2, 04552 Borna bei Leipzig, Germany. Tel: +49 (0)3433/21-0."
+      "en": "Sana Kliniken Leipziger Land Klinikum Borna at Rudolf-Virchow-Straße 2, 04552 Borna bei Leipzig, Germany. Tel: +49 (0)3433/21-0."
     }
   },
   {
@@ -238378,7 +238378,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.521027,
     "lng": 8.194306,
     "name": {
-      "en": "Krankenhaus St. Elisabeth gemeinnützige GmbH"
+      "en": "Krankenhaus St. Elisabeth"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -238396,7 +238396,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Krankenhaus St. Elisabeth gemeinnützige GmbH at Lindenstraße 3-7, 49401 Damme, Dümmer, Germany. Tel: +49 (0)5491/601."
+      "en": "Krankenhaus St. Elisabeth at Lindenstraße 3-7, 49401 Damme, Dümmer, Germany. Tel: +49 (0)5491/601."
     }
   },
   {
@@ -238407,7 +238407,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.70824,
     "lng": 7.841748,
     "name": {
-      "en": "St. Barbara Klinik Hamm GmbH"
+      "en": "St. Barbara Klinik Hamm"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -238425,7 +238425,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "St. Barbara Klinik Hamm GmbH at Am Heessener Wald 1, 59073 Hamm, Westfalen, Germany. Tel: +49 (0)2381/681-0."
+      "en": "St. Barbara Klinik Hamm at Am Heessener Wald 1, 59073 Hamm, Westfalen, Germany. Tel: +49 (0)2381/681-0."
     }
   },
   {
@@ -238465,7 +238465,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.301203,
     "lng": 14.483436,
     "name": {
-      "en": "Klinikum Frankfurt (Oder) GmbH"
+      "en": "Klinikum Frankfurt (Oder)"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -238483,7 +238483,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Frankfurt (Oder) GmbH at Müllroser Chaussee 7, 15236 Frankfurt(Oder), Germany. Tel: +49 (0)335/548-0."
+      "en": "Klinikum Frankfurt (Oder) at Müllroser Chaussee 7, 15236 Frankfurt(Oder), Germany. Tel: +49 (0)335/548-0."
     }
   },
   {
@@ -238494,7 +238494,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.505881,
     "lng": 13.592644,
     "name": {
-      "en": "Vivantes - Netzwerk fuer Gesundheit GmbH Klinikum Kaulsdorf"
+      "en": "Vivantes - Netzwerk fuer Gesundheit Klinikum Kaulsdorf"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -238512,7 +238512,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Vivantes - Netzwerk fuer Gesundheit GmbH Klinikum Kaulsdorf at Myslowitzer Straße 45, 12621 Berlin, Germany. Tel: +49 (0)30/130-10."
+      "en": "Vivantes - Netzwerk fuer Gesundheit Klinikum Kaulsdorf at Myslowitzer Straße 45, 12621 Berlin, Germany. Tel: +49 (0)30/130-10."
     }
   },
   {
@@ -238523,7 +238523,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.192661,
     "lng": 7.617323,
     "name": {
-      "en": "Städtisches Krankenhaus Pirmasens gGmbH"
+      "en": "Städtisches Krankenhaus Pirmasens"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -238541,7 +238541,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Städtisches Krankenhaus Pirmasens gGmbH at Pettenkoferstraße 22, 66955 Pirmasens, Germany. Tel: +49 (0)6331/7140."
+      "en": "Städtisches Krankenhaus Pirmasens at Pettenkoferstraße 22, 66955 Pirmasens, Germany. Tel: +49 (0)6331/7140."
     }
   },
   {
@@ -238552,7 +238552,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.251205,
     "lng": 6.382836,
     "name": {
-      "en": "Allgemeines Krankenhaus Viersen GmbH"
+      "en": "Allgemeines Krankenhaus Viersen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -238570,7 +238570,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Allgemeines Krankenhaus Viersen GmbH at Hoserkirchweg 63, 41747 Viersen, Germany. Tel: +49 (0)2162/104-0."
+      "en": "Allgemeines Krankenhaus Viersen at Hoserkirchweg 63, 41747 Viersen, Germany. Tel: +49 (0)2162/104-0."
     }
   },
   {
@@ -238639,7 +238639,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.644161,
     "lng": 11.343892,
     "name": {
-      "en": "Thüringen Kliniken \"Georgius Agricola\" GmbH Standort Saalfeld"
+      "en": "Thüringen Kliniken \"Georgius Agricola\" Standort Saalfeld"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -238657,7 +238657,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Thüringen Kliniken \"Georgius Agricola\" GmbH Standort Saalfeld at Rainweg 68, 07318 Saalfeld/Saale, Germany. Tel: +49 (0)3671/54-0."
+      "en": "Thüringen Kliniken \"Georgius Agricola\" Standort Saalfeld at Rainweg 68, 07318 Saalfeld/Saale, Germany. Tel: +49 (0)3671/54-0."
     }
   },
   {
@@ -238668,7 +238668,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.258855,
     "lng": 7.917847,
     "name": {
-      "en": "Ammerland-Klinik GmbH"
+      "en": "Ammerland-Klinik"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -238686,7 +238686,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Ammerland-Klinik GmbH at Lange Straße 38, 26655 Westerstede, Germany. Tel: +49 (0)4488/50-0."
+      "en": "Ammerland-Klinik at Lange Straße 38, 26655 Westerstede, Germany. Tel: +49 (0)4488/50-0."
     }
   },
   {
@@ -238697,7 +238697,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.808026,
     "lng": 6.496522,
     "name": {
-      "en": "Krankenhaus Düren gem. GmbH"
+      "en": "Krankenhaus Düren gem."
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -238715,7 +238715,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Krankenhaus Düren gem. GmbH at Roonstr. 30, 52351 Düren, Rheinland, Germany. Tel: +49 (0)2421/30-0."
+      "en": "Krankenhaus Düren gem. at Roonstr. 30, 52351 Düren, Rheinland, Germany. Tel: +49 (0)2421/30-0."
     }
   },
   {
@@ -238842,7 +238842,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.325517,
     "lng": 7.218252,
     "name": {
-      "en": "Gemeinschaftsklinikum Mittelrhein gGmbH St. Elisabeth"
+      "en": "Gemeinschaftsklinikum Mittelrhein St. Elisabeth"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -238860,7 +238860,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Gemeinschaftsklinikum Mittelrhein gGmbH St. Elisabeth at Siegfriedstraße 20 + 22, 56727 Mayen, Germany. Tel: +49 (0)261/4990."
+      "en": "Gemeinschaftsklinikum Mittelrhein St. Elisabeth at Siegfriedstraße 20 + 22, 56727 Mayen, Germany. Tel: +49 (0)261/4990."
     }
   },
   {
@@ -238871,7 +238871,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 48.404856,
     "lng": 11.744297,
     "name": {
-      "en": "Klinikum Freising GmbH Gemeinnützige Krankenhausgesellschaft des Landkreises Freising"
+      "en": "Klinikum Freising Gemeinnützige Krankenhausgesellschaft des Landkreises Freising"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -238889,7 +238889,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Freising GmbH Gemeinnützige Krankenhausgesellschaft des Landkreises Freising at Alois-Steinecker-Straße 18, 85354 Freising, Oberbayern, Germany. Tel: +49 (0)8161/24-3000."
+      "en": "Klinikum Freising Gemeinnützige Krankenhausgesellschaft des Landkreises Freising at Alois-Steinecker-Straße 18, 85354 Freising, Oberbayern, Germany. Tel: +49 (0)8161/24-3000."
     }
   },
   {
@@ -238958,7 +238958,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.132873,
     "lng": 9.277409,
     "name": {
-      "en": "Hospital zum Heiligen Geist gGmbH"
+      "en": "Hospital zum Heiligen Geist"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -238976,7 +238976,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Hospital zum Heiligen Geist gGmbH at Am Hospital 6, 34560 Fritzlar, Germany. Tel: +49 (0)5622/9970."
+      "en": "Hospital zum Heiligen Geist at Am Hospital 6, 34560 Fritzlar, Germany. Tel: +49 (0)5622/9970."
     }
   },
   {
@@ -239016,7 +239016,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.153616,
     "lng": 10.318831,
     "name": {
-      "en": "Helios Klinikum Salzgitter GmbH"
+      "en": "Helios Klinikum Salzgitter"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -239034,7 +239034,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Helios Klinikum Salzgitter GmbH at Kattowitzer Straße 191, 38226 Salzgitter, Germany. Tel: +49 (0)5341/8351274."
+      "en": "Helios Klinikum Salzgitter at Kattowitzer Straße 191, 38226 Salzgitter, Germany. Tel: +49 (0)5341/8351274."
     }
   },
   {
@@ -239132,7 +239132,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.611667,
     "lng": 11.853255,
     "name": {
-      "en": "Johanniter Krankenhaus Genthin - Stendal gmbH"
+      "en": "Johanniter Krankenhaus Genthin - Stendal g"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -239150,7 +239150,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Johanniter Krankenhaus Genthin - Stendal gmbH at Wendstraße 31, 39576 Stendal, Germany. Tel: +49 (0)3931/660."
+      "en": "Johanniter Krankenhaus Genthin - Stendal g at Wendstraße 31, 39576 Stendal, Germany. Tel: +49 (0)3931/660."
     }
   },
   {
@@ -239219,7 +239219,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.180352,
     "lng": 10.533,
     "name": {
-      "en": "Städtisches Klinikum Wolfenbüttel gGmbH"
+      "en": "Städtisches Klinikum Wolfenbüttel"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -239237,7 +239237,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Städtisches Klinikum Wolfenbüttel gGmbH at Alter Weg 80, 38302 Wolfenbüttel, Niedersachs, Germany. Tel: +49 (0)5331/934-0."
+      "en": "Städtisches Klinikum Wolfenbüttel at Alter Weg 80, 38302 Wolfenbüttel, Niedersachs, Germany. Tel: +49 (0)5331/934-0."
     }
   },
   {
@@ -239306,7 +239306,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.064831,
     "lng": 6.09453,
     "name": {
-      "en": "Städtisches Krankenhaus Heinsberg GmbH"
+      "en": "Städtisches Krankenhaus Heinsberg"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -239324,7 +239324,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Städtisches Krankenhaus Heinsberg GmbH at Auf dem Brand 1, 52525 Heinsberg, Rheinland, Germany. Tel: +49 (0)2452/188-0."
+      "en": "Städtisches Krankenhaus Heinsberg at Auf dem Brand 1, 52525 Heinsberg, Rheinland, Germany. Tel: +49 (0)2452/188-0."
     }
   },
   {
@@ -239364,7 +239364,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.988709,
     "lng": 10.315022,
     "name": {
-      "en": "St. Georg Klinikum Eisenach gGmbH"
+      "en": "St. Georg Klinikum Eisenach"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -239382,7 +239382,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "St. Georg Klinikum Eisenach gGmbH at Mühlhäuser Straße 94-95, 99817 Eisenach, Thüringen, Germany. Tel: +49 (0)3691/698-0."
+      "en": "St. Georg Klinikum Eisenach at Mühlhäuser Straße 94-95, 99817 Eisenach, Thüringen, Germany. Tel: +49 (0)3691/698-0."
     }
   },
   {
@@ -239393,7 +239393,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.713719,
     "lng": 11.079462,
     "name": {
-      "en": "Klinikum Forchheim - Fränkische Schweiz gGmbH - Standort Forchheim"
+      "en": "Klinikum Forchheim - Fränkische Schweiz - Standort Forchheim"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -239411,7 +239411,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Forchheim - Fränkische Schweiz gGmbH - Standort Forchheim at Krankenhausstraße 10, 91301 Forchheim, Oberfr, Germany. Tel: +49 (0)9191/610-0."
+      "en": "Klinikum Forchheim - Fränkische Schweiz - Standort Forchheim at Krankenhausstraße 10, 91301 Forchheim, Oberfr, Germany. Tel: +49 (0)9191/610-0."
     }
   },
   {
@@ -239422,7 +239422,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.302707,
     "lng": 11.91529,
     "name": {
-      "en": "Sana Klinikum Hof GmbH"
+      "en": "Sana Klinikum Hof"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -239440,7 +239440,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Sana Klinikum Hof GmbH at Eppenreuther Straße 9, 95032 Hof, Saale, Germany. Tel: +49 (0)9281/98-0."
+      "en": "Sana Klinikum Hof at Eppenreuther Straße 9, 95032 Hof, Saale, Germany. Tel: +49 (0)9281/98-0."
     }
   },
   {
@@ -239451,7 +239451,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.490856,
     "lng": 8.423894,
     "name": {
-      "en": "Klinikum der Stadt Ludwigshafen am Rhein gGmbH"
+      "en": "Klinikum der Stadt Ludwigshafen am Rhein"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -239469,7 +239469,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum der Stadt Ludwigshafen am Rhein gGmbH at Bremserstraße 79, 67063 Ludwigshafen am Rhein, Germany. Tel: +49 (0)621/5030."
+      "en": "Klinikum der Stadt Ludwigshafen am Rhein at Bremserstraße 79, 67063 Ludwigshafen am Rhein, Germany. Tel: +49 (0)621/5030."
     }
   },
   {
@@ -239480,7 +239480,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.913489,
     "lng": 9.231749,
     "name": {
-      "en": "Aller-Weser-Klinik gGmbH Krankenhaus Verden"
+      "en": "Aller-Weser-Klinik Krankenhaus Verden"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -239498,7 +239498,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Aller-Weser-Klinik gGmbH Krankenhaus Verden at Eitzer Straße 20, 27283 Verden(Aller), Germany. Tel: +49 (0)4231/103-0."
+      "en": "Aller-Weser-Klinik Krankenhaus Verden at Eitzer Straße 20, 27283 Verden(Aller), Germany. Tel: +49 (0)4231/103-0."
     }
   },
   {
@@ -239509,7 +239509,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.920547,
     "lng": 13.350871,
     "name": {
-      "en": "Kreiskrankenhaus Freiberg gGmbH"
+      "en": "Kreiskrankenhaus Freiberg"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -239527,7 +239527,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Kreiskrankenhaus Freiberg gGmbH at Donatsring 20, 09599 Freiberg, Sachsen, Germany. Tel: +49 (0)3731/77-0."
+      "en": "Kreiskrankenhaus Freiberg at Donatsring 20, 09599 Freiberg, Sachsen, Germany. Tel: +49 (0)3731/77-0."
     }
   },
   {
@@ -239538,7 +239538,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 54.482391,
     "lng": 9.05106,
     "name": {
-      "en": "Klinikum Nordfriesland gGmbH - Klinik Husum und Niebüll Hauptstandort"
+      "en": "Klinikum Nordfriesland - Klinik Husum und Niebüll Hauptstandort"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -239556,7 +239556,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Nordfriesland gGmbH - Klinik Husum und Niebüll Hauptstandort at Erichsenweg 16, 25813 Husum, Nordsee, Germany. Tel: +49 (0)4841/660-0."
+      "en": "Klinikum Nordfriesland - Klinik Husum und Niebüll Hauptstandort at Erichsenweg 16, 25813 Husum, Nordsee, Germany. Tel: +49 (0)4841/660-0."
     }
   },
   {
@@ -239567,7 +239567,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.524353,
     "lng": 9.308267,
     "name": {
-      "en": "Neckar-Odenwald-Kliniken gGmbH Krankenhaus Buchen"
+      "en": "Neckar-Odenwald-Kliniken Krankenhaus Buchen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -239585,7 +239585,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Neckar-Odenwald-Kliniken gGmbH Krankenhaus Buchen at Dr.-Konrad-Adenauer-Straße 37, 74722 Buchen(Odenwald), Germany. Tel: +49 (0)6281/290."
+      "en": "Neckar-Odenwald-Kliniken Krankenhaus Buchen at Dr.-Konrad-Adenauer-Straße 37, 74722 Buchen(Odenwald), Germany. Tel: +49 (0)6281/290."
     }
   },
   {
@@ -239596,7 +239596,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.22439,
     "lng": 6.470276,
     "name": {
-      "en": "Krankenhaus Neuwerk gGmbH, Mönchengladbach"
+      "en": "Krankenhaus Neuwerk, Mönchengladbach"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -239614,7 +239614,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Krankenhaus Neuwerk gGmbH, Mönchengladbach at Dünner Straße 214, 41066 Mönchengladbach, Germany. Tel: +49 (0)2161/6680."
+      "en": "Krankenhaus Neuwerk, Mönchengladbach at Dünner Straße 214, 41066 Mönchengladbach, Germany. Tel: +49 (0)2161/6680."
     }
   },
   {
@@ -239625,7 +239625,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.565145,
     "lng": 8.078619,
     "name": {
-      "en": "Christliches Klinikum Soest Senator-Schwartz-Ring 8,"
+      "en": "Christliches Klinikum Soest Senator-Schwartz-Ring 8"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -239643,7 +239643,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Christliches Klinikum Soest Senator-Schwartz-Ring 8, at Senator-Schwartz-Ring 8, 59494 Soest, Westfalen, Germany. Tel: +49 (0)2921/900."
+      "en": "Christliches Klinikum Soest Senator-Schwartz-Ring 8 at Senator-Schwartz-Ring 8, 59494 Soest, Westfalen, Germany. Tel: +49 (0)2921/900."
     }
   },
   {
@@ -239654,7 +239654,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.71639,
     "lng": 7.321048,
     "name": {
-      "en": "Klinikum Idar-Oberstein GmbH"
+      "en": "Klinikum Idar-Oberstein"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -239672,7 +239672,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Idar-Oberstein GmbH at Dr.-Ottmar-Kohler-Straße 2, 55743 Idar-Oberstein, Germany. Tel: +49 (0)6781/66-0."
+      "en": "Klinikum Idar-Oberstein at Dr.-Ottmar-Kohler-Straße 2, 55743 Idar-Oberstein, Germany. Tel: +49 (0)6781/66-0."
     }
   },
   {
@@ -239683,7 +239683,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.012816,
     "lng": 11.512378,
     "name": {
-      "en": "Robert-Koch-Krankenhaus Apolda GmbH"
+      "en": "Robert-Koch-Krankenhaus Apolda"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -239701,7 +239701,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Robert-Koch-Krankenhaus Apolda GmbH at Jenaer Straße 66, 99510 Apolda, Germany. Tel: +49 (0)3644/570."
+      "en": "Robert-Koch-Krankenhaus Apolda at Jenaer Straße 66, 99510 Apolda, Germany. Tel: +49 (0)3644/570."
     }
   },
   {
@@ -239712,7 +239712,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 47.562595,
     "lng": 10.227857,
     "name": {
-      "en": "Klinikverbund Allgäu gGmbH - Klinik Immenstadt"
+      "en": "Klinikverbund Allgäu - Klinik Immenstadt"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -239730,7 +239730,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikverbund Allgäu gGmbH - Klinik Immenstadt at Im Stillen 2, 87509 Immenstadt i. Allgäu, Germany. Tel: +49 (0)8323/910-0."
+      "en": "Klinikverbund Allgäu - Klinik Immenstadt at Im Stillen 2, 87509 Immenstadt i. Allgäu, Germany. Tel: +49 (0)8323/910-0."
     }
   },
   {
@@ -239741,7 +239741,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.981106,
     "lng": 12.984505,
     "name": {
-      "en": "Landkreis Mittweida Krankenhaus gGmbH"
+      "en": "Landkreis Mittweida Krankenhaus"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -239759,7 +239759,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Landkreis Mittweida Krankenhaus gGmbH at Hainichener Straße 4, 09648 Mittweida, Germany. Tel: +49 (0)3727/990."
+      "en": "Landkreis Mittweida Krankenhaus at Hainichener Straße 4, 09648 Mittweida, Germany. Tel: +49 (0)3727/990."
     }
   },
   {
@@ -239828,7 +239828,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.847305,
     "lng": 8.040312,
     "name": {
-      "en": "St. Josefs-Hospital Cloppenburg gGmbH"
+      "en": "St. Josefs-Hospital Cloppenburg"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -239846,7 +239846,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "St. Josefs-Hospital Cloppenburg gGmbH at Krankenhausstraße 13, 49661 Cloppenburg, Germany. Tel: +49 (0)4471/16-0."
+      "en": "St. Josefs-Hospital Cloppenburg at Krankenhausstraße 13, 49661 Cloppenburg, Germany. Tel: +49 (0)4471/16-0."
     }
   },
   {
@@ -239857,7 +239857,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 48.096319,
     "lng": 9.225758,
     "name": {
-      "en": "SRH Kliniken Landkreis Sigmaringen GmbH"
+      "en": "SRH Kliniken Landkreis Sigmaringen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -239875,7 +239875,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "SRH Kliniken Landkreis Sigmaringen GmbH at Hohenzollernstr. 40, 72488 Sigmaringen, Germany. Tel: +49 (0)7571/1000."
+      "en": "SRH Kliniken Landkreis Sigmaringen at Hohenzollernstr. 40, 72488 Sigmaringen, Germany. Tel: +49 (0)7571/1000."
     }
   },
   {
@@ -240002,7 +240002,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.592479,
     "lng": 12.715272,
     "name": {
-      "en": "Helios Klinikum Aue GmbH"
+      "en": "Helios Klinikum Aue"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -240020,7 +240020,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Helios Klinikum Aue GmbH at Gartenstraße 6, 08280 Aue, Sachsen, Germany. Tel: +49 (0)3771/580."
+      "en": "Helios Klinikum Aue at Gartenstraße 6, 08280 Aue, Sachsen, Germany. Tel: +49 (0)3771/580."
     }
   },
   {
@@ -240147,7 +240147,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.662106,
     "lng": 7.123744,
     "name": {
-      "en": "Knappschaft Kliniken Vest GmbH Paracelsus-Klinik Marl"
+      "en": "Knappschaft Kliniken Vest Paracelsus-Klinik Marl"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -240165,7 +240165,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Knappschaft Kliniken Vest GmbH Paracelsus-Klinik Marl at Lipper Weg 11, 45770 Marl, Westfalen, Germany. Tel: +49 (0)2365/90-0."
+      "en": "Knappschaft Kliniken Vest Paracelsus-Klinik Marl at Lipper Weg 11, 45770 Marl, Westfalen, Germany. Tel: +49 (0)2365/90-0."
     }
   },
   {
@@ -240263,7 +240263,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.839433,
     "lng": 10.941328,
     "name": {
-      "en": "Ilm-Kreis-Kliniken Arnstadt-Ilmenau gGmbH Standort Arnstadt"
+      "en": "Ilm-Kreis-Kliniken Arnstadt-Ilmenau Standort Arnstadt"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -240281,7 +240281,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Ilm-Kreis-Kliniken Arnstadt-Ilmenau gGmbH Standort Arnstadt at Bärwinkelstraße 33, 99310 Arnstadt, Germany. Tel: +49 (0)3628/919401."
+      "en": "Ilm-Kreis-Kliniken Arnstadt-Ilmenau Standort Arnstadt at Bärwinkelstraße 33, 99310 Arnstadt, Germany. Tel: +49 (0)3628/919401."
     }
   },
   {
@@ -240321,7 +240321,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.366283,
     "lng": 11.994037,
     "name": {
-      "en": "Carl-von-Basedow Klinikum Saalekreis gGmbH Hauptstandort Standort Merseburg"
+      "en": "Carl-von-Basedow Klinikum Saalekreis Hauptstandort Standort Merseburg"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -240339,7 +240339,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Carl-von-Basedow Klinikum Saalekreis gGmbH Hauptstandort Standort Merseburg at Weiße Mauer 52, 06217 Merseburg, Germany. Tel: +49 (0)3461/27-0."
+      "en": "Carl-von-Basedow Klinikum Saalekreis Hauptstandort Standort Merseburg at Weiße Mauer 52, 06217 Merseburg, Germany. Tel: +49 (0)3461/27-0."
     }
   },
   {
@@ -240379,7 +240379,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.331383,
     "lng": 12.386209,
     "name": {
-      "en": "Universitätsklinikum Leipzig AöR"
+      "en": "Universitätsklinikum Leipzig"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -240397,7 +240397,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Universitätsklinikum Leipzig AöR at Liebigstraße 18, 04103 Leipzig, Germany. Tel: +49 (0)341/97-109."
+      "en": "Universitätsklinikum Leipzig at Liebigstraße 18, 04103 Leipzig, Germany. Tel: +49 (0)341/97-109."
     }
   },
   {
@@ -240495,7 +240495,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.48621,
     "lng": 10.235928,
     "name": {
-      "en": "Bethesda Krankenhaus Bergedorf gGmbH"
+      "en": "Bethesda Krankenhaus Bergedorf"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -240513,7 +240513,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Bethesda Krankenhaus Bergedorf gGmbH at Glindersweg 80, 21029 Hamburg, Germany. Tel: +49 (0)40/72554-0."
+      "en": "Bethesda Krankenhaus Bergedorf at Glindersweg 80, 21029 Hamburg, Germany. Tel: +49 (0)40/72554-0."
     }
   },
   {
@@ -240582,7 +240582,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.657105,
     "lng": 6.956028,
     "name": {
-      "en": "KKRN Katholisches Klinikum Ruhrgebiet Nord GmbH St. Elisabeth-Krankenhaus Dorsten"
+      "en": "KKRN Katholisches Klinikum Ruhrgebiet Nord St. Elisabeth-Krankenhaus Dorsten"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -240600,7 +240600,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "KKRN Katholisches Klinikum Ruhrgebiet Nord GmbH St. Elisabeth-Krankenhaus Dorsten at Pfr.-Wilhelm-Schmitz-Str 1, 46282 Dorsten, Germany. Tel: +49 (0)2362/29-0."
+      "en": "KKRN Katholisches Klinikum Ruhrgebiet Nord St. Elisabeth-Krankenhaus Dorsten at Pfr.-Wilhelm-Schmitz-Str 1, 46282 Dorsten, Germany. Tel: +49 (0)2362/29-0."
     }
   },
   {
@@ -240669,7 +240669,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.303516,
     "lng": 13.628643,
     "name": {
-      "en": "Klinikum Dahme-Spreewald GmbH Achenbach-Krankenhaus"
+      "en": "Klinikum Dahme-Spreewald Achenbach-Krankenhaus"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -240687,7 +240687,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Dahme-Spreewald GmbH Achenbach-Krankenhaus at Köpenicker Straße 29, 15711 Königs Wusterhausen, Germany. Tel: +49 (0)3375/288-0."
+      "en": "Klinikum Dahme-Spreewald Achenbach-Krankenhaus at Köpenicker Straße 29, 15711 Königs Wusterhausen, Germany. Tel: +49 (0)3375/288-0."
     }
   },
   {
@@ -240698,7 +240698,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.160972,
     "lng": 11.814169,
     "name": {
-      "en": "SRH Klinikum Burgenlandkreis GmbH Hauptstandort Naumburg (SRH Naumburg)"
+      "en": "SRH Klinikum Burgenlandkreis Hauptstandort Naumburg (SRH Naumburg)"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -240716,7 +240716,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "SRH Klinikum Burgenlandkreis GmbH Hauptstandort Naumburg (SRH Naumburg) at Humboldtstraße 31, 06618 Naumburg(Saale), Germany. Tel: +49 (0)3445/2100."
+      "en": "SRH Klinikum Burgenlandkreis Hauptstandort Naumburg (SRH Naumburg) at Humboldtstraße 31, 06618 Naumburg(Saale), Germany. Tel: +49 (0)3445/2100."
     }
   },
   {
@@ -240756,7 +240756,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 47.98454,
     "lng": 8.831135,
     "name": {
-      "en": "Klinikum Landkreis Tuttlingen gGmbH"
+      "en": "Klinikum Landkreis Tuttlingen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -240774,7 +240774,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Landkreis Tuttlingen gGmbH at Zeppelinstraße 21, 78532 Tuttlingen, Germany. Tel: +49 (0)7461/97-0."
+      "en": "Klinikum Landkreis Tuttlingen at Zeppelinstraße 21, 78532 Tuttlingen, Germany. Tel: +49 (0)7461/97-0."
     }
   },
   {
@@ -240785,7 +240785,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.076355,
     "lng": 8.254221,
     "name": {
-      "en": "St. Josefs-Hospital Wiesbaden GmbH"
+      "en": "St. Josefs-Hospital Wiesbaden"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -240803,7 +240803,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "St. Josefs-Hospital Wiesbaden GmbH at Beethovenstraße 20, 65189 Wiesbaden, Germany. Tel: +49 (0)611/177-0."
+      "en": "St. Josefs-Hospital Wiesbaden at Beethovenstraße 20, 65189 Wiesbaden, Germany. Tel: +49 (0)611/177-0."
     }
   },
   {
@@ -240872,7 +240872,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.635514,
     "lng": 9.223803,
     "name": {
-      "en": "Helios Kliniken Mittelweser GmbH- Nienburg"
+      "en": "Helios Kliniken Mittelweser - Nienburg"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -240890,7 +240890,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Helios Kliniken Mittelweser GmbH- Nienburg at Ziegelkampstraße 39, 31582 Nienburg(Weser), Germany. Tel: +49 (0)5021/92100."
+      "en": "Helios Kliniken Mittelweser - Nienburg at Ziegelkampstraße 39, 31582 Nienburg(Weser), Germany. Tel: +49 (0)5021/92100."
     }
   },
   {
@@ -240930,7 +240930,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.25074,
     "lng": 6.970764,
     "name": {
-      "en": "Evangelisches Krankenhaus Mettmann GmbH"
+      "en": "Evangelisches Krankenhaus Mettmann"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -240948,7 +240948,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Evangelisches Krankenhaus Mettmann GmbH at Gartenstraße 4 - 8, 40822 Mettmann, Germany. Tel: +49 (0)2104/773100."
+      "en": "Evangelisches Krankenhaus Mettmann at Gartenstraße 4 - 8, 40822 Mettmann, Germany. Tel: +49 (0)2104/773100."
     }
   },
   {
@@ -240959,7 +240959,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.225489,
     "lng": 12.659627,
     "name": {
-      "en": "Sana Kliniken des Landkreises Cham GmbH"
+      "en": "Sana Kliniken des Landkreises Cham"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -240977,7 +240977,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Sana Kliniken des Landkreises Cham GmbH at August-Holz-Straße 1, 93413 Cham, Oberpfalz, Germany. Tel: +49 (0)9971/2005-1000."
+      "en": "Sana Kliniken des Landkreises Cham at August-Holz-Straße 1, 93413 Cham, Oberpfalz, Germany. Tel: +49 (0)9971/2005-1000."
     }
   },
   {
@@ -241046,7 +241046,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.728405,
     "lng": 7.098664,
     "name": {
-      "en": "Gemeinschaftskrankenhaus Bonn gGmbH"
+      "en": "Gemeinschaftskrankenhaus Bonn"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -241064,7 +241064,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Gemeinschaftskrankenhaus Bonn gGmbH at Bonner Talweg 4-6, 53113 Bonn, Germany. Tel: +49 (0)228/506-0."
+      "en": "Gemeinschaftskrankenhaus Bonn at Bonner Talweg 4-6, 53113 Bonn, Germany. Tel: +49 (0)228/506-0."
     }
   },
   {
@@ -241075,7 +241075,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.363014,
     "lng": 6.411148,
     "name": {
-      "en": "Hospital zum Heiligen Geist GmbH & Co KG"
+      "en": "Hospital zum Heiligen Geist"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -241093,7 +241093,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Hospital zum Heiligen Geist GmbH & Co KG at Von-Broichhausen-Allee 1, 47906 Kempen, Niederrhein, Germany. Tel: +49 (0)2152/142-0."
+      "en": "Hospital zum Heiligen Geist at Von-Broichhausen-Allee 1, 47906 Kempen, Niederrhein, Germany. Tel: +49 (0)2152/142-0."
     }
   },
   {
@@ -241104,7 +241104,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.431633,
     "lng": 10.385399,
     "name": {
-      "en": "Krankenhaus Geesthacht GmbH"
+      "en": "Krankenhaus Geesthacht"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -241122,7 +241122,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Krankenhaus Geesthacht GmbH at Am Runden Berge 3, 21502 Geesthacht, Germany. Tel: +49 (0)4152/1790."
+      "en": "Krankenhaus Geesthacht at Am Runden Berge 3, 21502 Geesthacht, Germany. Tel: +49 (0)4152/1790."
     }
   },
   {
@@ -241162,7 +241162,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.136726,
     "lng": 8.647392,
     "name": {
-      "en": "AGAPLESION Frankfurter Diakonie Kliniken gGmbH Markus Krankenhaus"
+      "en": "AGAPLESION Frankfurter Diakonie Kliniken Markus Krankenhaus"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -241180,7 +241180,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "AGAPLESION Frankfurter Diakonie Kliniken gGmbH Markus Krankenhaus at Wilhelm-Epstein-Straße 4, 60431 Frankfurt am Main, Germany. Tel: +49 (0)69/9533-0."
+      "en": "AGAPLESION Frankfurter Diakonie Kliniken Markus Krankenhaus at Wilhelm-Epstein-Straße 4, 60431 Frankfurt am Main, Germany. Tel: +49 (0)69/9533-0."
     }
   },
   {
@@ -241220,7 +241220,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.232069,
     "lng": 10.999751,
     "name": {
-      "en": "Helios St. Marienberg Klinik Helmstedt GmbH"
+      "en": "Helios St. Marienberg Klinik Helmstedt"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -241238,7 +241238,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Helios St. Marienberg Klinik Helmstedt GmbH at Conringstraße 26, 38350 Helmstedt, Germany. Tel: +49 (0)5351/140."
+      "en": "Helios St. Marienberg Klinik Helmstedt at Conringstraße 26, 38350 Helmstedt, Germany. Tel: +49 (0)5351/140."
     }
   },
   {
@@ -241249,7 +241249,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.741936,
     "lng": 12.366416,
     "name": {
-      "en": "Pleißental-klinik GmbH"
+      "en": "Pleißental-klinik"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -241267,7 +241267,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Pleißental-klinik GmbH at Ronneburger Straße 106, 08412 Werdau, Sachsen, Germany. Tel: +49 (0)3761/444-0."
+      "en": "Pleißental-klinik at Ronneburger Straße 106, 08412 Werdau, Sachsen, Germany. Tel: +49 (0)3761/444-0."
     }
   },
   {
@@ -241278,7 +241278,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.519954,
     "lng": 7.533111,
     "name": {
-      "en": "Knappschaft Kliniken Westfalen GmbH - Dortmund, Lünen und Kamen Dortmund"
+      "en": "Knappschaft Kliniken Westfalen - Dortmund, Lünen und Kamen Dortmund"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -241296,7 +241296,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Knappschaft Kliniken Westfalen GmbH - Dortmund, Lünen und Kamen Dortmund at Am Knappschaftskrankenhaus 1, 44309 Dortmund, Germany. Tel: +49 (0)231/922-0."
+      "en": "Knappschaft Kliniken Westfalen - Dortmund, Lünen und Kamen Dortmund at Am Knappschaftskrankenhaus 1, 44309 Dortmund, Germany. Tel: +49 (0)231/922-0."
     }
   },
   {
@@ -241365,7 +241365,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.641933,
     "lng": 6.790845,
     "name": {
-      "en": "Marien-Hospital Euskirchen GmbH"
+      "en": "Marien-Hospital Euskirchen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -241383,7 +241383,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Marien-Hospital Euskirchen GmbH at Gottfried-Disse-Straße 40, 53879 Euskirchen, Germany. Tel: +49 (0)2251/90-0."
+      "en": "Marien-Hospital Euskirchen at Gottfried-Disse-Straße 40, 53879 Euskirchen, Germany. Tel: +49 (0)2251/90-0."
     }
   },
   {
@@ -241568,7 +241568,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.434521,
     "lng": 11.18237,
     "name": {
-      "en": "LUP-Klinikum Helene von Bülow gGmbH Krankenhaus Hagenow"
+      "en": "LUP-Klinikum Helene von Bülow Krankenhaus Hagenow"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -241586,7 +241586,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "LUP-Klinikum Helene von Bülow gGmbH Krankenhaus Hagenow at Parkstraße 12, 19230 Hagenow, Germany. Tel: +49 (0)3883/736-0."
+      "en": "LUP-Klinikum Helene von Bülow Krankenhaus Hagenow at Parkstraße 12, 19230 Hagenow, Germany. Tel: +49 (0)3883/736-0."
     }
   },
   {
@@ -241655,7 +241655,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.811287,
     "lng": 12.199012,
     "name": {
-      "en": "KMG Klinikum Güstrow GmbH"
+      "en": "KMG Klinikum Güstrow"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -241673,7 +241673,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "KMG Klinikum Güstrow GmbH at Friedrich-Trendelenburg-Allee 1, 18273 Güstrow, Germany. Tel: +49 (0)3843/340."
+      "en": "KMG Klinikum Güstrow at Friedrich-Trendelenburg-Allee 1, 18273 Güstrow, Germany. Tel: +49 (0)3843/340."
     }
   },
   {
@@ -241684,7 +241684,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.472159,
     "lng": 11.309538,
     "name": {
-      "en": "HELIOS Kliniken Mansfeld-Südharz GmbH Klinik Sangerhausen"
+      "en": "HELIOS Kliniken Mansfeld-Südharz Klinik Sangerhausen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -241702,7 +241702,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "HELIOS Kliniken Mansfeld-Südharz GmbH Klinik Sangerhausen at Am Beinschuh 2A, 06526 Sangerhausen, Germany. Tel: +49 (0)3464/660."
+      "en": "HELIOS Kliniken Mansfeld-Südharz Klinik Sangerhausen at Am Beinschuh 2A, 06526 Sangerhausen, Germany. Tel: +49 (0)3464/660."
     }
   },
   {
@@ -241858,7 +241858,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.746567,
     "lng": 11.972611,
     "name": {
-      "en": "Helios Klinik Köthen GmbH"
+      "en": "Helios Klinik Köthen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -241876,7 +241876,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Helios Klinik Köthen GmbH at Hallesche Straße 29, 06366 Köthen(Anhalt), Germany. Tel: +49 (0)3496/520."
+      "en": "Helios Klinik Köthen at Hallesche Straße 29, 06366 Köthen(Anhalt), Germany. Tel: +49 (0)3496/520."
     }
   },
   {
@@ -241887,7 +241887,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.376775,
     "lng": 10.141372,
     "name": {
-      "en": "Eichsfeld Klinikum gGmbH Haus St. Vinzenz Heiligenstadt"
+      "en": "Eichsfeld Klinikum Haus St. Vinzenz Heiligenstadt"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -241905,7 +241905,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Eichsfeld Klinikum gGmbH Haus St. Vinzenz Heiligenstadt at Windische Gasse 112, 37308 Heilbad Heiligenstadt, Germany. Tel: +49 (0)36076/99-0."
+      "en": "Eichsfeld Klinikum Haus St. Vinzenz Heiligenstadt at Windische Gasse 112, 37308 Heilbad Heiligenstadt, Germany. Tel: +49 (0)36076/99-0."
     }
   },
   {
@@ -241974,7 +241974,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.923156,
     "lng": 6.80863,
     "name": {
-      "en": "St. Katharinen-Hospital GmbH"
+      "en": "St. Katharinen-Hospital"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -241992,7 +241992,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "St. Katharinen-Hospital GmbH at Kapellenstraße 1-5, 50226 Frechen, Germany. Tel: +49 (0)2234/502-0."
+      "en": "St. Katharinen-Hospital at Kapellenstraße 1-5, 50226 Frechen, Germany. Tel: +49 (0)2234/502-0."
     }
   },
   {
@@ -242032,7 +242032,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 47.567241,
     "lng": 10.704582,
     "name": {
-      "en": "Kliniken Ostallgäu-Kaufbeuren, AöR des Landkreises Ostallgäu und der Stadt Kaufbeuren - Klinik Füssen"
+      "en": "Kliniken Ostallgäu-Kaufbeuren des Landkreises Ostallgäu und der Stadt Kaufbeuren - Klinik Füssen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -242050,7 +242050,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Kliniken Ostallgäu-Kaufbeuren, AöR des Landkreises Ostallgäu und der Stadt Kaufbeuren - Klinik Füssen at Stadtbleiche 1, 87629 Füssen, Germany. Tel: +49 (0)8362/500-0."
+      "en": "Kliniken Ostallgäu-Kaufbeuren des Landkreises Ostallgäu und der Stadt Kaufbeuren - Klinik Füssen at Stadtbleiche 1, 87629 Füssen, Germany. Tel: +49 (0)8362/500-0."
     }
   },
   {
@@ -242061,7 +242061,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.735087,
     "lng": 13.078994,
     "name": {
-      "en": "Erzgebirgsklinikum gGmbH, Haus Zschopau"
+      "en": "Erzgebirgsklinikum, Haus Zschopau"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -242079,7 +242079,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Erzgebirgsklinikum gGmbH, Haus Zschopau at Alte Marienberger Str. 52, 09405 Zschopau, Germany. Tel: +49 (0)3725/400."
+      "en": "Erzgebirgsklinikum, Haus Zschopau at Alte Marienberger Str. 52, 09405 Zschopau, Germany. Tel: +49 (0)3725/400."
     }
   },
   {
@@ -242090,7 +242090,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.860803,
     "lng": 10.560185,
     "name": {
-      "en": "SRH Krankenhaus Waltershausen-Friedrichroda GmbH"
+      "en": "SRH Krankenhaus Waltershausen-Friedrichroda"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -242108,7 +242108,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "SRH Krankenhaus Waltershausen-Friedrichroda GmbH at Reinhardsbrunner Straße 17, 99894 Friedrichroda, Germany. Tel: +49 (0)3623/3500."
+      "en": "SRH Krankenhaus Waltershausen-Friedrichroda at Reinhardsbrunner Straße 17, 99894 Friedrichroda, Germany. Tel: +49 (0)3623/3500."
     }
   },
   {
@@ -242119,7 +242119,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.977268,
     "lng": 9.187191,
     "name": {
-      "en": "Klinikum Aschaffenburg-Alzenau gemeinnützige GmbH Standort Aschaffenburg"
+      "en": "Klinikum Aschaffenburg-Alzenau Standort Aschaffenburg"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -242137,7 +242137,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Aschaffenburg-Alzenau gemeinnützige GmbH Standort Aschaffenburg at Am Hasenkopf 1, 63739 Aschaffenburg, Germany. Tel: +49 (0)6021/32-0."
+      "en": "Klinikum Aschaffenburg-Alzenau Standort Aschaffenburg at Am Hasenkopf 1, 63739 Aschaffenburg, Germany. Tel: +49 (0)6021/32-0."
     }
   },
   {
@@ -242148,7 +242148,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.72942,
     "lng": 9.978562,
     "name": {
-      "en": "Helios Albert-Schweitzer-Klinik Northeim GmbH"
+      "en": "Helios Albert-Schweitzer-Klinik Northeim"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -242166,7 +242166,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Helios Albert-Schweitzer-Klinik Northeim GmbH at Albert-Schweitzer-Weg 1, 37154 Northeim, Germany. Tel: +49 (0)5551/970."
+      "en": "Helios Albert-Schweitzer-Klinik Northeim at Albert-Schweitzer-Weg 1, 37154 Northeim, Germany. Tel: +49 (0)5551/970."
     }
   },
   {
@@ -242293,7 +242293,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.264669,
     "lng": 11.832811,
     "name": {
-      "en": "Helios Klinik Jerichower Land GmbH"
+      "en": "Helios Klinik Jerichower Land"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -242311,7 +242311,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Helios Klinik Jerichower Land GmbH at August-Bebel-Straße 55A, 39288 Burg bei Magdeburg, Germany. Tel: +49 (0)3921/960."
+      "en": "Helios Klinik Jerichower Land at August-Bebel-Straße 55A, 39288 Burg bei Magdeburg, Germany. Tel: +49 (0)3921/960."
     }
   },
   {
@@ -242351,7 +242351,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.803813,
     "lng": 10.218077,
     "name": {
-      "en": "Klinikum Bad Salzungen GmbH"
+      "en": "Klinikum Bad Salzungen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -242369,7 +242369,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Bad Salzungen GmbH at Lindigallee 3, 36433 Bad Salzungen, Germany. Tel: +49 (0)3695/640."
+      "en": "Klinikum Bad Salzungen at Lindigallee 3, 36433 Bad Salzungen, Germany. Tel: +49 (0)3695/640."
     }
   },
   {
@@ -242380,7 +242380,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.971664,
     "lng": 12.439656,
     "name": {
-      "en": "Klinikum Altenburger Land GmbH"
+      "en": "Klinikum Altenburger Land"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -242398,7 +242398,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Altenburger Land GmbH at Am Waldessaum 10, 04600 Altenburg, Thüringen, Germany. Tel: +49 (0)3447/52-0."
+      "en": "Klinikum Altenburger Land at Am Waldessaum 10, 04600 Altenburg, Thüringen, Germany. Tel: +49 (0)3447/52-0."
     }
   },
   {
@@ -242409,7 +242409,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.592155,
     "lng": 13.006987,
     "name": {
-      "en": "Erzgebirgsklinikum gGmbH Haus Annaberg"
+      "en": "Erzgebirgsklinikum Haus Annaberg"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -242427,7 +242427,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Erzgebirgsklinikum gGmbH Haus Annaberg at Chemnitzer Straße 15, 09456 Annaberg-Buchholz, Germany. Tel: +49 (0)3733/80-0."
+      "en": "Erzgebirgsklinikum Haus Annaberg at Chemnitzer Straße 15, 09456 Annaberg-Buchholz, Germany. Tel: +49 (0)3733/80-0."
     }
   },
   {
@@ -242467,7 +242467,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.92213,
     "lng": 9.255754,
     "name": {
-      "en": "Asklepios Schwalm-Eder-Kliniken GmbH, Schwalmstadt-Ziegenhain"
+      "en": "Asklepios Schwalm-Eder-Kliniken, Schwalmstadt-Ziegenhain"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -242485,7 +242485,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Asklepios Schwalm-Eder-Kliniken GmbH, Schwalmstadt-Ziegenhain at Krankenhausstrasse 27, 34613 Schwalmstadt, Germany. Tel: +49 (0)6691/799-0."
+      "en": "Asklepios Schwalm-Eder-Kliniken, Schwalmstadt-Ziegenhain at Krankenhausstrasse 27, 34613 Schwalmstadt, Germany. Tel: +49 (0)6691/799-0."
     }
   },
   {
@@ -242496,7 +242496,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.201242,
     "lng": 10.467689,
     "name": {
-      "en": "Hufeland Klinikum GmbH Mühlhausen"
+      "en": "Hufeland Klinikum Mühlhausen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -242514,7 +242514,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Hufeland Klinikum GmbH Mühlhausen at Langensalzaer Landstraße 1, 99974 Mühlhausen/Thüringen, Germany. Tel: +49 (0)3603/855-0."
+      "en": "Hufeland Klinikum Mühlhausen at Langensalzaer Landstraße 1, 99974 Mühlhausen/Thüringen, Germany. Tel: +49 (0)3603/855-0."
     }
   },
   {
@@ -242554,7 +242554,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.2356,
     "lng": 11.072734,
     "name": {
-      "en": "KU Kreisklinik Roth, AöR des Landkreises Roth"
+      "en": "KU Kreisklinik Roth des Landkreises Roth"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -242572,7 +242572,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "KU Kreisklinik Roth, AöR des Landkreises Roth at Weinbergweg 14, 91154 Roth, Mittelfranken, Germany. Tel: +49 (0)9171/802-0."
+      "en": "KU Kreisklinik Roth des Landkreises Roth at Weinbergweg 14, 91154 Roth, Mittelfranken, Germany. Tel: +49 (0)9171/802-0."
     }
   },
   {
@@ -242583,7 +242583,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.941692,
     "lng": 8.879155,
     "name": {
-      "en": "Klinikum Lippe GmbH GmbH, Standort Detmold"
+      "en": "Klinikum Lippe, Standort Detmold"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -242601,7 +242601,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Lippe GmbH GmbH, Standort Detmold at Röntgenstraße 18, 32756 Detmold, Germany. Tel: +49 (0)5231/720."
+      "en": "Klinikum Lippe, Standort Detmold at Röntgenstraße 18, 32756 Detmold, Germany. Tel: +49 (0)5231/720."
     }
   },
   {
@@ -242612,7 +242612,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 54.326732,
     "lng": 10.125615,
     "name": {
-      "en": "Park-Klinik GmbH Kiel"
+      "en": "Park-Klinik Kiel"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -242630,7 +242630,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Park-Klinik GmbH Kiel at Goethestraße 11, 24116 Kiel, Germany. Tel: +49 (0)431/59090."
+      "en": "Park-Klinik Kiel at Goethestraße 11, 24116 Kiel, Germany. Tel: +49 (0)431/59090."
     }
   },
   {
@@ -242641,7 +242641,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.844501,
     "lng": 12.886337,
     "name": {
-      "en": "Klinikum Chemnitz gGmbH Flemmingstraße/Bürgerstraße"
+      "en": "Klinikum Chemnitz Flemmingstraße/Bürgerstraße"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -242659,7 +242659,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Chemnitz gGmbH Flemmingstraße/Bürgerstraße at Flemmingstraße 2, 09116 Chemnitz, Germany. Tel: +49 (0)371/33332460."
+      "en": "Klinikum Chemnitz Flemmingstraße/Bürgerstraße at Flemmingstraße 2, 09116 Chemnitz, Germany. Tel: +49 (0)371/33332460."
     }
   },
   {
@@ -242728,7 +242728,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.902698,
     "lng": 13.041573,
     "name": {
-      "en": "Kreiskrankenhaus Demmin GmbH"
+      "en": "Kreiskrankenhaus Demmin"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -242746,7 +242746,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Kreiskrankenhaus Demmin GmbH at Wollweberstraße 21, 17109 Demmin, Hansestadt, Germany. Tel: +49 (0)3998/438-0."
+      "en": "Kreiskrankenhaus Demmin at Wollweberstraße 21, 17109 Demmin, Hansestadt, Germany. Tel: +49 (0)3998/438-0."
     }
   },
   {
@@ -242757,7 +242757,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.182581,
     "lng": 10.050349,
     "name": {
-      "en": "Klinikum Werra-Meißner GmbH - Standort Eschwege"
+      "en": "Klinikum Werra-Meißner - Standort Eschwege"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -242775,7 +242775,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Werra-Meißner GmbH - Standort Eschwege at Elsa-Brändström-Straße 1, 37269 Eschwege, Germany. Tel: +49 (0)5651/82-0."
+      "en": "Klinikum Werra-Meißner - Standort Eschwege at Elsa-Brändström-Straße 1, 37269 Eschwege, Germany. Tel: +49 (0)5651/82-0."
     }
   },
   {
@@ -242786,7 +242786,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.856469,
     "lng": 11.145435,
     "name": {
-      "en": "Altmark-Klinikum gGmbH Krankenhaus Salzwedel"
+      "en": "Altmark-Klinikum Krankenhaus Salzwedel"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -242804,7 +242804,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Altmark-Klinikum gGmbH Krankenhaus Salzwedel at Brunnenstraße 1, 29410 Salzwedel, Germany. Tel: +49 (0)3901/88-6."
+      "en": "Altmark-Klinikum Krankenhaus Salzwedel at Brunnenstraße 1, 29410 Salzwedel, Germany. Tel: +49 (0)3901/88-6."
     }
   },
   {
@@ -242873,7 +242873,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.852887,
     "lng": 8.692024,
     "name": {
-      "en": "Helios Klinik Cuxhaven GmbH"
+      "en": "Helios Klinik Cuxhaven"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -242891,7 +242891,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Helios Klinik Cuxhaven GmbH at Altenwalder Chaussee 10, 27474 Cuxhaven, Germany. Tel: +49 (0)4721/780."
+      "en": "Helios Klinik Cuxhaven at Altenwalder Chaussee 10, 27474 Cuxhaven, Germany. Tel: +49 (0)4721/780."
     }
   },
   {
@@ -242960,7 +242960,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 48.80536,
     "lng": 13.546157,
     "name": {
-      "en": "Kliniken am Goldenen Steig gGmbH Krankenhaus Freyung"
+      "en": "Kliniken am Goldenen Steig Krankenhaus Freyung"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -242978,7 +242978,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Kliniken am Goldenen Steig gGmbH Krankenhaus Freyung at Krankenhausstraße 6, 94078 Freyung, Niederbayern, Germany. Tel: +49 (0)8551/977-0."
+      "en": "Kliniken am Goldenen Steig Krankenhaus Freyung at Krankenhausstraße 6, 94078 Freyung, Niederbayern, Germany. Tel: +49 (0)8551/977-0."
     }
   },
   {
@@ -243018,7 +243018,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.498336,
     "lng": 13.789122,
     "name": {
-      "en": "Sana Kliniken Niederlausitz gGmbH - Standort Lauchhammer"
+      "en": "Sana Kliniken Niederlausitz - Standort Lauchhammer"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -243036,7 +243036,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Sana Kliniken Niederlausitz gGmbH - Standort Lauchhammer at Friedensstraße 18, 01979 Lauchhammer, Germany. Tel: +49 (0)3573/75-0."
+      "en": "Sana Kliniken Niederlausitz - Standort Lauchhammer at Friedensstraße 18, 01979 Lauchhammer, Germany. Tel: +49 (0)3573/75-0."
     }
   },
   {
@@ -243047,7 +243047,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.892678,
     "lng": 7.051268,
     "name": {
-      "en": "Krankenhaus Porz am Rhein gGmbH"
+      "en": "Krankenhaus Porz am Rhein"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -243065,7 +243065,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Krankenhaus Porz am Rhein gGmbH at Urbacher Weg 19, 51149 Köln, Germany. Tel: +49 (0)2203/566-0."
+      "en": "Krankenhaus Porz am Rhein at Urbacher Weg 19, 51149 Köln, Germany. Tel: +49 (0)2203/566-0."
     }
   },
   {
@@ -243250,7 +243250,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.818603,
     "lng": 6.264196,
     "name": {
-      "en": "St.-Antonius-Hospital gGmbH Eschweiler"
+      "en": "St.-Antonius-Hospital Eschweiler"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -243268,7 +243268,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "St.-Antonius-Hospital gGmbH Eschweiler at Dechant-Deckers-Straße 8, 52249 Eschweiler, Rheinland, Germany. Tel: +49 (0)2403/76-0."
+      "en": "St.-Antonius-Hospital Eschweiler at Dechant-Deckers-Straße 8, 52249 Eschweiler, Rheinland, Germany. Tel: +49 (0)2403/76-0."
     }
   },
   {
@@ -243308,7 +243308,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.74596,
     "lng": 11.457869,
     "name": {
-      "en": "AMEOS Klinikum Aschersleben-Staßfurt GmbH Aschersleben"
+      "en": "AMEOS Klinikum Aschersleben-Staßfurt Aschersleben"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -243326,7 +243326,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "AMEOS Klinikum Aschersleben-Staßfurt GmbH Aschersleben at Eislebener Straße 7A, 06449 Aschersleben, Sachsen-Anhalt, Germany. Tel: +49 (0)49/3473970."
+      "en": "AMEOS Klinikum Aschersleben-Staßfurt Aschersleben at Eislebener Straße 7A, 06449 Aschersleben, Sachsen-Anhalt, Germany. Tel: +49 (0)49/3473970."
     }
   },
   {
@@ -243337,7 +243337,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.065417,
     "lng": 8.193326,
     "name": {
-      "en": "Helios Dr. Horst Schmidt Kliniken GmbH Horst-Schmidt-Kliniken"
+      "en": "Helios Dr. Horst Schmidt Kliniken Horst-Schmidt-Kliniken"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -243355,7 +243355,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Helios Dr. Horst Schmidt Kliniken GmbH Horst-Schmidt-Kliniken at Ludwig-Erhard-Straße 90, 65199 Wiesbaden, Germany."
+      "en": "Helios Dr. Horst Schmidt Kliniken Horst-Schmidt-Kliniken at Ludwig-Erhard-Straße 90, 65199 Wiesbaden, Germany."
     }
   },
   {
@@ -243366,7 +243366,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.944171,
     "lng": 13.875671,
     "name": {
-      "en": "Klinikum Dahme-Spreewald GmbH Spreewaldklinik Lübben"
+      "en": "Klinikum Dahme-Spreewald Spreewaldklinik Lübben"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -243384,7 +243384,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Dahme-Spreewald GmbH Spreewaldklinik Lübben at Schillerstraße 29, 15907 Lübben(Spreewald), Germany. Tel: +49 (0)3546/750."
+      "en": "Klinikum Dahme-Spreewald Spreewaldklinik Lübben at Schillerstraße 29, 15907 Lübben(Spreewald), Germany. Tel: +49 (0)3546/750."
     }
   },
   {
@@ -243424,7 +243424,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.099866,
     "lng": 13.179556,
     "name": {
-      "en": "KMG Klinikum Thüringen Brandenburg GmbH"
+      "en": "KMG Klinikum Thüringen Brandenburg"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -243442,7 +243442,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "KMG Klinikum Thüringen Brandenburg GmbH at Saarstraße 1, 14943 Luckenwalde, Germany. Tel: +49 (0)3371/6990."
+      "en": "KMG Klinikum Thüringen Brandenburg at Saarstraße 1, 14943 Luckenwalde, Germany. Tel: +49 (0)3371/6990."
     }
   },
   {
@@ -243453,7 +243453,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.005067,
     "lng": 14.569732,
     "name": {
-      "en": "Klinikum Oberlausitzer Bergland gemeinnützige GmbH Standort Ebersbach"
+      "en": "Klinikum Oberlausitzer Bergland Standort Ebersbach"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -243471,7 +243471,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Oberlausitzer Bergland gemeinnützige GmbH Standort Ebersbach at Röntgenstraße 23, 02730 Ebersbach-Neugersdorf, Germany. Tel: +49 (0)3583/88-1000."
+      "en": "Klinikum Oberlausitzer Bergland Standort Ebersbach at Röntgenstraße 23, 02730 Ebersbach-Neugersdorf, Germany. Tel: +49 (0)3583/88-1000."
     }
   },
   {
@@ -243482,7 +243482,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.459966,
     "lng": 12.620405,
     "name": {
-      "en": "Kreiskrankenhaus Delitzsch GmbH Klinik Eilenburg"
+      "en": "Kreiskrankenhaus Delitzsch Klinik Eilenburg"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -243500,7 +243500,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Kreiskrankenhaus Delitzsch GmbH Klinik Eilenburg at Wilhelm-Grune-Straße 5 - 8, 04838 Eilenburg, Germany. Tel: +49 (0)3423/667-0."
+      "en": "Kreiskrankenhaus Delitzsch Klinik Eilenburg at Wilhelm-Grune-Straße 5 - 8, 04838 Eilenburg, Germany. Tel: +49 (0)3423/667-0."
     }
   },
   {
@@ -243511,7 +243511,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.848626,
     "lng": 13.699017,
     "name": {
-      "en": "AMEOS Krankenhausgesellschaft Vorpommern mbH Klinikum Anklam"
+      "en": "AMEOS Krankenhausgesellschaft Vorpommern Klinikum Anklam"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -243529,7 +243529,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "AMEOS Krankenhausgesellschaft Vorpommern mbH Klinikum Anklam at Hospitalstraße 19, 17389 Anklam, Germany. Tel: +49 (0)3971/8340."
+      "en": "AMEOS Krankenhausgesellschaft Vorpommern Klinikum Anklam at Hospitalstraße 19, 17389 Anklam, Germany. Tel: +49 (0)3971/8340."
     }
   },
   {
@@ -243569,7 +243569,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.633728,
     "lng": 12.333818,
     "name": {
-      "en": "Gesundheitszentrum Bitterfeld/Wolfen gGmbH"
+      "en": "Gesundheitszentrum Bitterfeld/Wolfen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -243587,7 +243587,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Gesundheitszentrum Bitterfeld/Wolfen gGmbH at Friedrich-Ludwig-Jahn-Straße 2, 06749 Bitterfeld-Wolfen, Germany. Tel: +49 (0)3439/310."
+      "en": "Gesundheitszentrum Bitterfeld/Wolfen at Friedrich-Ludwig-Jahn-Straße 2, 06749 Bitterfeld-Wolfen, Germany. Tel: +49 (0)3439/310."
     }
   },
   {
@@ -243685,7 +243685,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.809498,
     "lng": 12.5517,
     "name": {
-      "en": "Rudolf Virchow Klinikum Glauchau gGmbH"
+      "en": "Rudolf Virchow Klinikum Glauchau"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -243703,7 +243703,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Rudolf Virchow Klinikum Glauchau gGmbH at Virchowstraße 18, 08371 Glauchau, Germany. Tel: +49 (0)3763/43-0."
+      "en": "Rudolf Virchow Klinikum Glauchau at Virchowstraße 18, 08371 Glauchau, Germany. Tel: +49 (0)3763/43-0."
     }
   },
   {
@@ -243830,7 +243830,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.600539,
     "lng": 12.87571,
     "name": {
-      "en": "Havelland Kliniken GmbH Klinik Nauen"
+      "en": "Havelland Kliniken Klinik Nauen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -243848,7 +243848,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Havelland Kliniken GmbH Klinik Nauen at Ketziner Str. 21, 14641 Nauen, Germany. Tel: +49 (0)3321/42-1000."
+      "en": "Havelland Kliniken Klinik Nauen at Ketziner Str. 21, 14641 Nauen, Germany. Tel: +49 (0)3321/42-1000."
     }
   },
   {
@@ -243859,7 +243859,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.267262,
     "lng": 8.870632,
     "name": {
-      "en": "Hessenklinik Stadtkrankenhaus Korbach gGmbH"
+      "en": "Hessenklinik Stadtkrankenhaus Korbach"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -243877,7 +243877,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Hessenklinik Stadtkrankenhaus Korbach gGmbH at Enser Straße 19, 34497 Korbach, Germany. Tel: +49 (0)5631/569-0."
+      "en": "Hessenklinik Stadtkrankenhaus Korbach at Enser Straße 19, 34497 Korbach, Germany. Tel: +49 (0)5631/569-0."
     }
   },
   {
@@ -243917,7 +243917,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 54.322907,
     "lng": 10.117074,
     "name": {
-      "en": "Städtisches Krankenhaus Kiel GmbH"
+      "en": "Städtisches Krankenhaus Kiel"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -243935,7 +243935,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Städtisches Krankenhaus Kiel GmbH at Chemnitzstraße 33, 24116 Kiel, Germany. Tel: +49 (0)431/1697-0."
+      "en": "Städtisches Krankenhaus Kiel at Chemnitzstraße 33, 24116 Kiel, Germany. Tel: +49 (0)431/1697-0."
     }
   },
   {
@@ -243946,7 +243946,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.943848,
     "lng": 11.534237,
     "name": {
-      "en": "Klinikum Bayreuth GmbH"
+      "en": "Klinikum Bayreuth"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -243964,7 +243964,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Bayreuth GmbH at Preuschwitzer Straße 101, 95445 Bayreuth, Germany. Tel: +49 (0)921/400-0."
+      "en": "Klinikum Bayreuth at Preuschwitzer Straße 101, 95445 Bayreuth, Germany. Tel: +49 (0)921/400-0."
     }
   },
   {
@@ -244120,7 +244120,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.899258,
     "lng": 14.820977,
     "name": {
-      "en": "Klinikum Oberlausitzer Bergland gemeinnützige GmbH Standort Zittau"
+      "en": "Klinikum Oberlausitzer Bergland Standort Zittau"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -244138,7 +244138,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Oberlausitzer Bergland gemeinnützige GmbH Standort Zittau at Görlitzer Straße 8, 02763 Zittau, Germany. Tel: +49 (0)3583/88-1000."
+      "en": "Klinikum Oberlausitzer Bergland Standort Zittau at Görlitzer Straße 8, 02763 Zittau, Germany. Tel: +49 (0)3583/88-1000."
     }
   },
   {
@@ -244178,7 +244178,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.0548,
     "lng": 8.355353,
     "name": {
-      "en": "Klinikum Bielefeld gem. GmbH Halle"
+      "en": "Klinikum Bielefeld gem. Halle"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -244196,7 +244196,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Bielefeld gem. GmbH Halle at Winnebrockstraße 1, 33790 Halle(Westfalen), Germany. Tel: +49 (0)521/581-0."
+      "en": "Klinikum Bielefeld gem. Halle at Winnebrockstraße 1, 33790 Halle(Westfalen), Germany. Tel: +49 (0)521/581-0."
     }
   },
   {
@@ -244207,7 +244207,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.378712,
     "lng": 12.732268,
     "name": {
-      "en": "Sana Kliniken Muldental GmbH Krankenhaus Wurzen"
+      "en": "Sana Kliniken Muldental Krankenhaus Wurzen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -244225,7 +244225,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Sana Kliniken Muldental GmbH Krankenhaus Wurzen at Kutusowstraße 70, 04808 Wurzen, Germany. Tel: +49 (0)3437/9378-3000."
+      "en": "Sana Kliniken Muldental Krankenhaus Wurzen at Kutusowstraße 70, 04808 Wurzen, Germany. Tel: +49 (0)3437/9378-3000."
     }
   },
   {
@@ -244236,7 +244236,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.311265,
     "lng": 13.258243,
     "name": {
-      "en": "Evangelisches Krankenhaus Ludwigsfelde-Teltow gemeinnützige GmbH"
+      "en": "Evangelisches Krankenhaus Ludwigsfelde-Teltow"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -244254,7 +244254,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Evangelisches Krankenhaus Ludwigsfelde-Teltow gemeinnützige GmbH at Albert-Schweitzer-Straße 40-44, 14974 Ludwigsfelde, Germany. Tel: +49 (0)3378/8280."
+      "en": "Evangelisches Krankenhaus Ludwigsfelde-Teltow at Albert-Schweitzer-Straße 40-44, 14974 Ludwigsfelde, Germany. Tel: +49 (0)3378/8280."
     }
   },
   {
@@ -244265,7 +244265,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.685228,
     "lng": 13.207792,
     "name": {
-      "en": "Elbe-Elster-Klinikum GmbH Herzberg"
+      "en": "Elbe-Elster-Klinikum Herzberg"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -244283,7 +244283,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Elbe-Elster-Klinikum GmbH Herzberg at Alte Prettiner Straße n.v., 04916 Herzberg, Elster, Germany. Tel: +49 (0)3531/503-0."
+      "en": "Elbe-Elster-Klinikum Herzberg at Alte Prettiner Straße n.v., 04916 Herzberg, Elster, Germany. Tel: +49 (0)3531/503-0."
     }
   },
   {
@@ -244294,7 +244294,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.082453,
     "lng": 11.079501,
     "name": {
-      "en": "Elbe-Jeetzel-Klinik Dannenberg GmbH"
+      "en": "Elbe-Jeetzel-Klinik Dannenberg"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -244312,7 +244312,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Elbe-Jeetzel-Klinik Dannenberg GmbH at Hermann-Löns-Straße 2, 29451 Dannenberg(Elbe), Germany. Tel: +49 (0)5861/83-0."
+      "en": "Elbe-Jeetzel-Klinik Dannenberg at Hermann-Löns-Straße 2, 29451 Dannenberg(Elbe), Germany. Tel: +49 (0)5861/83-0."
     }
   },
   {
@@ -244352,7 +244352,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.380588,
     "lng": 13.052484,
     "name": {
-      "en": "DRK-Krankenhaus Mecklenburg-Strelitz gGmbH"
+      "en": "DRK-Krankenhaus Mecklenburg-Strelitz"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -244370,7 +244370,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "DRK-Krankenhaus Mecklenburg-Strelitz gGmbH at Penzliner Str. 56, 17235 Neustrelitz, Germany. Tel: +49 (0)3981/268-0."
+      "en": "DRK-Krankenhaus Mecklenburg-Strelitz at Penzliner Str. 56, 17235 Neustrelitz, Germany. Tel: +49 (0)3981/268-0."
     }
   },
   {
@@ -244381,7 +244381,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.669421,
     "lng": 10.343407,
     "name": {
-      "en": "Helios Klinik Herzberg/Osterode GmbH"
+      "en": "Helios Klinik Herzberg/Osterode"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -244399,7 +244399,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Helios Klinik Herzberg/Osterode GmbH at Dr.-Frössel-Allee 1, 37412 Herzberg am Harz, Germany. Tel: +49 (0)5521/8660."
+      "en": "Helios Klinik Herzberg/Osterode at Dr.-Frössel-Allee 1, 37412 Herzberg am Harz, Germany. Tel: +49 (0)5521/8660."
     }
   },
   {
@@ -244410,7 +244410,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.105295,
     "lng": 10.649082,
     "name": {
-      "en": "Hufeland Klinikum GmbH Bad Langensalza"
+      "en": "Hufeland Klinikum Bad Langensalza"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -244428,7 +244428,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Hufeland Klinikum GmbH Bad Langensalza at Rudolf-Weiß-Straße 1-5, 99947 Bad Langensalza, Germany. Tel: +49 (0)3603/855-0."
+      "en": "Hufeland Klinikum Bad Langensalza at Rudolf-Weiß-Straße 1-5, 99947 Bad Langensalza, Germany. Tel: +49 (0)3603/855-0."
     }
   },
   {
@@ -244439,7 +244439,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.373153,
     "lng": 10.879312,
     "name": {
-      "en": "KMG Klinikum Thueringen Brandenburg GmbH Sondershausen"
+      "en": "KMG Klinikum Thueringen Brandenburg Sondershausen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -244457,7 +244457,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "KMG Klinikum Thueringen Brandenburg GmbH Sondershausen at Hospitalstraße 2, 99706 Sondershausen, Thüringen, Germany. Tel: +49 (0)3632/670."
+      "en": "KMG Klinikum Thueringen Brandenburg Sondershausen at Hospitalstraße 2, 99706 Sondershausen, Thüringen, Germany. Tel: +49 (0)3632/670."
     }
   },
   {
@@ -244555,7 +244555,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.821503,
     "lng": 8.142901,
     "name": {
-      "en": "Katholische Hospitalvereinigung Ostwestfalen gGmbH Bielefeld Marienhospital Oelde"
+      "en": "Katholische Hospitalvereinigung Ostwestfalen Bielefeld Marienhospital Oelde"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -244573,7 +244573,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Katholische Hospitalvereinigung Ostwestfalen gGmbH Bielefeld Marienhospital Oelde at Spellerstraße 16, 59302 Oelde, Westfalen, Germany. Tel: +49 (0)521/589-0."
+      "en": "Katholische Hospitalvereinigung Ostwestfalen Bielefeld Marienhospital Oelde at Spellerstraße 16, 59302 Oelde, Westfalen, Germany. Tel: +49 (0)521/589-0."
     }
   },
   {
@@ -244584,7 +244584,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.515688,
     "lng": 10.795015,
     "name": {
-      "en": "Südharz Klinikum Nordhausen gGmbH"
+      "en": "Südharz Klinikum Nordhausen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -244602,7 +244602,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Südharz Klinikum Nordhausen gGmbH at Dr.-Robert-Koch-Straße 39, 99734 Nordhausen, Thüringen, Germany. Tel: +49 (0)3631/410."
+      "en": "Südharz Klinikum Nordhausen at Dr.-Robert-Koch-Straße 39, 99734 Nordhausen, Thüringen, Germany. Tel: +49 (0)3631/410."
     }
   },
   {
@@ -244613,7 +244613,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.589038,
     "lng": 13.900925,
     "name": {
-      "en": "Krankenhaus Märkisch- Oderland GmbH Märkisch-Oderland Strausberg"
+      "en": "Krankenhaus Märkisch - Oderland Märkisch-Oderland Strausberg"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -244631,7 +244631,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Krankenhaus Märkisch- Oderland GmbH Märkisch-Oderland Strausberg at Prötzeler Chaussee 5, 15344 Strausberg, Germany. Tel: +49 (0)3341/520."
+      "en": "Krankenhaus Märkisch - Oderland Märkisch-Oderland Strausberg at Prötzeler Chaussee 5, 15344 Strausberg, Germany. Tel: +49 (0)3341/520."
     }
   },
   {
@@ -244642,7 +244642,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 47.774851,
     "lng": 9.150607,
     "name": {
-      "en": "Helios Spital Überlingen GmbH"
+      "en": "Helios Spital Überlingen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -244660,7 +244660,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Helios Spital Überlingen GmbH at Härlenweg 1, 88662 Überlingen, Germany. Tel: +49 (0)7551/94770."
+      "en": "Helios Spital Überlingen at Härlenweg 1, 88662 Überlingen, Germany. Tel: +49 (0)7551/94770."
     }
   },
   {
@@ -244758,7 +244758,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.54529,
     "lng": 8.08276,
     "name": {
-      "en": "Klinikum Wilhelmshaven gGmbH"
+      "en": "Klinikum Wilhelmshaven"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -244776,7 +244776,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Wilhelmshaven gGmbH at Friedrich-Paffrath-Straße 100, 26389 Wilhelmshaven, Germany. Tel: +49 (0)4421/89-0."
+      "en": "Klinikum Wilhelmshaven at Friedrich-Paffrath-Straße 100, 26389 Wilhelmshaven, Germany. Tel: +49 (0)4421/89-0."
     }
   },
   {
@@ -244903,7 +244903,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.396955,
     "lng": 6.783369,
     "name": {
-      "en": "Sana Kliniken Duisburg GmbH"
+      "en": "Sana Kliniken Duisburg"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -244921,7 +244921,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Sana Kliniken Duisburg GmbH at Zu den Rehwiesen 9-11, 47055 Duisburg, Germany. Tel: +49 (0)203/733-0."
+      "en": "Sana Kliniken Duisburg at Zu den Rehwiesen 9-11, 47055 Duisburg, Germany. Tel: +49 (0)203/733-0."
     }
   },
   {
@@ -244990,7 +244990,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.077481,
     "lng": 7.396794,
     "name": {
-      "en": "Marien Hospital Papenburg Aschendorf gGmbH"
+      "en": "Marien Hospital Papenburg Aschendorf"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -245008,7 +245008,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Marien Hospital Papenburg Aschendorf gGmbH at Hauptkanal rechts 75, 26871 Papenburg, Germany. Tel: +49 (0)4961/93-0."
+      "en": "Marien Hospital Papenburg Aschendorf at Hauptkanal rechts 75, 26871 Papenburg, Germany. Tel: +49 (0)4961/93-0."
     }
   },
   {
@@ -245048,7 +245048,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.386305,
     "lng": 8.582633,
     "name": {
-      "en": "Städt. Krankenhaus Maria-Hilf Brilon gGmbH"
+      "en": "Städt. Krankenhaus Maria-Hilf Brilon"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -245066,7 +245066,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Städt. Krankenhaus Maria-Hilf Brilon gGmbH at Am Schönschede 1, 59929 Brilon, Germany. Tel: +49 (0)2961/7800."
+      "en": "Städt. Krankenhaus Maria-Hilf Brilon at Am Schönschede 1, 59929 Brilon, Germany. Tel: +49 (0)2961/7800."
     }
   },
   {
@@ -245106,7 +245106,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.827704,
     "lng": 13.790816,
     "name": {
-      "en": "Klinikum Barnim GmbH, Werner Forßmann Krankenhaus"
+      "en": "Klinikum Barnim, Werner Forßmann Krankenhaus"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -245124,7 +245124,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Barnim GmbH, Werner Forßmann Krankenhaus at Rudolf-Breitscheid-Straße 100, 16225 Eberswalde, Germany. Tel: +49 (0)3334/69-0."
+      "en": "Klinikum Barnim, Werner Forßmann Krankenhaus at Rudolf-Breitscheid-Straße 100, 16225 Eberswalde, Germany. Tel: +49 (0)3334/69-0."
     }
   },
   {
@@ -245135,7 +245135,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 54.419653,
     "lng": 13.42882,
     "name": {
-      "en": "Sana-Krankenhaus Rügen GmbH"
+      "en": "Sana-Krankenhaus Rügen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -245153,7 +245153,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Sana-Krankenhaus Rügen GmbH at Schützenstraße 1, 18528 Bergen auf Rügen, Germany. Tel: +49 (0)3838/39-0."
+      "en": "Sana-Krankenhaus Rügen at Schützenstraße 1, 18528 Bergen auf Rügen, Germany. Tel: +49 (0)3838/39-0."
     }
   },
   {
@@ -245164,7 +245164,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.522739,
     "lng": 11.382514,
     "name": {
-      "en": "Altmark-Klinikum gGmbH Krankenhaus Gardelegen"
+      "en": "Altmark-Klinikum Krankenhaus Gardelegen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -245182,7 +245182,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Altmark-Klinikum gGmbH Krankenhaus Gardelegen at Ernst-von-Bergmann-Straße 22, 39638 Gardelegen, Germany. Tel: +49 (0)3907/79-0."
+      "en": "Altmark-Klinikum Krankenhaus Gardelegen at Ernst-von-Bergmann-Straße 22, 39638 Gardelegen, Germany. Tel: +49 (0)3907/79-0."
     }
   },
   {
@@ -245222,7 +245222,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 48.076503,
     "lng": 11.96166,
     "name": {
-      "en": "Klinikum Ebersberg München Ost gGmbH"
+      "en": "Klinikum Ebersberg München Ost"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -245240,7 +245240,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Ebersberg München Ost gGmbH at Pfarrer-Guggetzer-Straße 3, 85560 Ebersberg, Oberbayern, Germany. Tel: +49 (0)8092/82-0."
+      "en": "Klinikum Ebersberg München Ost at Pfarrer-Guggetzer-Straße 3, 85560 Ebersberg, Oberbayern, Germany. Tel: +49 (0)8092/82-0."
     }
   },
   {
@@ -245251,7 +245251,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.293447,
     "lng": 7.311883,
     "name": {
-      "en": "Helios Klinikum Schwelm GmbH"
+      "en": "Helios Klinikum Schwelm"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -245269,7 +245269,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Helios Klinikum Schwelm GmbH at Dr.-Moeller-Straße 15, 58332 Schwelm, Germany. Tel: +49 (0)2336/480."
+      "en": "Helios Klinikum Schwelm at Dr.-Moeller-Straße 15, 58332 Schwelm, Germany. Tel: +49 (0)2336/480."
     }
   },
   {
@@ -245280,7 +245280,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.193821,
     "lng": 11.956809,
     "name": {
-      "en": "Asklepios Kliniken Weißenfels-Hohenmölsen GmbH"
+      "en": "Asklepios Kliniken Weißenfels-Hohenmölsen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -245298,7 +245298,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Asklepios Kliniken Weißenfels-Hohenmölsen GmbH at Naumburger Straße 76, 06667 Weißenfels, Saale, Germany. Tel: +49 (0)3443/40-0."
+      "en": "Asklepios Kliniken Weißenfels-Hohenmölsen at Naumburger Straße 76, 06667 Weißenfels, Saale, Germany. Tel: +49 (0)3443/40-0."
     }
   },
   {
@@ -245309,7 +245309,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.664678,
     "lng": 8.241091,
     "name": {
-      "en": "St. Franziskus-Hospital gemeinnützige GmbH"
+      "en": "St. Franziskus-Hospital"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -245327,7 +245327,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "St. Franziskus-Hospital gemeinnützige GmbH at Franziskusstraße 6, 49393 Lohne(Oldenburg), Germany. Tel: +49 (0)4442/81-0."
+      "en": "St. Franziskus-Hospital at Franziskusstraße 6, 49393 Lohne(Oldenburg), Germany. Tel: +49 (0)4442/81-0."
     }
   },
   {
@@ -245367,7 +245367,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.901057,
     "lng": 11.05419,
     "name": {
-      "en": "AMEOS Klinikum Halberstadt GmbH"
+      "en": "AMEOS Klinikum Halberstadt"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -245385,7 +245385,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "AMEOS Klinikum Halberstadt GmbH at Gleimstraße 5, 38820 Halberstadt, Germany. Tel: +49 (0)3941/640."
+      "en": "AMEOS Klinikum Halberstadt at Gleimstraße 5, 38820 Halberstadt, Germany. Tel: +49 (0)3941/640."
     }
   },
   {
@@ -245396,7 +245396,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.162401,
     "lng": 11.121487,
     "name": {
-      "en": "KMG Klinikum Thueringen Brandenburg GmbH Sömmerda"
+      "en": "KMG Klinikum Thueringen Brandenburg Sömmerda"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -245414,7 +245414,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "KMG Klinikum Thueringen Brandenburg GmbH Sömmerda at Bahnhofstraße 36, 99610 Sömmerda, Germany. Tel: +49 (0)3634/520."
+      "en": "KMG Klinikum Thueringen Brandenburg Sömmerda at Bahnhofstraße 36, 99610 Sömmerda, Germany. Tel: +49 (0)3634/520."
     }
   },
   {
@@ -245454,7 +245454,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.276884,
     "lng": 6.868356,
     "name": {
-      "en": "Knappschaft Kliniken Saar GmbH, Krankenhaus Püttlingen"
+      "en": "Knappschaft Kliniken Saar, Krankenhaus Püttlingen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -245472,7 +245472,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Knappschaft Kliniken Saar GmbH, Krankenhaus Püttlingen at In der Humes 35, 66346 Püttlingen, Germany. Tel: +49 (0)6898/550."
+      "en": "Knappschaft Kliniken Saar, Krankenhaus Püttlingen at In der Humes 35, 66346 Püttlingen, Germany. Tel: +49 (0)6898/550."
     }
   },
   {
@@ -245483,7 +245483,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.502859,
     "lng": 14.630972,
     "name": {
-      "en": "Kreiskrankenhaus Weißwasser gemeinnützige GmbH"
+      "en": "Kreiskrankenhaus Weißwasser"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -245501,7 +245501,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Kreiskrankenhaus Weißwasser gemeinnützige GmbH at Karl-Liebknecht-Straße 1, 02943 Weißwasser, Germany. Tel: +49 (0)3576/267-0."
+      "en": "Kreiskrankenhaus Weißwasser at Karl-Liebknecht-Straße 1, 02943 Weißwasser, Germany. Tel: +49 (0)3576/267-0."
     }
   },
   {
@@ -245512,7 +245512,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 48.923733,
     "lng": 11.885162,
     "name": {
-      "en": "Caritas-Krankenhaus St. Lukas GmbH"
+      "en": "Caritas-Krankenhaus St. Lukas"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -245530,7 +245530,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Caritas-Krankenhaus St. Lukas GmbH at Traubenweg 3, 93309 Kelheim, Germany. Tel: +49 (0)9441/702-0."
+      "en": "Caritas-Krankenhaus St. Lukas at Traubenweg 3, 93309 Kelheim, Germany. Tel: +49 (0)9441/702-0."
     }
   },
   {
@@ -245715,7 +245715,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.607107,
     "lng": 12.348217,
     "name": {
-      "en": "Havelland Kliniken GmbH Klinik Rathenow"
+      "en": "Havelland Kliniken Klinik Rathenow"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -245733,7 +245733,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Havelland Kliniken GmbH Klinik Rathenow at Forststraße 45, 14712 Rathenow, Germany. Tel: +49 (0)3385/555-0."
+      "en": "Havelland Kliniken Klinik Rathenow at Forststraße 45, 14712 Rathenow, Germany. Tel: +49 (0)3385/555-0."
     }
   },
   {
@@ -245773,7 +245773,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.656887,
     "lng": 7.830874,
     "name": {
-      "en": "Diakonie Klinikum Kirchen gGmbH Standort Hachenburg"
+      "en": "Diakonie Klinikum Kirchen Standort Hachenburg"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -245791,7 +245791,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Diakonie Klinikum Kirchen gGmbH Standort Hachenburg at Alte Frankfurter Straße 12, 57627 Hachenburg, Germany. Tel: +49 (0)2662/850."
+      "en": "Diakonie Klinikum Kirchen Standort Hachenburg at Alte Frankfurter Straße 12, 57627 Hachenburg, Germany. Tel: +49 (0)2662/850."
     }
   },
   {
@@ -245802,7 +245802,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.722267,
     "lng": 10.441876,
     "name": {
-      "en": "Elisabeth Klinikum Schmalkalden GmbH"
+      "en": "Elisabeth Klinikum Schmalkalden"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -245820,7 +245820,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Elisabeth Klinikum Schmalkalden GmbH at Eichelbach 9, 98574 Schmalkalden, Germany. Tel: +49 (0)3683/645-0."
+      "en": "Elisabeth Klinikum Schmalkalden at Eichelbach 9, 98574 Schmalkalden, Germany. Tel: +49 (0)3683/645-0."
     }
   },
   {
@@ -245860,7 +245860,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.086095,
     "lng": 8.200445,
     "name": {
-      "en": "Asklepios Südpfalzkliniken GmbH Südpfalzklinik Kandel"
+      "en": "Asklepios Südpfalzkliniken Südpfalzklinik Kandel"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -245878,7 +245878,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Asklepios Südpfalzkliniken GmbH Südpfalzklinik Kandel at Luitpoldstraße 14, 76870 Kandel, Pfalz, Germany. Tel: +49 (0)7275/71-0."
+      "en": "Asklepios Südpfalzkliniken Südpfalzklinik Kandel at Luitpoldstraße 14, 76870 Kandel, Pfalz, Germany. Tel: +49 (0)7275/71-0."
     }
   },
   {
@@ -245918,7 +245918,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.354186,
     "lng": 11.163157,
     "name": {
-      "en": "MEDINOS Kliniken des Landkreises Sonneberg GmbH Klinikum"
+      "en": "MEDINOS Kliniken des Landkreises Sonneberg Klinikum"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -245936,7 +245936,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "MEDINOS Kliniken des Landkreises Sonneberg GmbH Klinikum at Neustadter Straße 61, 96515 Sonneberg, Thüringen, Germany. Tel: +49 (0)3675/821-0."
+      "en": "MEDINOS Kliniken des Landkreises Sonneberg Klinikum at Neustadter Straße 61, 96515 Sonneberg, Thüringen, Germany. Tel: +49 (0)3675/821-0."
     }
   },
   {
@@ -245947,7 +245947,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.292018,
     "lng": 13.113213,
     "name": {
-      "en": "COLLM KLINIK OSCHATZ GmbH"
+      "en": "COLLM KLINIK OSCHATZ"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -245965,7 +245965,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "COLLM KLINIK OSCHATZ GmbH at Parkstraße 1, 04758 Oschatz, Germany. Tel: +49 (0)3435/94-0."
+      "en": "COLLM KLINIK OSCHATZ at Parkstraße 1, 04758 Oschatz, Germany. Tel: +49 (0)3435/94-0."
     }
   },
   {
@@ -246005,7 +246005,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.045608,
     "lng": 10.371264,
     "name": {
-      "en": "St. Elisabeth-Krankenhaus Salzgitter gGmbH"
+      "en": "St. Elisabeth-Krankenhaus Salzgitter"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -246023,7 +246023,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "St. Elisabeth-Krankenhaus Salzgitter gGmbH at Liebenhaller Straße 20, 38259 Salzgitter, Germany. Tel: +49 (0)5341/824-0."
+      "en": "St. Elisabeth-Krankenhaus Salzgitter at Liebenhaller Straße 20, 38259 Salzgitter, Germany. Tel: +49 (0)5341/824-0."
     }
   },
   {
@@ -246034,7 +246034,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.088556,
     "lng": 7.610746,
     "name": {
-      "en": "Maria-Josef-Hospital Greven GmbH"
+      "en": "Maria-Josef-Hospital Greven"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -246052,7 +246052,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Maria-Josef-Hospital Greven GmbH at Lindenstr. 29, 48268 Greven, Westfalen, Germany. Tel: +49 (0)2571/502-0."
+      "en": "Maria-Josef-Hospital Greven at Lindenstr. 29, 48268 Greven, Westfalen, Germany. Tel: +49 (0)2571/502-0."
     }
   },
   {
@@ -246063,7 +246063,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 48.041051,
     "lng": 10.493581,
     "name": {
-      "en": "Klinikverbund Allgäu gGmbH - Klinik Mindelheim"
+      "en": "Klinikverbund Allgäu - Klinik Mindelheim"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -246081,7 +246081,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikverbund Allgäu gGmbH - Klinik Mindelheim at Bad Wörishofer Straße 44, 87719 Mindelheim, Germany. Tel: +49 (0)8261/797-0."
+      "en": "Klinikverbund Allgäu - Klinik Mindelheim at Bad Wörishofer Straße 44, 87719 Mindelheim, Germany. Tel: +49 (0)8261/797-0."
     }
   },
   {
@@ -246092,7 +246092,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.52022,
     "lng": 11.279399,
     "name": {
-      "en": "Krankenhäuser Nürnberger Land GmbH Krankenhaus Lauf"
+      "en": "Krankenhäuser Nürnberger Land Krankenhaus Lauf"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -246110,7 +246110,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Krankenhäuser Nürnberger Land GmbH Krankenhaus Lauf at Simonshofer Straße 55, 91207 Lauf an der Pegnitz, Germany. Tel: +49 (0)9123/180-0."
+      "en": "Krankenhäuser Nürnberger Land Krankenhaus Lauf at Simonshofer Straße 55, 91207 Lauf an der Pegnitz, Germany. Tel: +49 (0)9123/180-0."
     }
   },
   {
@@ -246121,7 +246121,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.516566,
     "lng": 10.246745,
     "name": {
-      "en": "St. Martini GmbH"
+      "en": "St. Martini"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -246139,7 +246139,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "St. Martini GmbH at Göttinger Straße 34, 37115 Duderstadt, Niedersachs, Germany. Tel: +49 (0)5527/842-0."
+      "en": "St. Martini at Göttinger Straße 34, 37115 Duderstadt, Niedersachs, Germany. Tel: +49 (0)5527/842-0."
     }
   },
   {
@@ -246237,7 +246237,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.466536,
     "lng": 8.178757,
     "name": {
-      "en": "Evangelische Krankenhaus Bad Dürkheim gGmbH"
+      "en": "Evangelische Krankenhaus Bad Dürkheim"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -246255,7 +246255,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Evangelische Krankenhaus Bad Dürkheim gGmbH at Dr.-Kaufmann-Straße 2, 67098 Bad Dürkheim, Germany. Tel: +49 (0)6322/6070."
+      "en": "Evangelische Krankenhaus Bad Dürkheim at Dr.-Kaufmann-Straße 2, 67098 Bad Dürkheim, Germany. Tel: +49 (0)6322/6070."
     }
   },
   {
@@ -246382,7 +246382,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.237706,
     "lng": 12.717505,
     "name": {
-      "en": "Sana Kliniken Muldental GmbH Krankenhaus Grimma"
+      "en": "Sana Kliniken Muldental Krankenhaus Grimma"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -246400,7 +246400,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Sana Kliniken Muldental GmbH Krankenhaus Grimma at Kleiststraße 5, 04668 Grimma, Germany. Tel: +49 (0)3437/9378-4000."
+      "en": "Sana Kliniken Muldental Krankenhaus Grimma at Kleiststraße 5, 04668 Grimma, Germany. Tel: +49 (0)3437/9378-4000."
     }
   },
   {
@@ -246556,7 +246556,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.14854,
     "lng": 12.169219,
     "name": {
-      "en": "KMG Klinikum Nordbrandenburg GmbH - Standort Pritzwalk"
+      "en": "KMG Klinikum Nordbrandenburg - Standort Pritzwalk"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -246574,7 +246574,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "KMG Klinikum Nordbrandenburg GmbH - Standort Pritzwalk at Giesensdorfer Weg 2a, 16928 Pritzwalk, Germany. Tel: +49 (0)3395/6850."
+      "en": "KMG Klinikum Nordbrandenburg - Standort Pritzwalk at Giesensdorfer Weg 2a, 16928 Pritzwalk, Germany. Tel: +49 (0)3395/6850."
     }
   },
   {
@@ -246643,7 +246643,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.66352,
     "lng": 12.197972,
     "name": {
-      "en": "Kreiskrankenhaus Greiz GmbH"
+      "en": "Kreiskrankenhaus Greiz"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -246661,7 +246661,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Kreiskrankenhaus Greiz GmbH at Wichmannstraße 12, 07973 Greiz, Germany. Tel: +49 (0)3661/46-0."
+      "en": "Kreiskrankenhaus Greiz at Wichmannstraße 12, 07973 Greiz, Germany. Tel: +49 (0)3661/46-0."
     }
   },
   {
@@ -246730,7 +246730,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.60261,
     "lng": 6.537867,
     "name": {
-      "en": "Kreiskrankenhaus St. Franziskus Saarburg GmbH"
+      "en": "Kreiskrankenhaus St. Franziskus Saarburg"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -246748,7 +246748,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Kreiskrankenhaus St. Franziskus Saarburg GmbH at Graf-Siegfried-Straße 115, 54439 Saarburg, Saar, Germany. Tel: +49 (0)6581/820."
+      "en": "Kreiskrankenhaus St. Franziskus Saarburg at Graf-Siegfried-Straße 115, 54439 Saarburg, Saar, Germany. Tel: +49 (0)6581/820."
     }
   },
   {
@@ -246817,7 +246817,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.548148,
     "lng": 7.661566,
     "name": {
-      "en": "Evangelisches Krankenhaus Dierdorf/Selters gGmbH Evangelischen Standort Dierdorf"
+      "en": "Evangelisches Krankenhaus Dierdorf/Selters Evangelischen Standort Dierdorf"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -246835,7 +246835,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Evangelisches Krankenhaus Dierdorf/Selters gGmbH Evangelischen Standort Dierdorf at Hachenburger Straße 16, 56269 Dierdorf, Germany. Tel: +49 (0)2689/27-0."
+      "en": "Evangelisches Krankenhaus Dierdorf/Selters Evangelischen Standort Dierdorf at Hachenburger Straße 16, 56269 Dierdorf, Germany. Tel: +49 (0)2689/27-0."
     }
   },
   {
@@ -247049,7 +247049,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.101739,
     "lng": 11.61999,
     "name": {
-      "en": "Universitätsklinikum Magdeburg A.ö.R. - Leipziger Straße"
+      "en": "Universitätsklinikum Magdeburg - Leipziger Straße"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -247067,7 +247067,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Universitätsklinikum Magdeburg A.ö.R. - Leipziger Straße at Leipziger Straße 44, 39120 Magdeburg, Germany. Tel: +49 (0)391/67-01."
+      "en": "Universitätsklinikum Magdeburg - Leipziger Straße at Leipziger Straße 44, 39120 Magdeburg, Germany. Tel: +49 (0)391/67-01."
     }
   },
   {
@@ -247136,7 +247136,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.526558,
     "lng": 12.337979,
     "name": {
-      "en": "Kreiskrankenhaus Delitzsch GmbH Klinik"
+      "en": "Kreiskrankenhaus Delitzsch Klinik"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -247154,7 +247154,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Kreiskrankenhaus Delitzsch GmbH Klinik at Dübener Straße 3-9, 04509 Delitzsch, Germany. Tel: +49 (0)34202/767-0."
+      "en": "Kreiskrankenhaus Delitzsch Klinik at Dübener Straße 3-9, 04509 Delitzsch, Germany. Tel: +49 (0)34202/767-0."
     }
   },
   {
@@ -247194,7 +247194,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 48.385065,
     "lng": 10.87489,
     "name": {
-      "en": "KJF Klinik Josefinum gGmbH Standort Augsburg"
+      "en": "KJF Klinik Josefinum Standort Augsburg"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -247212,7 +247212,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "KJF Klinik Josefinum gGmbH Standort Augsburg at Joseph-Mayer-Straße 1, 86154 Augsburg, Bayern, Germany. Tel: +49 (0)821/2412-0."
+      "en": "KJF Klinik Josefinum Standort Augsburg at Joseph-Mayer-Straße 1, 86154 Augsburg, Bayern, Germany. Tel: +49 (0)821/2412-0."
     }
   },
   {
@@ -247223,7 +247223,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.438175,
     "lng": 13.458397,
     "name": {
-      "en": "Vivantes - Netzwerk fuer Gesundheit GmbH Klinikum Neukölln"
+      "en": "Vivantes - Netzwerk fuer Gesundheit Klinikum Neukölln"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -247241,7 +247241,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Vivantes - Netzwerk fuer Gesundheit GmbH Klinikum Neukölln at Rudower Straße 48, 12351 Berlin, Germany. Tel: +49 (0)30/130-10."
+      "en": "Vivantes - Netzwerk fuer Gesundheit Klinikum Neukölln at Rudower Straße 48, 12351 Berlin, Germany. Tel: +49 (0)30/130-10."
     }
   },
   {
@@ -247310,7 +247310,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.85121,
     "lng": 8.018404,
     "name": {
-      "en": "Diakonie Klinikum GmbH Jung-Stilling Siegen"
+      "en": "Diakonie Klinikum Jung-Stilling Siegen"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -247328,7 +247328,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Diakonie Klinikum GmbH Jung-Stilling Siegen at Wichernstraße 40, 57074 Siegen, Germany. Tel: +49 (0)271/3333."
+      "en": "Diakonie Klinikum Jung-Stilling Siegen at Wichernstraße 40, 57074 Siegen, Germany. Tel: +49 (0)271/3333."
     }
   },
   {
@@ -247368,7 +247368,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 47.617565,
     "lng": 7.665106,
     "name": {
-      "en": "Kliniken des Landkreises Lörrach GmbH Hauptstandort ELI"
+      "en": "Kliniken des Landkreises Lörrach Hauptstandort ELI"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -247386,7 +247386,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Kliniken des Landkreises Lörrach GmbH Hauptstandort ELI at Feldbergstraße 15, 79539 Lörrach, Germany. Tel: +49 (0)7621/1710."
+      "en": "Kliniken des Landkreises Lörrach Hauptstandort ELI at Feldbergstraße 15, 79539 Lörrach, Germany. Tel: +49 (0)7621/1710."
     }
   },
   {
@@ -247397,7 +247397,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.772767,
     "lng": 6.229546,
     "name": {
-      "en": "Bethlehem-Gesundheitszentrum Stolberg gGmbH"
+      "en": "Bethlehem-Gesundheitszentrum Stolberg"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -247415,7 +247415,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Bethlehem-Gesundheitszentrum Stolberg gGmbH at Steinfeldstr. 5, 52222 Stolberg, Germany. Tel: +49 (0)2402/107-0."
+      "en": "Bethlehem-Gesundheitszentrum Stolberg at Steinfeldstr. 5, 52222 Stolberg, Germany. Tel: +49 (0)2402/107-0."
     }
   },
   {
@@ -247426,7 +247426,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.822419,
     "lng": 6.46668,
     "name": {
-      "en": "St.Marien-Hospital gGmbH"
+      "en": "St.Marien-Hospital"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -247444,7 +247444,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "St.Marien-Hospital gGmbH at Hospitalstrasse 44, 52353 Düren, Rheinland, Germany. Tel: +49 (0)2421/805-0."
+      "en": "St.Marien-Hospital at Hospitalstrasse 44, 52353 Düren, Rheinland, Germany. Tel: +49 (0)2421/805-0."
     }
   },
   {
@@ -247455,7 +247455,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.537687,
     "lng": 8.636878,
     "name": {
-      "en": "Klinikum Bremerhaven-Reinkenheide gGmbH"
+      "en": "Klinikum Bremerhaven-Reinkenheide"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -247473,7 +247473,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Bremerhaven-Reinkenheide gGmbH at Postbrookstraße 103, 27574 Bremerhaven, Germany. Tel: +49 (0)471/299-0."
+      "en": "Klinikum Bremerhaven-Reinkenheide at Postbrookstraße 103, 27574 Bremerhaven, Germany. Tel: +49 (0)471/299-0."
     }
   },
   {
@@ -247484,7 +247484,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.815269,
     "lng": 8.80586,
     "name": {
-      "en": "Universitätsklinikum Gießen und Marburg GmbH, Standort Marburg"
+      "en": "Universitätsklinikum Gießen und Marburg, Standort Marburg"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -247502,7 +247502,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Universitätsklinikum Gießen und Marburg GmbH, Standort Marburg at Baldingerstraße n.v., 35043 Marburg, Germany. Tel: +49 (0)6421/58-60."
+      "en": "Universitätsklinikum Gießen und Marburg, Standort Marburg at Baldingerstraße n.v., 35043 Marburg, Germany. Tel: +49 (0)6421/58-60."
     }
   },
   {
@@ -247571,7 +247571,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.08351,
     "lng": 8.836107,
     "name": {
-      "en": "Krankenhaus St. Joseph-Stift GmbH"
+      "en": "Krankenhaus St. Joseph-Stift"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -247589,7 +247589,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Krankenhaus St. Joseph-Stift GmbH at Schwachhauser Heerstraße 54, 28209 Bremen, Germany. Tel: +49 (0)421/347-0."
+      "en": "Krankenhaus St. Joseph-Stift at Schwachhauser Heerstraße 54, 28209 Bremen, Germany. Tel: +49 (0)421/347-0."
     }
   },
   {
@@ -247803,7 +247803,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 50.602328,
     "lng": 10.708874,
     "name": {
-      "en": "SRH Zentralklinikum Suhl GmbH"
+      "en": "SRH Zentralklinikum Suhl"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -247821,7 +247821,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "SRH Zentralklinikum Suhl GmbH at Albert-Schweitzer-Straße 2, 98527 Suhl, Germany. Tel: +49 (0)3681/359."
+      "en": "SRH Zentralklinikum Suhl at Albert-Schweitzer-Straße 2, 98527 Suhl, Germany. Tel: +49 (0)3681/359."
     }
   },
   {
@@ -247832,7 +247832,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.444185,
     "lng": 13.240225,
     "name": {
-      "en": "Krankenhaus Waldfriede e.V."
+      "en": "Krankenhaus Waldfriede"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -247850,7 +247850,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Krankenhaus Waldfriede e.V. at Argentinische Allee 40, 14163 Berlin, Germany. Tel: +49 (0)30/81810."
+      "en": "Krankenhaus Waldfriede at Argentinische Allee 40, 14163 Berlin, Germany. Tel: +49 (0)30/81810."
     }
   },
   {
@@ -247861,7 +247861,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.884802,
     "lng": 11.438187,
     "name": {
-      "en": "Sana HANSE-Klinikum Wismar GmbH"
+      "en": "Sana HANSE-Klinikum Wismar"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -247879,7 +247879,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Sana HANSE-Klinikum Wismar GmbH at Störtebekerstraße 6, 23966 Wismar, Mecklenburg, Germany. Tel: +49 (0)3841/33-0."
+      "en": "Sana HANSE-Klinikum Wismar at Störtebekerstraße 6, 23966 Wismar, Mecklenburg, Germany. Tel: +49 (0)3841/33-0."
     }
   },
   {
@@ -247890,7 +247890,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 47.622574,
     "lng": 8.207641,
     "name": {
-      "en": "Klinikum Hochrhein GmbH"
+      "en": "Klinikum Hochrhein"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -247908,7 +247908,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinikum Hochrhein GmbH at Kaiserstraße 95, 79761 Waldshut-Tiengen, Germany. Tel: +49 (0)7751/85-0."
+      "en": "Klinikum Hochrhein at Kaiserstraße 95, 79761 Waldshut-Tiengen, Germany. Tel: +49 (0)7751/85-0."
     }
   },
   {
@@ -247919,7 +247919,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.161541,
     "lng": 14.969681,
     "name": {
-      "en": "Städt. Klinikum Görlitz gGmbH"
+      "en": "Städt. Klinikum Görlitz"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -247937,7 +247937,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Städt. Klinikum Görlitz gGmbH at Girbigsdorfer Straße 1-3, 02828 Görlitz, Neiße, Germany. Tel: +49 (0)3581/370."
+      "en": "Städt. Klinikum Görlitz at Girbigsdorfer Straße 1-3, 02828 Görlitz, Neiße, Germany. Tel: +49 (0)3581/370."
     }
   },
   {
@@ -248006,7 +248006,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 54.523068,
     "lng": 9.569834,
     "name": {
-      "en": "Helios Klinik Schleswig GmbH"
+      "en": "Helios Klinik Schleswig"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -248024,7 +248024,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Helios Klinik Schleswig GmbH at St.-Jürgener-Straße 1-3, 24837 Schleswig, Germany. Tel: +49 (0)4621/8120."
+      "en": "Helios Klinik Schleswig at St.-Jürgener-Straße 1-3, 24837 Schleswig, Germany. Tel: +49 (0)4621/8120."
     }
   },
   {
@@ -248093,7 +248093,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 51.660077,
     "lng": 6.654884,
     "name": {
-      "en": "Evangelisches Krankenhaus Wesel GmbH"
+      "en": "Evangelisches Krankenhaus Wesel"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -248111,7 +248111,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Evangelisches Krankenhaus Wesel GmbH at Schermbecker Landstraße 88, 46485 Wesel am Rhein, Germany. Tel: +49 (0)281/1061."
+      "en": "Evangelisches Krankenhaus Wesel at Schermbecker Landstraße 88, 46485 Wesel am Rhein, Germany. Tel: +49 (0)281/1061."
     }
   },
   {
@@ -248296,7 +248296,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 54.07876,
     "lng": 9.994763,
     "name": {
-      "en": "Klinik Klosterstraße GmbH"
+      "en": "Klinik Klosterstraße"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -248314,7 +248314,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinik Klosterstraße GmbH at Klosterstraße 63-65, 24536 Neumünster, Holst, Germany. Tel: +49 (0)4321/92760."
+      "en": "Klinik Klosterstraße at Klosterstraße 63-65, 24536 Neumünster, Holst, Germany. Tel: +49 (0)4321/92760."
     }
   },
   {
@@ -248325,7 +248325,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 49.98286,
     "lng": 7.926482,
     "name": {
-      "en": "St. Josefs-Hospital Rheingau GmbH"
+      "en": "St. Josefs-Hospital Rheingau"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -248343,7 +248343,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "St. Josefs-Hospital Rheingau GmbH at Eibinger Straße 9, 65385 Rüdesheim am Rhein, Germany. Tel: +49 (0)6722/490-0."
+      "en": "St. Josefs-Hospital Rheingau at Eibinger Straße 9, 65385 Rüdesheim am Rhein, Germany. Tel: +49 (0)6722/490-0."
     }
   },
   {
@@ -248441,7 +248441,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.8488,
     "lng": 10.687593,
     "name": {
-      "en": "Sana Kliniken Lübeck GmbH Krankenhaus Süd"
+      "en": "Sana Kliniken Lübeck Krankenhaus Süd"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -248459,7 +248459,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Sana Kliniken Lübeck GmbH Krankenhaus Süd at Kronsforder Allee 71-73, 23560 Lübeck, Germany. Tel: +49 (0)451/58501."
+      "en": "Sana Kliniken Lübeck Krankenhaus Süd at Kronsforder Allee 71-73, 23560 Lübeck, Germany. Tel: +49 (0)451/58501."
     }
   },
   {
@@ -248470,7 +248470,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 48.033482,
     "lng": 10.723815,
     "name": {
-      "en": "Kliniken Ostallgäu-Kaufbeuren, AöR des Landkreises Ostallgäu und der Stadt Kaufbeuren - Klinik St. Josef Buchloe"
+      "en": "Kliniken Ostallgäu-Kaufbeuren des Landkreises Ostallgäu und der Stadt Kaufbeuren - Klinik St. Josef Buchloe"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -248488,7 +248488,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Kliniken Ostallgäu-Kaufbeuren, AöR des Landkreises Ostallgäu und der Stadt Kaufbeuren - Klinik St. Josef Buchloe at Peter-Dörfler-Straße 7, 86807 Buchloe, Germany. Tel: +49 (0)8241/504-0."
+      "en": "Kliniken Ostallgäu-Kaufbeuren des Landkreises Ostallgäu und der Stadt Kaufbeuren - Klinik St. Josef Buchloe at Peter-Dörfler-Straße 7, 86807 Buchloe, Germany. Tel: +49 (0)8241/504-0."
     }
   },
   {
@@ -248557,7 +248557,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 52.137326,
     "lng": 11.624528,
     "name": {
-      "en": "Klinik des Westens GmbH"
+      "en": "Klinik des Westens"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -248575,7 +248575,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Klinik des Westens GmbH at Bertha-von-Suttner-Straße 7, 39108 Magdeburg, Germany. Tel: +49 (0)391/7333217."
+      "en": "Klinik des Westens at Bertha-von-Suttner-Straße 7, 39108 Magdeburg, Germany. Tel: +49 (0)391/7333217."
     }
   },
   {
@@ -248731,7 +248731,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 54.925322,
     "lng": 8.313498,
     "name": {
-      "en": "Asklepios Nordseeklinik Westerland GmbH"
+      "en": "Asklepios Nordseeklinik Westerland"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -248749,7 +248749,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Asklepios Nordseeklinik Westerland GmbH at Norderstraße 81, 25980 Sylt, Germany. Tel: +49 (0)4651/84-0."
+      "en": "Asklepios Nordseeklinik Westerland at Norderstraße 81, 25980 Sylt, Germany. Tel: +49 (0)4651/84-0."
     }
   },
   {
@@ -248789,7 +248789,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.572064,
     "lng": 7.78842,
     "name": {
-      "en": "Krankenhaus Wittmund gGmbH"
+      "en": "Krankenhaus Wittmund"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -248807,7 +248807,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Krankenhaus Wittmund gGmbH at Dohuser Weg 10, 26409 Wittmund, Germany. Tel: +49 (0)4462/86-02."
+      "en": "Krankenhaus Wittmund at Dohuser Weg 10, 26409 Wittmund, Germany. Tel: +49 (0)4462/86-02."
     }
   },
   {
@@ -248818,7 +248818,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 53.331157,
     "lng": 11.498287,
     "name": {
-      "en": "LUP-Klinikum Helene von Bülow gGmbH Krankenhaus Ludwigslust"
+      "en": "LUP-Klinikum Helene von Bülow Krankenhaus Ludwigslust"
     },
     "categoryBadge": {
       "en": "Women's / Maternity Facility"
@@ -248836,7 +248836,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "LUP-Klinikum Helene von Bülow gGmbH Krankenhaus Ludwigslust at Neustädter Straße 1, 19288 Ludwigslust, Mecklenburg, Germany. Tel: +49 (0)3874/433-0."
+      "en": "LUP-Klinikum Helene von Bülow Krankenhaus Ludwigslust at Neustädter Straße 1, 19288 Ludwigslust, Mecklenburg, Germany. Tel: +49 (0)3874/433-0."
     }
   },
   {

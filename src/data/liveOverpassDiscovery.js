@@ -283,11 +283,13 @@ function buildFacilityObject(id, cLat, cLng, rawName, tags = {}, regionLabel = '
   const isSafeHaven = facilityType === 'safe-haven';
   const isClinic = facilityType === 'clinic';
   const isContiguousUS = cLat >= 24.5 && cLat <= 49.5 && cLng >= -125.0 && cLng <= -66.5;
+  const isVettedEurope = cLat >= 35.0 && cLat <= 71.5 && cLng >= -11.0 && cLng <= 32.0;
 
-  // In the contiguous US, do not inject unvetted live OpenStreetMap standalone clinic nodes
-  // (they often have umbrella names, missing phones, or missing hours); US clinics come from
-  // vetted directories with verified names, phones, and hours. Rural non-US health posts remain active.
-  if (isClinic && isContiguousUS) {
+  // In the contiguous US and vetted European countries (where FemPowHer loads official Ministry of Health
+  // hospitals and vetted clinics), do not inject unvetted live OpenStreetMap standalone clinic / private
+  // doctor-office nodes (which frequently lack phones/hours or include holistic/solo practices like MVZ offices).
+  // Rural developing-world health posts remain active.
+  if (isClinic && (isContiguousUS || isVettedEurope)) {
     return null;
   }
   const isObgyn =
@@ -344,7 +346,16 @@ function buildFacilityObject(id, cLat, cLng, rawName, tags = {}, regionLabel = '
   );
   const cityPart = cleanWardSuffix(tags['addr:city'] || tags['addr:town'] || tags['addr:municipality'] || tags['addr:district'] || '');
   const postcodePart = (tags['addr:postcode'] || '').trim();
-  const countryPart = (tags['addr:country'] === 'ZA' ? 'South Africa' : tags['addr:country'] || '').trim();
+  const rawCountry = (tags['addr:country'] || '').trim();
+  let countryPart = rawCountry;
+  if (/^[A-Za-z]{2}$/.test(rawCountry)) {
+    try {
+      const regionNames = new Intl.DisplayNames(['en'], { type: 'region' });
+      countryPart = regionNames.of(rawCountry.toUpperCase()) || rawCountry;
+    } catch (e) {
+      countryPart = rawCountry === 'ZA' ? 'South Africa' : rawCountry === 'DE' ? 'Germany' : rawCountry;
+    }
+  }
 
   const rawParts = [houseAndStreet, suburbPart, cityPart, postcodePart, countryPart].filter(Boolean);
   const dedupedParts = [];
@@ -531,7 +542,7 @@ async function fetchNominatimRuralFallback(lat, lng, radiusKm = 45, regionLabel 
 }
 
 export async function fetchLiveCentersNearPoint(lat, lng, radiusMeters = 45000, regionLabel = 'Local Area') {
-  const cacheKey = `v446:${lat.toFixed(2)},${lng.toFixed(2)},${radiusMeters}`;
+  const cacheKey = `v465:${lat.toFixed(2)},${lng.toFixed(2)},${radiusMeters}`;
   if (overpassCache.has(cacheKey)) {
     return overpassCache.get(cacheKey);
   }

@@ -10,7 +10,7 @@
 import React, { useState } from 'https://esm.sh/react@18.3.1';
 import { ALL_NATIONS_ON_EARTH } from './DatabasePage1.js?v=440';
 import { HELPLINES_BY_NATION } from '../data/helplinesDirectoryData.js?v=441';
-import { getRegionalEmergencyNumberForClinic as defaultGetRegionalEmergency } from '../data/emergencyHotlinesByArea.js?v=440';
+import { getRegionalEmergencyNumberForClinic as defaultGetRegionalEmergency } from '../data/emergencyHotlinesByArea.js?v=465';
 
 const h = React.createElement;
 

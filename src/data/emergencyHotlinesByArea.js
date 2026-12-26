@@ -1017,10 +1017,117 @@ export function getImmediateCrisisInfoForArea(currentRegion, closestHospitals = 
   };
 }
 
+const ISO2_TO_COUNTRY_KEY = {
+  de: 'germany',
+  fr: 'france',
+  es: 'spain',
+  gb: 'united kingdom',
+  uk: 'united kingdom',
+  pt: 'portugal',
+  se: 'sweden',
+  it: 'italy',
+  at: 'austria',
+  ch: 'switzerland',
+  nl: 'netherlands',
+  be: 'belgium',
+  pl: 'poland',
+  dk: 'denmark',
+  no: 'norway',
+  fi: 'finland',
+  ie: 'ireland',
+  cz: 'czechia',
+  gr: 'greece',
+  hu: 'hungary',
+  ro: 'romania',
+  bg: 'bulgaria',
+  hr: 'croatia',
+  sk: 'slovakia',
+  si: 'slovenia',
+  tr: 'turkey',
+  jp: 'japan',
+  kr: 'south korea',
+  au: 'australia',
+  nz: 'new zealand',
+  br: 'brazil',
+  mx: 'mexico',
+  ar: 'argentina',
+  cl: 'chile',
+  co: 'colombia',
+  pe: 'peru',
+  za: 'south africa',
+  ng: 'nigeria',
+  ke: 'kenya',
+  eg: 'egypt',
+  ma: 'morocco',
+  in: 'india',
+  pk: 'pakistan',
+  bd: 'bangladesh',
+  cn: 'china',
+  vn: 'vietnam',
+  th: 'thailand',
+  ph: 'philippines',
+  id: 'indonesia',
+  my: 'malaysia',
+  ua: 'ukraine',
+  il: 'israel'
+};
+
+function resolveEmergencyByCoords(lat, lng) {
+  if (typeof lat !== 'number' || typeof lng !== 'number' || Number.isNaN(lat) || Number.isNaN(lng)) {
+    return null;
+  }
+  // UK & Ireland
+  if (lat >= 49.8 && lat <= 61.0 && lng >= -10.8 && lng <= 2.0) {
+    return '999 / 112';
+  }
+  // Germany
+  if (lat >= 47.2 && lat <= 55.1 && lng >= 5.8 && lng <= 15.1) {
+    return '112 / 110';
+  }
+  // France (Metropolitan)
+  if (lat >= 41.3 && lat <= 51.2 && lng >= -5.2 && lng <= 9.6) {
+    return '15 / 112';
+  }
+  // Continental Europe (EU / EEA / Schengen / Balkans / Nordics)
+  if (lat >= 34.5 && lat <= 71.5 && lng >= -10.5 && lng <= 32.0) {
+    return '112';
+  }
+  // Australia
+  if (lat >= -44.0 && lat <= -10.0 && lng >= 112.0 && lng <= 154.0) {
+    return '000';
+  }
+  // New Zealand
+  if (lat >= -48.0 && lat <= -34.0 && lng >= 166.0 && lng <= 179.0) {
+    return '111';
+  }
+  // Japan
+  if (lat >= 24.0 && lat <= 46.0 && lng >= 122.0 && lng <= 146.0) {
+    return '119 / 110';
+  }
+  // South Korea
+  if (lat >= 33.0 && lat <= 39.0 && lng >= 124.0 && lng <= 132.0) {
+    return '119 / 112';
+  }
+  // India
+  if (lat >= 6.5 && lat <= 37.5 && lng >= 68.0 && lng <= 97.5) {
+    return '112 / 108';
+  }
+  // Brazil
+  if (lat >= -34.0 && lat <= 5.5 && lng >= -74.0 && lng <= -34.5) {
+    return '192 / 190';
+  }
+  // USA / Canada / Mexico
+  if (lat >= 14.5 && lat <= 72.0 && lng >= -168.0 && lng <= -52.0) {
+    return '911';
+  }
+  return null;
+}
+
 export function getRegionalEmergencyNumberForClinic(clinic, fallbackRegion = null) {
+  const addrStr = typeof clinic?.address === 'string' ? clinic.address : clinic?.address?.en || '';
   const clinicText = [
     clinic?.regionDistrict || '',
-    typeof clinic?.address === 'string' ? clinic.address : clinic?.address?.en || '',
+    addrStr,
     clinic?.country || ''
   ]
     .join(' ')
@@ -1055,13 +1162,40 @@ export function getRegionalEmergencyNumberForClinic(clinic, fallbackRegion = nul
     return null;
   };
 
-  // Prefer the clinic's own region/address first, then fallback to the active map region
-  const resolved = resolveFromPool(clinicText) || resolveFromPool(regionText);
-  if (resolved) return resolved;
+  // 1. Resolve from the clinic's own text (regionDistrict / address / country) first
+  const fromClinicText = resolveFromPool(clinicText);
+  if (fromClinicText) return fromClinicText;
 
+  // 2. Check trailing ISO-2 country code (e.g. ", DE" -> Germany) ONLY when coordinates are not in the US
+  const isClinicInUS =
+    typeof clinic?.lat === 'number' &&
+    typeof clinic?.lng === 'number' &&
+    clinic.lat >= 18.0 &&
+    clinic.lat <= 72.0 &&
+    clinic.lng >= -170.0 &&
+    clinic.lng <= -65.0;
+  const trailingIso = addrStr.match(/,\s*([A-Z]{2})\s*$/);
+  if (trailingIso && !isClinicInUS) {
+    const mappedCountry = ISO2_TO_COUNTRY_KEY[trailingIso[1].toLowerCase()];
+    if (mappedCountry && NATIONAL_CRISIS_DIRECTORY[mappedCountry]) {
+      const info = NATIONAL_CRISIS_DIRECTORY[mappedCountry];
+      return info.nationalNumber || extractCleanNationalNumber(info.emergencyNumber);
+    }
+  }
+
+  // 3. Use the clinic's own verified emergencyHotline field if present
   const rawHotline = String(clinic?.emergencyHotline || '').trim();
   if (rawHotline && !/112 \/ 911|Local Emergency/i.test(rawHotline)) {
     return extractCleanNationalNumber(rawHotline);
   }
-  return '112 / 911';
+
+  // 4. Resolve by the clinic's own GPS coordinates (NEVER bleed the user's home region 911 onto a European/overseas pin!)
+  const fromCoords = resolveEmergencyByCoords(clinic?.lat, clinic?.lng);
+  if (fromCoords) return fromCoords;
+
+  // 5. Only fall back to active map region if the clinic lacks coordinates
+  const fromRegion = resolveFromPool(regionText);
+  if (fromRegion) return fromRegion;
+
+  return '112';
 }

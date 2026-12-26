@@ -714,7 +714,7 @@ export default function DatabasePage1({
             className: 'text-xs sm:text-sm leading-relaxed font-semibold max-w-2xl mx-auto',
             style: { color: '#6E0926' }
           },
-          'The FemPowHer name, application, source code, original GIF art, illustrations, buttons, interactive anatomy & widgets, animation videos and labels, Age Dial, synced My Cycle calendar & fertility wheel, Maternal Autonomy framing, and original educational content are proprietary to FemPowHer / Sydney Losikoff Carey and may not be copied, cloned, redistributed, or reused without prior written permission. Credited third-party open data, map layers, photos, and research sources remain under their respective licenses.'
+          'FemPowHer and its original educational content are proprietary to FemPowHer / Sydney Losikoff Carey and may not be copied, cloned, redistributed, or reused without prior written permission. Credited third-party open data, map layers, photos, and research sources remain under their respective licenses.'
         )
       )
     )

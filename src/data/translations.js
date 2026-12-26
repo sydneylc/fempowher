@@ -1078,6 +1078,7 @@ export const UI_TEXT = {
     tabProfile: 'Your profile',
     // Map View UI
     backBtn: '← Back',
+    quickExitBtn: 'Quick Exit',
     anonymousLabel: 'Anonymous',
     totalAnonEarthLabel: 'Total Anon • All of Earth',
     selectLanguagePlaceholder: 'Select or type language...',

@@ -282,6 +282,14 @@ function buildFacilityObject(id, cLat, cLng, rawName, tags = {}, regionLabel = '
   const facilityType = classifyFacility(properName, tags);
   const isSafeHaven = facilityType === 'safe-haven';
   const isClinic = facilityType === 'clinic';
+  const isContiguousUS = cLat >= 24.5 && cLat <= 49.5 && cLng >= -125.0 && cLng <= -66.5;
+
+  // In the contiguous US, do not inject unvetted live OpenStreetMap standalone clinic nodes
+  // (they often have umbrella names, missing phones, or missing hours); US clinics come from
+  // vetted directories with verified names, phones, and hours. Rural non-US health posts remain active.
+  if (isClinic && isContiguousUS) {
+    return null;
+  }
   const isObgyn =
     facilityType === 'obgyn' ||
     tags.healthcare === 'midwife' ||
@@ -325,7 +333,7 @@ function buildFacilityObject(id, cLat, cLng, rawName, tags = {}, regionLabel = '
   const website = tags.website || tags['contact:website'] || tags.url || '';
   const openHours =
     tags.opening_hours === '24/7'
-      ? 'Open 24 hours (per OpenStreetMap)'
+      ? 'Open 24 hours'
       : tags.opening_hours
       ? tags.opening_hours
       : '';
@@ -352,42 +360,60 @@ function buildFacilityObject(id, cLat, cLng, rawName, tags = {}, regionLabel = '
   // Strictly factual badge - NEVER invent "24/7" or "Emergency" unless OSM actually tags it!
   const hasVerifiedEmergency = String(tags.emergency || '').toLowerCase() === 'yes';
   const badgeEn = isSafeHaven
-    ? 'Women’s Safe Haven / Support Center (OSM)'
+    ? 'Women’s Safe Haven'
     : isObgyn
-    ? 'OBGYN / Maternity Facility (OSM)'
+    ? 'OB/GYN & Maternity Facility'
     : isRuralPost
-    ? 'Health Post / Primary Clinic (OSM)'
+    ? 'Health Center'
     : hasVerifiedEmergency
-    ? 'Hospital with Listed Emergency Dept (OSM)'
-    : 'Hospital (OpenStreetMap Listing)';
+    ? 'Hospital & Emergency'
+    : 'Hospital';
 
-  // Strictly factual service bullets from actual OSM tags ONLY - ZERO fabricated medical claims!
+  // Clean user-facing service lines (no "Listed specialty:", no "Listed hours:", no "Live OpenStreetMap listing")
+  const formatSpecialty = (rawSpec) => {
+    const mapSpec = {
+      gynaecology: 'Gynecology',
+      gynecology: 'Gynecology',
+      obstetrics: 'Obstetrics',
+      maternity: 'Maternity',
+      midwife: 'Midwifery',
+      paediatrics: 'Pediatrics',
+      pediatrics: 'Pediatrics',
+      general: 'General Medicine',
+      emergency: 'Emergency Care',
+      women: 'Women’s Health'
+    };
+    return String(rawSpec || '')
+      .split(/[;,]/)
+      .map((s) => s.trim().toLowerCase())
+      .filter(Boolean)
+      .map((s) => mapSpec[s] || s.replace(/_/g, ' ').replace(/\b\w/g, (ch) => ch.toUpperCase()))
+      .join(', ');
+  };
+
   const verifiedServices = [];
   if (hasVerifiedEmergency) {
-    verifiedServices.push('Emergency department listed in OpenStreetMap');
+    verifiedServices.push('Emergency Department');
   }
   if (tags.opening_hours) {
-    verifiedServices.push(`Listed hours: ${tags.opening_hours}`);
+    verifiedServices.push(`Hours: ${tags.opening_hours === '24/7' ? 'Open 24 hours' : tags.opening_hours}`);
   }
   if (tags['healthcare:speciality']) {
-    const cleanSpec = String(tags['healthcare:speciality'])
-      .replace(/;/g, ', ')
-      .replace(/_/g, ' ')
-      .trim();
+    const cleanSpec = formatSpecialty(tags['healthcare:speciality']);
     if (cleanSpec) {
-      verifiedServices.push(`Listed specialty: ${cleanSpec}`);
+      verifiedServices.push(`Specialty: ${cleanSpec}`);
     }
   }
   if (tags.operator && String(tags.operator).trim().toLowerCase() !== properName.toLowerCase()) {
     verifiedServices.push(`Operator: ${String(tags.operator).trim()}`);
   }
   if (tags.beds && /^\d+$/.test(String(tags.beds).trim())) {
-    verifiedServices.push(`Hospital beds listed: ${String(tags.beds).trim()}`);
+    verifiedServices.push(`Beds: ${String(tags.beds).trim()}`);
   }
   verifiedServices.push(
     isSafeHaven
-      ? 'Live OpenStreetMap listing - call ahead to confirm shelter availability and intake hours.'
-      : 'Live OpenStreetMap listing - call ahead to confirm hours, emergency care, and OB/GYN or maternity services.'
+      ? 'Call ahead to confirm shelter availability and intake hours.'
+      : 'Call ahead to confirm hours, emergency care, and OB/GYN or maternity services.'
   );
 
   return {
@@ -505,7 +531,7 @@ async function fetchNominatimRuralFallback(lat, lng, radiusKm = 45, regionLabel 
 }
 
 export async function fetchLiveCentersNearPoint(lat, lng, radiusMeters = 45000, regionLabel = 'Local Area') {
-  const cacheKey = `v444:${lat.toFixed(2)},${lng.toFixed(2)},${radiusMeters}`;
+  const cacheKey = `v446:${lat.toFixed(2)},${lng.toFixed(2)},${radiusMeters}`;
   if (overpassCache.has(cacheKey)) {
     return overpassCache.get(cacheKey);
   }

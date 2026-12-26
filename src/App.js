@@ -19,10 +19,10 @@ import {
   resolveUserLanguageChoice1,
   isRtlLanguage,
   cleanBackLabel
-} from './data/translations.js?v=444';
-import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=444';
+} from './data/translations.js?v=445';
+import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=446';
 import { AGE_SPECIFIC_ISSUES, getEducationTopicIssues } from './data/healthContent.js?v=429';
-import { fetchLiveCentersNearPoint, isInvalidFacilityName } from './data/liveOverpassDiscovery.js?v=444';
+import { fetchLiveCentersNearPoint, isInvalidFacilityName } from './data/liveOverpassDiscovery.js?v=446';
 import { getImmediateCrisisInfoForArea, getRegionalEmergencyNumberForClinic } from './data/emergencyHotlinesByArea.js?v=437';
 import {
   resolveUserNationVariables,
@@ -108,6 +108,7 @@ import WorldviewHomePage from './pages/WorldviewHomePage.js?v=429';
 import BeingAWomanInHomePage from './pages/BeingAWomanInHomePage.js?v=429';
 import AnonBeingAWomanWorldViewPage from './pages/AnonBeingAWomanWorldViewPage.js?v=429';
 import YourProfileHomePage1 from './pages/YourProfileHomePage1.js?v=429';
+import QuickExitBtn1 from './pages/QuickExitBtn1.js?v=445';
 
 const h = React.createElement;
 
@@ -404,7 +405,7 @@ export default function App() {
       setCustomTranslatedUi(null);
       return;
     }
-    const cacheKey = `fempowher_ai_ui_v407_${tlTarget}`;
+    const cacheKey = `fempowher_ai_ui_v445_${tlTarget}`;
     try {
       const cached = localStorage.getItem(cacheKey);
       if (cached) {
@@ -417,6 +418,7 @@ export default function App() {
     const keysToTranslate = [
       'appName',
       'backBtn',
+      'quickExitBtn',
       'anonymousLabel',
       'totalAnonEarthLabel',
       'selectLanguagePlaceholder',
@@ -2050,14 +2052,25 @@ export default function App() {
     }
   }, [isLoading, currentPage, activeTab]);
 
+  const quickExitOverlay = h(QuickExitBtn1, {
+    label: t.quickExitBtn || 'Quick Exit',
+    isRtl,
+    onBeforeExit: () => {
+      if (isAnonymous || username === 'Anonymous' || currentPage === 'TotalAnon') {
+        clearAnonymousCycleSession();
+      }
+    }
+  });
+  const withQuickExit = (node) => h(React.Fragment, null, node, quickExitOverlay);
+
   // 1. FemPowHerPreloader
   if (isLoading) {
-    return h(FemPowHerPreloader);
+    return withQuickExit(h(FemPowHerPreloader));
   }
 
   // 2. FemPowHerPreBoardingAPage
   if (currentPage === 'FemPowHerPreBoardingAPage') {
-    return h(FemPowHerPreBoardingAPage, {
+    return withQuickExit(h(FemPowHerPreBoardingAPage, {
       lang,
       setLang,
       onNavigate: (targetPage) => {
@@ -2069,12 +2082,12 @@ export default function App() {
         }
         setCurrentPage(targetPage);
       }
-    });
+    }));
   }
 
   // 3. NewUserPage
   if (currentPage === 'NewUserPage') {
-    return h(NewUserPage, {
+    return withQuickExit(h(NewUserPage, {
       lang,
       username,
       setUsername,
@@ -2133,12 +2146,12 @@ export default function App() {
         setCycleCalendarState(loadUserCycleCalendarState(newU, newP));
         setCurrentPage('FemPowHerPreBoardingBPage');
       }
-    });
+    }));
   }
 
   // 4. SignInPage
   if (currentPage === 'SignInPage') {
-    return h(SignInPage, {
+    return withQuickExit(h(SignInPage, {
       lang,
       username,
       setUsername,
@@ -2198,12 +2211,12 @@ export default function App() {
         navigateWithPreloader('MainApp');
         return { ok: true };
       }
-    });
+    }));
   }
 
   // 5. AnonPage1
   if (currentPage === 'AnonPage1') {
-    return h(AnonPage1, {
+    return withQuickExit(h(AnonPage1, {
       lang,
       setLang,
       ageGroup,
@@ -2249,12 +2262,12 @@ export default function App() {
         setActiveTab('map');
         navigateWithPreloader('MainApp');
       }
-    });
+    }));
   }
 
   // 6. FemPowHerPreBoardingBPage
   if (currentPage === 'FemPowHerPreBoardingBPage') {
-    return h(FemPowHerPreBoardingBPage, {
+    return withQuickExit(h(FemPowHerPreBoardingBPage, {
       lang,
       setLang,
       ageGroup,
@@ -2290,7 +2303,7 @@ export default function App() {
         setActiveTab('map');
         navigateWithPreloader('MainApp');
       }
-    });
+    }));
   }
 
   // 7. MainApp (MapPage + 5 Bottom Tabs)
@@ -2380,7 +2393,7 @@ export default function App() {
       : currentRegion.nameEn;
   const displayAgeGroup = formatDigitsForLang(ageGroup);
 
-  return h(
+  return withQuickExit(h(
     'div',
     {
       dir: isRtl ? 'rtl' : 'ltr',
@@ -4117,5 +4130,5 @@ export default function App() {
         return tabButton;
       })
     )
-  );
+  ));
 }

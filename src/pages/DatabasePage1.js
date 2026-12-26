@@ -546,6 +546,12 @@ export default function DatabasePage1({
         { className: 'w-full space-y-6' },
         [
           {
+            name: 'U.S. Centers for Medicare & Medicaid Services (CMS): Birthing-Friendly Hospitals & Hospital General Information',
+            url: 'https://data.cms.gov/provider-data/birthing-friendly-hospitals-and-health-systems',
+            description:
+              'The U.S. Centers for Medicare & Medicaid Services (CMS) Provider Data Catalog publishes the official nationwide directory of Birthing-Friendly designated hospitals and health systems across all 50 states, D.C., and Puerto Rico, along with verified street addresses, direct phone numbers, and Emergency Department status.'
+          },
+          {
             name: 'Alabama Hospital Association (AlaHA): Hospital Directory',
             url: 'https://www.alaha.org/hospital-directory/',
             description:

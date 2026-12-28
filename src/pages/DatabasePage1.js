@@ -705,6 +705,12 @@ export default function DatabasePage1({
               'National women’s protection directories from Inmujeres Uruguay (https://www.gub.uy/ministerio-desarrollo-social/inmujeres), Ecuador’s Centros Violeta & Red de Casas de Acogida (https://casasdeacogidaecuador.org), Bolivia’s Casa de la Mujer (https://www.casadelamujer.org.bo), Paraguay’s Ciudad Mujer (https://www.mujer.gov.py), Central America’s INAMU / Ciudad Mujer / CAIMUS networks, and the R4V Regional Humanitarian Service Map made comprehensive Latin American shelter and maternal hospital coverage possible.'
           },
           {
+            name: 'Planned Parenthood Federation of America (Health Center Directory)',
+            url: 'https://www.plannedparenthood.org/health-center',
+            description:
+              'Official public health center locator providing active U.S. Planned Parenthood clinic addresses, direct phone numbers, operating hours, and reproductive health service listings across 47 states and Washington, D.C.'
+          },
+          {
             name: 'OpenStreetMap (OSM) — Global Collaborative Map & Humanitarian Data',
             url: 'https://www.openstreetmap.org',
             description:
@@ -778,6 +784,12 @@ export default function DatabasePage1({
             url: 'https://simplemaps.com/svg/country/in',
             description:
               'Base vector map of India’s states and union territories used in FemPowHer’s Being A Woman In India interactive stories map. Provided by SimpleMaps.com (Free for Commercial Use).'
+          },
+          {
+            name: 'Wikimedia Commons: Blank US Map (states only).svg (by Heitordp)',
+            url: 'https://commons.wikimedia.org/wiki/File:Blank_US_Map_(states_only).svg',
+            description:
+              'Base vector map of the 50 U.S. states and Washington, D.C. (Albers projection) used in FemPowHer’s Being A Woman In USA and USA Specialized Maternal Autonomy Map pages. Dedicated to the public domain under Creative Commons CC0 1.0.'
           }
         ].map((cit) =>
           h(

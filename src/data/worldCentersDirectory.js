@@ -147693,29 +147693,28 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "ma-clinic-pp-boston",
-    "regionDistrict": "Boston (Allston), Massachusetts, USA",
+    "regionDistrict": "Boston, Massachusetts, USA",
     "type": "clinic",
     "offersObgyn": true,
-    "lat": 42.3522,
-    "lng": -71.1235,
+    "lat": 42.352619,
+    "lng": -71.122874,
     "name": {
       "en": "Planned Parenthood - Greater Boston Health Center"
     },
     "categoryBadge": {
-      "en": "Community Health Center & OB/GYN Clinic"
+      "en": "Planned Parenthood Health Center"
     },
     "phone": "+1 617-295-7235",
-    "website": "https://www.plannedparenthood.org/health-center/massachusetts/boston/02215/greater-boston-health-center-3292-90610",
+    "website": "https://www.plannedparenthood.org/health-center/massachusetts/boston/02215/greater-boston-health-center-3293-90610",
     "emergencyHotline": "911",
     "address": {
       "en": "1055 Commonwealth Avenue, Boston, MA 02215, USA"
     },
     "services": {
       "en": [
-        "Routine, non-emergent OB/GYN & Women’s Health Clinic (Community Health Center)",
-        "Prenatal visits, gynecological exams, reproductive health & family planning",
-        "Call ahead to confirm hours and appointments.",
-        "CMS Birthing-Friendly Designated Hospital"
+        "Hours: Mon-Thu 7:30 AM - 6 PM, Fri-Sat 7:30 AM - 3 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
       ]
     },
     "directionsText": {
@@ -308607,6 +308606,14580 @@ export const WORLD_CENTERS_DIRECTORY = [
     ],
     "description": {
       "en": "Licensed Private General Hospital with OB/GYN services in Gaziosmanpaşa, İstanbul, Türkiye."
+    }
+  },
+  {
+    "id": "us-pp-alabama-001",
+    "regionDistrict": "Birmingham, Alabama, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.515363,
+    "lng": -86.834538,
+    "name": {
+      "en": "Planned Parenthood - Birmingham Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 404-688-9300",
+    "website": "https://www.plannedparenthood.org/health-center/alabama/birmingham/35203/birmingham-center-3253-90330",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1019 1st Avenue N, Birmingham, AL 35203, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8 AM - 4 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines, Sexual and Reproductive Concerns",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1019 1st Avenue N, Birmingham, AL 35203, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-alaska-002",
+    "regionDistrict": "Anchorage, Alaska, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 61.184145,
+    "lng": -149.837087,
+    "name": {
+      "en": "Planned Parenthood - Anchorage Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-769-0045",
+    "website": "https://www.plannedparenthood.org/health-center/alaska/anchorage/99508/anchorage-health-center-3254-91810",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "4001 Lake Otis Parkway #101, Anchorage, AK 99508, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 11 AM - 7 PM, Wed 9 AM - 5 PM, Thu-Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 4001 Lake Otis Parkway #101, Anchorage, AK 99508, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-alaska-003",
+    "regionDistrict": "Fairbanks, Alaska, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 64.835678,
+    "lng": -147.756607,
+    "name": {
+      "en": "Planned Parenthood - Fairbanks Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-769-0045",
+    "website": "https://www.plannedparenthood.org/health-center/alaska/fairbanks/99701/fairbanks-health-center-2603-91810",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1867 Airport Way, Suite 160B, Fairbanks, AK 99701, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue 11 AM - 7 PM, Wed 9 AM - 5 PM, Thu-Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1867 Airport Way, Suite 160B, Fairbanks, AK 99701, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-arizona-004",
+    "regionDistrict": "Flagstaff, Arizona, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 35.177986,
+    "lng": -111.667331,
+    "name": {
+      "en": "Planned Parenthood - Flagstaff Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 602-277-7526",
+    "website": "https://www.plannedparenthood.org/health-center/arizona/flagstaff/86001/flagstaff-health-center-2566-90030",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2500 S. Woodlands Village Blvd Suite 12, Flagstaff, AZ 86001, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue 8 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2500 S. Woodlands Village Blvd Suite 12, Flagstaff, AZ 86001, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-arizona-005",
+    "regionDistrict": "Glendale, Arizona, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.608388,
+    "lng": -112.183559,
+    "name": {
+      "en": "Planned Parenthood - Glendale Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 602-277-7526",
+    "website": "https://www.plannedparenthood.org/health-center/arizona/glendale/85304/glendale-health-center-3963-90030",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "5771 W. Eugie, Glendale, AZ 85304, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue-Wed 7 AM - 3:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 5771 W. Eugie, Glendale, AZ 85304, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-arizona-006",
+    "regionDistrict": "Mesa, Arizona, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.392544,
+    "lng": -111.786795,
+    "name": {
+      "en": "Planned Parenthood - Mesa Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 602-277-7526",
+    "website": "https://www.plannedparenthood.org/health-center/arizona/mesa/85204/mesa-health-center-2810-90030",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1235 S. Gilbert Rd. Suite 7, Mesa, AZ 85204, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10:30 AM - 7 PM, Tue-Thu 7:30 AM - 4 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1235 S. Gilbert Rd. Suite 7, Mesa, AZ 85204, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-arizona-007",
+    "regionDistrict": "Phoenix, Arizona, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.507147,
+    "lng": -112.049401,
+    "name": {
+      "en": "Planned Parenthood - Central Phoenix Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 602-277-7526",
+    "website": "https://www.plannedparenthood.org/health-center/arizona/phoenix/85014/central-phoenix-health-center-4200-90030",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "4751 N 15th Street #3, Phoenix, AZ 85014, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10:30 AM - 7 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 4751 N 15th Street #3, Phoenix, AZ 85014, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-arizona-008",
+    "regionDistrict": "Phoenix, Arizona, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.469755,
+    "lng": -112.22231,
+    "name": {
+      "en": "Planned Parenthood - Desert Sky Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 602-277-7526",
+    "website": "https://www.plannedparenthood.org/health-center/arizona/phoenix/85035/desert-sky-health-center-2750-90030",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2020 N. 75th Avenue, Suite 11, Phoenix, AZ 85035, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue-Thu 8 AM - 4:30 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2020 N. 75th Avenue, Suite 11, Phoenix, AZ 85035, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-arizona-009",
+    "regionDistrict": "Tempe, Arizona, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.377301,
+    "lng": -111.906355,
+    "name": {
+      "en": "Planned Parenthood - Tempe Regional Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 602-277-7526",
+    "website": "https://www.plannedparenthood.org/health-center/arizona/tempe/85283/tempe-regional-health-center-4256-90030",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1837 E Baseline Rd., Tempe, AZ 85283, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 7:30 AM - 4 PM, Tue 10:30 AM - 7 PM, Wed 7:30 AM - 4 PM, Thu 7:30 AM - 1 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1837 E Baseline Rd., Tempe, AZ 85283, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-arizona-010",
+    "regionDistrict": "Tucson, Arizona, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 32.24818,
+    "lng": -110.881799,
+    "name": {
+      "en": "Planned Parenthood - Tucson Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 520-408-7526",
+    "website": "https://www.plannedparenthood.org/health-center/arizona/tucson/85712/tucson-health-center-3261-90030",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2255 N. Wyatt Dr., Tucson, AZ 85712, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 7 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2255 N. Wyatt Dr., Tucson, AZ 85712, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-arkansas-011",
+    "regionDistrict": "Little Rock, Arkansas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 34.74,
+    "lng": -92.389505,
+    "name": {
+      "en": "Planned Parenthood - Little Rock Aldersgate Road Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 501-666-7526",
+    "website": "https://www.plannedparenthood.org/health-center/arkansas/little-rock/72205/little-rock-aldersgate-road-health-center-9998-90740",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1501 Aldersgate Rd., Little Rock, AR 72205, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 10:30 AM - 5 PM, Wed-Fri 9 AM - 5 PM, Sat 9 AM - 2 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1501 Aldersgate Rd., Little Rock, AR 72205, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-arkansas-012",
+    "regionDistrict": "Rogers, Arkansas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 36.331488,
+    "lng": -94.133345,
+    "name": {
+      "en": "Planned Parenthood - Rogers Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 479-337-5301",
+    "website": "https://www.plannedparenthood.org/health-center/arkansas/rogers/72756/rogers-health-center-3690-90740",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1222 W. Poplar Street, Rogers, AR 72756, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 10:30 AM - 5 PM, Wed-Fri 9 AM - 5 PM, Sat 9 AM - 2:30 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1222 W. Poplar Street, Rogers, AR 72756, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-013",
+    "regionDistrict": "Alhambra, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 34.091498,
+    "lng": -118.123651,
+    "name": {
+      "en": "Planned Parenthood - Alhambra Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 626-798-0706",
+    "website": "https://www.plannedparenthood.org/health-center/california/alhambra/91801/alhambra-health-center-3561-90090",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "330 S. Garfield Avenue, 3rd Fl. - Suite 300, Alhambra, CA 91801, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 8:30 AM - 4:30 PM, Wed-Thu 11 AM - 7 PM, Fri 8:30 AM - 4:30 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 330 S. Garfield Avenue, 3rd Fl. - Suite 300, Alhambra, CA 91801, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-014",
+    "regionDistrict": "Anaheim, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.835266,
+    "lng": -117.918024,
+    "name": {
+      "en": "Planned Parenthood - Anaheim Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 714-922-4100",
+    "website": "https://www.plannedparenthood.org/health-center/california/anaheim/92805/anaheim-health-center-2284-90160",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "303 W. Lincoln Ave., #105, Anaheim, CA 92805, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 7 AM - 6 PM, Fri 7 AM - 5 PM, Sat-Sun 6:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 303 W. Lincoln Ave., #105, Anaheim, CA 92805, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-015",
+    "regionDistrict": "Antioch, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.00495,
+    "lng": -121.844185,
+    "name": {
+      "en": "Planned Parenthood - Antioch Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 925-754-4550",
+    "website": "https://www.plannedparenthood.org/health-center/california/antioch/94509/antioch-health-center-2573-90200",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3670 Delta Fair Boulevard, Antioch, CA 94509, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11:30 AM - 8 PM, Tue-Fri 8:30 AM - 5 PM, Sat 8:30 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3670 Delta Fair Boulevard, Antioch, CA 94509, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-016",
+    "regionDistrict": "Bakersfield, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 35.372209,
+    "lng": -119.032749,
+    "name": {
+      "en": "Planned Parenthood - Bakersfield Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 661-634-1000",
+    "website": "https://www.plannedparenthood.org/health-center/california/bakersfield/93301/bakersfield-health-center-4028-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2633 16th Street, Bakersfield, CA 93301, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 5 PM, Tue-Fri 8:30 AM - 5 PM, Sat 8 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2633 16th Street, Bakersfield, CA 93301, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-017",
+    "regionDistrict": "Baldwin Park, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 34.084905,
+    "lng": -117.962106,
+    "name": {
+      "en": "Planned Parenthood - Baldwin Park Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 626-798-0706",
+    "website": "https://www.plannedparenthood.org/health-center/california/baldwin-park/91706/baldwin-park-center-9990-90090",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "4070 Sterling Way, Baldwin Park, CA 91706, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 8:30 AM - 4:30 PM, Wed-Thu 11 AM - 7 PM, Fri 8:30 AM - 4:30 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 4070 Sterling Way, Baldwin Park, CA 91706, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-018",
+    "regionDistrict": "Burbank, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 34.183572,
+    "lng": -118.322266,
+    "name": {
+      "en": "Planned Parenthood - Burbank Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-576-5544",
+    "website": "https://www.plannedparenthood.org/health-center/california/burbank/91506/burbank-health-center-2236-90070",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "916 W Burbank Blvd. #M, Burbank, CA 91506, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8 AM - 5 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 916 W Burbank Blvd. #M, Burbank, CA 91506, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-019",
+    "regionDistrict": "Canoga Park, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 34.20192,
+    "lng": -118.590902,
+    "name": {
+      "en": "Planned Parenthood - Canoga Park Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-576-5544",
+    "website": "https://www.plannedparenthood.org/health-center/california/canoga-park/91303/canoga-park-health-center-2235-90070",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "21001 Sherman Way #9, Canoga Park, CA 91303, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8 AM - 5 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 21001 Sherman Way #9, Canoga Park, CA 91303, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-020",
+    "regionDistrict": "Carson, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.859039,
+    "lng": -118.265238,
+    "name": {
+      "en": "Planned Parenthood - Carson Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-576-5544",
+    "website": "https://www.plannedparenthood.org/health-center/california/carson/90746/carson-health-center-4291-90070",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "661 East University Drive, Carson, CA 90746, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8 AM - 5 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 661 East University Drive, Carson, CA 90746, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-021",
+    "regionDistrict": "Chico, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.771913,
+    "lng": -121.843076,
+    "name": {
+      "en": "Planned Parenthood - Chico Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 530-342-8367",
+    "website": "https://www.plannedparenthood.org/health-center/california/chico/95973/chico-health-center-2770-90200",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3100 Cohasset Rd., Chico, CA 95973, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11:30 AM - 8 PM, Tue-Fri 8:30 AM - 5 PM, Sat 8:30 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3100 Cohasset Rd., Chico, CA 95973, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-022",
+    "regionDistrict": "Chula Vista, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 32.603974,
+    "lng": -117.077719,
+    "name": {
+      "en": "Planned Parenthood - Chula Vista Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-743-7526",
+    "website": "https://www.plannedparenthood.org/health-center/california/chula-vista/91911/chula-vista-health-center-2328-90110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1295 Broadway #201, Chula Vista, CA 91911, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 4:30 PM, Tue 9 AM - 5:30 PM, Wed 8 AM - 4:30 PM, Thu 9 AM - 5:30 PM, Sat 7:30 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1295 Broadway #201, Chula Vista, CA 91911, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-023",
+    "regionDistrict": "Clearlake, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.961765,
+    "lng": -122.638241,
+    "name": {
+      "en": "Planned Parenthood - Clearlake Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 707-995-2261",
+    "website": "https://www.plannedparenthood.org/health-center/california/clearlake/95422/clearlake-health-center-4068-90200",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "14671 Olympic Drive, Clearlake, CA 95422, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue-Thu 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 14671 Olympic Drive, Clearlake, CA 95422, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-024",
+    "regionDistrict": "Coachella, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.692235,
+    "lng": -116.185847,
+    "name": {
+      "en": "Planned Parenthood - Coachella Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-743-7526",
+    "website": "https://www.plannedparenthood.org/health-center/california/coachella/92236/coachella-health-center-2186-90110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "49-111 California 111 #6A, Coachella, CA 92236, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 7:30 AM - 6 PM, Sat 7 AM - 5:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 49-111 California 111 #6A, Coachella, CA 92236, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-025",
+    "regionDistrict": "Compton, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.896181,
+    "lng": -118.190083,
+    "name": {
+      "en": "Planned Parenthood - Compton Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-576-5544",
+    "website": "https://www.plannedparenthood.org/health-center/california/compton/90221/compton-health-center-4290-90070",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "4402 East Compton Blvd, Compton, CA 90221, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8 AM - 5 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 4402 East Compton Blvd, Compton, CA 90221, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-026",
+    "regionDistrict": "Concord, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.978954,
+    "lng": -122.03452,
+    "name": {
+      "en": "Planned Parenthood - Concord Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 925-676-0300",
+    "website": "https://www.plannedparenthood.org/health-center/california/concord/94520/concord-health-center-3269-90200",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2185 Pacheco Street, Concord, CA 94520, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11:30 AM - 8 PM, Tue-Wed 8:30 AM - 5 PM, Thu 11:30 AM - 8 PM, Fri-Sat 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2185 Pacheco Street, Concord, CA 94520, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-027",
+    "regionDistrict": "Corona, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.848531,
+    "lng": -117.53576,
+    "name": {
+      "en": "Planned Parenthood - Corona Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-743-7526",
+    "website": "https://www.plannedparenthood.org/health-center/california/corona/92881/corona-health-center-9999-90110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2079 Compton Avenue Suite #104, Corona, CA 92881, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue-Thu 7:30 AM - 6 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2079 Compton Avenue Suite #104, Corona, CA 92881, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-028",
+    "regionDistrict": "Costa Mesa, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.6826,
+    "lng": -117.920369,
+    "name": {
+      "en": "Planned Parenthood - Costa Mesa Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 714-922-4100",
+    "website": "https://www.plannedparenthood.org/health-center/california/costa-mesa/92626/costa-mesa-health-center-2286-90160",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1520 Nutmeg Place Suite 101, Costa Mesa, CA 92626, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 7 AM - 6 PM, Fri-Sun 6:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1520 Nutmeg Place Suite 101, Costa Mesa, CA 92626, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-029",
+    "regionDistrict": "El Cajon, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 32.81108,
+    "lng": -116.918786,
+    "name": {
+      "en": "Planned Parenthood - El Cajon Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-743-7526",
+    "website": "https://www.plannedparenthood.org/health-center/california/el-cajon/92021/el-cajon-health-center-2329-90110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1685 E. Main Street #301, El Cajon, CA 92021, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 4:30 PM, Tue 9 AM - 5:30 PM, Wed 8 AM - 4:30 PM, Thu 9 AM - 5:30 PM, Sat 7:30 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1685 E. Main Street #301, El Cajon, CA 92021, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-030",
+    "regionDistrict": "El Centro, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 32.780334,
+    "lng": -115.55237,
+    "name": {
+      "en": "Planned Parenthood - Imperial Valley Homan Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 760-594-9100",
+    "website": "https://www.plannedparenthood.org/health-center/california/el-centro/92243/imperial-valley-homan-center-4182-90110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1463 South 4th Street, El Centro, CA 92243, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 4:30 PM, Tue 9 AM - 5:30 PM, Wed 8 AM - 4:30 PM, Thu 9 AM - 5:30 PM, Sat 7:30 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1463 South 4th Street, El Centro, CA 92243, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-031",
+    "regionDistrict": "El Cerrito, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.899257,
+    "lng": -122.298394,
+    "name": {
+      "en": "Planned Parenthood - El Cerrito Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 510-527-5806",
+    "website": "https://www.plannedparenthood.org/health-center/california/el-cerrito/94530/el-cerrito-health-center-3940-90200",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "280 El Cerrito Plaza, El Cerrito, CA 94530, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 8:30 AM - 5 PM, Wed 11:30 AM - 8 PM, Thu-Sat 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 280 El Cerrito Plaza, El Cerrito, CA 94530, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-032",
+    "regionDistrict": "El Monte, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 34.090169,
+    "lng": -118.013734,
+    "name": {
+      "en": "Planned Parenthood - El Monte Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-576-5544",
+    "website": "https://www.plannedparenthood.org/health-center/california/el-monte/91732/el-monte-health-center-2322-90070",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "4786 N. Peck Road, Ste. B, El Monte, CA 91732, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8 AM - 5 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 4786 N. Peck Road, Ste. B, El Monte, CA 91732, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-033",
+    "regionDistrict": "Escondido, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.128921,
+    "lng": -117.089779,
+    "name": {
+      "en": "Planned Parenthood - Escondido Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-743-7526",
+    "website": "https://www.plannedparenthood.org/health-center/california/escondido/92025/escondido-health-center-2331-90110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "347 W. Mission Avenue, Escondido, CA 92025, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 4:30 PM, Tue 9 AM - 5:30 PM, Wed 8 AM - 4:30 PM, Thu 9 AM - 5:30 PM, Sat 7:30 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 347 W. Mission Avenue, Escondido, CA 92025, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-034",
+    "regionDistrict": "Eureka, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.778829,
+    "lng": -124.135167,
+    "name": {
+      "en": "Planned Parenthood - Eureka Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 707-442-5700",
+    "website": "https://www.plannedparenthood.org/health-center/california/eureka/95503/eureka-health-center-2301-90200",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3225 Timber Fall Court Suite B, Eureka, CA 95503, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11:30 AM - 8 PM, Tue-Sat 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3225 Timber Fall Court Suite B, Eureka, CA 95503, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-035",
+    "regionDistrict": "Fairfield, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.257628,
+    "lng": -122.051984,
+    "name": {
+      "en": "Planned Parenthood - Fairfield Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 707-429-8855",
+    "website": "https://www.plannedparenthood.org/health-center/california/fairfield/94533/fairfield-health-center-2700-90200",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1325 Travis Blvd. #C, Fairfield, CA 94533, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11:30 AM - 8 PM, Tue 8:30 AM - 5 PM, Wed 8 AM - 4:30 PM, Thu-Fri 8:30 AM - 5 PM, Sat 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1325 Travis Blvd. #C, Fairfield, CA 94533, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-036",
+    "regionDistrict": "Fresno, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 36.825047,
+    "lng": -119.773937,
+    "name": {
+      "en": "Planned Parenthood - Family First Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 559-446-1515",
+    "website": "https://www.plannedparenthood.org/health-center/california/fresno/93710/family-first-health-center-2365-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "6095 N. 1st Street, Fresno, CA 93710, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8:30 AM - 5 PM, Sat 8 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 6095 N. 1st Street, Fresno, CA 93710, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-037",
+    "regionDistrict": "Fresno, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 36.752118,
+    "lng": -119.800119,
+    "name": {
+      "en": "Planned Parenthood - Fulton Street Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 559-488-4900",
+    "website": "https://www.plannedparenthood.org/health-center/california/fresno/93728/fulton-street-health-center-2364-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "650 N. Fulton Street, Fresno, CA 93728, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 8:30 AM - 5 PM, Wed 8 AM - 5 PM, Thu-Fri 8:30 AM - 5 PM, Sat 8 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 650 N. Fulton Street, Fresno, CA 93728, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-038",
+    "regionDistrict": "Glendora, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 34.128147,
+    "lng": -117.865149,
+    "name": {
+      "en": "Planned Parenthood - Glendora Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 626-798-0706",
+    "website": "https://www.plannedparenthood.org/health-center/california/glendora/91740/glendora-health-center-4070-90090",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "130 W Route 66 Suite 100, Glendora, CA 91740, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 8:30 AM - 4:30 PM, Wed-Thu 11 AM - 7 PM, Fri 8:30 AM - 4:30 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 130 W Route 66 Suite 100, Glendora, CA 91740, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-039",
+    "regionDistrict": "Hayward, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.674355,
+    "lng": -122.083193,
+    "name": {
+      "en": "Planned Parenthood - Hayward Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 510-300-3800",
+    "website": "https://www.plannedparenthood.org/health-center/california/hayward/94541/hayward-health-center-4150-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1032 A Street, Hayward, CA 94541, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1032 A Street, Hayward, CA 94541, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-040",
+    "regionDistrict": "Hemet, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.747894,
+    "lng": -116.953277,
+    "name": {
+      "en": "Planned Parenthood - Hemet Mimi Brien Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-743-7526",
+    "website": "https://www.plannedparenthood.org/health-center/california/hemet/92544/hemet-mimi-brien-center-3784-90110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1780 E. Florida Ave, Hemet, CA 92544, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 7:30 AM - 6 PM, Sat 7 AM - 5:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1780 E. Florida Ave, Hemet, CA 92544, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-041",
+    "regionDistrict": "Huntington Park, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.988753,
+    "lng": -118.226258,
+    "name": {
+      "en": "Planned Parenthood - Huntington Park Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-576-5544",
+    "website": "https://www.plannedparenthood.org/health-center/california/huntington-park/90255/huntington-park-health-center-3831-90070",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2550 E. Slauson Ave, Huntington Park, CA 90255, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8 AM - 5 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2550 E. Slauson Ave, Huntington Park, CA 90255, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-042",
+    "regionDistrict": "Inglewood, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.974766,
+    "lng": -118.357927,
+    "name": {
+      "en": "Planned Parenthood - Inglewood Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-576-5544",
+    "website": "https://www.plannedparenthood.org/health-center/california/inglewood/90302/inglewood-health-center-3794-90070",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "905 N. La Brea Avenue, Inglewood, CA 90302, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8 AM - 5 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 905 N. La Brea Avenue, Inglewood, CA 90302, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-043",
+    "regionDistrict": "Koreatown, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 34.05225,
+    "lng": -118.307062,
+    "name": {
+      "en": "Planned Parenthood - Koreatown Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-576-5544",
+    "website": "https://www.plannedparenthood.org/health-center/california/koreatown/90006/koreatown-health-center-3795-90070",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3224 W. Olympic Blvd, Suite 101, Koreatown, CA 90006, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8 AM - 5 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3224 W. Olympic Blvd, Suite 101, Koreatown, CA 90006, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-044",
+    "regionDistrict": "Lakewood, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.847329,
+    "lng": -118.124109,
+    "name": {
+      "en": "Planned Parenthood - Lakewood Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-576-5544",
+    "website": "https://www.plannedparenthood.org/health-center/california/lakewood/90713/lakewood-health-center-2359-90070",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "5525 Del Amo Blvd., Lakewood, CA 90713, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8 AM - 5 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 5525 Del Amo Blvd., Lakewood, CA 90713, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-045",
+    "regionDistrict": "Lawndale, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.898565,
+    "lng": -118.352992,
+    "name": {
+      "en": "Planned Parenthood - South Bay Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-576-5544",
+    "website": "https://www.plannedparenthood.org/health-center/california/lawndale/90260/centro-de-salud-south-bay-2477-90070",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "14623 Hawthorne Blvd. #300, Lawndale, CA 90260, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8 AM - 5 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 14623 Hawthorne Blvd. #300, Lawndale, CA 90260, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-046",
+    "regionDistrict": "Long Beach, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.805841,
+    "lng": -118.193329,
+    "name": {
+      "en": "Planned Parenthood - Long Beach Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-576-5544",
+    "website": "https://www.plannedparenthood.org/health-center/california/long-beach/90806/long-beach-health-center-3945-90070",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2690 Pacific Avenue, Ste. 370, Long Beach, CA 90806, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8 AM - 5 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2690 Pacific Avenue, Ste. 370, Long Beach, CA 90806, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-048",
+    "regionDistrict": "Los Angeles, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.960964,
+    "lng": -118.278113,
+    "name": {
+      "en": "Planned Parenthood - Dorothy Hecht Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-576-5544",
+    "website": "https://www.plannedparenthood.org/health-center/california/los-angeles/90003/dorothy-hecht-health-center-2465-90070",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "8520 S Broadway, Los Angeles, CA 90003, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 1:30 PM, Tue-Fri 8 AM - 5 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 8520 S Broadway, Los Angeles, CA 90003, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-049",
+    "regionDistrict": "Los Angeles, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 34.020852,
+    "lng": -118.160428,
+    "name": {
+      "en": "Planned Parenthood - East Los Angeles Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-576-5544",
+    "website": "https://www.plannedparenthood.org/health-center/california/los-angeles/90022/east-los-angeles-health-center-3375-90070",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "5068 Whittier Blvd., Los Angeles, CA 90022, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8 AM - 5 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 5068 Whittier Blvd., Los Angeles, CA 90022, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-050",
+    "regionDistrict": "Los Angeles, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 34.110934,
+    "lng": -118.190859,
+    "name": {
+      "en": "Planned Parenthood - Highland Park Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 626-798-0706",
+    "website": "https://www.plannedparenthood.org/health-center/california/los-angeles/90042/highland-park-health-center-3695-90090",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "5903 N. Figueroa Street, Los Angeles, CA 90042, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 8:30 AM - 4:30 PM, Wed-Thu 11 AM - 7 PM, Fri 8:30 AM - 4:30 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 5903 N. Figueroa Street, Los Angeles, CA 90042, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-051",
+    "regionDistrict": "Los Angeles, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 34.090168,
+    "lng": -118.291241,
+    "name": {
+      "en": "Planned Parenthood - Hollywood Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-576-5544",
+    "website": "https://www.plannedparenthood.org/health-center/california/los-angeles/90029/hollywood-health-center-2466-90070",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1014 1/2 N Vermont Ave, Los Angeles, CA 90029, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8 AM - 5 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1014 1/2 N Vermont Ave, Los Angeles, CA 90029, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-052",
+    "regionDistrict": "Los Angeles, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 34.020568,
+    "lng": -118.355621,
+    "name": {
+      "en": "Planned Parenthood - Planned Parenthood Baldwin Hills-Crenshaw"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-576-5544",
+    "website": "https://www.plannedparenthood.org/health-center/california/los-angeles/90016/planned-parenthood-baldwin-hills-crenshaw-3939-90070",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3637 S. La Brea Ave, Los Angeles, CA 90016, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8 AM - 5 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3637 S. La Brea Ave, Los Angeles, CA 90016, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-053",
+    "regionDistrict": "Los Angeles, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 34.023726,
+    "lng": -118.276017,
+    "name": {
+      "en": "Planned Parenthood - S. Mark Taper Foundation Center for Medical Training"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-576-5544",
+    "website": "https://www.plannedparenthood.org/health-center/_/3862",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "400 West 30th Street, Los Angeles, CA 90007, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8 AM - 5 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 400 West 30th Street, Los Angeles, CA 90007, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-054",
+    "regionDistrict": "Manteca, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.797723,
+    "lng": -121.203482,
+    "name": {
+      "en": "Planned Parenthood - Manteca Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 209-239-2528",
+    "website": "https://www.plannedparenthood.org/health-center/california/manteca/95336/manteca-health-center-2530-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "965 E. Yosemite Avenue Suite #2, Manteca, CA 95336, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 965 E. Yosemite Avenue Suite #2, Manteca, CA 95336, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-055",
+    "regionDistrict": "Merced, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.32027,
+    "lng": -120.475602,
+    "name": {
+      "en": "Planned Parenthood - Merced Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 209-723-7751",
+    "website": "https://www.plannedparenthood.org/health-center/california/merced/95348/merced-health-center-2526-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3166 Collins Dr., Merced, CA 95348, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3166 Collins Dr., Merced, CA 95348, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-056",
+    "regionDistrict": "Mission Viejo, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.601062,
+    "lng": -117.673864,
+    "name": {
+      "en": "Planned Parenthood - Mission Viejo Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 714-922-4100",
+    "website": "https://www.plannedparenthood.org/health-center/california/mission-viejo/92691/mission-viejo-health-center-2288-90160",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "26137 La Paz Rd., #200, Mission Viejo, CA 92691, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 7 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 26137 La Paz Rd., #200, Mission Viejo, CA 92691, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-057",
+    "regionDistrict": "Modesto, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.664828,
+    "lng": -120.994421,
+    "name": {
+      "en": "Planned Parenthood - Modesto Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 209-579-2300",
+    "website": "https://www.plannedparenthood.org/health-center/california/modesto/95350/modesto-health-center-2527-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1431 McHenry Avenue, Suite 100, Modesto, CA 95350, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1431 McHenry Avenue, Suite 100, Modesto, CA 95350, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-058",
+    "regionDistrict": "Moreno Valley, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.932081,
+    "lng": -117.25987,
+    "name": {
+      "en": "Planned Parenthood - Moreno Valley Adrian Family Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-743-7526",
+    "website": "https://www.plannedparenthood.org/health-center/california/moreno-valley/92553/moreno-valley-adrian-family-health-center-2188-90110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "23100 Eucalyptus Avenue, Ste. D., Moreno Valley, CA 92553, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 7:30 AM - 6 PM, Sat 7 AM - 5:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 23100 Eucalyptus Avenue, Ste. D., Moreno Valley, CA 92553, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-059",
+    "regionDistrict": "Mountain View, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.403326,
+    "lng": -122.106374,
+    "name": {
+      "en": "Planned Parenthood - Mountain View Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 650-948-0807",
+    "website": "https://www.plannedparenthood.org/health-center/california/mountain-view/94040/mountain-view-health-center-2310-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2500 California Street, Mountain View, CA 94040, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2500 California Street, Mountain View, CA 94040, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-060",
+    "regionDistrict": "Murrieta, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.568369,
+    "lng": -117.182078,
+    "name": {
+      "en": "Planned Parenthood - Murrieta Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-743-7526",
+    "website": "https://www.plannedparenthood.org/health-center/california/murrieta/92562/murrieta-health-center-10002-90110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "25130 Hancock Avenue, Suite 100, Murrieta, CA 92562, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue-Thu 7:30 AM - 6 PM, Sat 7 AM - 5:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 25130 Hancock Avenue, Suite 100, Murrieta, CA 92562, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-061",
+    "regionDistrict": "Napa, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.322995,
+    "lng": -122.29485,
+    "name": {
+      "en": "Planned Parenthood - Napa Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 707-252-8050",
+    "website": "https://www.plannedparenthood.org/health-center/california/napa/94558/napa-health-center-2702-90200",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "935 Trancas Street Unit 4D, Napa, CA 94558, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8:30 AM - 5 PM, Tue 11:30 AM - 8 PM, Wed-Fri 8:30 AM - 5 PM, Sat 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 935 Trancas Street Unit 4D, Napa, CA 94558, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-062",
+    "regionDistrict": "North Highlands, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.670507,
+    "lng": -121.382373,
+    "name": {
+      "en": "Planned Parenthood - North Highlands Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 916-332-5715",
+    "website": "https://www.plannedparenthood.org/health-center/california/north-highlands/95660/north-highlands-health-center-2201-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "5700 Watt Ave., North Highlands, CA 95660, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 8:30 AM - 5 PM, Fri 8 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 5700 Watt Ave., North Highlands, CA 95660, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-063",
+    "regionDistrict": "Oakland, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.804392,
+    "lng": -122.270953,
+    "name": {
+      "en": "Planned Parenthood - Oakland Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 877-855-7526",
+    "website": "https://www.plannedparenthood.org/health-center/california/oakland/94612/oakland-health-center-21934-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1400 Broadway, Oakland, CA 94612, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8 AM - 5 PM, Sat 8 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1400 Broadway, Oakland, CA 94612, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-064",
+    "regionDistrict": "Orange, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.77687,
+    "lng": -117.836437,
+    "name": {
+      "en": "Planned Parenthood - Orange Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 714-922-4100",
+    "website": "https://www.plannedparenthood.org/health-center/california/orange/92866/orange-health-center-3264-90160",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "700 S. Tustin St., Orange, CA 92866, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Sat 6:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 700 S. Tustin St., Orange, CA 92866, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-065",
+    "regionDistrict": "Oxnard, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 34.176084,
+    "lng": -119.18172,
+    "name": {
+      "en": "Planned Parenthood - Oxnard Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-898-3806",
+    "website": "https://www.plannedparenthood.org/health-center/california/oxnard/93033/oxnard-health-center-2842-90170",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2651 South C St Suite 100, Oxnard, CA 93033, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 6 PM, Tue-Wed 8 AM - 5 PM, Thu 10 AM - 7 PM, Fri-Sat 8 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2651 South C St Suite 100, Oxnard, CA 93033, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-066",
+    "regionDistrict": "Palmdale, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 34.580656,
+    "lng": -118.11974,
+    "name": {
+      "en": "Planned Parenthood - Antelope Valley Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-576-5544",
+    "website": "https://www.plannedparenthood.org/health-center/california/palmdale/93550/antelope-valley-health-center-4054-90070",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "533 E. Palmdale Boulevard, Ste. A1, Palmdale, CA 93550, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8 AM - 5 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 533 E. Palmdale Boulevard, Ste. A1, Palmdale, CA 93550, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-067",
+    "regionDistrict": "Pasadena, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 34.156756,
+    "lng": -118.132126,
+    "name": {
+      "en": "Planned Parenthood - Pasadena Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 626-798-0706",
+    "website": "https://www.plannedparenthood.org/health-center/california/pasadena/91101/pasadena-health-center-3265-90090",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "620 N. Lake Avenue, Pasadena, CA 91101, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 8:30 AM - 4:30 PM, Wed-Thu 11 AM - 7 PM, Fri 8:30 AM - 4:30 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 620 N. Lake Avenue, Pasadena, CA 91101, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-068",
+    "regionDistrict": "Pomona, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 34.073586,
+    "lng": -117.75183,
+    "name": {
+      "en": "Planned Parenthood - Pomona Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-576-5544",
+    "website": "https://www.plannedparenthood.org/health-center/california/pomona/91767/pomona-health-center-2208-90070",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1550 N Garey Avenue, Pomona, CA 91767, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 8 AM - 5 PM, Fri 8 AM - 1:30 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1550 N Garey Avenue, Pomona, CA 91767, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-069",
+    "regionDistrict": "Rancho Mirage, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.743704,
+    "lng": -116.412801,
+    "name": {
+      "en": "Planned Parenthood - Rancho Mirage Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-743-7526",
+    "website": "https://www.plannedparenthood.org/health-center/california/rancho-mirage/92270/rancho-mirage-health-center-2325-90110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "71777 San Jacinto Drive, Suite 202, Rancho Mirage, CA 92270, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 7:30 AM - 6 PM, Wed 7:30 AM - 4 PM, Thu 7:30 AM - 6 PM, Sat 7 AM - 5:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 71777 San Jacinto Drive, Suite 202, Rancho Mirage, CA 92270, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-070",
+    "regionDistrict": "Redding, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.564497,
+    "lng": -122.362365,
+    "name": {
+      "en": "Planned Parenthood - Redding Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 530-351-7100",
+    "website": "https://www.plannedparenthood.org/health-center/california/redding/96002/redding-health-center-2376-90200",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2935 Bechelli Lane, Suite A & C, Redding, CA 96002, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11:30 AM - 8 PM, Tue-Fri 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2935 Bechelli Lane, Suite A & C, Redding, CA 96002, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-071",
+    "regionDistrict": "Redwood City, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.469278,
+    "lng": -122.211294,
+    "name": {
+      "en": "Planned Parenthood - Redwood City Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 650-503-7810",
+    "website": "https://www.plannedparenthood.org/health-center/california/redwood-city/94061/redwood-city-health-center-4129-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2907 El Camino Real, Redwood City, CA 94061, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8:30 AM - 5 PM, Sat 8 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2907 El Camino Real, Redwood City, CA 94061, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-072",
+    "regionDistrict": "Richmond, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.977594,
+    "lng": -122.329231,
+    "name": {
+      "en": "Planned Parenthood - Hilltop-Richmond Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 510-222-5290",
+    "website": "https://www.plannedparenthood.org/health-center/california/richmond/94806/hilltop-richmond-health-center-2791-90200",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2970 Hilltop Mall Road #307, Richmond, CA 94806, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11:30 AM - 8 PM, Tue-Wed 8:30 AM - 5 PM, Thu 8:30 AM - 8 PM, Fri 8:30 AM - 5 PM, Sat 8:30 AM - 3:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2970 Hilltop Mall Road #307, Richmond, CA 94806, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-073",
+    "regionDistrict": "Riverside, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.946624,
+    "lng": -117.399159,
+    "name": {
+      "en": "Planned Parenthood - Riverside Flaster Family Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-743-7526",
+    "website": "https://www.plannedparenthood.org/health-center/california/riverside/92506/riverside-flaster-family-center-2187-90110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3772 Tibbetts Street, Riverside, CA 92506, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 7:30 AM - 6 PM, Sat 7 AM - 5:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3772 Tibbetts Street, Riverside, CA 92506, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-074",
+    "regionDistrict": "Roseville, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.734533,
+    "lng": -121.27039,
+    "name": {
+      "en": "Planned Parenthood - Roseville Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 916-781-3310",
+    "website": "https://www.plannedparenthood.org/health-center/california/roseville/95661/roseville-health-center-2197-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "729 Sunrise Ave. Suite 900, Roseville, CA 95661, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 729 Sunrise Ave. Suite 900, Roseville, CA 95661, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-075",
+    "regionDistrict": "Sacramento, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.581849,
+    "lng": -121.463846,
+    "name": {
+      "en": "Planned Parenthood - B Street Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 916-446-6921",
+    "website": "https://www.plannedparenthood.org/health-center/california/sacramento/95816/b-street-health-center-2200-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "201 29th Street, Ste. B, Sacramento, CA 95816, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 8:30 AM - 5 PM, Wed-Thu 8 AM - 5 PM, Fri 8:30 AM - 5 PM, Sat 8 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 201 29th Street, Ste. B, Sacramento, CA 95816, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-076",
+    "regionDistrict": "Sacramento, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.578857,
+    "lng": -121.494069,
+    "name": {
+      "en": "Planned Parenthood - Capitol Plaza Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 916-444-7966",
+    "website": "https://www.plannedparenthood.org/health-center/california/sacramento/95814/capitol-plaza-health-center-2199-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1125 10th Street, Sacramento, CA 95814, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1125 10th Street, Sacramento, CA 95814, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-077",
+    "regionDistrict": "Sacramento, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.526298,
+    "lng": -121.471417,
+    "name": {
+      "en": "Planned Parenthood - Fruitridge Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 916-452-7305",
+    "website": "https://www.plannedparenthood.org/health-center/california/sacramento/95820/fruitridge-health-center-2198-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "5385 Franklin Blvd., Suite A-D, Sacramento, CA 95820, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 5385 Franklin Blvd., Suite A-D, Sacramento, CA 95820, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-078",
+    "regionDistrict": "Salinas, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 36.682608,
+    "lng": -121.652817,
+    "name": {
+      "en": "Planned Parenthood - Salinas Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 831-758-8261",
+    "website": "https://www.plannedparenthood.org/health-center/california/salinas/93901/salinas-health-center-2228-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "316 N. Main Street, Salinas, CA 93901, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 316 N. Main Street, Salinas, CA 93901, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-079",
+    "regionDistrict": "San Bernardino, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 34.067794,
+    "lng": -117.285645,
+    "name": {
+      "en": "Planned Parenthood - San Bernardino Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 714-922-4100",
+    "website": "https://www.plannedparenthood.org/health-center/california/san-bernardino/92408/san-bernardino-health-center-2282-90160",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1873 S. Commercenter Dr. W., San Bernardino, CA 92408, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 7 AM - 6 PM, Fri-Sun 6:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1873 S. Commercenter Dr. W., San Bernardino, CA 92408, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-080",
+    "regionDistrict": "San Diego, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 32.76033,
+    "lng": -117.066578,
+    "name": {
+      "en": "Planned Parenthood - College Avenue Sarah Weddington Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-743-7526",
+    "website": "https://www.plannedparenthood.org/health-center/california/san-diego/92115/college-avenue-sarah-weddington-center-2324-90110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "4575 College Ave, San Diego, CA 92115, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 4:30 PM, Tue 9 AM - 5:30 PM, Wed 8 AM - 4:30 PM, Thu 9 AM - 5:30 PM, Sat 7:30 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 4575 College Ave, San Diego, CA 92115, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-081",
+    "regionDistrict": "San Diego, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 32.706058,
+    "lng": -117.086018,
+    "name": {
+      "en": "Planned Parenthood - Euclid Avenue Francis Torbert Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-743-7526",
+    "website": "https://www.plannedparenthood.org/health-center/california/san-diego/92114/euclid-avenue-francis-torbert-center-2334-90110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "220 Euclid Ave, Suite 30, San Diego, CA 92114, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 4:30 PM, Tue 9 AM - 5:30 PM, Wed 8 AM - 4:30 PM, Thu 9 AM - 5:30 PM, Sat 7:30 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 220 Euclid Ave, Suite 30, San Diego, CA 92114, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-082",
+    "regionDistrict": "San Diego, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 32.726452,
+    "lng": -117.163608,
+    "name": {
+      "en": "Planned Parenthood - First Avenue Michelle Wagner Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-743-7526",
+    "website": "https://www.plannedparenthood.org/health-center/california/san-diego/92101/first-avenue-michelle-wagner-center-4036-90110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2017 First Avenue, San Diego, CA 92101, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 7:30 AM - 6 PM, Sat 7 AM - 5:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2017 First Avenue, San Diego, CA 92101, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-083",
+    "regionDistrict": "San Diego, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 32.834287,
+    "lng": -117.164958,
+    "name": {
+      "en": "Planned Parenthood - Kearny Mesa Joan & Irwin Jacobs Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-743-7526",
+    "website": "https://www.plannedparenthood.org/health-center/california/san-diego/92111/kearny-mesa-joan-irwin-jacobs-center-2332-90110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "7035 Convoy Ct., San Diego, CA 92111, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 4:30 PM, Tue 9 AM - 5:30 PM, Wed 8 AM - 4:30 PM, Thu 9 AM - 5:30 PM, Sat 7:30 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 7035 Convoy Ct., San Diego, CA 92111, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-084",
+    "regionDistrict": "San Diego, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 32.914737,
+    "lng": -117.14288,
+    "name": {
+      "en": "Planned Parenthood - Mira Mesa Corton/ Eibl Family Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-743-7526",
+    "website": "https://www.plannedparenthood.org/health-center/california/san-diego/92126/mira-mesa-corton-eibl-family-center-2333-90110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "10717 Camino Ruiz Suite #258, San Diego, CA 92126, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 4:30 PM, Tue 9 AM - 5:30 PM, Wed 8 AM - 4:30 PM, Thu 9 AM - 5:30 PM, Sat 7:30 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 10717 Camino Ruiz Suite #258, San Diego, CA 92126, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-085",
+    "regionDistrict": "San Francisco, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.788649,
+    "lng": -122.422614,
+    "name": {
+      "en": "Planned Parenthood - San Francisco Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 415-821-1282",
+    "website": "https://www.plannedparenthood.org/health-center/california/san-francisco/94109/san-francisco-health-center-3997-90200",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1522 Bush Street, San Francisco, CA 94109, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11:30 AM - 7 PM, Tue 8:30 AM - 7 PM, Wed-Fri 8:30 AM - 5 PM, Sat 8:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1522 Bush Street, San Francisco, CA 94109, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-086",
+    "regionDistrict": "San Jose, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.253823,
+    "lng": -121.860651,
+    "name": {
+      "en": "Planned Parenthood - Blossom Hill Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 408-281-9777",
+    "website": "https://www.plannedparenthood.org/health-center/california/san-jose/95123/blossom-hill-health-center-3230-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "5440 Thornwood Drive, Suite G, San Jose, CA 95123, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 5440 Thornwood Drive, Suite G, San Jose, CA 95123, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-087",
+    "regionDistrict": "San Jose, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.36654,
+    "lng": -121.827444,
+    "name": {
+      "en": "Planned Parenthood - Eastside Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 408-729-7600",
+    "website": "https://www.plannedparenthood.org/health-center/california/san-jose/95127/eastside-health-center-2435-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3131 Alum Rock Avenue, San Jose, CA 95127, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3131 Alum Rock Avenue, San Jose, CA 95127, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-088",
+    "regionDistrict": "San Jose, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.321074,
+    "lng": -121.825887,
+    "name": {
+      "en": "Planned Parenthood - Mar Monte Community Clinic"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 408-274-7100",
+    "website": "https://www.plannedparenthood.org/health-center/california/san-jose/95122/mar-monte-community-clinic-2437-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1694 Tully Road Suite 40, San Jose, CA 95122, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1694 Tully Road Suite 40, San Jose, CA 95122, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-089",
+    "regionDistrict": "San Jose, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.337044,
+    "lng": -121.919685,
+    "name": {
+      "en": "Planned Parenthood - San Jose Central Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 408-287-7526",
+    "website": "https://www.plannedparenthood.org/health-center/california/san-jose/95126/san-jose-central-health-center-3263-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1691 The Alameda, San Jose, CA 95126, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8:30 AM - 5 PM, Tue 8 AM - 5 PM, Wed 8:30 AM - 5 PM, Thu 8 AM - 5 PM, Fri 8:30 AM - 5 PM, Sat 8 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1691 The Alameda, San Jose, CA 95126, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-090",
+    "regionDistrict": "San Luis Obispo, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 35.276868,
+    "lng": -120.661745,
+    "name": {
+      "en": "Planned Parenthood - San Luis Obispo Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-898-3806",
+    "website": "https://www.plannedparenthood.org/health-center/california/san-luis-obispo/93401/san-luis-obispo-health-center-2252-90170",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "743 Pismo Street, San Luis Obispo, CA 93401, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 6 PM, Tue-Sat 8 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 743 Pismo Street, San Luis Obispo, CA 93401, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-091",
+    "regionDistrict": "San Rafael, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.974362,
+    "lng": -122.538334,
+    "name": {
+      "en": "Planned Parenthood - San Rafael Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 415-459-4907",
+    "website": "https://www.plannedparenthood.org/health-center/california/san-rafael/94901/san-rafael-health-center-4114-90200",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2 H Street, San Rafael, CA 94901, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 8:30 AM - 5 PM, Wed 11:30 AM - 8 PM, Thu-Fri 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2 H Street, San Rafael, CA 94901, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-092",
+    "regionDistrict": "San Ramon, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.773754,
+    "lng": -121.990509,
+    "name": {
+      "en": "Planned Parenthood - San Ramon Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 925-838-2108",
+    "website": "https://www.plannedparenthood.org/health-center/california/san-ramon/94583/san-ramon-health-center-2572-90200",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "200 Porter Drive, Suite 200, San Ramon, CA 94583, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11:30 AM - 8 PM, Tue-Fri 8:30 AM - 5 PM, Sat 8 AM - 1:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 200 Porter Drive, Suite 200, San Ramon, CA 94583, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-093",
+    "regionDistrict": "Santa Ana, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.760275,
+    "lng": -117.847795,
+    "name": {
+      "en": "Planned Parenthood - Santa Ana Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 714-922-4100",
+    "website": "https://www.plannedparenthood.org/health-center/california/santa-ana/92705/santa-ana-health-center-2287-90160",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1421 E. 17th St., Santa Ana, CA 92705, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 7 AM - 6 PM, Fri-Sun 6:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1421 E. 17th St., Santa Ana, CA 92705, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-094",
+    "regionDistrict": "Santa Barbara, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 34.420973,
+    "lng": -119.692314,
+    "name": {
+      "en": "Planned Parenthood - Santa Barbara Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-898-3806",
+    "website": "https://www.plannedparenthood.org/health-center/california/santa-barbara/93101/santa-barbara-health-center-3268-90170",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "518 Garden Street, Santa Barbara, CA 93101, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10 AM - 7 PM, Tue 8 AM - 5 PM, Wed 8:30 AM - 5:30 PM, Thu 7:30 AM - 4:30 PM, Fri-Sat 8 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 518 Garden Street, Santa Barbara, CA 93101, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-095",
+    "regionDistrict": "Santa Maria, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 34.954554,
+    "lng": -120.429909,
+    "name": {
+      "en": "Planned Parenthood - Santa Maria Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-898-3806",
+    "website": "https://www.plannedparenthood.org/health-center/california/santa-maria/93454/santa-maria-health-center-2250-90170",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "501 E Chapel Street, Santa Maria, CA 93454, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 8 AM - 5 PM, Wed 11 AM - 8 PM, Thu-Sat 8 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 501 E Chapel Street, Santa Maria, CA 93454, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-096",
+    "regionDistrict": "Santa Monica, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 34.016453,
+    "lng": -118.497569,
+    "name": {
+      "en": "Planned Parenthood - Santa Monica Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-576-5544",
+    "website": "https://www.plannedparenthood.org/health-center/california/santa-monica/90401/santa-monica-health-center-2476-90070",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1316 3rd Street Promenade #201, Santa Monica, CA 90401, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8 AM - 5 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1316 3rd Street Promenade #201, Santa Monica, CA 90401, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-097",
+    "regionDistrict": "Santa Rosa, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.440923,
+    "lng": -122.699718,
+    "name": {
+      "en": "Planned Parenthood - Santa Rosa Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 707-527-7656",
+    "website": "https://www.plannedparenthood.org/health-center/california/santa-rosa/95405/santa-rosa-health-center-3990-90200",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1140 Sonoma Avenue Building 3, Santa Rosa, CA 95405, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11:30 AM - 8 PM, Tue 8:30 AM - 5 PM, Wed 8 AM - 4:30 PM, Thu-Sat 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1140 Sonoma Avenue Building 3, Santa Rosa, CA 95405, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-098",
+    "regionDistrict": "Seaside, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 36.602711,
+    "lng": -121.849637,
+    "name": {
+      "en": "Planned Parenthood - Seaside Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 831-394-1691",
+    "website": "https://www.plannedparenthood.org/health-center/california/seaside/93955/seaside-health-center-2233-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "625 Hilby Ave., Seaside, CA 93955, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 8:30 AM - 5:30 PM, Fri 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 625 Hilby Ave., Seaside, CA 93955, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-099",
+    "regionDistrict": "Stockton, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.963225,
+    "lng": -121.271713,
+    "name": {
+      "en": "Planned Parenthood - Eastland Plaza Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 209-466-2081",
+    "website": "https://www.plannedparenthood.org/health-center/california/stockton/95205/eastland-plaza-health-center-2529-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "678 N Wilson Way #G, Stockton, CA 95205, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 678 N Wilson Way #G, Stockton, CA 95205, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-100",
+    "regionDistrict": "Stockton, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.989118,
+    "lng": -121.315356,
+    "name": {
+      "en": "Planned Parenthood - North Stockton Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 209-477-4103",
+    "website": "https://www.plannedparenthood.org/health-center/california/stockton/95207/north-stockton-health-center-2528-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "4555 Precissi Lane, Stockton, CA 95207, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8:30 AM - 5 PM, Tue 8 AM - 5 PM, Wed-Fri 8:30 AM - 5 PM, Sat 8 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 4555 Precissi Lane, Stockton, CA 95207, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-101",
+    "regionDistrict": "Thousand Oaks, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 34.184832,
+    "lng": -118.906878,
+    "name": {
+      "en": "Planned Parenthood - Thousand Oaks Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-898-3806",
+    "website": "https://www.plannedparenthood.org/health-center/california/thousand-oaks/91320/thousand-oaks-health-center-3851-90170",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1200 W Hillcrest, Thousand Oaks, CA 91320, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 5 PM, Tue 9 AM - 6 PM, Wed 10 AM - 7 PM, Thu-Sat 8 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1200 W Hillcrest, Thousand Oaks, CA 91320, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-102",
+    "regionDistrict": "Tracy, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.74475,
+    "lng": -121.435341,
+    "name": {
+      "en": "Planned Parenthood - Tracy Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 209-835-8910",
+    "website": "https://www.plannedparenthood.org/health-center/california/tracy/95376/tracy-health-center-3856-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1441 N. Tracy Blvd., Tracy, CA 95376, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1441 N. Tracy Blvd., Tracy, CA 95376, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-103",
+    "regionDistrict": "Ukiah, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.135471,
+    "lng": -123.208781,
+    "name": {
+      "en": "Planned Parenthood - Ukiah Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 707-462-4303",
+    "website": "https://www.plannedparenthood.org/health-center/california/ukiah/95482/centro-de-salud-ukiah-4034-90200",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "242-A Hospital Drive, Ukiah, CA 95482, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 242-A Hospital Drive, Ukiah, CA 95482, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-104",
+    "regionDistrict": "Upland, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 34.106292,
+    "lng": -117.663607,
+    "name": {
+      "en": "Planned Parenthood - Upland Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 714-922-4100",
+    "website": "https://www.plannedparenthood.org/health-center/california/upland/91786/upland-health-center-2283-90160",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "918 W. Foothill Blvd., #A, Upland, CA 91786, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 7 AM - 6 PM, Fri-Sun 6:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 918 W. Foothill Blvd., #A, Upland, CA 91786, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-105",
+    "regionDistrict": "Vallejo, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.099692,
+    "lng": -122.258789,
+    "name": {
+      "en": "Planned Parenthood - Vallejo Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 707-643-4545",
+    "website": "https://www.plannedparenthood.org/health-center/california/vallejo/94590/vallejo-health-center-2699-90200",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "303 Sacramento Street, Vallejo, CA 94590, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10:30 AM - 7 PM, Tue-Fri 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 303 Sacramento Street, Vallejo, CA 94590, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-106",
+    "regionDistrict": "Van Nuys, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 34.199489,
+    "lng": -118.448006,
+    "name": {
+      "en": "Planned Parenthood - Van Nuys Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-576-5544",
+    "website": "https://www.plannedparenthood.org/health-center/california/van-nuys/91405/van-nuys-health-center-2234-90070",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "7100 Van Nuys Blvd. #108, Van Nuys, CA 91405, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 8 AM - 5 PM, Wed 8 AM - 1:30 PM, Thu-Fri 8 AM - 5 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 7100 Van Nuys Blvd. #108, Van Nuys, CA 91405, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-107",
+    "regionDistrict": "Ventura, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 34.259484,
+    "lng": -119.217907,
+    "name": {
+      "en": "Planned Parenthood - Ventura Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-898-3806",
+    "website": "https://www.plannedparenthood.org/health-center/california/ventura/93003/ventura-health-center-2251-90170",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "5400 Ralston Street, Ventura, CA 93003, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 6 PM, Tue 8 AM - 5 PM, Wed 7:30 AM - 4:30 PM, Thu 10 AM - 7 PM, Fri-Sat 8 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 5400 Ralston Street, Ventura, CA 93003, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-108",
+    "regionDistrict": "Victorville, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 34.506661,
+    "lng": -117.323772,
+    "name": {
+      "en": "Planned Parenthood - Victorville Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 714-922-4100",
+    "website": "https://www.plannedparenthood.org/health-center/california/victorville/92392/victorville-health-center-4082-90160",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "15403 Park Ave. E., Victorville, CA 92392, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 7 AM - 6 PM, Fri-Sun 6:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 15403 Park Ave. E., Victorville, CA 92392, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-109",
+    "regionDistrict": "Visalia, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 36.331717,
+    "lng": -119.300189,
+    "name": {
+      "en": "Planned Parenthood - Visalia Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 877-855-7526",
+    "website": "https://www.plannedparenthood.org/health-center/california/visalia/93291/visalia-health-center-4021-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "211 N. Stevenson Street, Visalia, CA 93291, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 211 N. Stevenson Street, Visalia, CA 93291, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-110",
+    "regionDistrict": "Vista, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.183784,
+    "lng": -117.283787,
+    "name": {
+      "en": "Planned Parenthood - Vista Isabella Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-743-7526",
+    "website": "https://www.plannedparenthood.org/health-center/california/vista/92081/vista-isabella-center-4186-90110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1964 Via Centre, Vista, CA 92081, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 4:30 PM, Tue 9 AM - 5:30 PM, Wed 8 AM - 4:30 PM, Thu 9 AM - 5:30 PM, Sat 7:30 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1964 Via Centre, Vista, CA 92081, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-111",
+    "regionDistrict": "Walnut Creek, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.897068,
+    "lng": -122.070055,
+    "name": {
+      "en": "Planned Parenthood - Walnut Creek Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 925-935-3010",
+    "website": "https://www.plannedparenthood.org/health-center/california/walnut-creek/94596/walnut-creek-health-center-2571-90200",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1357 Oakland Blvd., Walnut Creek, CA 94596, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11:30 AM - 8 PM, Tue 8 AM - 4:30 PM, Wed 11:30 AM - 8 PM, Thu 8:30 AM - 5 PM, Fri 8 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1357 Oakland Blvd., Walnut Creek, CA 94596, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-112",
+    "regionDistrict": "Watsonville, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 36.93027,
+    "lng": -121.776341,
+    "name": {
+      "en": "Planned Parenthood - Watsonville Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 831-724-7525",
+    "website": "https://www.plannedparenthood.org/health-center/california/watsonville/95076/watsonville-health-center-2229-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "398 South Green Valley Road, Watsonville, CA 95076, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8:30 AM - 5 PM, Sat 8 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 398 South Green Valley Road, Watsonville, CA 95076, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-113",
+    "regionDistrict": "West Hollywood, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 34.086775,
+    "lng": -118.379971,
+    "name": {
+      "en": "Planned Parenthood - West Hollywood Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-576-5544",
+    "website": "https://www.plannedparenthood.org/health-center/california/west-hollywood/90069/centro-de-salud-west-hollywood-4187-90070",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "869 Westbourne Dr., West Hollywood, CA 90069, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 5 PM, Tue 8 AM - 2 PM, Wed-Fri 8 AM - 1:30 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 869 Westbourne Dr., West Hollywood, CA 90069, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-114",
+    "regionDistrict": "Westminster, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.752776,
+    "lng": -117.988966,
+    "name": {
+      "en": "Planned Parenthood - Westminster Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 714-922-4100",
+    "website": "https://www.plannedparenthood.org/health-center/california/westminster/92683/westminster-health-center-2285-90160",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "14372 Beach Blvd., Westminster, CA 92683, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 7 AM - 6 PM, Fri 7 AM - 5 PM, Sat-Sun 6:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 14372 Beach Blvd., Westminster, CA 92683, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-115",
+    "regionDistrict": "Whittier, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.972052,
+    "lng": -118.037671,
+    "name": {
+      "en": "Planned Parenthood - Judith and Steaven Jones Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-576-5544",
+    "website": "https://www.plannedparenthood.org/health-center/california/whittier/90602/judith-and-steaven-jones-health-center-2358-90070",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "7655 Greenleaf Ave, Whittier, CA 90602, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 5 PM, Tue 8 AM - 1:30 PM, Wed-Fri 8 AM - 5 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 7655 Greenleaf Ave, Whittier, CA 90602, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-116",
+    "regionDistrict": "Woodland, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.67504,
+    "lng": -121.794083,
+    "name": {
+      "en": "Planned Parenthood - Woodland Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 530-662-4646",
+    "website": "https://www.plannedparenthood.org/health-center/california/woodland/95695/woodland-health-center-2375-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "520 Cottonwood Street Suite 10, Woodland, CA 95695, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 520 Cottonwood Street Suite 10, Woodland, CA 95695, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-california-117",
+    "regionDistrict": "Yuba City, California, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.142621,
+    "lng": -121.614921,
+    "name": {
+      "en": "Planned Parenthood - Yuba City Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 530-674-2603",
+    "website": "https://www.plannedparenthood.org/health-center/california/yuba-city/95912/yuba-city-health-center-2374-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "347 Alturas Street, Yuba City, CA 95912, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 347 Alturas Street, Yuba City, CA 95912, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-colorado-118",
+    "regionDistrict": "Arvada, Colorado, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.836053,
+    "lng": -105.083816,
+    "name": {
+      "en": "Planned Parenthood - Arvada Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 303-425-6624",
+    "website": "https://www.plannedparenthood.org/health-center/colorado/arvada/80003/arvada-health-center-2487-90210",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "7735 Wadsworth Boulevard #D, Arvada, CO 80003, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 9 AM - 6 PM, Wed 8 AM - 5 PM, Thu 9 AM - 6 PM, Fri 8 AM - 5 PM, Sat 9 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 7735 Wadsworth Boulevard #D, Arvada, CO 80003, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-colorado-119",
+    "regionDistrict": "Boulder, Colorado, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.015656,
+    "lng": -105.261359,
+    "name": {
+      "en": "Planned Parenthood - Boulder Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 303-447-1040",
+    "website": "https://www.plannedparenthood.org/health-center/colorado/boulder/80302/boulder-health-center-2488-90210",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2525 Arapahoe Ave, Suite C-200, Boulder, CO 80302, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 4 PM, Tue 9 AM - 5 PM, Wed 9 AM - 6 PM, Thu-Fri 8 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2525 Arapahoe Ave, Suite C-200, Boulder, CO 80302, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-colorado-120",
+    "regionDistrict": "Colorado Springs, Colorado, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.880894,
+    "lng": -104.848948,
+    "name": {
+      "en": "Planned Parenthood - Colorado Springs Westside Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 719-475-7162",
+    "website": "https://www.plannedparenthood.org/health-center/colorado/colorado-springs/80907/colorado-springs-westside-health-center-3967-90210",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3480 Centennial Blvd., Colorado Springs, CO 80907, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8 AM - 4:30 PM, Sat 8 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3480 Centennial Blvd., Colorado Springs, CO 80907, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-colorado-121",
+    "regionDistrict": "Cortez, Colorado, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.349899,
+    "lng": -108.586285,
+    "name": {
+      "en": "Planned Parenthood - Cortez Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 970-565-7011",
+    "website": "https://www.plannedparenthood.org/health-center/colorado/cortez/81321/cortez-health-center-2169-90210",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "20 West North Street, Cortez, CO 81321, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Thu-Fri 8 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 20 West North Street, Cortez, CO 81321, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-colorado-122",
+    "regionDistrict": "Denver, Colorado, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.738588,
+    "lng": -104.975764,
+    "name": {
+      "en": "Planned Parenthood - Denver Central Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 303-832-5069",
+    "website": "https://www.plannedparenthood.org/health-center/colorado/denver/80218/denver-central-health-center-2484-90210",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "921 E 14th Ave, Denver, CO 80218, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 6 PM, Tue 8 AM - 5:30 PM, Wed 8:30 AM - 6 PM, Thu 8 AM - 3:30 PM, Fri 8:30 AM - 3:30 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 921 E 14th Ave, Denver, CO 80218, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-colorado-123",
+    "regionDistrict": "Denver, Colorado, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.769818,
+    "lng": -104.904925,
+    "name": {
+      "en": "Planned Parenthood - Park Hill Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 303-321-2458",
+    "website": "https://www.plannedparenthood.org/health-center/colorado/denver/80207/park-hill-health-center-3543-90210",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "7155 E 38th Ave, Denver, CO 80207, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8 AM - 4:30 PM, Sat 8 AM - 1:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 7155 E 38th Ave, Denver, CO 80207, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-colorado-124",
+    "regionDistrict": "Durango, Colorado, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.246965,
+    "lng": -107.876099,
+    "name": {
+      "en": "Planned Parenthood - Durango Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 970-247-3002",
+    "website": "https://www.plannedparenthood.org/health-center/colorado/durango/81303/durango-health-center-2174-90210",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "46 Suttle St, Durango, CO 81303, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 8 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 46 Suttle St, Durango, CO 81303, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-colorado-125",
+    "regionDistrict": "Fort Collins, Colorado, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.57539,
+    "lng": -105.096474,
+    "name": {
+      "en": "Planned Parenthood - Fort Collins Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 970-493-0281",
+    "website": "https://www.plannedparenthood.org/health-center/colorado/fort-collins/80521/fort-collins-health-center-4087-90210",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "825 South Shields St, Fort Collins, CO 80521, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8 AM - 4:30 PM, Sat 8 AM - 1:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 825 South Shields St, Fort Collins, CO 80521, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-colorado-126",
+    "regionDistrict": "Glenwood Springs, Colorado, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.561967,
+    "lng": -107.365181,
+    "name": {
+      "en": "Planned Parenthood - Glenwood Springs Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 970-945-8631",
+    "website": "https://www.plannedparenthood.org/health-center/colorado/glenwood-springs/81601/glenwood-springs-health-center-2172-90210",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "50923 Hwy 6 & 24, Glenwood Springs, CO 81601, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Wed 9 AM - 4 PM, Thu 11 AM - 6 PM, Fri 9 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment, Sexual and Reproductive Concerns",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 50923 Hwy 6 & 24, Glenwood Springs, CO 81601, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-colorado-127",
+    "regionDistrict": "Greeley, Colorado, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.42291,
+    "lng": -104.734421,
+    "name": {
+      "en": "Planned Parenthood - Greeley Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 970-352-4762",
+    "website": "https://www.plannedparenthood.org/health-center/colorado/greeley/80634/centro-de-salud-greeley-2173-90210",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3487B W 10th Street, Greeley, CO 80634, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 4 PM, Tue 11 AM - 6 PM, Wed 9 AM - 4 PM, Thu 11 AM - 6 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3487B W 10th Street, Greeley, CO 80634, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-colorado-128",
+    "regionDistrict": "Greenwood Village, Colorado, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.610554,
+    "lng": -104.886738,
+    "name": {
+      "en": "Planned Parenthood - South Metro"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "",
+    "website": "https://www.plannedparenthood.org/health-center/colorado/greenwood-village/80111/south-metro-21937-90210",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "8765 E Orchard Rd Ste 702, Greenwood Village, CO 80111, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 5 PM, Tue-Thu 8 AM - 7 PM, Fri 8 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 8765 E Orchard Rd Ste 702, Greenwood Village, CO 80111, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-colorado-129",
+    "regionDistrict": "Salida, Colorado, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.535201,
+    "lng": -105.98975,
+    "name": {
+      "en": "Planned Parenthood - Salida Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 719-539-7291",
+    "website": "https://www.plannedparenthood.org/health-center/colorado/salida/81201/salida-health-center-2277-90210",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "248 E 1st St, Salida, CO 81201, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Wed-Fri 9 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 248 E 1st St, Salida, CO 81201, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-connecticut-130",
+    "regionDistrict": "Bridgeport, Connecticut, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.223318,
+    "lng": -73.218862,
+    "name": {
+      "en": "Planned Parenthood - Bridgeport Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 203-366-0664",
+    "website": "https://www.plannedparenthood.org/health-center/connecticut/bridgeport/06606/bridgeport-center-4275-90220",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "4697 Main Street, Bridgeport, CT 06606, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 7 PM, Tue 9 AM - 5 PM, Wed 10 AM - 5 PM, Thu 9 AM - 7 PM, Fri 8 AM - 4 PM, Sat 8 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 4697 Main Street, Bridgeport, CT 06606, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-connecticut-131",
+    "regionDistrict": "Danbury, Connecticut, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.388554,
+    "lng": -73.446656,
+    "name": {
+      "en": "Planned Parenthood - Danbury Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 203-743-2446",
+    "website": "https://www.plannedparenthood.org/health-center/connecticut/danbury/06810/danbury-center-2539-90220",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "44 Main Street, Danbury, CT 06810, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue 10 AM - 6 PM, Wed-Thu 8 AM - 4 PM, Fri 9:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 44 Main Street, Danbury, CT 06810, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-connecticut-132",
+    "regionDistrict": "Enfield, Connecticut, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.988994,
+    "lng": -72.564943,
+    "name": {
+      "en": "Planned Parenthood - Enfield Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 860-741-2197",
+    "website": "https://www.plannedparenthood.org/health-center/connecticut/enfield/06082/enfield-center-2219-90220",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "111 Hazard Ave., Enfield, CT 06082, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue-Wed 8 AM - 4 PM, Thu 9 AM - 5 PM, Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 111 Hazard Ave., Enfield, CT 06082, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-connecticut-133",
+    "regionDistrict": "Hartford, Connecticut, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.782142,
+    "lng": -72.697237,
+    "name": {
+      "en": "Planned Parenthood - Hartford North Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 860-728-0203",
+    "website": "https://www.plannedparenthood.org/health-center/connecticut/hartford/06112/hartford-north-center-2220-90220",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1229 Albany Avenue, Hartford, CT 06112, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8:30 AM - 7 PM, Tue 8:30 AM - 4:30 PM, Wed 8:30 AM - 7 PM, Thu 8:30 AM - 4:30 PM, Fri 9 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1229 Albany Avenue, Hartford, CT 06112, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-connecticut-134",
+    "regionDistrict": "Manchester, Connecticut, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.782268,
+    "lng": -72.522332,
+    "name": {
+      "en": "Planned Parenthood - Manchester Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 860-643-1607",
+    "website": "https://www.plannedparenthood.org/health-center/connecticut/manchester/06040/manchester-center-2221-90220",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "319B Main Street, Manchester, CT 06040, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8:30 AM - 4 PM, Tue 8 AM - 7 PM, Wed 8:30 AM - 4 PM, Thu 8 AM - 7 PM, Fri 9 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 319B Main Street, Manchester, CT 06040, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-connecticut-135",
+    "regionDistrict": "Meriden, Connecticut, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.542727,
+    "lng": -72.798881,
+    "name": {
+      "en": "Planned Parenthood - Meriden Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 203-238-0542",
+    "website": "https://www.plannedparenthood.org/health-center/connecticut/meriden/06451/meriden-center-2543-90220",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "26 Women's Way, Meriden, CT 06451, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue 10 AM - 6 PM, Wed 8:30 AM - 4:30 PM, Thu 9:30 AM - 4:30 PM, Fri 8:30 AM - 4:30 PM, Sat 8:30 AM - 12:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 26 Women's Way, Meriden, CT 06451, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-connecticut-136",
+    "regionDistrict": "New Haven, Connecticut, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.319834,
+    "lng": -72.918286,
+    "name": {
+      "en": "Planned Parenthood - New Haven Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 203-503-0450",
+    "website": "https://www.plannedparenthood.org/health-center/connecticut/new-haven/06511/new-haven-center-3271-90220",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "345 Whitney Ave, New Haven, CT 06511, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 9 AM - 5 PM, Wed 8 AM - 6 PM, Thu 10 AM - 5 PM, Fri 8 AM - 4 PM, Sat 8 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 345 Whitney Ave, New Haven, CT 06511, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-connecticut-137",
+    "regionDistrict": "New London, Connecticut, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.333195,
+    "lng": -72.104633,
+    "name": {
+      "en": "Planned Parenthood - New London Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 860-443-5820",
+    "website": "https://www.plannedparenthood.org/health-center/connecticut/new-london/06320/new-london-center-2223-90220",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "467 Ocean Ave, New London, CT 06320, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 4 PM, Tue 11 AM - 7 PM, Wed 9 AM - 5 PM, Thu 8:30 AM - 4:30 PM, Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 467 Ocean Ave, New London, CT 06320, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-connecticut-138",
+    "regionDistrict": "Norwich, Connecticut, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.553906,
+    "lng": -72.103672,
+    "name": {
+      "en": "Planned Parenthood - Norwich Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 860-889-5211",
+    "website": "https://www.plannedparenthood.org/health-center/connecticut/norwich/06360/norwich-center-2217-90220",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "12 Case Street, Norwich, CT 06360, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue 9 AM - 5 PM, Wed-Fri 8:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 12 Case Street, Norwich, CT 06360, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-connecticut-139",
+    "regionDistrict": "Stamford, Connecticut, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.056328,
+    "lng": -73.51822,
+    "name": {
+      "en": "Planned Parenthood - Stamford Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 203-327-2722",
+    "website": "https://www.plannedparenthood.org/health-center/connecticut/stamford/06902/stamford-center-2536-90220",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "35 Sixth Street, Stamford, CT 06902, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue 10 AM - 5 PM, Wed 8:30 AM - 4:30 PM, Thu 10 AM - 6 PM, Fri 8:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 35 Sixth Street, Stamford, CT 06902, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-connecticut-140",
+    "regionDistrict": "Torrington, Connecticut, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.823486,
+    "lng": -73.117577,
+    "name": {
+      "en": "Planned Parenthood - Torrington Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 860-489-5500",
+    "website": "https://www.plannedparenthood.org/health-center/connecticut/torrington/06790/centro-torrington-2222-90220",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "249 Winsted Road, Torrington, CT 06790, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10 AM - 6 PM, Tue 9:30 AM - 4:30 PM, Thu 10 AM - 6 PM, Fri 8:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 249 Winsted Road, Torrington, CT 06790, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-connecticut-141",
+    "regionDistrict": "Waterbury, Connecticut, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.568558,
+    "lng": -73.061488,
+    "name": {
+      "en": "Planned Parenthood - Waterbury Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 203-753-2119",
+    "website": "https://www.plannedparenthood.org/health-center/connecticut/waterbury/06708/waterbury-center-2540-90220",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "617 Watertown Avenue, Waterbury, CT 06708, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue 10 AM - 5 PM, Wed-Fri 8:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 617 Watertown Avenue, Waterbury, CT 06708, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-connecticut-142",
+    "regionDistrict": "West Hartford, Connecticut, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.730527,
+    "lng": -72.723983,
+    "name": {
+      "en": "Planned Parenthood - West Hartford Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 860-953-6201",
+    "website": "https://www.plannedparenthood.org/health-center/connecticut/west-hartford/06110/west-hartford-center-2216-90220",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1030 New Britain Ave, West Hartford, CT 06110, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8:30 AM - 7 PM, Tue 8 AM - 4 PM, Wed 8:30 AM - 7 PM, Thu 9:30 AM - 4:30 PM, Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1030 New Britain Ave, West Hartford, CT 06110, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-connecticut-143",
+    "regionDistrict": "Willimantic, Connecticut, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.719613,
+    "lng": -72.236335,
+    "name": {
+      "en": "Planned Parenthood - Willimantic Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 860-423-8426",
+    "website": "https://www.plannedparenthood.org/health-center/connecticut/willimantic/06226/willimantic-center-2224-90220",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1548 W Main Street, Willimantic, CT 06226, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 9:30 AM - 4:30 PM, Wed 8:30 AM - 4:30 PM, Thu 10 AM - 6 PM, Fri 9 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1548 W Main Street, Willimantic, CT 06226, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-delaware-144",
+    "regionDistrict": "Dover, Delaware, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.148413,
+    "lng": -75.524713,
+    "name": {
+      "en": "Planned Parenthood - Dover Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 302-678-5200",
+    "website": "https://www.plannedparenthood.org/health-center/delaware/dover/19901/dover-center-2896-90240",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "805 S Governors Ave, Dover, DE 19901, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10:30 AM - 7 PM, Tue 8 AM - 4:30 PM, Wed 10:30 AM - 7 PM, Thu-Fri 8 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 805 S Governors Ave, Dover, DE 19901, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-delaware-145",
+    "regionDistrict": "Newark, Delaware, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.68231,
+    "lng": -75.747655,
+    "name": {
+      "en": "Planned Parenthood - Newark Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 302-731-7801",
+    "website": "https://www.plannedparenthood.org/health-center/delaware/newark/19711/newark-center-2895-90240",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "140 E Delaware Ave, Newark, DE 19711, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10:30 AM - 7 PM, Tue 8 AM - 4:30 PM, Wed 10:30 AM - 7 PM, Thu-Fri 8 AM - 4:30 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 140 E Delaware Ave, Newark, DE 19711, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-delaware-146",
+    "regionDistrict": "Seaford, Delaware, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.660111,
+    "lng": -75.602021,
+    "name": {
+      "en": "Planned Parenthood - Seaford Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 302-643-2857",
+    "website": "https://www.plannedparenthood.org/health-center/delaware/seaford/19973/seaford-center-3944-90240",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "800 Health Services Drive, Seaford, DE 19973, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10:30 AM - 7 PM, Tue 8 AM - 4:30 PM, Wed 10:30 AM - 7 PM, Fri 8 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 800 Health Services Drive, Seaford, DE 19973, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-delaware-147",
+    "regionDistrict": "Wilmington, Delaware, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.742765,
+    "lng": -75.550749,
+    "name": {
+      "en": "Planned Parenthood - Wilmington Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 302-655-7293",
+    "website": "https://www.plannedparenthood.org/health-center/delaware/wilmington/19801/wilmington-center-3272-90240",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "625 N Shipley Street, Wilmington, DE 19801, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10:30 AM - 7 PM, Tue 8 AM - 4:30 PM, Wed 10:30 AM - 7 PM, Thu-Fri 8 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 625 N Shipley Street, Wilmington, DE 19801, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-district-of-columbia-148",
+    "regionDistrict": "Washington, District of Columbia, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.905276,
+    "lng": -76.981588,
+    "name": {
+      "en": "Planned Parenthood - Carol Whitehill Moses Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 202-347-8512",
+    "website": "https://www.plannedparenthood.org/health-center/district-of-columbia/washington/20002/carol-whitehill-moses-center-4221-90230",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1225 4th St. NE, Washington, DC 20002, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 5:30 PM, Tue-Wed 8 AM - 6:30 PM, Thu-Sat 8 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1225 4th St. NE, Washington, DC 20002, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-florida-149",
+    "regionDistrict": "Fort Myers, Florida, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 26.556025,
+    "lng": -81.896651,
+    "name": {
+      "en": "Planned Parenthood - Fort Myers Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 239-481-9999",
+    "website": "https://www.plannedparenthood.org/health-center/florida/fort-myers/33966/fort-myers-health-center-2505-90320",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "6418 Commerce Park Drive, Fort Myers, FL 33966, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 9 AM - 4 PM, Wed 9 AM - 5 PM, Thu 9 AM - 4 PM, Fri 9 AM - 5 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 6418 Commerce Park Drive, Fort Myers, FL 33966, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-florida-150",
+    "regionDistrict": "Jacksonville, Florida, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 30.262394,
+    "lng": -81.621769,
+    "name": {
+      "en": "Planned Parenthood - Jacksonville Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 904-399-2800",
+    "website": "https://www.plannedparenthood.org/health-center/florida/jacksonville/32217/jacksonville-health-center-3278-90320",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "5978 Powers Avenue, Jacksonville, FL 32217, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 4:30 PM, Tue 9 AM - 5 PM, Wed 11 AM - 7 PM, Thu 9 AM - 5 PM, Fri 9 AM - 4:30 PM, Sat 9 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 5978 Powers Avenue, Jacksonville, FL 32217, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-florida-151",
+    "regionDistrict": "Kissimmee, Florida, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 28.301567,
+    "lng": -81.410649,
+    "name": {
+      "en": "Planned Parenthood - Kissimmee Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 407-518-1497",
+    "website": "https://www.plannedparenthood.org/health-center/florida/kissimmee/34741/kissimmee-health-center-4144-90320",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "610 Oak Commons Blvd., Kissimmee, FL 34741, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 4 PM, Tue 11 AM - 7 PM, Wed 9 AM - 5 PM, Thu 9 AM - 4 PM, Fri 8:30 AM - 4:30 PM, Sat 9:30 AM - 3 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 610 Oak Commons Blvd., Kissimmee, FL 34741, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-florida-152",
+    "regionDistrict": "Miami, Florida, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 25.922719,
+    "lng": -80.20973,
+    "name": {
+      "en": "Planned Parenthood - Golden Glades-Miami Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 305-830-4111",
+    "website": "https://www.plannedparenthood.org/health-center/florida/miami/33169/golden-glades-miami-health-center-4183-90320",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "585 N.W. 161 St. Suites 200-300, Miami, FL 33169, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 11 AM - 7 PM, Wed 9 AM - 5 PM, Thu 8 AM - 4 PM, Fri 9 AM - 4 PM, Sat 8 AM - 4 PM, Sun 9 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 585 N.W. 161 St. Suites 200-300, Miami, FL 33169, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-florida-153",
+    "regionDistrict": "Miami, Florida, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 25.685199,
+    "lng": -80.385133,
+    "name": {
+      "en": "Planned Parenthood - Kendall Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 786-263-0001",
+    "website": "https://www.plannedparenthood.org/health-center/florida/miami/33186/kendall-health-center-2258-90320",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "8900 SW 117th Avenue Unit 207-B, Miami, FL 33186, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10 AM - 6 PM, Tue 9 AM - 5 PM, Wed 8 AM - 4 PM, Thu 11 AM - 7 PM, Fri 10 AM - 5 PM, Sat 9:30 AM - 3 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 8900 SW 117th Avenue Unit 207-B, Miami, FL 33186, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-florida-154",
+    "regionDistrict": "Naples, Florida, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 26.182442,
+    "lng": -81.79223,
+    "name": {
+      "en": "Planned Parenthood - Naples Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 239-262-0301",
+    "website": "https://www.plannedparenthood.org/health-center/florida/naples/34103/naples-health-center-3294-90320",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1425 Creech Road, Naples, FL 34103, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 9 AM - 5 PM, Fri 9 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1425 Creech Road, Naples, FL 34103, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-florida-155",
+    "regionDistrict": "Orlando, Florida, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 28.597046,
+    "lng": -81.22084,
+    "name": {
+      "en": "Planned Parenthood - Orlando Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 407-246-1788",
+    "website": "https://www.plannedparenthood.org/health-center/florida/orlando/32817/orlando-health-center-2857-90320",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "11500 University Blvd, Suite B, Orlando, FL 32817, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 9 AM - 4 PM, Sat 8 AM - 3 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 11500 University Blvd, Suite B, Orlando, FL 32817, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-florida-156",
+    "regionDistrict": "Pembroke Pines, Florida, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 26.011,
+    "lng": -80.248257,
+    "name": {
+      "en": "Planned Parenthood - Pembroke Pines Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 954-989-5747",
+    "website": "https://www.plannedparenthood.org/health-center/florida/pembroke-pines/33024/pembroke-pines-health-center-3917-90320",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "263 North University Drive, Pembroke Pines, FL 33024, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 11 AM - 7 PM, Wed 10 AM - 6 PM, Thu-Fri 9 AM - 5 PM, Sat 9:30 AM - 3 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 263 North University Drive, Pembroke Pines, FL 33024, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-florida-157",
+    "regionDistrict": "Port Saint Lucie, Florida, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 27.288148,
+    "lng": -80.297011,
+    "name": {
+      "en": "Planned Parenthood - Treasure Coast Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 772-692-2023",
+    "website": "https://www.plannedparenthood.org/health-center/florida/port-saint-lucie/34952/treasure-coast-health-center-2627-90320",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1696 SE Hillmoor Dr, Unit A, Port Saint Lucie, FL 34952, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue 9 AM - 5 PM, Wed 9 AM - 3:30 PM, Thu-Fri 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1696 SE Hillmoor Dr, Unit A, Port Saint Lucie, FL 34952, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-florida-158",
+    "regionDistrict": "Saint Petersburg, Florida, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 27.77056,
+    "lng": -82.642077,
+    "name": {
+      "en": "Planned Parenthood - St. Petersburg Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 727-898-8199",
+    "website": "https://www.plannedparenthood.org/health-center/florida/saint-petersburg/33701/st-petersburg-health-center-2273-90320",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "33 6th Street South Suite 110, Saint Petersburg, FL 33701, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 4 PM, Tue-Thu 9 AM - 5 PM, Sun 8 AM - 3 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 33 6th Street South Suite 110, Saint Petersburg, FL 33701, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-florida-159",
+    "regionDistrict": "Sarasota, Florida, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 27.342953,
+    "lng": -82.542472,
+    "name": {
+      "en": "Planned Parenthood - Sarasota Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 941-953-4060",
+    "website": "https://www.plannedparenthood.org/health-center/florida/sarasota/34236/sarasota-health-center-2189-90320",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "736 Central Avenue, Sarasota, FL 34236, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 9 AM - 5 PM, Wed 9 AM - 4 PM, Thu-Fri 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 736 Central Avenue, Sarasota, FL 34236, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-florida-160",
+    "regionDistrict": "Tallahassee, Florida, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 30.440233,
+    "lng": -84.320246,
+    "name": {
+      "en": "Planned Parenthood - Tallahassee Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 850-574-7455",
+    "website": "https://www.plannedparenthood.org/health-center/florida/tallahassee/32304/tallahassee-health-center-2154-90320",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2618 W Tennessee Street, Tallahassee, FL 32304, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue 8 AM - 6 PM, Wed 9 AM - 7 PM, Thu 8 AM - 6 PM, Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2618 W Tennessee Street, Tallahassee, FL 32304, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-florida-161",
+    "regionDistrict": "Tampa, Florida, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 28.08902,
+    "lng": -82.458457,
+    "name": {
+      "en": "Planned Parenthood - North Tampa Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 813-443-9694",
+    "website": "https://www.plannedparenthood.org/health-center/florida/tampa/33613/north-tampa-health-center-4274-90320",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "236 E. Bearss Avenue, Tampa, FL 33613, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue-Fri 9 AM - 4 PM, Sat 8 AM - 3 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, Pregnancy Testing and Planning, STD Testing and Treatment, Sexual and Reproductive Concerns, Mental Health",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 236 E. Bearss Avenue, Tampa, FL 33613, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-florida-162",
+    "regionDistrict": "Tampa, Florida, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 28.021792,
+    "lng": -82.394007,
+    "name": {
+      "en": "Planned Parenthood - Tampa Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 813-980-3555",
+    "website": "https://www.plannedparenthood.org/health-center/florida/tampa/33617/tampa-health-center-2247-90320",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "8068 North 56th Street, Tampa, FL 33617, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue-Thu 9 AM - 5 PM, Fri 8:30 AM - 4:30 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 8068 North 56th Street, Tampa, FL 33617, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-florida-163",
+    "regionDistrict": "West Palm Beach, Florida, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 26.694064,
+    "lng": -80.078418,
+    "name": {
+      "en": "Planned Parenthood - Florida Mango Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 561-296-4919",
+    "website": "https://www.plannedparenthood.org/health-center/florida/west-palm-beach/33409/florida-mango-health-center-3813-90320",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2300 N Florida Mango Road, West Palm Beach, FL 33409, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Wed 9 AM - 5 PM, Thu 11 AM - 7 PM, Fri-Sat 9 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2300 N Florida Mango Road, West Palm Beach, FL 33409, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-georgia-164",
+    "regionDistrict": "Atlanta, Georgia, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.742053,
+    "lng": -84.348887,
+    "name": {
+      "en": "Planned Parenthood - East Atlanta Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 404-688-9300",
+    "website": "https://www.plannedparenthood.org/health-center/georgia/atlanta/30316/east-atlanta-health-center-4286-90330",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "440 Moreland Avenue SE, Atlanta, GA 30316, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8:30 AM - 4:30 PM, Tue 10 AM - 6 PM, Wed 8:30 AM - 4:30 PM, Thu 10 AM - 6 PM, Fri 8:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 440 Moreland Avenue SE, Atlanta, GA 30316, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-georgia-165",
+    "regionDistrict": "Lawrenceville, Georgia, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.969197,
+    "lng": -84.00717,
+    "name": {
+      "en": "Planned Parenthood - Gwinnett Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 404-688-9300",
+    "website": "https://www.plannedparenthood.org/health-center/georgia/lawrenceville/30046/gwinnett-center-2271-90330",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "355 Philip Blvd, Lawrenceville, GA 30046, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue 10 AM - 6 PM, Wed 8:30 AM - 4:30 PM, Thu 10 AM - 6 PM, Fri-Sat 8:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 355 Philip Blvd, Lawrenceville, GA 30046, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-georgia-166",
+    "regionDistrict": "Marietta, Georgia, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.955802,
+    "lng": -84.522499,
+    "name": {
+      "en": "Planned Parenthood - Cobb Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 404-688-9300",
+    "website": "https://www.plannedparenthood.org/health-center/georgia/marietta/30062/cobb-center-2270-90330",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "220 Cobb Parkway North, Suite 500, Marietta, GA 30062, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10 AM - 6 PM, Tue 8 AM - 4 PM, Wed 10 AM - 6 PM, Thu-Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 220 Cobb Parkway North, Suite 500, Marietta, GA 30062, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-georgia-167",
+    "regionDistrict": "Savannah, Georgia, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 32.037114,
+    "lng": -81.17475,
+    "name": {
+      "en": "Planned Parenthood - Savannah Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 912-351-0116",
+    "website": "https://www.plannedparenthood.org/health-center/georgia/savannah/31405/savannah-center-2207-90330",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "720 East 71st St, Savannah, GA 31405, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 720 East 71st St, Savannah, GA 31405, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-hawaii-168",
+    "regionDistrict": "Honolulu, Hawaii, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 21.30343,
+    "lng": -157.85043,
+    "name": {
+      "en": "Planned Parenthood - Honolulu Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-769-0045",
+    "website": "https://www.plannedparenthood.org/health-center/hawaii/honolulu/96813/honolulu-health-center-2951-91810",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "839 S Beretania Street, Honolulu, HI 96813, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Wed 8 AM - 4 PM, Thu 9 AM - 6 PM, Fri-Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 839 S Beretania Street, Honolulu, HI 96813, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-hawaii-169",
+    "regionDistrict": "Kahului, Hawaii, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 20.888235,
+    "lng": -156.464579,
+    "name": {
+      "en": "Planned Parenthood - Kahului Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-769-0045",
+    "website": "https://www.plannedparenthood.org/health-center/hawaii/kahului/96732/kahului-health-center-2950-91810",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "140 Hoohana Street, Suite 303 Maui, Kahului, HI 96732, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue-Wed 8 AM - 4 PM, Thu 10 AM - 6 PM, Fri 8 AM - 10 AM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 140 Hoohana Street, Suite 303 Maui, Kahului, HI 96732, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-idaho-170",
+    "regionDistrict": "Meridian, Idaho, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.605411,
+    "lng": -116.368023,
+    "name": {
+      "en": "Planned Parenthood - Meridian Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-769-0045",
+    "website": "https://www.plannedparenthood.org/health-center/idaho/meridian/83642/meridian-health-center-4105-91810",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2112 East Franklin Road, Meridian, ID 83642, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 10 AM - 6 PM, Wed 9 AM - 5 PM, Thu-Fri 8:30 AM - 4:30 PM, Sat 8 AM - 4 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2112 East Franklin Road, Meridian, ID 83642, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-illinois-171",
+    "regionDistrict": "Aurora, Illinois, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.758152,
+    "lng": -88.239265,
+    "name": {
+      "en": "Planned Parenthood - Aurora Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 630-585-0500",
+    "website": "https://www.plannedparenthood.org/health-center/illinois/aurora/60504/aurora-health-center-3483-90430",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3051 E. New York St., Aurora, IL 60504, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10 AM - 6 PM, Tue 8 AM - 2 PM, Wed 10 AM - 5 PM, Thu 9 AM - 5 PM, Fri 8 AM - 4 PM, Sat 8 AM - 3 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3051 E. New York St., Aurora, IL 60504, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-illinois-172",
+    "regionDistrict": "Carbondale, Illinois, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.727371,
+    "lng": -89.241963,
+    "name": {
+      "en": "Planned Parenthood - Carbondale Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "",
+    "website": "https://www.plannedparenthood.org/health-center/illinois/carbondale/62901/carbondale-health-center-10037-90430",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "200 N. Emerald Lane, Carbondale, IL 62901, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue 10 AM - 6 PM, Wed 10 AM - 4 PM, Thu-Fri 8 AM - 4 PM, Sat 8 AM - 3 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 200 N. Emerald Lane, Carbondale, IL 62901, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-illinois-173",
+    "regionDistrict": "Champaign, Illinois, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.113729,
+    "lng": -88.235171,
+    "name": {
+      "en": "Planned Parenthood - Champaign Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 217-359-8022",
+    "website": "https://www.plannedparenthood.org/health-center/illinois/champaign/61820/champaign-health-center-3283-90430",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "302 E Stoughton St. Suite #2, Champaign, IL 61820, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10 AM - 6 PM, Tue 8 AM - 4 PM, Wed 10 AM - 4 PM, Thu 8 AM - 4 PM, Fri 8 AM - 3 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 302 E Stoughton St. Suite #2, Champaign, IL 61820, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-illinois-174",
+    "regionDistrict": "Chicago, Illinois, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.894544,
+    "lng": -87.773815,
+    "name": {
+      "en": "Planned Parenthood - Austin Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 773-287-2020",
+    "website": "https://www.plannedparenthood.org/health-center/illinois/chicago/60651/austin-health-center-2265-90430",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "5937 W Chicago Ave., Chicago, IL 60651, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue 10 AM - 6 PM, Wed 10 AM - 5 PM, Thu 8:45 AM - 5 PM, Fri 8:45 AM - 4 PM, Sat 8:45 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 5937 W Chicago Ave., Chicago, IL 60651, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-illinois-175",
+    "regionDistrict": "Chicago, Illinois, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.882614,
+    "lng": -87.626416,
+    "name": {
+      "en": "Planned Parenthood - Loop Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 312-592-6700",
+    "website": "https://www.plannedparenthood.org/health-center/illinois/chicago/60602/loop-health-center-3286-90430",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "16 N Wabash Ave 5th Floor, Chicago, IL 60602, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10 AM - 6 PM, Tue 9 AM - 5 PM, Wed 10 AM - 4 PM, Thu 8 AM - 4 PM, Fri 8 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 16 N Wabash Ave 5th Floor, Chicago, IL 60602, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-illinois-176",
+    "regionDistrict": "Chicago, Illinois, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.90404,
+    "lng": -87.633171,
+    "name": {
+      "en": "Planned Parenthood - Near North: Elizabeth Cohn Morris Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 312-266-1033",
+    "website": "https://www.plannedparenthood.org/health-center/illinois/chicago/60610/near-north-elizabeth-cohn-morris-health-center-2474-90430",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1200 N LaSalle Street, Chicago, IL 60610, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 6 PM, Tue 8 AM - 4 PM, Wed 10 AM - 5 PM, Thu 9 AM - 5 PM, Fri 8 AM - 4 PM, Sat 8 AM - 3 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1200 N LaSalle Street, Chicago, IL 60610, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-illinois-177",
+    "regionDistrict": "Chicago, Illinois, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.986289,
+    "lng": -87.65942,
+    "name": {
+      "en": "Planned Parenthood - Rogers Park Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 773-942-7193",
+    "website": "https://www.plannedparenthood.org/health-center/illinois/chicago/60660/rogers-park-health-center-2266-90430",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "5725 North Broadway, Chicago, IL 60660, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 10 AM - 6 PM, Wed 10 AM - 5 PM, Thu 9 AM - 5 PM, Fri 9 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 5725 North Broadway, Chicago, IL 60660, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-illinois-178",
+    "regionDistrict": "Chicago, Illinois, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.688881,
+    "lng": -87.642661,
+    "name": {
+      "en": "Planned Parenthood - Roseland Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 773-468-1600",
+    "website": "https://www.plannedparenthood.org/health-center/illinois/chicago/60628/centro-de-salud-roseland-2263-90430",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "11250 S Halsted St., Chicago, IL 60628, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10 AM - 5 PM, Tue 10 AM - 6 PM, Wed 10 AM - 5 PM, Thu 9 AM - 5 PM, Fri 9 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 11250 S Halsted St., Chicago, IL 60628, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-illinois-179",
+    "regionDistrict": "Fairview Heights, Illinois, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.567749,
+    "lng": -89.988364,
+    "name": {
+      "en": "Planned Parenthood - Fairview Heights Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 618-277-6668",
+    "website": "https://www.plannedparenthood.org/health-center/illinois/fairview-heights/62208/fairview-heights-health-center-2712-90770",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "317 Salem Place, Fairview Heights, IL 62208, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 8 AM - 4 PM, Thu 11 AM - 7 PM, Fri-Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 317 Salem Place, Fairview Heights, IL 62208, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-illinois-180",
+    "regionDistrict": "Flossmoor, Illinois, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.5292,
+    "lng": -87.697519,
+    "name": {
+      "en": "Planned Parenthood - Flossmoor Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 708-960-0907",
+    "website": "https://www.plannedparenthood.org/health-center/illinois/flossmoor/60422/flossmoor-health-center-4360-90430",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "19831 Governors Highway, Flossmoor, IL 60422, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10 AM - 6 PM, Tue 9 AM - 5 PM, Wed 10 AM - 4 PM, Thu-Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 19831 Governors Highway, Flossmoor, IL 60422, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-illinois-181",
+    "regionDistrict": "Orland Park, Illinois, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.626571,
+    "lng": -87.854598,
+    "name": {
+      "en": "Planned Parenthood - Orland Park Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 708-349-2227",
+    "website": "https://www.plannedparenthood.org/health-center/illinois/orland-park/60462/orland-park-health-center-3102-90430",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "14470 S. LaGrange Rd. Suite 106, Orland Park, IL 60462, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 10 AM - 6 PM, Wed 10 AM - 5 PM, Thu 9 AM - 4 PM, Fri 8 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 14470 S. LaGrange Rd. Suite 106, Orland Park, IL 60462, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-illinois-182",
+    "regionDistrict": "Peoria, Illinois, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.697917,
+    "lng": -89.583143,
+    "name": {
+      "en": "Planned Parenthood - Peoria Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 309-681-0350",
+    "website": "https://www.plannedparenthood.org/health-center/illinois/peoria/61604/peoria-health-center-3281-90430",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2709 N Knoxville Ave, Peoria, IL 61604, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 4 PM, Tue 10 AM - 6 PM, Wed 10 AM - 5 PM, Thu 8 AM - 4 PM, Fri 8 AM - 1 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2709 N Knoxville Ave, Peoria, IL 61604, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-illinois-183",
+    "regionDistrict": "Springfield, Illinois, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.808572,
+    "lng": -89.687709,
+    "name": {
+      "en": "Planned Parenthood - Springfield Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 217-546-1060",
+    "website": "https://www.plannedparenthood.org/health-center/illinois/springfield/62702/springfield-health-center-3284-90430",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "601 N. Bruns, Springfield, IL 62702, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 8 AM - 4 PM, Wed 10 AM - 5 PM, Thu 10 AM - 6 PM, Fri 8 AM - 1 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 601 N. Bruns, Springfield, IL 62702, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-illinois-184",
+    "regionDistrict": "Waukegan, Illinois, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 42.382821,
+    "lng": -87.854592,
+    "name": {
+      "en": "Planned Parenthood - Waukegan Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 847-672-2237",
+    "website": "https://www.plannedparenthood.org/health-center/illinois/waukegan/60085/waukegan-health-center-2675-90430",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1601 N Lewis, Waukegan, IL 60085, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue 10 AM - 6 PM, Wed 10 AM - 5 PM, Thu-Fri 8 AM - 4 PM, Sat 8 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1601 N Lewis, Waukegan, IL 60085, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-indiana-185",
+    "regionDistrict": "Bloomington, Indiana, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.16222,
+    "lng": -86.534607,
+    "name": {
+      "en": "Planned Parenthood - Bloomington Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-769-0045",
+    "website": "https://www.plannedparenthood.org/health-center/indiana/bloomington/47403/bloomington-health-center-2639-91810",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "421 S College Ave, Bloomington, IN 47403, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8:30 AM - 4:30 PM, Tue 11 AM - 7 PM, Wed-Sat 8:30 AM - 4:30 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 421 S College Ave, Bloomington, IN 47403, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-indiana-186",
+    "regionDistrict": "Ft Wayne, Indiana, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.089723,
+    "lng": -85.100554,
+    "name": {
+      "en": "Planned Parenthood - Fort Wayne Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-769-0045",
+    "website": "https://www.plannedparenthood.org/health-center/indiana/ft-wayne/46805/fort-wayne-health-center-2907-91810",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2930 Lake Avenue., Ft Wayne, IN 46805, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 10 AM - 6 PM, Wed-Sat 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2930 Lake Avenue., Ft Wayne, IN 46805, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-indiana-187",
+    "regionDistrict": "Hammond, Indiana, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.583649,
+    "lng": -87.480651,
+    "name": {
+      "en": "Planned Parenthood - Hammond Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-769-0045",
+    "website": "https://www.plannedparenthood.org/health-center/indiana/hammond/46324/hammond-health-center-2922-91810",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "7131 Indianapolis Blvd., Hammond, IN 46324, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 9 AM - 5 PM, Wed 10 AM - 6 PM, Thu-Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 7131 Indianapolis Blvd., Hammond, IN 46324, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-indiana-188",
+    "regionDistrict": "Indianapolis, Indiana, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.910257,
+    "lng": -86.241673,
+    "name": {
+      "en": "Planned Parenthood - Georgetown Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-769-0045",
+    "website": "https://www.plannedparenthood.org/health-center/indiana/indianapolis/46268/georgetown-health-center-2870-91810",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "8590 Georgetown Road, Indianapolis, IN 46268, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 9 AM - 5 PM, Wed 10 AM - 6 PM, Thu-Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 8590 Georgetown Road, Indianapolis, IN 46268, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-indiana-189",
+    "regionDistrict": "Lafayette, Indiana, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.404663,
+    "lng": -86.833132,
+    "name": {
+      "en": "Planned Parenthood - Lafayette Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-769-0045",
+    "website": "https://www.plannedparenthood.org/health-center/indiana/lafayette/47905/lafayette-health-center-2669-91810",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "964 Mezzanine Dr., Lafayette, IN 47905, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 11 AM - 7 PM, Wed-Thu 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 964 Mezzanine Dr., Lafayette, IN 47905, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-indiana-190",
+    "regionDistrict": "Merrillville, Indiana, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.461532,
+    "lng": -87.332678,
+    "name": {
+      "en": "Planned Parenthood - Merrillville Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-769-0045",
+    "website": "https://www.plannedparenthood.org/health-center/indiana/merrillville/46410/merrillville-health-center-2923-91810",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "8645 Connecticut Street, Merrillville, IN 46410, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue 9 AM - 5 PM, Wed 8 AM - 4 PM, Thu 11 AM - 7 PM, Fri 9 AM - 5 PM, Sat 9 AM - 4 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 8645 Connecticut Street, Merrillville, IN 46410, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-indiana-191",
+    "regionDistrict": "Mishawaka, Indiana, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.687843,
+    "lng": -86.187483,
+    "name": {
+      "en": "Planned Parenthood - Mishawaka Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-769-0045",
+    "website": "https://www.plannedparenthood.org/health-center/indiana/mishawaka/46545/mishawaka-health-center-2758-91810",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3005 Grape Rd. Suite B, Mishawaka, IN 46545, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue-Thu 9 AM - 5 PM, Fri 9 AM - 4 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3005 Grape Rd. Suite B, Mishawaka, IN 46545, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-indiana-192",
+    "regionDistrict": "New Albany, Indiana, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.306878,
+    "lng": -85.838369,
+    "name": {
+      "en": "Planned Parenthood - New Albany Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-769-0045",
+    "website": "https://www.plannedparenthood.org/health-center/indiana/new-albany/47150/new-albany-health-center-2634-91810",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "412 New Albany Plaza, New Albany, IN 47150, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Wed 8:30 AM - 4:30 PM, Thu 11 AM - 7 PM, Fri 8:30 AM - 4:30 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 412 New Albany Plaza, New Albany, IN 47150, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-iowa-193",
+    "regionDistrict": "Des Moines, Iowa, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.600211,
+    "lng": -93.648528,
+    "name": {
+      "en": "Planned Parenthood - Des Moines - Susan Knapp Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 877-859-0542",
+    "website": "https://www.plannedparenthood.org/health-center/iowa/des-moines/50311/centro-de-salud-des-moines-susan-knapp-3385-90720",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2304 University Avenue, Des Moines, IA 50311, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 9 AM - 7 PM, Sat 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2304 University Avenue, Des Moines, IA 50311, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-kansas-194",
+    "regionDistrict": "Kansas City, Kansas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.142806,
+    "lng": -94.71874,
+    "name": {
+      "en": "Planned Parenthood - Wyandotte Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 913-345-1400",
+    "website": "https://www.plannedparenthood.org/health-center/kansas/kansas-city/66104/wyandotte-health-center-3744-90740",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "6013 Leavenworth Road, Kansas City, KS 66104, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8:30 AM - 6 PM, Tue 10 AM - 6 PM, Wed-Sat 8:30 AM - 6 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 6013 Leavenworth Road, Kansas City, KS 66104, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-kansas-195",
+    "regionDistrict": "Overland Park, Kansas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.931004,
+    "lng": -94.636745,
+    "name": {
+      "en": "Planned Parenthood - Comprehensive Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 913-345-1400",
+    "website": "https://www.plannedparenthood.org/health-center/kansas/overland-park/66211/comprehensive-health-center-2594-90740",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "4401 W 109th Street #100, Overland Park, KS 66211, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8:30 AM - 6 PM, Tue 10 AM - 6 PM, Wed-Sat 8:30 AM - 6 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Sexual and Reproductive Concerns, Prenatal and Postpartum Services",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 4401 W 109th Street #100, Overland Park, KS 66211, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-kansas-196",
+    "regionDistrict": "Pittsburg, Kansas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.38324,
+    "lng": -94.689967,
+    "name": {
+      "en": "Planned Parenthood - Pittsburg Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 913-345-1400",
+    "website": "https://www.plannedparenthood.org/health-center/kansas/pittsburg/66762/pittsburg-health-center-90740-90740",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2312 South Tucker Terrace, Pittsburg, KS 66762, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8:30 AM - 6 PM, Tue 10 AM - 6 PM, Wed-Sat 8:30 AM - 6 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2312 South Tucker Terrace, Pittsburg, KS 66762, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-kansas-197",
+    "regionDistrict": "Wichita, Kansas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.693951,
+    "lng": -97.309973,
+    "name": {
+      "en": "Planned Parenthood - Wichita Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 580-286-2410",
+    "website": "https://www.plannedparenthood.org/health-center/kansas/wichita/67214/wichita-health-center-2876-90740",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2212 E. Central Ave, Wichita, KS 67214, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8:30 AM - 6 PM, Tue 10 AM - 6 PM, Wed-Sat 8:30 AM - 6 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2212 E. Central Ave, Wichita, KS 67214, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-kentucky-198",
+    "regionDistrict": "Lexington, Kentucky, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.014208,
+    "lng": -84.522579,
+    "name": {
+      "en": "Planned Parenthood - Lexington Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-769-0045",
+    "website": "https://www.plannedparenthood.org/health-center/kentucky/lexington/40503/lexington-health-center-3291-91810",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "268 Southland Drive Suite 120, Lexington, KY 40503, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10:30 AM - 6:30 PM, Tue-Thu 9 AM - 5 PM, Fri 8 AM - 4 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 268 Southland Drive Suite 120, Lexington, KY 40503, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-kentucky-199",
+    "regionDistrict": "Louisville, Kentucky, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.237521,
+    "lng": -85.756188,
+    "name": {
+      "en": "Planned Parenthood - Louisville Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-769-0045",
+    "website": "https://www.plannedparenthood.org/health-center/kentucky/louisville/40203/louisville-health-center-3290-91810",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "842 South 7th Street, Louisville, KY 40203, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 4 PM, Tue 10 AM - 6 PM, Wed-Fri 8 AM - 4 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 842 South 7th Street, Louisville, KY 40203, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-louisiana-200",
+    "regionDistrict": "New Orleans, Louisiana, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 29.939538,
+    "lng": -90.106495,
+    "name": {
+      "en": "Planned Parenthood - New Orleans Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 504-576-1410",
+    "website": "https://www.plannedparenthood.org/health-center/louisiana/new-orleans/70125/new-orleans-health-center-22011-90740",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "4624 South Claiborne Ave., New Orleans, LA 70125, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 10:30 AM - 5 PM, Wed-Fri 9 AM - 5 PM, Sat 9 AM - 2 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 4624 South Claiborne Ave., New Orleans, LA 70125, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-maine-201",
+    "regionDistrict": "Biddeford, Maine, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.485727,
+    "lng": -70.498321,
+    "name": {
+      "en": "Planned Parenthood - Biddeford Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 207-282-6620",
+    "website": "https://www.plannedparenthood.org/health-center/maine/biddeford/04005/biddeford-health-center-2943-91770",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "275 Main St, Suite 102, Biddeford, ME 04005, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10 AM - 6 PM, Tue 9 AM - 5 PM, Wed 8:30 AM - 4:30 PM, Thu 9 AM - 5 PM, Fri 8:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 275 Main St, Suite 102, Biddeford, ME 04005, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-maine-202",
+    "regionDistrict": "Portland, Maine, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.658009,
+    "lng": -70.25882,
+    "name": {
+      "en": "Planned Parenthood - Portland Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 207-797-8881",
+    "website": "https://www.plannedparenthood.org/health-center/maine/portland/04101/portland-health-center-2940-91770",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "443 Congress Street, 2nd Floor, Portland, ME 04101, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Wed 8:30 AM - 7 PM, Thu-Sat 8:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 443 Congress Street, 2nd Floor, Portland, ME 04101, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-maine-203",
+    "regionDistrict": "Sanford, Maine, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.440591,
+    "lng": -70.776271,
+    "name": {
+      "en": "Planned Parenthood - Sanford Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 207-324-9385",
+    "website": "https://www.plannedparenthood.org/health-center/maine/sanford/04073/sanford-health-center-2942-91770",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "886 Main Street, Ste. 200B, Sanford, ME 04073, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 886 Main Street, Ste. 200B, Sanford, ME 04073, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-maine-204",
+    "regionDistrict": "Topsham, Maine, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.922416,
+    "lng": -69.96446,
+    "name": {
+      "en": "Planned Parenthood - Topsham Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 207-725-8264",
+    "website": "https://www.plannedparenthood.org/health-center/maine/topsham/04086/topsham-health-center-2941-91770",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "4 Bowdoin Mill Island Suite 101, Topsham, ME 04086, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8:30 AM - 4:30 PM, Tue 10 AM - 6 PM, Wed-Fri 8:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 4 Bowdoin Mill Island Suite 101, Topsham, ME 04086, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-maryland-205",
+    "regionDistrict": "Annapolis, Maryland, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.976184,
+    "lng": -76.509239,
+    "name": {
+      "en": "Planned Parenthood - Annapolis Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 410-576-1414",
+    "website": "https://www.plannedparenthood.org/health-center/maryland/annapolis/21401/annapolis-health-center-2834-90620",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "929 West Street Suite 200, Annapolis, MD 21401, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 6:30 PM, Tue-Fri 9 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 929 West Street Suite 200, Annapolis, MD 21401, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-maryland-206",
+    "regionDistrict": "Baltimore, Maryland, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.293759,
+    "lng": -76.620083,
+    "name": {
+      "en": "Planned Parenthood - Baltimore City Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 410-576-1414",
+    "website": "https://www.plannedparenthood.org/health-center/maryland/baltimore/21201/baltimore-city-health-center-3292-90620",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "330 North Howard Street, Baltimore, MD 21201, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 6:30 PM, Tue-Fri 9 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 330 North Howard Street, Baltimore, MD 21201, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-maryland-207",
+    "regionDistrict": "Easton, Maryland, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.784211,
+    "lng": -76.082359,
+    "name": {
+      "en": "Planned Parenthood - Easton Health Center, MD"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 410-576-1414",
+    "website": "https://www.plannedparenthood.org/health-center/maryland/easton/21601/easton-health-center-md-2830-90620",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "8579 Commerce Drive #102, Easton, MD 21601, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 9 AM - 4:30 PM, Fri 8 AM - 3:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 8579 Commerce Drive #102, Easton, MD 21601, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-maryland-208",
+    "regionDistrict": "Frederick, Maryland, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.442189,
+    "lng": -77.405684,
+    "name": {
+      "en": "Planned Parenthood - Frederick Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 410-576-1414",
+    "website": "https://www.plannedparenthood.org/health-center/maryland/frederick/21702/frederick-health-center-2899-90620",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "170 Thomas Johnson Drive Suite 100, Frederick, MD 21702, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 6:30 PM, Tue-Fri 9 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 170 Thomas Johnson Drive Suite 100, Frederick, MD 21702, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-maryland-209",
+    "regionDistrict": "Gaithersburg, Maryland, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.17367,
+    "lng": -77.20691,
+    "name": {
+      "en": "Planned Parenthood - Gaithersburg Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 301-208-1300",
+    "website": "https://www.plannedparenthood.org/health-center/maryland/gaithersburg/20886/gaithersburg-center-2493-90230",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "19650 Clubhouse Road #101, Gaithersburg, MD 20886, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 6:30 PM, Tue 9 AM - 4:30 PM, Wed 11 AM - 6:30 PM, Thu-Fri 9 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 19650 Clubhouse Road #101, Gaithersburg, MD 20886, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-maryland-210",
+    "regionDistrict": "Pikesville, Maryland, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.390181,
+    "lng": -76.741562,
+    "name": {
+      "en": "Planned Parenthood - Owings Mills Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 410-576-1414",
+    "website": "https://www.plannedparenthood.org/health-center/maryland/pikesville/21208/owings-mills-health-center-2833-90620",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1866 Reistertown Road, Suite D, Pikesville, MD 21208, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 6:30 PM, Tue-Fri 9 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1866 Reistertown Road, Suite D, Pikesville, MD 21208, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-maryland-211",
+    "regionDistrict": "Suitland, Maryland, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.850421,
+    "lng": -76.92157,
+    "name": {
+      "en": "Planned Parenthood - Prince George’s County Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 240-563-1220",
+    "website": "https://www.plannedparenthood.org/health-center/maryland/suitland/20746/prince-georges-county-health-center-4198-90230",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "5001 Silver Hill Road Suite #103, Suitland, MD 20746, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 6:30 PM, Tue-Wed 9 AM - 4:30 PM, Thu 11 AM - 6:30 PM, Fri 9 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 5001 Silver Hill Road Suite #103, Suitland, MD 20746, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-maryland-212",
+    "regionDistrict": "Towson, Maryland, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.393689,
+    "lng": -76.576127,
+    "name": {
+      "en": "Planned Parenthood - Towson Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 410-576-1414",
+    "website": "https://www.plannedparenthood.org/health-center/maryland/towson/21286/towson-health-center-2831-90620",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "8501 LaSalle Road, Suite 309, Towson, MD 21286, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 6:30 PM, Tue-Fri 9 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 8501 LaSalle Road, Suite 309, Towson, MD 21286, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-maryland-213",
+    "regionDistrict": "Waldorf, Maryland, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.613815,
+    "lng": -76.881612,
+    "name": {
+      "en": "Planned Parenthood - Waldorf Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 410-576-1414",
+    "website": "https://www.plannedparenthood.org/health-center/maryland/waldorf/20602/waldorf-health-center-2900-90620",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3975 St. Charles Parkway, Gateway Plaza E-3 & E-4, Waldorf, MD 20602, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 6:30 PM, Tue-Fri 9 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3975 St. Charles Parkway, Gateway Plaza E-3 & E-4, Waldorf, MD 20602, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-massachusetts-215",
+    "regionDistrict": "Marlborough, Massachusetts, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 42.34732,
+    "lng": -71.546015,
+    "name": {
+      "en": "Planned Parenthood - Metro West Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 508-970-1100",
+    "website": "https://www.plannedparenthood.org/health-center/massachusetts/marlborough/01752/metro-west-health-center-3951-90610",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "91 Main Street Suite 103, Marlborough, MA 01752, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 6 PM, Tue 8 AM - 3 PM, Wed 11 AM - 6 PM, Thu-Fri 8 AM - 3 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 91 Main Street Suite 103, Marlborough, MA 01752, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-massachusetts-216",
+    "regionDistrict": "Springfield, Massachusetts, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 42.125744,
+    "lng": -72.612091,
+    "name": {
+      "en": "Planned Parenthood - Western Massachusetts Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 413-732-1620",
+    "website": "https://www.plannedparenthood.org/health-center/massachusetts/springfield/01107/western-massachusetts-health-center-2662-90610",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3550 Main Street, Suite 201, Springfield, MA 01107, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 7:40 AM - 5 PM, Tue 7:40 AM - 6 PM, Wed 7:40 AM - 4 PM, Thu 7:40 AM - 6 PM, Fri 7:40 AM - 3 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3550 Main Street, Suite 201, Springfield, MA 01107, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-massachusetts-217",
+    "regionDistrict": "Worcester, Massachusetts, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 42.263182,
+    "lng": -71.818142,
+    "name": {
+      "en": "Planned Parenthood - Central Massachusetts Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 508-854-3300",
+    "website": "https://www.plannedparenthood.org/health-center/massachusetts/worcester/01609/central-massachusetts-health-center-2660-90610",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "470 Pleasant Street, Worcester, MA 01609, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 7:45 AM - 6 PM, Tue 7:45 AM - 5 PM, Wed-Thu 7:45 AM - 6 PM, Fri 7:45 AM - 3 PM, Sat 7:45 AM - 1:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 470 Pleasant Street, Worcester, MA 01609, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-michigan-218",
+    "regionDistrict": "Ann Arbor, Michigan, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 42.255268,
+    "lng": -83.699145,
+    "name": {
+      "en": "Planned Parenthood - Power Family Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 734-973-0710",
+    "website": "https://www.plannedparenthood.org/health-center/michigan/ann-arbor/48104/centro-de-salud-power-family-3296-90630",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3100 Professional Drive, Ann Arbor, MI 48104, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 4 PM, Tue 9 AM - 5 PM, Wed-Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3100 Professional Drive, Ann Arbor, MI 48104, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-michigan-219",
+    "regionDistrict": "Detroit, Michigan, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 42.350877,
+    "lng": -83.063994,
+    "name": {
+      "en": "Planned Parenthood - Detroit Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 313-831-7776",
+    "website": "https://www.plannedparenthood.org/health-center/michigan/detroit/48201/detroit-health-center-2890-90630",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "4229 Cass Ave., Detroit, MI 48201, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 9 AM - 5 PM, Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 4229 Cass Ave., Detroit, MI 48201, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-michigan-220",
+    "regionDistrict": "Ferndale, Michigan, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 42.465629,
+    "lng": -83.137444,
+    "name": {
+      "en": "Planned Parenthood - Ferndale Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 248-399-5900",
+    "website": "https://www.plannedparenthood.org/health-center/michigan/ferndale/48220/ferndale-health-center-4053-90630",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "23338 Woodward Ave., Ferndale, MI 48220, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 9 AM - 5 PM, Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 23338 Woodward Ave., Ferndale, MI 48220, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-michigan-221",
+    "regionDistrict": "Flint, Michigan, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.016091,
+    "lng": -83.745863,
+    "name": {
+      "en": "Planned Parenthood - Flint Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 810-238-3631",
+    "website": "https://www.plannedparenthood.org/health-center/michigan/flint/48532/flint-health-center-3298-90630",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "G-3371 Beecher Road, Flint, MI 48532, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at G-3371 Beecher Road, Flint, MI 48532, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-michigan-222",
+    "regionDistrict": "Grand Rapids, Michigan, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 42.959708,
+    "lng": -85.658105,
+    "name": {
+      "en": "Planned Parenthood - Irwin/Martin Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 616-459-3101",
+    "website": "https://www.plannedparenthood.org/health-center/michigan/grand-rapids/49503/irwinmartin-health-center-3295-90630",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "425 Cherry St. SE, Grand Rapids, MI 49503, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 425 Cherry St. SE, Grand Rapids, MI 49503, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-michigan-223",
+    "regionDistrict": "Kalamazoo, Michigan, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 42.276629,
+    "lng": -85.640985,
+    "name": {
+      "en": "Planned Parenthood - Kalamazoo Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 269-372-1200",
+    "website": "https://www.plannedparenthood.org/health-center/michigan/kalamazoo/49006/kalamazoo-health-center-3299-90630",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "4201 W Michigan Ave, Kalamazoo, MI 49006, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Wed 9 AM - 5 PM, Thu-Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 4201 W Michigan Ave, Kalamazoo, MI 49006, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-michigan-224",
+    "regionDistrict": "Traverse City, Michigan, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 44.75891,
+    "lng": -85.593185,
+    "name": {
+      "en": "Planned Parenthood - Walker Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 231-929-1844",
+    "website": "https://www.plannedparenthood.org/health-center/michigan/traverse-city/49686/walker-health-center-3297-90630",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1135 E. Eighth St., Traverse City, MI 49686, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 9 AM - 5 PM, Wed 8 AM - 6 PM, Thu 9 AM - 5 PM, Fri 9 AM - 3 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1135 E. Eighth St., Traverse City, MI 49686, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-minnesota-225",
+    "regionDistrict": "Brooklyn Park, Minnesota, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 45.092079,
+    "lng": -93.351608,
+    "name": {
+      "en": "Planned Parenthood - Brooklyn Park Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 763-560-3050",
+    "website": "https://www.plannedparenthood.org/health-center/minnesota/brooklyn-park/55443/brooklyn-park-health-center-2671-90720",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "7532 Brooklyn Blvd., Brooklyn Park, MN 55443, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 9 AM - 6 PM, Fri 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 7532 Brooklyn Blvd., Brooklyn Park, MN 55443, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-minnesota-226",
+    "regionDistrict": "Duluth, Minnesota, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 46.799521,
+    "lng": -92.113651,
+    "name": {
+      "en": "Planned Parenthood - Duluth Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 218-722-0833",
+    "website": "https://www.plannedparenthood.org/health-center/minnesota/duluth/55811/duluth-health-center-2929-90720",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1001 East Central Entrance, Suite 200, Duluth, MN 55811, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 10 AM - 6 PM, Wed 9 AM - 5 PM, Thu 10 AM - 6 PM, Fri 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1001 East Central Entrance, Suite 200, Duluth, MN 55811, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-minnesota-227",
+    "regionDistrict": "Eden Prairie, Minnesota, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 44.852829,
+    "lng": -93.429058,
+    "name": {
+      "en": "Planned Parenthood - Eden Prairie Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 952-653-4499",
+    "website": "https://www.plannedparenthood.org/health-center/minnesota/eden-prairie/55344/centro-de-salud-eden-prairie-3376-90720",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "582 Prairie Center Dr., Suite 215, Eden Prairie, MN 55344, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 4 PM, Tue 10 AM - 6 PM, Wed 8 AM - 4 PM, Thu 10 AM - 6 PM, Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 582 Prairie Center Dr., Suite 215, Eden Prairie, MN 55344, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-minnesota-228",
+    "regionDistrict": "Little Canada, Minnesota, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 45.008909,
+    "lng": -93.10528,
+    "name": {
+      "en": "Planned Parenthood - Little Canada Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 651-489-1328",
+    "website": "https://www.plannedparenthood.org/health-center/minnesota/little-canada/55117/little-canada-health-center-2706-90720",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "91 West Viking Drive, Little Canada, MN 55117, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 9:30 AM - 6 PM, Fri 9:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 91 West Viking Drive, Little Canada, MN 55117, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-minnesota-229",
+    "regionDistrict": "Mankato, Minnesota, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 44.145423,
+    "lng": -93.986672,
+    "name": {
+      "en": "Planned Parenthood - Mankato Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 507-387-5581",
+    "website": "https://www.plannedparenthood.org/health-center/minnesota/mankato/56001/mankato-health-center-2797-90720",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "340 Stadium Road Suite 400, Mankato, MN 56001, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 10 AM - 6 PM, Wed 9 AM - 5 PM, Thu 10 AM - 6 PM, Fri 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 340 Stadium Road Suite 400, Mankato, MN 56001, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-minnesota-230",
+    "regionDistrict": "Minneapolis, Minnesota, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 44.949585,
+    "lng": -93.294836,
+    "name": {
+      "en": "Planned Parenthood - Minneapolis Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 612-823-6300",
+    "website": "https://www.plannedparenthood.org/health-center/minnesota/minneapolis/55408/minneapolis-health-center-2719-90720",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1200 Lagoon Avenue, Minneapolis, MN 55408, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 9 AM - 7 PM, Sat-Sun 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1200 Lagoon Avenue, Minneapolis, MN 55408, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-minnesota-231",
+    "regionDistrict": "Moorhead, Minnesota, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 46.839065,
+    "lng": -96.767028,
+    "name": {
+      "en": "Planned Parenthood - Moorhead Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 218-236-7145",
+    "website": "https://www.plannedparenthood.org/health-center/minnesota/moorhead/56560/centro-de-salud-moorhead-2932-90720",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "803 Belsly Boulevard, Moorhead, MN 56560, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 803 Belsly Boulevard, Moorhead, MN 56560, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-minnesota-232",
+    "regionDistrict": "Rochester, Minnesota, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 44.031575,
+    "lng": -92.480505,
+    "name": {
+      "en": "Planned Parenthood - Rochester Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 507-288-5186",
+    "website": "https://www.plannedparenthood.org/health-center/minnesota/rochester/55901/rochester-health-center-2799-90720",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1212 7th St. NW, Rochester, MN 55901, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1212 7th St. NW, Rochester, MN 55901, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-minnesota-233",
+    "regionDistrict": "Saint Cloud, Minnesota, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 45.566122,
+    "lng": -94.150368,
+    "name": {
+      "en": "Planned Parenthood - St. Cloud Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 320-252-9504",
+    "website": "https://www.plannedparenthood.org/health-center/minnesota/saint-cloud/56304/st-cloud-health-center-2609-90720",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "451 E. St. Germain St, Suite 100, Saint Cloud, MN 56304, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 9 AM - 5 PM, Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 451 E. St. Germain St, Suite 100, Saint Cloud, MN 56304, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-minnesota-234",
+    "regionDistrict": "Saint Paul, Minnesota, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 44.96031,
+    "lng": -93.190228,
+    "name": {
+      "en": "Planned Parenthood - St. Paul Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 651-698-2406",
+    "website": "https://www.plannedparenthood.org/health-center/minnesota/saint-paul/55114/st-paul-health-center-4055-90720",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "671 Vandalia St., Saint Paul, MN 55114, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Sat 8 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 671 Vandalia St., Saint Paul, MN 55114, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-missouri-235",
+    "regionDistrict": "Columbia, Missouri, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.959867,
+    "lng": -92.334493,
+    "name": {
+      "en": "Planned Parenthood - Columbia Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 573-443-0427",
+    "website": "https://www.plannedparenthood.org/health-center/missouri/columbia/65203/columbia-health-center-2760-90740",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "711 N Providence Road, Columbia, MO 65203, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 10:30 AM - 5 PM, Wed-Sat 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 711 N Providence Road, Columbia, MO 65203, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-missouri-236",
+    "regionDistrict": "Gladstone, Missouri, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.188488,
+    "lng": -94.531212,
+    "name": {
+      "en": "Planned Parenthood - Northland Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 816-453-6000",
+    "website": "https://www.plannedparenthood.org/health-center/missouri/gladstone/64119/northland-center-2629-90740",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2920 NE 60th, Gladstone, MO 64119, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 10:30 AM - 5 PM, Wed-Fri 9 AM - 5 PM, Sat 9 AM - 2:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2920 NE 60th, Gladstone, MO 64119, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-missouri-237",
+    "regionDistrict": "Independence, Missouri, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.099417,
+    "lng": -94.412493,
+    "name": {
+      "en": "Planned Parenthood - Independence Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 816-252-3800",
+    "website": "https://www.plannedparenthood.org/health-center/missouri/independence/64050/independence-health-center-2630-90740",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "815 N Noland Road Suite #6, Independence, MO 64050, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 10:30 AM - 5 PM, Wed-Fri 9 AM - 5 PM, Sat 9 AM - 2:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 815 N Noland Road Suite #6, Independence, MO 64050, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-missouri-238",
+    "regionDistrict": "Kansas City, Missouri, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.041492,
+    "lng": -94.573837,
+    "name": {
+      "en": "Planned Parenthood - Patty Brous Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 816-756-2277",
+    "website": "https://www.plannedparenthood.org/health-center/missouri/kansas-city/64110/patty-brous-health-center-2628-90740",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1001 Emanuel Cleaver II Blvd. Suite 6, Kansas City, MO 64110, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 10:30 AM - 5 PM, Wed-Fri 9 AM - 5 PM, Sat 9 AM - 2:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1001 Emanuel Cleaver II Blvd. Suite 6, Kansas City, MO 64110, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-missouri-239",
+    "regionDistrict": "Manchester, Missouri, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.566325,
+    "lng": -90.495446,
+    "name": {
+      "en": "Planned Parenthood - West County Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 636-431-0030",
+    "website": "https://www.plannedparenthood.org/health-center/missouri/manchester/63088/west-county-health-center-2708-90770",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "#1 Stonegate Center, Manchester, MO 63088, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 8 AM - 6 PM, Fri 8 AM - 4 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at #1 Stonegate Center, Manchester, MO 63088, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-missouri-240",
+    "regionDistrict": "Saint Louis, Missouri, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.637047,
+    "lng": -90.251227,
+    "name": {
+      "en": "Planned Parenthood - Central West End Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 314-531-7526",
+    "website": "https://www.plannedparenthood.org/health-center/missouri/saint-louis/63108/central-west-end-health-center-3301-90770",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "4251 Forest Park Avenue, Saint Louis, MO 63108, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 9 AM - 5 PM, Wed 11 AM - 7 PM, Thu 9 AM - 5 PM, Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 4251 Forest Park Avenue, Saint Louis, MO 63108, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-missouri-241",
+    "regionDistrict": "Saint Peters, Missouri, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.792393,
+    "lng": -90.617933,
+    "name": {
+      "en": "Planned Parenthood - St. Peters Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 636-279-3339",
+    "website": "https://www.plannedparenthood.org/health-center/missouri/saint-peters/63376/st-peters-health-center-2709-90770",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "208 Mid Rivers Center, Saint Peters, MO 63376, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 9 AM - 5 PM, Wed 11 AM - 7 PM, Thu 9 AM - 5 PM, Fri 8 AM - 4 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 208 Mid Rivers Center, Saint Peters, MO 63376, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-missouri-242",
+    "regionDistrict": "Springfield, Missouri, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.159477,
+    "lng": -93.287558,
+    "name": {
+      "en": "Planned Parenthood - Springfield Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 417-883-3800",
+    "website": "https://www.plannedparenthood.org/health-center/missouri/springfield/65807/springfield-health-center-2428-90770",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "626 E Battlefield Road., Springfield, MO 65807, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue-Thu 9 AM - 5 PM, Fri 8 AM - 4 PM, Sat 8 AM - 1 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 626 E Battlefield Road., Springfield, MO 65807, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-montana-243",
+    "regionDistrict": "Billings, Montana, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 45.776558,
+    "lng": -108.56364,
+    "name": {
+      "en": "Planned Parenthood - Billings West Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 406-869-5000",
+    "website": "https://www.plannedparenthood.org/health-center/montana/billings/59102/billings-west-health-center-2441-90790",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1844 Broadwater #4, Billings, MT 59102, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1844 Broadwater #4, Billings, MT 59102, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-montana-244",
+    "regionDistrict": "Billings, Montana, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 45.82704,
+    "lng": -108.489449,
+    "name": {
+      "en": "Planned Parenthood - Planned Parenthood Heights"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 406-869-5000",
+    "website": "https://www.plannedparenthood.org/health-center/montana/billings/59105/planned-parenthood-heights-2438-90790",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "100 West Wicks Lane, Billings, MT 59105, USA"
+    },
+    "services": {
+      "en": [
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 100 West Wicks Lane, Billings, MT 59105, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-montana-245",
+    "regionDistrict": "Great Falls, Montana, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 47.502733,
+    "lng": -111.29175,
+    "name": {
+      "en": "Planned Parenthood - Great Falls Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 406-869-5000",
+    "website": "https://www.plannedparenthood.org/health-center/montana/great-falls/59405/great-falls-health-center-2442-90790",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "211 9th Street South, Great Falls, MT 59405, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8:30 AM - 5:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 211 9th Street South, Great Falls, MT 59405, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-montana-246",
+    "regionDistrict": "Helena, Montana, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 46.602719,
+    "lng": -112.057595,
+    "name": {
+      "en": "Planned Parenthood - Helena Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 406-869-5000",
+    "website": "https://www.plannedparenthood.org/health-center/montana/helena/59601/helena-health-center-2443-90790",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1500 Cannon, Helena, MT 59601, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1500 Cannon, Helena, MT 59601, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-montana-247",
+    "regionDistrict": "Missoula, Montana, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 46.870217,
+    "lng": -113.992229,
+    "name": {
+      "en": "Planned Parenthood - Missoula Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 406-869-5000",
+    "website": "https://www.plannedparenthood.org/health-center/montana/missoula/59802/missoula-health-center-2440-90790",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "219 East Main Street, Missoula, MT 59802, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 9 AM - 5:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 219 East Main Street, Missoula, MT 59802, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-nebraska-248",
+    "regionDistrict": "Lincoln, Nebraska, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.756221,
+    "lng": -96.654411,
+    "name": {
+      "en": "Planned Parenthood - Lincoln Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 877-859-0587",
+    "website": "https://www.plannedparenthood.org/health-center/nebraska/lincoln/68516/lincoln-health-center-4062-90720",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "5631 S. 48th Street Suite 100, Lincoln, NE 68516, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 9 AM - 5 PM, Wed 11 AM - 7 PM, Thu 9 AM - 5 PM, Fri 9 AM - 4 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 5631 S. 48th Street Suite 100, Lincoln, NE 68516, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-nebraska-249",
+    "regionDistrict": "Omaha, Nebraska, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.287605,
+    "lng": -96.055359,
+    "name": {
+      "en": "Planned Parenthood - Omaha Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 877-859-0589",
+    "website": "https://www.plannedparenthood.org/health-center/nebraska/omaha/68134/omaha-health-center-2447-90720",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3105 N. 93rd St, Omaha, NE 68134, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8:30 AM - 4:30 PM, Tue 11 AM - 7 PM, Wed-Fri 8:30 AM - 4:30 PM, Sat 10 AM - 3 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3105 N. 93rd St, Omaha, NE 68134, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-nevada-250",
+    "regionDistrict": "North Las Vegas, Nevada, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 36.199684,
+    "lng": -115.119337,
+    "name": {
+      "en": "Planned Parenthood - North Las Vegas Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "",
+    "website": "https://www.plannedparenthood.org/health-center/nevada/north-las-vegas/89030/north-las-vegas-health-center-21949-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2225 Civic Center Drive, Suite 230, North Las Vegas, NV 89030, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2225 Civic Center Drive, Suite 230, North Las Vegas, NV 89030, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-nevada-251",
+    "regionDistrict": "Reno, Nevada, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.454807,
+    "lng": -119.779653,
+    "name": {
+      "en": "Planned Parenthood - Reno Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 775-688-5555",
+    "website": "https://www.plannedparenthood.org/health-center/nevada/reno/89511/reno-health-center-2262-90130",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "8025 S Virginia St, Reno, NV 89511, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Wed 8:30 AM - 5 PM, Thu 8 AM - 5 PM, Fri 8:30 AM - 5 PM, Sat 8 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 8025 S Virginia St, Reno, NV 89511, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-hampshire-252",
+    "regionDistrict": "Derry, New Hampshire, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 42.881446,
+    "lng": -71.323419,
+    "name": {
+      "en": "Planned Parenthood - Derry Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 603-434-1354",
+    "website": "https://www.plannedparenthood.org/health-center/new-hampshire/derry/03038/derry-health-center-2742-91770",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "4 Birch Street, Derry, NH 03038, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8:30 AM - 4:30 PM, Tue 11 AM - 7 PM, Wed-Fri 8:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 4 Birch Street, Derry, NH 03038, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-hampshire-253",
+    "regionDistrict": "Exeter, New Hampshire, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 42.980239,
+    "lng": -70.935371,
+    "name": {
+      "en": "Planned Parenthood - Exeter Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 603-772-9315",
+    "website": "https://www.plannedparenthood.org/health-center/new-hampshire/exeter/03833/centro-de-salud-exeter-2739-91770",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "108 High Street, Exeter, NH 03833, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue-Fri 8:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 108 High Street, Exeter, NH 03833, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-hampshire-254",
+    "regionDistrict": "Keene, New Hampshire, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 42.9343,
+    "lng": -72.281306,
+    "name": {
+      "en": "Planned Parenthood - Keene Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 603-352-6898",
+    "website": "https://www.plannedparenthood.org/health-center/new-hampshire/keene/03431/keene-health-center-2744-91770",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "8 Middle Street, Keene, NH 03431, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 10 AM - 6 PM, Wed 9 AM - 5 PM, Thu 10 AM - 6 PM, Fri 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 8 Middle Street, Keene, NH 03431, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-hampshire-255",
+    "regionDistrict": "Manchester, New Hampshire, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.001652,
+    "lng": -71.463164,
+    "name": {
+      "en": "Planned Parenthood - Manchester Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 603-669-7321",
+    "website": "https://www.plannedparenthood.org/health-center/new-hampshire/manchester/03104/manchester-health-center-2740-91770",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "24 Pennacook Street, Manchester, NH 03104, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 8:30 AM - 7 PM, Wed 8:30 AM - 4:30 PM, Thu 8:30 AM - 7 PM, Fri-Sat 8:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 24 Pennacook Street, Manchester, NH 03104, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-jersey-256",
+    "regionDistrict": "Absecon, New Jersey, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.426681,
+    "lng": -74.505907,
+    "name": {
+      "en": "Planned Parenthood - Absecon Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "",
+    "website": "https://www.plannedparenthood.org/health-center/new-jersey/absecon/08201/absecon-health-center-21895-90900",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "320 Ohio Ave, Absecon, NJ 08201, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue 9 AM - 4:30 PM, Wed 11 AM - 7 PM, Thu-Fri 9 AM - 4:30 PM, Sat 8 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menstrual and Period Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 320 Ohio Ave, Absecon, NJ 08201, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-jersey-257",
+    "regionDistrict": "Camden, New Jersey, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.940987,
+    "lng": -75.11956,
+    "name": {
+      "en": "Planned Parenthood - Camden Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "",
+    "website": "https://www.plannedparenthood.org/health-center/new-jersey/camden/08103/camden-center-3312-90900",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "317 Broadway, Camden, NJ 08103, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10 AM - 7 PM, Tue 8:30 AM - 6 PM, Wed 9:30 AM - 7 PM, Thu-Fri 8:30 AM - 6 PM, Sat 8 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menstrual and Period Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 317 Broadway, Camden, NJ 08103, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-jersey-258",
+    "regionDistrict": "Delran, New Jersey, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.023536,
+    "lng": -74.937668,
+    "name": {
+      "en": "Planned Parenthood - Delran Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "",
+    "website": "https://www.plannedparenthood.org/health-center/new-jersey/delran/08075/delran-health-center-4147-90900",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "8008 Route 130N, Building B Suite 305, Delran, NJ 08075, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9:30 AM - 5 PM, Tue 9 AM - 4 PM, Wed 11:30 AM - 7 PM, Thu 9:30 AM - 5 PM, Fri 9 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menstrual and Period Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 8008 Route 130N, Building B Suite 305, Delran, NJ 08075, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-jersey-259",
+    "regionDistrict": "East Orange, New Jersey, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.767059,
+    "lng": -74.218521,
+    "name": {
+      "en": "Planned Parenthood - East Orange Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 973-674-4343",
+    "website": "https://www.plannedparenthood.org/health-center/new-jersey/east-orange/07018/east-orange-health-center-2551-90920",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "560 Dr. Martin Luther King Blvd., Ste. 100, East Orange, NJ 07018, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 9 AM - 4:30 PM, Wed 10 AM - 6:30 PM, Thu 9 AM - 3:30 PM, Fri 9 AM - 1:30 PM, Sat 8:30 AM - 1 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 560 Dr. Martin Luther King Blvd., Ste. 100, East Orange, NJ 07018, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-jersey-260",
+    "regionDistrict": "Elizabeth, New Jersey, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.662311,
+    "lng": -74.214287,
+    "name": {
+      "en": "Planned Parenthood - Elizabeth Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "",
+    "website": "https://www.plannedparenthood.org/health-center/new-jersey/elizabeth/07201/elizabeth-health-center-2599-90900",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1171 Elizabeth Avenue, Elizabeth, NJ 07201, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Sat 8 AM - 8 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menstrual and Period Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1171 Elizabeth Avenue, Elizabeth, NJ 07201, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-jersey-261",
+    "regionDistrict": "Flemington, New Jersey, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.543785,
+    "lng": -74.858136,
+    "name": {
+      "en": "Planned Parenthood - Flemington Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "",
+    "website": "https://www.plannedparenthood.org/health-center/new-jersey/flemington/08822/flemington-health-center-2596-90900",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "349 Rt 31 South, Country Side Plaza, Building B, Suite 503, Flemington, NJ 08822, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Wed 9 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menstrual and Period Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 349 Rt 31 South, Country Side Plaza, Building B, Suite 503, Flemington, NJ 08822, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-jersey-262",
+    "regionDistrict": "Hackensack, New Jersey, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.897182,
+    "lng": -74.040329,
+    "name": {
+      "en": "Planned Parenthood - Hackensack Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "",
+    "website": "https://www.plannedparenthood.org/health-center/new-jersey/hackensack/07601/hackensack-health-center-2947-90900",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "575 Main Street, Hackensack, NJ 07601, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 11 AM - 7:30 PM, Wed 9 AM - 5 PM, Thu 10 AM - 5 PM, Fri 9 AM - 3:30 PM, Sat 9 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menstrual and Period Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 575 Main Street, Hackensack, NJ 07601, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-jersey-263",
+    "regionDistrict": "Hamilton Square, New Jersey, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.221059,
+    "lng": -74.637456,
+    "name": {
+      "en": "Planned Parenthood - Hamilton Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "",
+    "website": "https://www.plannedparenthood.org/health-center/new-jersey/hamilton-square/08690/hamilton-health-center-2343-90900",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2279 State Highway 33, Golden Crest Corporate Center, Suite 510, Hamilton Square, NJ 08690, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 7 AM - 7 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menstrual and Period Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2279 State Highway 33, Golden Crest Corporate Center, Suite 510, Hamilton Square, NJ 08690, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-jersey-264",
+    "regionDistrict": "Montclair, New Jersey, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.814911,
+    "lng": -74.216464,
+    "name": {
+      "en": "Planned Parenthood - Montclair Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 973-746-7116",
+    "website": "https://www.plannedparenthood.org/health-center/new-jersey/montclair/07042/montclair-center-2550-90920",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "29 N Fullerton Ave, Montclair, NJ 07042, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 3:30 PM, Tue-Wed 9 AM - 4:30 PM, Thu 10 AM - 6:30 PM, Fri 9 AM - 1:30 PM, Sat 8:30 AM - 1 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 29 N Fullerton Ave, Montclair, NJ 07042, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-jersey-265",
+    "regionDistrict": "Morristown, New Jersey, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.806111,
+    "lng": -74.483203,
+    "name": {
+      "en": "Planned Parenthood - Morristown Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "",
+    "website": "https://www.plannedparenthood.org/health-center/new-jersey/morristown/07960/morristown-health-center-3307-90900",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "196 Speedwell Ave, Morristown, NJ 07960, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 4:30 PM, Tue 9:30 AM - 5:30 PM, Wed 9 AM - 4:30 PM, Thu 11 AM - 7 PM, Fri 9 AM - 4:30 PM, Sat 8 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menstrual and Period Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 196 Speedwell Ave, Morristown, NJ 07960, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-jersey-266",
+    "regionDistrict": "Newark, New Jersey, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.729898,
+    "lng": -74.157885,
+    "name": {
+      "en": "Planned Parenthood - Ironbound Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 973-465-7707",
+    "website": "https://www.plannedparenthood.org/health-center/new-jersey/newark/07105/ironbound-health-center-2554-90920",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "70 Adams St, Suite 13, Newark, NJ 07105, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10 AM - 6:30 PM, Tue 9 AM - 3:30 PM, Wed-Thu 9 AM - 4:30 PM, Fri 9 AM - 1:30 PM, Sat 8:30 AM - 1 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 70 Adams St, Suite 13, Newark, NJ 07105, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-jersey-267",
+    "regionDistrict": "Newark, New Jersey, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.723126,
+    "lng": -74.141613,
+    "name": {
+      "en": "Planned Parenthood - Mulberry Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 973-622-3900",
+    "website": "https://www.plannedparenthood.org/health-center/new-jersey/newark/07102/mulberry-health-center-4225-90920",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "240 Mulberry Street, Floor 1, Newark, NJ 07102, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10 AM - 8 PM, Tue 9 AM - 7 PM, Wed 8 AM - 7:30 PM, Thu 10 AM - 8 PM, Fri 9 AM - 7 PM, Sat-Sun 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 240 Mulberry Street, Floor 1, Newark, NJ 07102, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-jersey-268",
+    "regionDistrict": "Newton, New Jersey, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.058064,
+    "lng": -74.751395,
+    "name": {
+      "en": "Planned Parenthood - Newton Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "",
+    "website": "https://www.plannedparenthood.org/health-center/new-jersey/newton/07860/newton-health-center-2555-90900",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "8 Moran Street, Newton, NJ 07860, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue 8:45 AM - 3:45 PM, Thu 11 AM - 6:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menstrual and Period Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 8 Moran Street, Newton, NJ 07860, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-jersey-269",
+    "regionDistrict": "Paterson, New Jersey, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.917749,
+    "lng": -74.144365,
+    "name": {
+      "en": "Planned Parenthood - Paterson Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 973-345-3883",
+    "website": "https://www.plannedparenthood.org/health-center/new-jersey/paterson/07514/paterson-center-2557-90920",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "680 Broadway, Paterson, NJ 07514, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10 AM - 6:30 PM, Tue 9 AM - 3:30 PM, Wed-Thu 9 AM - 4:30 PM, Fri 9 AM - 1:30 PM, Sat 8:30 AM - 1 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 680 Broadway, Paterson, NJ 07514, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-jersey-270",
+    "regionDistrict": "Perth Amboy, New Jersey, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.511371,
+    "lng": -74.282918,
+    "name": {
+      "en": "Planned Parenthood - Perth Amboy Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "",
+    "website": "https://www.plannedparenthood.org/health-center/new-jersey/perth-amboy/08861/perth-amboy-center-3053-90900",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "450 Market Street, Perth Amboy, NJ 08861, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue 9 AM - 4:30 PM, Wed 10:30 AM - 6 PM, Thu-Fri 9 AM - 4:30 PM, Sat 9 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menstrual and Period Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 450 Market Street, Perth Amboy, NJ 08861, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-jersey-271",
+    "regionDistrict": "Shrewsbury, New Jersey, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.33776,
+    "lng": -74.066508,
+    "name": {
+      "en": "Planned Parenthood - Shrewsbury Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "",
+    "website": "https://www.plannedparenthood.org/health-center/new-jersey/shrewsbury/07702/shrewsbury-center-3510-90900",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "69 East Newman Springs Road, Shrewsbury, NJ 07702, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 9 AM - 4:30 PM, Wed 9 AM - 5 PM, Thu 9 AM - 5:30 PM, Fri 10 AM - 4:30 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menstrual and Period Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 69 East Newman Springs Road, Shrewsbury, NJ 07702, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-jersey-272",
+    "regionDistrict": "Somerset, New Jersey, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.471505,
+    "lng": -74.493362,
+    "name": {
+      "en": "Planned Parenthood - Franklin Township Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "",
+    "website": "https://www.plannedparenthood.org/health-center/new-jersey/somerset/08873/franklin-township-center-3887-90900",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1323 Route 27, Somerset, NJ 08873, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 9 AM - 4:30 PM, Wed 11:30 AM - 7:30 PM, Thu-Fri 9 AM - 4:30 PM, Sat 9 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menstrual and Period Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1323 Route 27, Somerset, NJ 08873, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-jersey-273",
+    "regionDistrict": "Trenton, New Jersey, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.220678,
+    "lng": -74.755918,
+    "name": {
+      "en": "Planned Parenthood - Trenton Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "",
+    "website": "https://www.plannedparenthood.org/health-center/new-jersey/trenton/08608/trenton-health-center-3304-90900",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "437 East State Street, Trenton, NJ 08608, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9:30 AM - 7 PM, Tue 8:30 AM - 6 PM, Wed 10 AM - 7 PM, Thu-Fri 8:30 AM - 6 PM, Sat 8 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menstrual and Period Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 437 East State Street, Trenton, NJ 08608, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-jersey-274",
+    "regionDistrict": "Washington, New Jersey, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.758751,
+    "lng": -74.978178,
+    "name": {
+      "en": "Planned Parenthood - Washington Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "",
+    "website": "https://www.plannedparenthood.org/health-center/new-jersey/washington/07882/washington-health-center-2598-90900",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "66 East Washington Avenue, Washington, NJ 07882, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8:30 AM - 4 PM, Sat 8 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menstrual and Period Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 66 East Washington Avenue, Washington, NJ 07882, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-mexico-275",
+    "regionDistrict": "Albuquerque, New Mexico, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 35.134125,
+    "lng": -106.532781,
+    "name": {
+      "en": "Planned Parenthood - Eubank Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 505-265-9511",
+    "website": "https://www.plannedparenthood.org/health-center/new-mexico/albuquerque/87111/eubank-health-center-10036-90210",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "4630 Eubank Blvd NE, Albuquerque, NM 87111, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 4630 Eubank Blvd NE, Albuquerque, NM 87111, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-mexico-276",
+    "regionDistrict": "Albuquerque, New Mexico, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 35.078062,
+    "lng": -106.59494,
+    "name": {
+      "en": "Planned Parenthood - Washington Street Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "",
+    "website": "https://www.plannedparenthood.org/health-center/new-mexico/albuquerque/87108/washington-street-health-center-21077-90210",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "136 Washington St SE, Suite A, Albuquerque, NM 87108, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Wed-Fri 10 AM - 6:30 PM, Sat 10 AM - 3 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 136 Washington St SE, Suite A, Albuquerque, NM 87108, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-mexico-277",
+    "regionDistrict": "Farmington, New Mexico, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 36.748601,
+    "lng": -108.190723,
+    "name": {
+      "en": "Planned Parenthood - Farmington Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 505-327-0451",
+    "website": "https://www.plannedparenthood.org/health-center/new-mexico/farmington/87401/farmington-health-center-2407-90210",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1308 E. 20th Street, Farmington, NM 87401, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 8 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1308 E. 20th Street, Farmington, NM 87401, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-mexico-278",
+    "regionDistrict": "Las Cruces, New Mexico, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 32.290665,
+    "lng": -106.733885,
+    "name": {
+      "en": "Planned Parenthood - Las Cruces Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 575-386-5204",
+    "website": "https://www.plannedparenthood.org/health-center/new-mexico/las-cruces/88011/las-cruces-health-center-3816-90210",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2525 S. Telshor Suite 200 Bldg #15, Las Cruces, NM 88011, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 9 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menstrual and Period Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2525 S. Telshor Suite 200 Bldg #15, Las Cruces, NM 88011, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-mexico-279",
+    "regionDistrict": "Santa Fe, New Mexico, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 35.659298,
+    "lng": -105.960062,
+    "name": {
+      "en": "Planned Parenthood - Santa Fe Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 505-982-3684",
+    "website": "https://www.plannedparenthood.org/health-center/new-mexico/santa-fe/87505/santa-fe-health-center-2801-90210",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "730 St. Michael's Drive, Suite 4B, Santa Fe, NM 87505, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 8 AM - 4:30 PM, Wed 9 AM - 5:30 PM, Thu 10 AM - 6:30 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines, Sexual and Reproductive Concerns",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 730 St. Michael's Drive, Suite 4B, Santa Fe, NM 87505, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-280",
+    "regionDistrict": "Albany, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 42.68068,
+    "lng": -73.78877,
+    "name": {
+      "en": "Planned Parenthood - Albany Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 518-434-5678",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/albany/12206/albany-health-center-3336-91020",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "855 Central Ave., Albany, NY 12206, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 4 PM, Tue 9 AM - 5 PM, Wed-Thu 11:30 AM - 7:30 PM, Fri 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 855 Central Ave., Albany, NY 12206, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-281",
+    "regionDistrict": "Batavia, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.001107,
+    "lng": -78.193512,
+    "name": {
+      "en": "Planned Parenthood - Batavia Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 866-600-6886",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/batavia/14020/batavia-health-center-2353-91040",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "222 W Main Street, Batavia, NY 14020, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8:30 AM - 5 PM, Wed 10:30 AM - 7 PM, Fri 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 222 W Main Street, Batavia, NY 14020, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-282",
+    "regionDistrict": "Brighton, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.114714,
+    "lng": -77.59796,
+    "name": {
+      "en": "Planned Parenthood - Brighton Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 866-600-6886",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/brighton/14618/brighton-health-center-3787-91040",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2235 S Clinton, Brighton, NY 14618, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Wed 8:30 AM - 5 PM, Thu 10:30 AM - 7 PM, Fri 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2235 S Clinton, Brighton, NY 14618, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-283",
+    "regionDistrict": "Bronx, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.818739,
+    "lng": -73.927164,
+    "name": {
+      "en": "Planned Parenthood - The Bronx Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 212-965-7000",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/bronx/10451/the-bronx-center-2524-91110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "349 E 149th Street, 2nd Floor (next to Citibank), Bronx, NY 10451, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 8 AM - 7 PM, Fri 8 AM - 6 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 349 E 149th Street, 2nd Floor (next to Citibank), Bronx, NY 10451, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-284",
+    "regionDistrict": "Brooklyn, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.692726,
+    "lng": -73.991125,
+    "name": {
+      "en": "Planned Parenthood - Joan Malin Brooklyn Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 212-965-7000",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/brooklyn/11201/joan-malin-brooklyn-health-center-2522-91110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "44 Court Street, 4th Floor, Brooklyn, NY 11201, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 8 AM - 7 PM, Fri-Sat 8 AM - 6 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 44 Court Street, 4th Floor, Brooklyn, NY 11201, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-285",
+    "regionDistrict": "Buffalo, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 42.940514,
+    "lng": -78.835566,
+    "name": {
+      "en": "Planned Parenthood - Buffalo Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 866-600-6886",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/buffalo/14214/buffalo-health-center-3334-91040",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "60 East Amherst Street, Buffalo, NY 14214, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 9 AM - 5 PM, Wed 11 AM - 7 PM, Thu-Fri 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 60 East Amherst Street, Buffalo, NY 14214, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-286",
+    "regionDistrict": "Canandaigua, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 42.885984,
+    "lng": -77.27789,
+    "name": {
+      "en": "Planned Parenthood - Canandaigua Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 866-600-6886",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/canandaigua/14424/canandaigua-health-center-2352-91040",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "15 LaFayette Avenue, Canandaigua, NY 14424, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8:30 AM - 5 PM, Tue 10:30 AM - 7 PM, Fri 8:30 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 15 LaFayette Avenue, Canandaigua, NY 14424, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-287",
+    "regionDistrict": "Canton, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 44.594881,
+    "lng": -75.171039,
+    "name": {
+      "en": "Planned Parenthood - Canton Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 315-386-8821",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/canton/13617/canton-center-2881-91210",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "9 Miner Street, Canton, NY 13617, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 4 PM, Tue 7 AM - 5:30 PM, Wed 8 AM - 6:30 PM, Thu 7 AM - 5:30 PM, Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 9 Miner Street, Canton, NY 13617, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-288",
+    "regionDistrict": "Corning, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 42.150132,
+    "lng": -77.062551,
+    "name": {
+      "en": "Planned Parenthood - Corning Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 607-962-4686",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/corning/14830/corning-health-center-2345-91110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "35 West William Street, Corning, NY 14830, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue-Thu 9 AM - 5 PM, Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 35 West William Street, Corning, NY 14830, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-289",
+    "regionDistrict": "Elmira, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 42.094146,
+    "lng": -76.794877,
+    "name": {
+      "en": "Planned Parenthood - Elmira Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 607-734-3313",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/elmira/14901/elmira-health-center-2349-91110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "755 E. Church Street, Elmira, NY 14901, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Wed 11 AM - 7 PM, Thu 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 755 E. Church Street, Elmira, NY 14901, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-290",
+    "regionDistrict": "Hempstead, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.709846,
+    "lng": -73.612776,
+    "name": {
+      "en": "Planned Parenthood - Hempstead Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 516-750-2500",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/hempstead/11550/hempstead-center-3321-91110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "540 Fulton Ave, Hempstead, NY 11550, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 8 AM - 7 PM, Fri 8 AM - 6 PM, Sat 8 AM - 3 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 540 Fulton Ave, Hempstead, NY 11550, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-291",
+    "regionDistrict": "Hudson, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 42.25853,
+    "lng": -73.766663,
+    "name": {
+      "en": "Planned Parenthood - Hudson Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 518-828-4675",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/hudson/12534/hudson-health-center-2380-91020",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "804 Columbia Street, Hudson, NY 12534, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 4 PM, Tue-Wed 9 AM - 5 PM, Thu 11:30 AM - 7:30 PM, Fri 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 804 Columbia Street, Hudson, NY 12534, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-292",
+    "regionDistrict": "Huntington, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.860111,
+    "lng": -73.420699,
+    "name": {
+      "en": "Planned Parenthood - Huntington Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 631-427-7154",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/huntington/11743/huntington-center-2318-91220",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "755 New York Ave 3rd Floor, Huntington, NY 11743, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 11 AM - 7 PM, Wed 12 PM - 8 PM, Thu-Fri 9 AM - 5 PM, Sat 9 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 755 New York Ave 3rd Floor, Huntington, NY 11743, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-293",
+    "regionDistrict": "Ithaca, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 42.440092,
+    "lng": -76.509674,
+    "name": {
+      "en": "Planned Parenthood - Ithaca Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 607-273-1513",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/ithaca/14850/ithaca-health-center-3333-91110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "620 West Seneca Street, Ithaca, NY 14850, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 10 AM - 6 PM, Wed-Thu 9 AM - 5 PM, Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 620 West Seneca Street, Ithaca, NY 14850, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-294",
+    "regionDistrict": "Johnstown, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.020544,
+    "lng": -74.36848,
+    "name": {
+      "en": "Planned Parenthood - Johnstown Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 518-736-1911",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/johnstown/12095/johnstown-center-3530-91110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "400 North Perry Street, Johnstown, NY 12095, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue 9:30 AM - 5 PM, Thu 9 AM - 5 PM, Fri 8 AM - 3 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 400 North Perry Street, Johnstown, NY 12095, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-295",
+    "regionDistrict": "Kingston, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.928646,
+    "lng": -73.999743,
+    "name": {
+      "en": "Planned Parenthood - Kingston Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 845-562-7800",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/kingston/12401/kingston-health-center-2623-91110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "21 Grand Street, Kingston, NY 12401, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Wed 8:30 AM - 4 PM, Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 21 Grand Street, Kingston, NY 12401, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-296",
+    "regionDistrict": "Lowville, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.776648,
+    "lng": -75.478849,
+    "name": {
+      "en": "Planned Parenthood - Lowville Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 315-804-6174",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/lowville/13367/lowville-center-2882-91210",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "7398 Turin Rd, Lowville, NY 13367, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue 9 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 7398 Turin Rd, Lowville, NY 13367, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-297",
+    "regionDistrict": "Malone, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 44.848061,
+    "lng": -74.305194,
+    "name": {
+      "en": "Planned Parenthood - Malone Clinic"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 518-483-7150",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/malone/12953/malone-clinic-2778-91210",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "246 W. Main Street Suites 1 and 2, Malone, NY 12953, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue-Thu 7 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 246 W. Main Street Suites 1 and 2, Malone, NY 12953, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-298",
+    "regionDistrict": "Massapequa, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.683571,
+    "lng": -73.430518,
+    "name": {
+      "en": "Planned Parenthood - Massapequa Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 516-750-2500",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/massapequa/11758/massapequa-center-2788-91110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "35 Carmans Road, Massapequa, NY 11758, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Wed 8:30 AM - 7 PM, Thu 11 AM - 7 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 35 Carmans Road, Massapequa, NY 11758, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-299",
+    "regionDistrict": "Mount Vernon, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.912484,
+    "lng": -73.837673,
+    "name": {
+      "en": "Planned Parenthood - Mount Vernon Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 914-668-7927",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/mount-vernon/10550/mount-vernon-center-2204-91220",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "6 Gramatan Avenue, 4th Floor, Mount Vernon, NY 10550, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 9 AM - 7 PM, Wed 10 AM - 8 PM, Thu-Fri 9 AM - 5 PM, Sat 9 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 6 Gramatan Avenue, 4th Floor, Mount Vernon, NY 10550, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-300",
+    "regionDistrict": "New Rochelle, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.912485,
+    "lng": -73.790486,
+    "name": {
+      "en": "Planned Parenthood - New Rochelle Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 914-632-4442",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/new-rochelle/10801/new-rochelle-center-2206-91220",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "150 Lockwood Avenue Suite LL-1, New Rochelle, NY 10801, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 12 PM - 8 PM, Tue 9 AM - 5 PM, Wed 9 AM - 7 PM, Thu-Fri 9 AM - 5 PM, Sat 9 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 150 Lockwood Avenue Suite LL-1, New Rochelle, NY 10801, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-301",
+    "regionDistrict": "Newburgh, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.49689,
+    "lng": -74.029625,
+    "name": {
+      "en": "Planned Parenthood - Newburgh Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 845-562-7800",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/newburgh/12550/newburgh-health-center-3995-91110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "136 Lake Street, Suite11, Newburgh, NY 12550, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 5 PM, Tue 9 AM - 5 PM, Wed 8 AM - 4:30 PM, Thu 10 AM - 6 PM, Fri 8:30 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 136 Lake Street, Suite11, Newburgh, NY 12550, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-302",
+    "regionDistrict": "Niagara Falls, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.095761,
+    "lng": -79.050207,
+    "name": {
+      "en": "Planned Parenthood - Niagara Falls Office"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 866-600-6886",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/niagara-falls/14301/niagara-falls-office-2976-91040",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "750 Portage Road, Niagara Falls, NY 14301, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue 11 AM - 7 PM, Thu 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 750 Portage Road, Niagara Falls, NY 14301, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-303",
+    "regionDistrict": "North Tonawanda, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.022263,
+    "lng": -78.877466,
+    "name": {
+      "en": "Planned Parenthood - North Tonawanda Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 866-600-6886",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/north-tonawanda/14120/north-tonawanda-health-center-2977-91040",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "15 Webster Street, North Tonawanda, NY 14120, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Wed 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 15 Webster Street, North Tonawanda, NY 14120, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-304",
+    "regionDistrict": "Ogdensburg, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 44.698215,
+    "lng": -75.491254,
+    "name": {
+      "en": "Planned Parenthood - Ogdensburg Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 315-393-6544",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/ogdensburg/13669/centro-ogdensburg-2880-91210",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "419 Ford Street, Ogdensburg, NY 13669, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Thu 10 AM - 3 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 419 Ford Street, Ogdensburg, NY 13669, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-305",
+    "regionDistrict": "Patchogue, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.779605,
+    "lng": -73.035199,
+    "name": {
+      "en": "Planned Parenthood - Patchogue Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 631-475-5705",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/patchogue/11772/patchogue-center-2317-91220",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "450 Waverly Ave, Suite 4, Patchogue, NY 11772, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10 AM - 8 PM, Tue 9 AM - 5 PM, Wed 12 PM - 8 PM, Thu-Fri 9 AM - 5 PM, Sat 9 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 450 Waverly Ave, Suite 4, Patchogue, NY 11772, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-306",
+    "regionDistrict": "Plattsburgh, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 44.697059,
+    "lng": -73.457167,
+    "name": {
+      "en": "Planned Parenthood - Plattsburgh Clinic"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 518-561-4430",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/plattsburgh/12901/plattsburgh-clinic-3315-91210",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "66 Brinkerhoff Street, Plattsburgh, NY 12901, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue 8:30 AM - 7 PM, Wed-Thu 7 AM - 5:30 PM, Fri 7 AM - 3 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 66 Brinkerhoff Street, Plattsburgh, NY 12901, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-307",
+    "regionDistrict": "Poughkeepsie, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.701336,
+    "lng": -73.929068,
+    "name": {
+      "en": "Planned Parenthood - Poughkeepsie Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 845-562-7800",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/poughkeepsie/12601/poughkeepsie-health-center-2621-91110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "17 Noxon Street, Poughkeepsie, NY 12601, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8:30 AM - 4:30 PM, Tue 8 AM - 4:30 PM, Wed 8 AM - 4 PM, Thu 9:30 AM - 5 PM, Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 17 Noxon Street, Poughkeepsie, NY 12601, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-308",
+    "regionDistrict": "Queens, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.746553,
+    "lng": -73.946146,
+    "name": {
+      "en": "Planned Parenthood - Diane L. Max Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 212-965-7000",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/queens/11101/diane-l-max-health-center-4184-91110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "21-41 45th Road, Queens, NY 11101, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 8 AM - 7 PM, Fri-Sat 8 AM - 6 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 21-41 45th Road, Queens, NY 11101, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-309",
+    "regionDistrict": "Queensbury, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.346285,
+    "lng": -73.655841,
+    "name": {
+      "en": "Planned Parenthood - Queensbury Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 518-792-0994",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/queensbury/12804/queensbury-health-center-4257-91110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "543 Bay Road, Queensbury, NY 12804, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 6 PM, Tue 9 AM - 5 PM, Wed 9 AM - 6 PM, Thu 11:30 AM - 6 PM, Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 543 Bay Road, Queensbury, NY 12804, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-310",
+    "regionDistrict": "Riverhead, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.919665,
+    "lng": -72.655003,
+    "name": {
+      "en": "Planned Parenthood - Riverhead Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 631-369-0230",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/riverhead/11901/riverhead-center-4264-91220",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "877 E Main Street, Suite 109, Riverhead, NY 11901, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 11 AM - 7 PM, Wed 9 AM - 5 PM, Thu 12 PM - 8 PM, Fri 9 AM - 5 PM, Sat 9 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 877 E Main Street, Suite 109, Riverhead, NY 11901, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-311",
+    "regionDistrict": "Rochester, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.160746,
+    "lng": -77.599482,
+    "name": {
+      "en": "Planned Parenthood - Rochester Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 866-600-6886",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/rochester/14605/rochester-health-center-3332-91040",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "114 University Avenue, Rochester, NY 14605, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8:30 AM - 5 PM, Tue-Wed 8:30 AM - 7 PM, Thu 7:30 AM - 5 PM, Fri 8:30 AM - 5 PM, Sat 9 AM - 2:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 114 University Avenue, Rochester, NY 14605, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-312",
+    "regionDistrict": "Rome, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.231205,
+    "lng": -75.440529,
+    "name": {
+      "en": "Planned Parenthood - Rome Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 315-337-8584",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/rome/13440/rome-center-2884-91110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "111 E. Chestnut Street, Ste. 205, Rome, NY 13440, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue 8 AM - 4:30 PM, Wed 8:30 AM - 4:30 PM, Thu 8:30 AM - 5 PM, Fri 8:30 AM - 3:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 111 E. Chestnut Street, Ste. 205, Rome, NY 13440, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-313",
+    "regionDistrict": "Saranac Lake, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 44.325235,
+    "lng": -74.130258,
+    "name": {
+      "en": "Planned Parenthood - Saranac Lake Clinic"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 518-891-0046",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/saranac-lake/12983/saranac-lake-clinic-3428-91210",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "41 St. Bernard St., Saranac Lake, NY 12983, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Wed 7:30 AM - 4 PM, Fri 7:30 AM - 2:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 41 St. Bernard St., Saranac Lake, NY 12983, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-314",
+    "regionDistrict": "Saratoga Springs, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.07955,
+    "lng": -73.801273,
+    "name": {
+      "en": "Planned Parenthood - Saratoga Springs Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 518-584-0041",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/saratoga-springs/12866/saratoga-springs-center-2776-91110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "236 Washington Street, Saratoga Springs, NY 12866, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Wed 9 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 236 Washington Street, Saratoga Springs, NY 12866, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-315",
+    "regionDistrict": "Schenectady, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 42.801386,
+    "lng": -73.928532,
+    "name": {
+      "en": "Planned Parenthood - Schenectady Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 518-374-5353",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/schenectady/12307/schenectady-center-4192-91110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1040 State Street, Schenectady, NY 12307, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 6 PM, Tue 8 AM - 5 PM, Wed 8 AM - 6 PM, Thu 8 AM - 5 PM, Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1040 State Street, Schenectady, NY 12307, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-316",
+    "regionDistrict": "Smithtown, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.853033,
+    "lng": -73.19793,
+    "name": {
+      "en": "Planned Parenthood - Smithtown Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 631-361-7526",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/smithtown/11787/smithtown-center-2320-91220",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "70 Maple Ave, Smithtown, NY 11787, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 8 PM, Tue 9 AM - 6 PM, Wed 9 AM - 5 PM, Thu 9 AM - 8 PM, Fri 8 AM - 4 PM, Sat 9 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 70 Maple Ave, Smithtown, NY 11787, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-317",
+    "regionDistrict": "Spring Valley, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.105819,
+    "lng": -74.032025,
+    "name": {
+      "en": "Planned Parenthood - Spring Valley Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 845-426-7577",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/spring-valley/10977/spring-valley-center-2226-91220",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "25 Perlman Drive, Spring Valley, NY 10977, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 7 PM, Tue 9 AM - 5 PM, Wed 9 AM - 7 PM, Thu-Fri 9 AM - 5 PM, Sat 9 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 25 Perlman Drive, Spring Valley, NY 10977, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-318",
+    "regionDistrict": "Syracuse, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.046912,
+    "lng": -76.132568,
+    "name": {
+      "en": "Planned Parenthood - Syracuse Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 866-600-6886",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/syracuse/13210/syracuse-health-center-2471-91040",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1120 E Genesee Street, Syracuse, NY 13210, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 8:30 AM - 7 PM, Wed 7:30 AM - 6:30 PM, Thu-Fri 8:30 AM - 7 PM, Sat 9 AM - 2:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1120 E Genesee Street, Syracuse, NY 13210, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-319",
+    "regionDistrict": "Troy, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 42.73911,
+    "lng": -73.67626,
+    "name": {
+      "en": "Planned Parenthood - Troy Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 518-434-5678",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/troy/12180/troy-health-center-2780-91020",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "120 Hoosick Street, Troy, NY 12180, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 4 PM, Tue 9 AM - 5 PM, Wed-Thu 11:30 AM - 7:30 PM, Fri 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 120 Hoosick Street, Troy, NY 12180, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-320",
+    "regionDistrict": "Utica, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.094305,
+    "lng": -75.246807,
+    "name": {
+      "en": "Planned Parenthood - Utica Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 315-724-6146",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/utica/13502/utica-center-3318-91110",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1424 Genesee Street, Utica, NY 13502, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8:30 AM - 4:30 PM, Tue 8 AM - 7 PM, Wed 8 AM - 5 PM, Thu 8 AM - 7 PM, Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1424 Genesee Street, Utica, NY 13502, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-321",
+    "regionDistrict": "Watertown, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.974389,
+    "lng": -75.91328,
+    "name": {
+      "en": "Planned Parenthood - Watertown Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 315-788-8065",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/watertown/13601/watertown-center-3328-91210",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "160 Stone Street, Watertown, NY 13601, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 7 AM - 5:30 PM, Tue 8 AM - 6:30 PM, Wed-Fri 7 AM - 5:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 160 Stone Street, Watertown, NY 13601, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-322",
+    "regionDistrict": "West Islip, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.71841,
+    "lng": -73.306331,
+    "name": {
+      "en": "Planned Parenthood - West Islip Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 631-893-0150",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/west-islip/11795/west-islip-center-2316-91220",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "180 Sunrise Highway, West Islip, NY 11795, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 6 PM, Tue 9 AM - 8 PM, Wed 9 AM - 6 PM, Thu 9 AM - 8 PM, Fri 9 AM - 5 PM, Sat 9 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 180 Sunrise Highway, West Islip, NY 11795, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-323",
+    "regionDistrict": "West Seneca, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 42.840415,
+    "lng": -78.773124,
+    "name": {
+      "en": "Planned Parenthood - West Seneca Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 866-600-6886",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/west-seneca/14224/west-seneca-health-center-2693-91040",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "Wimbledon Plaza 240 Center Road, West Seneca, NY 14224, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue-Fri 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at Wimbledon Plaza 240 Center Road, West Seneca, NY 14224, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-324",
+    "regionDistrict": "White Plains, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.040316,
+    "lng": -73.788635,
+    "name": {
+      "en": "Planned Parenthood - White Plains Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 914-761-6566",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/white-plains/10607/white-plains-center-2203-91220",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "175 Tarrytown Road, White Plains, NY 10607, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 8 PM, Tue 9 AM - 6 PM, Wed 9 AM - 8 PM, Thu 9 AM - 5 PM, Fri 8 AM - 4 PM, Sat 9 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 175 Tarrytown Road, White Plains, NY 10607, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-new-york-325",
+    "regionDistrict": "Yonkers, New York, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.933077,
+    "lng": -73.898381,
+    "name": {
+      "en": "Planned Parenthood - Yonkers Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 914-965-1912",
+    "website": "https://www.plannedparenthood.org/health-center/new-york/yonkers/10701/yonkers-center-2202-91220",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "20 S Broadway 11th Floor, Yonkers, NY 10701, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 9 AM - 7 PM, Wed 9 AM - 5 PM, Thu 9 AM - 7 PM, Fri 9 AM - 5 PM, Sat 9 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 20 S Broadway 11th Floor, Yonkers, NY 10701, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-north-carolina-326",
+    "regionDistrict": "Asheville, North Carolina, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 35.58214,
+    "lng": -82.5538,
+    "name": {
+      "en": "Planned Parenthood - Asheville Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 828-252-7928",
+    "website": "https://www.plannedparenthood.org/health-center/north-carolina/asheville/28801/asheville-health-center-4134-90860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "68 McDowell St, Asheville, NC 28801, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue 10 AM - 6 PM, Wed 9 AM - 5 PM, Thu 8 AM - 3 PM, Fri-Sat 8 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 68 McDowell St, Asheville, NC 28801, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-north-carolina-327",
+    "regionDistrict": "Chapel Hill, North Carolina, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 35.944705,
+    "lng": -79.01405,
+    "name": {
+      "en": "Planned Parenthood - Chapel Hill Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 919-942-7762",
+    "website": "https://www.plannedparenthood.org/health-center/north-carolina/chapel-hill/27514/chapel-hill-health-center-4169-90860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1765 Dobbins Drive, Chapel Hill, NC 27514, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue 9 AM - 4 PM, Wed 9 AM - 3 PM, Thu-Sat 8 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1765 Dobbins Drive, Chapel Hill, NC 27514, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-north-carolina-328",
+    "regionDistrict": "Charlotte, North Carolina, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 35.199083,
+    "lng": -80.766552,
+    "name": {
+      "en": "Planned Parenthood - Charlotte Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 704-536-7233",
+    "website": "https://www.plannedparenthood.org/health-center/north-carolina/charlotte/28204/charlotte-health-center-2703-90860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "700 South Torrence Street, Charlotte, NC 28204, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 4 PM, Tue 8 AM - 4 PM, Wed 10 AM - 6 PM, Thu-Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 700 South Torrence Street, Charlotte, NC 28204, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-north-carolina-329",
+    "regionDistrict": "Durham, North Carolina, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 36.040782,
+    "lng": -78.90032,
+    "name": {
+      "en": "Planned Parenthood - Durham Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 919-286-2872",
+    "website": "https://www.plannedparenthood.org/health-center/north-carolina/durham/27704/durham-health-center-4171-90860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "105 Newsom Street, Ste. 101, Durham, NC 27704, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 9 AM - 3 PM, Wed 10 AM - 5 PM, Thu 11 AM - 6 PM, Fri 9 AM - 3 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 105 Newsom Street, Ste. 101, Durham, NC 27704, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-north-carolina-330",
+    "regionDistrict": "Fayetteville, North Carolina, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 35.079286,
+    "lng": -78.959451,
+    "name": {
+      "en": "Planned Parenthood - Fayetteville Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 866-942-7762",
+    "website": "https://www.plannedparenthood.org/health-center/north-carolina/fayetteville/28303/fayetteville-health-center-4173-90860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "4551 Yadkin Rd, Fayetteville, NC 28303, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue 9 AM - 4 PM, Wed 8 AM - 3 PM, Thu 10 AM - 6 PM, Fri 9 AM - 3 PM, Sat 8 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 4551 Yadkin Rd, Fayetteville, NC 28303, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-north-carolina-331",
+    "regionDistrict": "Greensboro, North Carolina, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 36.091755,
+    "lng": -79.812635,
+    "name": {
+      "en": "Planned Parenthood - Greensboro Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 336-373-0678",
+    "website": "https://www.plannedparenthood.org/health-center/north-carolina/greensboro/27408/greensboro-health-center-2846-90860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1704 Battleground Ave, Greensboro, NC 27408, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10 AM - 6 PM, Tue-Wed 9 AM - 5 PM, Thu 9 AM - 3 PM, Fri 9 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1704 Battleground Ave, Greensboro, NC 27408, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-north-carolina-332",
+    "regionDistrict": "Raleigh, North Carolina, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 35.77976,
+    "lng": -78.649488,
+    "name": {
+      "en": "Planned Parenthood - Raleigh Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 919-833-7526",
+    "website": "https://www.plannedparenthood.org/health-center/north-carolina/raleigh/27603/centro-de-salud-raleigh-3338-90860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "100 S Boylan Ave., Raleigh, NC 27603, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 10 AM - 6 PM, Wed 9 AM - 5 PM, Thu 10 AM - 6 PM, Fri 9 AM - 3 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 100 S Boylan Ave., Raleigh, NC 27603, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-north-carolina-333",
+    "regionDistrict": "Wilmington, North Carolina, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 34.209004,
+    "lng": -77.927386,
+    "name": {
+      "en": "Planned Parenthood - Wilmington Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 910-762-5566",
+    "website": "https://www.plannedparenthood.org/health-center/north-carolina/wilmington/28401/wilmington-health-center-2595-90860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1925 Tradd Court, Wilmington, NC 28401, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue 10 AM - 6 PM, Wed 9 AM - 4 PM, Thu 10 AM - 6 PM, Fri-Sat 8 AM - 3 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1925 Tradd Court, Wilmington, NC 28401, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-north-carolina-334",
+    "regionDistrict": "Winston-Salem, North Carolina, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 36.079916,
+    "lng": -80.293376,
+    "name": {
+      "en": "Planned Parenthood - Winston-Salem Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 336-768-2980",
+    "website": "https://www.plannedparenthood.org/health-center/north-carolina/winston-salem/27103/winston-salem-health-center-2845-90860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3010 Maplewood Ave, Winston-Salem, NC 27103, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 9 AM - 5 PM, Wed 10 AM - 6 PM, Thu 9 AM - 5 PM, Fri 8 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3010 Maplewood Ave, Winston-Salem, NC 27103, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-ohio-335",
+    "regionDistrict": "Akron, Ohio, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.083708,
+    "lng": -81.535068,
+    "name": {
+      "en": "Planned Parenthood - Akron Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 330-535-2671",
+    "website": "https://www.plannedparenthood.org/health-center/ohio/akron/44302/akron-health-center-3344-91230",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "444 West Exchange Street, Akron, OH 44302, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10 AM - 4 PM, Tue 11 AM - 6 PM, Wed 9 AM - 4 PM, Thu 10 AM - 5 PM, Fri 9 AM - 3 PM, Sat 9 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 444 West Exchange Street, Akron, OH 44302, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-ohio-336",
+    "regionDistrict": "Athens, Ohio, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.331348,
+    "lng": -82.120888,
+    "name": {
+      "en": "Planned Parenthood - Athens Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 740-593-6979",
+    "website": "https://www.plannedparenthood.org/health-center/ohio/athens/45700/athens-health-center-2974-91230",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "416 W Union St, Athens, OH 45700, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Wed 10 AM - 5 PM, Fri 9 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 416 W Union St, Athens, OH 45700, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-ohio-337",
+    "regionDistrict": "Bedford Heights, Ohio, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.409114,
+    "lng": -81.499706,
+    "name": {
+      "en": "Planned Parenthood - Bedford Heights Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 440-232-8381",
+    "website": "https://www.plannedparenthood.org/health-center/ohio/bedford-heights/44146/bedford-heights-health-center-4041-91230",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "25350 Rockside Rd, Bedford Heights, OH 44146, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue 9:30 AM - 4 PM, Wed 11 AM - 7 PM, Sat 9 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 25350 Rockside Rd, Bedford Heights, OH 44146, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-ohio-338",
+    "regionDistrict": "Canton, Ohio, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.827475,
+    "lng": -81.386004,
+    "name": {
+      "en": "Planned Parenthood - Canton Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 330-456-7191",
+    "website": "https://www.plannedparenthood.org/health-center/ohio/canton/44709/canton-health-center-2464-91230",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2663 Cleveland Ave NW, Canton, OH 44709, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10 AM - 5 PM, Tue 10 AM - 4 PM, Wed 9 AM - 4 PM, Thu 11 AM - 6 PM, Fri 9 AM - 3 PM, Sat 9 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2663 Cleveland Ave NW, Canton, OH 44709, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-ohio-339",
+    "regionDistrict": "Cincinnati, Ohio, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.123649,
+    "lng": -84.507931,
+    "name": {
+      "en": "Planned Parenthood - Mt. Auburn Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 513-287-6484",
+    "website": "https://www.plannedparenthood.org/health-center/ohio/cincinnati/45219/mt-auburn-health-center-3346-91260",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2314 Auburn Avenue, Cincinnati, OH 45219, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 4 PM, Tue 12 PM - 7 PM, Wed-Fri 9 AM - 4 PM, Sat 10 AM - 2 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2314 Auburn Avenue, Cincinnati, OH 45219, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-ohio-340",
+    "regionDistrict": "Cleveland, Ohio, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.419777,
+    "lng": -81.696819,
+    "name": {
+      "en": "Planned Parenthood - Old Brooklyn Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 216-661-0400",
+    "website": "https://www.plannedparenthood.org/health-center/ohio/cleveland/44134/old-brooklyn-health-center-2508-91230",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2186 Brookpark Road, Cleveland, OH 44134, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Wed 9 AM - 6 PM, Fri-Sat 9 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2186 Brookpark Road, Cleveland, OH 44134, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-ohio-341",
+    "regionDistrict": "Cleveland, Ohio, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.50207,
+    "lng": -81.675294,
+    "name": {
+      "en": "Planned Parenthood - Student Resource Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "",
+    "website": "https://www.plannedparenthood.org/health-center/ohio/cleveland/44115/student-resource-center-21938-91230",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2121 Euclid Ave, Cleveland, OH 44115, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 4 PM",
+        "Services: Wellness and Preventive Care, HIV Services, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2121 Euclid Ave, Cleveland, OH 44115, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-ohio-342",
+    "regionDistrict": "Columbus, Ohio, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.956195,
+    "lng": -82.911226,
+    "name": {
+      "en": "Planned Parenthood - East Columbus Surgical Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 614-222-3531",
+    "website": "https://www.plannedparenthood.org/health-center/ohio/columbus/43213/east-columbus-surgical-center-2335-91230",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3255 East Main Street, Columbus, OH 43213, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 1 PM - 7 PM, Tue 8:30 AM - 5 PM, Wed 9 AM - 5 PM, Thu 8:30 AM - 5 PM, Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3255 East Main Street, Columbus, OH 43213, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-ohio-343",
+    "regionDistrict": "Columbus, Ohio, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.992982,
+    "lng": -83.001221,
+    "name": {
+      "en": "Planned Parenthood - North Columbus Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 614-222-3604",
+    "website": "https://www.plannedparenthood.org/health-center/ohio/columbus/43201/north-columbus-health-center-2717-91230",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "18 East 17th Avenue, Columbus, OH 43201, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 6 PM, Tue 10 AM - 5 PM, Wed-Thu 9 AM - 4 PM, Fri 9 AM - 3 PM, Sat 9 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 18 East 17th Avenue, Columbus, OH 43201, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-ohio-344",
+    "regionDistrict": "Dayton, Ohio, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.762687,
+    "lng": -84.196049,
+    "name": {
+      "en": "Planned Parenthood - Dayton Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 513-287-6484",
+    "website": "https://www.plannedparenthood.org/health-center/ohio/dayton/45402/dayton-health-center-2192-91260",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "224 N Wilkinson Street, Dayton, OH 45402, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 12 PM - 7 PM, Tue 9 AM - 4 PM, Wed 9 AM - 4:30 PM, Thu-Fri 9 AM - 4 PM, Sat 10 AM - 2 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 224 N Wilkinson Street, Dayton, OH 45402, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-ohio-345",
+    "regionDistrict": "Dayton, Ohio, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.689182,
+    "lng": -84.141175,
+    "name": {
+      "en": "Planned Parenthood - Dayton Surgical Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 513-287-6484",
+    "website": "https://www.plannedparenthood.org/health-center/ohio/dayton/45429/dayton-surgical-center-21935-91260",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1401 E Stroop Rd., Dayton, OH 45429, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 5 PM, Tue 9 AM - 5 PM, Wed-Sat 8 AM - 5 PM",
+        "Services: Maternal Autonomy Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1401 E Stroop Rd., Dayton, OH 45429, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-ohio-346",
+    "regionDistrict": "Kent, Ohio, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.153575,
+    "lng": -81.357355,
+    "name": {
+      "en": "Planned Parenthood - Kent Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 330-678-8011",
+    "website": "https://www.plannedparenthood.org/health-center/ohio/kent/44240/kent-health-center-2849-91230",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "138 E Main Street, 2nd Floor, Kent, OH 44240, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 6 PM, Tue 9 AM - 4 PM, Wed 11 AM - 6 PM, Thu 9:30 AM - 4 PM, Fri-Sat 9 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 138 E Main Street, 2nd Floor, Kent, OH 44240, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-ohio-347",
+    "regionDistrict": "Mansfield, Ohio, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.759173,
+    "lng": -82.529917,
+    "name": {
+      "en": "Planned Parenthood - Mansfield Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 419-525-3075",
+    "website": "https://www.plannedparenthood.org/health-center/ohio/mansfield/44906/mansfield-health-center-2424-91230",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "384 Park Avenue W, Mansfield, OH 44906, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10 AM - 5 PM, Tue-Wed 9 AM - 4 PM, Thu 11 AM - 6 PM, Fri 9 AM - 4 PM, Sat 9 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 384 Park Avenue W, Mansfield, OH 44906, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-ohio-348",
+    "regionDistrict": "Rocky River, Ohio, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.462189,
+    "lng": -81.853359,
+    "name": {
+      "en": "Planned Parenthood - Rocky River Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 440-331-8744",
+    "website": "https://www.plannedparenthood.org/health-center/ohio/rocky-river/44116/rocky-river-health-center-2418-91230",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "21016 Center Ridge Rd, Rocky River, OH 44116, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 4 PM, Tue-Wed 11 AM - 6 PM, Thu 10 AM - 4 PM, Fri-Sat 9 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 21016 Center Ridge Rd, Rocky River, OH 44116, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-ohio-349",
+    "regionDistrict": "Toledo, Ohio, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.653868,
+    "lng": -83.544556,
+    "name": {
+      "en": "Planned Parenthood - Toledo Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 419-255-1115",
+    "website": "https://www.plannedparenthood.org/health-center/ohio/toledo/43604/toledo-health-center-3345-91230",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1301 Jefferson Ave, Toledo, OH 43604, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 6 PM, Tue 9 AM - 4 PM, Wed 10 AM - 5 PM, Thu 9 AM - 4 PM, Fri 8 AM - 3 PM, Sat 9 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1301 Jefferson Ave, Toledo, OH 43604, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-ohio-350",
+    "regionDistrict": "Youngstown, Ohio, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.060611,
+    "lng": -80.658878,
+    "name": {
+      "en": "Planned Parenthood - Youngstown Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 330-788-2487",
+    "website": "https://www.plannedparenthood.org/health-center/ohio/youngstown/44507/youngstown-health-center-2847-91230",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "77 E Midlothian Blvd., Youngstown, OH 44507, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 6 PM, Tue-Fri 9 AM - 4 PM, Sat 9 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 77 E Midlothian Blvd., Youngstown, OH 44507, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-oklahoma-351",
+    "regionDistrict": "Edmond, Oklahoma, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 35.637183,
+    "lng": -97.478568,
+    "name": {
+      "en": "Planned Parenthood - South Boulevard Clinic"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 405-348-9904",
+    "website": "https://www.plannedparenthood.org/health-center/oklahoma/edmond/73013/south-boulevard-clinic-2840-90740",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1601 South Boulevard, Edmond, OK 73013, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 10:30 AM - 5 PM, Wed-Sat 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1601 South Boulevard, Edmond, OK 73013, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-oklahoma-352",
+    "regionDistrict": "Oklahoma City, Oklahoma, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 35.49356,
+    "lng": -97.523599,
+    "name": {
+      "en": "Planned Parenthood - Central Oklahoma City Clinic"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 405-528-2157",
+    "website": "https://www.plannedparenthood.org/health-center/oklahoma/oklahoma-city/73103/central-oklahoma-city-clinic-3351-90740",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "619 NW 23rd Street, Oklahoma City, OK 73103, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 10:30 AM - 5 PM, Wed-Sat 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 619 NW 23rd Street, Oklahoma City, OK 73103, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-oklahoma-353",
+    "regionDistrict": "Tulsa, Oklahoma, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 36.148806,
+    "lng": -95.975285,
+    "name": {
+      "en": "Planned Parenthood - Peoria Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 918-858-4661",
+    "website": "https://www.plannedparenthood.org/health-center/oklahoma/tulsa/74120/peoria-health-center-2416-90740",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1007 S. Peoria Ave., Tulsa, OK 74120, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 10:30 AM - 5 PM, Wed-Sat 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1007 S. Peoria Ave., Tulsa, OK 74120, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-oregon-354",
+    "regionDistrict": "Beaverton, Oregon, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 45.485864,
+    "lng": -122.802419,
+    "name": {
+      "en": "Planned Parenthood - Beaverton Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-875-7820",
+    "website": "https://www.plannedparenthood.org/health-center/oregon/beaverton/97005/beaverton-health-center-2410-91400",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "12220 SW First St., Suite 200, Beaverton, OR 97005, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue 8 AM - 4 PM, Wed 11 AM - 7 PM, Thu-Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 12220 SW First St., Suite 200, Beaverton, OR 97005, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-oregon-355",
+    "regionDistrict": "Bend, Oregon, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 44.073057,
+    "lng": -121.305137,
+    "name": {
+      "en": "Planned Parenthood - Bend Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-875-7820",
+    "website": "https://www.plannedparenthood.org/health-center/oregon/bend/97703/centro-de-salud-bend-2373-91400",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2330 NE Division St., Suite 7, Bend, OR 97703, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue 9 AM - 5 PM, Wed 11 AM - 7 PM, Thu 10 AM - 5 PM, Fri-Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2330 NE Division St., Suite 7, Bend, OR 97703, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-oregon-356",
+    "regionDistrict": "Eugene, Oregon, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 44.044972,
+    "lng": -123.040873,
+    "name": {
+      "en": "Planned Parenthood - Eugene-Springfield Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 541-344-9411",
+    "website": "https://www.plannedparenthood.org/health-center/oregon/eugene/97403/eugene-springfield-health-center-4075-91380",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3579 Franklin Blvd, Eugene, OR 97403, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Wed 9:30 AM - 6 PM, Thu 10:30 AM - 6 PM, Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3579 Franklin Blvd, Eugene, OR 97403, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-oregon-357",
+    "regionDistrict": "Eugene, Oregon, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 44.069362,
+    "lng": -123.177721,
+    "name": {
+      "en": "Planned Parenthood - West Eugene Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 541-344-9411",
+    "website": "https://www.plannedparenthood.org/health-center/oregon/eugene/97402/west-eugene-health-center-3069-91380",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "793 N. Danebo Avenue, Eugene, OR 97402, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Wed 9:30 AM - 6 PM, Thu 10:30 AM - 6 PM, Fri 9:30 AM - 6 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 793 N. Danebo Avenue, Eugene, OR 97402, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-oregon-358",
+    "regionDistrict": "Grants Pass, Oregon, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 42.457022,
+    "lng": -123.324549,
+    "name": {
+      "en": "Planned Parenthood - Grants Pass Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 541-344-9411",
+    "website": "https://www.plannedparenthood.org/health-center/oregon/grants-pass/97526/grants-pass-health-center-2371-91380",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "160 NW Franklin Blvd., Grants Pass, OR 97526, USA"
+    },
+    "services": {
+      "en": [
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 160 NW Franklin Blvd., Grants Pass, OR 97526, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-oregon-359",
+    "regionDistrict": "Medford, Oregon, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 42.325422,
+    "lng": -122.870782,
+    "name": {
+      "en": "Planned Parenthood - Medford Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 541-344-9411",
+    "website": "https://www.plannedparenthood.org/health-center/oregon/medford/97501/medford-health-center-2367-91380",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "125 South Central, Suite 201, Medford, OR 97501, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Wed 7:30 AM - 6 PM, Thu 10:30 AM - 7:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 125 South Central, Suite 201, Medford, OR 97501, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-oregon-360",
+    "regionDistrict": "Milwaukie, Oregon, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 45.419063,
+    "lng": -122.633339,
+    "name": {
+      "en": "Planned Parenthood - Milwaukie-Oak Grove Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-875-7820",
+    "website": "https://www.plannedparenthood.org/health-center/oregon/milwaukie/97267/milwaukie-oak-grove-health-center-4195-91400",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "14411 SE McLoughlin Blvd, Milwaukie, OR 97267, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue 11 AM - 7 PM, Wed 12 PM - 7 PM, Thu-Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 14411 SE McLoughlin Blvd, Milwaukie, OR 97267, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-oregon-361",
+    "regionDistrict": "Ontario, Oregon, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 44.024182,
+    "lng": -116.972066,
+    "name": {
+      "en": "Planned Parenthood - Ontario Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-875-7820",
+    "website": "https://www.plannedparenthood.org/health-center/oregon/ontario/97914/ontario-health-center-3853-91400",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "640 SW 4th Ave, Ontario, OR 97914, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 640 SW 4th Ave, Ontario, OR 97914, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-oregon-362",
+    "regionDistrict": "Portland, Oregon, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 45.504539,
+    "lng": -122.512897,
+    "name": {
+      "en": "Planned Parenthood - Hillman East Portland Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-875-7820",
+    "website": "https://www.plannedparenthood.org/health-center/oregon/portland/97236/hillman-east-portland-center-2673-91400",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "14601 SE Division Street, Portland, OR 97236, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 7:30 AM - 4 PM, Tue 10:30 AM - 7 PM, Wed 12 PM - 7 PM, Thu-Sat 7:30 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 14601 SE Division Street, Portland, OR 97236, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-oregon-363",
+    "regionDistrict": "Portland, Oregon, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 45.54991,
+    "lng": -122.661826,
+    "name": {
+      "en": "Planned Parenthood - NE Portland Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-875-7820",
+    "website": "https://www.plannedparenthood.org/health-center/oregon/portland/97212/ne-portland-health-center-3943-91400",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3727 NE Martin Luther King Jr. Boulevard, Portland, OR 97212, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue 7 AM - 5 PM, Wed 11 AM - 7 PM, Thu-Fri 7 AM - 5 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3727 NE Martin Luther King Jr. Boulevard, Portland, OR 97212, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-oregon-364",
+    "regionDistrict": "Salem, Oregon, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 44.958705,
+    "lng": -122.98571,
+    "name": {
+      "en": "Planned Parenthood - Salem Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-875-7820",
+    "website": "https://www.plannedparenthood.org/health-center/oregon/salem/97305/salem-health-center-2412-91400",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3825 Wolverine St., NE, Salem, OR 97305, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 11 AM - 7 PM, Wed 12 PM - 7 PM, Thu 8:30 AM - 5 PM, Fri-Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3825 Wolverine St., NE, Salem, OR 97305, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-pennsylvania-365",
+    "regionDistrict": "Allentown, Pennsylvania, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.6022,
+    "lng": -75.475564,
+    "name": {
+      "en": "Planned Parenthood - Allentown Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 610-439-1033",
+    "website": "https://www.plannedparenthood.org/health-center/pennsylvania/allentown/18101/allentown-health-center-2723-91410",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "29 North Ninth Street, Allentown, PA 18101, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 7:30 AM - 4 PM, Tue-Wed 8 AM - 5 PM, Thu 7:30 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 29 North Ninth Street, Allentown, PA 18101, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-pennsylvania-366",
+    "regionDistrict": "Bensalem, Pennsylvania, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.111918,
+    "lng": -74.936712,
+    "name": {
+      "en": "Planned Parenthood - Bensalem Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 215-638-0629",
+    "website": "https://www.plannedparenthood.org/health-center/pennsylvania/bensalem/19020/bensalem-health-center-2513-91410",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2185 Galloway Road Centre Plaza Shopping Center, Bensalem, PA 19020, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue 8 AM - 4 PM, Wed 8 AM - 5 PM, Thu 9 AM - 6 PM, Fri 8 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2185 Galloway Road Centre Plaza Shopping Center, Bensalem, PA 19020, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-pennsylvania-367",
+    "regionDistrict": "Bridgeville, Pennsylvania, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.357542,
+    "lng": -80.112551,
+    "name": {
+      "en": "Planned Parenthood - Bridgeville Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 412-257-9880",
+    "website": "https://www.plannedparenthood.org/health-center/pennsylvania/bridgeville/15017/bridgeville-health-center-2828-91470",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "533 Washington Pike Suite 203, Bridgeville, PA 15017, USA"
+    },
+    "services": {
+      "en": [
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 533 Washington Pike Suite 203, Bridgeville, PA 15017, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-pennsylvania-368",
+    "regionDistrict": "Coatesville, Pennsylvania, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.986562,
+    "lng": -75.805455,
+    "name": {
+      "en": "Planned Parenthood - Coatesville Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 610-383-5911",
+    "website": "https://www.plannedparenthood.org/health-center/pennsylvania/coatesville/19320/coatesville-health-center-2724-91460",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1001 East Lincoln Highway Suite 101, Coatesville, PA 19320, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10:30 AM - 5:30 PM, Wed 9:30 AM - 5:30 PM, Thu 11 AM - 7 PM, Fri 9 AM - 2 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1001 East Lincoln Highway Suite 101, Coatesville, PA 19320, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-pennsylvania-369",
+    "regionDistrict": "Greensburg, Pennsylvania, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.303988,
+    "lng": -79.497795,
+    "name": {
+      "en": "Planned Parenthood - Greensburg Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 724-552-0352",
+    "website": "https://www.plannedparenthood.org/health-center/pennsylvania/greensburg/15601/greensburg-health-center-3962-91470",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "125 Nature Park Road, Greensburg, PA 15601, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Wed 9:30 AM - 3:30 PM, Fri 10:30 AM - 3:30 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 125 Nature Park Road, Greensburg, PA 15601, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-pennsylvania-370",
+    "regionDistrict": "Harrisburg, Pennsylvania, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.270851,
+    "lng": -76.893669,
+    "name": {
+      "en": "Planned Parenthood - Harrisburg Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 717-234-2468",
+    "website": "https://www.plannedparenthood.org/health-center/pennsylvania/harrisburg/17102/harrisburg-health-center-3357-91410",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1514 North 2nd Street, Harrisburg, PA 17102, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 5 PM, Wed 9 AM - 6 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1514 North 2nd Street, Harrisburg, PA 17102, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-pennsylvania-371",
+    "regionDistrict": "Johnstown, Pennsylvania, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.315578,
+    "lng": -78.915063,
+    "name": {
+      "en": "Planned Parenthood - Johnstown Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 814-535-5545",
+    "website": "https://www.plannedparenthood.org/health-center/pennsylvania/johnstown/15901/johnstown-health-center-2246-91470",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "817 Franklin Street, Johnstown, PA 15901, USA"
+    },
+    "services": {
+      "en": [
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 817 Franklin Street, Johnstown, PA 15901, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-pennsylvania-372",
+    "regionDistrict": "Lancaster, Pennsylvania, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.030122,
+    "lng": -76.32196,
+    "name": {
+      "en": "Planned Parenthood - Dr. Daniel D. Wert Health Center at Lancaster"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 717-299-2891",
+    "website": "https://www.plannedparenthood.org/health-center/pennsylvania/lancaster/17603/dr-daniel-d-wert-health-center-at-lancaster-2687-91410",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "902 Manor Street, Lancaster, PA 17603, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Wed 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 902 Manor Street, Lancaster, PA 17603, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-pennsylvania-373",
+    "regionDistrict": "Media, Pennsylvania, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.918195,
+    "lng": -75.392732,
+    "name": {
+      "en": "Planned Parenthood - Media Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 610-566-2830",
+    "website": "https://www.plannedparenthood.org/health-center/pennsylvania/media/19063/media-health-center-2338-91460",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "216 W State Street, Media, PA 19063, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 10 AM - 6 PM, Wed 9 AM - 5 PM, Thu 9:30 AM - 5:30 PM, Fri 9 AM - 2 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 216 W State Street, Media, PA 19063, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-pennsylvania-374",
+    "regionDistrict": "Norristown, Pennsylvania, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.123466,
+    "lng": -75.337292,
+    "name": {
+      "en": "Planned Parenthood - Norristown Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 610-279-6095",
+    "website": "https://www.plannedparenthood.org/health-center/pennsylvania/norristown/19401/norristown-health-center-3440-91460",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1221 Powell Street, Norristown, PA 19401, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 9 AM - 4 PM, Wed 9 AM - 5 PM, Thu 9 AM - 2 PM, Fri 9 AM - 3 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1221 Powell Street, Norristown, PA 19401, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-pennsylvania-375",
+    "regionDistrict": "Philadelphia, Pennsylvania, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.06494,
+    "lng": -75.053555,
+    "name": {
+      "en": "Planned Parenthood - Castor Ave. Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 215-745-5966",
+    "website": "https://www.plannedparenthood.org/health-center/pennsylvania/philadelphia/19152/castor-ave-health-center-2512-91460",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "8210 Castor Ave, Philadelphia, PA 19152, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 10 AM - 6 PM, Wed 9 AM - 5 PM, Thu 10 AM - 6 PM, Fri-Sat 9 AM - 2 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 8210 Castor Ave, Philadelphia, PA 19152, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-pennsylvania-376",
+    "regionDistrict": "Philadelphia, Pennsylvania, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.103935,
+    "lng": -75.000028,
+    "name": {
+      "en": "Planned Parenthood - Far Northeast Surgical Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 215-464-2225",
+    "website": "https://www.plannedparenthood.org/health-center/pennsylvania/philadelphia/19154/far-northeast-surgical-center-3441-91460",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2751 Comly Road, Philadelphia, PA 19154, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Wed-Thu 8 AM - 3 PM, Fri 8 AM - 1 PM, Sat 8 AM - 3 PM",
+        "Services: Maternal Autonomy Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2751 Comly Road, Philadelphia, PA 19154, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-pennsylvania-377",
+    "regionDistrict": "Philadelphia, Pennsylvania, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.947622,
+    "lng": -75.160634,
+    "name": {
+      "en": "Planned Parenthood - The Elizabeth Blackwell Health Center  at Locust Street"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 215-351-5560",
+    "website": "https://www.plannedparenthood.org/health-center/_/3361",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1144 Locust Street, Philadelphia, PA 19107, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 4 PM, Tue-Wed 8 AM - 6 PM, Thu 8 AM - 4 PM, Fri-Sat 8 AM - 3 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1144 Locust Street, Philadelphia, PA 19107, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-pennsylvania-378",
+    "regionDistrict": "Pittsburgh, Pennsylvania, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.44349,
+    "lng": -79.996847,
+    "name": {
+      "en": "Planned Parenthood - Pittsburgh Family Planning Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 412-434-8971",
+    "website": "https://www.plannedparenthood.org/health-center/pennsylvania/pittsburgh/15222/pittsburgh-family-planning-health-center-3358-91470",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "933 Liberty Avenue, Pittsburgh, PA 15222, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 9:30 AM - 3:30 PM, Fri 10:30 AM - 3:30 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 933 Liberty Avenue, Pittsburgh, PA 15222, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-pennsylvania-379",
+    "regionDistrict": "Pottstown, Pennsylvania, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.244499,
+    "lng": -75.604545,
+    "name": {
+      "en": "Planned Parenthood - Pottstown Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 610-326-8080",
+    "website": "https://www.plannedparenthood.org/health-center/pennsylvania/pottstown/19464/pottstown-health-center-2340-91460",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2081 E. High Street, Pottstown, PA 19464, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10:30 AM - 5 PM, Tue 8:30 AM - 5:30 PM, Thu 11 AM - 7 PM, Fri 9 AM - 2 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2081 E. High Street, Pottstown, PA 19464, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-pennsylvania-380",
+    "regionDistrict": "Reading, Pennsylvania, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.364253,
+    "lng": -75.920103,
+    "name": {
+      "en": "Planned Parenthood - Susie and John Stanley Health Center at Reading"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 610-376-8061",
+    "website": "https://www.plannedparenthood.org/health-center/pennsylvania/reading/19604/susie-and-john-stanley-health-center-at-reading-2725-91410",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1920 Kutztown Road, Suite H, Reading, PA 19604, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 5 PM, Tue 9 AM - 6 PM, Thu 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1920 Kutztown Road, Suite H, Reading, PA 19604, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-pennsylvania-381",
+    "regionDistrict": "Upper Darby, Pennsylvania, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.95941,
+    "lng": -75.263331,
+    "name": {
+      "en": "Planned Parenthood - Upper Darby Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 610-626-9482",
+    "website": "https://www.plannedparenthood.org/health-center/pennsylvania/upper-darby/19082/upper-darby-health-center-4094-91460",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "7200 Chestnut Street Suite 102, Upper Darby, PA 19082, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8:30 AM - 5:30 PM, Tue 11 AM - 6 PM, Wed 8:30 AM - 5:30 PM, Thu 8 AM - 3 PM, Fri 8:30 AM - 2 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 7200 Chestnut Street Suite 102, Upper Darby, PA 19082, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-pennsylvania-382",
+    "regionDistrict": "West Chester, Pennsylvania, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.956646,
+    "lng": -75.610359,
+    "name": {
+      "en": "Planned Parenthood - West Chester Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 610-692-1770",
+    "website": "https://www.plannedparenthood.org/health-center/pennsylvania/west-chester/19382/west-chester-health-center-3356-91460",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "8 S Wayne Street, West Chester, PA 19382, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11:30 AM - 7 PM, Wed 10:30 AM - 6 PM, Thu 8:30 AM - 4:30 PM, Fri 8:30 AM - 3 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 8 S Wayne Street, West Chester, PA 19382, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-pennsylvania-383",
+    "regionDistrict": "Wilkes-Barre, Pennsylvania, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.247919,
+    "lng": -75.878093,
+    "name": {
+      "en": "Planned Parenthood - Wilkes-Barre Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 570-824-8921",
+    "website": "https://www.plannedparenthood.org/health-center/pennsylvania/wilkes-barre/18701/wilkes-barre-health-center-2761-91410",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "101 N. Main Street, Wilkes-Barre, PA 18701, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue-Wed 8 AM - 4 PM, Thu 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 101 N. Main Street, Wilkes-Barre, PA 18701, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-pennsylvania-384",
+    "regionDistrict": "York, Pennsylvania, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.952418,
+    "lng": -76.725192,
+    "name": {
+      "en": "Planned Parenthood - York Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 717-845-9681",
+    "website": "https://www.plannedparenthood.org/health-center/pennsylvania/york/17401/york-health-center-3786-91410",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "728 South Beaver St, York, PA 17401, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue 8 AM - 4 PM, Thu 8 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 728 South Beaver St, York, PA 17401, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-rhode-island-385",
+    "regionDistrict": "Providence, Rhode Island, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.816628,
+    "lng": -71.407959,
+    "name": {
+      "en": "Planned Parenthood - Providence Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 401-421-9620",
+    "website": "https://www.plannedparenthood.org/health-center/rhode-island/providence/02903/providence-health-center-3362-90220",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "175 Broad Street, Providence, RI 02903, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 6 PM, Tue 8 AM - 4 PM, Wed-Thu 9 AM - 5 PM, Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 175 Broad Street, Providence, RI 02903, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-south-carolina-386",
+    "regionDistrict": "Charleston, South Carolina, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 32.798004,
+    "lng": -79.999204,
+    "name": {
+      "en": "Planned Parenthood - Charleston Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 843-628-4380",
+    "website": "https://www.plannedparenthood.org/health-center/south-carolina/charleston/29407/charleston-health-center-4288-90860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1312 Ashley River Road, Charleston, SC 29407, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 8 AM - 3 PM, Wed 10 AM - 6 PM, Thu 9 AM - 5 PM, Fri 8 AM - 3 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1312 Ashley River Road, Charleston, SC 29407, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-south-carolina-387",
+    "regionDistrict": "Columbia, South Carolina, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 34.015115,
+    "lng": -81.003383,
+    "name": {
+      "en": "Planned Parenthood - Columbia Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 803-256-4908",
+    "website": "https://www.plannedparenthood.org/health-center/south-carolina/columbia/29204/columbia-health-center-2646-90860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2712 Middleburg Drive Suite 107, Columbia, SC 29204, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 8 AM - 3 PM, Wed 9 AM - 5 PM, Thu 10 AM - 6 PM, Fri 8 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2712 Middleburg Drive Suite 107, Columbia, SC 29204, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-south-dakota-388",
+    "regionDistrict": "Sioux Falls, South Dakota, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.514491,
+    "lng": -96.807843,
+    "name": {
+      "en": "Planned Parenthood - Sioux Falls Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 605-361-5100",
+    "website": "https://www.plannedparenthood.org/health-center/south-dakota/sioux-falls/57106/sioux-falls-health-center-2738-90720",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "6511 West 41st Street, Sioux Falls, SD 57106, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 9 AM - 5 PM, Wed 11 AM - 7 PM, Thu-Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 6511 West 41st Street, Sioux Falls, SD 57106, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-tennessee-389",
+    "regionDistrict": "Knoxville, Tennessee, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 35.990034,
+    "lng": -83.896792,
+    "name": {
+      "en": "Planned Parenthood - Knoxville Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 866-711-1717",
+    "website": "https://www.plannedparenthood.org/health-center/tennessee/knoxville/37914/knoxville-health-center-2610-91550",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "710 North Cherry St., Knoxville, TN 37914, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8:30 AM - 4:30 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 710 North Cherry St., Knoxville, TN 37914, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-tennessee-390",
+    "regionDistrict": "Memphis, Tennessee, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 35.139654,
+    "lng": -89.979687,
+    "name": {
+      "en": "Planned Parenthood - Memphis Health Center - Midtown"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 866-711-1717",
+    "website": "https://www.plannedparenthood.org/health-center/tennessee/memphis/38112/memphis-health-center-midtown-3348-91550",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2430 Poplar Avenue Suite 100, Memphis, TN 38112, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8 AM - 4 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2430 Poplar Avenue Suite 100, Memphis, TN 38112, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-tennessee-391",
+    "regionDistrict": "Memphis, Tennessee, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 35.15678,
+    "lng": -89.882322,
+    "name": {
+      "en": "Planned Parenthood - Memphis Health Center near Summer and I240"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 866-711-1717",
+    "website": "https://www.plannedparenthood.org/health-center/tennessee/memphis/38122/centro-de-salud-memphis-cerca-de-summer-y-i240-4247-91550",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "835 Virginia Run Cove, Memphis, TN 38122, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 835 Virginia Run Cove, Memphis, TN 38122, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-tennessee-392",
+    "regionDistrict": "Nashville, Tennessee, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 36.158946,
+    "lng": -86.800451,
+    "name": {
+      "en": "Planned Parenthood - Nashville Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 866-711-1717",
+    "website": "https://www.plannedparenthood.org/health-center/tennessee/nashville/37203/nashville-health-center-2716-91550",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "412 Dr. D.B. Todd, Jr. Blvd., Nashville, TN 37203, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8 AM - 4 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 412 Dr. D.B. Todd, Jr. Blvd., Nashville, TN 37203, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-texas-393",
+    "regionDistrict": "Addison, Texas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 32.952601,
+    "lng": -96.834404,
+    "name": {
+      "en": "Planned Parenthood - Addison Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 972-991-1424",
+    "website": "https://www.plannedparenthood.org/health-center/texas/addison/75001/addison-health-center-2157-91620",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "4551 Beltway Dr, Addison, TX 75001, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 11 AM - 7 PM, Wed-Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 4551 Beltway Dr, Addison, TX 75001, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-texas-394",
+    "regionDistrict": "Arlington, Texas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 32.685579,
+    "lng": -97.130427,
+    "name": {
+      "en": "Planned Parenthood - Arlington Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 817-472-8196",
+    "website": "https://www.plannedparenthood.org/health-center/texas/arlington/76015/arlington-health-center-2244-91620",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3701 South Cooper Street #235, Arlington, TX 76015, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue-Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3701 South Cooper Street #235, Arlington, TX 76015, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-texas-395",
+    "regionDistrict": "Austin, Texas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 30.289017,
+    "lng": -97.727979,
+    "name": {
+      "en": "Planned Parenthood - Central Austin Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 512-477-5846",
+    "website": "https://www.plannedparenthood.org/health-center/texas/austin/78705/central-austin-health-center-2395-91620",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2911 Medical Arts, Suite 12, Austin, TX 78705, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 9 AM - 5 PM, Wed 11 AM - 7 PM, Thu-Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2911 Medical Arts, Suite 12, Austin, TX 78705, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-texas-396",
+    "regionDistrict": "Austin, Texas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 30.262414,
+    "lng": -97.722427,
+    "name": {
+      "en": "Planned Parenthood - Downtown Austin Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 512-795-4142",
+    "website": "https://www.plannedparenthood.org/health-center/texas/austin/78702/downtown-austin-health-center-2396-91620",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1823 E 7th Street, Austin, TX 78702, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 11 AM - 7 PM, Wed-Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1823 E 7th Street, Austin, TX 78702, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-texas-397",
+    "regionDistrict": "Austin, Texas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 30.373717,
+    "lng": -97.725518,
+    "name": {
+      "en": "Planned Parenthood - North Austin Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 512-331-1288",
+    "website": "https://www.plannedparenthood.org/health-center/texas/austin/78758/north-austin-health-center-2398-91620",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "9041 Research #250, Austin, TX 78758, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue-Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 9041 Research #250, Austin, TX 78758, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-texas-398",
+    "regionDistrict": "Austin, Texas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 30.220878,
+    "lng": -97.763107,
+    "name": {
+      "en": "Planned Parenthood - South Austin Health Resource Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 512-351-4660",
+    "website": "https://www.plannedparenthood.org/health-center/texas/austin/78704/south-austin-health-resource-center-4250-91620",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "201 E. Ben White Blvd. - Bldg. B, Austin, TX 78704, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue-Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 201 E. Ben White Blvd. - Bldg. B, Austin, TX 78704, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-texas-400",
+    "regionDistrict": "Bedford, Texas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 32.851345,
+    "lng": -97.12973,
+    "name": {
+      "en": "Planned Parenthood - Bedford Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 817-545-0077",
+    "website": "https://www.plannedparenthood.org/health-center/texas/bedford/76021/bedford-health-center-2242-91620",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2824 Central Drive, Suite 332, Bedford, TX 76021, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 11 AM - 7 PM, Wed-Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2824 Central Drive, Suite 332, Bedford, TX 76021, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-texas-401",
+    "regionDistrict": "Brownsville, Texas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 25.978752,
+    "lng": -97.503816,
+    "name": {
+      "en": "Planned Parenthood - Brownsville Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 956-546-4571",
+    "website": "https://www.plannedparenthood.org/health-center/texas/brownsville/78526/brownsville-health-center-3342-91710",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "870 E. Alton Gloor Blvd. Suite B, Brownsville, TX 78526, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 5 PM, Tue 9 AM - 6 PM, Wed 8 AM - 5 PM, Thu 7 AM - 4 PM, Fri 8 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 870 E. Alton Gloor Blvd. Suite B, Brownsville, TX 78526, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-texas-402",
+    "regionDistrict": "Cedar Hill, Texas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 32.599402,
+    "lng": -96.944076,
+    "name": {
+      "en": "Planned Parenthood - Cedar Hill Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 972-709-0081",
+    "website": "https://www.plannedparenthood.org/health-center/texas/cedar-hill/75104/cedar-hill-health-center-2160-91620",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "140 W FM 1382, Ste 160, Cedar Hill, TX 75104, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue-Thu 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 140 W FM 1382, Ste 160, Cedar Hill, TX 75104, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-texas-403",
+    "regionDistrict": "Dallas, Texas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 32.88143,
+    "lng": -96.757328,
+    "name": {
+      "en": "Planned Parenthood - North Dallas Shelburne Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 214-368-1485",
+    "website": "https://www.plannedparenthood.org/health-center/texas/dallas/75231/north-dallas-shelburne-health-center-2521-91620",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "7424 Greenville Avenue, Ste 101, Dallas, TX 75231, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 9 AM - 5 PM, Wed 11 AM - 7 PM, Thu-Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 7424 Greenville Avenue, Ste 101, Dallas, TX 75231, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-texas-404",
+    "regionDistrict": "Dallas, Texas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 32.649226,
+    "lng": -96.876395,
+    "name": {
+      "en": "Planned Parenthood - South Dallas Maternal Autonomy Services Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 972-709-0081",
+    "website": "https://www.plannedparenthood.org/health-center/texas/dallas/75237/south-dallas-abortion-services-center-4149-91620",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "7989 West Virginia Drive, Dallas, TX 75237, USA"
+    },
+    "services": {
+      "en": [
+        "OB/GYN, Birth Control, STI Testing & Reproductive Health Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 7989 West Virginia Drive, Dallas, TX 75237, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-texas-405",
+    "regionDistrict": "Denton, Texas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.178966,
+    "lng": -97.097727,
+    "name": {
+      "en": "Planned Parenthood - Denton Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 940-891-0737",
+    "website": "https://www.plannedparenthood.org/health-center/texas/denton/76205/denton-health-center-2190-91620",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2436 S Interstate 35 #360, Denton, TX 76205, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue-Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2436 S Interstate 35 #360, Denton, TX 76205, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-texas-406",
+    "regionDistrict": "El Paso, Texas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 31.785191,
+    "lng": -106.42598,
+    "name": {
+      "en": "Planned Parenthood - El Paso Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 915-626-5191",
+    "website": "https://www.plannedparenthood.org/health-center/texas/el-paso/79903/el-paso-health-center-4524-91620",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1061 Chelsea Street El Paso, TX 79903, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10 AM - 6 PM, Tue-Wed 8 AM - 4 PM, Thu 9 AM - 4 PM, Fri 8 AM - 4 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1061 Chelsea Street El Paso, TX 79903, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-texas-407",
+    "regionDistrict": "Fort Worth, Texas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 32.706065,
+    "lng": -97.262514,
+    "name": {
+      "en": "Planned Parenthood - Southeast Fort Worth Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 817-536-4942",
+    "website": "https://www.plannedparenthood.org/health-center/texas/fort-worth/76119/southeast-fort-worth-health-center-2243-91620",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3863 Miller Ave., Fort Worth, TX 76119, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 11 AM - 7 PM, Wed-Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3863 Miller Ave., Fort Worth, TX 76119, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-texas-408",
+    "regionDistrict": "Fort Worth, Texas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 32.655196,
+    "lng": -97.420756,
+    "name": {
+      "en": "Planned Parenthood - Southwest Fort Worth Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 817-276-8063",
+    "website": "https://www.plannedparenthood.org/health-center/texas/fort-worth/76132/southwest-fort-worth-health-center-4101-91620",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "6464 John Ryan Drive, Suite B, Fort Worth, TX 76132, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue-Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 6464 John Ryan Drive, Suite B, Fort Worth, TX 76132, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-texas-409",
+    "regionDistrict": "Harlingen, Texas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 26.199308,
+    "lng": -97.67964,
+    "name": {
+      "en": "Planned Parenthood - Harlingen Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 956-423-8584",
+    "website": "https://www.plannedparenthood.org/health-center/texas/harlingen/78550/harlingen-health-center-2561-91710",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "712 N 77 Sunshine Strip, Ste. 18, Harlingen, TX 78550, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 6 PM, Tue 8 AM - 5 PM, Wed 7 AM - 4 PM, Thu-Fri 8 AM - 5 PM, Sat 8 AM - 12 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 712 N 77 Sunshine Strip, Ste. 18, Harlingen, TX 78550, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-texas-410",
+    "regionDistrict": "Houston, Texas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 29.907361,
+    "lng": -95.413305,
+    "name": {
+      "en": "Planned Parenthood - Northville Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 713-514-1106",
+    "website": "https://www.plannedparenthood.org/health-center/texas/houston/77037/northville-health-center-2494-91620",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "9919 North Freeway, Suite 107, Houston, TX 77037, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 9 AM - 5 PM, Wed 11 AM - 7 PM, Thu-Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 9919 North Freeway, Suite 107, Houston, TX 77037, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-texas-411",
+    "regionDistrict": "Houston, Texas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 29.847226,
+    "lng": -95.504019,
+    "name": {
+      "en": "Planned Parenthood - Northwest Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 713-514-1107",
+    "website": "https://www.plannedparenthood.org/health-center/texas/houston/77040/northwest-health-center-4042-91620",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "13169 Northwest Freeway Suite 115, Houston, TX 77040, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 11 AM - 7 PM, Wed-Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 13169 Northwest Freeway Suite 115, Houston, TX 77040, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-texas-412",
+    "regionDistrict": "Lubbock, Texas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.574461,
+    "lng": -101.896056,
+    "name": {
+      "en": "Planned Parenthood - Lubbock Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 806-696-3436",
+    "website": "https://www.plannedparenthood.org/health-center/texas/lubbock/79410/lubbock-health-center-2674-91620",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3716 22nd Place, Lubbock, TX 79410, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 11 AM - 7 PM, Wed-Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3716 22nd Place, Lubbock, TX 79410, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-texas-413",
+    "regionDistrict": "Mesquite, Texas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 32.809858,
+    "lng": -96.612843,
+    "name": {
+      "en": "Planned Parenthood - Mesquite Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 972-613-0915",
+    "website": "https://www.plannedparenthood.org/health-center/texas/mesquite/75150/mesquite-health-center-2159-91620",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1220 North Town East Blvd. #230, Mesquite, TX 75150, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue-Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1220 North Town East Blvd. #230, Mesquite, TX 75150, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-texas-414",
+    "regionDistrict": "Plano, Texas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 33.00776,
+    "lng": -96.706832,
+    "name": {
+      "en": "Planned Parenthood - Plano Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 972-424-6311",
+    "website": "https://www.plannedparenthood.org/health-center/texas/plano/75074/plano-health-center-4193-91620",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "600 North Central Expressway Ste 601, Plano, TX 75074, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 11 AM - 7 PM, Wed-Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 600 North Central Expressway Ste 601, Plano, TX 75074, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-texas-415",
+    "regionDistrict": "San Antonio, Texas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 29.545011,
+    "lng": -98.410016,
+    "name": {
+      "en": "Planned Parenthood - Northeast Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 210-590-0202",
+    "website": "https://www.plannedparenthood.org/health-center/texas/san-antonio/78217/northeast-health-center-2962-91710",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "11514 Perrin Beitel Rd, San Antonio, TX 78217, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 5 PM, Tue 7 AM - 4 PM, Wed 9 AM - 6 PM, Thu-Fri 8 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 11514 Perrin Beitel Rd, San Antonio, TX 78217, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-texas-416",
+    "regionDistrict": "San Antonio, Texas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 29.440908,
+    "lng": -98.644818,
+    "name": {
+      "en": "Planned Parenthood - Richland Hills Drive Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 210-674-2222",
+    "website": "https://www.plannedparenthood.org/health-center/texas/san-antonio/78245/richland-hills-drive-health-center-2965-91710",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "235 Richland Hills Drive, San Antonio, TX 78245, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 7 AM - 4 PM, Tue 9 AM - 6 PM, Wed-Fri 8 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 235 Richland Hills Drive, San Antonio, TX 78245, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-texas-417",
+    "regionDistrict": "San Antonio, Texas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 29.442384,
+    "lng": -98.498803,
+    "name": {
+      "en": "Planned Parenthood - San Pedro Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 210-736-2475",
+    "website": "https://www.plannedparenthood.org/health-center/texas/san-antonio/78212/san-pedro-health-center-4248-91710",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "920 San Pedro Ave., San Antonio, TX 78212, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 6 PM, Tue 8 AM - 5 PM, Wed 7 AM - 4 PM, Thu-Fri 8 AM - 5 PM, Sat 8 AM - 12 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 920 San Pedro Ave., San Antonio, TX 78212, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-texas-418",
+    "regionDistrict": "San Antonio, Texas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 29.502564,
+    "lng": -98.582443,
+    "name": {
+      "en": "Planned Parenthood - South Texas Medical Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 210-736-2262",
+    "website": "https://www.plannedparenthood.org/health-center/texas/san-antonio/78229/south-texas-medical-center-2967-91710",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2140 Babcock Rd, San Antonio, TX 78229, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 8 AM - 5 PM, Wed 7 AM - 4 PM, Thu 9 AM - 6 PM, Fri 8 AM - 5 PM, Sat 8 AM - 12 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2140 Babcock Rd, San Antonio, TX 78229, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-texas-419",
+    "regionDistrict": "San Antonio, Texas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 29.357571,
+    "lng": -98.448027,
+    "name": {
+      "en": "Planned Parenthood - Southeast Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 210-333-5454",
+    "website": "https://www.plannedparenthood.org/health-center/texas/san-antonio/78223/southeast-health-center-2966-91710",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "7022 S. New Braunfels Ave #103, San Antonio, TX 78223, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 5 PM, Tue 7 AM - 4 PM, Wed 9 AM - 6 PM, Thu-Fri 8 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 7022 S. New Braunfels Ave #103, San Antonio, TX 78223, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-texas-420",
+    "regionDistrict": "Spring, Texas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 30.04166,
+    "lng": -95.48624,
+    "name": {
+      "en": "Planned Parenthood - Spring Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 713-514-1102",
+    "website": "https://www.plannedparenthood.org/health-center/texas/spring/77388/spring-health-center-4097-91620",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "4747 Louetta Road, Spring, TX 77388, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue-Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 4747 Louetta Road, Spring, TX 77388, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-texas-421",
+    "regionDistrict": "Stafford, Texas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 29.638828,
+    "lng": -95.583109,
+    "name": {
+      "en": "Planned Parenthood - Stafford Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 713-514-1100",
+    "website": "https://www.plannedparenthood.org/health-center/texas/stafford/77477/stafford-health-center-4095-91620",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "12614 Southwest Freeway, Suite A, Stafford, TX 77477, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 9 AM - 5 PM, Wed 11 AM - 7 PM, Thu-Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 12614 Southwest Freeway, Suite A, Stafford, TX 77477, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-texas-422",
+    "regionDistrict": "Waco, Texas, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 31.517612,
+    "lng": -97.204328,
+    "name": {
+      "en": "Planned Parenthood - Waco Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 254-759-5750",
+    "website": "https://www.plannedparenthood.org/health-center/texas/waco/76712/waco-health-center-4284-91620",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "700 West Highway 6 Suite B, Waco, TX 76712, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10 AM - 6 PM, Tue-Thu 8 AM - 4:30 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 700 West Highway 6 Suite B, Waco, TX 76712, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-utah-423",
+    "regionDistrict": "Orem, Utah, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.316947,
+    "lng": -111.724231,
+    "name": {
+      "en": "Planned Parenthood - Utah Valley Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 801-226-5246",
+    "website": "https://www.plannedparenthood.org/health-center/utah/orem/84057/utah-valley-health-center-2257-91730",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1086 North 1200 West, Orem, UT 84057, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 11 AM - 7 PM, Wed-Thu 10 AM - 6 PM, Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1086 North 1200 West, Orem, UT 84057, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-utah-424",
+    "regionDistrict": "Salt Lake City, Utah, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.7658,
+    "lng": -111.862812,
+    "name": {
+      "en": "Planned Parenthood - Metro Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 801-257-6789",
+    "website": "https://www.plannedparenthood.org/health-center/utah/salt-lake-city/84102/metro-health-center-3958-91730",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "160 South 1000 East, Suite 120, Salt Lake City, UT 84102, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue 9 AM - 12 PM, Wed 9 AM - 5 PM, Thu 9 AM - 12 PM, Fri 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 160 South 1000 East, Suite 120, Salt Lake City, UT 84102, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-utah-425",
+    "regionDistrict": "Salt Lake City, Utah, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.754942,
+    "lng": -111.865841,
+    "name": {
+      "en": "Planned Parenthood - Salt Lake Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 801-322-5571",
+    "website": "https://www.plannedparenthood.org/health-center/utah/salt-lake-city/84102/salt-lake-health-center-3567-91730",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "654 South 900 East, Salt Lake City, UT 84102, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 9 AM - 6 PM, Wed 9 AM - 7 PM, Thu-Sat 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 654 South 900 East, Salt Lake City, UT 84102, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-utah-426",
+    "regionDistrict": "South Jordan, Utah, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.560316,
+    "lng": -111.921352,
+    "name": {
+      "en": "Planned Parenthood - South Jordan Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 801-254-2052",
+    "website": "https://www.plannedparenthood.org/health-center/utah/south-jordan/84095/south-jordan-health-center-3442-91730",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1091 West South Jordan Parkway (106th South), Suite 100, South Jordan, UT 84095, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10 AM - 6 PM, Tue 9 AM - 5 PM, Wed-Thu 10 AM - 6 PM, Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1091 West South Jordan Parkway (106th South), Suite 100, South Jordan, UT 84095, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-utah-427",
+    "regionDistrict": "Washington Terrace, Utah, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 41.166604,
+    "lng": -111.970462,
+    "name": {
+      "en": "Planned Parenthood - Ogden Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 801-479-7721",
+    "website": "https://www.plannedparenthood.org/health-center/utah/washington-terrace/84405/ogden-health-center-2256-91730",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "434 E 5350 S Unit D, Washington Terrace, UT 84405, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10 AM - 6 PM, Tue 9 AM - 5 PM, Wed 10 AM - 6 PM, Thu-Fri 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 434 E 5350 S Unit D, Washington Terrace, UT 84405, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-utah-428",
+    "regionDistrict": "West Valley City, Utah, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 40.694701,
+    "lng": -111.942921,
+    "name": {
+      "en": "Planned Parenthood - West Valley Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 801-973-9675",
+    "website": "https://www.plannedparenthood.org/health-center/utah/west-valley-city/84119/west-valley-health-center-3568-91730",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1906 West 3600 South, West Valley City, UT 84119, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10 AM - 6 PM, Tue-Wed 9 AM - 6 PM, Thu 11 AM - 7 PM, Fri-Sat 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment, Vaccines",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1906 West 3600 South, West Valley City, UT 84119, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-vermont-429",
+    "regionDistrict": "Barre, Vermont, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 44.195083,
+    "lng": -72.496787,
+    "name": {
+      "en": "Planned Parenthood - Barre Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 802-476-6696",
+    "website": "https://www.plannedparenthood.org/health-center/vermont/barre/05641/barre-health-center-2654-91770",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "90 Washington Street, Barre, VT 05641, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 9 AM - 5 PM, Wed 11 AM - 7 PM, Thu 8:30 AM - 4:30 PM, Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 90 Washington Street, Barre, VT 05641, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-vermont-430",
+    "regionDistrict": "Brattleboro, Vermont, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 42.853122,
+    "lng": -72.558814,
+    "name": {
+      "en": "Planned Parenthood - Brattleboro Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 802-257-0534",
+    "website": "https://www.plannedparenthood.org/health-center/vermont/brattleboro/05301/brattleboro-health-center-2658-91770",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "6 High St., Brattleboro, VT 05301, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 10 AM - 6 PM, Wed 9 AM - 5 PM, Thu 10 AM - 6 PM, Fri 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 6 High St., Brattleboro, VT 05301, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-vermont-431",
+    "regionDistrict": "Burlington, Vermont, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 44.474397,
+    "lng": -73.214182,
+    "name": {
+      "en": "Planned Parenthood - Burlington Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 802-863-6326",
+    "website": "https://www.plannedparenthood.org/health-center/vermont/burlington/05401/burlington-health-center-2650-91770",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "173 Saint Paul Street, Burlington, VT 05401, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 8:30 AM - 7 PM, Fri-Sat 8:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 173 Saint Paul Street, Burlington, VT 05401, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-vermont-432",
+    "regionDistrict": "Rutland, Vermont, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.615355,
+    "lng": -72.922433,
+    "name": {
+      "en": "Planned Parenthood - Rutland Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 802-775-2333",
+    "website": "https://www.plannedparenthood.org/health-center/vermont/rutland/05701/rutland-health-center-4229-91770",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "11 Burnham Avenue, Rutland, VT 05701, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 8:30 AM - 4:30 PM, Fri 8 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 11 Burnham Avenue, Rutland, VT 05701, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-vermont-433",
+    "regionDistrict": "White River Junction, Vermont, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.64685,
+    "lng": -72.318741,
+    "name": {
+      "en": "Planned Parenthood - White River Junction Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 802-281-6056",
+    "website": "https://www.plannedparenthood.org/health-center/vermont/white-river-junction/05001/white-river-junction-health-center-2745-91770",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "79 South Main St, White River Junction, VT 05001, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10 AM - 6 PM, Tue-Thu 9 AM - 5 PM, Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 79 South Main St, White River Junction, VT 05001, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-vermont-434",
+    "regionDistrict": "Williston, Vermont, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 44.447835,
+    "lng": -73.104665,
+    "name": {
+      "en": "Planned Parenthood - Williston Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 802-879-4800",
+    "website": "https://www.plannedparenthood.org/health-center/vermont/williston/05495/williston-health-center-3317-91770",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "75 Talcott Road Suite 10, Williston, VT 05495, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10:30 AM - 6:30 PM, Tue-Thu 9 AM - 5 PM, Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 75 Talcott Road Suite 10, Williston, VT 05495, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-virginia-435",
+    "regionDistrict": "Charlottesville, Virginia, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 38.081322,
+    "lng": -78.49206,
+    "name": {
+      "en": "Planned Parenthood - Charlottesville Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 434-296-1000",
+    "website": "https://www.plannedparenthood.org/health-center/virginia/charlottesville/22901/charlottesville-health-center-2815-90860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2964 Hydraulic Road, Charlottesville, VA 22901, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 9 AM - 3 PM, Wed 10 AM - 6 PM, Thu 9 AM - 3 PM, Fri 8 AM - 1 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2964 Hydraulic Road, Charlottesville, VA 22901, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-virginia-436",
+    "regionDistrict": "Chesapeake, Virginia, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 36.863937,
+    "lng": -76.40115,
+    "name": {
+      "en": "Planned Parenthood - Chesapeake Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 757-745-1430",
+    "website": "https://www.plannedparenthood.org/health-center/virginia/chesapeake/23321/chesapeake-health-center-91750-91750",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3802 Poplar Hill Rd Suite C, Chesapeake, VA 23321, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3802 Poplar Hill Rd Suite C, Chesapeake, VA 23321, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-virginia-437",
+    "regionDistrict": "Hampton, Virginia, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.030742,
+    "lng": -76.423589,
+    "name": {
+      "en": "Planned Parenthood - Hampton Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 757-826-2079",
+    "website": "https://www.plannedparenthood.org/health-center/virginia/hampton/23666/hampton-health-center-4164-91750",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "403 Yale Drive, Hampton, VA 23666, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 403 Yale Drive, Hampton, VA 23666, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-virginia-438",
+    "regionDistrict": "Richmond, Virginia, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.539321,
+    "lng": -77.411788,
+    "name": {
+      "en": "Planned Parenthood - Richmond, Church Hill Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 804-508-6045",
+    "website": "https://www.plannedparenthood.org/health-center/virginia/richmond/23223/richmond-church-hill-health-center-2680-91750",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1122 N 25th Street, Richmond, VA 23223, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 9 AM - 5 PM, Wed 10 AM - 6 PM, Thu-Fri 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1122 N 25th Street, Richmond, VA 23223, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-virginia-439",
+    "regionDistrict": "Richmond, Virginia, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.559552,
+    "lng": -77.490374,
+    "name": {
+      "en": "Planned Parenthood - Richmond, Near West End Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 804-355-4358",
+    "website": "https://www.plannedparenthood.org/health-center/virginia/richmond/23221/richmond-near-west-end-health-center-3913-91750",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "201 N Hamilton Street, Richmond, VA 23221, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 8 AM - 5 PM, Wed 9 AM - 5 PM, Thu-Fri 8 AM - 5 PM, Sat 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 201 N Hamilton Street, Richmond, VA 23221, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-virginia-440",
+    "regionDistrict": "Roanoke, Virginia, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 37.311682,
+    "lng": -80.00598,
+    "name": {
+      "en": "Planned Parenthood - Roanoke Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 540-562-3457",
+    "website": "https://www.plannedparenthood.org/health-center/virginia/roanoke/24017/roanoke-health-center-2768-90860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2207 Peters Creek Road, Roanoke, VA 24017, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 4 PM, Tue 9 AM - 5 PM, Wed 9 AM - 4 PM, Thu 9 AM - 5 PM, Fri 8 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2207 Peters Creek Road, Roanoke, VA 24017, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-virginia-441",
+    "regionDistrict": "Virginia Beach, Virginia, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 36.85723,
+    "lng": -76.177465,
+    "name": {
+      "en": "Planned Parenthood - Virginia Beach Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 757-499-7526",
+    "website": "https://www.plannedparenthood.org/health-center/virginia/virginia-beach/23462/virginia-beach-health-center-4166-91750",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "515 Newtown Road, Virginia Beach, VA 23462, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue-Wed 8 AM - 5 PM, Thu-Sat 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 515 Newtown Road, Virginia Beach, VA 23462, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-442",
+    "regionDistrict": "Bellevue, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 47.61755,
+    "lng": -122.14428,
+    "name": {
+      "en": "Planned Parenthood - Eastside-Bellevue Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-769-0045",
+    "website": "https://www.plannedparenthood.org/health-center/washington/bellevue/98007/eastside-bellevue-health-center-4151-91810",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "14730 NE 8th St., Bellevue, WA 98007, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 8 AM - 4 PM, Wed-Thu 10 AM - 6 PM, Fri 8:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 14730 NE 8th St., Bellevue, WA 98007, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-443",
+    "regionDistrict": "Bellingham, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 48.750486,
+    "lng": -122.471312,
+    "name": {
+      "en": "Planned Parenthood - Bellingham Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 877-714-1149",
+    "website": "https://www.plannedparenthood.org/health-center/washington/bellingham/98225/bellingham-health-center-2454-91850",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1530 Ellis Street, Bellingham, WA 98225, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 6 PM, Tue 8:30 AM - 6 PM, Wed-Fri 7:30 AM - 6 PM, Sat 9 AM - 2 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1530 Ellis Street, Bellingham, WA 98225, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-444",
+    "regionDistrict": "Bremerton, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 47.606435,
+    "lng": -122.637184,
+    "name": {
+      "en": "Planned Parenthood - Bremerton Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-769-0045",
+    "website": "https://www.plannedparenthood.org/health-center/washington/bremerton/98310/bremerton-health-center-2461-91810",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "723 NE Riddell Road, Suite A, Bremerton, WA 98310, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 9 AM - 5 PM, Wed 8 AM - 4 PM, Thu 10:30 AM - 6:30 PM, Fri 8:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 723 NE Riddell Road, Suite A, Bremerton, WA 98310, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-445",
+    "regionDistrict": "Centralia, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 46.718576,
+    "lng": -122.966475,
+    "name": {
+      "en": "Planned Parenthood - Centralia Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-769-0045",
+    "website": "https://www.plannedparenthood.org/health-center/washington/centralia/98531/centralia-health-center-2453-91810",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1020 W Main Street, Centralia, WA 98531, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue 9:30 AM - 5:30 PM, Wed 10 AM - 6 PM, Thu 9 AM - 5 PM, Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1020 W Main Street, Centralia, WA 98531, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-446",
+    "regionDistrict": "Eastsound, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 48.69617,
+    "lng": -122.904059,
+    "name": {
+      "en": "Planned Parenthood - San Juans - Orcas Island"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 866-904-7721",
+    "website": "https://www.plannedparenthood.org/health-center/washington/eastsound/98245/san-juans-orcas-island-22025-91850",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "531 Fern St, Eastsound, WA 98245, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Thu 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menopause and Perimenopause Care, Menstrual and Period Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 531 Fern St, Eastsound, WA 98245, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-447",
+    "regionDistrict": "Ellensburg, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 46.998481,
+    "lng": -120.546363,
+    "name": {
+      "en": "Planned Parenthood - Ellensburg Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 866-904-7721",
+    "website": "https://www.plannedparenthood.org/health-center/washington/ellensburg/98926/ellensburg-health-center-2402-91850",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "613 N. Pine St., Ellensburg, WA 98926, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 8 AM - 6 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 613 N. Pine St., Ellensburg, WA 98926, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-448",
+    "regionDistrict": "Everett, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 47.975465,
+    "lng": -122.209599,
+    "name": {
+      "en": "Planned Parenthood - Everett Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-769-0045",
+    "website": "https://www.plannedparenthood.org/health-center/washington/everett/98201/everett-health-center-2994-91810",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1509 32nd St., Everett, WA 98201, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10 AM - 6 PM, Tue-Wed 8 AM - 4 PM, Thu 10 AM - 6 PM, Fri-Sat 8:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1509 32nd St., Everett, WA 98201, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-449",
+    "regionDistrict": "Federal Way, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 47.289787,
+    "lng": -122.319325,
+    "name": {
+      "en": "Planned Parenthood - Federal Way Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-769-0045",
+    "website": "https://www.plannedparenthood.org/health-center/washington/federal-way/98003/federal-way-health-center-2503-91810",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1105 S 348th Street #B103, Federal Way, WA 98003, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 8 AM - 4 PM, Wed 10:30 AM - 6:30 PM, Thu 8:30 AM - 4:30 PM, Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1105 S 348th Street #B103, Federal Way, WA 98003, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-450",
+    "regionDistrict": "Friday Harbor, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 48.534585,
+    "lng": -123.019422,
+    "name": {
+      "en": "Planned Parenthood - Friday Harbor Health Center (San Juan Island)"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 877-714-1149",
+    "website": "https://www.plannedparenthood.org/health-center/washington/friday-harbor/98250/friday-harbor-health-center-san-juan-island-2844-91850",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "145 Rhone Street, Friday Harbor, WA 98250, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Thu 8:30 AM - 3 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 145 Rhone Street, Friday Harbor, WA 98250, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-451",
+    "regionDistrict": "Kennewick, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 46.231473,
+    "lng": -119.221994,
+    "name": {
+      "en": "Planned Parenthood - Kennewick Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 866-904-7721",
+    "website": "https://www.plannedparenthood.org/health-center/washington/kennewick/99336/kennewick-health-center-2404-91850",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "7426 W. Bonnie Pl., Kennewick, WA 99336, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9:30 AM - 5 PM, Tue 8 AM - 6 PM, Wed 8 AM - 5 PM, Thu-Fri 8 AM - 6 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 7426 W. Bonnie Pl., Kennewick, WA 99336, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-452",
+    "regionDistrict": "Lynnwood, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 47.822036,
+    "lng": -122.335129,
+    "name": {
+      "en": "Planned Parenthood - Lynnwood Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-769-0045",
+    "website": "https://www.plannedparenthood.org/health-center/washington/lynnwood/98036/lynnwood-health-center-2996-91810",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "19505 76th Ave W. 200, Lynnwood, WA 98036, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8:30 AM - 4:30 PM, Tue 9 AM - 5 PM, Wed 10:30 AM - 6:30 PM, Thu 10 AM - 6 PM, Fri 8:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 19505 76th Ave W. 200, Lynnwood, WA 98036, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-453",
+    "regionDistrict": "Marysville, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 48.087865,
+    "lng": -122.174065,
+    "name": {
+      "en": "Planned Parenthood - Marysville Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-769-0045",
+    "website": "https://www.plannedparenthood.org/health-center/washington/marysville/98271/marysville-health-center-2457-91810",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "10210 State Ave., Marysville, WA 98271, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue 11 AM - 7 PM, Wed 9 AM - 5 PM, Thu-Fri 8:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 10210 State Ave., Marysville, WA 98271, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-454",
+    "regionDistrict": "Moses Lake, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 47.123936,
+    "lng": -119.289612,
+    "name": {
+      "en": "Planned Parenthood - Moses Lake Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 866-904-7721",
+    "website": "https://www.plannedparenthood.org/health-center/washington/moses-lake/98837/moses-lake-health-center-4202-91850",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "920 W Ivy, Moses Lake, WA 98837, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 8 AM - 6 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 920 W Ivy, Moses Lake, WA 98837, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-455",
+    "regionDistrict": "Mount Vernon, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 48.421384,
+    "lng": -122.3179,
+    "name": {
+      "en": "Planned Parenthood - Mount Vernon Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 877-714-1149",
+    "website": "https://www.plannedparenthood.org/health-center/washington/mount-vernon/98274/mount-vernon-health-center-2843-91850",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1805 E Division Street, Mount Vernon, WA 98274, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue-Fri 7:45 AM - 6 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1805 E Division Street, Mount Vernon, WA 98274, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-456",
+    "regionDistrict": "Olympia, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 47.04372,
+    "lng": -122.897511,
+    "name": {
+      "en": "Planned Parenthood - Olympia Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-769-0045",
+    "website": "https://www.plannedparenthood.org/health-center/washington/olympia/98501/olympia-health-center-2460-91810",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "402 Legion Way, Suite 201, Olympia, WA 98501, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8:30 AM - 4:30 PM, Tue-Wed 10 AM - 6 PM, Thu-Sat 8:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 402 Legion Way, Suite 201, Olympia, WA 98501, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-457",
+    "regionDistrict": "Pasco, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 46.242114,
+    "lng": -119.142366,
+    "name": {
+      "en": "Planned Parenthood - Pasco Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 866-904-7721",
+    "website": "https://www.plannedparenthood.org/health-center/washington/pasco/99301/pasco-health-center-3971-91850",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3901 W. Court St., Pasco, WA 99301, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 7 AM - 6 PM, Wed 7 AM - 4:30 PM, Thu 8 AM - 6:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3901 W. Court St., Pasco, WA 99301, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-458",
+    "regionDistrict": "Pullman, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 46.715966,
+    "lng": -117.179447,
+    "name": {
+      "en": "Planned Parenthood - Pullman Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 866-904-7721",
+    "website": "https://www.plannedparenthood.org/health-center/washington/pullman/99163/pullman-health-center-2793-91850",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1525 SE King Drive, Pullman, WA 99163, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 7:45 AM - 5:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1525 SE King Drive, Pullman, WA 99163, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-459",
+    "regionDistrict": "Puyallup, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 47.162733,
+    "lng": -122.301442,
+    "name": {
+      "en": "Planned Parenthood - Puyallup Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-769-0045",
+    "website": "https://www.plannedparenthood.org/health-center/washington/puyallup/98373/puyallup-health-center-2504-91810",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "702-30th Ave SW, Puyallup, WA 98373, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 8 AM - 4 PM, Wed 11 AM - 7 PM, Thu 9 AM - 5 PM, Fri 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 702-30th Ave SW, Puyallup, WA 98373, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-460",
+    "regionDistrict": "Seattle, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 47.617293,
+    "lng": -122.305034,
+    "name": {
+      "en": "Planned Parenthood - Central District Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-769-0045",
+    "website": "https://www.plannedparenthood.org/health-center/washington/seattle/98122/central-district-health-center-3309-91810",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2001 E Madison, Seattle, WA 98122, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Wed 8:30 AM - 4:30 PM, Thu-Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2001 E Madison, Seattle, WA 98122, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-461",
+    "regionDistrict": "Seattle, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 47.708436,
+    "lng": -122.333302,
+    "name": {
+      "en": "Planned Parenthood - Northgate Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-769-0045",
+    "website": "https://www.plannedparenthood.org/health-center/washington/seattle/98133/northgate-health-center-3975-91810",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1200 N. Northgate Way, Seattle, WA 98133, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Tue 9 AM - 5 PM, Wed 10 AM - 6 PM, Thu-Sat 8:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1200 N. Northgate Way, Seattle, WA 98133, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-462",
+    "regionDistrict": "Seattle, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 47.665599,
+    "lng": -122.317109,
+    "name": {
+      "en": "Planned Parenthood - University District Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-769-0045",
+    "website": "https://www.plannedparenthood.org/health-center/washington/seattle/98105/university-district-health-center-2532-91810",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "5020 Roosevelt Way NE, Unit 1, Seattle, WA 98105, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10 AM - 6 PM, Tue-Thu 9 AM - 5 PM, Fri 8:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 5020 Roosevelt Way NE, Unit 1, Seattle, WA 98105, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-463",
+    "regionDistrict": "Seattle, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 47.514109,
+    "lng": -122.345151,
+    "name": {
+      "en": "Planned Parenthood - White Center Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-769-0045",
+    "website": "https://www.plannedparenthood.org/health-center/washington/seattle/98106/white-center-health-center-4161-91810",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "9942 8th Avenue SW, Seattle, WA 98106, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8:30 AM - 4:30 PM, Tue 11 AM - 7 PM, Wed 8:30 AM - 4:30 PM, Thu 9 AM - 5 PM, Fri 8:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 9942 8th Avenue SW, Seattle, WA 98106, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-464",
+    "regionDistrict": "Spokane Valley, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 47.658663,
+    "lng": -117.242058,
+    "name": {
+      "en": "Planned Parenthood - Spokane Valley Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 866-904-7721",
+    "website": "https://www.plannedparenthood.org/health-center/washington/spokane-valley/99206/spokane-valley-health-center-2792-91850",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "12104 E. Main Ave., Spokane Valley, WA 99206, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 7:45 AM - 6 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 12104 E. Main Ave., Spokane Valley, WA 99206, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-465",
+    "regionDistrict": "Spokane, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 47.675292,
+    "lng": -117.408382,
+    "name": {
+      "en": "Planned Parenthood - Spokane Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 866-904-7721",
+    "website": "https://www.plannedparenthood.org/health-center/washington/spokane/99207/spokane-health-center-2794-91850",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "123 E. Indiana Ave. Building A, Spokane, WA 99207, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8 AM - 6 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 123 E. Indiana Ave. Building A, Spokane, WA 99207, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-466",
+    "regionDistrict": "Sunnyside, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 46.309031,
+    "lng": -119.981429,
+    "name": {
+      "en": "Planned Parenthood - Sunnyside Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 866-904-7721",
+    "website": "https://www.plannedparenthood.org/health-center/washington/sunnyside/98944/sunnyside-health-center-2403-91850",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2934 Covey Ln, Sunnyside, WA 98944, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 8:15 AM - 6 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2934 Covey Ln, Sunnyside, WA 98944, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-467",
+    "regionDistrict": "Tacoma, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 47.247453,
+    "lng": -122.450201,
+    "name": {
+      "en": "Planned Parenthood - Tacoma Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 800-769-0045",
+    "website": "https://www.plannedparenthood.org/health-center/washington/tacoma/98405/tacoma-health-center-4106-91810",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1515 Martin Luther King Jr. Way, Tacoma, WA 98405, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8:30 AM - 4:30 PM, Tue 10 AM - 6 PM, Wed-Thu 8 AM - 4 PM, Fri 8:30 AM - 4:30 PM, Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Menstrual and Period Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1515 Martin Luther King Jr. Way, Tacoma, WA 98405, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-468",
+    "regionDistrict": "Vancouver, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 45.621697,
+    "lng": -122.553538,
+    "name": {
+      "en": "Planned Parenthood - Vancouver Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 888-875-7820",
+    "website": "https://www.plannedparenthood.org/health-center/washington/vancouver/98684/vancouver-health-center-2455-91400",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "11516 SE Mill Plain Blvd Suite 2-E, Vancouver, WA 98684, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 4 PM, Tue-Wed 11 AM - 7 PM, Thu-Sat 8 AM - 4 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 11516 SE Mill Plain Blvd Suite 2-E, Vancouver, WA 98684, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-469",
+    "regionDistrict": "Walla Walla, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 46.063028,
+    "lng": -118.341059,
+    "name": {
+      "en": "Planned Parenthood - Walla Walla Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 866-904-7721",
+    "website": "https://www.plannedparenthood.org/health-center/washington/walla-walla/99362/walla-walla-health-center-2405-91850",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "228 W Birch Street, Walla Walla, WA 99362, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Thu 8 AM - 6 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 228 W Birch Street, Walla Walla, WA 99362, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-470",
+    "regionDistrict": "Wenatchee, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 47.414489,
+    "lng": -120.313617,
+    "name": {
+      "en": "Planned Parenthood - Wenatchee Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 866-904-7721",
+    "website": "https://www.plannedparenthood.org/health-center/washington/wenatchee/98801/centro-de-salud-wenatchee-4204-91850",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "609 Okanogan Ave, Wenatchee, WA 98801, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 8 AM - 1 PM, Tue-Thu 7 AM - 6 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 609 Okanogan Ave, Wenatchee, WA 98801, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-washington-471",
+    "regionDistrict": "Yakima, Washington, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 46.593057,
+    "lng": -120.523955,
+    "name": {
+      "en": "Planned Parenthood - Yakima Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 866-904-7721",
+    "website": "https://www.plannedparenthood.org/health-center/washington/yakima/98902/yakima-health-center-3311-91850",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1117 Tieton Dr., Yakima, WA 98902, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 7:45 AM - 6 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1117 Tieton Dr., Yakima, WA 98902, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-west-virginia-472",
+    "regionDistrict": "Vienna, West Virginia, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 39.303876,
+    "lng": -81.549112,
+    "name": {
+      "en": "Planned Parenthood - Vienna Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 304-295-3331",
+    "website": "https://www.plannedparenthood.org/health-center/west-virginia/vienna/26105/vienna-health-center-2893-90860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "522 Grand Central Ave., Vienna, WV 26105, USA"
+    },
+    "services": {
+      "en": [
+        "OB/GYN, Birth Control, STI Testing & Reproductive Health Care",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 522 Grand Central Ave., Vienna, WV 26105, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-wisconsin-473",
+    "regionDistrict": "Appleton, Wisconsin, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 44.273183,
+    "lng": -88.41269,
+    "name": {
+      "en": "Planned Parenthood - Appleton Central Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 844-493-1052",
+    "website": "https://www.plannedparenthood.org/health-center/wisconsin/appleton/54911/appleton-central-health-center-2578-91860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "508 W Wisconsin Ave, Suite A, Appleton, WI 54911, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 11 AM - 7 PM, Thu-Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 508 W Wisconsin Ave, Suite A, Appleton, WI 54911, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-wisconsin-474",
+    "regionDistrict": "Eau Claire, Wisconsin, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 44.800365,
+    "lng": -91.525487,
+    "name": {
+      "en": "Planned Parenthood - Eau Claire Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 844-493-1052",
+    "website": "https://www.plannedparenthood.org/health-center/wisconsin/eau-claire/54701/eau-claire-health-center-2694-91860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "967 W. Clairemont Avenue, Eau Claire, WI 54701, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue 10 AM - 6 PM, Wed-Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 967 W. Clairemont Avenue, Eau Claire, WI 54701, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-wisconsin-475",
+    "regionDistrict": "Green Bay, Wisconsin, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 44.479895,
+    "lng": -88.070636,
+    "name": {
+      "en": "Planned Parenthood - Green Bay Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 844-493-1052",
+    "website": "https://www.plannedparenthood.org/health-center/wisconsin/green-bay/54304/green-bay-health-center-4024-91860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2605 S. Oneida Street Suite 107, Green Bay, WI 54304, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10 AM - 6 PM, Tue 9 AM - 5 PM, Wed 10 AM - 6 PM, Thu-Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2605 S. Oneida Street Suite 107, Green Bay, WI 54304, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-wisconsin-476",
+    "regionDistrict": "Kenosha, Wisconsin, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 42.567906,
+    "lng": -87.852024,
+    "name": {
+      "en": "Planned Parenthood - Kenosha Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 844-493-1052",
+    "website": "https://www.plannedparenthood.org/health-center/wisconsin/kenosha/53142/kenosha-health-center-2903-91860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3601 Roosevelt Road, Kenosha, WI 53142, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue-Wed 9 AM - 5 PM, Thu 11 AM - 7 PM, Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3601 Roosevelt Road, Kenosha, WI 53142, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-wisconsin-477",
+    "regionDistrict": "La Crosse, Wisconsin, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.840426,
+    "lng": -91.24703,
+    "name": {
+      "en": "Planned Parenthood - La Crosse Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 844-493-1052",
+    "website": "https://www.plannedparenthood.org/health-center/wisconsin/la-crosse/54603/la-crosse-health-center-9001-91860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1201 Caledonia St., La Crosse, WI 54603, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 10 AM - 6 PM, Wed-Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1201 Caledonia St., La Crosse, WI 54603, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-wisconsin-478",
+    "regionDistrict": "Madison, Wisconsin, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.123304,
+    "lng": -89.324165,
+    "name": {
+      "en": "Planned Parenthood - Madison East Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 844-493-1052",
+    "website": "https://www.plannedparenthood.org/health-center/wisconsin/madison/53704/madison-east-health-center-2733-91860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "3706 Orin Road, Madison, WI 53704, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 3706 Orin Road, Madison, WI 53704, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-wisconsin-479",
+    "regionDistrict": "Madison, Wisconsin, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.041466,
+    "lng": -89.394482,
+    "name": {
+      "en": "Planned Parenthood - Madison South Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 844-493-1052",
+    "website": "https://www.plannedparenthood.org/health-center/wisconsin/madison/53713/madison-south-health-center-3937-91860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2222 S. Park Street Suite 210, Madison, WI 53713, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue-Wed 9 AM - 5 PM, Thu 11 AM - 7 PM, Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2222 S. Park Street Suite 210, Madison, WI 53713, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-wisconsin-480",
+    "regionDistrict": "Milwaukee, Wisconsin, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.08828,
+    "lng": -87.900426,
+    "name": {
+      "en": "Planned Parenthood - Milwaukee - Capitol Drive Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 844-493-1052",
+    "website": "https://www.plannedparenthood.org/health-center/wisconsin/milwaukee/53212/milwaukee-capitol-drive-health-center-3488-91860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "801 East Capitol Drive, Milwaukee, WI 53212, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue-Wed 9 AM - 5 PM, Thu 11 AM - 7 PM, Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 801 East Capitol Drive, Milwaukee, WI 53212, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-wisconsin-481",
+    "regionDistrict": "Milwaukee, Wisconsin, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.011992,
+    "lng": -87.919644,
+    "name": {
+      "en": "Planned Parenthood - Milwaukee - Mitchell Street Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 844-493-1052",
+    "website": "https://www.plannedparenthood.org/health-center/wisconsin/milwaukee/53204/milwaukee-mitchell-street-health-center-3490-91860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "1710 South 7th Street Suite 300, Milwaukee, WI 53204, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue 11 AM - 7 PM, Wed 9 AM - 5 PM, Thu 11 AM - 7 PM, Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 1710 South 7th Street Suite 300, Milwaukee, WI 53204, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-wisconsin-482",
+    "regionDistrict": "Milwaukee, Wisconsin, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.026284,
+    "lng": -87.905943,
+    "name": {
+      "en": "Planned Parenthood - Milwaukee- Water Street Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 844-493-1052",
+    "website": "https://www.plannedparenthood.org/health-center/wisconsin/milwaukee/53204/milwaukee-water-street-health-center-4270-91860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "435 S. Water Street, Milwaukee, WI 53204, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Fri 8:30 AM - 4:30 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 435 S. Water Street, Milwaukee, WI 53204, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-wisconsin-483",
+    "regionDistrict": "Milwaukee, Wisconsin, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.093751,
+    "lng": -87.980465,
+    "name": {
+      "en": "Planned Parenthood - Milwaukee-Northwest Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 844-493-1052",
+    "website": "https://www.plannedparenthood.org/health-center/wisconsin/milwaukee/53216/milwaukee-northwest-health-center-2823-91860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "5380 W Fond du Lac Avenue, Milwaukee, WI 53216, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 11 AM - 7 PM, Wed-Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 5380 W Fond du Lac Avenue, Milwaukee, WI 53216, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-wisconsin-484",
+    "regionDistrict": "Milwaukee, Wisconsin, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.038371,
+    "lng": -87.940814,
+    "name": {
+      "en": "Planned Parenthood - Milwaukee-Wisconsin Avenue Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 844-493-1052",
+    "website": "https://www.plannedparenthood.org/health-center/wisconsin/milwaukee/53233/milwaukee-wisconsin-avenue-health-center-2819-91860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2207 W. Wisconsin Ave, Milwaukee, WI 53233, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon-Tue 11 AM - 7 PM, Wed-Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2207 W. Wisconsin Ave, Milwaukee, WI 53233, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-wisconsin-485",
+    "regionDistrict": "Oshkosh, Wisconsin, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 44.01546,
+    "lng": -88.581683,
+    "name": {
+      "en": "Planned Parenthood - Oshkosh Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 844-493-1052",
+    "website": "https://www.plannedparenthood.org/health-center/wisconsin/oshkosh/54902/oshkosh-health-center-2583-91860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "378 S. Koeller St., Oshkosh, WI 54902, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 10 AM - 6 PM, Wed 9 AM - 5 PM, Thu 10 AM - 6 PM, Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 378 S. Koeller St., Oshkosh, WI 54902, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-wisconsin-486",
+    "regionDistrict": "Racine, Wisconsin, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 42.723398,
+    "lng": -87.782976,
+    "name": {
+      "en": "Planned Parenthood - Racine Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 844-493-1052",
+    "website": "https://www.plannedparenthood.org/health-center/wisconsin/racine/53403/racine-health-center-2904-91860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "834 S Main Street, Racine, WI 53403, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue-Wed 9 AM - 5 PM, Thu 11 AM - 7 PM, Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 834 S Main Street, Racine, WI 53403, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-wisconsin-487",
+    "regionDistrict": "Sheboygan, Wisconsin, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.745339,
+    "lng": -87.742692,
+    "name": {
+      "en": "Planned Parenthood - Sheboygan Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 844-493-1052",
+    "website": "https://www.plannedparenthood.org/health-center/wisconsin/sheboygan/53081/sheboygan-health-center-4514-91860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "909 South Taylor Drive, Sheboygan, WI 53081, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 9 AM - 5 PM, Tue-Wed 10 AM - 6 PM, Thu-Fri 9 AM - 5 PM",
+        "Services: Maternal Autonomy Care, Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 909 South Taylor Drive, Sheboygan, WI 53081, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-wisconsin-488",
+    "regionDistrict": "Waukesha, Wisconsin, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.01094,
+    "lng": -88.234876,
+    "name": {
+      "en": "Planned Parenthood - Waukesha Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 844-493-1052",
+    "website": "https://www.plannedparenthood.org/health-center/wisconsin/waukesha/53186/waukesha-health-center-2905-91860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "426 W Main Street, Waukesha, WI 53186, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue-Wed 9 AM - 5 PM, Thu 11 AM - 7 PM, Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 426 W Main Street, Waukesha, WI 53186, USA. Tap Get Directions for live route & distance."
+    }
+  },
+  {
+    "id": "us-pp-wisconsin-489",
+    "regionDistrict": "West Allis, Wisconsin, USA",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 43.003548,
+    "lng": -88.047912,
+    "name": {
+      "en": "Planned Parenthood - Milwaukee-Lincoln Plaza Health Center"
+    },
+    "categoryBadge": {
+      "en": "Planned Parenthood Health Center"
+    },
+    "phone": "+1 844-493-1052",
+    "website": "https://www.plannedparenthood.org/health-center/wisconsin/west-allis/53227/milwaukee-lincoln-plaza-health-center-2822-91860",
+    "emergencyHotline": "911",
+    "address": {
+      "en": "2239 S 108th Street, West Allis, WI 53227, USA"
+    },
+    "services": {
+      "en": [
+        "Hours: Mon 11 AM - 7 PM, Tue-Wed 9 AM - 5 PM, Thu 11 AM - 7 PM, Fri 9 AM - 5 PM",
+        "Services: Birth Control, Emergency Contraception (Morning-After Pill), Wellness and Preventive Care, HIV Services, Gender-Affirming Care, Menopause and Perimenopause Care, Pregnancy Testing and Planning, STD Testing and Treatment",
+        "Call ahead to confirm hours and appointments."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at 2239 S 108th Street, West Allis, WI 53227, USA. Tap Get Directions for live route & distance."
     }
   }
 ];

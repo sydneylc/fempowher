@@ -9,11 +9,11 @@
 
 import React, { useState, useMemo, useEffect } from 'https://esm.sh/react@18.3.1';
 import { renderSubpageBackButton } from './PregnancyHomePage.js?v=429';
-import ObgynTool3DViewer from '../components/ObgynTool3DViewer.js?v=502';
+import ObgynTool3DViewer from '../components/ObgynTool3DViewer.js?v=503';
 import {
   ClinicianBetweenLegsView,
   SideAnatomyCrossSectionView
-} from '../components/ObgynToolAnatomyViews.js?v=502';
+} from '../components/ObgynToolAnatomyViews.js?v=503';
 import {
   MY_VAGINA_STORAGE_KEY,
   loadSavedMyVaginaState,
@@ -200,7 +200,7 @@ function renderObgynToolIcon(toolId) {
       h('line', { x1: '18.5', y1: '10', x2: '21.5', y2: '10', stroke: '#475569', strokeWidth: '1.1' }),
       h('line', { x1: '18.5', y1: '14', x2: '21.5', y2: '14', stroke: '#475569', strokeWidth: '1.1' }),
       h('line', { x1: '18.5', y1: '18', x2: '21.5', y2: '18', stroke: '#475569', strokeWidth: '1.1' }),
-      h('rect', { x: '15.2', y: '19.5', width: '9.6', height: '3.8', rx: '1.4', fill: '#3B82F6', stroke: '#1E3A8A', strokeWidth: '1.2' }),
+      h('line', { x1: '18.5', y1: '22', x2: '21.5', y2: '22', stroke: '#475569', strokeWidth: '1.1' }),
       h('circle', { cx: '20', cy: '5.2', r: '2.2', fill: '#FFFFFF', stroke: '#2B2235', strokeWidth: '1.4' })
     );
   }

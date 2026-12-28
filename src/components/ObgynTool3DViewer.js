@@ -76,6 +76,12 @@ function makeDefaultQuat(toolId) {
     const qx = quatFromAxisAngle(1, 0, 0, 0.20);
     return quatNormalize(quatMultiply(qx, qy));
   }
+  if (toolId === 'uterine_sound') {
+    const qz = quatFromAxisAngle(0, 0, 1, -0.22);
+    const qy = quatFromAxisAngle(0, 1, 0, -0.55);
+    const qx = quatFromAxisAngle(1, 0, 0, 0.14);
+    return quatNormalize(quatMultiply(qx, quatMultiply(qy, qz)));
+  }
   const qy = quatFromAxisAngle(0, 1, 0, -0.40);
   const qx = quatFromAxisAngle(1, 0, 0, 0.16);
   return quatNormalize(quatMultiply(qx, qy));
@@ -440,23 +446,76 @@ function buildToolMesh(toolId, opts = {}) {
   }
 
   if (toolId === 'uterine_sound') {
-    const pts = [
-      [0, -1.40, 0],
-      [0, -0.58, 0],
-      [0, 0.25, 0.02],
-      [0.06, 0.85, 0.06],
-      [0.18, 1.42, 0.12]
-    ];
-    addBox(faces, 0, -1.20, 0, 0.26, 0.78, 0.14, '#FFFFFF');
-    for (let i = 1; i < pts.length - 1; i++) {
-      addCylinder(faces, pts[i], pts[i + 1], 0.068, 0.056, 12, '#F1F5F9');
-    }
-    [0.05, 0.35, 0.65, 0.95, 1.20].forEach((yMark, idx) => {
-      const xOff = idx >= 3 ? (idx - 2) * 0.05 : 0;
-      addCylinder(faces, [xOff, yMark, 0.04], [xOff, yMark + 0.035, 0.04], 0.074, 0.074, 10, '#334155');
+    // Seamless, single-piece metallic/white graduated Uterine Sound (zero break/gap, NO blue collar!)
+    // Ergonomic flat thumb handle at bottom (-1.55..-0.72) seamlessly tapering into a continuous
+    // gently curved graduated rod (-0.72..+1.52) with aligned cm rings and a smooth rounded olive tip.
+    const steelLight = '#E2E8F0';
+    const steelMid = '#CBD5E1';
+    const steelDark = '#94A3B8';
+
+    // 1. Contoured flat thumb handle (with rounded bottom end cap)
+    addBox(faces, 0, -1.16, 0, 0.28, 0.78, 0.11, steelLight, null, { strokeAlpha: 0.36 });
+    addCylinder(faces, [-0.10, -1.55, 0], [0.10, -1.55, 0], 0.062, 0.062, 10, steelLight);
+    // Subtle grip ridges on flat handle
+    [-1.34, -1.18, -1.02].forEach((gy) => {
+      addBox(faces, 0, gy, 0.06, 0.18, 0.032, 0.015, steelDark, null, { strokeAlpha: 0 });
+      addBox(faces, 0, gy, -0.06, 0.18, 0.032, 0.015, steelDark, null, { strokeAlpha: 0 });
     });
-    addBox(faces, 0, -0.20, 0.01, 0.48, 0.16, 0.22, '#3B82F6');
-    addCylinder(faces, [0.18, 1.40, 0.12], [0.20, 1.52, 0.13], 0.095, 0.055, 12, '#FFFFFF');
+
+    // 2. Smooth tapered neck collar connecting handle (-0.78) DIRECTLY into shaft (-0.54) — zero gap!
+    addCylinder(faces, [0, -0.82, 0], [0, -0.54, 0], 0.115, 0.068, 14, steelMid, { capA: false, capB: false });
+
+    // 3. Continuous gently curved slender measuring rod sampled smoothly along a curve
+    const rodPts = [];
+    const rodSteps = 16;
+    for (let i = 0; i <= rodSteps; i++) {
+      const t = i / rodSteps; // 0 at neck (-0.56) -> 1 at rounded tip (+1.50)
+      const y = -0.56 + t * 2.06;
+      // Realistic gentle anterior uterine curve in the upper half of the sound
+      const curveT = Math.max(0, (t - 0.32) / 0.68);
+      const x = Math.pow(curveT, 2.0) * 0.36;
+      const z = Math.pow(curveT, 1.8) * 0.08;
+      const r = 0.068 - t * 0.016; // smoothly tapers from 0.068 to 0.052
+      rodPts.push({ p: [x, y, z], r });
+    }
+
+    for (let i = 0; i < rodSteps; i++) {
+      addCylinder(faces, rodPts[i].p, rodPts[i + 1].p, rodPts[i].r, rodPts[i + 1].r, 14, steelLight, {
+        capA: false,
+        capB: false
+      });
+    }
+
+    // 4. Clean flush centimeter tick bands aligned EXACTLY along the curved rod centerline
+    [5, 7, 9, 11, 13, 14].forEach((idx) => {
+      const pA = rodPts[idx].p;
+      const pB = rodPts[idx + 1].p;
+      const midA = [
+        pA[0] + (pB[0] - pA[0]) * 0.25,
+        pA[1] + (pB[1] - pA[1]) * 0.25,
+        pA[2] + (pB[2] - pA[2]) * 0.25
+      ];
+      const midB = [
+        pA[0] + (pB[0] - pA[0]) * 0.55,
+        pA[1] + (pB[1] - pA[1]) * 0.55,
+        pA[2] + (pB[2] - pA[2]) * 0.55
+      ];
+      const rBand = rodPts[idx].r + 0.005;
+      addCylinder(faces, midA, midB, rBand, rBand, 12, '#334155', { capA: false, capB: false });
+    });
+
+    // 5. Smooth rounded olive/bulbous atraumatic tip at the very top of the sound
+    const tipBase = rodPts[rodSteps].p;
+    const prevPt = rodPts[rodSteps - 1].p;
+    const tdx = tipBase[0] - prevPt[0];
+    const tdy = tipBase[1] - prevPt[1];
+    const tdz = tipBase[2] - prevPt[2];
+    const tLen = Math.hypot(tdx, tdy, tdz) || 1;
+    const tux = tdx / tLen, tuy = tdy / tLen, tuz = tdz / tLen;
+    const tipMid = [tipBase[0] + tux * 0.06, tipBase[1] + tuy * 0.06, tipBase[2] + tuz * 0.06];
+    const tipEnd = [tipBase[0] + tux * 0.13, tipBase[1] + tuy * 0.13, tipBase[2] + tuz * 0.13];
+    addCylinder(faces, tipBase, tipMid, 0.052, 0.088, 14, '#F8FAFC', { capA: false, capB: false });
+    addCylinder(faces, tipMid, tipEnd, 0.088, 0.032, 14, '#FFFFFF', { capA: false, capB: true });
     return faces;
   }
 
@@ -598,9 +657,9 @@ export default function ObgynTool3DViewer({
     const meshItems = buildToolMesh(toolId, { speculumSize, bladeOpen, iudVariant });
     const q = quatRef.current;
 
-    // Closer, larger projection so the Speculum and every tool fill the widget boldly!
-    const camDist = 5.4;
-    const scale = Math.min(cssW, cssH) * (toolId === 'speculum' ? 1.46 : 1.24);
+    // Closer, larger projection so the Speculum, Sound, and every tool fill the widget boldly!
+    const camDist = 5.1;
+    const scale = Math.min(cssW, cssH) * (toolId === 'speculum' ? 1.46 : 1.48);
     const cx = cssW * 0.50;
     const cy = cssH * 0.52;
 

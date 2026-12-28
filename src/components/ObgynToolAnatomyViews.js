@@ -130,8 +130,10 @@ export function ClinicianBetweenLegsView({
         <g opacity="${(0.35 + toolActT * 0.65).toFixed(2)}">
           <line x1="${vx}" y1="${tipY + 48}" x2="${vx}" y2="${tipY}" stroke="#F8FAFC" stroke-width="4.2" stroke-linecap="round" />
           <line x1="${vx}" y1="${tipY + 48}" x2="${vx}" y2="${tipY}" stroke="#2B2235" stroke-width="1.3" stroke-linecap="round" />
+          <line x1="${vx - 1.8}" y1="${tipY + 10}" x2="${vx + 1.8}" y2="${tipY + 10}" stroke="#475569" stroke-width="1.0" />
+          <line x1="${vx - 1.8}" y1="${tipY + 18}" x2="${vx + 1.8}" y2="${tipY + 18}" stroke="#475569" stroke-width="1.0" />
+          <line x1="${vx - 1.8}" y1="${tipY + 26}" x2="${vx + 1.8}" y2="${tipY + 26}" stroke="#475569" stroke-width="1.0" />
           <circle cx="${vx}" cy="${tipY}" r="2.6" fill="#FFFFFF" stroke="#2B2235" stroke-width="1.1" />
-          <rect x="${vx - 7}" y="${tipY + 22}" width="14" height="4.5" rx="2" fill="#3B82F6" stroke="#1E3A8A" stroke-width="1" />
         </g>
       `;
     } else if (toolId === 'insertion_tube') {
@@ -501,8 +503,7 @@ export function SideAnatomyCrossSectionView({
           strokeWidth: 1.4,
           strokeLinecap: 'round'
         }),
-        h('circle', { cx: 232, cy: 132, r: 3.2, fill: '#FFFFFF', stroke: '#2B2235', strokeWidth: 1.2 }),
-        h('rect', { x: 325, y: 162, width: 8, height: 15, rx: 2.5, transform: 'rotate(13 329 170)', fill: '#3B82F6', stroke: '#1E3A8A', strokeWidth: 1.1 })
+        h('circle', { cx: 232, cy: 132, r: 3.2, fill: '#FFFFFF', stroke: '#2B2235', strokeWidth: 1.2 })
       );
     }
     if (toolId === 'insertion_tube') {

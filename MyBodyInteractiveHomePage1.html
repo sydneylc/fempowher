@@ -813,6 +813,37 @@
             </div>
           </div>
 
+          <!-- 3D. ProcedureToolsPanel1 — Reusable Collapsible Side Dropdown of Cartoon Medical Tools for Procedures (e.g., IUD Insertion) -->
+          <div
+            id="ProcedureToolsPanel1"
+            data-piece-name="ProcedureToolsPanel1"
+            class="hidden w-[206px] sm:w-[226px] max-w-full bg-white/95 backdrop-blur-xs border-2 border-[#CF366C] rounded-2xl px-2.5 py-2 shadow-md transition-all"
+          >
+            <button
+              type="button"
+              onclick="toggleProcedureToolsOpen(undefined, event)"
+              title="Click to open or close Procedure Tools"
+              class="w-full flex items-center justify-between gap-2 cursor-pointer select-none text-left"
+            >
+              <div class="min-w-0 flex-1">
+                <div class="inline-flex items-center gap-1.5 max-w-full">
+                  <h2 id="procedure-tools-title" data-mybody-i18n="Procedure Tools" class="text-[11px] sm:text-xs font-extrabold uppercase tracking-wide text-[#9F133A] leading-tight truncate">
+                    Procedure Tools
+                  </h2>
+                  <span id="procedure-tools-count-badge" class="text-[9px] font-black px-1.5 py-0.2 rounded-full bg-[#FFF0F6] text-[#9F133A] border border-[#F3C8DA] shrink-0">6</span>
+                </div>
+                <span id="procedure-tools-hint" class="block text-[9px] font-semibold text-[#6e5d78] truncate mt-0.5">
+                  Tap a tool to learn what it does
+                </span>
+              </div>
+              <span id="procedure-tools-chevron" class="inline-flex items-center justify-center w-5 h-5 rounded-md bg-[#FFF0F6] border border-[#CF366C]/50 text-[10px] font-black text-[#9F133A] transition-transform duration-150 shrink-0">▲</span>
+            </button>
+            <div
+              id="procedure-tools-dropdown-body"
+              class="mt-2 pt-2 border-t border-[#F3C8DA] flex flex-col gap-1.5 max-h-[305px] overflow-y-auto pr-0.5"
+            ></div>
+          </div>
+
           <!-- 3C. BirthConditionsSideBox1 — Collapsible AddedBubbleButtonType1 Side Dropdown for Birth Modes & Complications -->
           <div
             id="BirthConditionsSideBox1"
@@ -3195,6 +3226,237 @@
       return Boolean(getActivePluggedVideoSequenceName());
     }
 
+    // =========================================================================
+    // REUSABLE PROCEDURE TOOLS LIBRARY & PANEL (ProcedureToolsPanel1)
+    // Shared cartoon tool SVGs + concise subtitles + inline expandable explanations
+    // =========================================================================
+    let isProcedureToolsOpen = true;
+    let expandedProcedureToolId = null;
+    let lastProcedureToolsPresetKey = null;
+
+    function renderProcedureToolCartoonIcon(toolId) {
+      if (toolId === 'speculum') {
+        return `
+          <svg viewBox="0 0 40 40" class="w-8 h-8 shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M13 7 C11 13, 11 20, 12 25 L16 25 C15.5 20, 15.5 13, 16.5 7 Q14.8 4.5 13 7 Z" fill="#CBD5E1" stroke="#2B2235" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M27 7 C29 13, 29 20, 28 25 L24 25 C24.5 20, 24.5 13, 23.5 7 Q25.2 4.5 27 7 Z" fill="#CBD5E1" stroke="#2B2235" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M12 24 L8 30 L10 36 L14 36 L13 30 L16 24 Z" fill="#94A3B8" stroke="#2B2235" stroke-width="1.5" stroke-linejoin="round" />
+            <path d="M28 24 L32 30 L30 36 L26 36 L27 30 L24 24 Z" fill="#94A3B8" stroke="#2B2235" stroke-width="1.5" stroke-linejoin="round" />
+            <line x1="9" y1="30" x2="31" y2="30" stroke="#475569" stroke-width="2" stroke-linecap="round" />
+            <circle cx="31.5" cy="30" r="2.2" fill="#E2E8F0" stroke="#2B2235" stroke-width="1.2" />
+          </svg>
+        `;
+      }
+      if (toolId === 'tenaculum') {
+        return `
+          <svg viewBox="0 0 40 40" class="w-8 h-8 shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M15 8 Q14 14 20 20 L25 32" stroke="#64748B" stroke-width="2.4" stroke-linecap="round" />
+            <path d="M25 8 Q26 14 20 20 L15 32" stroke="#64748B" stroke-width="2.4" stroke-linecap="round" />
+            <path d="M15 8 Q17 5.5 18.5 7.5" stroke="#2B2235" stroke-width="1.7" stroke-linecap="round" />
+            <path d="M25 8 Q23 5.5 21.5 7.5" stroke="#2B2235" stroke-width="1.7" stroke-linecap="round" />
+            <circle cx="20" cy="20" r="2.1" fill="#E2E8F0" stroke="#2B2235" stroke-width="1.3" />
+            <circle cx="13.5" cy="34" r="3.4" stroke="#475569" stroke-width="1.8" />
+            <circle cx="26.5" cy="34" r="3.4" stroke="#475569" stroke-width="1.8" />
+          </svg>
+        `;
+      }
+      if (toolId === 'uterine_sound') {
+        return `
+          <svg viewBox="0 0 40 40" class="w-8 h-8 shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="18.2" y="5" width="3.6" height="24" rx="1.8" fill="#F8FAFC" stroke="#2B2235" stroke-width="1.5" />
+            <rect x="16.5" y="25.5" width="7" height="10.5" rx="2.8" fill="#FFFFFF" stroke="#2B2235" stroke-width="1.6" />
+            <line x1="18.5" y1="10" x2="21.5" y2="10" stroke="#475569" stroke-width="1.1" />
+            <line x1="18.5" y1="14" x2="21.5" y2="14" stroke="#475569" stroke-width="1.1" />
+            <line x1="18.5" y1="18" x2="21.5" y2="18" stroke="#475569" stroke-width="1.1" />
+            <rect x="15.2" y="19.5" width="9.6" height="3.8" rx="1.4" fill="#3B82F6" stroke="#1E3A8A" stroke-width="1.2" />
+            <circle cx="20" cy="5.2" r="2.2" fill="#FFFFFF" stroke="#2B2235" stroke-width="1.4" />
+          </svg>
+        `;
+      }
+      if (toolId === 'insertion_tube') {
+        return `
+          <svg viewBox="0 0 40 40" class="w-8 h-8 shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="17.2" y="5" width="5.6" height="20" rx="2.2" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.6" />
+            <rect x="13.5" y="14" width="13" height="3.6" rx="1.4" fill="#0284C7" stroke="#1E3A8A" stroke-width="1.2" />
+            <rect x="14.2" y="23.5" width="11.6" height="12.5" rx="3.8" fill="#FEF9C3" stroke="#2B2235" stroke-width="1.6" />
+            <rect x="17.2" y="26.5" width="5.6" height="6.2" rx="2" fill="#0284C7" stroke="#1E3A8A" stroke-width="1.2" />
+          </svg>
+        `;
+      }
+      if (toolId === 'iud_device') {
+        const curKind = selectedIudType || 'neutral';
+        const isCop = curKind === 'non_hormonal';
+        const isHorm = curKind === 'hormonal';
+        const stemFill = isCop ? '#B45309' : isHorm ? '#E05A93' : '#FFFFFF';
+        const strCol = isCop ? '#2563EB' : '#475569';
+        return `
+          <svg viewBox="0 0 40 40" class="w-8 h-8 shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 10 C14 10, 10 12, 7.5 13.5 C6.5 14, 6 12.8 6.8 11.8 C9.5 8.8, 14 7.5, 20 7.5 C26 7.5, 30.5 8.8, 33.2 11.8 C34 12.8, 33.5 14, 32.5 13.5 C30 12, 26 10, 20 10 Z" fill="#FFFFFF" stroke="#2B2235" stroke-width="1.6" stroke-linejoin="round" />
+            <rect x="17.8" y="10" width="4.4" height="19" rx="1.6" fill="${stemFill}" stroke="#2B2235" stroke-width="1.6" />
+            ${
+              isCop
+                ? `<path d="M18.2 13 H21.8 M18.2 16 H21.8 M18.2 19 H21.8 M18.2 22 H21.8 M18.2 25 H21.8" stroke="#FCD34D" stroke-width="1.2" stroke-linecap="round" />`
+                : ''
+            }
+            <circle cx="20" cy="31" r="2.3" fill="#FFFFFF" stroke="#2B2235" stroke-width="1.5" />
+            <path d="M19.3 33.5 Q18 36 19 38.5" stroke="${strCol}" stroke-width="1.2" stroke-linecap="round" />
+            <path d="M20.7 33.5 Q22 36 21 38.5" stroke="${strCol}" stroke-width="1.2" stroke-linecap="round" />
+          </svg>
+        `;
+      }
+      if (toolId === 'medical_scissors') {
+        return `
+          <svg viewBox="0 0 40 40" class="w-8 h-8 shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M9 11 L21 19 L31 30" stroke="#64748B" stroke-width="2.5" stroke-linecap="round" />
+            <path d="M12 7 L21 19 L26 33" stroke="#475569" stroke-width="2.5" stroke-linecap="round" />
+            <circle cx="21" cy="19" r="2.1" fill="#E2E8F0" stroke="#2B2235" stroke-width="1.3" />
+            <circle cx="33" cy="32" r="3.4" stroke="#475569" stroke-width="1.8" />
+            <circle cx="27" cy="35" r="3.4" stroke="#475569" stroke-width="1.8" />
+          </svg>
+        `;
+      }
+      return '';
+    }
+
+    const PROCEDURE_TOOL_DEFS = {
+      speculum: {
+        id: 'speculum',
+        name: 'Speculum',
+        subtitle: 'Opens the vaginal canal to view the cervix.',
+        details: 'A hinged metal or plastic instrument placed into the vaginal opening and opened to hold the vaginal walls apart so your clinician can clearly see your cervix. You may feel cool pressure or fullness while it is in place. You can always ask for a smaller size or warming gel.'
+      },
+      tenaculum: {
+        id: 'tenaculum',
+        name: 'Tenaculum',
+        subtitle: 'Holds and straightens the cervix during placement.',
+        details: 'A slender, scissor-like instrument with tiny curved tips that holds the outer lip of your cervix steady and straightens the path into your uterus. Many people feel a sharp pinch or cramp during this step. Ask your clinician beforehand about pain-relief options such as numbing spray, gel, or a cervical block.'
+      },
+      uterine_sound: {
+        id: 'uterine_sound',
+        name: 'Uterine Sound',
+        subtitle: 'Measures uterus depth before placing the IUD.',
+        details: 'A thin, flexible rod marked in centimeters that passes through your cervix to measure the exact depth of your uterine cavity so the IUD sits in the right spot. Measuring often causes a brief, deep menstrual-like cramp.'
+      },
+      insertion_tube: {
+        id: 'insertion_tube',
+        name: 'Insertion Tube',
+        subtitle: 'Thin applicator that carries the folded IUD inside.',
+        details: 'A narrow plastic tube holding the IUD with its arms folded flat so it fits through the cervix. Once positioned inside your uterus, the clinician slides the handle to release the IUD so its arms open into a T-shape, then withdraws the tube.'
+      },
+      iud_device: {
+        id: 'iud_device',
+        name: 'IUD Device',
+        subtitle: 'Small T-shaped device (Hormonal or Copper) placed in the uterus.',
+        details: 'A flexible T-shaped device about 1.25 inches long that prevents pregnancy for 3 to 10+ years depending on the type. Hormonal IUDs release local progestin; non-hormonal copper IUDs use copper ions to stop sperm from reaching an egg. Two soft strings remain near your cervix for future removal.'
+      },
+      medical_scissors: {
+        id: 'medical_scissors',
+        name: 'Medical Scissors',
+        subtitle: 'Trims the IUD strings to about 3 cm below the cervix.',
+        details: 'Long, thin surgical scissors used after the applicator tube is removed to trim the two thin IUD strings to roughly 3 cm (about 1 inch) below your cervix. The strings stay tucked inside the upper vagina, and you do not feel the scissors trimming them.'
+      }
+    };
+
+    const PROCEDURE_TOOLS_BY_PRESET = {
+      iud_insertion: ['speculum', 'tenaculum', 'uterine_sound', 'insertion_tube', 'iud_device', 'medical_scissors']
+    };
+
+    function getActiveProcedureToolsPresetKey() {
+      for (let i = activeAgeFilters.length - 1; i >= 0; i--) {
+        const f = activeAgeFilters[i];
+        if (!f) continue;
+        if (f.id && PROCEDURE_TOOLS_BY_PRESET[f.id]) return f.id;
+        if (f.preset && PROCEDURE_TOOLS_BY_PRESET[f.preset]) return f.preset;
+      }
+      if (currentPreset && PROCEDURE_TOOLS_BY_PRESET[currentPreset]) return currentPreset;
+      return null;
+    }
+
+    function toggleProcedureToolsOpen(forceState, ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      isProcedureToolsOpen = typeof forceState === 'boolean' ? forceState : !isProcedureToolsOpen;
+      syncProcedureToolsPanelUI();
+    }
+    window.toggleProcedureToolsOpen = toggleProcedureToolsOpen;
+
+    function toggleProcedureToolDetail(toolId, ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      expandedProcedureToolId = expandedProcedureToolId === toolId ? null : toolId;
+      syncProcedureToolsPanelUI();
+    }
+    window.toggleProcedureToolDetail = toggleProcedureToolDetail;
+
+    function syncProcedureToolsPanelUI() {
+      const panel = document.getElementById('ProcedureToolsPanel1');
+      const body = document.getElementById('procedure-tools-dropdown-body');
+      const chev = document.getElementById('procedure-tools-chevron');
+      const countBadge = document.getElementById('procedure-tools-count-badge');
+      const titleEl = document.getElementById('procedure-tools-title');
+      const hintEl = document.getElementById('procedure-tools-hint');
+      if (!panel || !body) return;
+
+      const presetKey = getActiveProcedureToolsPresetKey();
+      if (!presetKey) {
+        panel.classList.add('hidden');
+        lastProcedureToolsPresetKey = null;
+        expandedProcedureToolId = null;
+        return;
+      }
+
+      if (lastProcedureToolsPresetKey !== presetKey) {
+        lastProcedureToolsPresetKey = presetKey;
+        isProcedureToolsOpen = true;
+        expandedProcedureToolId = null;
+      }
+
+      const toolIds = PROCEDURE_TOOLS_BY_PRESET[presetKey] || [];
+      panel.classList.remove('hidden');
+      if (titleEl) titleEl.textContent = trMyBodyPhrase('Procedure Tools');
+      if (hintEl) hintEl.textContent = trMyBodyPhrase('Tap a tool to learn what it does');
+      if (countBadge) countBadge.textContent = String(toolIds.length);
+      if (chev) chev.textContent = isProcedureToolsOpen ? '▲' : '▼';
+      body.classList.toggle('hidden', !isProcedureToolsOpen);
+
+      if (!isProcedureToolsOpen) return;
+
+      body.innerHTML = toolIds.map((tid) => {
+        const tool = PROCEDURE_TOOL_DEFS[tid];
+        if (!tool) return '';
+        const isOpen = expandedProcedureToolId === tid;
+        return `
+          <div
+            onclick="toggleProcedureToolDetail('${tid}', event)"
+            class="w-full rounded-xl border-2 px-2 py-1.5 cursor-pointer transition select-none ${
+              isOpen
+                ? 'border-[#D81159] bg-[#FFF0F6] shadow-xs'
+                : 'border-[#E5DCE8] bg-white hover:bg-[#FFF9FC] hover:border-[#CF366C]'
+            }"
+          >
+            <div class="flex items-center gap-2">
+              <div class="w-9 h-9 rounded-lg border border-[#F3C8DA] bg-[#FFFBFD] flex items-center justify-center shrink-0">
+                ${renderProcedureToolCartoonIcon(tid)}
+              </div>
+              <div class="min-w-0 flex-1">
+                <div class="flex items-center justify-between gap-1">
+                  <span class="text-[11px] font-extrabold text-[#2B2235] leading-tight truncate">${trMyBodyPhrase(tool.name)}</span>
+                  <span class="text-[10px] font-black text-[#9F133A] shrink-0">${isOpen ? '▾' : '▸'}</span>
+                </div>
+                <p class="text-[9.5px] font-semibold text-[#6E5D78] leading-snug mt-0.5">${trMyBodyPhrase(tool.subtitle)}</p>
+              </div>
+            </div>
+            ${
+              isOpen
+                ? `<div class="mt-2 pt-1.5 border-t border-[#F3C8DA] text-[10px] font-bold text-[#4A3B52] leading-relaxed">
+                     ${trMyBodyPhrase(tool.details)}
+                   </div>`
+                : ''
+            }
+          </div>
+        `;
+      }).join('');
+    }
+    window.syncProcedureToolsPanelUI = syncProcedureToolsPanelUI;
+
     function syncMyBodyVideoControlsUI() {
       const grp = document.getElementById('MyBodyVideoControlsGroup1');
       const playBtn = document.getElementById('MyBodyVideoPlayBtn1');
@@ -3203,6 +3465,7 @@
       const slowBadge = document.getElementById('MyBodyVideoSlowBadge1');
       const isVidCapableActive = isMyBodyVideoContextActive();
       syncIudTypeSelectorPanelUI();
+      syncProcedureToolsPanelUI();
 
       if (!grp) return;
       if (!isVidCapableActive) {
@@ -3329,6 +3592,7 @@
       toggleSideBubbleDropdown('conception-dropdown-body', 'conception-dropdown-chevron', false);
       toggleSideBubbleDropdown('pregnancy-dropdown-body', 'pregnancy-dropdown-chevron', false);
       toggleSideBubbleDropdown('birth-dropdown-body', 'birth-dropdown-chevron', false);
+      toggleProcedureToolsOpen(false);
     }
     window.collapseAllSideBubbleDropdowns = collapseAllSideBubbleDropdowns;
 

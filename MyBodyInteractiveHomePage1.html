@@ -161,6 +161,79 @@
     }
 
     /* Animated Cervix Period Blood Flow (Up Close -> CERVIX tab Play/Pause animation) */
+    /* Phone-only responsive layout (<= 640px): keeps desktop view 100% untouched!
+       On phone sizes, Organs & Procedure Tools tuck into a slim left-edge peek tab (hover or tap to open),
+       the Anatomy Map stays central with top-right video controls, and the 2 IUD choice widgets flow neatly underneath the map. */
+    #MobileLeftDockTab1 {
+      display: none;
+    }
+    @media (max-width: 640px) {
+      #MyBodyImage1 {
+        min-height: 430px !important;
+        padding-bottom: 12px !important;
+      }
+      #canvas-container {
+        padding-top: 52px !important;
+      }
+      #anatomy-svg {
+        min-height: 390px !important;
+        max-height: 62vh !important;
+      }
+      #OrganButtonsColumn1 {
+        left: 0 !important;
+        top: 10px !important;
+        width: 236px !important;
+        max-width: calc(100% - 42px) !important;
+        padding-left: 8px;
+        transform: translateX(calc(-100% + 26px));
+        transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+        z-index: 45 !important;
+      }
+      #OrganButtonsColumn1:hover,
+      #OrganButtonsColumn1.mobile-dock-open {
+        transform: translateX(0);
+      }
+      #MobileLeftDockTab1 {
+        display: flex;
+        position: absolute;
+        right: -24px;
+        top: 6px;
+        width: 26px;
+        min-height: 92px;
+        align-items: center;
+        justify-content: center;
+        writing-mode: vertical-rl;
+        text-orientation: mixed;
+        border-radius: 0 12px 12px 0;
+        border: 2px solid #9F133A;
+        border-left: none;
+        background: #FFF0F6;
+        color: #9F133A;
+        font-size: 9.5px;
+        font-weight: 900;
+        letter-spacing: 0.05em;
+        box-shadow: 2px 3px 10px rgba(159, 19, 58, 0.18);
+        cursor: pointer;
+        padding: 8px 2px;
+        z-index: 46;
+      }
+      #IudTypeSelectorPanel1 {
+        position: static !important;
+        order: 20;
+        width: 100% !important;
+        margin-top: 8px;
+        padding-top: 10px;
+        border-top: 1.5px solid #F3C8DA;
+        flex-direction: column !important;
+        gap: 8px !important;
+      }
+      #iud-type-cards-grid {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 8px !important;
+        width: 100%;
+      }
+    }
     @keyframes fpwCervixBloodDrop1 {
       0% { transform: translateY(-10px) scaleY(0.85); opacity: 0; }
       18% { opacity: 0.96; }
@@ -594,6 +667,7 @@
             </div>
           </div>
 
+          <div id="iud-type-cards-grid" class="flex flex-col gap-2 w-full">
           <!-- Hormonal IUD Widget -->
           <button
             type="button"
@@ -647,6 +721,7 @@
               <path d="M45 70.5 Q47.5 77.5 45.5 84.5" stroke="#2563EB" stroke-width="1.6" stroke-linecap="round" />
             </svg>
           </button>
+          </div>
         </div>
 
         <!-- 3. Floating Top-Left Overlay Stack: OrganButtons1 (Dropdown of 14 Organs over the map) + Selected Organ Info Card Underneath (Always pinned top-left, never overlaps BigScreenButton1, and keeps generous gap between ORGAN BUTTONS ▼ and Expand ⇥ at every screen width!) -->
@@ -654,6 +729,16 @@
           id="OrganButtonsColumn1"
           class="absolute top-3 left-3 sm:top-3.5 sm:left-3.5 z-30 w-[228px] sm:w-[252px] max-w-[calc(100%-70px)] flex flex-col gap-2 transition-all duration-200"
         >
+          <!-- Phone-only slim left-edge peek tab (hidden on desktop > 640px) -->
+          <button
+            type="button"
+            id="MobileLeftDockTab1"
+            onclick="toggleMobileLeftDock(undefined, event)"
+            title="Open Organs & Procedure Tools"
+            data-mybody-i18n="Organs & Tools"
+          >
+            Organs &amp; Tools
+          </button>
           <!-- Top Box: OrganButtons1 Header + Collapsible Dropdown that Partially Covers Map When Open & Auto-Closes When Interacting With Map -->
           <div
             id="OrganButtons1"
@@ -842,6 +927,16 @@
               id="procedure-tools-dropdown-body"
               class="mt-2 pt-2 border-t border-[#F3C8DA] flex flex-col gap-1.5 max-h-[305px] overflow-y-auto pr-0.5"
             ></div>
+            <button
+              type="button"
+              id="OpenObgynToolsPageBtn1"
+              onclick="openObgynToolsPage(event)"
+              class="mt-2 w-full py-1.5 px-2.5 rounded-xl border-2 border-[#2B2235] bg-[#FFF0F6] hover:bg-[#FFE4F0] text-[10.5px] font-black text-[#9F133A] flex items-center justify-between gap-1.5 cursor-pointer transition active:scale-95"
+              title="Open full OBGYN Tools page"
+            >
+              <span data-mybody-i18n="OBGYN Tools">OBGYN Tools</span>
+              <span class="font-black">→</span>
+            </button>
           </div>
 
           <!-- 3C. BirthConditionsSideBox1 — Collapsible AddedBubbleButtonType1 Side Dropdown for Birth Modes & Complications -->
@@ -3385,6 +3480,32 @@
       syncProcedureToolsPanelUI();
     }
     window.toggleProcedureToolDetail = toggleProcedureToolDetail;
+
+    function openObgynToolsPage(ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      try {
+        if (window.parent && window.parent !== window) {
+          window.parent.postMessage({ type: 'MY_BODY_NAVIGATE_PAGE', page: 'ObgynToolsHomePage1' }, '*');
+        }
+      } catch (e) {}
+    }
+    window.openObgynToolsPage = openObgynToolsPage;
+
+    function toggleMobileLeftDock(forceState, ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      const col = document.getElementById('OrganButtonsColumn1');
+      if (!col) return;
+      const shouldOpen = typeof forceState === 'boolean' ? forceState : !col.classList.contains('mobile-dock-open');
+      col.classList.toggle('mobile-dock-open', shouldOpen);
+    }
+    window.toggleMobileLeftDock = toggleMobileLeftDock;
+
+    document.addEventListener('pointerdown', (e) => {
+      const col = document.getElementById('OrganButtonsColumn1');
+      if (col && col.classList.contains('mobile-dock-open') && !col.contains(e.target)) {
+        col.classList.remove('mobile-dock-open');
+      }
+    });
 
     function syncProcedureToolsPanelUI() {
       const panel = document.getElementById('ProcedureToolsPanel1');
@@ -15091,6 +15212,8 @@
       add('Non-Hormonal IUD in Place');
       add('Strings (~3 cm)');
       add('Procedure Tools');
+      add('OBGYN Tools');
+      add('Organs & Tools');
       add('Tap a tool to learn what it does');
       if (typeof PROCEDURE_TOOL_DEFS === 'object' && PROCEDURE_TOOL_DEFS) {
         for (const tool of Object.values(PROCEDURE_TOOL_DEFS)) {

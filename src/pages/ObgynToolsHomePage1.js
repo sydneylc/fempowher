@@ -1,0 +1,251 @@
+/**
+ * FemPowHer
+ * Copyright (c) 2026 FemPowHer / Sydney Losikoff Carey. All Rights Reserved.
+ *
+ * Proprietary and confidential. Unauthorized copying, cloning, redistribution,
+ * modification, or reuse of this code or the FemPowHer name without prior
+ * written permission is strictly prohibited.
+ */
+
+import React, { useState } from 'https://esm.sh/react@18.3.1';
+import { renderSubpageBackButton } from './PregnancyHomePage.js?v=429';
+
+const h = React.createElement;
+
+const OBGYN_TOOLS_CATALOG = [
+  {
+    id: 'speculum',
+    name: 'Speculum',
+    procedureTag: 'IUD Insertion',
+    subtitle: 'Opens the vaginal canal to view the cervix.',
+    details:
+      'A hinged metal or plastic instrument placed into the vaginal opening and opened to hold the vaginal walls apart so your clinician can clearly see your cervix. You may feel cool pressure or fullness while it is in place. You can always ask for a smaller size or warming gel.'
+  },
+  {
+    id: 'tenaculum',
+    name: 'Tenaculum',
+    procedureTag: 'IUD Insertion',
+    subtitle: 'Holds and straightens the cervix during placement.',
+    details:
+      'A slender, scissor-like instrument with tiny curved tips that holds the outer lip of your cervix steady and straightens the path into your uterus. Many people feel a sharp pinch or cramp during this step. Ask your clinician beforehand about pain-relief options such as numbing spray, gel, or a cervical block.'
+  },
+  {
+    id: 'uterine_sound',
+    name: 'Uterine Sound',
+    procedureTag: 'IUD Insertion',
+    subtitle: 'Measures uterus depth before placing the IUD.',
+    details:
+      'A thin, flexible rod marked in centimeters that passes through your cervix to measure the exact depth of your uterine cavity so the IUD sits in the right spot. Measuring often causes a brief, deep menstrual-like cramp.'
+  },
+  {
+    id: 'insertion_tube',
+    name: 'Insertion Tube',
+    procedureTag: 'IUD Insertion',
+    subtitle: 'Thin applicator that carries the folded IUD inside.',
+    details:
+      'A narrow plastic tube holding the IUD with its arms folded flat so it fits through the cervix. Once positioned inside your uterus, the clinician slides the handle to release the IUD so its arms open into a T-shape, then withdraws the tube.'
+  },
+  {
+    id: 'iud_device',
+    name: 'IUD Device',
+    procedureTag: 'IUD Insertion',
+    subtitle: 'Small T-shaped device (Hormonal or Copper) placed in the uterus.',
+    details:
+      'A flexible T-shaped device about 1.25 inches long that prevents pregnancy for 3 to 10+ years depending on the type. Hormonal IUDs release local progestin; non-hormonal copper IUDs use copper ions to stop sperm from reaching an egg. Two soft strings remain near your cervix for future removal.'
+  },
+  {
+    id: 'medical_scissors',
+    name: 'Medical Scissors',
+    procedureTag: 'IUD Insertion',
+    subtitle: 'Trims the IUD strings to about 3 cm below the cervix.',
+    details:
+      'Long, thin surgical scissors used after the applicator tube is removed to trim the two thin IUD strings to roughly 3 cm (about 1 inch) below your cervix. The strings stay tucked inside the upper vagina, and you do not feel the scissors trimming them.'
+  }
+];
+
+function renderObgynToolIcon(toolId) {
+  if (toolId === 'speculum') {
+    return h(
+      'svg',
+      { viewBox: '0 0 40 40', className: 'w-9 h-9 shrink-0', fill: 'none', xmlns: 'http://www.w3.org/2000/svg' },
+      h('path', { d: 'M13 7 C11 13, 11 20, 12 25 L16 25 C15.5 20, 15.5 13, 16.5 7 Q14.8 4.5 13 7 Z', fill: '#CBD5E1', stroke: '#2B2235', strokeWidth: '1.6', strokeLinejoin: 'round' }),
+      h('path', { d: 'M27 7 C29 13, 29 20, 28 25 L24 25 C24.5 20, 24.5 13, 23.5 7 Q25.2 4.5 27 7 Z', fill: '#CBD5E1', stroke: '#2B2235', strokeWidth: '1.6', strokeLinejoin: 'round' }),
+      h('path', { d: 'M12 24 L8 30 L10 36 L14 36 L13 30 L16 24 Z', fill: '#94A3B8', stroke: '#2B2235', strokeWidth: '1.5', strokeLinejoin: 'round' }),
+      h('path', { d: 'M28 24 L32 30 L30 36 L26 36 L27 30 L24 24 Z', fill: '#94A3B8', stroke: '#2B2235', strokeWidth: '1.5', strokeLinejoin: 'round' }),
+      h('line', { x1: '9', y1: '30', x2: '31', y2: '30', stroke: '#475569', strokeWidth: '2', strokeLinecap: 'round' }),
+      h('circle', { cx: '31.5', cy: '30', r: '2.2', fill: '#E2E8F0', stroke: '#2B2235', strokeWidth: '1.2' })
+    );
+  }
+  if (toolId === 'tenaculum') {
+    return h(
+      'svg',
+      { viewBox: '0 0 40 40', className: 'w-9 h-9 shrink-0', fill: 'none', xmlns: 'http://www.w3.org/2000/svg' },
+      h('path', { d: 'M15 8 Q14 14 20 20 L25 32', stroke: '#64748B', strokeWidth: '2.4', strokeLinecap: 'round' }),
+      h('path', { d: 'M25 8 Q26 14 20 20 L15 32', stroke: '#64748B', strokeWidth: '2.4', strokeLinecap: 'round' }),
+      h('path', { d: 'M15 8 Q17 5.5 18.5 7.5', stroke: '#2B2235', strokeWidth: '1.7', strokeLinecap: 'round' }),
+      h('path', { d: 'M25 8 Q23 5.5 21.5 7.5', stroke: '#2B2235', strokeWidth: '1.7', strokeLinecap: 'round' }),
+      h('circle', { cx: '20', cy: '20', r: '2.1', fill: '#E2E8F0', stroke: '#2B2235', strokeWidth: '1.3' }),
+      h('circle', { cx: '13.5', cy: '34', r: '3.4', stroke: '#475569', strokeWidth: '1.8' }),
+      h('circle', { cx: '26.5', cy: '34', r: '3.4', stroke: '#475569', strokeWidth: '1.8' })
+    );
+  }
+  if (toolId === 'uterine_sound') {
+    return h(
+      'svg',
+      { viewBox: '0 0 40 40', className: 'w-9 h-9 shrink-0', fill: 'none', xmlns: 'http://www.w3.org/2000/svg' },
+      h('rect', { x: '18.2', y: '5', width: '3.6', height: '24', rx: '1.8', fill: '#F8FAFC', stroke: '#2B2235', strokeWidth: '1.5' }),
+      h('rect', { x: '16.5', y: '25.5', width: '7', height: '10.5', rx: '2.8', fill: '#FFFFFF', stroke: '#2B2235', strokeWidth: '1.6' }),
+      h('line', { x1: '18.5', y1: '10', x2: '21.5', y2: '10', stroke: '#475569', strokeWidth: '1.1' }),
+      h('line', { x1: '18.5', y1: '14', x2: '21.5', y2: '14', stroke: '#475569', strokeWidth: '1.1' }),
+      h('line', { x1: '18.5', y1: '18', x2: '21.5', y2: '18', stroke: '#475569', strokeWidth: '1.1' }),
+      h('rect', { x: '15.2', y: '19.5', width: '9.6', height: '3.8', rx: '1.4', fill: '#3B82F6', stroke: '#1E3A8A', strokeWidth: '1.2' }),
+      h('circle', { cx: '20', cy: '5.2', r: '2.2', fill: '#FFFFFF', stroke: '#2B2235', strokeWidth: '1.4' })
+    );
+  }
+  if (toolId === 'insertion_tube') {
+    return h(
+      'svg',
+      { viewBox: '0 0 40 40', className: 'w-9 h-9 shrink-0', fill: 'none', xmlns: 'http://www.w3.org/2000/svg' },
+      h('rect', { x: '17.2', y: '5', width: '5.6', height: '20', rx: '2.2', fill: '#E0F2FE', stroke: '#0369A1', strokeWidth: '1.6' }),
+      h('rect', { x: '13.5', y: '14', width: '13', height: '3.6', rx: '1.4', fill: '#0284C7', stroke: '#1E3A8A', strokeWidth: '1.2' }),
+      h('rect', { x: '14.2', y: '23.5', width: '11.6', height: '12.5', rx: '3.8', fill: '#FEF9C3', stroke: '#2B2235', strokeWidth: '1.6' }),
+      h('rect', { x: '17.2', y: '26.5', width: '5.6', height: '6.2', rx: '2', fill: '#0284C7', stroke: '#1E3A8A', strokeWidth: '1.2' })
+    );
+  }
+  if (toolId === 'iud_device') {
+    return h(
+      'svg',
+      { viewBox: '0 0 40 40', className: 'w-9 h-9 shrink-0', fill: 'none', xmlns: 'http://www.w3.org/2000/svg' },
+      h('path', { d: 'M20 10 C14 10, 10 12, 7.5 13.5 C6.5 14, 6 12.8 6.8 11.8 C9.5 8.8, 14 7.5, 20 7.5 C26 7.5, 30.5 8.8, 33.2 11.8 C34 12.8, 33.5 14, 32.5 13.5 C30 12, 26 10, 20 10 Z', fill: '#FFFFFF', stroke: '#2B2235', strokeWidth: '1.6', strokeLinejoin: 'round' }),
+      h('rect', { x: '17.8', y: '10', width: '4.4', height: '19', rx: '1.6', fill: '#E05A93', stroke: '#2B2235', strokeWidth: '1.6' }),
+      h('circle', { cx: '20', cy: '31', r: '2.3', fill: '#FFFFFF', stroke: '#2B2235', strokeWidth: '1.5' }),
+      h('path', { d: 'M19.3 33.5 Q18 36 19 38.5', stroke: '#475569', strokeWidth: '1.2', strokeLinecap: 'round' }),
+      h('path', { d: 'M20.7 33.5 Q22 36 21 38.5', stroke: '#475569', strokeWidth: '1.2', strokeLinecap: 'round' })
+    );
+  }
+  return h(
+    'svg',
+    { viewBox: '0 0 40 40', className: 'w-9 h-9 shrink-0', fill: 'none', xmlns: 'http://www.w3.org/2000/svg' },
+    h('path', { d: 'M9 11 L21 19 L31 30', stroke: '#64748B', strokeWidth: '2.5', strokeLinecap: 'round' }),
+    h('path', { d: 'M12 7 L21 19 L26 33', stroke: '#475569', strokeWidth: '2.5', strokeLinecap: 'round' }),
+    h('circle', { cx: '21', cy: '19', r: '2.1', fill: '#E2E8F0', stroke: '#2B2235', strokeWidth: '1.3' }),
+    h('circle', { cx: '33', cy: '32', r: '3.4', stroke: '#475569', strokeWidth: '1.8' }),
+    h('circle', { cx: '27', cy: '35', r: '3.4', stroke: '#475569', strokeWidth: '1.8' })
+  );
+}
+
+export default function ObgynToolsHomePage1({ onBack, lang = 'en', t = {} }) {
+  const [expandedToolId, setExpandedToolId] = useState(null);
+
+  return h(
+    'div',
+    {
+      id: 'ObgynToolsHomePage1',
+      className: 'min-h-full w-full flex-1 bg-white flex flex-col p-4 sm:p-6 overflow-x-hidden'
+    },
+    h(
+      'div',
+      { className: 'max-w-7xl w-full mx-auto flex flex-col flex-1 gap-4' },
+      // Top Header Bar: Back button + Page Title
+      h(
+        'div',
+        { className: 'relative flex flex-col sm:flex-row items-center justify-center min-h-[48px] pb-3 border-b-2 border-[#FEACEC]' },
+        h(
+          'div',
+          { className: 'w-full sm:w-auto sm:absolute sm:left-0 sm:top-0 z-20' },
+          renderSubpageBackButton(onBack, t, lang)
+        ),
+        h(
+          'h1',
+          {
+            className: 'text-xl sm:text-3xl font-black text-center tracking-tight px-2 sm:px-28 mt-1 sm:mt-0',
+            style: { color: '#9F133A' }
+          },
+          'OBGYN Tools'
+        )
+      ),
+
+      // Main Layout: Open White Canvas on Left/Center + Right-Side Bubble Listing All Tools
+      h(
+        'div',
+        { className: 'flex-1 grid grid-cols-1 md:grid-cols-12 gap-5 items-start pt-1' },
+        // Open white canvas ready for future expanded tool diagrams & demonstrations
+        h('div', { className: 'md:col-span-8 min-h-[260px] md:min-h-[520px] w-full bg-white' }),
+
+        // Right-Side Bubble Listing All OB/GYN Procedure Tools
+        h(
+          'div',
+          {
+            id: 'ObgynToolsRightBubble1',
+            className: 'md:col-span-4 w-full rounded-3xl border-2 border-[#2B2235] bg-white p-4 shadow-sm space-y-3'
+          },
+          h(
+            'div',
+            { className: 'border-b-2 border-[#2B2235] pb-2 text-center' },
+            h(
+              'h2',
+              { className: 'text-base sm:text-lg font-black text-[#2B2235] leading-snug' },
+              'All OB/GYN Tools'
+            ),
+            h(
+              'p',
+              { className: 'text-[10.5px] font-bold text-[#6E5D78] mt-0.5' },
+              'Tap any tool to learn what it does.'
+            )
+          ),
+          h(
+            'div',
+            { className: 'flex flex-col gap-2 max-h-[520px] overflow-y-auto pr-0.5' },
+            OBGYN_TOOLS_CATALOG.map((tool) => {
+              const isOpen = expandedToolId === tool.id;
+              return h(
+                'button',
+                {
+                  key: tool.id,
+                  type: 'button',
+                  onClick: () => setExpandedToolId((prev) => (prev === tool.id ? null : tool.id)),
+                  className: `w-full text-left rounded-2xl border-2 p-2.5 transition cursor-pointer ${
+                    isOpen
+                      ? 'border-[#D81159] bg-[#FFF0F6] shadow-sm'
+                      : 'border-[#E5DCE8] bg-white hover:bg-[#FFF9FC] hover:border-[#CF366C]'
+                  }`
+                },
+                h(
+                  'div',
+                  { className: 'flex items-center gap-2.5' },
+                  h(
+                    'div',
+                    { className: 'w-11 h-11 rounded-xl border border-[#F3C8DA] bg-[#FFFBFD] flex items-center justify-center shrink-0' },
+                    renderObgynToolIcon(tool.id)
+                  ),
+                  h(
+                    'div',
+                    { className: 'min-w-0 flex-1' },
+                    h(
+                      'div',
+                      { className: 'flex items-center justify-between gap-1.5' },
+                      h('span', { className: 'text-xs sm:text-sm font-extrabold text-[#2B2235] leading-tight' }, tool.name),
+                      h('span', { className: 'text-xs font-black text-[#9F133A] shrink-0' }, isOpen ? '▾' : '▸')
+                    ),
+                    h('p', { className: 'text-[10.5px] font-semibold text-[#6E5D78] leading-snug mt-0.5' }, tool.subtitle)
+                  )
+                ),
+                isOpen &&
+                  h(
+                    'div',
+                    { className: 'mt-2.5 pt-2 border-t border-[#F3C8DA] text-[11px] font-bold text-[#4A3B52] leading-relaxed' },
+                    tool.details
+                  )
+              );
+            })
+          ),
+          h(
+            'div',
+            { className: 'pt-1 text-center text-[10px] font-bold text-[#8A5A70]' },
+            'More OB/GYN procedure tools coming soon.'
+          )
+        )
+      )
+    )
+  );
+}

@@ -65,15 +65,57 @@ const OBGYN_TOOLS_CATALOG = [
 
 function renderObgynToolIcon(toolId) {
   if (toolId === 'speculum') {
+    // Original 3/4 side-angle duckbill speculum cartoon SVG (keeps front-view speculum in IUD Insertion unchanged)
     return h(
       'svg',
-      { viewBox: '0 0 40 40', className: 'w-8 h-8 shrink-0', fill: 'none', xmlns: 'http://www.w3.org/2000/svg' },
-      h('path', { d: 'M13 7 C11 13, 11 20, 12 25 L16 25 C15.5 20, 15.5 13, 16.5 7 Q14.8 4.5 13 7 Z', fill: '#CBD5E1', stroke: '#2B2235', strokeWidth: '1.6', strokeLinejoin: 'round' }),
-      h('path', { d: 'M27 7 C29 13, 29 20, 28 25 L24 25 C24.5 20, 24.5 13, 23.5 7 Q25.2 4.5 27 7 Z', fill: '#CBD5E1', stroke: '#2B2235', strokeWidth: '1.6', strokeLinejoin: 'round' }),
-      h('path', { d: 'M12 24 L8 30 L10 36 L14 36 L13 30 L16 24 Z', fill: '#94A3B8', stroke: '#2B2235', strokeWidth: '1.5', strokeLinejoin: 'round' }),
-      h('path', { d: 'M28 24 L32 30 L30 36 L26 36 L27 30 L24 24 Z', fill: '#94A3B8', stroke: '#2B2235', strokeWidth: '1.5', strokeLinejoin: 'round' }),
-      h('line', { x1: '9', y1: '30', x2: '31', y2: '30', stroke: '#475569', strokeWidth: '2', strokeLinecap: 'round' }),
-      h('circle', { cx: '31.5', cy: '30', r: '2.2', fill: '#E2E8F0', stroke: '#2B2235', strokeWidth: '1.2' })
+      { viewBox: '0 0 48 48', className: 'w-9 h-9 shrink-0', fill: 'none', xmlns: 'http://www.w3.org/2000/svg' },
+      // Inner shadow cavity of lower duckbill blade
+      h('path', {
+        d: 'M7.5 16.5 C6.5 14.5, 9.5 12.8, 13.5 14 L30 22.5 L26.5 27.5 L11 19.5 C8.5 18.2, 8 17.4, 7.5 16.5 Z',
+        fill: '#94A3B8',
+        stroke: '#2B2235',
+        strokeWidth: '1.6',
+        strokeLinejoin: 'round'
+      }),
+      // Lower vertical handle arm (left/front lever)
+      h('path', {
+        d: 'M21 25.5 L22.2 38.5 C22.5 40.2, 24.8 40.2, 25 38.2 L24.6 26.5 Z',
+        fill: '#B8C0CC',
+        stroke: '#2B2235',
+        strokeWidth: '1.6',
+        strokeLinejoin: 'round'
+      }),
+      // Curved rear arch & main lower handle (right/back lever)
+      h('path', {
+        d: 'M28.5 17 C33.5 17.5, 34 22.5, 30.8 27.5 L31.2 41.5 C31.2 44.2, 27.5 44.5, 27.2 41.5 L27 29.2 L24 25.5 C26.8 24, 28.5 21, 28.5 17 Z',
+        fill: '#B8C0CC',
+        stroke: '#2B2235',
+        strokeWidth: '1.6',
+        strokeLinejoin: 'round'
+      }),
+      // Upper duckbill blade (angled upper-left -> rear arch)
+      h('path', {
+        d: 'M9 10.5 C8 8.4, 11.2 6.8, 15.2 8.2 L30.8 16.2 C32.6 17.2, 32.2 21.5, 29.2 23.6 L26.4 25.4 C24.8 23.6, 22.8 20.8, 19.8 19 L11.4 13.4 C9.8 12.4, 9.4 11.4, 9 10.5 Z',
+        fill: '#D8DEE6',
+        stroke: '#2B2235',
+        strokeWidth: '1.7',
+        strokeLinejoin: 'round'
+      }),
+      // Subtle specular shine on upper duckbill blade
+      h('path', {
+        d: 'M12.5 9.8 L26.2 16.8',
+        stroke: '#FFFFFF',
+        strokeWidth: '1.3',
+        strokeLinecap: 'round',
+        strokeOpacity: '0.85'
+      }),
+      // Pivot pins on hinge
+      h('circle', { cx: '24.6', cy: '25', r: '1.5', fill: '#E2E8F0', stroke: '#2B2235', strokeWidth: '1.3' }),
+      h('circle', { cx: '29.2', cy: '20.5', r: '1.3', fill: '#E2E8F0', stroke: '#2B2235', strokeWidth: '1.2' }),
+      // Angled rear thumb-screw adjuster rod + wing nut
+      h('line', { x1: '29.5', y1: '29.5', x2: '39.5', y2: '35.2', stroke: '#2B2235', strokeWidth: '2.0', strokeLinecap: 'round' }),
+      h('ellipse', { cx: '34.5', cy: '32.3', rx: '2.0', ry: '3.6', transform: 'rotate(28 34.5 32.3)', fill: '#CBD5E1', stroke: '#2B2235', strokeWidth: '1.5' }),
+      h('circle', { cx: '28.8', cy: '29.6', r: '1.8', fill: '#E2E8F0', stroke: '#2B2235', strokeWidth: '1.3' })
     );
   }
   if (toolId === 'tenaculum') {

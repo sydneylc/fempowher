@@ -1114,6 +1114,26 @@ function resolveEmergencyByCoords(lat, lng) {
   if (lat >= 33.0 && lat <= 39.0 && lng >= 124.0 && lng <= 132.0) {
     return '119 / 112';
   }
+  // Bangladesh (MUST be checked before India's broad bounding box!)
+  if (lat >= 20.5 && lat <= 26.7 && lng >= 88.0 && lng <= 92.8) {
+    return '999';
+  }
+  // Türkiye
+  if (lat >= 35.8 && lat <= 42.2 && lng >= 25.6 && lng <= 44.9) {
+    return '112';
+  }
+  // Pakistan
+  if (lat >= 23.5 && lat <= 37.1 && lng >= 60.8 && lng <= 77.5) {
+    return '1122 / 15';
+  }
+  // Nepal
+  if (lat >= 26.3 && lat <= 30.5 && lng >= 80.0 && lng <= 88.2) {
+    return '100 / 102';
+  }
+  // Sri Lanka
+  if (lat >= 5.9 && lat <= 9.9 && lng >= 79.5 && lng <= 81.9) {
+    return '119 / 1990';
+  }
   // India
   if (lat >= 6.5 && lat <= 37.5 && lng >= 68.0 && lng <= 97.5) {
     return '112 / 108';

@@ -43,7 +43,7 @@ const RURAL_CLINIC_REGEX =
 // Strictly reject cosmetic medspas, body sculpting, aesthetics, retail pharmacies,
 // dental/eye/vet/chiro/rehab/psychiatric/single-specialty non-OBGYN businesses, toilets, and streets.
 const FORBIDDEN_NAME_REGEX =
-  /no\s*restroom|restroom|toilet|toilets|latrine|lavatory|urinal|\bwc\b|bathroom|washroom|public\s*convenience|choo\b|vyoo\b|sculpt|med\s*spa|medspa|\bspa\b|aesthet|esthet|cosmetic|botox|filler|botulinum|injectable|laser|lipo|coolsculpt|contouring|rejuvenat|anti-?aging|\bslim\b|slimming|weight\s*loss|hair\s*transplant|hair\s*restor|plastic\s*surg|dermatol|skin\s*(care|clinic|center|centre|med|laser)|beauty|salon|barber|coiffure|hairdresser|nail\s*bar|brow\s*bar|lash\s*bar|waxing|facial|tanning|tattoo|cryo|iv\s*drip|iv\s*therap|hydration\s*(bar|lounge|clinic)|wellness\s*(bar|lounge|studio|spa)|vein\s*(clinic|center|centre|care|institut)|boutique|tailor|fashion|pharmacy|chemist|apotheke|farmacia|pharmacie|duka\s*la\s*dawa|drug\s*store|med\s*store|medical\s*store|minuteclinic|\bcvs\b|walgreens|walmart\s*health|veterinar|animal\s*(clinic|hosp)|pet\s*(clinic|hosp)|livestock|agrovet|dental|dentist|orthodont|endodont|periodont|oral\s*surg|diş\s*hast|optician|optical|optometr|ophthalm|eye\s*(glass|clinic|care|center|centre|hosp|institut|assoc|spec)|lasik|vision\s*(center|centre|care|clinic)|göz\s*hast|ögon|oftalmol|\bent\b\s*(clinic|center|hosp)|ear[,\s]+nose|physiotherap|physical\s*therap|chiropract|acupunct|massage|osteopath|podiatr|foot\s*(care|clinic|ankle)|hearing\s*(aid|center|clinic)|audiolog|speech\s*therap|sleep\s*(center|clinic|lab)|allergy\s*(clinic|center)|orthop(a|e)d(ic)?\s*(clinic|hosp|center|institut)|spine\s*(clinic|center|institut)|sports\s*med|rehab(ilitation)?\s*(hosp|center|centre|clinic)|dialysis|blood\s*bank|plasma\s*(center|donation)|x-?ray|radiolog|imaging\s*(center|centre)|mri\s*(center|scan)|scan\s*cent|patholog|\blab\b|laboratory|quest\s*diag|labcorp|psychiatr|mental\s*health\s*(hosp|clinic)|behavioral\s*health|addiction|detox|hospice|palliative|geriatr|nursing\s*home|assisted\s*living|senior\s*living|cardiol(ogy)?\s*(hosp|center|institut)|heart\s*(hosp|institut)|kalp\s*(ve|hast)|gastroenterol|chest\s*hosp|göğüs\s*hast|pulmon|urolog|prostate|nephrol|rheumat|revmatisme|neurolog(y|ical)?\s*(hosp|institut)|neurosurg|burn\s*hosp|leprosy|tuberculosis|bus\s*stop|daladala|boda\s*stage|parking|car\s*wash|fuel|petrol|gas\s*station|hotel|motel|guest\s*house|hostel|lodge|restaurant|cafe|coffee|bakery|canteen|cafeteria|kitchen|laundry|\bbar\b|\bpub\b|nightclub|supermarket|grocery|butcher|hardware|funeral|morgue|mortuary|cemetery|graveyard|prison|police\s*post|admin\s*block|administration|reception|cashier|billing|accounts|security\s*gate|main\s*gate|guard\s*house|generator|incinerator|store\s*room/i;
+  /no\s*restroom|restroom|toilet|toilets|latrine|lavatory|urinal|\bwc\b|bathroom|washroom|public\s*convenience|choo\b|vyoo\b|sculpt|med\s*spa|medspa|\bspa\b|aesthet|esthet|cosmetic|botox|filler|botulinum|injectable|laser|lipo|coolsculpt|contouring|rejuvenat|anti-?aging|\bslim\b|slimming|weight\s*loss|hair\s*transplant|hair\s*restor|plastic\s*surg|dermatol|skin\s*(care|clinic|center|centre|med|laser)|beauty|salon|barber|coiffure|hairdresser|nail\s*bar|brow\s*bar|lash\s*bar|waxing|facial|tanning|tattoo|cryo|iv\s*drip|iv\s*therap|hydration\s*(bar|lounge|clinic)|wellness\s*(bar|lounge|studio|spa)|vein\s*(clinic|center|centre|care|institut)|boutique|tailor|fashion|pharmacy|chemist|apotheke|farmacia|pharmacie|duka\s*la\s*dawa|drug\s*store|med\s*store|medical\s*store|minuteclinic|\bcvs\b|walgreens|walmart\s*health|veterinar|animal\s*(clinic|hosp)|pet\s*(clinic|hosp)|livestock|agrovet|dental|dentist|orthodont|endodont|periodont|oral\s*surg|diş\s*hast|optician|optical|optometr|ophthalm|eye\s*(glass|clinic|care|center|centre|hosp|institut|assoc|spec)|lasik|vision\s*(center|centre|care|clinic)|göz\s*hast|ögon|oftalmol|\bent\b\s*(clinic|center|hosp)|ear[,\s]+nose|physiotherap|physical\s*therap|chiropract|acupunct|massage|osteopath|podiatr|foot\s*(care|clinic|ankle)|hearing\s*(aid|center|clinic)|audiolog|speech\s*therap|sleep\s*(center|clinic|lab)|allergy\s*(clinic|center)|orthop(a|e)d(ic)?\s*(clinic|hosp|center|institut)|spine\s*(clinic|center|institut)|sports\s*med|rehab(ilitation)?\s*(hosp|center|centre|clinic)|dialysis|blood\s*bank|plasma\s*(center|donation)|x-?ray|radiolog|imaging\s*(center|centre)|mri\s*(center|scan)|scan\s*cent|patholog|\blab\b|laboratory|quest\s*diag|labcorp|psychiatr|mental\s*health\s*(hosp|clinic)|behavioral\s*health|addiction|detox|hospice|palliative|geriatr|nursing\s*home|assisted\s*living|senior\s*living|cardiol(ogy)?\s*(hosp|center|institut)|heart\s*(hosp|institut)|kalp\s*(ve|hast)|gastroenterol|chest\s*hosp|diseases\s*of\s*the\s*chest|\btb\b\s*hosp|göğüs\s*hast|pulmon|urolog|prostate|nephrol|rheumat|revmatisme|neurolog(y|ical)?\s*(hosp|institut)|neurosurg|burn\s*hosp|leprosy|tuberculosis|cancer\s*(hosp|institut|center|centre)|oncolog(y|ical)?\s*(hosp|institut|center|centre)|infectious\s*disease|cholera|diarrh(o|e)a|hand\s*surg|microsurg|el\s*ve\s*mikrocerrahi|bus\s*stop|daladala|boda\s*stage|parking|car\s*wash|fuel|petrol|gas\s*station|hotel|motel|guest\s*house|hostel|lodge|restaurant|cafe|coffee|bakery|canteen|cafeteria|kitchen|laundry|\bbar\b|\bpub\b|nightclub|supermarket|grocery|butcher|hardware|funeral|morgue|mortuary|cemetery|graveyard|prison|police\s*post|admin\s*block|administration|reception|cashier|billing|accounts|security\s*gate|main\s*gate|guard\s*house|generator|incinerator|store\s*room/i;
 
 const FORBIDDEN_SPECIALTY_REGEX =
   /^(dermatology|plastic_surgery|cosmetic|aesthetic|dental|orthodontics|ophthalmology|optometry|orthopaedics|orthopedics|psychiatry|podiatry|chiropractic|physiotherapy|radiology|urology|cardiology|gastroenterology|oncology|otolaryngology|pulmonology|neurology|allergy|pathology|dialysis|rheumatology|geriatrics|palliative|rehabilitation|acupuncture|osteopathy|veterinary)$/i;
@@ -541,8 +541,31 @@ async function fetchNominatimRuralFallback(lat, lng, radiusKm = 45, regionLabel 
   return gathered;
 }
 
+// Countries where FemPowHer ALREADY has a complete, vetted national Ministry of Health
+// hospital directory. Inside these bounding boxes, do NOT pull unvetted live OpenStreetMap
+// hospital pins (which often have "Local District", missing phones, or unvetted clinics
+// like "Famous Specialized Hospital" or "Being Mom").
+function isInsideVettedNationalDirectory(lat, lng) {
+  // Contiguous USA
+  if (lat >= 24.4 && lat <= 49.4 && lng >= -125.0 && lng <= -66.9) return true;
+  // UK & Ireland
+  if (lat >= 49.8 && lat <= 60.9 && lng >= -10.8 && lng <= 1.8) return true;
+  // France, Germany, Spain, Portugal, Italy, Sweden, Greece, Bulgaria
+  if (lat >= 35.8 && lat <= 55.1 && lng >= -9.6 && lng <= 18.6) return true; // PT, ES, FR, DE, IT
+  if (lat >= 55.2 && lat <= 69.1 && lng >= 10.9 && lng <= 24.2) return true; // SE
+  if (lat >= 34.8 && lat <= 44.3 && lng >= 19.3 && lng <= 28.6) return true; // GR, BG
+  // Türkiye
+  if (lat >= 35.8 && lat <= 42.2 && lng >= 25.6 && lng <= 44.9) return true;
+  // Bangladesh
+  if (lat >= 20.5 && lat <= 26.7 && lng >= 88.0 && lng <= 92.8) return true;
+  return false;
+}
+
 export async function fetchLiveCentersNearPoint(lat, lng, radiusMeters = 45000, regionLabel = 'Local Area') {
-  const cacheKey = `v466:${lat.toFixed(2)},${lng.toFixed(2)},${radiusMeters}`;
+  if (isInsideVettedNationalDirectory(lat, lng)) {
+    return [];
+  }
+  const cacheKey = `v472:${lat.toFixed(2)},${lng.toFixed(2)},${radiusMeters}`;
   if (overpassCache.has(cacheKey)) {
     return overpassCache.get(cacheKey);
   }

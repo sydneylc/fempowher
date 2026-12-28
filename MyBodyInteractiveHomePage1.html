@@ -602,7 +602,7 @@
             class="w-full rounded-2xl border-2 border-[#2B2235] bg-white/95 hover:bg-[#FFF0F6] px-2.5 py-2 shadow-md flex flex-col items-center gap-1 cursor-pointer transition-all active:scale-95"
           >
             <div class="w-full flex items-center justify-between gap-1">
-              <span class="text-[11px] sm:text-xs font-extrabold text-[#2B2235] leading-tight text-left">Hormonal IUD</span>
+              <span data-mybody-i18n="Hormonal IUD" class="text-[11px] sm:text-xs font-extrabold text-[#2B2235] leading-tight text-left">Hormonal IUD</span>
               <span id="iud-type-check-hormonal" class="hidden text-xs font-black text-[#D81159]">✓</span>
             </div>
             <span class="w-full text-[8.5px] sm:text-[9px] font-semibold text-[#6E5D78] leading-tight text-left">Mirena, Kyleena, Liletta, Skyla</span>
@@ -628,10 +628,10 @@
             class="w-full rounded-2xl border-2 border-[#2B2235] bg-white/95 hover:bg-[#FFFBEB] px-2.5 py-2 shadow-md flex flex-col items-center gap-1 cursor-pointer transition-all active:scale-95"
           >
             <div class="w-full flex items-center justify-between gap-1">
-              <span class="text-[11px] sm:text-xs font-extrabold text-[#2B2235] leading-tight text-left">Non-Hormonal IUD</span>
+              <span data-mybody-i18n="Non-Hormonal IUD" class="text-[11px] sm:text-xs font-extrabold text-[#2B2235] leading-tight text-left">Non-Hormonal IUD</span>
               <span id="iud-type-check-non_hormonal" class="hidden text-xs font-black text-[#D81159]">✓</span>
             </div>
-            <span class="w-full text-[8.5px] sm:text-[9px] font-semibold text-[#6E5D78] leading-tight text-left">Paragard, Copper-T</span>
+            <span data-mybody-i18n="Paragard, Copper-T" class="w-full text-[8.5px] sm:text-[9px] font-semibold text-[#6E5D78] leading-tight text-left">Paragard, Copper-T</span>
             <svg viewBox="0 0 88 86" class="w-14 h-14 sm:w-16 sm:h-16 my-0.5" fill="none" xmlns="http://www.w3.org/2000/svg">
               <!-- Curved white flexible T-arms with rounded tip bulbs -->
               <path d="M44 18 C32 18, 22 22, 16 25 C13.5 26.2, 12.5 24, 14 21.8 C20 15.5, 31 12.5, 44 12.5 C57 12.5, 68 15.5, 74 21.8 C75.5 24, 74.5 26.2, 72 25 C66 22, 56 18, 44 18 Z" fill="#FFFFFF" stroke="#2B2235" stroke-width="2.4" stroke-linejoin="round" />
@@ -832,7 +832,7 @@
                   </h2>
                   <span id="procedure-tools-count-badge" class="text-[9px] font-black px-1.5 py-0.2 rounded-full bg-[#FFF0F6] text-[#9F133A] border border-[#F3C8DA] shrink-0">6</span>
                 </div>
-                <span id="procedure-tools-hint" class="block text-[9px] font-semibold text-[#6e5d78] truncate mt-0.5">
+                <span id="procedure-tools-hint" data-mybody-i18n="Tap a tool to learn what it does" class="block text-[9px] font-semibold text-[#6e5d78] truncate mt-0.5">
                   Tap a tool to learn what it does
                 </span>
               </div>
@@ -14809,6 +14809,12 @@
       if (typeof renderNaturalCyclesSplitPanel === 'function') {
         renderNaturalCyclesSplitPanel();
       }
+      if (typeof syncIudTypeSelectorPanelUI === 'function') {
+        syncIudTypeSelectorPanelUI();
+      }
+      if (typeof syncProcedureToolsPanelUI === 'function') {
+        syncProcedureToolsPanelUI();
+      }
       syncControlsToSelected();
       syncFeelAndLookSectionTranslations();
       renderFirstThreeSelectedChoicesSlots();
@@ -15065,6 +15071,34 @@
       add('Cervical cell screening using a Pap spatula & Pap brush');
       add('Play Cervix Blood Flow Animation');
       add('Pause Cervix Blood Flow Animation');
+      add('Choose Which IUD to See Inserted');
+      add('Choose Which IUD to See Inside');
+      add('Hormonal IUD');
+      add('Non-Hormonal IUD');
+      add('Paragard, Copper-T');
+      add('IUD');
+      add('Play IUD Insertion Video on Anatomy Map');
+      add('Speculum');
+      add('Tenaculum (Stabilizes Cervix)');
+      add('Uterine Sound (Measures Uterus)');
+      add('Insertion Tube');
+      add('IUD (Arms Unfolding)');
+      add('Hormonal IUD (Arms Unfolding)');
+      add('Non-Hormonal IUD (Arms Unfolding)');
+      add('Medical Scissors (Trimming Strings)');
+      add('IUD in Place');
+      add('Hormonal IUD in Place');
+      add('Non-Hormonal IUD in Place');
+      add('Strings (~3 cm)');
+      add('Procedure Tools');
+      add('Tap a tool to learn what it does');
+      if (typeof PROCEDURE_TOOL_DEFS === 'object' && PROCEDURE_TOOL_DEFS) {
+        for (const tool of Object.values(PROCEDURE_TOOL_DEFS)) {
+          add(tool.name);
+          add(tool.subtitle);
+          add(tool.details);
+        }
+      }
 
       for (const tp of NATURAL_CYCLES_SPLIT_TOPICS) {
         add(tp.label);
@@ -15137,7 +15171,7 @@
 
       const tlTarget = resolveMyBodyTranslateTarget(code);
 
-      const cacheKey = `fempowher_mybody_full_i18n_v416_${code}`;
+      const cacheKey = `fempowher_mybody_full_i18n_v495_${code}`;
       let loadedMap = {};
       if (MY_BODY_BUILTIN_UI_I18N[baseLang]) {
         Object.assign(loadedMap, MY_BODY_BUILTIN_UI_I18N[baseLang]);

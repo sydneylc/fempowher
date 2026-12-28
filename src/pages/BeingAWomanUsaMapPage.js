@@ -9,7 +9,7 @@
 
 import React, { useState, useEffect, useMemo } from 'https://esm.sh/react@18.3.1';
 import { renderSubpageBackButton } from './PregnancyHomePage.js?v=429';
-import UsaSpecializedMaternalAutonomyMapPage from './UsaSpecializedMaternalAutonomyMapPage.js?v=490';
+import UsaSpecializedMaternalAutonomyMapPage from './UsaSpecializedMaternalAutonomyMapPage.js?v=491';
 import {
   USA_MAP_VIEWBOX,
   USA_MAP_SEPARATOR_PATH,

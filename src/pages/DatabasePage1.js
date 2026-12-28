@@ -546,6 +546,12 @@ export default function DatabasePage1({
         { className: 'w-full space-y-6' },
         [
           {
+            name: 'Italy Ministry of Health Open Data Portal (dati.salute.gov.it) & AGENAS PNE (pne.agenas.it)',
+            url: 'https://www.dati.salute.gov.it/',
+            description:
+              'Italy’s Ministry of Health Open Data Portal (https://www.dati.salute.gov.it, HSP11/HSP12/HSP13 Posti letto per stabilimento ospedaliero e disciplina) publishes the official national registry of public SSN hospitals, university hospitals, IRCCS institutes, and accredited private Case di Cura across all 21 regions and autonomous provinces, filtered for Obstetrics & Gynecology (Discipline 37), Neonatology (62), and NICU (73), alongside perinatal quality data from AGENAS PNE (https://pne.agenas.it).'
+          },
+          {
             name: 'Greece Ministry of Health (moh.gov.gr) & EOPYY National Contact Point (eu-healthcare.eopyy.gov.gr)',
             url: 'https://eu-healthcare.eopyy.gov.gr/',
             description:

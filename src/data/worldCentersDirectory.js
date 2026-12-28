@@ -10882,29 +10882,26 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "world-hosp-86",
-    "regionDistrict": "Rome, Italy",
     "type": "hospital",
-    "lat": 41.902,
-    "lng": 12.496,
+    "offersObgyn": true,
     "name": {
-      "en": "Policlinico Umberto I, Clinica Ostetrica e Ginecologica (Rome, Italy)"
+      "en": "Policlinico Umberto I"
     },
-    "categoryBadge": {
-      "en": "Hospital"
-    },
-    "phone": "",
-    "emergencyHotline": "118 / 1522",
     "address": {
-      "en": "Rome, Italy"
+      "en": "Viale del Policlinico 155, Roma (RM), Italy"
     },
-    "services": {
-      "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
-      ]
-    },
-    "directionsText": {
-      "en": "Main Women’s & Maternity Hospital serving Rome, Italy. Tap Get Directions for route."
+    "phone": "+39 06 49971",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.90619,
+    "lng": 12.51225,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Roma (Lazio), Italy."
     }
   },
   {
@@ -10963,29 +10960,26 @@ export const WORLD_CENTERS_DIRECTORY = [
   },
   {
     "id": "world-hosp-87",
-    "regionDistrict": "Milan / Naples, Italy",
     "type": "hospital",
-    "lat": 45.464,
-    "lng": 9.19,
+    "offersObgyn": true,
     "name": {
-      "en": "Clinica Mangiagalli, Ospedale della Donna Milano (Milan / Naples, Italy)"
+      "en": "Fondazione IRCCS Ca' Granda Ospedale Maggiore Policlinico (Clinica Mangiagalli)"
     },
-    "categoryBadge": {
-      "en": "Hospital"
-    },
-    "phone": "",
-    "emergencyHotline": "118 / 1522",
     "address": {
-      "en": "Milan / Naples, Italy"
+      "en": "Via Francesco Sforza, 28, Milano (MI), Italy"
     },
-    "services": {
-      "en": [
-        "Hospital",
-        "Individual departments and hours not yet verified - call ahead to confirm emergency care, maternity, or OB/GYN services."
-      ]
-    },
-    "directionsText": {
-      "en": "Main Women’s & Maternity Hospital serving Milan / Naples, Italy. Tap Get Directions for route."
+    "phone": "+39 02 55031",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.45965,
+    "lng": 9.19485,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Milano (Lombardia), Italy."
     }
   },
   {
@@ -10995,7 +10989,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "lat": 45.4665,
     "lng": 9.1875,
     "name": {
-      "en": "Casa delle Donne Maltrattate di Milano (CADMI) (Milan / Naples, Italy)"
+      "en": "Casa delle Donne Maltrattate di Milano (CADMI)"
     },
     "categoryBadge": {
       "en": "Women’s Safe Haven"
@@ -11003,7 +10997,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "phone": "",
     "emergencyHotline": "118 / 1522",
     "address": {
-      "en": "Milan / Naples, Italy"
+      "en": "Via Piacenza 14, 20135 Milano (MI), Italy"
     },
     "services": {
       "en": [
@@ -279176,6 +279170,12981 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "directionsText": {
       "en": "Creta InterClinic / Mitera Crete (Μητέρα Κρήτης) at 63 Minoos Ave, 713 04 Heraklion, Crete, Greece. Tel: +30 281 037 3800."
+    }
+  },
+  {
+    "id": "it-moh-010030_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Civile E. Agnelli"
+    },
+    "address": {
+      "en": "Via Brigata Cagliari 39, 10064 Pinerolo (TO), Italy"
+    },
+    "phone": "+39 0121 2331",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.88277,
+    "lng": 7.31965,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Pinerolo (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010079_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale degli Infermi"
+    },
+    "address": {
+      "en": "Via Rivalta 29, 10098 Rivoli (TO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.05999,
+    "lng": 7.51884,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Rivoli (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010017",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Civico Chivasso"
+    },
+    "address": {
+      "en": "Corso Ferraris Galileo 3, 10034 Chivasso (TO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.19073,
+    "lng": 7.89452,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Chivasso (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010019_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Riunito Sede di Ciriè"
+    },
+    "address": {
+      "en": "Via Battitore 7/9, 10073 Ciriè (TO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.22964,
+    "lng": 7.58887,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Ciriè (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010023_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Civile di Ivrea"
+    },
+    "address": {
+      "en": "Piazza della Credenza 2, 10015 Ivrea (TO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.46707,
+    "lng": 7.87299,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Ivrea (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010023_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Civile di Cuorgnè"
+    },
+    "address": {
+      "en": "Via Mussatti Ettore 5, 10082 Cuorgnè (TO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.38685,
+    "lng": 7.65003,
+    "services": [
+      "Obstetrics & Gynecology (Day Hospital / Day Surgery)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital offering OB/GYN Day Hospital and Day Surgery in Cuorgnè (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010004_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Maggiore"
+    },
+    "address": {
+      "en": "Via De Maria 1, 10023 Chieri (TO), Italy"
+    },
+    "phone": "+39 011 94293818",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.0106,
+    "lng": 7.82369,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Chieri (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010004_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Santa Croce di Moncalieri"
+    },
+    "address": {
+      "en": "Piazza Amedeo Ferdinando 3, 10024 Moncalieri (TO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.00182,
+    "lng": 7.68994,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Moncalieri (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010618",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura e Riposo S. Luca"
+    },
+    "address": {
+      "en": "Strada della Vetta 3, 10020 Pecetto Torinese (TO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.03475,
+    "lng": 7.73901,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Pecetto Torinese (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010009_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Sant'Andrea"
+    },
+    "address": {
+      "en": "Corso Abbiate Mario 21, 13100 Vercelli (VC), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.31709,
+    "lng": 8.41385,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Vercelli (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010009_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale SS. Pietro e Paolo"
+    },
+    "address": {
+      "en": "Via Ilorini Mo A. F. 20, 13011 Borgosesia (VC), Italy"
+    },
+    "phone": "+39 0163 426111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.71279,
+    "lng": 8.26146,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Borgosesia (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010626",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Clinica Santa Rita"
+    },
+    "address": {
+      "en": "Viale della Aeronautica 14, 13100 Vercelli (VC), Italy"
+    },
+    "phone": "+39 0161 2221",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.31237,
+    "lng": 8.42231,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Vercelli (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010032",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale degli Infermi"
+    },
+    "address": {
+      "en": "Via dei Ponderanesi 2, 13875 Ponderano (BI), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.54321,
+    "lng": 8.06281,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Ponderano (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010006",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Istituto SS. Trinita Borgomanero"
+    },
+    "address": {
+      "en": "Viale Zoppis 10, 28021 Borgomanero (NO), Italy"
+    },
+    "phone": "+39 0322 8481",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.70465,
+    "lng": 8.45891,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Borgomanero (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010005_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale San Biagio"
+    },
+    "address": {
+      "en": "Piazza Vittime dei Lager Nazifascisti 1, 28845 Domodossola (VB), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 46.11673,
+    "lng": 8.28723,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Domodossola (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010005_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Stabilimento Ospedaliero Castelli"
+    },
+    "address": {
+      "en": "Via Fiume 18, Verbania (VB), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.92579,
+    "lng": 8.54874,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Verbania (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010124_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Mondovì"
+    },
+    "address": {
+      "en": "Strada di San Rocchetto 99, 12084 Mondovì (CN), Italy"
+    },
+    "phone": "+39 0174 677111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.39082,
+    "lng": 7.80219,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Mondovì (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010126_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Savigliano"
+    },
+    "address": {
+      "en": "Via Ospedali 5, 12038 Savigliano (CN), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.64322,
+    "lng": 7.66059,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Savigliano (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010038",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Michele e Pietro Ferrero"
+    },
+    "address": {
+      "en": "Strada Tanaro 7/9, 12060 Verduno (CN), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.67429,
+    "lng": 7.93339,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Verduno (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010008_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Cardinal G. Massaia"
+    },
+    "address": {
+      "en": "Corso Dante 202, 14100 Asti (AT), Italy"
+    },
+    "phone": "+39 0141 481111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.9123,
+    "lng": 8.19429,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Asti (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010026_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Santo Spirito Casale"
+    },
+    "address": {
+      "en": "Viale Giolitti Giovanni 2, 15033 Casale Monferrato (AL), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.12035,
+    "lng": 8.44655,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Casale Monferrato (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010026_04",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale San Giacomo Novi"
+    },
+    "address": {
+      "en": "Via Raggio Edilio 12, 15067 Novi Ligure (AL), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.75805,
+    "lng": 8.7927,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Novi Ligure (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010003",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Maria Vittoria"
+    },
+    "address": {
+      "en": "Via Cibrario Luigi 72, Torino (TO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.08205,
+    "lng": 7.65685,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Torino (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010007",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Martini"
+    },
+    "address": {
+      "en": "Via Tofane 71, Torino (TO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.067,
+    "lng": 7.62855,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Torino (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010612",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Koelliker Ospedalino"
+    },
+    "address": {
+      "en": "Corso Ferraris Galileo 255, Torino (TO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.04082,
+    "lng": 7.65425,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Torino (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010905_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Maggiore della Carità"
+    },
+    "address": {
+      "en": "Corso Mazzini Giuseppe 18, 28100 Novara (NO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.4429,
+    "lng": 8.62129,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Novara (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010906",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Az. Ospedal. S. Croce e Carle"
+    },
+    "address": {
+      "en": "Via Coppino Michele 26, 12100 Cuneo (CN), Italy"
+    },
+    "phone": "+39 0171 641111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.38531,
+    "lng": 7.53708,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Cuneo (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010907_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Civile SS. Antonio e Biagio"
+    },
+    "address": {
+      "en": "Via Venezia 16, Alessandria (AL), Italy"
+    },
+    "phone": "+39 0131 306721",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.91611,
+    "lng": 8.62197,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Alessandria (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010908",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Mauriziano Umberto I"
+    },
+    "address": {
+      "en": "Largo Turati Filippo 62, Torino (TO), Italy"
+    },
+    "phone": "+39 011 508 1111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.05179,
+    "lng": 7.66561,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Torino (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010909_06",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "A.O.U. CITTÀ DELLA SALUTE E DELLA SCIENZA DI TORINO OSPEDALE OSTETRICO GINECOLOGICO SANT’ANNA"
+    },
+    "address": {
+      "en": "Corso Spezia 60, Torino (TO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.03614,
+    "lng": 7.67402,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Torino (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-010922",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Istituto per la Ricerca e la Cura del Cancro Candiolo (IRCCS)"
+    },
+    "address": {
+      "en": "Strada Provinciale 142 di Piobesi None, 10060 Candiolo (TO), Italy"
+    },
+    "phone": "+39 011 9933111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.96566,
+    "lng": 7.56691,
+    "services": [
+      "Gynecologic Oncology & Inpatient Gynecology (Cancer Center)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian cancer center with inpatient Gynecologic Oncology in Candiolo (Piemonte), Italy."
+    }
+  },
+  {
+    "id": "it-moh-020001",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Regionale Umberto Parini"
+    },
+    "address": {
+      "en": "Viale Ginevra 3, 11100 Aosta (AO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.74056,
+    "lng": 7.3137,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Aosta (Valle d'Aosta/Vallée d'Aoste), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030097",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Istituto Clinico Città Studi Milano"
+    },
+    "address": {
+      "en": "Via Catalani 4 Sede Legale Via Ampere, Milano (MI), Italy"
+    },
+    "phone": "+39 02 23931",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.48525,
+    "lng": 9.22506,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Milano (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030116",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Clinica San Carlo"
+    },
+    "address": {
+      "en": "Via Ospedale 21, 20037 Paderno Dugnano (MI), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.58196,
+    "lng": 9.12694,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Paderno Dugnano (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030121",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura S. Pio X Milano"
+    },
+    "address": {
+      "en": "Via Francesco Nava 31, Milano (MI), Italy"
+    },
+    "phone": "+39 02 69511",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.49478,
+    "lng": 9.18937,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Milano (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030125",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Ambrosiana -Cesano B."
+    },
+    "address": {
+      "en": "Piazza Mons. Moneta 1, 20090 Cesano Boscone (MI), Italy"
+    },
+    "phone": "+39 02 45876533",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.44988,
+    "lng": 9.09176,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Cesano Boscone (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030367",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale S. Giuseppe Milano"
+    },
+    "address": {
+      "en": "Via San Vittore 12, Milano (MI), Italy"
+    },
+    "phone": "+39 02 85991",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.4635,
+    "lng": 9.17191,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Milano (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030029",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Sacra Famiglia F. B. F. Erba"
+    },
+    "address": {
+      "en": "Via Fatebenefratelli 20, 22036 Erba (CO), Italy"
+    },
+    "phone": "+39 031 638111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.81656,
+    "lng": 9.2265,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Erba (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030030",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Valduce"
+    },
+    "address": {
+      "en": "Via Dante Alighieri 11, 22100 Como (CO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.81049,
+    "lng": 9.08819,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Como (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030031",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Moriggia Pelascini Gravedona"
+    },
+    "address": {
+      "en": "Via Pelascini 3, 22015 Gravedona ed Uniti (CO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 46.1421,
+    "lng": 9.29942,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Gravedona ed Uniti (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030034",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura G. B. Mangioni Lecco"
+    },
+    "address": {
+      "en": "Via Leonardo da Vinci 49, 23900 Lecco (LC), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.85003,
+    "lng": 9.38842,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Lecco (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030107",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Istituti Clinici Zucchi"
+    },
+    "address": {
+      "en": "Via Zucchi, 24, 20900 Monza (MB), Italy"
+    },
+    "phone": "+39 039 83831",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.58661,
+    "lng": 9.2721,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Monza (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030147",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Policlinico San Marco Osio Sotto"
+    },
+    "address": {
+      "en": "Corso Europa 7, 24046 Osio Sotto (BG), Italy"
+    },
+    "phone": "+39 035 886111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.60424,
+    "lng": 9.59097,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Osio Sotto (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030148",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Policlinico San Pietro Ponte S. Pietr"
+    },
+    "address": {
+      "en": "Via Forlanini, 15, 24036 Ponte San Pietro (BG), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.69883,
+    "lng": 9.57466,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Ponte San Pietro (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030176",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Istituto Clinico S. Anna Brescia"
+    },
+    "address": {
+      "en": "Via del Franzone 31, Brescia (BS), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.55389,
+    "lng": 10.18022,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Brescia (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030178",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ist. Clin. Città di Brescia Brescia"
+    },
+    "address": {
+      "en": "Via Bartolomeo Gualla, 15, Brescia (BS), Italy"
+    },
+    "phone": "+39 030 37101",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.55394,
+    "lng": 10.22708,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Brescia (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030295",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Fondazione Poliambulanza Brescia"
+    },
+    "address": {
+      "en": "Via Bissolati N. 57, Brescia (BS), Italy"
+    },
+    "phone": "+39 030 35151",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.52109,
+    "lng": 10.23679,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Brescia (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030913",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Ca Granda-Niguarda Milano"
+    },
+    "address": {
+      "en": "Piazza Ospedale Maggiore 3, Milano (MI), Italy"
+    },
+    "phone": "+39 02 64441",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.50988,
+    "lng": 9.18624,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Milano (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030914",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale S. Paolo Milano"
+    },
+    "address": {
+      "en": "Via A. di Rudini', 8, Milano (MI), Italy"
+    },
+    "phone": "+39 02 81841",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.43355,
+    "lng": 9.16112,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Milano (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030915",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale S. Carlo Borromeo Milano"
+    },
+    "address": {
+      "en": "Via Pio II 3, Milano (MI), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.46811,
+    "lng": 9.11418,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Milano (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030056",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero V. Buzzi Milano"
+    },
+    "address": {
+      "en": "Via Castelvetro 32, Milano (MI), Italy"
+    },
+    "phone": "+39 02 57995359",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.48615,
+    "lng": 9.16766,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Milano (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030057",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Macedonio Melloni"
+    },
+    "address": {
+      "en": "Via Macedonio Melloni 52, Milano (MI), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.46634,
+    "lng": 9.21909,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Milano (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030916",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Fondazione IRCCS San Gerardo dei Tintori"
+    },
+    "address": {
+      "en": "Via Giovan Battista Grassi 74, Milano (MI), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.51973,
+    "lng": 9.12346,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Milano (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030074_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale G. Fornaroli Magenta"
+    },
+    "address": {
+      "en": "Via al Donatore di Sangue N.50, 20013 Magenta (MI), Italy"
+    },
+    "phone": "+39 02 979631",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.47092,
+    "lng": 8.89361,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Magenta (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030281_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Civile di Legnano"
+    },
+    "address": {
+      "en": "Via Papa Giovanni Paolo II, 20025 Legnano (MI), Italy"
+    },
+    "phone": "+39 0331 449111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.58033,
+    "lng": 8.88793,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Legnano (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030281_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Cuggiono"
+    },
+    "address": {
+      "en": "Via Badi 4, 20012 Cuggiono (MI), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.50944,
+    "lng": 8.82256,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Cuggiono (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030066",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale G. Salvini-Garbagnate Mil. Se"
+    },
+    "address": {
+      "en": "Viale Forlanini 95, 20024 Garbagnate Milanese (MI), Italy"
+    },
+    "phone": "+39 02 994301",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.58316,
+    "lng": 9.09465,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Garbagnate Milanese (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030073",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Circolo Rho"
+    },
+    "address": {
+      "en": "Corso Europa N. 250, 20017 Rho (MI), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.53452,
+    "lng": 9.03474,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Rho (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030051",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Città di Sesto S. Giovanni"
+    },
+    "address": {
+      "en": "Viale Matteotti 83, 20099 Sesto San Giovanni (MI), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.53661,
+    "lng": 9.22421,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Sesto San Giovanni (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030071_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale S. Maria delle Stelle Melzo"
+    },
+    "address": {
+      "en": "Via Volontari del Sangue, 5, 20066 Melzo (MI), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.50811,
+    "lng": 9.42628,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Melzo (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030072_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Vizzolo Predabissi"
+    },
+    "address": {
+      "en": "Via Pandina 1, 20070 Vizzolo Predabissi (MI), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.35844,
+    "lng": 9.341,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Vizzolo Predabissi (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030085_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Uboldo (Cernusco sul Naviglio)"
+    },
+    "address": {
+      "en": "Via Uboldo 21, 20063 Cernusco sul Naviglio (MI), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.52303,
+    "lng": 9.32859,
+    "services": [
+      "Obstetrics & Gynecology (Day Hospital / Day Surgery)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital offering OB/GYN Day Hospital and Day Surgery in Cernusco sul Naviglio (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030085_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Crotta Oltrocchi (Vaprio d'Adda)"
+    },
+    "address": {
+      "en": "Via Don Moletta 22, 20069 Vaprio d'Adda (MI), Italy"
+    },
+    "phone": "+39 02 909351",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.57344,
+    "lng": 9.52783,
+    "services": [
+      "Obstetrics & Gynecology (Day Hospital / Day Surgery)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital offering OB/GYN Day Hospital and Day Surgery in Vaprio d'Adda (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030067",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Maggiore di Lodi"
+    },
+    "address": {
+      "en": "Viale Savoia, 1, 26900 Lodi (LO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.31448,
+    "lng": 9.51088,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Lodi (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030010",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Galmarini Tradate"
+    },
+    "address": {
+      "en": "Piazza Angelo Zanaboni, 21049 Tradate (VA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.72081,
+    "lng": 8.90055,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Tradate (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030012",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Carlo Ondoli Angera"
+    },
+    "address": {
+      "en": "Via Bordini 9, 21021 Angera (VA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.7756,
+    "lng": 8.57893,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Angera (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030282_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Causa Maria Pia Luvini Cittiglio"
+    },
+    "address": {
+      "en": "Via Luvini, 1, 21033 Cittiglio (VA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.89421,
+    "lng": 8.6672,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Cittiglio (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030901_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale F. del Ponte Varese"
+    },
+    "address": {
+      "en": "Via Filippo del Ponte, 19, 21100 Varese (VA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.81558,
+    "lng": 8.83443,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Varese (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030004",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Circolo Busto Arsizio"
+    },
+    "address": {
+      "en": "Via Arnaldo da Brescia, 1, 21052 Busto Arsizio (VA), Italy"
+    },
+    "phone": "+39 0331 699111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.62317,
+    "lng": 8.84703,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Busto Arsizio (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030006",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale S. Antonio Abate Gallarate"
+    },
+    "address": {
+      "en": "Via Pastori 4, 21013 Gallarate (VA), Italy"
+    },
+    "phone": "+39 0331 751111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.65665,
+    "lng": 8.79199,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Gallarate (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030008",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Generale Provinciale Saronno"
+    },
+    "address": {
+      "en": "Piazzale Borella 1, 21047 Saronno (VA), Italy"
+    },
+    "phone": "+39 02 96131",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.63011,
+    "lng": 9.03975,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Saronno (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030022_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Stabilimento Cantù"
+    },
+    "address": {
+      "en": "Via Domea 4, 22063 Cantù (CO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.73934,
+    "lng": 9.1394,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Cantù (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030902",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale S. Anna Como"
+    },
+    "address": {
+      "en": "Via Ravona 20, 22042 San Fermo della Battaglia (CO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.79321,
+    "lng": 9.04561,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in San Fermo della Battaglia (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030042",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Sondrio"
+    },
+    "address": {
+      "en": "Via Stelvio 25, 23100 Sondrio (SO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 46.17148,
+    "lng": 9.88096,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Sondrio (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030044",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Chiavenna"
+    },
+    "address": {
+      "en": "Via Cereria 4, 23022 Chiavenna (SO), Italy"
+    },
+    "phone": "+39 0343 67111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 46.32178,
+    "lng": 9.39979,
+    "services": [
+      "Obstetrics & Gynecology (Day Hospital / Day Surgery)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital offering OB/GYN Day Hospital and Day Surgery in Chiavenna (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030904",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Morelli Sondalo"
+    },
+    "address": {
+      "en": "Via Zubiani 33, 23035 Sondalo (SO), Italy"
+    },
+    "phone": "+39 0342 808111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 46.33506,
+    "lng": 10.32746,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Sondalo (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030274_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Valcamonica Esine"
+    },
+    "address": {
+      "en": "Via Manzoni 142, 25040 Esine (BS), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.92785,
+    "lng": 10.24816,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Esine (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030024",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Circolo S. L. Mandic"
+    },
+    "address": {
+      "en": "Largo San Leopoldo Mandic 1, 23807 Merate (LC), Italy"
+    },
+    "phone": "+39 039 5916431",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.6981,
+    "lng": 9.42739,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Merate (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030903",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Circolo A. Manzoni Lecco"
+    },
+    "address": {
+      "en": "Via dell'Eremo, 9/11, 23900 Lecco (LC), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.85206,
+    "lng": 9.41502,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Lecco (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030068",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero di Desio"
+    },
+    "address": {
+      "en": "Via Mazzini 1, 20832 Desio (MB), Italy"
+    },
+    "phone": "+39 0362 3851",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.62633,
+    "lng": 9.19608,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Desio (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030070",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero di Carate"
+    },
+    "address": {
+      "en": "Via Mose Bianchi 9, 20841 Carate Brianza (MB), Italy"
+    },
+    "phone": "+39 0362 9841",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.67065,
+    "lng": 9.24636,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Carate Brianza (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030078",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero di Vimercate"
+    },
+    "address": {
+      "en": "Via Santi Cosma e Damiano, 10, 20871 Vimercate (MB), Italy"
+    },
+    "phone": "+39 039 66541",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.60826,
+    "lng": 9.35638,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Vimercate (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030132",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Civile S. Giovanni Bianco"
+    },
+    "address": {
+      "en": "Via Castelli 5, 24015 San Giovanni Bianco (BG), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.87114,
+    "lng": 9.65466,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in San Giovanni Bianco (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030905",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Papa Giovanni Xxiii Bg"
+    },
+    "address": {
+      "en": "Piazza Oms, 1, Bergamo (BG), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.68565,
+    "lng": 9.63686,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Bergamo (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030131",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Treviglio e Caravaggio"
+    },
+    "address": {
+      "en": "Piazzale Ospedale Luigi Meneguzzo 1, 24047 Treviglio (BG), Italy"
+    },
+    "phone": "+39 0363 4241",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.51002,
+    "lng": 9.61153,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Treviglio (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030138",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale SS. Trinità"
+    },
+    "address": {
+      "en": "Via San Francesco d'Assisi 12, 24058 Romano di Lombardia (BG), Italy"
+    },
+    "phone": "+39 0363 9901",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.51959,
+    "lng": 9.7504,
+    "services": [
+      "Obstetrics & Gynecology (Day Hospital / Day Surgery)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital offering OB/GYN Day Hospital and Day Surgery in Romano di Lombardia (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030133",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Pesenti Fenaroli Alzano L."
+    },
+    "address": {
+      "en": "Via Mazzini, 88, 24022 Alzano Lombardo (BG), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.73158,
+    "lng": 9.72573,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Alzano Lombardo (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030140",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Bolognini Seriate"
+    },
+    "address": {
+      "en": "Via Paderno, 21, 24068 Seriate (BG), Italy"
+    },
+    "phone": "+39 035 3063111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.68329,
+    "lng": 9.71836,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Seriate (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030382",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale M.O.A. Locatelli"
+    },
+    "address": {
+      "en": "Via Groppini, 22, 24020 Piario (BG), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.88873,
+    "lng": 9.91889,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Piario (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030159",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero di Montichiari"
+    },
+    "address": {
+      "en": "Via Ciotti 154, 25018 Montichiari (BS), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.41021,
+    "lng": 10.40881,
+    "services": [
+      "Obstetrics & Gynecology (Day Hospital / Day Surgery)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital offering OB/GYN Day Hospital and Day Surgery in Montichiari (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030162",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Gardone V. T."
+    },
+    "address": {
+      "en": "Via Giovanni Xxiii N.4, 25063 Gardone Val Trompia (BS), Italy"
+    },
+    "phone": "+39 030 8933273",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.67643,
+    "lng": 10.18382,
+    "services": [
+      "Obstetrics & Gynecology (Day Hospital / Day Surgery)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital offering OB/GYN Day Hospital and Day Surgery in Gardone Val Trompia (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030906",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedalierospedali Civili Brescia"
+    },
+    "address": {
+      "en": "P. le Spedali Civili 1, Brescia (BS), Italy"
+    },
+    "phone": "+39 030 39951",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.55747,
+    "lng": 10.23126,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Brescia (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030154_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero di Chiari"
+    },
+    "address": {
+      "en": "Viale Mazzini 8, 25032 Chiari (BS), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.53808,
+    "lng": 9.93445,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Chiari (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030163",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero di Iseo"
+    },
+    "address": {
+      "en": "Via Giardini Garibaldi, 7, 25049 Iseo (BS), Italy"
+    },
+    "phone": "+39 030 98871",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.6633,
+    "lng": 10.05211,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Iseo (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030156",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Desenzano"
+    },
+    "address": {
+      "en": "Località Montecroce, 25015 Desenzano del Garda (BS), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.47029,
+    "lng": 10.52056,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Desenzano del Garda (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030157",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Civile la Memoria di Gavardo"
+    },
+    "address": {
+      "en": "Via Andrea Gosa 74, 25085 Gavardo (BS), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.58508,
+    "lng": 10.43736,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Gavardo (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030184",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Manerbio"
+    },
+    "address": {
+      "en": "Via Lungomella Valsecchi Nr. 2, 25025 Manerbio (BS), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.35728,
+    "lng": 10.14618,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Manerbio (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030273",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Oglio Po"
+    },
+    "address": {
+      "en": "Via Staffolo 51-Vicomoscano, 26041 Casalmaggiore (CR), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.97362,
+    "lng": 10.46513,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Casalmaggiore (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030908",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Cremona"
+    },
+    "address": {
+      "en": "Via Largo Priori 1, 26100 Cremona (CR), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.1295,
+    "lng": 10.05415,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Cremona (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030227_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Asola"
+    },
+    "address": {
+      "en": "Piazza 80¿ Fanteria, 1, 46041 Asola (MN), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.2235,
+    "lng": 10.41111,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Asola (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030239",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Civile Destra Secchia-Pieve Coriano"
+    },
+    "address": {
+      "en": "Via Bugatte, 1, 46036 Borgo Mantovano (MN), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.03449,
+    "lng": 11.11583,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Borgo Mantovano (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030907",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale C. Poma Mantova"
+    },
+    "address": {
+      "en": "Strada Lago Paiolo 10, 46100 Mantova (MN), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.145,
+    "lng": 10.77359,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Mantova (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030209",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Maggiore Crema"
+    },
+    "address": {
+      "en": "Largo Ugo Dossena, 2, 26013 Crema (CR), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.35361,
+    "lng": 9.68057,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Crema (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030193",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Civile Vigevano"
+    },
+    "address": {
+      "en": "Corso Milano 19, 27029 Vigevano (PV), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.31993,
+    "lng": 8.8649,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Vigevano (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030194",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Civile Voghera"
+    },
+    "address": {
+      "en": "Via Volturno 14, 27058 Voghera (PV), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.99475,
+    "lng": 9.01453,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Voghera (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030203",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Asilo Vittoria Mortara"
+    },
+    "address": {
+      "en": "Strada Pavese 1013, 27036 Mortara (PV), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.25027,
+    "lng": 8.75697,
+    "services": [
+      "Obstetrics & Gynecology (Day Hospital / Day Surgery)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital offering OB/GYN Day Hospital and Day Surgery in Mortara (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030383",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Nuovo Ospedale di Broni e Stradella"
+    },
+    "address": {
+      "en": "Via Achilli 3, 27049 Stradella (PV), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.07695,
+    "lng": 9.28555,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Stradella (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030922",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Fondazione IRCCS Istituto Nazionale Tumorimilano"
+    },
+    "address": {
+      "en": "Via Venezian, 1, Milano (MI), Italy"
+    },
+    "phone": "+39 02 23901",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.47513,
+    "lng": 9.23137,
+    "services": [
+      "Gynecologic Oncology & Inpatient Gynecology (Cancer Center)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian cancer center with inpatient Gynecologic Oncology in Milano (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030924",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Policlinico S. Matteo Pavia"
+    },
+    "address": {
+      "en": "Viale Golgi, 19, 27100 Pavia (PV), Italy"
+    },
+    "phone": "+39 0382 5011",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.19918,
+    "lng": 9.147,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Pavia (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030926",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Fondazione IRCCS Istituto Nazionale dei Tumori"
+    },
+    "address": {
+      "en": "Via Giovanni Battista Pergolesi 33, 20900 Monza (MB), Italy"
+    },
+    "phone": "+39 039 2331",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.60229,
+    "lng": 9.26017,
+    "services": [
+      "Gynecologic Oncology & Inpatient Gynecology (Cancer Center)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian cancer center with inpatient Gynecologic Oncology in Monza (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030935",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "IRCCS S. Raffaele Milano"
+    },
+    "address": {
+      "en": "Via Olgettina, 60, Milano (MI), Italy"
+    },
+    "phone": "+39 02 26431",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.50603,
+    "lng": 9.26535,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Milano (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030941",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Istituto Europeo di Oncologia (IEO)"
+    },
+    "address": {
+      "en": "Via Ripamonti, 435, Milano (MI), Italy"
+    },
+    "phone": "+39 02 574891",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.41442,
+    "lng": 9.20661,
+    "services": [
+      "Gynecologic Oncology & Inpatient Gynecology (Cancer Center)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian cancer center with inpatient Gynecologic Oncology in Milano (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-030943",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ist. Clin. Humanitas Rozzano"
+    },
+    "address": {
+      "en": "Via Manzoni, 56, 20089 Rozzano (MI), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.37344,
+    "lng": 9.16512,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Rozzano (Lombardia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-041001",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Centrale di Bolzano"
+    },
+    "address": {
+      "en": "Via L. Boehler, 5, 39100 Bolzano (BZ), Italy"
+    },
+    "phone": "+39 0471 908111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 46.4991,
+    "lng": 11.31233,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Bolzano (Trentino-Alto Adige/Südtirol), Italy."
+    }
+  },
+  {
+    "id": "it-moh-041002",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Aziendale di Merano"
+    },
+    "address": {
+      "en": "Via Rossini, 5, 39012 Merano (BZ), Italy"
+    },
+    "phone": "+39 0473 263333",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 46.6776,
+    "lng": 11.15101,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Merano (Trentino-Alto Adige/Südtirol), Italy."
+    }
+  },
+  {
+    "id": "it-moh-041004",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Aziendale di Bressanone"
+    },
+    "address": {
+      "en": "Via Dante 51, 39042 Bressanone (BZ), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 46.72284,
+    "lng": 11.64765,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Bressanone (Trentino-Alto Adige/Südtirol), Italy."
+    }
+  },
+  {
+    "id": "it-moh-041005",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Aziendale di Brunico"
+    },
+    "address": {
+      "en": "Via Ospedale 11, 39031 Brunico (BZ), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 46.79986,
+    "lng": 11.93642,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Brunico (Trentino-Alto Adige/Südtirol), Italy."
+    }
+  },
+  {
+    "id": "it-moh-041006",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Base di Vipiteno"
+    },
+    "address": {
+      "en": "Via S. Margherita 24, 39049 Vipiteno (BZ), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 46.89823,
+    "lng": 11.42545,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Vipiteno (Trentino-Alto Adige/Südtirol), Italy."
+    }
+  },
+  {
+    "id": "it-moh-041011",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Base di Silandro"
+    },
+    "address": {
+      "en": "Via Ospedale, 3, 39028 Silandro (BZ), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 46.629,
+    "lng": 10.77857,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Silandro (Trentino-Alto Adige/Südtirol), Italy."
+    }
+  },
+  {
+    "id": "it-moh-042001_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero S. Chiara"
+    },
+    "address": {
+      "en": "Largo Medaglie d'Oro, 9, Trento (TN), Italy"
+    },
+    "phone": "+39 0461 903015",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 46.056,
+    "lng": 11.134,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Trento (Trentino-Alto Adige/Südtirol), Italy."
+    }
+  },
+  {
+    "id": "it-moh-042005",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero di Cles"
+    },
+    "address": {
+      "en": "Viale Degasperi, 31, 38023 Cles (TN), Italy"
+    },
+    "phone": "+39 0463 660226",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 46.3608,
+    "lng": 11.0323,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Cles (Trentino-Alto Adige/Südtirol), Italy."
+    }
+  },
+  {
+    "id": "it-moh-042006",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Rovereto"
+    },
+    "address": {
+      "en": "Corso Verona, 4, 38068 Rovereto (TN), Italy"
+    },
+    "phone": "+39 0464 403208",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.8818,
+    "lng": 11.0407,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Rovereto (Trentino-Alto Adige/Südtirol), Italy."
+    }
+  },
+  {
+    "id": "it-moh-042010",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero di Arco"
+    },
+    "address": {
+      "en": "Via Capitelli, 48, 38062 Arco (TN), Italy"
+    },
+    "phone": "+39 0464 582484",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.9192,
+    "lng": 10.8741,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Arco (Trentino-Alto Adige/Südtirol), Italy."
+    }
+  },
+  {
+    "id": "it-moh-042014",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero di Cavalese"
+    },
+    "address": {
+      "en": "Via Dossi 21, 38033 Cavalese (TN), Italy"
+    },
+    "phone": "+39 0462 242212",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 46.2884,
+    "lng": 11.4551,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Cavalese (Trentino-Alto Adige/Südtirol), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050501_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Belluno"
+    },
+    "address": {
+      "en": "Viale Europa 22, 32100 Belluno (BL), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 46.14392,
+    "lng": 12.2129,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Belluno (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050501_03",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Pieve di Cadore"
+    },
+    "address": {
+      "en": "Via Cogonie 30, 32044 Pieve di Cadore (BL), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 46.43136,
+    "lng": 12.37638,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Pieve di Cadore (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050501_04",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Feltre"
+    },
+    "address": {
+      "en": "Via Bagnols Sur Ceze, 3, 32032 Feltre (BL), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 46.02384,
+    "lng": 11.90795,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Feltre (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050502_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Treviso"
+    },
+    "address": {
+      "en": "Piazzale Ospedale, 1, 31100 Treviso (TV), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.65993,
+    "lng": 12.25762,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Treviso (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050502_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Oderzo"
+    },
+    "address": {
+      "en": "Viale Luzzatti, 45, 31046 Oderzo (TV), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.78142,
+    "lng": 12.488,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Oderzo (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050502_04",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Conegliano"
+    },
+    "address": {
+      "en": "Via Brigata Bisagno, 4, 31015 Conegliano (TV), Italy"
+    },
+    "phone": "+39 0438 663111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.88164,
+    "lng": 12.29039,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Conegliano (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050502_05",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Vittorio Veneto"
+    },
+    "address": {
+      "en": "Via Forlanini, 71, 31029 Vittorio Veneto (TV), Italy"
+    },
+    "phone": "+39 0438 665111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.98744,
+    "lng": 12.32061,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Vittorio Veneto (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050502_06",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Castelfranco"
+    },
+    "address": {
+      "en": "Via dei Carpani, 16/z, 31033 Castelfranco Veneto (TV), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.67705,
+    "lng": 11.93183,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Castelfranco Veneto (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050502_07",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Montebelluna"
+    },
+    "address": {
+      "en": "Via Togliatti, 1, 31044 Montebelluna (TV), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.77692,
+    "lng": 12.03543,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Montebelluna (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050098",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Fondazione Villa Salus"
+    },
+    "address": {
+      "en": "Via Terraglio 114, Venezia (VE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.51418,
+    "lng": 12.23925,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Venezia (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050503_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Mestre"
+    },
+    "address": {
+      "en": "Via Paccagnella, 11, Venezia (VE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.51095,
+    "lng": 12.22442,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Venezia (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050503_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Civile Santi Giovanni e Paolo"
+    },
+    "address": {
+      "en": "Castello, 6777/a, Venezia (VE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.44036,
+    "lng": 12.34347,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Venezia (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050503_03",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Dolo"
+    },
+    "address": {
+      "en": "Riviera XXIX Aprile, 2, 30031 Dolo (VE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.42277,
+    "lng": 12.06964,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Dolo (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050503_04",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Mirano"
+    },
+    "address": {
+      "en": "Via Don Giacobbe Sartor, 4, 30035 Mirano (VE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.49899,
+    "lng": 12.11155,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Mirano (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050503_06",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Chioggia"
+    },
+    "address": {
+      "en": "Strada Madonna Marina, 500, 30015 Chioggia (VE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.20769,
+    "lng": 12.28951,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Chioggia (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050504_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Portogruaro"
+    },
+    "address": {
+      "en": "Via Piemonte, 1, 30026 Portogruaro (VE), Italy"
+    },
+    "phone": "+39 0421 7641",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.77099,
+    "lng": 12.8419,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Portogruaro (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050504_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di San Donà di Piave"
+    },
+    "address": {
+      "en": "Via Nazario Sauro, 25, 30027 San Donà di Piave (VE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.63479,
+    "lng": 12.57313,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in San Donà di Piave (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050505_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Rovigo"
+    },
+    "address": {
+      "en": "Viale Tre Martiri 140, 45100 Rovigo (RO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.075,
+    "lng": 11.80529,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Rovigo (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050505_03",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Adria"
+    },
+    "address": {
+      "en": "Piazza degli Etruschi 9, 45011 Adria (RO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.04785,
+    "lng": 12.05432,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Adria (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050123",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Abano Terme Polispec. e Ter"
+    },
+    "address": {
+      "en": "Piazza Colombo, 1, 35031 Abano Terme (PD), Italy"
+    },
+    "phone": "+39 049 8221211",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.34929,
+    "lng": 11.78673,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Abano Terme (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050506_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Cittadella"
+    },
+    "address": {
+      "en": "Via Riva Ospedale, 35013 Cittadella (PD), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.64737,
+    "lng": 11.78708,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Cittadella (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050506_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Camposampiero"
+    },
+    "address": {
+      "en": "Via P. Cosma, 1, 35012 Camposampiero (PD), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.56514,
+    "lng": 11.92992,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Camposampiero (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050506_04",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Piove di Sacco"
+    },
+    "address": {
+      "en": "Via S. Rocco N. 8, 35028 Piove di Sacco (PD), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.29328,
+    "lng": 12.02927,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Piove di Sacco (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050506_05",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Schiavonia"
+    },
+    "address": {
+      "en": "Via Albere 30, 35043 Monselice (PD), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.20626,
+    "lng": 11.72302,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Monselice (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050507_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Bassano"
+    },
+    "address": {
+      "en": "Via dei Lotti, 40, 36061 Bassano del Grappa (VI), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.74667,
+    "lng": 11.74451,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Bassano del Grappa (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050507_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Asiago"
+    },
+    "address": {
+      "en": "Via Martiri di Granezza, 42, 36012 Asiago (VI), Italy"
+    },
+    "phone": "+39 0424 604111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.86211,
+    "lng": 11.52264,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Asiago (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050507_03",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Santorso"
+    },
+    "address": {
+      "en": "Via Garziere, 42, 36014 Santorso (VI), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.72705,
+    "lng": 11.41374,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Santorso (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050508_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Vicenza"
+    },
+    "address": {
+      "en": "Viale Rodolfi, 37, 36100 Vicenza (VI), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.54844,
+    "lng": 11.54269,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Vicenza (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050508_03",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Arzignano"
+    },
+    "address": {
+      "en": "Via del Parco, 1, 36071 Arzignano (VI), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.52573,
+    "lng": 11.33154,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Arzignano (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050508_06",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Valdagno"
+    },
+    "address": {
+      "en": "Via G. Galilei, 1, 36078 Valdagno (VI), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.64694,
+    "lng": 11.3075,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Valdagno (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050017",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Sacro Cuore Don Calabria"
+    },
+    "address": {
+      "en": "Via Don Sempreboni 5, 37024 Negrar di Valpolicella (VR), Italy"
+    },
+    "phone": "+39 045 6013619",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.52977,
+    "lng": 10.93736,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Negrar di Valpolicella (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050022",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Pederzoli Casa di Cura"
+    },
+    "address": {
+      "en": "Via Monte Baldo 24, 37019 Peschiera del Garda (VR), Italy"
+    },
+    "phone": "+39 045 6449111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.44391,
+    "lng": 10.70669,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Peschiera del Garda (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050509_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Legnago"
+    },
+    "address": {
+      "en": "Via Gianella, n 1, 37045 Legnago (VR), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.18548,
+    "lng": 11.31501,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Legnago (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050509_03",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di San Bonifacio"
+    },
+    "address": {
+      "en": "Via Circonvallazione, 37047 San Bonifacio (VR), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.39253,
+    "lng": 11.27908,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in San Bonifacio (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050509_05",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Villafranca"
+    },
+    "address": {
+      "en": "Via Ospedale 2, 37069 Villafranca di Verona (VR), Italy"
+    },
+    "phone": "+39 045 6338111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.34823,
+    "lng": 10.83879,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Villafranca di Verona (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050901",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Azienda Ospedale Università Padova"
+    },
+    "address": {
+      "en": "Via Giustiniani, 1, Padova (PD), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.40227,
+    "lng": 11.88682,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Padova (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-050912_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Aoui Verona Borgo Trento"
+    },
+    "address": {
+      "en": "Piazzale A. Stefani, 1, Verona (VR), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.45287,
+    "lng": 10.98298,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Verona (Veneto), Italy."
+    }
+  },
+  {
+    "id": "it-moh-060040",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Privata S. Giorgio"
+    },
+    "address": {
+      "en": "Via Gemelli 10, 33170 Pordenone (PN), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.94655,
+    "lng": 12.65988,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Pordenone (Friuli-Venezia Giulia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-060041",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Santa Maria degli a"
+    },
+    "address": {
+      "en": "Via Montereale 24, 33170 Pordenone (PN), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.97088,
+    "lng": 12.65249,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Pordenone (Friuli-Venezia Giulia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-060042_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Santa Maria dei Battuti"
+    },
+    "address": {
+      "en": "Via Savorgnano 2, 33078 San Vito al Tagliamento (PN), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.91159,
+    "lng": 12.85557,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in San Vito al Tagliamento (Friuli-Venezia Giulia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-060011",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Policlinico Città di Udine Polo 1"
+    },
+    "address": {
+      "en": "Viale Venezia, 410, 33100 Udine (UD), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 46.05218,
+    "lng": 13.20997,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Udine (Friuli-Venezia Giulia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-060044_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Latisana e Palmanova Sede Latisana"
+    },
+    "address": {
+      "en": "Via Sabbionera, 45, 33053 Latisana (UD), Italy"
+    },
+    "phone": "+39 0431 529111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.7696,
+    "lng": 13.0018,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Latisana (Friuli-Venezia Giulia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-060044_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Latisana e Palmanova Sede Palmanova"
+    },
+    "address": {
+      "en": "Via Natisone, 33057 Palmanova (UD), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.90982,
+    "lng": 13.32306,
+    "services": [
+      "Obstetrics & Gynecology (Day Hospital / Day Surgery)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital offering OB/GYN Day Hospital and Day Surgery in Palmanova (Friuli-Venezia Giulia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-060045_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Sede di San Daniele"
+    },
+    "address": {
+      "en": "Via Trento Trieste, 33, 33038 San Daniele del Friuli (UD), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 46.1552,
+    "lng": 13.00901,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in San Daniele del Friuli (Friuli-Venezia Giulia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-060045_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Sede di Tolmezzo"
+    },
+    "address": {
+      "en": "Via Morgagni, 18, 33028 Tolmezzo (UD), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 46.4059,
+    "lng": 13.0061,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Tolmezzo (Friuli-Venezia Giulia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-060047",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero S. M. M di Udine"
+    },
+    "address": {
+      "en": "P. le S. Maria della Misericordia, 15, 33100 Udine (UD), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 46.07736,
+    "lng": 13.22885,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Udine (Friuli-Venezia Giulia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-060029",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Sanatorio Triestino"
+    },
+    "address": {
+      "en": "Via Domenico Rossetti 62, Trieste (TS), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.64616,
+    "lng": 13.78949,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Trieste (Friuli-Venezia Giulia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-060043_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Gorizia e Monfalcone Sede Monfalcone"
+    },
+    "address": {
+      "en": "Via Galvani 1, 34074 Monfalcone (GO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.8155,
+    "lng": 13.51982,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Monfalcone (Friuli-Venezia Giulia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-060901",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "I. R. C. C. S. Burlo Garofolo"
+    },
+    "address": {
+      "en": "Via dell'Istria 65/1, Trieste (TS), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.63594,
+    "lng": 13.78479,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Trieste (Friuli-Venezia Giulia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-070001_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Stabilimento Ospedaliero di Imperia"
+    },
+    "address": {
+      "en": "Via S. Agata 57, 18100 Imperia (IM), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.8931,
+    "lng": 8.03254,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Imperia (Liguria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-070001_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Stabilimento Ospedaliero di Sanremo"
+    },
+    "address": {
+      "en": "Via G. Borea 56, 18038 Sanremo (IM), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.82333,
+    "lng": 7.77958,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Sanremo (Liguria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-070001_03",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Stabilimento Ospedaliero di Bordighera"
+    },
+    "address": {
+      "en": "Via Aurelia 122, 18012 Bordighera (IM), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.7823,
+    "lng": 7.65039,
+    "services": [
+      "Obstetrics & Gynecology (Day Hospital / Day Surgery)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital offering OB/GYN Day Hospital and Day Surgery in Bordighera (Liguria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-070211_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Santa Maria Misericordia"
+    },
+    "address": {
+      "en": "Viale Martiri della Foce, 40, 17031 Albenga (SV), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.05476,
+    "lng": 8.1998,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Albenga (Liguria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-070211_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Santa Corona"
+    },
+    "address": {
+      "en": "Via XXV Aprile, 38, 17027 Pietra Ligure (SV), Italy"
+    },
+    "phone": "+39 019 62301",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.14418,
+    "lng": 8.27107,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Pietra Ligure (Liguria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-070212_04",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale San Paolo"
+    },
+    "address": {
+      "en": "Via Genova, 30 Località Valloria, 17100 Savona (SV), Italy"
+    },
+    "phone": "+39 019 84041",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.32007,
+    "lng": 8.49145,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Savona (Liguria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-070025",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "E. O. Ospedali Galliera"
+    },
+    "address": {
+      "en": "Mura delle Cappuccine, 14, Genova (GE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.39959,
+    "lng": 8.94102,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Genova (Liguria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-070051_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Evangelico-San Carlo Voltri"
+    },
+    "address": {
+      "en": "Piazzale Giannasso, 4, Genova (GE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.43015,
+    "lng": 8.74573,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Genova (Liguria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-070301_04",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Villa Scassi"
+    },
+    "address": {
+      "en": "Corso Onofrio Scassi 1, Genova (GE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.41475,
+    "lng": 8.89742,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Genova (Liguria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-070039_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Riuniti Leonardi e Riboli Lavagna"
+    },
+    "address": {
+      "en": "Via Don Bobbio 25, 16033 Lavagna (GE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.31485,
+    "lng": 9.34913,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Lavagna (Liguria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-070058_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Sant'Andrea la Spezia"
+    },
+    "address": {
+      "en": "Via Vittorio Veneto N. 197, La Spezia (SP), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.11255,
+    "lng": 9.83124,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in La Spezia (Liguria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-070070",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Alma Mater"
+    },
+    "address": {
+      "en": "Corso Nazionale N. 342, La Spezia (SP), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.1192,
+    "lng": 9.84187,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in La Spezia (Liguria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-070901",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "IRCCS Ospedale Policlinico San Martino"
+    },
+    "address": {
+      "en": "Largo Rosanna Benzi N. 10, Genova (GE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.40955,
+    "lng": 8.97306,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Genova (Liguria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-070940_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Istituto Giannina Gaslini"
+    },
+    "address": {
+      "en": "Via Gerolamo Gaslini 5, Genova (GE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.39287,
+    "lng": 8.98808,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Genova (Liguria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080004_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Guglielmo da Saliceto (Piacenza)"
+    },
+    "address": {
+      "en": "Via Taverna 49, Piacenza (PC), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.05583,
+    "lng": 9.68363,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Piacenza (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080004_03",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Castel San Giovanni"
+    },
+    "address": {
+      "en": "Viale 2 Giugno, 29015 Castel San Giovanni (PC), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 45.05691,
+    "lng": 9.43912,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Castel San Giovanni (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080013_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Fidenza"
+    },
+    "address": {
+      "en": "Via Don Tincati 5, 43036 Fidenza (PR), Italy"
+    },
+    "phone": "+39 0524 515111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.84784,
+    "lng": 10.0393,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Fidenza (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080013_03",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale S. Maria Borgo Val di Taro"
+    },
+    "address": {
+      "en": "Via Benefattori 12, 43043 Borgo Val di Taro (PR), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.49152,
+    "lng": 9.76552,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Borgo Val di Taro (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080206",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Città di Parma"
+    },
+    "address": {
+      "en": "Piazza Athos Maestri N. 5, Parma (PR), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.78489,
+    "lng": 10.33879,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Parma (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080210",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Hospital Val Parma"
+    },
+    "address": {
+      "en": "Via XX Settembre 22, 43013 Langhirano (PR), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.61712,
+    "lng": 10.2691,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Langhirano (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080021_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Civile Guastalla"
+    },
+    "address": {
+      "en": "Viale Donatori del Sangue 1, 42016 Guastalla (RE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.91939,
+    "lng": 10.66613,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Guastalla (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080021_03",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale E. Franchini Montecchio"
+    },
+    "address": {
+      "en": "Strada Barilla 16, 42027 Montecchio Emilia (RE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.70671,
+    "lng": 10.44969,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Montecchio Emilia (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080021_04",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale G. Magati Scandiano"
+    },
+    "address": {
+      "en": "Via Martiri della Libertà 6, 42019 Scandiano (RE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.59911,
+    "lng": 10.69181,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Scandiano (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080021_05",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale S. Anna Castelnovo Ne Monti"
+    },
+    "address": {
+      "en": "Via Roma 2, 42035 Castelnovo ne' Monti (RE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.43395,
+    "lng": 10.40826,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Castelnovo ne' Monti (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080021_06",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Arcispedale Santa Maria Nuova"
+    },
+    "address": {
+      "en": "Viale Risorgimento N 80, Reggio nell'Emilia (RE), Italy"
+    },
+    "phone": "+39 0522 296111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.68416,
+    "lng": 10.63077,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Reggio nell'Emilia (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080212",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Villa Verde (Reggio Emilia)"
+    },
+    "address": {
+      "en": "Viale Lelio Basso 1, Reggio nell'Emilia (RE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.67634,
+    "lng": 10.62398,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Reggio nell'Emilia (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080031_04",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale B. Ramazzini Carpi"
+    },
+    "address": {
+      "en": "Via G. Molinari, 2, 41012 Carpi (MO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.78697,
+    "lng": 10.8771,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Carpi (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080031_05",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Santa Maria Bianca"
+    },
+    "address": {
+      "en": "Via Fogazzaro Antonio 1, 41037 Mirandola (MO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.88287,
+    "lng": 11.06473,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Mirandola (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080031_09",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Pavullo nel Frignano"
+    },
+    "address": {
+      "en": "Via Suore di S. G. B. Cottolengo 5, 41026 Pavullo nel Frignano (MO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.33424,
+    "lng": 10.83516,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Pavullo nel Frignano (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080096",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Nuovo Ospedale Civile"
+    },
+    "address": {
+      "en": "Via Francesco Ruini 2, 41049 Sassuolo (MO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.53228,
+    "lng": 10.79345,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Sassuolo (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080213",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Hesperia Hospital Modena"
+    },
+    "address": {
+      "en": "Via Arqua', 80/a, Modena (MO), Italy"
+    },
+    "phone": "+39 059 449111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.62593,
+    "lng": 10.92406,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Modena (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080214",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Prof. Fogliani Casa di Cura"
+    },
+    "address": {
+      "en": "Via Lana, 1, Modena (MO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.64174,
+    "lng": 10.91715,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Modena (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080053_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Maggiore C. A. Pizzardi"
+    },
+    "address": {
+      "en": "Largo Bartolo Nigrisoli 2, Bologna (BO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.50558,
+    "lng": 11.31545,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Bologna (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080053_04",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Costa di Porretta Terme"
+    },
+    "address": {
+      "en": "Via Oreste Zagnoni 3, 40046 Alto Reno Terme (BO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.16332,
+    "lng": 10.96975,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Alto Reno Terme (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080053_07",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Bentivoglio"
+    },
+    "address": {
+      "en": "Via G. Marconi 35, 40010 Bentivoglio (BO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.63407,
+    "lng": 11.4155,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Bentivoglio (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080053_09",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale S. Salvatore S. Giovanni in P"
+    },
+    "address": {
+      "en": "Via E. Palma, 1, 40017 San Giovanni in Persiceto (BO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.63233,
+    "lng": 11.19567,
+    "services": [
+      "Obstetrics & Gynecology (Day Hospital / Day Surgery)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital offering OB/GYN Day Hospital and Day Surgery in San Giovanni in Persiceto (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080219",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Villa Chiara"
+    },
+    "address": {
+      "en": "Via Porrettana, 170, 40033 Casalecchio di Reno (BO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.48255,
+    "lng": 11.28616,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Casalecchio di Reno (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080221",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Villa Erbosa"
+    },
+    "address": {
+      "en": "Via dell'Arcoveggio 50/2, Bologna (BO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.52177,
+    "lng": 11.34229,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Bologna (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080229",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Villa Laura"
+    },
+    "address": {
+      "en": "Via Emilia Levante 137, Bologna (BO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.47897,
+    "lng": 11.38504,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Bologna (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080231",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Villa Regina"
+    },
+    "address": {
+      "en": "Via Castiglione 115, Bologna (BO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.48071,
+    "lng": 11.34853,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Bologna (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080044_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Imola Santa Maria della Scaletta"
+    },
+    "address": {
+      "en": "Via Montericco, 4, 40026 Imola (BO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.35789,
+    "lng": 11.68896,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Imola (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080068_03",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale del Delta"
+    },
+    "address": {
+      "en": "Via Valle Oppio 2, 44023 Lagosanto (FE), Italy"
+    },
+    "phone": "+39 0533 723111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.77543,
+    "lng": 12.12233,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Lagosanto (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080068_06",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Santissima Annunziata"
+    },
+    "address": {
+      "en": "Via Vicini, 2, 44042 Cento (FE), Italy"
+    },
+    "phone": "+39 051 6838111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.72386,
+    "lng": 11.29005,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Cento (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080072",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Santa Maria delle Croci"
+    },
+    "address": {
+      "en": "Viale Randi 5, Ravenna (RA), Italy"
+    },
+    "phone": "+39 0544 285111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.41078,
+    "lng": 12.1879,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Ravenna (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080079",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Umberto 1° Lugo"
+    },
+    "address": {
+      "en": "Viale Dante 10/8, 48022 Lugo (RA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.41621,
+    "lng": 11.9194,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Lugo (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080082",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale degli Infermi Faenza"
+    },
+    "address": {
+      "en": "Viale Stradone, 9, 48018 Faenza (RA), Italy"
+    },
+    "phone": "+39 0546 601111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.28863,
+    "lng": 11.87443,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Faenza (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080085_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Morgagni-Pierantoni Forlì"
+    },
+    "address": {
+      "en": "Via Forlanini 34, Forlì (FC), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.20635,
+    "lng": 12.01975,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Forlì (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080091_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Maurizio Bufalini Cesena"
+    },
+    "address": {
+      "en": "Viale Ghirotti, 286, Cesena (FC), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.13429,
+    "lng": 12.2595,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Cesena (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080095_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Infermi Rimini"
+    },
+    "address": {
+      "en": "Viale Settembrini 2, Rimini (RN), Italy"
+    },
+    "phone": "+39 0541 52025",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.04557,
+    "lng": 12.59192,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Rimini (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080095_03",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Sacra Famiglia Novafeltria"
+    },
+    "address": {
+      "en": "Via Xxiv Maggio 174, 47863 Novafeltria (RN), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.89076,
+    "lng": 12.28693,
+    "services": [
+      "Obstetrics & Gynecology (Day Hospital / Day Surgery)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital offering OB/GYN Day Hospital and Day Surgery in Novafeltria (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080100_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Cervesi Cattolica"
+    },
+    "address": {
+      "en": "Via Beethoven L. V. 1, 47841 Cattolica (RN), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.95293,
+    "lng": 12.73583,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Cattolica (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080237",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Privato Domus Nova"
+    },
+    "address": {
+      "en": "Via Pavirani Paolo 44, Ravenna (RA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.41969,
+    "lng": 12.18489,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Ravenna (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080240",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "San Pier Damiano Hospital"
+    },
+    "address": {
+      "en": "Via Isonzo 10, 48018 Faenza (RA), Italy"
+    },
+    "phone": "+39 0546 671111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.28633,
+    "lng": 11.86655,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Faenza (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080243",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedali Privati Forlì Villa Igea"
+    },
+    "address": {
+      "en": "Viale Gramsci Antonio 42/44, Forlì (FC), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.21718,
+    "lng": 12.05828,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Forlì (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080244",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Villa Serena"
+    },
+    "address": {
+      "en": "Via del Camaldolino N 8, Forlì (FC), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.21797,
+    "lng": 12.03312,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Forlì (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080245",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Malatesta Novello"
+    },
+    "address": {
+      "en": "Via Renato Serra, 2, Cesena (FC), Italy"
+    },
+    "phone": "+39 0547 370737",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.14155,
+    "lng": 12.24826,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Cesena (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080246",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di cura Privata San Lorenzino"
+    },
+    "address": {
+      "en": "V. Natale dell'Amore, 15, Cesena (FC), Italy"
+    },
+    "phone": "+39 0547 361510",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.14161,
+    "lng": 12.24553,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Cesena (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080902",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Azienda Ospedaliero-Universitaria di Par"
+    },
+    "address": {
+      "en": "Via Gramsci, 14, Parma (PR), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.80496,
+    "lng": 10.30975,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Parma (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080904_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Azienda Ospedaliero-Universitaria di Modena (Policlinico)"
+    },
+    "address": {
+      "en": "Via del Pozzo, 71, Modena (MO), Italy"
+    },
+    "phone": "+39 059 4222111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.63546,
+    "lng": 10.94267,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Modena (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080908",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "IRCCS Policlinico di Sant¿orsola Bologna"
+    },
+    "address": {
+      "en": "Via Giuseppe Massarenti 9, Bologna (BO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.49228,
+    "lng": 11.36081,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Bologna (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-080909",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Azienda Ospedaliero-Universitaria di Ferrara (Ospedale di Cona)"
+    },
+    "address": {
+      "en": "Via Aldo Moro 8, Ferrara (FE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.80022,
+    "lng": 11.69473,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Ferrara (Emilia-Romagna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090210",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Villa Fiorita"
+    },
+    "address": {
+      "en": "Via Cantagallo 56, 59100 Prato (PO), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.90675,
+    "lng": 11.09702,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Prato (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090218",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Ulivella e Glicini"
+    },
+    "address": {
+      "en": "Via del Pergolino 4/6, Firenze (FI), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.80328,
+    "lng": 11.25027,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Firenze (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090235",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Leonardo"
+    },
+    "address": {
+      "en": "Via P. Grocco, 136 Località Sovigliana, 50059 Vinci (FI), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.74403,
+    "lng": 10.94561,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Vinci (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090606_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale San Jacopo"
+    },
+    "address": {
+      "en": "Via Ciliegiole, 97, 51100 Pistoia (PT), Italy"
+    },
+    "phone": "+39 0573 3521",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.91784,
+    "lng": 10.9036,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Pistoia (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090607",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale della Valdinievole"
+    },
+    "address": {
+      "en": "V. C. Battisti, 51017 Pescia (PT), Italy"
+    },
+    "phone": "+39 0572 4601",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.90355,
+    "lng": 10.69041,
+    "services": [
+      "Obstetrics & Gynecology (Day Hospital / Day Surgery)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital offering OB/GYN Day Hospital and Day Surgery in Pescia (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090608",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Nuovo Ospedale di Prato S. Stefano"
+    },
+    "address": {
+      "en": "Via Suor Niccolina Infermiera 20/22, 59100 Prato (PO), Italy"
+    },
+    "phone": "+39 0574 801111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.8905,
+    "lng": 11.06392,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Prato (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090627",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Borgo San Lorenzo"
+    },
+    "address": {
+      "en": "Viale della Resistenza, 50032 Borgo San Lorenzo (FI), Italy"
+    },
+    "phone": "+39 055 84511",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.95858,
+    "lng": 11.3746,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Borgo San Lorenzo (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090629_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale S. M. Annunziata"
+    },
+    "address": {
+      "en": "Via dell'Antella 58, 50012 Bagno a Ripoli (FI), Italy"
+    },
+    "phone": "+39 055 69361",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.73136,
+    "lng": 11.30601,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Bagno a Ripoli (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090629_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Serristori"
+    },
+    "address": {
+      "en": "Piazza XXV Aprile 10, 50063 Figline e Incisa Valdarno (FI), Italy"
+    },
+    "phone": "+39 055 95081",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.6124,
+    "lng": 11.47581,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Figline e Incisa Valdarno (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090632_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Santa Maria Nuova"
+    },
+    "address": {
+      "en": "Piazza S. M. Nuova 1, Firenze (FI), Italy"
+    },
+    "phone": "+39 055 69381",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.77358,
+    "lng": 11.26036,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Firenze (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090632_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Piero Palagi"
+    },
+    "address": {
+      "en": "Viale Michelangelo 41, Firenze (FI), Italy"
+    },
+    "phone": "+39 055 6931111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.75517,
+    "lng": 11.27215,
+    "services": [
+      "Obstetrics & Gynecology (Day Hospital / Day Surgery)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital offering OB/GYN Day Hospital and Day Surgery in Firenze (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090632_03",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale S. Giovanni di Dio Torregalli"
+    },
+    "address": {
+      "en": "Via Torre Galli 3, Firenze (FI), Italy"
+    },
+    "phone": "+39 055 6932111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.75816,
+    "lng": 11.2037,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Firenze (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090642_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale S. Giuseppe"
+    },
+    "address": {
+      "en": "Viale Boccaccio, 50053 Empoli (FI), Italy"
+    },
+    "phone": "+39 0571 7051",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.72241,
+    "lng": 10.93346,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Empoli (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090231",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Suore dell'Addolorata"
+    },
+    "address": {
+      "en": "V. Manzoni 13, Pisa (PI), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.66385,
+    "lng": 10.63181,
+    "services": [
+      "Obstetrics & Gynecology (Day Hospital / Day Surgery)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital offering OB/GYN Day Hospital and Day Surgery in Pisa (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090234",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Villa Tirrena"
+    },
+    "address": {
+      "en": "Via Montebello 102, Livorno (LI), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.53773,
+    "lng": 10.3075,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Livorno (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090602_03",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale delle Apuane"
+    },
+    "address": {
+      "en": "Via Mattei 21, 54100 Massa (MS), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.01936,
+    "lng": 10.09939,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Massa (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090603_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Stabilimento Ospedaliero San Francesco"
+    },
+    "address": {
+      "en": "Via dei Frati, 55051 Barga (LU), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 44.07032,
+    "lng": 10.48015,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Barga (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090604",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero San Luca"
+    },
+    "address": {
+      "en": "Via Guglielmo Lippi Francesconi, 55100 Lucca (LU), Italy"
+    },
+    "phone": "+39 0583 9701",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.8428,
+    "lng": 10.53306,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Lucca (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090609",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale S. Maria Maddalena"
+    },
+    "address": {
+      "en": "Borgo S. Lazzaro, 5, 56048 Volterra (PI), Italy"
+    },
+    "phone": "+39 0588 91911",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.40293,
+    "lng": 10.87295,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Volterra (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090610_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Felice Lotti"
+    },
+    "address": {
+      "en": "Via Roma, 180, 56025 Pontedera (PI), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.65921,
+    "lng": 10.6343,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Pontedera (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090613",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Livorno"
+    },
+    "address": {
+      "en": "Viale Alfieri, 36, Livorno (LI), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.55023,
+    "lng": 10.3273,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Livorno (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090614_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Villamarina"
+    },
+    "address": {
+      "en": "Via Forlanini 24, 57025 Piombino (LI), Italy"
+    },
+    "phone": "+39 0565 67111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 42.94003,
+    "lng": 10.51191,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Piombino (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090614_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Civile di Cecina"
+    },
+    "address": {
+      "en": "Via Montanara 52b, 57023 Cecina (LI), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.31526,
+    "lng": 10.53059,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Cecina (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090615",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Portoferraio"
+    },
+    "address": {
+      "en": "Località S. Rocco, 57037 Portoferraio (LI), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 42.80421,
+    "lng": 10.31323,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Portoferraio (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090640",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Versilia"
+    },
+    "address": {
+      "en": "Via Aurelia, 335, 55041 Camaiore (LU), Italy"
+    },
+    "phone": "+39 0584 6051",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.91439,
+    "lng": 10.22381,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Camaiore (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090618",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale del Casentino"
+    },
+    "address": {
+      "en": "Viale Filippo Turati, 52011 Bibbiena (AR), Italy"
+    },
+    "phone": "+39 0575 5681",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.69954,
+    "lng": 11.82081,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Bibbiena (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090621",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Area Aretina Nord"
+    },
+    "address": {
+      "en": "Via P. Nenni, 52100 Arezzo (AR), Italy"
+    },
+    "phone": "+39 0575 2551",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.46148,
+    "lng": 11.86739,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Arezzo (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090624_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Orbetello"
+    },
+    "address": {
+      "en": "Lungolago dei Pescatori, 58015 Orbetello (GR), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 42.44316,
+    "lng": 11.21921,
+    "services": [
+      "Obstetrics & Gynecology (Day Hospital / Day Surgery)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital offering OB/GYN Day Hospital and Day Surgery in Orbetello (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090626",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale della Misericordia Grosseto"
+    },
+    "address": {
+      "en": "Via Senese, 169, 58100 Grosseto (GR), Italy"
+    },
+    "phone": "+39 0564 485111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 42.77678,
+    "lng": 11.12687,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Grosseto (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090638",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale dell'Alta Val d'Elsa"
+    },
+    "address": {
+      "en": "Localitàcampostaggia, 53036 Poggibonsi (SI), Italy"
+    },
+    "phone": "+39 0577 9941",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.45108,
+    "lng": 11.14863,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Poggibonsi (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090639",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedali Riuniti della Val di Chiana"
+    },
+    "address": {
+      "en": "Via Provinciale Montepulciano, 5, 53045 Montepulciano (SI), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.1142,
+    "lng": 11.79844,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Montepulciano (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090641",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Santa Maria alla Gruccia (Valdarno)"
+    },
+    "address": {
+      "en": "P. del Volontariato 2 Località Gruccia, 52025 Montevarchi (AR), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.54592,
+    "lng": 11.55405,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Montevarchi (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090901",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Azienda Ospedaliero-Universitaria Pisana (Ospedale Santa Chiara)"
+    },
+    "address": {
+      "en": "Via Roma 67, Pisa (PI), Italy"
+    },
+    "phone": "+39 050 992111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.71915,
+    "lng": 10.39482,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Pisa (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090902",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Policlinico Santa Maria alle Scotte"
+    },
+    "address": {
+      "en": "Viale Bracci Localitàle Scotte, 53100 Siena (SI), Italy"
+    },
+    "phone": "+39 0577 585111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.34354,
+    "lng": 11.33011,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Siena (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090903",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Azienda Ospedaliero-Universitaria Meyer IRCCS"
+    },
+    "address": {
+      "en": "Largo Brambilla, 3, Firenze (FI), Italy"
+    },
+    "phone": "+39 055 794111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.80856,
+    "lng": 11.24859,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Firenze (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-090904",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Pediatrico Meyer"
+    },
+    "address": {
+      "en": "Viale Pieraccini 24, Firenze (FI), Italy"
+    },
+    "phone": "+39 055 56621",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.81019,
+    "lng": 11.25245,
+    "services": [
+      "Obstetrics & Gynecology (Day Hospital / Day Surgery)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital offering OB/GYN Day Hospital and Day Surgery in Firenze (Toscana), Italy."
+    }
+  },
+  {
+    "id": "it-moh-100702",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Istituto Clinico Porta Sole"
+    },
+    "address": {
+      "en": "Via del Giochetto, 49/55, Perugia (PG), Italy"
+    },
+    "phone": "+39 075 575999",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.11393,
+    "lng": 12.40292,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Perugia (Umbria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-100704",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Liotti"
+    },
+    "address": {
+      "en": "Via Serafino Siepi, 11, Perugia (PG), Italy"
+    },
+    "phone": "+39 075 5721647",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.11314,
+    "lng": 12.38087,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Perugia (Umbria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-100801_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Città di Castello"
+    },
+    "address": {
+      "en": "Via Luigi Angelini, 10, 06012 Città di Castello (PG), Italy"
+    },
+    "phone": "+39 075 575981",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.47419,
+    "lng": 12.25328,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Città di Castello (Umbria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-100801_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Umbertide"
+    },
+    "address": {
+      "en": "Via Camillo B. Cavour 40, 06019 Umbertide (PG), Italy"
+    },
+    "phone": "+39 075 85091",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.30952,
+    "lng": 12.3267,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Umbertide (Umbria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-100803_07",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Media Valle del Tevere"
+    },
+    "address": {
+      "en": "Via Buda Pantalla, 06059 Todi (PG), Italy"
+    },
+    "phone": "+39 075 54193",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 42.87791,
+    "lng": 12.40396,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Todi (Umbria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-100810",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Gubbio e G. Tadino"
+    },
+    "address": {
+      "en": "Largo Unita d'Italia Località Branca, 06024 Gubbio (PG), Italy"
+    },
+    "phone": "+39 075 9270801",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.26724,
+    "lng": 12.68638,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Gubbio (Umbria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-100805_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale San Matteo degli Infermi"
+    },
+    "address": {
+      "en": "Via Loreto 3, 06049 Spoleto (PG), Italy"
+    },
+    "phone": "+39 0743 2101",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 42.73243,
+    "lng": 12.72558,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Spoleto (Umbria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-100806",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Santa Maria della Stella"
+    },
+    "address": {
+      "en": "Località Ciconia, 05018 Orvieto (TR), Italy"
+    },
+    "phone": "+39 0763 3071",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 42.73217,
+    "lng": 12.14522,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Orvieto (Umbria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-100807_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Stabilimento Ospedaliero di Narni"
+    },
+    "address": {
+      "en": "Via Cappuccini Nuovi, 3, 05035 Narni (TR), Italy"
+    },
+    "phone": "+39 0744 7401",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 42.51703,
+    "lng": 12.5218,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Narni (Umbria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-100809_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale San Giovanni Battista Foligno"
+    },
+    "address": {
+      "en": "Via Arcamone, 06034 Foligno (PG), Italy"
+    },
+    "phone": "+39 0742 3391",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 42.95868,
+    "lng": 12.6875,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Foligno (Umbria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-100901",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Azienda Ospedaliera di Perugia"
+    },
+    "address": {
+      "en": "Piazzale Giorgio Menghini, 8/9, Perugia (PG), Italy"
+    },
+    "phone": "+39 075 5781",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.07915,
+    "lng": 12.3553,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Perugia (Umbria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-100902",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Azienda Ospedaliera S. Maria Terni"
+    },
+    "address": {
+      "en": "Via Tristano di Joannuccio, 05100 Terni (TR), Italy"
+    },
+    "phone": "+39 0744 20519",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 42.55615,
+    "lng": 12.65507,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Terni (Umbria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-110001_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Stabilimento di Urbino"
+    },
+    "address": {
+      "en": "Via Comandino, 70, 61029 Urbino (PU), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.73387,
+    "lng": 12.63304,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Urbino (Marche), Italy."
+    }
+  },
+  {
+    "id": "it-moh-110001_06",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Stabilimento di Pesaro"
+    },
+    "address": {
+      "en": "Piazzale Cinelli 4, Pesaro (PU), Italy"
+    },
+    "phone": "+39 0721 3611",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.90746,
+    "lng": 12.90714,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Pesaro (Marche), Italy."
+    }
+  },
+  {
+    "id": "it-moh-110001_07",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Stabilimento di Fano"
+    },
+    "address": {
+      "en": "Via Vittorio Veneto 2, 61032 Fano (PU), Italy"
+    },
+    "phone": "+39 0721 8821",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.83777,
+    "lng": 13.02238,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Fano (Marche), Italy."
+    }
+  },
+  {
+    "id": "it-moh-110002_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Stabilimento di Senigallia"
+    },
+    "address": {
+      "en": "Via Cellini, 1, 60019 Senigallia (AN), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.71418,
+    "lng": 13.20922,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Senigallia (Marche), Italy."
+    }
+  },
+  {
+    "id": "it-moh-110002_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Stabilimento di Jesi"
+    },
+    "address": {
+      "en": "Via Aldo Moro 25, 60035 Jesi (AN), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.5308,
+    "lng": 13.22277,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Jesi (Marche), Italy."
+    }
+  },
+  {
+    "id": "it-moh-110002_04",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Stabilimento di Fabriano"
+    },
+    "address": {
+      "en": "Via Stelluti Scala, 26, 60044 Fabriano (AN), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.3402,
+    "lng": 12.90774,
+    "services": [
+      "Obstetrics & Gynecology (Day Hospital / Day Surgery)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital offering OB/GYN Day Hospital and Day Surgery in Fabriano (Marche), Italy."
+    }
+  },
+  {
+    "id": "it-moh-110076",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Cdc Marche Rete Impresa Ast2"
+    },
+    "address": {
+      "en": "Via Maggini, 200, Ancona (AN), Italy"
+    },
+    "phone": "+39 071 9948000",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.59187,
+    "lng": 13.49977,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Ancona (Marche), Italy."
+    }
+  },
+  {
+    "id": "it-moh-110003_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Stabilimento di Civitanova M."
+    },
+    "address": {
+      "en": "Via Ginevri, 1, 62012 Civitanova Marche (MC), Italy"
+    },
+    "phone": "+39 0733 8231",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.3085,
+    "lng": 13.69536,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Civitanova Marche (Marche), Italy."
+    }
+  },
+  {
+    "id": "it-moh-110003_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Stabilimento di Macerata"
+    },
+    "address": {
+      "en": "Via Santa Lucia, 2, 62100 Macerata (MC), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.29457,
+    "lng": 13.4593,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Macerata (Marche), Italy."
+    }
+  },
+  {
+    "id": "it-moh-110004_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Stabilimento di Fermo"
+    },
+    "address": {
+      "en": "Via Murri, 151, 63900 Fermo (FM), Italy"
+    },
+    "phone": "+39 0734 625111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.16238,
+    "lng": 13.70555,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Fermo (Marche), Italy."
+    }
+  },
+  {
+    "id": "it-moh-110078",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Cdc Marche Rete Impresa Ast4/5"
+    },
+    "address": {
+      "en": "Piazzale Kennedy 2, 63900 Fermo (FM), Italy"
+    },
+    "phone": "+39 0734 227745",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.15847,
+    "lng": 13.71438,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Fermo (Marche), Italy."
+    }
+  },
+  {
+    "id": "it-moh-110005_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Stabilimento di S. Benedetto"
+    },
+    "address": {
+      "en": "Via Silvio Pellico, 68, 63074 San Benedetto del Tronto (AP), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 42.94785,
+    "lng": 13.87693,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in San Benedetto del Tronto (Marche), Italy."
+    }
+  },
+  {
+    "id": "it-moh-110005_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Stabilimento di Ascoli Piceno"
+    },
+    "address": {
+      "en": "Via degli Iris Monticelli, 63100 Ascoli Piceno (AP), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 42.85157,
+    "lng": 13.62017,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Ascoli Piceno (Marche), Italy."
+    }
+  },
+  {
+    "id": "it-moh-110905_03",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Stabilimento G. Salesi"
+    },
+    "address": {
+      "en": "Via Corridoni N. 11-16, Ancona (AN), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 43.61688,
+    "lng": 13.53242,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Ancona (Marche), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120271",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Polo Ospedaliero"
+    },
+    "address": {
+      "en": "Strada Sammartinese, 01100 Viterbo (VT), Italy"
+    },
+    "phone": "+39 0761 3391",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 42.39318,
+    "lng": 12.12368,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Viterbo (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120019",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Polo Ospedaliero Unico Integrato"
+    },
+    "address": {
+      "en": "Viale Kennedy, 02100 Rieti (RI), Italy"
+    },
+    "phone": "+39 0746 2781",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 42.42259,
+    "lng": 12.90793,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Rieti (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120200",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Nord"
+    },
+    "address": {
+      "en": "Via G. Reni, 04100 Latina (LT), Italy"
+    },
+    "phone": "+39 0773 6551",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.46181,
+    "lng": 12.90901,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Latina (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120204_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "San Giovanni di Dio Fondi"
+    },
+    "address": {
+      "en": "Via San Magno, 04022 Fondi (LT), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.36176,
+    "lng": 13.41545,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Fondi (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120206",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Sud"
+    },
+    "address": {
+      "en": "Via Appia Lato Napoli, 04023 Formia (LT), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.26041,
+    "lng": 13.61874,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Formia (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120209",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa del Sole Clinica Tommaso Costa"
+    },
+    "address": {
+      "en": "Via G. Paone 58, 04023 Formia (LT), Italy"
+    },
+    "phone": "+39 0771 324901",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.25309,
+    "lng": 13.58899,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Formia (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120215",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Citta di Aprilia"
+    },
+    "address": {
+      "en": "Via delle Palme 25, 04011 Aprilia (LT), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.58766,
+    "lng": 12.64847,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Aprilia (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120216_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale F. Spaziani Frosinone"
+    },
+    "address": {
+      "en": "Via A. Fabi, 03100 Frosinone (FR), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.63843,
+    "lng": 13.32615,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Frosinone (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120226",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Santissima Trinità"
+    },
+    "address": {
+      "en": "Località San Marciano, 03039 Sora (FR), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.72963,
+    "lng": 13.63541,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Sora (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120228",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale S. Scolastica Cassino"
+    },
+    "address": {
+      "en": "Via San Pasquale, 03043 Cassino (FR), Italy"
+    },
+    "phone": "+39 0776 39291",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.50545,
+    "lng": 13.84353,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Cassino (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120026",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Polo Ospedaliero Santo Spirito"
+    },
+    "address": {
+      "en": "Lungotevere in Sassia 1, Roma (RM), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.90066,
+    "lng": 12.46259,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Roma (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120071",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale San Pietro Fatebenefratelli"
+    },
+    "address": {
+      "en": "Via Cassia 600, Roma (RM), Italy"
+    },
+    "phone": "+39 06 33581",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.96359,
+    "lng": 12.45071,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Roma (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120073",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale San Carlo di Nancy"
+    },
+    "address": {
+      "en": "Via Aurelia 275, Roma (RM), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.89763,
+    "lng": 12.43866,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Roma (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120074",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Cristo Re"
+    },
+    "address": {
+      "en": "Via delle Calasanziane 25, Roma (RM), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.91813,
+    "lng": 12.42068,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Roma (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120115",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Santa Famiglia"
+    },
+    "address": {
+      "en": "Via dei Gracchi 134, Roma (RM), Italy"
+    },
+    "phone": "+39 06 328331",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.90905,
+    "lng": 12.46511,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Roma (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120159",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Nuova Villa Claudia"
+    },
+    "address": {
+      "en": "Via Flaminia Nuova 280, Roma (RM), Italy"
+    },
+    "phone": "+39 06 367971",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.95248,
+    "lng": 12.4739,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Roma (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120180",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Aurelia Hospital"
+    },
+    "address": {
+      "en": "Via Aurelia 860, Roma (RM), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.88534,
+    "lng": 12.39961,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Roma (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120285_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio San Filippo Neri"
+    },
+    "address": {
+      "en": "Via Martinotti 20, Roma (RM), Italy"
+    },
+    "phone": "+39 06 33062676",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.94778,
+    "lng": 12.41366,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Roma (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120305",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Fatebenefratelli"
+    },
+    "address": {
+      "en": "Via Ponte Quattro Capi, 39, Roma (RM), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.89091,
+    "lng": 12.47696,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Roma (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120066_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale S. Eugenio"
+    },
+    "address": {
+      "en": "Piazzale dell'Umanesimo 10, Roma (RM), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.82131,
+    "lng": 12.47237,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Roma (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120076",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Madre Giuseppina Vannini"
+    },
+    "address": {
+      "en": "Via Acqua Bullicante 4, Roma (RM), Italy"
+    },
+    "phone": "+39 06 24291255",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.88144,
+    "lng": 12.54333,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Roma (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120157",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Fabia Mater"
+    },
+    "address": {
+      "en": "Via Olevano Romano 25, Roma (RM), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.8742,
+    "lng": 12.50701,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Roma (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120166",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Nuova Itor"
+    },
+    "address": {
+      "en": "Via di Pietralata 162, Roma (RM), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.92749,
+    "lng": 12.52882,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Roma (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120267",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Sandro Pertini"
+    },
+    "address": {
+      "en": "Via Monti Tiburtini 385, Roma (RM), Italy"
+    },
+    "phone": "+39 06 41431",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.92058,
+    "lng": 12.54046,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Roma (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120294",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Policlinico Casilino"
+    },
+    "address": {
+      "en": "Via Casilina 1049, Roma (RM), Italy"
+    },
+    "phone": "+39 06 231881",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.86875,
+    "lng": 12.58959,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Roma (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120061",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale G. B. Grassi"
+    },
+    "address": {
+      "en": "Via G. C. Passeroni, 30, Roma (RM), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.73376,
+    "lng": 12.29524,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Roma (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120113",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Villa Pia"
+    },
+    "address": {
+      "en": "Via B Ramazzini, 93, Roma (RM), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.86799,
+    "lng": 12.45081,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Roma (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120171",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Città di Roma"
+    },
+    "address": {
+      "en": "Via F. Maidalchini 20, Roma (RM), Italy"
+    },
+    "phone": "+39 06 58471",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.87488,
+    "lng": 12.45646,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Roma (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120295",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Policlinico Luigi di Liegro"
+    },
+    "address": {
+      "en": "Via dei Buonvisi, 50, Roma (RM), Italy"
+    },
+    "phone": "+39 06 656565",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.85389,
+    "lng": 12.4237,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Roma (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120045",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale San Paolo"
+    },
+    "address": {
+      "en": "Largo Donatori del Sangue, 00053 Civitavecchia (RM), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 42.09805,
+    "lng": 11.80981,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Civitavecchia (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120053",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale San Giovanni Evangelista"
+    },
+    "address": {
+      "en": "Via Parrozzani N. 3, 00019 Tivoli (RM), Italy"
+    },
+    "phone": "+39 0774 3164332",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.96051,
+    "lng": 12.80239,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Tivoli (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120043",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Anzio-Nettuno"
+    },
+    "address": {
+      "en": "Via Cupa dei Marmi, 00042 Anzio (RM), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.46079,
+    "lng": 12.63653,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Anzio (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120054",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Paolo Colombo Velletri"
+    },
+    "address": {
+      "en": "Via Orti Ginnetti 7, 00049 Velletri (RM), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.68757,
+    "lng": 12.78141,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Velletri (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120292",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale dei Castelli"
+    },
+    "address": {
+      "en": "Via Nettunense Km 11, 5, 00072 Ariccia (RM), Italy"
+    },
+    "phone": "+39 06 93278888",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.67735,
+    "lng": 12.64834,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Ariccia (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120901",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Az. Ospedale San Camillo-Forlanini"
+    },
+    "address": {
+      "en": "Circonvallazione Gianicolense, 87, Roma (RM), Italy"
+    },
+    "phone": "+39 06 58703011",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.86899,
+    "lng": 12.45641,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Roma (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120902_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale San Giovanni"
+    },
+    "address": {
+      "en": "Via dell'Amba Aradam 9, Roma (RM), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.88615,
+    "lng": 12.50222,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Roma (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120905_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Policlinico Universitario A. Gemelli"
+    },
+    "address": {
+      "en": "Largo Agostino Gemelli 8, Roma (RM), Italy"
+    },
+    "phone": "+39 06 30151",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.93176,
+    "lng": 12.42971,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Roma (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120908_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "IFO Istituto Regina Elena"
+    },
+    "address": {
+      "en": "Via Elio Chianesi, Roma (RM), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.80244,
+    "lng": 12.45084,
+    "services": [
+      "Gynecologic Oncology & Inpatient Gynecology (Cancer Center)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian cancer center with inpatient Gynecologic Oncology in Roma (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120915",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Policlinico Universitario Campus Bio Medico"
+    },
+    "address": {
+      "en": "Via Alvaro del Portillo 200, Roma (RM), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.77035,
+    "lng": 12.46978,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Roma (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120919",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Azienda Ospedaliera Sant'Andrea"
+    },
+    "address": {
+      "en": "Via di Grottarossa 1035 1039, Roma (RM), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.98322,
+    "lng": 12.47048,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Roma (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-120920",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Azienda Ospedaliera Univ. Policlinico Tor Vergata"
+    },
+    "address": {
+      "en": "Viale Oxford , 81, Roma (RM), Italy"
+    },
+    "phone": "+39 06 20901",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.85833,
+    "lng": 12.63033,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Roma (Lazio), Italy."
+    }
+  },
+  {
+    "id": "it-moh-130001",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero San Salvatore l'Aquila"
+    },
+    "address": {
+      "en": "Via Vetoio Coppito, 67100 L'Aquila (AQ), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 42.36755,
+    "lng": 13.35067,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in L'Aquila (Abruzzo), Italy."
+    }
+  },
+  {
+    "id": "it-moh-130002",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Sulmona Dell Annunziata"
+    },
+    "address": {
+      "en": "Viale Mazzini, 100, 67039 Sulmona (AQ), Italy"
+    },
+    "phone": "+39 0864 4991",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 42.03865,
+    "lng": 13.93282,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Sulmona (Abruzzo), Italy."
+    }
+  },
+  {
+    "id": "it-moh-130003",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Avezzano S. Filippo e Nicola"
+    },
+    "address": {
+      "en": "Via G. di Vittorio, 67051 Avezzano (AQ), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 42.05195,
+    "lng": 13.41911,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Avezzano (Abruzzo), Italy."
+    }
+  },
+  {
+    "id": "it-moh-130010",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura di Lorenzo"
+    },
+    "address": {
+      "en": "Via Vittorio Veneto, 37, 67051 Avezzano (AQ), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 42.03493,
+    "lng": 13.42763,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Avezzano (Abruzzo), Italy."
+    }
+  },
+  {
+    "id": "it-moh-130012",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura l'Immacolata"
+    },
+    "address": {
+      "en": "Via Santa Cecilia, 6, 67043 Celano (AQ), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 42.08074,
+    "lng": 13.5308,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Celano (Abruzzo), Italy."
+    }
+  },
+  {
+    "id": "it-moh-130026",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Clinicizzato Santissima Annunziata"
+    },
+    "address": {
+      "en": "Via dei Vestini, 66100 Chieti (CH), Italy"
+    },
+    "phone": "+39 0871 3571",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 42.36601,
+    "lng": 14.15272,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Chieti (Abruzzo), Italy."
+    }
+  },
+  {
+    "id": "it-moh-130028",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Lanciano Renzetti"
+    },
+    "address": {
+      "en": "Via del Mare, 66034 Lanciano (CH), Italy"
+    },
+    "phone": "+39 0872 7061",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 42.22995,
+    "lng": 14.39699,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Lanciano (Abruzzo), Italy."
+    }
+  },
+  {
+    "id": "it-moh-130029",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Vasto S. Pio da Pietralcina"
+    },
+    "address": {
+      "en": "Via S. Camillo De Lellis, 66054 Vasto (CH), Italy"
+    },
+    "phone": "+39 0873 3081",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 42.11795,
+    "lng": 14.71025,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Vasto (Abruzzo), Italy."
+    }
+  },
+  {
+    "id": "it-moh-130032",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Ortona G. Bernabeo"
+    },
+    "address": {
+      "en": "Contrada S. Liberata, 66026 Ortona (CH), Italy"
+    },
+    "phone": "+39 085 9171",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 42.35076,
+    "lng": 14.38937,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Ortona (Abruzzo), Italy."
+    }
+  },
+  {
+    "id": "it-moh-130018",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Spirito Santo Pescara"
+    },
+    "address": {
+      "en": "Via Paolini, 47, Pescara (PE), Italy"
+    },
+    "phone": "+39 085 4251",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 42.46386,
+    "lng": 14.19695,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Pescara (Abruzzo), Italy."
+    }
+  },
+  {
+    "id": "it-moh-130019",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero S. Massimo di Penne"
+    },
+    "address": {
+      "en": "Via Battaglione degli Alpini, 1, 65017 Penne (PE), Italy"
+    },
+    "phone": "+39 085 82761",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 42.45928,
+    "lng": 13.92129,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Penne (Abruzzo), Italy."
+    }
+  },
+  {
+    "id": "it-moh-130022",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Pierangeli"
+    },
+    "address": {
+      "en": "Piazza L. Pierangeli, Pescara (PE), Italy"
+    },
+    "phone": "+39 085 42411",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 42.46218,
+    "lng": 14.19925,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Pescara (Abruzzo), Italy."
+    }
+  },
+  {
+    "id": "it-moh-130014",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Mazzini"
+    },
+    "address": {
+      "en": "Piazza Italia, 64100 Teramo (TE), Italy"
+    },
+    "phone": "+39 0861 4291",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 42.66669,
+    "lng": 13.71484,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Teramo (Abruzzo), Italy."
+    }
+  },
+  {
+    "id": "it-moh-130017",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale-Val Vibrata Sant'Omero"
+    },
+    "address": {
+      "en": "Via alla Salara 56, 64027 Sant'Omero (TE), Italy"
+    },
+    "phone": "+39 0861 8881",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 42.79269,
+    "lng": 13.8013,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Sant'Omero (Abruzzo), Italy."
+    }
+  },
+  {
+    "id": "it-moh-140001",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero A. Cardarelli"
+    },
+    "address": {
+      "en": "Via L. Montalbò Contrada Tappino, 86100 Campobasso (CB), Italy"
+    },
+    "phone": "+39 0874 4091",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.54781,
+    "lng": 14.62249,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Campobasso (Molise), Italy."
+    }
+  },
+  {
+    "id": "it-moh-140002",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Plesso Ospedaliero S Timoteo"
+    },
+    "address": {
+      "en": "Viale Padre Pio, 86039 Termoli (CB), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.98841,
+    "lng": 14.99142,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Termoli (Molise), Italy."
+    }
+  },
+  {
+    "id": "it-moh-140003_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Veneziale"
+    },
+    "address": {
+      "en": "Via S. Ippolito N°1, 86170 Isernia (IS), Italy"
+    },
+    "phone": "+39 0965 4421",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.58271,
+    "lng": 14.22205,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Isernia (Molise), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150140",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Ariano Irpino"
+    },
+    "address": {
+      "en": "Corso Vittorio Emanuele, 83031 Ariano Irpino (AV), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.14756,
+    "lng": 15.08316,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Ariano Irpino (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150143",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Pineta Grande Casa di Cura Villa Esther"
+    },
+    "address": {
+      "en": "Via Due Principati 169, 83100 Avellino (AV), Italy"
+    },
+    "phone": "+39 0825 772111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.90644,
+    "lng": 14.79915,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Avellino (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150145",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura S. Rita"
+    },
+    "address": {
+      "en": "Via Appia, 83042 Atripalda (AV), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.91614,
+    "lng": 14.82281,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Atripalda (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150149",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Villa dei Platani"
+    },
+    "address": {
+      "en": "Via Carmelo Errico, 2, 83100 Avellino (AV), Italy"
+    },
+    "phone": "+39 0825 7961",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.91173,
+    "lng": 14.77471,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Avellino (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150032",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Sacro Cuore di Gesù Fatebenefratelli"
+    },
+    "address": {
+      "en": "Viale Principe di Napoli 14/a, 82100 Benevento (BN), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.13608,
+    "lng": 14.77361,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Benevento (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150034",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Nuova Clinica S. Rita"
+    },
+    "address": {
+      "en": "Viale Mellusi, 103, 82100 Benevento (BN), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.1259,
+    "lng": 14.79136,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Benevento (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150010",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero San Rocco"
+    },
+    "address": {
+      "en": "Via Sessa Mignano, 81037 Sessa Aurunca (CE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.22971,
+    "lng": 13.93037,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Sessa Aurunca (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150013",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale San Giuseppe Moscati"
+    },
+    "address": {
+      "en": "Via Gramsci, 81031 Aversa (CE), Italy"
+    },
+    "phone": "+39 081 5001111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.95809,
+    "lng": 14.2093,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Aversa (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150014",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Clinica Sant'Anna"
+    },
+    "address": {
+      "en": "Via Roma 124, 81100 Caserta (CE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.06994,
+    "lng": 14.33633,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Caserta (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150016",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Villa del Sole"
+    },
+    "address": {
+      "en": "Via Naz. Appia , 35, 81100 Caserta (CE), Italy"
+    },
+    "phone": "+39 0823 251111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.07202,
+    "lng": 14.31651,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Caserta (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150017",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Villa Fiorita (Aversa)"
+    },
+    "address": {
+      "en": "Via F. Saporito 24, 81031 Aversa (CE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.97882,
+    "lng": 14.20782,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Aversa (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150018",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura San Paolo"
+    },
+    "address": {
+      "en": "Via Vito di Iasi 29, 81031 Aversa (CE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.96776,
+    "lng": 14.20793,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Aversa (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150019",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Villa Fiorita"
+    },
+    "address": {
+      "en": "Viaappia Km 199 L. Camar, 81043 Capua (CE), Italy"
+    },
+    "phone": "+39 0823 997211",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.11897,
+    "lng": 14.19899,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Capua (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150020",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Clinica San Michele"
+    },
+    "address": {
+      "en": "Via Appia 176, 81024 Maddaloni (CE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.03935,
+    "lng": 14.37473,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Maddaloni (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150021",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Pineta Grande"
+    },
+    "address": {
+      "en": "Via Domitiana Km 30, 81030 Castel Volturno (CE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.01774,
+    "lng": 13.95303,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Castel Volturno (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150023",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Villa dei Pini"
+    },
+    "address": {
+      "en": "Via Matese, 42, 81016 Piedimonte Matese (CE), Italy"
+    },
+    "phone": "+39 0823 786053",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.35368,
+    "lng": 14.36593,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Piedimonte Matese (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150438",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Marcianise"
+    },
+    "address": {
+      "en": "Rione Santella Via Orto dell'Abate, 81025 Marcianise (CE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.02884,
+    "lng": 14.31312,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Marcianise (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150440",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Piedimonte Matese"
+    },
+    "address": {
+      "en": "Via Matese, 81016 Piedimonte Matese (CE), Italy"
+    },
+    "phone": "+39 0823 544111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.35375,
+    "lng": 14.35599,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Piedimonte Matese (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150073",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Ospedale Fatebenefratelli"
+    },
+    "address": {
+      "en": "Via A. Manzoni, 220, Napoli (NA), Italy"
+    },
+    "phone": "+39 081 5981809",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.81542,
+    "lng": 14.19956,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Napoli (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150075",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Ospedale Internazionale"
+    },
+    "address": {
+      "en": "Via Torquato Tasso, 38, Napoli (NA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.83656,
+    "lng": 14.22758,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Napoli (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150092",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Villa delle Querce"
+    },
+    "address": {
+      "en": "Via Battistello Caracciolo, 48, Napoli (NA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.85321,
+    "lng": 14.23569,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Napoli (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150095",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Clinica Mediterranea"
+    },
+    "address": {
+      "en": "Via Orazio, 2, Napoli (NA), Italy"
+    },
+    "phone": "+39 081 7259222",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.82707,
+    "lng": 14.21904,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Napoli (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150099",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Clinica Santa Patrizia"
+    },
+    "address": {
+      "en": "Via Privata Ricci, 19, Napoli (NA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.90006,
+    "lng": 14.25475,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Napoli (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150104",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Villa Cinzia"
+    },
+    "address": {
+      "en": "Via Epomeo, 74/76, Napoli (NA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.84495,
+    "lng": 14.20456,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Napoli (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150109",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Clinica Sanatrix"
+    },
+    "address": {
+      "en": "Via S. Domenico, 31, Napoli (NA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.85101,
+    "lng": 14.24413,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Napoli (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150196",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Fondazione Evangelica Betania"
+    },
+    "address": {
+      "en": "Via Argine 604, Napoli (NA), Italy"
+    },
+    "phone": "+39 081 5912159",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.85893,
+    "lng": 14.33171,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Napoli (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150442",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Ospedale del Mare"
+    },
+    "address": {
+      "en": "Via Enrico Russo, Napoli (NA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.84698,
+    "lng": 14.27181,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Napoli (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150443",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero San Paolo"
+    },
+    "address": {
+      "en": "Via Terracina 219, Napoli (NA), Italy"
+    },
+    "phone": "+39 081 2543410",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.84717,
+    "lng": 14.24697,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Napoli (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150444_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero San Giovanni Bosco"
+    },
+    "address": {
+      "en": "Via Filippo Maria Briganti 255, Napoli (NA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.85409,
+    "lng": 14.25491,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Napoli (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150446_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Capilupi"
+    },
+    "address": {
+      "en": "Via Provinciale Anacapri, 1, 80073 Capri (NA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.5499,
+    "lng": 14.23657,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Capri (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150057",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Civile S. Giovanni di Dio"
+    },
+    "address": {
+      "en": "Via Pirozzi, 66, 80027 Frattamaggiore (NA), Italy"
+    },
+    "phone": "+39 081 8891111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.94816,
+    "lng": 14.27162,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Frattamaggiore (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150058",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale San Giuliano"
+    },
+    "address": {
+      "en": "Via G. B. Basile, 80014 Giugliano in Campania (NA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.92322,
+    "lng": 14.19915,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Giugliano in Campania (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150070",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Rizzoli"
+    },
+    "address": {
+      "en": "Via Fundera, 80076 Lacco Ameno (NA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.75035,
+    "lng": 13.89578,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Lacco Ameno (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150084",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Villa dei Fiori"
+    },
+    "address": {
+      "en": "Corso Italia 157, 80011 Acerra (NA), Italy"
+    },
+    "phone": "+39 081 3190111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.93583,
+    "lng": 14.36769,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Acerra (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150097",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Villa Maione"
+    },
+    "address": {
+      "en": "Via E. Fermi 59, 80010 Villaricca (NA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.91774,
+    "lng": 14.19639,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Villaricca (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150116",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Villa dei Fiori"
+    },
+    "address": {
+      "en": "Corso Italia 110, 80018 Mugnano di Napoli (NA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.91081,
+    "lng": 14.19626,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Mugnano di Napoli (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150189",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Civ. Gaetanina Scotto"
+    },
+    "address": {
+      "en": "Via De Gasperi Loc Cent, 80079 Procida (NA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.74977,
+    "lng": 14.01309,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Procida (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150191",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale S. M. delle Grazie"
+    },
+    "address": {
+      "en": "Via Domitiana Località la Schiana, 80078 Pozzuoli (NA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.84872,
+    "lng": 14.07371,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Pozzuoli (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150082",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura la Madonnina"
+    },
+    "address": {
+      "en": "Via Roma N.29, 80040 San Gennaro Vesuviano (NA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.86023,
+    "lng": 14.52749,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in San Gennaro Vesuviano (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150100",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura N. S. di Lourdes"
+    },
+    "address": {
+      "en": "Via Tullio Boccarusso N.1, 80040 Massa di Somma (NA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.84708,
+    "lng": 14.37259,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Massa di Somma (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150102",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura S. Maria la Bruna"
+    },
+    "address": {
+      "en": "Via Nazionale 627, 80059 Torre del Greco (NA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.7684,
+    "lng": 14.40888,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Torre del Greco (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150105",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Villa Stabia"
+    },
+    "address": {
+      "en": "Viale Europa 77, 80053 Castellammare di Stabia (NA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.70321,
+    "lng": 14.48988,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Castellammare di Stabia (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150108",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Cardiomed"
+    },
+    "address": {
+      "en": "Via San Giovanni Bosco N.3, 80044 Ottaviano (NA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.85226,
+    "lng": 14.4753,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Ottaviano (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150110",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Maria Rosaria"
+    },
+    "address": {
+      "en": "Via Colle S. Bartolomeo 50, 80045 Pompei (NA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.74766,
+    "lng": 14.4951,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Pompei (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150113",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Salute S. Lucia"
+    },
+    "address": {
+      "en": "Via Aielli, 80047 San Giuseppe Vesuviano (NA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.83297,
+    "lng": 14.49982,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in San Giuseppe Vesuviano (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150114",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura A. Grimaldi"
+    },
+    "address": {
+      "en": "Via Marconi 4/10, 80046 San Giorgio a Cremano (NA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.83125,
+    "lng": 14.3317,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in San Giorgio a Cremano (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150117",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Via Pirozzi"
+    },
+    "address": {
+      "en": "Via F. Pirozzi N.20, 80038 Pomigliano d'Arco (NA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.91416,
+    "lng": 14.3857,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Pomigliano d'Arco (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150416_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero San Leonardo"
+    },
+    "address": {
+      "en": "Viale Europa, 80053 Castellammare di Stabia (NA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.70234,
+    "lng": 14.49007,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Castellammare di Stabia (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150417_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero De Luca e Rossano"
+    },
+    "address": {
+      "en": "Via Caccioppoli, 80069 Vico Equense (NA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.6608,
+    "lng": 14.42616,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Vico Equense (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150436_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Nola"
+    },
+    "address": {
+      "en": "Via della Repubblica N.7, 80035 Nola (NA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.84672,
+    "lng": 14.26823,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Nola (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150154_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Umberto I Nocera Inferiore"
+    },
+    "address": {
+      "en": "Via S. Francesco, 84014 Nocera Inferiore (SA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.74508,
+    "lng": 14.65108,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Nocera Inferiore (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150160",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Luigi Curto"
+    },
+    "address": {
+      "en": "Via Luigi Curto, 84035 Polla (SA), Italy"
+    },
+    "phone": "+39 0975 373111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.51781,
+    "lng": 15.50013,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Polla (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150161",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero dell'Immacolata"
+    },
+    "address": {
+      "en": "Via Verdi, 84073 Sapri (SA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.06967,
+    "lng": 15.6179,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Sapri (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150162_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero S. Maria della Speranza Battipaglia"
+    },
+    "address": {
+      "en": "Via Fiorignano, 84091 Battipaglia (SA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.61504,
+    "lng": 14.97265,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Battipaglia (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150163",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Martiri di Villa Malta Sarno"
+    },
+    "address": {
+      "en": "Via Sarno Striano, 84087 Sarno (SA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.8118,
+    "lng": 14.60093,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Sarno (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150165_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Vallo della Lucania"
+    },
+    "address": {
+      "en": "Via F. Cammarota, 84078 Vallo della Lucania (SA), Italy"
+    },
+    "phone": "+39 0974 7111111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.22581,
+    "lng": 15.26248,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Vallo della Lucania (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150167",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Hyppocratica Cdc Villa del Sole"
+    },
+    "address": {
+      "en": "Via Belvedere 31, Salerno (SA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.70015,
+    "lng": 14.77556,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Salerno (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150170",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Istituto Clinico Mediterraneo ICM"
+    },
+    "address": {
+      "en": "Via Gianbattista Vico, 84043 Agropoli (SA), Italy"
+    },
+    "phone": "+39 0974 853116",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.34678,
+    "lng": 14.99075,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Agropoli (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150173",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Privata Salus"
+    },
+    "address": {
+      "en": "Via F. Confalonieri 4, 84091 Battipaglia (SA), Italy"
+    },
+    "phone": "+39 0828 394111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.60569,
+    "lng": 14.99227,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Battipaglia (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150176",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Cobellis"
+    },
+    "address": {
+      "en": "C/da Badia, 84078 Vallo della Lucania (SA), Italy"
+    },
+    "phone": "+39 0974 75888",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.23133,
+    "lng": 15.24285,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Vallo della Lucania (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150177",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Tortorella"
+    },
+    "address": {
+      "en": "Via Nicola Aversano 1, Salerno (SA), Italy"
+    },
+    "phone": "+39 089 2578111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.68132,
+    "lng": 14.76859,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Salerno (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150901",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Azienda Ospedaliera A. Cardarelli"
+    },
+    "address": {
+      "en": "Via A. Cardarelli 9, Napoli (NA), Italy"
+    },
+    "phone": "+39 081 7471111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.86526,
+    "lng": 14.2243,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Napoli (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150904_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Azienda Ospedaliera Ospedali Riuniti Sangiovanni di Dio e Ruggi"
+    },
+    "address": {
+      "en": "S. Leonardo, Salerno (SA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.68203,
+    "lng": 14.76606,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Salerno (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150905_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Azienda Ospedaliera S. G. Moscati"
+    },
+    "address": {
+      "en": "Contrada Amoretta, 83100 Avellino (AV), Italy"
+    },
+    "phone": "+39 0825 203111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.92559,
+    "lng": 14.8,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Avellino (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150906_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Rummo"
+    },
+    "address": {
+      "en": "Via Pacevecchia 53, 82100 Benevento (BN), Italy"
+    },
+    "phone": "+39 0824 57111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.11966,
+    "lng": 14.79632,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Benevento (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150907",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Azienda Ospedaliera di Caserta Sant'Anna e San Sebastiano"
+    },
+    "address": {
+      "en": "Via Palasciano, 81100 Caserta (CE), Italy"
+    },
+    "phone": "+39 0823 232111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.08707,
+    "lng": 14.33369,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Caserta (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150908",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Azienda Ospedaliera Universitaria Luigi Vanvitelli"
+    },
+    "address": {
+      "en": "Via Costantinopoli, 104, Napoli (NA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.85074,
+    "lng": 14.25172,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Napoli (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150909",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Azienda Ospedaliero-Universitaria Federico II di Napoli"
+    },
+    "address": {
+      "en": "Via Sergio Pansini 5, Napoli (NA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.86393,
+    "lng": 14.22124,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Napoli (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-150910",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Istituto Nazionale Tumori Fondazione G. Pascale"
+    },
+    "address": {
+      "en": "Via Mariano Semmola, Napoli (NA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.86304,
+    "lng": 14.22006,
+    "services": [
+      "Gynecologic Oncology & Inpatient Gynecology (Cancer Center)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian cancer center with inpatient Gynecologic Oncology in Napoli (Campania), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160101",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Salus Brindisi"
+    },
+    "address": {
+      "en": "Via Appia, 366, 72100 Brindisi (BR), Italy"
+    },
+    "phone": "+39 0831 581505",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.62902,
+    "lng": 17.924,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Brindisi (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160162",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Francavilla Fontana"
+    },
+    "address": {
+      "en": "Via Monsignor Armando Franco, 72021 Francavilla Fontana (BR), Italy"
+    },
+    "phone": "+39 0831 851111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.53956,
+    "lng": 17.57689,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Francavilla Fontana (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160170_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Perrino Brindisi"
+    },
+    "address": {
+      "en": "Via SS. 7 per Mesagne, 72100 Brindisi (BR), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.62441,
+    "lng": 17.91348,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Brindisi (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160075",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Civile Martina Franca"
+    },
+    "address": {
+      "en": "Piazza San Francesco da Paola, 74015 Martina Franca (TA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.70509,
+    "lng": 17.34341,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Martina Franca (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160111",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Bernardini"
+    },
+    "address": {
+      "en": "Via Scoglio del Tonno, N. 64, Taranto (TA), Italy"
+    },
+    "phone": "+39 099 7728896",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.44031,
+    "lng": 17.26172,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Taranto (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160168",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Castellaneta"
+    },
+    "address": {
+      "en": "Via del Mercato 60, 74011 Castellaneta (TA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.63234,
+    "lng": 16.93473,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Castellaneta (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160172_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale SS Annunziata Taranto"
+    },
+    "address": {
+      "en": "Via Bruno, Taranto (TA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.46444,
+    "lng": 17.24858,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Taranto (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160174_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Andria"
+    },
+    "address": {
+      "en": "Viale Istria 1, 76123 Andria (BT), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.22817,
+    "lng": 16.30446,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Andria (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160177",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Monsignor Dimiccoli"
+    },
+    "address": {
+      "en": "Viale Ippocrate 15, 76121 Barletta (BT), Italy"
+    },
+    "phone": "+39 0883 577111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.31377,
+    "lng": 16.25368,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Barletta (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160178",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Bisceglie"
+    },
+    "address": {
+      "en": "Via G. Bovio 279/a, 76011 Bisceglie (BT), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.24462,
+    "lng": 16.48818,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Bisceglie (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160078",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Regionale Ee Miulli"
+    },
+    "address": {
+      "en": "S. P. 127 Acquaviva Santeramo Km. 4, 100, 70021 Acquaviva delle Fonti (BA), Italy"
+    },
+    "phone": "+39 080 3054111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.86289,
+    "lng": 16.80311,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Acquaviva delle Fonti (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160087",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Santa Maria"
+    },
+    "address": {
+      "en": "Via A. De Ferrariis, 22, Bari (BA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.11987,
+    "lng": 16.87158,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Bari (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160147",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura C. B. H. Mater dei Hospital"
+    },
+    "address": {
+      "en": "Via Hahnemann, 10, Bari (BA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.09771,
+    "lng": 16.88585,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Bari (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160157",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale della Murgia F. Perinei"
+    },
+    "address": {
+      "en": "SS. 96 Km 73, 800, 70022 Altamura (BA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.82031,
+    "lng": 16.46997,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Altamura (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160158_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale San Paolo"
+    },
+    "address": {
+      "en": "Via Caposcardicchio S. N., Bari (BA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.12038,
+    "lng": 16.78648,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Bari (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160158_04",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale San Paolo (plesso Corato)"
+    },
+    "address": {
+      "en": "Via Ruvo, 108, 70033 Corato (BA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.15121,
+    "lng": 16.41779,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Corato (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160159",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Monopoli"
+    },
+    "address": {
+      "en": "Largo Simone Veneziani N. 21, 70043 Monopoli (BA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.94903,
+    "lng": 17.29663,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Monopoli (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160160",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Putignano"
+    },
+    "address": {
+      "en": "Via Cappuccini, 70017 Putignano (BA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.85178,
+    "lng": 17.11698,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Putignano (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160169_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Venere Bari"
+    },
+    "address": {
+      "en": "Via Ospedale di Venere, 1, Bari (BA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.07459,
+    "lng": 16.86986,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Bari (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160047",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Cerignola G. Tatarella"
+    },
+    "address": {
+      "en": "Via Arcangelo Murgolo, 71042 Cerignola (FG), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.27242,
+    "lng": 15.91534,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Cerignola (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160163",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale San Severo Teresa Masselli"
+    },
+    "address": {
+      "en": "Viale 2 Giugno, 71016 San Severo (FG), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.69031,
+    "lng": 15.38489,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in San Severo (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160062",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Galatina S. Caterina Novella"
+    },
+    "address": {
+      "en": "Via Roma, 73013 Galatina (LE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.176,
+    "lng": 18.15845,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Galatina (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160063",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Sacro Cuore di Gesù"
+    },
+    "address": {
+      "en": "Strada Proviale Alezio-Gallipoli, 73014 Gallipoli (LE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.05645,
+    "lng": 18.01511,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Gallipoli (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160080",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Regionale Ee G. Panico"
+    },
+    "address": {
+      "en": "Via San Pio X 4, 73039 Tricase (LE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 39.93618,
+    "lng": 18.35622,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Tricase (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160107",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Prof. Petrucciani"
+    },
+    "address": {
+      "en": "Viale Aldo Moro, 28, 73100 Lecce (LE), Italy"
+    },
+    "phone": "+39 0832 448111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.35557,
+    "lng": 18.19689,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Lecce (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160110",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura San Francesco"
+    },
+    "address": {
+      "en": "Piazza F. Cesari, 4, 73013 Galatina (LE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.17302,
+    "lng": 18.16657,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Galatina (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160166",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Scorrano"
+    },
+    "address": {
+      "en": "Via G. Delli Ponti, 73020 Scorrano (LE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.09676,
+    "lng": 18.30024,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Scorrano (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160171_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Lecce V Fazzi"
+    },
+    "address": {
+      "en": "Piazzetta Muratore, 73100 Lecce (LE), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.32966,
+    "lng": 18.15867,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Lecce (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160901",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Istituto Tumori Giovanni Paolo II"
+    },
+    "address": {
+      "en": "Viale Orazio Flacco N.65, Bari (BA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.10654,
+    "lng": 16.85802,
+    "services": [
+      "Gynecologic Oncology & Inpatient Gynecology (Cancer Center)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian cancer center with inpatient Gynecologic Oncology in Bari (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160905",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa Sollievo della Sofferenza"
+    },
+    "address": {
+      "en": "Viale Cappuccini, 71013 San Giovanni Rotondo (FG), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.70927,
+    "lng": 15.70747,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in San Giovanni Rotondo (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160907_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Consorziale Policlinico Bari"
+    },
+    "address": {
+      "en": "Piazza Giulio Cesare, 11, Bari (BA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.11164,
+    "lng": 16.85904,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Bari (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-160910_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedali Riuniti di Foggia"
+    },
+    "address": {
+      "en": "Viale Luigi Pinto, 1, Foggia (FG), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.45798,
+    "lng": 15.52395,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Foggia (Puglia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-170011_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero"
+    },
+    "address": {
+      "en": "Contrada Cattedra Ambulante, 75100 Matera (MT), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.65437,
+    "lng": 16.61345,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Matera (Basilicata), Italy."
+    }
+  },
+  {
+    "id": "it-moh-170011_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Psa Policoro"
+    },
+    "address": {
+      "en": "Viale Salerno, 2, 75025 Policoro (MT), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.21254,
+    "lng": 16.6674,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Policoro (Basilicata), Italy."
+    }
+  },
+  {
+    "id": "it-moh-170901_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale San Carlo di Potenza"
+    },
+    "address": {
+      "en": "Via Potito Petrone, 85100 Potenza (PZ), Italy"
+    },
+    "phone": "+39 0971 61111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.65205,
+    "lng": 15.80515,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Potenza (Basilicata), Italy."
+    }
+  },
+  {
+    "id": "it-moh-170901_03",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale S. Giovanni di Dio Melfi"
+    },
+    "address": {
+      "en": "Via Foggia, 85025 Melfi (PZ), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.99679,
+    "lng": 15.64147,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Melfi (Basilicata), Italy."
+    }
+  },
+  {
+    "id": "it-moh-170901_04",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale San Pio da Pietrelcina"
+    },
+    "address": {
+      "en": "Via San Pio, 85050 Marsicovetere (PZ), Italy"
+    },
+    "phone": "+39 0975 312111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.36149,
+    "lng": 15.82571,
+    "services": [
+      "Obstetrics & Gynecology (Day Hospital / Day Surgery)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital offering OB/GYN Day Hospital and Day Surgery in Marsicovetere (Basilicata), Italy."
+    }
+  },
+  {
+    "id": "it-moh-170901_05",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale S. Giovanni di Lagonegro"
+    },
+    "address": {
+      "en": "Viale Colombo, 85042 Lagonegro (PZ), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.125,
+    "lng": 15.76304,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Lagonegro (Basilicata), Italy."
+    }
+  },
+  {
+    "id": "it-moh-170910",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "IRCCS Centro di Riferimento Oncologico della Basilicata (CROB)"
+    },
+    "address": {
+      "en": "Via Padre Pio 1, 85028 Rionero in Vulture (PZ), Italy"
+    },
+    "phone": "+39 0972 726111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.93132,
+    "lng": 15.67551,
+    "services": [
+      "Gynecologic Oncology & Inpatient Gynecology (Cancer Center)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian cancer center with inpatient Gynecologic Oncology in Rionero in Vulture (Basilicata), Italy."
+    }
+  },
+  {
+    "id": "it-moh-180003",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Igreco Ospedali Riuniti Ex Sacro Cuore"
+    },
+    "address": {
+      "en": "Corso Luigi Fera, 87100 Cosenza (CS), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 39.30398,
+    "lng": 16.25237,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Cosenza (Calabria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-180006",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Civile Ferrari"
+    },
+    "address": {
+      "en": "Viale del Lavoro, 87012 Castrovillari (CS), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 39.81794,
+    "lng": 16.20995,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Castrovillari (Calabria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-180010_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Corigliano"
+    },
+    "address": {
+      "en": "Viale Rimembranze, 87064 Corigliano-Rossano (CS), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 39.58964,
+    "lng": 16.52119,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Corigliano-Rossano (Calabria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-180012_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Cetraro"
+    },
+    "address": {
+      "en": "Località Testa, 87022 Cetraro (CS), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 39.53076,
+    "lng": 15.91902,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Cetraro (Calabria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-180032",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Civile San Giovanni di Dio"
+    },
+    "address": {
+      "en": "Via Bologna, 88900 Crotone (KR), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 39.07864,
+    "lng": 17.11757,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Crotone (Calabria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-180033",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Lamezia Terme"
+    },
+    "address": {
+      "en": "Via Arturo Perugini 1, 88046 Lamezia Terme (CZ), Italy"
+    },
+    "phone": "+39 0968 2081",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 38.96059,
+    "lng": 16.30238,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Lamezia Terme (Calabria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-180055",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Basso Ionio"
+    },
+    "address": {
+      "en": "Via Don Carlo De Cardona, 88068 Soverato (CZ), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 38.69264,
+    "lng": 16.54496,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Soverato (Calabria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-180034",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Jazzolino"
+    },
+    "address": {
+      "en": "Piazza Fleming, 89900 Vibo Valentia (VV), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 38.67394,
+    "lng": 16.10313,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Vibo Valentia (Calabria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-180059",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Civile Locri"
+    },
+    "address": {
+      "en": "C/da Verga, 89044 Locri (RC), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 38.24272,
+    "lng": 16.23765,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Locri (Calabria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-180061",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero S. Maria degli Ungheresi"
+    },
+    "address": {
+      "en": "Via Montegrappa, 89024 Polistena (RC), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 38.40964,
+    "lng": 16.07631,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Polistena (Calabria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-180062",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Tiberio Evoli Melito P. S."
+    },
+    "address": {
+      "en": "Corso Garibaldi, 89063 Melito di Porto Salvo (RC), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.91804,
+    "lng": 15.7801,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Melito di Porto Salvo (Calabria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-180912_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Annunziata"
+    },
+    "address": {
+      "en": "Via Felice Migliori, 87100 Cosenza (CS), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 39.29417,
+    "lng": 16.24864,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Cosenza (Calabria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-180913_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Pugliese"
+    },
+    "address": {
+      "en": "Viale Pio X, N° 83, 88100 Catanzaro (CZ), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 38.92047,
+    "lng": 16.58287,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Catanzaro (Calabria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-180913_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale De Lellis"
+    },
+    "address": {
+      "en": "Viale Pio X, N° 95, 88100 Catanzaro (CZ), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 38.92374,
+    "lng": 16.57733,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Catanzaro (Calabria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-180915_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Riuniti"
+    },
+    "address": {
+      "en": "Via Giuseppe Melacrino, 21, Reggio di Calabria (RC), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 38.11478,
+    "lng": 15.6581,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Reggio di Calabria (Calabria), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190301",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero S. Giovanni di Dio"
+    },
+    "address": {
+      "en": "C/da Consolida, 92100 Agrigento (AG), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.35714,
+    "lng": 13.60693,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Agrigento (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190302",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Barone Lombardo Canicattì"
+    },
+    "address": {
+      "en": "Viale Giudice Saetta, 92024 Canicattì (AG), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.35289,
+    "lng": 13.83393,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Canicattì (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190303",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero S. Giacomo d'Altopasso Licata"
+    },
+    "address": {
+      "en": "C/da Cannavecchia, 92027 Licata (AG), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.10707,
+    "lng": 13.92512,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Licata (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190305",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Giovanni Paolo II"
+    },
+    "address": {
+      "en": "Via Pompei C. da Seniazza, 92019 Sciacca (AG), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.50611,
+    "lng": 13.10885,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Sciacca (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190503",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Salute Ignazio Attardi"
+    },
+    "address": {
+      "en": "Via Nazionale N. 16, 92020 Santo Stefano Quisquina (AG), Italy"
+    },
+    "phone": "+39 0922 989866",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.63289,
+    "lng": 13.47561,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Santo Stefano Quisquina (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190504",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Sia Casa di Cura S. Anna"
+    },
+    "address": {
+      "en": "Via Porta Aurea, 92100 Agrigento (AG), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.29015,
+    "lng": 13.5855,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Agrigento (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190306",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Sant'Elia (ex AO)"
+    },
+    "address": {
+      "en": "Via Luigi Russo N°6, 93100 Caltanissetta (CL), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.49054,
+    "lng": 14.03105,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Caltanissetta (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190309",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Vittorio Emanuele (ex AO)"
+    },
+    "address": {
+      "en": "Via Palazzi 173, 93012 Gela (CL), Italy"
+    },
+    "phone": "+39 0933 930030",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.07328,
+    "lng": 14.23039,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Gela (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190312",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero S. Marta e S. Venera Acireale"
+    },
+    "address": {
+      "en": "Via Caronia S. N., 95024 Acireale (CT), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.61568,
+    "lng": 15.14323,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Acireale (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190314",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Maria SS. Addolorata Biancavilla"
+    },
+    "address": {
+      "en": "Via Cristoforo Colombo 77, 95033 Biancavilla (CT), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.64655,
+    "lng": 14.8713,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Biancavilla (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190315",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Castiglione Prestianni Bronte"
+    },
+    "address": {
+      "en": "Corso Umberto 406, 95034 Bronte (CT), Italy"
+    },
+    "phone": "+39 095 7746111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.78899,
+    "lng": 14.83623,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Bronte (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190317",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Gravina e S. Pietro Caltagirone"
+    },
+    "address": {
+      "en": "Via Portosalvo 2, 95041 Caltagirone (CT), Italy"
+    },
+    "phone": "+39 0933 39446",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.22199,
+    "lng": 14.5159,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Caltagirone (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190519",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Humanitas Istituto Clinico Catanese"
+    },
+    "address": {
+      "en": "Contrada Cuba, Sp 54, N.11, 95045 Misterbianco (CT), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.48866,
+    "lng": 15.00509,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Misterbianco (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190523",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Gibiino"
+    },
+    "address": {
+      "en": "Viale Odorico da Pordenone 25, Catania (CT), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.52777,
+    "lng": 15.08689,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Catania (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190710",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Prof. E. Falcidia"
+    },
+    "address": {
+      "en": "Viale Odorico da Pordenone 32/34, Catania (CT), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.52755,
+    "lng": 15.0841,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Catania (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190723",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Valsalva"
+    },
+    "address": {
+      "en": "Viale Antoniotto Usodimare, 109, Catania (CT), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.52225,
+    "lng": 15.06483,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Catania (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190725",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Private Hospital Argento"
+    },
+    "address": {
+      "en": "Via Ottavio d'Arcangelo 16, Catania (CT), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.52087,
+    "lng": 15.05955,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Catania (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190726",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Istituto Clinico Vidimura"
+    },
+    "address": {
+      "en": "Piazza Mancini Battaglia N.5, Catania (CT), Italy"
+    },
+    "phone": "+39 095 238111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.53373,
+    "lng": 15.08058,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Catania (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190319",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Umberto I"
+    },
+    "address": {
+      "en": "Contrada Ferrante, 94100 Enna (EN), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.55388,
+    "lng": 14.30197,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Enna (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190320",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero M. Chiello"
+    },
+    "address": {
+      "en": "Contrada Bellia, 94015 Piazza Armerina (EN), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.398,
+    "lng": 14.37809,
+    "services": [
+      "Obstetrics & Gynecology (Day Hospital / Day Surgery)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital offering OB/GYN Day Hospital and Day Surgery in Piazza Armerina (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190322",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Carlo Basilotta"
+    },
+    "address": {
+      "en": "Via S. Giovanni, 94014 Nicosia (EN), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.74479,
+    "lng": 14.38974,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Nicosia (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190325",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero G. Fogliani Milazzo"
+    },
+    "address": {
+      "en": "Villaggio Grazia, 98057 Milazzo (ME), Italy"
+    },
+    "phone": "+39 090 9290111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 38.18868,
+    "lng": 15.25245,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Milazzo (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190326",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero S. Vincenzo Taormina"
+    },
+    "address": {
+      "en": "Contrada Sirina, 98039 Taormina (ME), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.8456,
+    "lng": 15.27933,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Taormina (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190328",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Barone-Romeo Patti"
+    },
+    "address": {
+      "en": "Via Mazzini, 98066 Patti (ME), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 38.14151,
+    "lng": 14.9693,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Patti (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190179",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Fondazione Ist. S. Raffaele Giglio"
+    },
+    "address": {
+      "en": "Contrada Pietrapollastra, 90015 Cefalù (PA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 38.02794,
+    "lng": 14.0125,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Cefalù (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190199",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Buccheri La Ferla Fatebenefratelli"
+    },
+    "address": {
+      "en": "Via M. Marine 197, Palermo (PA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 38.10562,
+    "lng": 13.38509,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Palermo (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190330",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero dei Bianchi Corleone"
+    },
+    "address": {
+      "en": "Via Don G. Colletto, 90034 Corleone (PA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.81661,
+    "lng": 13.29885,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Corleone (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190332",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Civico Partinico"
+    },
+    "address": {
+      "en": "Via Circonvallazione 1, 90047 Partinico (PA), Italy"
+    },
+    "phone": "+39 091 8911111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 38.03751,
+    "lng": 13.11541,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Partinico (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190334",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero S. Cimino Termini Imerese"
+    },
+    "address": {
+      "en": "Via Salvatore Cimino, 90018 Termini Imerese (PA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.98339,
+    "lng": 13.68599,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Termini Imerese (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190335",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero G. F. Ingrassia"
+    },
+    "address": {
+      "en": "Corso Calatafimi, 1002, Palermo (PA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 38.09184,
+    "lng": 13.31267,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Palermo (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190533",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Candela"
+    },
+    "address": {
+      "en": "Via Villareale 54, Palermo (PA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 38.1228,
+    "lng": 13.35543,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Palermo (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190536",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Triolo Zancla"
+    },
+    "address": {
+      "en": "Piazza Fonderia N.23, Palermo (PA), Italy"
+    },
+    "phone": "+39 091 6054111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 38.11949,
+    "lng": 13.36633,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Palermo (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190537",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Serena"
+    },
+    "address": {
+      "en": "Via della Regione Siciliana 1470, Palermo (PA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 38.11626,
+    "lng": 13.32784,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Palermo (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190338",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Giovanni Paolo II° M. P. A."
+    },
+    "address": {
+      "en": "Contrada Cisternazzi Via Tiralongo, 97100 Ragusa (RG), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 36.9051,
+    "lng": 14.68335,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Ragusa (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190340",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Maggiore Modica"
+    },
+    "address": {
+      "en": "Via A. Moro, 97015 Modica (RG), Italy"
+    },
+    "phone": "+39 0932 448111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 36.83926,
+    "lng": 14.76521,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Modica (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190342",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Guzzardi Vittoria"
+    },
+    "address": {
+      "en": "Via Papa Giovanni Xxiii, 97019 Vittoria (RG), Italy"
+    },
+    "phone": "+39 0932 999111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 36.95383,
+    "lng": 14.5457,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Vittoria (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190552",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Clinica del Mediterraneo"
+    },
+    "address": {
+      "en": "Via Ettore Fieramosca, 100, 97100 Ragusa (RG), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 36.91967,
+    "lng": 14.70409,
+    "services": [
+      "Obstetrics & Gynecology (Day Hospital / Day Surgery)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital offering OB/GYN Day Hospital and Day Surgery in Ragusa (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190343",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero di Maria Avola"
+    },
+    "address": {
+      "en": "Contrada Chiusa di Carlo, 96012 Avola (SR), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 36.93592,
+    "lng": 15.17247,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Avola (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190345",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Umberto I (ex Azienda Ospedaliera)"
+    },
+    "address": {
+      "en": "Via Testaferrata 1, 96100 Siracusa (SR), Italy"
+    },
+    "phone": "+39 0931 724111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.07385,
+    "lng": 15.28303,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Siracusa (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190347",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale di Lentini"
+    },
+    "address": {
+      "en": "Contrada Colle Roggio S. P. Lentini-Scordia, 96016 Lentini (SR), Italy"
+    },
+    "phone": "+39 0931 909111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.28494,
+    "lng": 14.98277,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Lentini (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190350",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero B. Nagar Pantelleria"
+    },
+    "address": {
+      "en": "Piazzale Nicolò Almanza, 91017 Pantelleria (TP), Italy"
+    },
+    "phone": "+39 0923 910234",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 36.83473,
+    "lng": 11.94496,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Pantelleria (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190351",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero S. Antonio Abate Trapani"
+    },
+    "address": {
+      "en": "Via Cosenza, 82, 91016 Erice (TP), Italy"
+    },
+    "phone": "+39 0923 809111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 38.02795,
+    "lng": 12.54987,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Erice (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190352",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero V. Emanuele II Castelvetrano"
+    },
+    "address": {
+      "en": "Via Marinella, 5 C/vetrano, 91022 Castelvetrano (TP), Italy"
+    },
+    "phone": "+39 0924 930111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.67418,
+    "lng": 12.79663,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Castelvetrano (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190353",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Paolo Borsellino Marsala"
+    },
+    "address": {
+      "en": "Via Salemi C/da Cardilla, 91025 Marsala (TP), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.79261,
+    "lng": 12.45736,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Marsala (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190354",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Abele Ajello-Mazara D. Vallo"
+    },
+    "address": {
+      "en": "Via Salemi N°175, 91026 Mazara del Vallo (TP), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.6572,
+    "lng": 12.60045,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Mazara del Vallo (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190502",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Sant'Anna"
+    },
+    "address": {
+      "en": "Via Salita Sant'Anna, 34 Erice C. S., 91016 Erice (TP), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 38.02092,
+    "lng": 12.54975,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Erice (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190921",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Azienda Ospedaliera per l'Emergenza Cannizzaro"
+    },
+    "address": {
+      "en": "Via Messina 829, Catania (CT), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.54283,
+    "lng": 15.11682,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Catania (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190922_04",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Nuovo Ospedale Garibaldi Nesima"
+    },
+    "address": {
+      "en": "Via Palermo, 636, Catania (CT), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.5115,
+    "lng": 15.04309,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Catania (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190923_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Gaspare Rodolico"
+    },
+    "address": {
+      "en": "Via Santa Sofia 78, Catania (CT), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.53009,
+    "lng": 15.07033,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Catania (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190923_04",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero S. Marco"
+    },
+    "address": {
+      "en": "Viale Carlo Azeglio Ciampi, Catania (CT), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 37.48003,
+    "lng": 15.04518,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Catania (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190924",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Azienda Ospedaliera Papardo"
+    },
+    "address": {
+      "en": "Contrada Papardo, Messina (ME), Italy"
+    },
+    "phone": "+39 090 3991",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 38.26389,
+    "lng": 15.59693,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Messina (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190925",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Azienda Ospedale Univ. G. Martino"
+    },
+    "address": {
+      "en": "Viale Gazzi, Messina (ME), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 38.16484,
+    "lng": 15.53342,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Messina (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190926_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Villa Sofia"
+    },
+    "address": {
+      "en": "Piazzetta Salerno N. 1, Palermo (PA), Italy"
+    },
+    "phone": "+39 091 7802111",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 38.15471,
+    "lng": 13.33604,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Palermo (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190926_03",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero V. Cervello"
+    },
+    "address": {
+      "en": "Via Trabucco N. 180, Palermo (PA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 38.15494,
+    "lng": 13.3182,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Palermo (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190927_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Civico"
+    },
+    "address": {
+      "en": "Piazza Nicola Leotta, Palermo (PA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 38.10321,
+    "lng": 13.35825,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Palermo (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-190928",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Az. Ospedale Univ. P. Giaccone"
+    },
+    "address": {
+      "en": "Via del Vespro N. 129, Palermo (PA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 38.1047,
+    "lng": 13.36053,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Palermo (Sicilia), Italy."
+    }
+  },
+  {
+    "id": "it-moh-200002",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Ospedale Civile Alghero"
+    },
+    "address": {
+      "en": "Via Don Minzoni, 07041 Alghero (SS), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.57021,
+    "lng": 8.32131,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Alghero (Sardegna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-200013",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Policlinico Sassarese Labor"
+    },
+    "address": {
+      "en": "Viale Italia 11, 07100 Sassari (SS), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.72142,
+    "lng": 8.55811,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Sassari (Sardegna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-200006",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Paolo Dettori Tempio P."
+    },
+    "address": {
+      "en": "Via Grazia Deledda 19, 07029 Tempio Pausania (SS), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.89686,
+    "lng": 9.10273,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Tempio Pausania (Sardegna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-200011",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Paolo Merlo la Maddalena"
+    },
+    "address": {
+      "en": "Via Amm. Magnaghi, 07024 La Maddalena (SS), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 41.21743,
+    "lng": 9.40703,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in La Maddalena (Sardegna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-200012",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Giovanni Paolo II Olbia"
+    },
+    "address": {
+      "en": "Via Bazzoni Sircana, 07026 Olbia (SS), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.91404,
+    "lng": 9.4766,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Olbia (Sardegna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-200057",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Mater Olbia Hospital"
+    },
+    "address": {
+      "en": "Strada Statale 125 Orientale Sarda, 07026 Olbia (SS), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.90099,
+    "lng": 9.54712,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Olbia (Sardegna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-200017",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero San Francesco"
+    },
+    "address": {
+      "en": "Via Mannironi, 08100 Nuoro (NU), Italy"
+    },
+    "phone": "+39 0784 240237",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.32483,
+    "lng": 9.31647,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Nuoro (Sardegna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-200019",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero Nostra Signora della Mercede"
+    },
+    "address": {
+      "en": "Via Giuseppe Pilia, 08045 Lanusei (NU), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 39.87705,
+    "lng": 9.54905,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Lanusei (Sardegna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-200052",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "P. Ospedaliero San Martino Oristano"
+    },
+    "address": {
+      "en": "Via Rockefeller, 09170 Oristano (OR), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 39.89839,
+    "lng": 8.58471,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Oristano (Sardegna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-200034",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero N. S. di Bonaria"
+    },
+    "address": {
+      "en": "Via Roma 1, 09037 San Gavino Monreale (SU), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 39.55777,
+    "lng": 8.79385,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in San Gavino Monreale (Sardegna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-200030",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero CTO"
+    },
+    "address": {
+      "en": "Via Cattaneo, 09016 Iglesias (SU), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 39.31264,
+    "lng": 8.52937,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Iglesias (Sardegna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-200031",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Presidio Ospedaliero SS. Trinità"
+    },
+    "address": {
+      "en": "Via Is Mirrionis, 92, Cagliari (CA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 39.23562,
+    "lng": 9.1085,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Cagliari (Sardegna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-200040",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura S. Anna"
+    },
+    "address": {
+      "en": "Via la Vega 9, Cagliari (CA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 39.22599,
+    "lng": 9.11721,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Cagliari (Sardegna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-200044",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Casa di Cura Villa Elena"
+    },
+    "address": {
+      "en": "Via Dante 133, Cagliari (CA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 39.22639,
+    "lng": 9.12559,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Cagliari (Sardegna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-200045",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Nuova Casa di Cura"
+    },
+    "address": {
+      "en": "Piazza Virgilio Loi, 1, 09033 Decimomannu (CA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 39.31129,
+    "lng": 8.97577,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Decimomannu (Sardegna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-200056",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Kinetika Sardegna"
+    },
+    "address": {
+      "en": "Viale Marconi 160, 09045 Quartu Sant'Elena (CA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 39.24179,
+    "lng": 9.1755,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "SSN-Accredited Private Hospital (Casa di Cura Accreditata)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Quartu Sant'Elena (Sardegna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-200060",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "P. o Microcitemico A. Cao"
+    },
+    "address": {
+      "en": "Via Jenner, Cagliari (CA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 39.24674,
+    "lng": 9.11352,
+    "services": [
+      "Obstetrics & Gynecology (Day Hospital / Day Surgery)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital offering OB/GYN Day Hospital and Day Surgery in Cagliari (Sardegna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-200904_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Stabilimento San Michele"
+    },
+    "address": {
+      "en": "Piazzale A. Ricchi N. 1, Cagliari (CA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 39.24945,
+    "lng": 9.10911,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatology & Newborn Care",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with Neonatology in Cagliari (Sardegna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-200904_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Stabilimento A. Businco"
+    },
+    "address": {
+      "en": "Via Jenner, Cagliari (CA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 39.24577,
+    "lng": 9.11432,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology in Cagliari (Sardegna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-200905_01",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Azienda Ospedaliero-Universitaria di Sassari (Cliniche di San Pietro)"
+    },
+    "address": {
+      "en": "Viale San Pietro, 43, 07100 Sassari (SS), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 40.7215,
+    "lng": 8.55354,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Sassari (Sardegna), Italy."
+    }
+  },
+  {
+    "id": "it-moh-200906_02",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Policlinico Universitario Duilio Casula (Monserrato)"
+    },
+    "address": {
+      "en": "SS 554 Km 4, 500 Policlinico Monserrato, Cagliari (CA), Italy"
+    },
+    "phone": "",
+    "hotline": "112 / 118 (Emergency) | 1522 (24/7 Anti-Violence Helpline)",
+    "lat": 39.27152,
+    "lng": 9.12657,
+    "services": [
+      "Obstetrics & Gynecology (Inpatient Maternity & Women's Care)",
+      "Neonatal Intensive Care Unit (NICU / Terapia Intensiva Neonatale)",
+      "Public SSN Hospital (Ministero della Salute)",
+      "Call ahead to confirm hours, appointments, and emergency services."
+    ],
+    "description": {
+      "en": "Licensed Italian hospital with Obstetrics & Gynecology with NICU in Cagliari (Sardegna), Italy."
     }
   }
 ];

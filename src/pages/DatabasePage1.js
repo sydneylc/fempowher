@@ -290,10 +290,17 @@ export default function DatabasePage1({
     setOpenSection((prev) => ({ ...prev, [key]: !prev[key] }));
   };
 
-  const getCentersForNation = (nation, isSafeHaven) => {
+  const getCentersForNation = (nation, kind) => {
     const aliases = NATION_MATCH_ALIASES[nation] || [nation.toLowerCase()];
     return allCenters.filter((c) => {
-      if ((c.type === 'safe-haven') !== isSafeHaven) return false;
+      const cType = String(c.type || '').trim().toLowerCase();
+      if (kind === 'safe-haven') {
+        if (cType !== 'safe-haven') return false;
+      } else if (kind === 'clinic') {
+        if (cType !== 'clinic') return false;
+      } else {
+        if (cType === 'safe-haven' || cType === 'clinic') return false;
+      }
       const reg = `${c.regionDistrict || ''} ${c.address?.en || ''}`.toLowerCase();
       return aliases.some((al) => reg.includes(al));
     });
@@ -463,9 +470,12 @@ export default function DatabasePage1({
         };
 
         const hospKey = `${nation}-hosp`;
+        const clinicKey = `${nation}-clinic`;
         const safeKey = `${nation}-safe`;
         const isHospOpen = !!openSection[hospKey];
+        const isClinicOpen = !!openSection[clinicKey];
         const isSafeOpen = !!openSection[safeKey];
+        const nationClinics = getCentersForNation(nation, 'clinic');
 
         return h(
           'div',
@@ -504,7 +514,24 @@ export default function DatabasePage1({
               h(
                 'div',
                 { className: 'w-full space-y-3 py-2' },
-                getCentersForNation(nation, false).map(renderFacilityCard)
+                getCentersForNation(nation, 'hospital').map(renderFacilityCard)
+              ),
+            nationClinics.length > 0 &&
+              h(
+                'h3',
+                {
+                  onClick: () => toggleSection(clinicKey),
+                  className: 'text-lg sm:text-xl font-bold tracking-wide underline',
+                  style: subHeadingStyle
+                },
+                'Clinics & Healthcare Centers'
+              ),
+            nationClinics.length > 0 &&
+              isClinicOpen &&
+              h(
+                'div',
+                { className: 'w-full space-y-3 py-2' },
+                nationClinics.map(renderFacilityCard)
               ),
             h(
               'h3',
@@ -519,7 +546,7 @@ export default function DatabasePage1({
               h(
                 'div',
                 { className: 'w-full space-y-3 py-2' },
-                getCentersForNation(nation, true).map(renderFacilityCard)
+                getCentersForNation(nation, 'safe-haven').map(renderFacilityCard)
               )
           )
         );

@@ -374,7 +374,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "City Medical College & Hospital, Gazipur"
+      "en": "City Medical College & Hospital (Gazipur)"
     },
     "address": {
       "en": "Dhaka - Tangail Highway, Gazipur Sadar, Gazipur District, Dhaka Division, Bangladesh"
@@ -1317,7 +1317,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Rajshahi Medical College Hospital,Rajshahi"
+      "en": "Rajshahi Medical College Hospital"
     },
     "address": {
       "en": "Paba, Rajshahi, Bangladesh"
@@ -1386,7 +1386,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Barind Medical College & Hospital, Rajshahi"
+      "en": "Barind Medical College & Hospital"
     },
     "address": {
       "en": "Paba, Rajshahi, Bangladesh"
@@ -1432,7 +1432,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "M.A.G Osmani Medical College Hospital, Sylhet"
+      "en": "M.A.G. Osmani Medical College Hospital"
     },
     "address": {
       "en": "Sylhet Sadar, Sylhet, Bangladesh"
@@ -1478,7 +1478,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Islami Bank Medical College & Hospital, Rajshahi"
+      "en": "Islami Bank Medical College & Hospital"
     },
     "address": {
       "en": "Paba, Rajshahi, Bangladesh"
@@ -1547,10 +1547,10 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "United Medical College Hospital (Madani Ave, Badda)"
+      "en": "United Medical College Hospital"
     },
     "address": {
-      "en": "Dhaka, Bangladesh"
+      "en": "Madani Ave, Badda, Dhaka, Bangladesh"
     },
     "phone": "",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
@@ -1871,7 +1871,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Bogura Medical College Hospital, Hospital"
+      "en": "Bogura Medical College Hospital"
     },
     "address": {
       "en": "Sajahanpur, Bogra District, Rajshahi Division, Bangladesh"
@@ -1890,34 +1890,11 @@ export const BANGLADESH_CENTERS = [
     }
   },
   {
-    "id": "bd-osm-node_12215828817",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Homeopathy Medical College Hospital, College"
-    },
-    "address": {
-      "en": "Mymensing Sadar, Mymenshing District, Dhaka Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 24.75222,
-    "lng": 90.4058,
-    "services": [
-      "Medical College Hospital (Obstetrics & Gynecology)",
-      "Emergency Obstetric & Newborn Care (CEmONC) & Inpatient Maternity",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Mymenshing, Bangladesh."
-    }
-  },
-  {
     "id": "bd-osm-node_13015354399",
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "FMSS Medical College & Hospital LTD., Hospital"
+      "en": "FMSS Medical College & Hospital"
     },
     "address": {
       "en": "Palashbari, Gaibandha District, Rangpur Division, Bangladesh"
@@ -1986,7 +1963,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Genome Medical College & Hospital Ltd., Hospital"
+      "en": "Genome Medical College & Hospital"
     },
     "address": {
       "en": "Sherpur Sadar, Sherpur District, Dhaka Division, Bangladesh"
@@ -2032,7 +2009,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Begum Rokeya Medical College & Hospital, Hospital"
+      "en": "Begum Rokeya Medical College & Hospital"
     },
     "address": {
       "en": "Pirgacha, Rangpur, Bangladesh"
@@ -2212,29 +2189,6 @@ export const BANGLADESH_CENTERS = [
     }
   },
   {
-    "id": "bd-osm-way_1267365759",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Satkhira Medical College Quater"
-    },
-    "address": {
-      "en": "Satkhira - Kaliganj Highway, Satkhira Sadar, Satkhira District, Khulna Division, Bangladesh"
-    },
-    "phone": "+880 1918-165786",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 22.68671,
-    "lng": 89.05038,
-    "services": [
-      "Medical College Hospital (Obstetrics & Gynecology)",
-      "Emergency Obstetric & Newborn Care (CEmONC) & Inpatient Maternity",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Satkhira, Bangladesh."
-    }
-  },
-  {
     "id": "bd-osm-way_448555600",
     "type": "hospital",
     "offersObgyn": true,
@@ -2278,52 +2232,6 @@ export const BANGLADESH_CENTERS = [
     ],
     "description": {
       "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-osm-way_534501015",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Dhaka International Diploma Medical College"
-    },
-    "address": {
-      "en": "Dhaka, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 23.701,
-    "lng": 90.43509,
-    "services": [
-      "Medical College Hospital (Obstetrics & Gynecology)",
-      "Emergency Obstetric & Newborn Care (CEmONC) & Inpatient Maternity",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-osm-way_694581151",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Sadar Hospital Road"
-    },
-    "address": {
-      "en": "Laxmipur Sadar, Laxmipur District, Chittagong Division, Bangladesh"
-    },
-    "phone": "+880 1711-207908",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 22.93392,
-    "lng": 90.8324,
-    "services": [
-      "Public District / Sadar General Hospital (Obstetrics & Gynecology)",
-      "Emergency Obstetric & Newborn Care (CEmONC) & Maternity Ward",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Public District / Sadar General Hospital offering maternity and OB/GYN care in Laxmipur, Bangladesh."
     }
   },
   {
@@ -2902,52 +2810,6 @@ export const BANGLADESH_CENTERS = [
     }
   },
   {
-    "id": "bd-osm-way_350100681",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Netrokona Sadar Hospital Road"
-    },
-    "address": {
-      "en": "Netrok Sadar, Netrokona District, Dhaka Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 24.86839,
-    "lng": 90.74543,
-    "services": [
-      "Public District / Sadar General Hospital (Obstetrics & Gynecology)",
-      "Emergency Obstetric & Newborn Care (CEmONC) & Maternity Ward",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Public District / Sadar General Hospital offering maternity and OB/GYN care in Netrokona, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-osm-way_481572754",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Rathkhola Sadar Hospital Road"
-    },
-    "address": {
-      "en": "Gazipur Sadar, Gazipur District, Dhaka Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 23.99764,
-    "lng": 90.42448,
-    "services": [
-      "Public District / Sadar General Hospital (Obstetrics & Gynecology)",
-      "Emergency Obstetric & Newborn Care (CEmONC) & Maternity Ward",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Public District / Sadar General Hospital offering maternity and OB/GYN care in Gazipur, Bangladesh."
-    }
-  },
-  {
     "id": "bd-osm-way_591516932",
     "type": "hospital",
     "offersObgyn": true,
@@ -2971,34 +2833,11 @@ export const BANGLADESH_CENTERS = [
     }
   },
   {
-    "id": "bd-osm-way_1043311624",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Gaibandha General Hospital pond"
-    },
-    "address": {
-      "en": "Gaibandha Sadar, Gaibandha District, Rangpur Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 25.32615,
-    "lng": 89.53735,
-    "services": [
-      "General Hospital (Obstetrics & Gynecology)",
-      "Inpatient Maternity & Women's Care",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "General hospital providing inpatient maternity and OB/GYN care in Gaibandha, Bangladesh."
-    }
-  },
-  {
     "id": "bd-osm-way_539383469",
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Adhunik Sadar Hospital, Panchagarh"
+      "en": "Panchagarh Adhunik Sadar Hospital"
     },
     "address": {
       "en": "Panchagarh Sadar, Panchagargh District, Rangpur Division, Bangladesh"
@@ -3044,7 +2883,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "250-Bed District Sadar Hospital, Natore"
+      "en": "250-Bed District Sadar Hospital (Natore)"
     },
     "address": {
       "en": "Natore Sadar, Natore District, Rajshahi Division, Bangladesh"
@@ -3175,75 +3014,6 @@ export const BANGLADESH_CENTERS = [
     ],
     "description": {
       "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Sylhet, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-osm-node_12141862178",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Gazipur Paramedical College"
-    },
-    "address": {
-      "en": "Gazipur Sadar, Gazipur District, Dhaka Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 23.99402,
-    "lng": 90.38265,
-    "services": [
-      "Medical College Hospital (Obstetrics & Gynecology)",
-      "Emergency Obstetric & Newborn Care (CEmONC) & Inpatient Maternity",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Gazipur, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-osm-node_11958223625",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Thakurgaon Homoeopathic Medical College"
-    },
-    "address": {
-      "en": "Thakurgaon Sadar, Thakurgaon District, Rangpur Division, Bangladesh"
-    },
-    "phone": "+880 1762-614383",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 26.02986,
-    "lng": 88.49664,
-    "services": [
-      "Medical College Hospital (Obstetrics & Gynecology)",
-      "Emergency Obstetric & Newborn Care (CEmONC) & Inpatient Maternity",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Thakurgaon, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-osm-node_12538935968",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Manikganj homeopathy Medical College, College"
-    },
-    "address": {
-      "en": "Manikganj Sadar, Manikganj District, Dhaka Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 23.85217,
-    "lng": 89.99925,
-    "services": [
-      "Medical College Hospital (Obstetrics & Gynecology)",
-      "Emergency Obstetric & Newborn Care (CEmONC) & Inpatient Maternity",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Manikganj, Bangladesh."
     }
   },
   {
@@ -4056,23 +3826,26 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "BIRDEM General Hospital 2"
+      "en": "BIRDEM General Hospital-2 (Child & Mother)"
     },
     "address": {
-      "en": "Dhaka, Bangladesh"
+      "en": "1/A Segun Bagicha Rd, Segunbagicha, Dhaka 1000, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 2-41050710",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.73171,
     "lng": 90.40611,
     "services": [
-      "General Hospital (Obstetrics & Gynecology)",
-      "Inpatient Maternity & Women's Care",
-      "Call ahead to confirm hours, appointments, and emergency services."
+      "Dedicated Maternity & Child Hospital (~150 Beds)",
+      "Obstetrics, Gynecology, Neonatology & Fertility Care (CARE)",
+      "Special Care Baby Unit (SCABU) & Pediatric ICU",
+      "Specialized Gestational & Pre-Existing Diabetes Pregnancy Care",
+      "Open 24 hours"
     ],
     "description": {
-      "en": "General hospital providing inpatient maternity and OB/GYN care in Dhaka, Bangladesh."
-    }
+      "en": "Dedicated Child & Mother maternity hospital (~150 beds) in Segunbagicha, Dhaka offering OB/GYN, neonatology, fertility care (CARE), Special Care Baby Unit (SCABU), Pediatric ICU, and specialized gestational and pre-existing diabetes pregnancy care."
+    },
+    "openHours": "Open 24 hours"
   },
   {
     "id": "bd-osm-node_4388781962",
@@ -4263,7 +4036,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "100 Bed Hospital, Hospital"
+      "en": "100 Bed Hospital"
     },
     "address": {
       "en": "Saidpur, Nilphamari District, Rangpur Division, Bangladesh"
@@ -4654,7 +4427,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Maa general Hospital, Hospital"
+      "en": "Maa General Hospital"
     },
     "address": {
       "en": "Ullapara, Sirajganj District, Rajshahi Division, Bangladesh"
@@ -4677,7 +4450,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "CMC General Hospital, Hospital"
+      "en": "CMC General Hospital"
     },
     "address": {
       "en": "Bogra Sadar, Bogra District, Rajshahi Division, Bangladesh"
@@ -4723,7 +4496,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Asia General Hospital, Hospital"
+      "en": "Asia General Hospital"
     },
     "address": {
       "en": "Gazipur Sadar, Gazipur District, Dhaka Division, Bangladesh"
@@ -4746,7 +4519,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Apon general Hospital, Hospital"
+      "en": "Apon General Hospital"
     },
     "address": {
       "en": "Dhamrai, Dhaka, Bangladesh"
@@ -4769,7 +4542,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Alif General Hospital, Hospital"
+      "en": "Alif General Hospital"
     },
     "address": {
       "en": "Bogra Sadar, Bogra District, Rajshahi Division, Bangladesh"
@@ -4792,7 +4565,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Elma General Hospital, Hospital"
+      "en": "Elma General Hospital"
     },
     "address": {
       "en": "Gangachara, Rangpur, Bangladesh"
@@ -4815,7 +4588,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "A. R General Hospital, Hospital"
+      "en": "A. R General Hospital"
     },
     "address": {
       "en": "Nilphamari Sadar, Nilphamari District, Rangpur Division, Bangladesh"
@@ -4861,7 +4634,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Radia General Hospital, Hospital"
+      "en": "Radia General Hospital"
     },
     "address": {
       "en": "Shibganj, Bogra District, Rajshahi Division, Bangladesh"
@@ -4884,7 +4657,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Asian General Hospital, Hospital"
+      "en": "Asian General Hospital"
     },
     "address": {
       "en": "Gangachara, Rangpur, Bangladesh"
@@ -4976,7 +4749,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Rokeya General Hospital, Hospital"
+      "en": "Rokeya General Hospital"
     },
     "address": {
       "en": "Gazipur Sadar, Gazipur District, Dhaka Division, Bangladesh"
@@ -4999,7 +4772,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Uttara General Hospital, Hospital"
+      "en": "Uttara General Hospital"
     },
     "address": {
       "en": "Sherpur Sadar, Sherpur District, Dhaka Division, Bangladesh"
@@ -5022,7 +4795,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Debiganj Sadar Hospital, Hospital"
+      "en": "Debiganj Sadar Hospital"
     },
     "address": {
       "en": "Domar, Nilphamari District, Rangpur Division, Bangladesh"
@@ -5045,7 +4818,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "B Four General Hospital, Hospital"
+      "en": "B Four General Hospital"
     },
     "address": {
       "en": "Boda, Panchagargh District, Rangpur Division, Bangladesh"
@@ -5068,7 +4841,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Remedy General Hospital, Hospital"
+      "en": "Remedy General Hospital"
     },
     "address": {
       "en": "Gazipur Sadar, Gazipur District, Dhaka Division, Bangladesh"
@@ -5114,7 +4887,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Pacific General Hospital, Hospital"
+      "en": "Pacific General Hospital"
     },
     "address": {
       "en": "Gazipur Sadar, Gazipur District, Dhaka Division, Bangladesh"
@@ -5137,7 +4910,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Doctors General Hospital, Hospital"
+      "en": "Doctors General Hospital"
     },
     "address": {
       "en": "Sherpur Sadar, Sherpur District, Dhaka Division, Bangladesh"
@@ -5160,7 +4933,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Upashom General Hospital, Hospital"
+      "en": "Upashom General Hospital"
     },
     "address": {
       "en": "Sherpur Sadar, Sherpur District, Dhaka Division, Bangladesh"
@@ -5229,7 +5002,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "National General Hospital, Hospital"
+      "en": "National General Hospital"
     },
     "address": {
       "en": "Manikganj Sadar, Manikganj District, Dhaka Division, Bangladesh"
@@ -5252,7 +5025,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "New Life General Hospital, Hospital"
+      "en": "New Life General Hospital"
     },
     "address": {
       "en": "Beanibazar, Sylhet, Bangladesh"
@@ -5298,7 +5071,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Life Line General Hospital, Hospital"
+      "en": "Life Line General Hospital"
     },
     "address": {
       "en": "Sherpur, Bogra District, Rajshahi Division, Bangladesh"
@@ -5321,7 +5094,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Hemayetpur General Hospital, Hospital"
+      "en": "Hemayetpur General Hospital"
     },
     "address": {
       "en": "Singarir, Manikganj District, Dhaka Division, Bangladesh"
@@ -5344,7 +5117,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "New Shafipur General Hospital, Hospital"
+      "en": "New Shafipur General Hospital"
     },
     "address": {
       "en": "Gazipur Sadar, Gazipur District, Dhaka Division, Bangladesh"
@@ -5367,7 +5140,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Goni General Hospital, Private Hospital"
+      "en": "Goni General Hospital"
     },
     "address": {
       "en": "Dhamrai, Dhaka, Bangladesh"
@@ -5390,7 +5163,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Charhamkuria General Hospital, Hospital"
+      "en": "Charhamkuria General Hospital"
     },
     "address": {
       "en": "Tarash, Sirajganj District, Rajshahi Division, Bangladesh"
@@ -5413,7 +5186,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Cant. General Hospital bogura, Hospital"
+      "en": "Cantonment General Hospital (Bogura)"
     },
     "address": {
       "en": "Sajahanpur, Bogra District, Rajshahi Division, Bangladesh"
@@ -5436,7 +5209,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Makbul Hosen General Hospital, Hospital"
+      "en": "Makbul Hosen General Hospital"
     },
     "address": {
       "en": "Pirgacha, Rangpur, Bangladesh"
@@ -5459,7 +5232,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Tahmina General Hospital, Private Hospital"
+      "en": "Tahmina General Hospital"
     },
     "address": {
       "en": "Bhaluka, Mymenshing District, Dhaka Division, Bangladesh"
@@ -5482,7 +5255,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "LABZONE GENERAL HOSPITAL, General Hospital"
+      "en": "Labzone General Hospital"
     },
     "address": {
       "en": "Saidpur, Nilphamari District, Rangpur Division, Bangladesh"
@@ -5505,7 +5278,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Mother and Child General Hospital, Hospital"
+      "en": "Mother and Child General Hospital"
     },
     "address": {
       "en": "Gazipur Sadar, Gazipur District, Dhaka Division, Bangladesh"
@@ -5528,7 +5301,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Ibrahim General Hospital, Specialized Hospital"
+      "en": "Ibrahim General Hospital"
     },
     "address": {
       "en": "Singarir, Manikganj District, Dhaka Division, Bangladesh"
@@ -5551,10 +5324,10 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Equria General Hospital, Dhaka - Mawa Hwy, Dhaka"
+      "en": "Equria General Hospital"
     },
     "address": {
-      "en": "Serajdik, Munshiganj District, Dhaka Division, Bangladesh"
+      "en": "Dhaka-Mawa Hwy, Equria, Keraniganj, Dhaka, Bangladesh"
     },
     "phone": "",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
@@ -5574,10 +5347,10 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Module General Hospital, Poribagh Rd Number 2, Dhaka"
+      "en": "Module General Hospital"
     },
     "address": {
-      "en": "Dhaka, Bangladesh"
+      "en": "Poribagh Rd No. 2, Dhaka, Bangladesh"
     },
     "phone": "",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
@@ -5597,10 +5370,10 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Shodesh General Hospital, Dhaka - Mawa Hwy, Kalakandi"
+      "en": "Shodesh General Hospital"
     },
     "address": {
-      "en": "Serajdik, Munshiganj District, Dhaka Division, Bangladesh"
+      "en": "Dhaka-Mawa Hwy, Kalakandi, Munshiganj, Bangladesh"
     },
     "phone": "",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
@@ -5620,10 +5393,10 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Cosmos General Hospital, Bazar Road, Gopalpur, Natore"
+      "en": "Cosmos General Hospital"
     },
     "address": {
-      "en": "Lalpur, Natore District, Rajshahi Division, Bangladesh"
+      "en": "Bazar Road, Gopalpur, Lalpur, Natore, Bangladesh"
     },
     "phone": "",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
@@ -5643,10 +5416,10 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Medi Bangla General Hospital, Hospital, New Road, Dhaka"
+      "en": "Medi Bangla General Hospital"
     },
     "address": {
-      "en": "Dhaka, Bangladesh"
+      "en": "New Road, Dhaka, Bangladesh"
     },
     "phone": "",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
@@ -5666,10 +5439,10 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Dhaka Mohanagar General Hospital, Babubazar Bridge, Dhaka"
+      "en": "Dhaka Mohanagar General Hospital"
     },
     "address": {
-      "en": "Dhaka, Bangladesh"
+      "en": "Babubazar Bridge, Dhaka, Bangladesh"
     },
     "phone": "",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
@@ -5686,10 +5459,10 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-osm-node_12407022554",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
-      "en": "Ghatail Digital Clinic And Narsing Home, General Hospital"
+      "en": "Ghatail Digital Clinic and Nursing Home"
     },
     "address": {
       "en": "Tangail District, Dhaka Division, Bangladesh"
@@ -5712,7 +5485,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Ma o Shishu General Hospital and Diabetes Center, Hospital"
+      "en": "Ma o Shishu General Hospital and Diabetes Center"
     },
     "address": {
       "en": "Kalihati, Tangail District, Dhaka Division, Bangladesh"
@@ -5735,7 +5508,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "National Healthcare Network, Ibrahim General Hospital, Hospital"
+      "en": "National Healthcare Network Ibrahim General Hospital"
     },
     "address": {
       "en": "Dhaka, Bangladesh"
@@ -5758,10 +5531,10 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Basumoti General Hospital, General Hospital, Dhaka - Mawa Hwy, Dhaka"
+      "en": "Basumoti General Hospital"
     },
     "address": {
-      "en": "Serajdik, Munshiganj District, Dhaka Division, Bangladesh"
+      "en": "Dhaka-Mawa Hwy, Munshiganj, Bangladesh"
     },
     "phone": "",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
@@ -5781,10 +5554,10 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Baraiyarhat General Hospital,Dhaka-Chittagong Hwy, Baraiyarhat, Chittagong"
+      "en": "Baraiyarhat General Hospital"
     },
     "address": {
-      "en": "Chhagalniya, Feni District, Chittagong Division, Bangladesh"
+      "en": "Dhaka-Chittagong Hwy, Baraiyarhat, Chattogram, Bangladesh"
     },
     "phone": "",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
@@ -5804,10 +5577,10 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Chottogram Daiabetic General Hospital, Oxyzen, Rangamati-Khagrachari Highway, Chattogram"
+      "en": "Chattogram Diabetic General Hospital"
     },
     "address": {
-      "en": "Chattogram, Bangladesh"
+      "en": "Oxygen, Rangamati-Khagrachari Hwy, Chattogram, Bangladesh"
     },
     "phone": "+880 1554-303477",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
@@ -5896,10 +5669,10 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "BAVS Maternity Hospital,Mirpur"
+      "en": "BAVS Maternity Hospital"
     },
     "address": {
-      "en": "Dhaka, Bangladesh"
+      "en": "Mirpur, Dhaka, Bangladesh"
     },
     "phone": "",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
@@ -5965,10 +5738,10 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "VDC Mother and Child Hospital, Mirsharai, Chittagong"
+      "en": "VDC Mother and Child Hospital"
     },
     "address": {
-      "en": "Chittagong, Bangladesh"
+      "en": "Mirsharai, Chattogram, Bangladesh"
     },
     "phone": "",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
@@ -5988,10 +5761,10 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Maternity Care Hospital, Keen Chips Factory, Dhaka - Chittagong Hwy, Sitakund, Chittagong"
+      "en": "Maternity Care Hospital (Sitakunda)"
     },
     "address": {
-      "en": "Sitakunda, Chittagong, Bangladesh"
+      "en": "Dhaka-Chittagong Hwy (near Keen Chips Factory), Sitakunda, Chattogram, Bangladesh"
     },
     "phone": "",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
@@ -6031,10 +5804,10 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-osm-node_4432181553",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
-      "en": "Brac Maternity Centre"
+      "en": "BRAC Maternity Centre"
     },
     "address": {
       "en": "Dhaka, Bangladesh"
@@ -6054,10 +5827,10 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-osm-node_5622157048",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
-      "en": "Brac Maternity Center"
+      "en": "BRAC Maternity Center"
     },
     "address": {
       "en": "Al Madina Masjid Road, Block-Ga, Unit-1, South, Dhaka, Bangladesh"
@@ -6077,10 +5850,10 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-osm-node_12105976641",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
-      "en": "Brac Maternity Centre"
+      "en": "BRAC Maternity Centre"
     },
     "address": {
       "en": "Gazipur Sadar, Gazipur District, Dhaka Division, Bangladesh"
@@ -6100,10 +5873,10 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-osm-node_12595550435",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
-      "en": "MCWC Tangail, Hospital"
+      "en": "MCWC Tangail"
     },
     "address": {
       "en": "Tangail Sadar, Tangail District, Dhaka Division, Bangladesh"
@@ -6123,10 +5896,10 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-osm-node_12830097349",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
-      "en": "MCWC Sherpur, Hospital"
+      "en": "MCWC Sherpur"
     },
     "address": {
       "en": "Sherpur Sadar, Sherpur District, Dhaka Division, Bangladesh"
@@ -6192,10 +5965,10 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-osm-node_13037236274",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
-      "en": "Nagar Matrisadan, Hospital"
+      "en": "Nagar Matrisadan"
     },
     "address": {
       "en": "Pirganj, Rangpur, Bangladesh"
@@ -6264,7 +6037,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Matri Sodon Hospital, Hospital"
+      "en": "Matri Sodon Hospital"
     },
     "address": {
       "en": "Sherpur Sadar, Sherpur District, Dhaka Division, Bangladesh"
@@ -6284,10 +6057,10 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-osm-node_13266859615",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
-      "en": "Newton maternity clinic, Hospital"
+      "en": "Newton Maternity Clinic"
     },
     "address": {
       "en": "Dhaka, Bangladesh"
@@ -6310,7 +6083,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Mother & children Hospital, Naogaon"
+      "en": "Mother & Children Hospital (Naogaon)"
     },
     "address": {
       "en": "Mahadebpur, Naogaon District, Rajshahi Division, Bangladesh"
@@ -6330,10 +6103,10 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-osm-node_12468649025",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
-      "en": "Mother and Child Welfare Centre, Hospital"
+      "en": "Mother and Child Welfare Centre (Mymensingh)"
     },
     "address": {
       "en": "Mymensing Sadar, Mymenshing District, Dhaka Division, Bangladesh"
@@ -6399,10 +6172,10 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-osm-node_12886256561",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
-      "en": "Nazara Najeshi Mother and Child Clinic, Hospital"
+      "en": "Nazara Najeshi Mother and Child Clinic"
     },
     "address": {
       "en": "Bogra Sadar, Bogra District, Rajshahi Division, Bangladesh"
@@ -6425,10 +6198,10 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Jemison redcrescent maternity Hospital,Anderkilla"
+      "en": "Jemison Red Crescent Maternity Hospital"
     },
     "address": {
-      "en": "Chattogram, Bangladesh"
+      "en": "Anderkilla, Chattogram, Bangladesh"
     },
     "phone": "",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
@@ -6444,34 +6217,11 @@ export const BANGLADESH_CENTERS = [
     }
   },
   {
-    "id": "bd-osm-node_13270070287",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Square Maternity Diagnostic Centre, Medical Center"
-    },
-    "address": {
-      "en": "Singarir, Manikganj District, Dhaka Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 23.85771,
-    "lng": 90.31224,
-    "services": [
-      "Mother & Child Welfare Centre (MCWC) / Dedicated Maternity Facility",
-      "Antenatal, Delivery, Postnatal & Women's Reproductive Health Care",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Dedicated Mother & Child Welfare / Maternity Center in Manikganj, Bangladesh."
-    }
-  },
-  {
     "id": "bd-osm-node_13144344227",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
-      "en": "Mother and Child Welfare Centre, Maternity Hospital"
+      "en": "Mother and Child Welfare Centre (Nilphamari)"
     },
     "address": {
       "en": "Nilphamari Sadar, Nilphamari District, Rangpur Division, Bangladesh"
@@ -6494,7 +6244,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Ma o Shishu Hospital And Diagnostic Center, Hospital"
+      "en": "Ma o Shishu Hospital And Diagnostic Center"
     },
     "address": {
       "en": "Gazipur Sadar, Gazipur District, Dhaka Division, Bangladesh"
@@ -6517,10 +6267,10 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "City Corporation Bandartila Matrisadan Hospital, Ward No 39, Chattogram"
+      "en": "City Corporation Bandartila Matrisadan Hospital"
     },
     "address": {
-      "en": "Chattogram, Bangladesh"
+      "en": "Ward No. 39, Bandartila, Chattogram, Bangladesh"
     },
     "phone": "",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
@@ -6537,25 +6287,25 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-osm-node_11779809634",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
-      "en": "Middle Bakalia Mother And Childwellfare Center., Sathish Babu Ln, Chattogram"
+      "en": "Middle Bakalia Mother and Child Welfare Center"
     },
     "address": {
-      "en": "Chattogram, Bangladesh"
+      "en": "Sathish Babu Ln, Middle Bakalia, Chattogram, Bangladesh"
     },
     "phone": "",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.3495,
     "lng": 91.85326,
     "services": [
-      "Mother & Child Welfare Centre (MCWC) / Dedicated Maternity Facility",
-      "Antenatal, Delivery, Postnatal & Women's Reproductive Health Care",
+      "Mother & Child Welfare Centre (MCWC) / Local Maternal & Pediatric Clinic",
+      "Antenatal, Neonatal, Pediatric & Family Welfare Care",
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Dedicated Mother & Child Welfare / Maternity Center in Chattogram, Bangladesh."
+      "en": "Local Mother and Child Welfare Center offering maternal, neonatal, pediatric, and family welfare care in Middle Bakalia, Chattogram, Bangladesh."
     }
   },
   {
@@ -6563,10 +6313,10 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Midpoint Hospital and Maternity Center Ltd., Midpoint Hospital, Pathantuli Rd, Chattogram"
+      "en": "Midpoint Hospital and Maternity Center"
     },
     "address": {
-      "en": "Chattogram, Bangladesh"
+      "en": "Pathantuli Rd, Chattogram, Bangladesh"
     },
     "phone": "",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
@@ -6586,10 +6336,10 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Mother and Child Hospital, Hospital, Ramgor Road, Bus Stand, Hathazari, Pourasaba, Chattogram"
+      "en": "Mother and Child Hospital (Hathazari)"
     },
     "address": {
-      "en": "Chittagong, Bangladesh"
+      "en": "Ramgor Road, Hathazari, Chattogram, Bangladesh"
     },
     "phone": "",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
@@ -6606,7 +6356,7 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-osm-way_324365704",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
       "en": "Matri Sadan"
@@ -6629,7 +6379,7 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-osm-way_323600517",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
       "en": "Ma O Shishu Clinic"
@@ -7479,29 +7229,6 @@ export const BANGLADESH_CENTERS = [
     }
   },
   {
-    "id": "bd-osm-way_792834879",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Upazila Health Complex Jame Masjid"
-    },
-    "address": {
-      "en": "Matlab South, Chandpur District, Chittagong Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 23.34752,
-    "lng": 90.70504,
-    "services": [
-      "Government Upazila Health Complex (Public Sub-District Hospital)",
-      "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Government Upazila Health Complex providing public maternity and emergency obstetric care in Matlab(Dakhin), Bangladesh."
-    }
-  },
-  {
     "id": "bd-osm-way_957593891",
     "type": "hospital",
     "offersObgyn": true,
@@ -7598,7 +7325,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Upazila Health Complex, Kahaloo, Bogura"
+      "en": "Kahaloo Upazila Health Complex"
     },
     "address": {
       "en": "Kahalu, Bogra District, Rajshahi Division, Bangladesh"
@@ -7621,7 +7348,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Upazila Health Complex, Madhupur, Tangail"
+      "en": "Madhupur Upazila Health Complex"
     },
     "address": {
       "en": "Tangail District, Dhaka Division, Bangladesh"
@@ -7640,37 +7367,14 @@ export const BANGLADESH_CENTERS = [
     }
   },
   {
-    "id": "bd-osm-way_1144322839",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Shibganj Upazila Health Complexs Masjid, Shibganj"
-    },
-    "address": {
-      "en": "Nawabganj Sadar, Nawabganj District, Rajshahi Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 24.68776,
-    "lng": 88.1587,
-    "services": [
-      "Government Upazila Health Complex (Public Sub-District Hospital)",
-      "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Government Upazila Health Complex providing public maternity and emergency obstetric care in Nawabganj Sadar, Bangladesh."
-    }
-  },
-  {
     "id": "bd-osm-way_933909666",
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Lalpur Upazila Health Complex, Lalpur-Ishurdi Rd, Lalpur - Ishwardi Hwy, Natore"
+      "en": "Lalpur Upazila Health Complex"
     },
     "address": {
-      "en": "Natore District, Rajshahi Division, Bangladesh"
+      "en": "Lalpur-Ishwardi Hwy, Lalpur, Natore, Bangladesh"
     },
     "phone": "",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
@@ -7687,7 +7391,7 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-osm-node_4407994683",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
       "en": "Rabeya Maternity"
@@ -7706,29 +7410,6 @@ export const BANGLADESH_CENTERS = [
     ],
     "description": {
       "en": "Dedicated Mother & Child Welfare / Maternity Center in Dhaka, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-osm-node_11158840760",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Muna Pharmacy & Maternity, Old BMA Rd, Bhatiari, Bhatiari Union, Chattogram"
-    },
-    "address": {
-      "en": "Sitakunda, Chittagong, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 22.42133,
-    "lng": 91.75157,
-    "services": [
-      "Mother & Child Welfare Centre (MCWC) / Dedicated Maternity Facility",
-      "Antenatal, Delivery, Postnatal & Women's Reproductive Health Care",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Dedicated Mother & Child Welfare / Maternity Center in Chittagong, Bangladesh."
     }
   },
   {
@@ -8955,7 +8636,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Upazila Health Complex, Rampal"
+      "en": "Rampal Upazila Health Complex"
     },
     "address": {
       "en": "Bagerhat District, Khulna Division, Bangladesh"
@@ -11324,7 +11005,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Upazila Health Complex, Hospital"
+      "en": "Juri Upazila Health Complex"
     },
     "address": {
       "en": "Juri, Moulvibazar District, Sylhet Division, Bangladesh"
@@ -12037,7 +11718,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Upazila Health Complex, Jhinaigati"
+      "en": "Jhenaigati Upazila Health Complex"
     },
     "address": {
       "en": "Jhenaigati, Sherpur District, Dhaka Division, Bangladesh"
@@ -12267,7 +11948,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Upazila Health Complex, Mohadevpur"
+      "en": "Mohadevpur Upazila Health Complex"
     },
     "address": {
       "en": "Mahadebpur, Naogaon District, Rajshahi Division, Bangladesh"
@@ -12451,7 +12132,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Upazila Health Complex, Government Hospital"
+      "en": "Dhanbari Upazila Health Complex"
     },
     "address": {
       "en": "Dhanbari, Tangail District, Dhaka Division, Bangladesh"
@@ -12474,7 +12155,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Shajahanpur Upazila Health Complex, Hospital"
+      "en": "Shajahanpur Upazila Health Complex"
     },
     "address": {
       "en": "Sajahanpur, Bogra District, Rajshahi Division, Bangladesh"
@@ -12497,7 +12178,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Upazila Health Complex, Sadar Rangpur, Government Hospital"
+      "en": "Rangpur Sadar Upazila Health Complex"
     },
     "address": {
       "en": "Pirgacha, Rangpur, Bangladesh"
@@ -12520,10 +12201,10 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Badalgachhi Upazila Health Complex, Naogaon - Badalgachhi Hwy, Badalgachhi, Naogaon"
+      "en": "Badalgachhi Upazila Health Complex"
     },
     "address": {
-      "en": "Badalgachi, Naogaon District, Rajshahi Division, Bangladesh"
+      "en": "Naogaon-Badalgachhi Hwy, Badalgachhi, Naogaon, Bangladesh"
     },
     "phone": "",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
@@ -13325,7 +13006,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Cox'S Bazar Sadar Government Hospital"
+      "en": "Cox's Bazar Sadar Government Hospital"
     },
     "address": {
       "en": "Cox'Sbazar Sadar, Cox'S Bazar District, Chittagong Division, Bangladesh"
@@ -16496,10 +16177,10 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-cxb_hfr-hf_001",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
-      "en": "BRAC Lambashia camp 1E, Ukhiya"
+      "en": "BRAC Lambashia camp 1E"
     },
     "address": {
       "en": "Camp 1E, Ukhiya / Teknaf, Cox's Bazar District, Chittagong Division, Bangladesh"
@@ -16519,10 +16200,10 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-cxb_hfr-hf_003",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
-      "en": "RTMI UNHCR HP IWC2 camp 1E, Ukhiya"
+      "en": "RTMI UNHCR HP IWC2 camp 1E"
     },
     "address": {
       "en": "Camp 1E, Ukhiya / Teknaf, Cox's Bazar District, Chittagong Division, Bangladesh"
@@ -16542,10 +16223,10 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-cxb_hfr-hf_022",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
-      "en": "GK UNHCR KTP Extension PHC camp 2W, Ukhiya"
+      "en": "GK UNHCR KTP Extension PHC camp 2W"
     },
     "address": {
       "en": "Camp 2W, Ukhiya / Teknaf, Cox's Bazar District, Chittagong Division, Bangladesh"
@@ -16565,10 +16246,10 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-cxb_hfr-hf_023",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
-      "en": "IOM Kutupalong MS PHC camp 2W, Ukhiya"
+      "en": "IOM Kutupalong MS PHC camp 2W"
     },
     "address": {
       "en": "Camp 2W, Ukhiya / Teknaf, Cox's Bazar District, Chittagong Division, Bangladesh"
@@ -16591,7 +16272,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Hope Foundation SRH Field Hospital Modur Chora camp 4, Ukhiya"
+      "en": "Hope Foundation SRH Field Hospital Modur Chora camp 4"
     },
     "address": {
       "en": "Camp 4, Ukhiya / Teknaf, Cox's Bazar District, Chittagong Division, Bangladesh"
@@ -16611,10 +16292,10 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-cxb_hfr-hf_030",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
-      "en": "RTMI UNHCR HP IWC1 camp 3, Ukhiya"
+      "en": "RTMI UNHCR HP IWC1 camp 3"
     },
     "address": {
       "en": "Camp 3, Ukhiya / Teknaf, Cox's Bazar District, Chittagong Division, Bangladesh"
@@ -16634,10 +16315,10 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-cxb_hfr-hf_037",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
-      "en": "GK UNHCR UU (IPD) camp 4, Ukhiya"
+      "en": "GK UNHCR UU (IPD) camp 4"
     },
     "address": {
       "en": "Camp 4, Ukhiya / Teknaf, Cox's Bazar District, Chittagong Division, Bangladesh"
@@ -16657,10 +16338,10 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-cxb_hfr-hf_042",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
-      "en": "RTMI UNHCR CWC SRH camp 4, Ukhiya"
+      "en": "RTMI UNHCR CWC SRH camp 4"
     },
     "address": {
       "en": "Camp 4, Ukhiya / Teknaf, Cox's Bazar District, Chittagong Division, Bangladesh"
@@ -16680,10 +16361,10 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-cxb_hfr-hf_043",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
-      "en": "GK UNHCR OO Zone PHC camp 4, Ukhiya"
+      "en": "GK UNHCR OO Zone PHC camp 4"
     },
     "address": {
       "en": "Camp 4, Ukhiya / Teknaf, Cox's Bazar District, Chittagong Division, Bangladesh"
@@ -16703,10 +16384,10 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-cxb_hfr-hf_066",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
-      "en": "BRAC Zumer Chora camp 8E, Ukhiya"
+      "en": "BRAC Zumer Chora camp 8E"
     },
     "address": {
       "en": "Camp 8E, Ukhiya / Teknaf, Cox's Bazar District, Chittagong Division, Bangladesh"
@@ -16795,10 +16476,10 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-cxb_hfr-hf_103",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
-      "en": "FRIENDSHIP Balukhali Maternity Clinic camp 11, Ukhiya"
+      "en": "FRIENDSHIP Balukhali Maternity Clinic camp 11"
     },
     "address": {
       "en": "Camp 11, Ukhiya / Teknaf, Cox's Bazar District, Chittagong Division, Bangladesh"
@@ -16818,7 +16499,7 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-cxb_hfr-hf_131",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
       "en": "Al Markazul Labour Room or specialized SRH facility (Camp 13)"
@@ -16841,7 +16522,7 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-cxb_hfr-hf_141",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
       "en": "Al Markazul Labour Room or specialized SRH facility (Camp 14)"
@@ -16864,7 +16545,7 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-cxb_hfr-hf_143",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
       "en": "Swiss RC/DGHS/Hope Found./UNFPA Primary Health Center (Camp 11)"
@@ -16887,7 +16568,7 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-cxb_hfr-hf_146",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
       "en": "MoH Jamtoli PHC"
@@ -16910,7 +16591,7 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-cxb_hfr-hf_151",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
       "en": "MSF Camp 15 PHC"
@@ -16933,7 +16614,7 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-cxb_hfr-hf_161",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
       "en": "Hope Camp 16"
@@ -16956,7 +16637,7 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-cxb_hfr-hf_186",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
       "en": "Swiss RC/DGHS/Hope Found./UNFPA Primary Health Center (Camp 13)"
@@ -16979,7 +16660,7 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-cxb_hfr-hf_200",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
       "en": "IOM Leda HPCC"
@@ -17002,10 +16683,10 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-cxb_hfr-hf_212",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
-      "en": "MSF Barcelona UMS PHC Unchiprang, Teknaf"
+      "en": "MSF Barcelona UMS PHC Unchiprang"
     },
     "address": {
       "en": "Camp 22, Ukhiya / Teknaf, Cox's Bazar District, Chittagong Division, Bangladesh"
@@ -17048,7 +16729,7 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-cxb_hfr-hf_308",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
       "en": "Surjer Hasi/FDSR Labour Room or specialized SRH facility"
@@ -17074,7 +16755,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "GoB Ukhiya Upazila Health Complex, UKhiya"
+      "en": "Ukhiya Upazila Health Complex"
     },
     "address": {
       "en": "Ukhiya / Teknaf, Cox's Bazar District, Chittagong Division, Bangladesh"
@@ -17117,10 +16798,10 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-cxb_hfr-hf_331",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
-      "en": "MSF Kutupalong Main Clinic Â Â"
+      "en": "MSF Kutupalong Main Clinic"
     },
     "address": {
       "en": "Ukhiya / Teknaf, Cox's Bazar District, Chittagong Division, Bangladesh"
@@ -17140,7 +16821,7 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-cxb_hfr-hf_339",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
       "en": "RHU Kutupalong PHC"
@@ -17166,7 +16847,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "BDRCS FRC Field Hospital Ghumdum camp 7, Ukhiya"
+      "en": "BDRCS FRC Field Hospital Ghumdum camp 7"
     },
     "address": {
       "en": "Ukhiya / Teknaf, Cox's Bazar District, Chittagong Division, Bangladesh"
@@ -17186,10 +16867,10 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-cxb_hfr-hf_399",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
-      "en": "FRIENDSHIP KTP Comprehensive Maternity Center camp 8E, Ukhiya"
+      "en": "FRIENDSHIP KTP Comprehensive Maternity Center camp 8E"
     },
     "address": {
       "en": "Ukhiya / Teknaf, Cox's Bazar District, Chittagong Division, Bangladesh"
@@ -17209,7 +16890,7 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-cxb_hfr-hf_492",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
       "en": "Ad Din Labour Room or specialized SRH facility"
@@ -17235,7 +16916,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "MSF Barcelona Goyalmara IPD, Ukhiya"
+      "en": "MSF Barcelona Goyalmara IPD"
     },
     "address": {
       "en": "Camp 16, Ukhiya / Teknaf, Cox's Bazar District, Chittagong Division, Bangladesh"
@@ -17255,7 +16936,7 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-cxb_hfr-hf_550",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
       "en": "Surjer Hasi/FDSR Labour Room or specialized SRH facility"
@@ -17278,10 +16959,10 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-cxb_hfr-hf_564",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
-      "en": "MSF Barcelona Nayapara PHC, Teknaf"
+      "en": "MSF Barcelona Nayapara PHC"
     },
     "address": {
       "en": "Camp 26, Ukhiya / Teknaf, Cox's Bazar District, Chittagong Division, Bangladesh"
@@ -17304,7 +16985,7 @@ export const BANGLADESH_CENTERS = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Teknaf Upazila Health Complex, Teknaf"
+      "en": "Teknaf Upazila Health Complex"
     },
     "address": {
       "en": "Ukhiya / Teknaf, Cox's Bazar District, Chittagong Division, Bangladesh"
@@ -17347,7 +17028,7 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-cxb_hfr-hf_594",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
       "en": "RHU Nayapara PHC"
@@ -17370,10 +17051,10 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-cxb_hfr-hf_605",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
-      "en": "Save the Children Kerontuli PHCC, Teknaf"
+      "en": "Save the Children Kerontuli PHCC"
     },
     "address": {
       "en": "Camp 21, Ukhiya / Teknaf, Cox's Bazar District, Chittagong Division, Bangladesh"
@@ -17393,10 +17074,10 @@ export const BANGLADESH_CENTERS = [
   },
   {
     "id": "bd-cxb_hfr-hf_606",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "name": {
-      "en": "GK SAMS Mainnerghona HP Camp 12, Ukhiya"
+      "en": "GK SAMS Mainnerghona HP Camp 12"
     },
     "address": {
       "en": "Camp 12, Ukhiya / Teknaf, Cox's Bazar District, Chittagong Division, Bangladesh"
@@ -17434,6 +17115,112 @@ export const BANGLADESH_CENTERS = [
     ],
     "description": {
       "en": "Hospital located in Kotbari, Adarsha Sadar, Cumilla, Bangladesh."
+    }
+  },
+  {
+    "id": "bd-dhaka-mother-care",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Mother Care Hospital"
+    },
+    "lat": 23.7566,
+    "lng": 90.3744,
+    "regionDistrict": "Dhaka, Bangladesh",
+    "address": {
+      "en": "3/10, Block-A, Mirpur Rd, Lalmatia, Dhaka 1207, Bangladesh"
+    },
+    "phone": "+880 2-9142155",
+    "openHours": "Open 24 hours",
+    "services": {
+      "en": [
+        "Maternity Hospital (25 Beds)",
+        "Antenatal & Postnatal Care, Normal Delivery, Obstetrics & Gynecology, Newborn Care",
+        "Open 24 hours"
+      ]
+    },
+    "description": {
+      "en": "25-bed maternity hospital on Mirpur Road in Lalmatia / Mohammadpur, Dhaka providing antenatal and postnatal care, normal delivery, obstetrics and gynecology, and newborn care."
+    }
+  },
+  {
+    "id": "bd-dhaka-uttara-crescent",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Uttara Crescent Hospital (Mother & Child Unit)"
+    },
+    "lat": 23.8678,
+    "lng": 90.3974,
+    "regionDistrict": "Dhaka, Bangladesh",
+    "address": {
+      "en": "House 16, Rabindra Sarani, Sector 7, Uttara, Dhaka 1230, Bangladesh"
+    },
+    "phone": "+880 9666-710665",
+    "openHours": "Open 24 hours",
+    "services": {
+      "en": [
+        "Maternity & Mother-Child Hospital Unit (5 Operation Theaters)",
+        "Prenatal Check-Ups, Normal Delivery, C-Sections & Postpartum Counseling",
+        "24/7 Neonatal Intensive Care Unit (5-Bed NICU) & 7-Bed ICU",
+        "Open 24 hours"
+      ]
+    },
+    "description": {
+      "en": "Mother & Child Hospital Unit in Sector 7, Uttara, Dhaka (uchbd.com) offering prenatal check-ups, normal delivery, C-sections, postpartum counseling, 24/7 NICU, ICU, and 24-hour diagnostic imaging."
+    }
+  },
+  {
+    "id": "bd-dhaka-icmh",
+    "type": "hospital",
+    "offersObgyn": true,
+    "name": {
+      "en": "Institute of Child and Mother Health (ICMH)"
+    },
+    "lat": 23.6933,
+    "lng": 90.4664,
+    "regionDistrict": "Dhaka, Bangladesh",
+    "address": {
+      "en": "Medical Rd, Matuail, Jatrabari, Dhaka 1362, Bangladesh"
+    },
+    "phone": "+880 2-7542627",
+    "openHours": "Open 24 hours",
+    "services": {
+      "en": [
+        "Government Statutory Maternal & Child Health Institute",
+        "Subsidized Prenatal, Delivery, Postnatal & Newborn Care",
+        "50-Bed Special Care Newborn Unit (SCANU), NICU & PICU",
+        "Open 24 hours"
+      ]
+    },
+    "description": {
+      "en": "Government statutory maternity and child health institute in Matuail, Dhaka (icmh.org.bd) providing subsidized prenatal, delivery, postnatal, and newborn care with a 50-bed SCANU and NICU/PICU."
+    }
+  },
+  {
+    "id": "bd-ctg-purba-bakalia",
+    "type": "clinic",
+    "offersObgyn": true,
+    "name": {
+      "en": "Purba Bakalia Ma O Shishu Kalyan Kendra (East Bakalia Mother and Child Welfare Center)"
+    },
+    "lat": 22.338,
+    "lng": 91.851,
+    "regionDistrict": "Chattogram, Bangladesh",
+    "address": {
+      "en": "Purba Bakalia, Chattogram, Bangladesh"
+    },
+    "phone": "+880 1731-482584",
+    "openHours": "Open 24 hours",
+    "services": {
+      "en": [
+        "Mother & Child Welfare Centre (MCWC) / 24-Hour Maternity Facility",
+        "Emergency Maternal, Inpatient & Surgical Support",
+        "Open 24 hours"
+      ]
+    },
+    "description": {
+      "en": "24-hour Mother and Child Welfare Center in Purba Bakalia, Chattogram providing maternal, inpatient, and emergency obstetric support."
     }
   }
 ];

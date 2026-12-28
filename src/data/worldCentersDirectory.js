@@ -8,7 +8,7 @@
  */
 
 // Global Women's Safe Havens, Maternity & OB/GYN Hospitals Directory
-// Total Verified Individual Global & Rural Centers: 9857
+// Total Individual Global & Rural Centers: 9857
 export const WORLD_CENTERS_DIRECTORY = [
   {
     "id": "world-hosp-1",
@@ -65771,7 +65771,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Verified Women’s Safe Haven serving Accra & Kumasi, Ghana. Call 0800 111 222 (DOVVSU Toll-Free) / +233 30 251 8228 (Ark Foundation) for 24/7 confidential support."
+      "en": "Women’s Safe Haven serving Accra & Kumasi, Ghana. Call 0800 111 222 (DOVVSU Toll-Free) / +233 30 251 8228 (Ark Foundation) for 24/7 confidential support."
     }
   },
   {
@@ -66315,7 +66315,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Verified Women’s Safe Haven serving Libreville, Gabon. Call 1404 (Numéro Vert Gratuit Violences faites aux Femmes Gabon) for 24/7 confidential support."
+      "en": "Women’s Safe Haven serving Libreville, Gabon. Call 1404 (Numéro Vert Gratuit Violences faites aux Femmes Gabon) for 24/7 confidential support."
     }
   },
   {
@@ -66397,7 +66397,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Verified Women’s Safe Haven serving Brazzaville & Pointe-Noire, Republic of the Congo. Call 1444 (Ligne Verte VBG Congo-Brazzaville) for 24/7 confidential support."
+      "en": "Women’s Safe Haven serving Brazzaville & Pointe-Noire, Republic of the Congo. Call 1444 (Ligne Verte VBG Congo-Brazzaville) for 24/7 confidential support."
     }
   },
   {
@@ -66479,7 +66479,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Verified Women’s Safe Haven serving Bukavu & Goma (Eastern DRC), Democratic Republic of the Congo. Call 122 / 495555 (Ligne Verte VBG RDC) for 24/7 confidential support."
+      "en": "Women’s Safe Haven serving Bukavu & Goma (Eastern DRC), Democratic Republic of the Congo. Call 122 / 495555 (Ligne Verte VBG RDC) for 24/7 confidential support."
     }
   },
   {
@@ -66534,7 +66534,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Verified Women’s Safe Haven serving Kinshasa & Lubumbashi, Democratic Republic of the Congo. Call 122 (Toll-Free National GBV Helpline DRC) for 24/7 confidential support."
+      "en": "Women’s Safe Haven serving Kinshasa & Lubumbashi, Democratic Republic of the Congo. Call 122 (Toll-Free National GBV Helpline DRC) for 24/7 confidential support."
     }
   },
   {
@@ -66725,7 +66725,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Verified Women’s Safe Haven serving Bujumbura & Gitega, Burundi. Call +257 22 24 85 13 (Centre Seruka 24/7) / 116 for 24/7 confidential support."
+      "en": "Women’s Safe Haven serving Bujumbura & Gitega, Burundi. Call +257 22 24 85 13 (Centre Seruka 24/7) / 116 for 24/7 confidential support."
     }
   },
   {
@@ -67110,7 +67110,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Verified Women’s Safe Haven serving Lilongwe & Blantyre, Malawi. Call 5600 (Tithandizane Toll-Free GBV Helpline Malawi) / 116 for 24/7 confidential support."
+      "en": "Women’s Safe Haven serving Lilongwe & Blantyre, Malawi. Call 5600 (Tithandizane Toll-Free GBV Helpline Malawi) / 116 for 24/7 confidential support."
     }
   },
   {
@@ -67192,7 +67192,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Verified Women’s Safe Haven serving Harare & Bulawayo, Zimbabwe. Call 0808 0074 (Musasa Toll-Free 24/7 Helpline) / +263 24 279 4983 for 24/7 confidential support."
+      "en": "Women’s Safe Haven serving Harare & Bulawayo, Zimbabwe. Call 0808 0074 (Musasa Toll-Free 24/7 Helpline) / +263 24 279 4983 for 24/7 confidential support."
     }
   },
   {
@@ -67465,7 +67465,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Verified Women’s Safe Haven serving Mbabane & Manzini, Eswatini. Call 951 (SWAGAA Toll-Free Helpline) / +268 2505 7514 for 24/7 confidential support."
+      "en": "Women’s Safe Haven serving Mbabane & Manzini, Eswatini. Call 951 (SWAGAA Toll-Free Helpline) / +268 2505 7514 for 24/7 confidential support."
     }
   },
   {
@@ -67520,7 +67520,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Verified Women’s Safe Haven serving Maseru, Lesotho. Call 800 22 345 (Toll-Free Helpline) / +266 2231 3123 for 24/7 confidential support."
+      "en": "Women’s Safe Haven serving Maseru, Lesotho. Call 800 22 345 (Toll-Free Helpline) / +266 2231 3123 for 24/7 confidential support."
     }
   },
   {
@@ -67987,7 +67987,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Verified Women’s Safe Haven serving Djibouti City, Djibouti & Asmara, Eritrea. Call 119 (UNFD Cellule d’Écoute Djibouti) for 24/7 confidential support."
+      "en": "Women’s Safe Haven serving Djibouti City, Djibouti & Asmara, Eritrea. Call 119 (UNFD Cellule d’Écoute Djibouti) for 24/7 confidential support."
     }
   },
   {
@@ -68781,7 +68781,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Verified Women’s Safe Haven serving Yerevan, Armenia. Call +374 99 88 78 08 (Women’s Support Center 24/7 Hotline) for 24/7 confidential support."
+      "en": "Women’s Safe Haven serving Yerevan, Armenia. Call +374 99 88 78 08 (Women’s Support Center 24/7 Hotline) for 24/7 confidential support."
     }
   },
   {
@@ -68975,7 +68975,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Verified Women’s Rights & Sexual/Domestic Violence Defense Center (NeMolchi.kz) in Almaty, Kazakhstan."
+      "en": "Women’s Rights & Sexual/Domestic Violence Defense Center (NeMolchi.kz) in Almaty, Kazakhstan."
     }
   },
   {
@@ -69277,7 +69277,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Verified Women’s Safe Haven serving Ashgabat, Turkmenistan. Call +993 12 94 27 07 (Keik Okara Helpline) for 24/7 confidential support."
+      "en": "Women’s Safe Haven serving Ashgabat, Turkmenistan. Call +993 12 94 27 07 (Keik Okara Helpline) for 24/7 confidential support."
     }
   },
   {
@@ -69962,7 +69962,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Verified Women’s Safe Haven serving Copenhagen, Denmark. Call 1888 for 24/7 confidential support."
+      "en": "Women’s Safe Haven serving Copenhagen, Denmark. Call 1888 for 24/7 confidential support."
     }
   },
   {
@@ -70017,7 +70017,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Verified Women’s Safe Haven serving Reykjavik, Iceland. Call +354 561 1205 (Kvennaathvarfið 24/7 Shelter) for 24/7 confidential support."
+      "en": "Women’s Safe Haven serving Reykjavik, Iceland. Call +354 561 1205 (Kvennaathvarfið 24/7 Shelter) for 24/7 confidential support."
     }
   },
   {
@@ -70921,7 +70921,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Verified Women’s Safe Haven serving San José, Costa Rica. Call 1125 (INAMU Orientation Line) / 911 for 24/7 confidential support."
+      "en": "Women’s Safe Haven serving San José, Costa Rica. Call 1125 (INAMU Orientation Line) / 911 for 24/7 confidential support."
     }
   },
   {
@@ -72067,7 +72067,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Verified Women’s Safe Haven serving Yangon, Myanmar. Call 09 421 066 656 / 199 for 24/7 confidential support."
+      "en": "Women’s Safe Haven serving Yangon, Myanmar. Call 09 421 066 656 / 199 for 24/7 confidential support."
     }
   },
   {
@@ -72122,7 +72122,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Verified Women’s Safe Haven serving Phnom Penh, Cambodia. Call 1288 / +855 23 997 967 (CWCC Women’s Crisis Centre) for 24/7 confidential support."
+      "en": "Women’s Safe Haven serving Phnom Penh, Cambodia. Call 1288 / +855 23 997 967 (CWCC Women’s Crisis Centre) for 24/7 confidential support."
     }
   },
   {
@@ -72204,7 +72204,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Verified Women’s Safe Haven serving Vientiane, Laos. Call 1362 (Lao Women’s Union Toll-Free Protection Helpline) for 24/7 confidential support."
+      "en": "Women’s Safe Haven serving Vientiane, Laos. Call 1362 (Lao Women’s Union Toll-Free Protection Helpline) for 24/7 confidential support."
     }
   },
   {
@@ -72620,7 +72620,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Verified Women’s Safe Haven serving Dili, Timor-Leste. Call 112 / +670 332 1534 (FOKUPERS Safe House & PRADET Fatin Hakmatek) for 24/7 confidential support."
+      "en": "Women’s Safe Haven serving Dili, Timor-Leste. Call 112 / +670 332 1534 (FOKUPERS Safe House & PRADET Fatin Hakmatek) for 24/7 confidential support."
     }
   },
   {
@@ -72757,7 +72757,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       ]
     },
     "directionsText": {
-      "en": "Verified Women’s Safe Haven serving Suva, Fiji. Call 1560 (FWCC 24/7 Toll-Free Domestic Violence Helpline Fiji) / +679 331 3300 for 24/7 confidential support."
+      "en": "Women’s Safe Haven serving Suva, Fiji. Call 1560 (FWCC 24/7 Toll-Free Domestic Violence Helpline Fiji) / +679 331 3300 for 24/7 confidential support."
     }
   },
   {
@@ -129100,7 +129100,7 @@ export const WORLD_CENTERS_DIRECTORY = [
       "en": "The Hague (Den Haag) & Utrecht, Netherlands | Veilig Thuis 24/7 National Helpline: 0800-2000 | Global Directory: https://lila.help"
     },
     "details": {
-      "en": "Global headquarters of the Global Network of Women’s Shelters (GNWS Foundation, chaired by Aleid van den Brink) and Valente (formerly Federatie Opvang / Dutch Foundation of Women’s Shelters, host of the 3rd World Conference of Women’s Shelters in The Hague). Coordinates the global Lila.help directory of verified domestic & sexual violence helplines and connects directly to Dutch women’s shelters (Vrouwenopvang) via 0800-2000."
+      "en": "Global headquarters of the Global Network of Women’s Shelters (GNWS Foundation, chaired by Aleid van den Brink) and Valente (formerly Federatie Opvang / Dutch Foundation of Women’s Shelters, host of the 3rd World Conference of Women’s Shelters in The Hague). Coordinates the global Lila.help directory of domestic & sexual violence helplines and connects directly to Dutch women’s shelters (Vrouwenopvang) via 0800-2000."
     },
     "services": {
       "en": [
@@ -129119,7 +129119,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     },
     "emergencyHotline": "0800-2000",
     "directionsText": {
-      "en": "Global headquarters of the Global Network of Women’s Shelters (GNWS Foundation, chaired by Aleid van den Brink) and Valente (formerly Federatie Opvang / Dutch Foundation of Women’s Shelters, host of the 3rd World Conference of Women’s Shelters in The Hague). Coordinates the global Lila.help directory of verified domestic & sexual violence helplines and connects directly to Dutch women’s shelters (Vrouwenopvang) via 0800-2000. Website: https://gnws.org/about-us/who-we-are/"
+      "en": "Global headquarters of the Global Network of Women’s Shelters (GNWS Foundation, chaired by Aleid van den Brink) and Valente (formerly Federatie Opvang / Dutch Foundation of Women’s Shelters, host of the 3rd World Conference of Women’s Shelters in The Hague). Coordinates the global Lila.help directory of domestic & sexual violence helplines and connects directly to Dutch women’s shelters (Vrouwenopvang) via 0800-2000. Website: https://gnws.org/about-us/who-we-are/"
     }
   },
   {

@@ -1169,7 +1169,7 @@ export function getBeingAWomanContent(userNationVariable1, userNationVariable2, 
         summary: `Understanding your right to confidential prenatal care, emergency obstetric treatment, and contraception in ${userNationVariable1}.`,
         keyRealities: [
           `Emergency Maternal Care: Public and maternity hospitals in ${userNationVariable1} are obligated to treat life-threatening obstetric emergencies (such as severe bleeding, pre-eclampsia, or sepsis) immediately.`,
-          `Connecting With Local Advocates: Use the "Emergency contacts near you!" tab or the Safe Haven map pins to connect directly with verified women’s shelters and legal-aid advocates in ${userNationVariable1}.`
+          `Connecting With Local Advocates: Use the "Emergency contacts near you!" tab or the Safe Haven map pins to connect directly with women’s shelters and legal-aid advocates in ${userNationVariable1}.`
         ]
       }
     ],

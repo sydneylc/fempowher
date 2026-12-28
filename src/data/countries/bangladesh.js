@@ -7,7 +7,7 @@
  * written permission is strictly prohibited.
  */
 
-// Verified Bangladesh Hospitals (DGHS, Government LGED, UN/WHO Cox's Bazar HFR) & Women Safe Havens
+// Bangladesh Hospitals (DGHS, Government LGED, UN/WHO Cox's Bazar HFR) & Women Safe Havens
 export const BANGLADESH_CENTERS = [
   {
     "id": "world-safe-177",
@@ -274,7 +274,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Khulna, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Khulna, Bangladesh."
     }
   },
   {
@@ -297,7 +297,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
     }
   },
   {
@@ -320,7 +320,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
     }
   },
   {
@@ -343,7 +343,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
     }
   },
   {
@@ -366,7 +366,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
     }
   },
   {
@@ -389,7 +389,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Gazipur, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Gazipur, Bangladesh."
     }
   },
   {
@@ -412,7 +412,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Sirajganj, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Sirajganj, Bangladesh."
     }
   },
   {
@@ -435,7 +435,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
     }
   },
   {
@@ -458,7 +458,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Gazipur, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Gazipur, Bangladesh."
     }
   },
   {
@@ -504,7 +504,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Brahmanbaria, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Brahmanbaria, Bangladesh."
     }
   },
   {
@@ -527,7 +527,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
     }
   },
   {
@@ -665,7 +665,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
     }
   },
   {
@@ -688,7 +688,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Bogra, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Bogra, Bangladesh."
     }
   },
   {
@@ -711,7 +711,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
     }
   },
   {
@@ -734,7 +734,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
     }
   },
   {
@@ -757,7 +757,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Rangpur, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Rangpur, Bangladesh."
     }
   },
   {
@@ -780,7 +780,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
     }
   },
   {
@@ -803,7 +803,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Manikganj, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Manikganj, Bangladesh."
     }
   },
   {
@@ -826,7 +826,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Comilla, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Comilla, Bangladesh."
     }
   },
   {
@@ -849,7 +849,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
     }
   },
   {
@@ -872,7 +872,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Faridpur, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Faridpur, Bangladesh."
     }
   },
   {
@@ -895,7 +895,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Chattogram, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Chattogram, Bangladesh."
     }
   },
   {
@@ -918,7 +918,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
     }
   },
   {
@@ -941,7 +941,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Comilla, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Comilla, Bangladesh."
     }
   },
   {
@@ -964,7 +964,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dinajpur, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dinajpur, Bangladesh."
     }
   },
   {
@@ -987,7 +987,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
     }
   },
   {
@@ -1010,7 +1010,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Sylhet, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Sylhet, Bangladesh."
     }
   },
   {
@@ -1033,7 +1033,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Satkhira, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Satkhira, Bangladesh."
     }
   },
   {
@@ -1056,7 +1056,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Patuakhali, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Patuakhali, Bangladesh."
     }
   },
   {
@@ -1079,7 +1079,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Comilla, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Comilla, Bangladesh."
     }
   },
   {
@@ -1102,7 +1102,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
     }
   },
   {
@@ -1125,7 +1125,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Khulna, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Khulna, Bangladesh."
     }
   },
   {
@@ -1148,7 +1148,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Khulna, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Khulna, Bangladesh."
     }
   },
   {
@@ -1171,7 +1171,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
     }
   },
   {
@@ -1194,7 +1194,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
     }
   },
   {
@@ -1217,7 +1217,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Jhalokathi, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Jhalokathi, Bangladesh."
     }
   },
   {
@@ -1240,7 +1240,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Kishorganj, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Kishorganj, Bangladesh."
     }
   },
   {
@@ -1263,7 +1263,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
     }
   },
   {
@@ -1286,7 +1286,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Narayanganj, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Narayanganj, Bangladesh."
     }
   },
   {
@@ -1309,7 +1309,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Mymenshing, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Mymenshing, Bangladesh."
     }
   },
   {
@@ -1332,7 +1332,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Rajshahi, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Rajshahi, Bangladesh."
     }
   },
   {
@@ -1355,7 +1355,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Mymenshing, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Mymenshing, Bangladesh."
     }
   },
   {
@@ -1378,7 +1378,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Rangpur, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Rangpur, Bangladesh."
     }
   },
   {
@@ -1401,7 +1401,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Rajshahi, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Rajshahi, Bangladesh."
     }
   },
   {
@@ -1424,7 +1424,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Gopalgan, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Gopalgan, Bangladesh."
     }
   },
   {
@@ -1447,7 +1447,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Sylhet, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Sylhet, Bangladesh."
     }
   },
   {
@@ -1470,7 +1470,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
     }
   },
   {
@@ -1493,7 +1493,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Rajshahi, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Rajshahi, Bangladesh."
     }
   },
   {
@@ -1516,7 +1516,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Sirajganj, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Sirajganj, Bangladesh."
     }
   },
   {
@@ -1539,7 +1539,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Sylhet, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Sylhet, Bangladesh."
     }
   },
   {
@@ -1562,7 +1562,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
     }
   },
   {
@@ -1585,7 +1585,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Chattogram, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Chattogram, Bangladesh."
     }
   },
   {
@@ -1608,7 +1608,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Narayanganj, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Narayanganj, Bangladesh."
     }
   },
   {
@@ -1631,7 +1631,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
     }
   },
   {
@@ -1654,7 +1654,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Khulna, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Khulna, Bangladesh."
     }
   },
   {
@@ -1677,7 +1677,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Gazipur, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Gazipur, Bangladesh."
     }
   },
   {
@@ -1700,7 +1700,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Tangail, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Tangail, Bangladesh."
     }
   },
   {
@@ -1723,7 +1723,7 @@ export const BANGLADESH_CENTERS = [
       "Hours: Open 24 hours"
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Comilla, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Comilla, Bangladesh."
     },
     "openHours": "Open 24 hours"
   },
@@ -1747,7 +1747,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Chattogram, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Chattogram, Bangladesh."
     }
   },
   {
@@ -1770,7 +1770,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Gazipur, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Gazipur, Bangladesh."
     }
   },
   {
@@ -1793,7 +1793,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Cox'S Bazar, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Cox'S Bazar, Bangladesh."
     }
   },
   {
@@ -1816,7 +1816,7 @@ export const BANGLADESH_CENTERS = [
       "Hours: Open 24 hours"
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Comilla, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Comilla, Bangladesh."
     },
     "openHours": "Open 24 hours"
   },
@@ -1840,7 +1840,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Jessore, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Jessore, Bangladesh."
     }
   },
   {
@@ -1863,7 +1863,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
     }
   },
   {
@@ -1886,7 +1886,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Bogra, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Bogra, Bangladesh."
     }
   },
   {
@@ -1909,7 +1909,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Mymenshing, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Mymenshing, Bangladesh."
     }
   },
   {
@@ -1932,7 +1932,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Gaibandha, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Gaibandha, Bangladesh."
     }
   },
   {
@@ -1955,7 +1955,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Gazipur, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Gazipur, Bangladesh."
     }
   },
   {
@@ -1978,7 +1978,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Gazipur, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Gazipur, Bangladesh."
     }
   },
   {
@@ -2001,7 +2001,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Sherpur, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Sherpur, Bangladesh."
     }
   },
   {
@@ -2024,7 +2024,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Kishorganj, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Kishorganj, Bangladesh."
     }
   },
   {
@@ -2047,7 +2047,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Rangpur, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Rangpur, Bangladesh."
     }
   },
   {
@@ -2070,7 +2070,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
     }
   },
   {
@@ -2093,7 +2093,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Habiganj, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Habiganj, Bangladesh."
     }
   },
   {
@@ -2116,7 +2116,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Chittagong, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Chittagong, Bangladesh."
     }
   },
   {
@@ -2139,7 +2139,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Netrokona, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Netrokona, Bangladesh."
     }
   },
   {
@@ -2162,7 +2162,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Sirajganj, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Sirajganj, Bangladesh."
     }
   },
   {
@@ -2185,7 +2185,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
     }
   },
   {
@@ -2208,7 +2208,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
     }
   },
   {
@@ -2231,7 +2231,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Satkhira, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Satkhira, Bangladesh."
     }
   },
   {
@@ -2254,7 +2254,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Rangpur, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Rangpur, Bangladesh."
     }
   },
   {
@@ -2277,7 +2277,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
     }
   },
   {
@@ -2300,7 +2300,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dhaka, Bangladesh."
     }
   },
   {
@@ -3082,7 +3082,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Bogra, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Bogra, Bangladesh."
     }
   },
   {
@@ -3105,7 +3105,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Bogra, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Bogra, Bangladesh."
     }
   },
   {
@@ -3128,7 +3128,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dinajpur, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Dinajpur, Bangladesh."
     }
   },
   {
@@ -3151,7 +3151,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Naogaon, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Naogaon, Bangladesh."
     }
   },
   {
@@ -3174,7 +3174,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Sylhet, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Sylhet, Bangladesh."
     }
   },
   {
@@ -3197,7 +3197,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Gazipur, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Gazipur, Bangladesh."
     }
   },
   {
@@ -3220,7 +3220,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Thakurgaon, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Thakurgaon, Bangladesh."
     }
   },
   {
@@ -3243,7 +3243,7 @@ export const BANGLADESH_CENTERS = [
       "Call ahead to confirm hours, appointments, and emergency services."
     ],
     "description": {
-      "en": "Verified Bangladesh Medical College Hospital with Obstetrics & Gynecology in Manikganj, Bangladesh."
+      "en": "Bangladesh Medical College Hospital with Obstetrics & Gynecology in Manikganj, Bangladesh."
     }
   },
   {
@@ -16509,12 +16509,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.21737,
     "lng": 92.15141,
     "services": [
-      "UN/WHO Health Sector Verified 24/7 Primary Health Center (5 maternity/inpatient beds)",
+      "UN/WHO Health Sector 24/7 Primary Health Center (5 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -16532,12 +16532,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.21337,
     "lng": 92.15721,
     "services": [
-      "UN/WHO Health Sector Verified Labour Room or specialized SRH facility",
+      "UN/WHO Health Sector Labour Room or specialized SRH facility",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified Labour Room or specialized SRH facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector Labour Room or specialized SRH facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -16555,12 +16555,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.20923,
     "lng": 92.16006,
     "services": [
-      "UN/WHO Health Sector Verified 24/7 Primary Health Center",
+      "UN/WHO Health Sector 24/7 Primary Health Center",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -16578,12 +16578,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.21001,
     "lng": 92.15754,
     "services": [
-      "UN/WHO Health Sector Verified 24/7 Primary Health Center (4 maternity/inpatient beds)",
+      "UN/WHO Health Sector 24/7 Primary Health Center (4 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -16601,12 +16601,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.21351,
     "lng": 92.14643,
     "services": [
-      "UN/WHO Health Sector Verified 24/7 Labour Room or specialized SRH facility (40 maternity/inpatient beds)",
+      "UN/WHO Health Sector 24/7 Labour Room or specialized SRH facility (40 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified 24/7 Labour Room or specialized SRH facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector 24/7 Labour Room or specialized SRH facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -16624,12 +16624,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.20739,
     "lng": 92.14733,
     "services": [
-      "UN/WHO Health Sector Verified Labour Room or specialized SRH facility",
+      "UN/WHO Health Sector Labour Room or specialized SRH facility",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified Labour Room or specialized SRH facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector Labour Room or specialized SRH facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -16647,12 +16647,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.20412,
     "lng": 92.1411,
     "services": [
-      "UN/WHO Health Sector Verified 24/7 Primary Health Center (25 maternity/inpatient beds)",
+      "UN/WHO Health Sector 24/7 Primary Health Center (25 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -16670,12 +16670,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.20929,
     "lng": 92.14511,
     "services": [
-      "UN/WHO Health Sector Verified 24/7 Labour Room or specialized SRH facility (4 maternity/inpatient beds)",
+      "UN/WHO Health Sector 24/7 Labour Room or specialized SRH facility (4 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified 24/7 Labour Room or specialized SRH facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector 24/7 Labour Room or specialized SRH facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -16693,12 +16693,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.20973,
     "lng": 92.14331,
     "services": [
-      "UN/WHO Health Sector Verified 24/7 Primary Health Center (9 maternity/inpatient beds)",
+      "UN/WHO Health Sector 24/7 Primary Health Center (9 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -16716,12 +16716,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.1947,
     "lng": 92.16323,
     "services": [
-      "UN/WHO Health Sector Verified 24/7 Primary Health Center (5 maternity/inpatient beds)",
+      "UN/WHO Health Sector 24/7 Primary Health Center (5 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -16739,12 +16739,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.19567,
     "lng": 92.14816,
     "services": [
-      "UN/WHO Health Sector Verified 24/7 Secondary Health Facility (40 maternity/inpatient beds)",
+      "UN/WHO Health Sector 24/7 Secondary Health Facility (40 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified 24/7 Secondary Health Facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector 24/7 Secondary Health Facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -16762,12 +16762,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.1878,
     "lng": 92.15942,
     "services": [
-      "UN/WHO Health Sector Verified 24/7 Secondary Health Facility (50 maternity/inpatient beds)",
+      "UN/WHO Health Sector 24/7 Secondary Health Facility (50 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified 24/7 Secondary Health Facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector 24/7 Secondary Health Facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -16785,12 +16785,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.19026,
     "lng": 92.1625,
     "services": [
-      "UN/WHO Health Sector Verified 24/7 Secondary Health Facility (48 maternity/inpatient beds)",
+      "UN/WHO Health Sector 24/7 Secondary Health Facility (48 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified 24/7 Secondary Health Facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector 24/7 Secondary Health Facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -16808,12 +16808,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.18016,
     "lng": 92.15697,
     "services": [
-      "UN/WHO Health Sector Verified Labour Room or specialized SRH facility (4 maternity/inpatient beds)",
+      "UN/WHO Health Sector Labour Room or specialized SRH facility (4 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified Labour Room or specialized SRH facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector Labour Room or specialized SRH facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -16831,12 +16831,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.17556,
     "lng": 92.14217,
     "services": [
-      "UN/WHO Health Sector Verified Labour Room or specialized SRH facility (2 maternity/inpatient beds)",
+      "UN/WHO Health Sector Labour Room or specialized SRH facility (2 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified Labour Room or specialized SRH facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector Labour Room or specialized SRH facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -16854,12 +16854,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.16739,
     "lng": 92.149,
     "services": [
-      "UN/WHO Health Sector Verified Labour Room or specialized SRH facility (2 maternity/inpatient beds)",
+      "UN/WHO Health Sector Labour Room or specialized SRH facility (2 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified Labour Room or specialized SRH facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector Labour Room or specialized SRH facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -16877,12 +16877,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.18361,
     "lng": 92.1575,
     "services": [
-      "UN/WHO Health Sector Verified 24/7 Primary Health Center (1 maternity/inpatient beds)",
+      "UN/WHO Health Sector 24/7 Primary Health Center (1 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -16900,12 +16900,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.15689,
     "lng": 92.14639,
     "services": [
-      "UN/WHO Health Sector Verified 24/7 Primary Health Center (1 maternity/inpatient beds)",
+      "UN/WHO Health Sector 24/7 Primary Health Center (1 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -16923,12 +16923,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.16023,
     "lng": 92.14521,
     "services": [
-      "UN/WHO Health Sector Verified 24/7 Primary Health Center (27 maternity/inpatient beds)",
+      "UN/WHO Health Sector 24/7 Primary Health Center (27 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -16946,12 +16946,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.15683,
     "lng": 92.15137,
     "services": [
-      "UN/WHO Health Sector Verified Labour Room or specialized SRH facility",
+      "UN/WHO Health Sector Labour Room or specialized SRH facility",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified Labour Room or specialized SRH facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector Labour Room or specialized SRH facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -16969,12 +16969,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.17916,
     "lng": 92.1407,
     "services": [
-      "UN/WHO Health Sector Verified 24/7 Primary Health Center (1 maternity/inpatient beds)",
+      "UN/WHO Health Sector 24/7 Primary Health Center (1 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -16992,12 +16992,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 20.97113,
     "lng": 92.2438,
     "services": [
-      "UN/WHO Health Sector Verified 24/7 Primary Health Center (13 maternity/inpatient beds)",
+      "UN/WHO Health Sector 24/7 Primary Health Center (13 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -17015,12 +17015,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.08656,
     "lng": 92.19914,
     "services": [
-      "UN/WHO Health Sector Verified 24/7 Primary Health Center (10 maternity/inpatient beds)",
+      "UN/WHO Health Sector 24/7 Primary Health Center (10 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -17038,12 +17038,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.6772,
     "lng": 92.088,
     "services": [
-      "UN/WHO Health Sector Verified 24/7 Secondary Health Facility (85 maternity/inpatient beds)",
+      "UN/WHO Health Sector 24/7 Secondary Health Facility (85 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified 24/7 Secondary Health Facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector 24/7 Secondary Health Facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -17061,12 +17061,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.27565,
     "lng": 92.09959,
     "services": [
-      "UN/WHO Health Sector Verified Labour Room or specialized SRH facility",
+      "UN/WHO Health Sector Labour Room or specialized SRH facility",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified Labour Room or specialized SRH facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector Labour Room or specialized SRH facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -17084,12 +17084,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.25539,
     "lng": 92.12788,
     "services": [
-      "UN/WHO Health Sector Verified 24/7 Upazila Health Complex (MOH) (40 maternity/inpatient beds)",
+      "UN/WHO Health Sector 24/7 Upazila Health Complex (MOH) (40 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified 24/7 Upazila Health Complex (MOH) providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector 24/7 Upazila Health Complex (MOH) providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -17107,12 +17107,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.23739,
     "lng": 92.15872,
     "services": [
-      "UN/WHO Health Sector Verified Secondary Health Facility (50 maternity/inpatient beds)",
+      "UN/WHO Health Sector Secondary Health Facility (50 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified Secondary Health Facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector Secondary Health Facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -17130,12 +17130,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.21376,
     "lng": 92.16824,
     "services": [
-      "UN/WHO Health Sector Verified 24/7 Secondary Health Facility (118 maternity/inpatient beds)",
+      "UN/WHO Health Sector 24/7 Secondary Health Facility (118 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified 24/7 Secondary Health Facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector 24/7 Secondary Health Facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -17153,12 +17153,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.21284,
     "lng": 92.16357,
     "services": [
-      "UN/WHO Health Sector Verified 24/7 Primary Health Center (24 maternity/inpatient beds)",
+      "UN/WHO Health Sector 24/7 Primary Health Center (24 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -17176,12 +17176,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.20458,
     "lng": 92.17085,
     "services": [
-      "UN/WHO Health Sector Verified 24/7 Secondary Health Facility (60 maternity/inpatient beds)",
+      "UN/WHO Health Sector 24/7 Secondary Health Facility (60 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified 24/7 Secondary Health Facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector 24/7 Secondary Health Facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -17199,12 +17199,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.19915,
     "lng": 92.17069,
     "services": [
-      "UN/WHO Health Sector Verified 24/7 Secondary Health Facility (12 maternity/inpatient beds)",
+      "UN/WHO Health Sector 24/7 Secondary Health Facility (12 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified 24/7 Secondary Health Facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector 24/7 Secondary Health Facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -17222,12 +17222,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.17223,
     "lng": 92.1553,
     "services": [
-      "UN/WHO Health Sector Verified Labour Room or specialized SRH facility",
+      "UN/WHO Health Sector Labour Room or specialized SRH facility",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified Labour Room or specialized SRH facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector Labour Room or specialized SRH facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -17245,12 +17245,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.151,
     "lng": 92.1524,
     "services": [
-      "UN/WHO Health Sector Verified 24/7 Secondary Health Facility (53 maternity/inpatient beds)",
+      "UN/WHO Health Sector 24/7 Secondary Health Facility (53 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified 24/7 Secondary Health Facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector 24/7 Secondary Health Facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -17268,12 +17268,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.03355,
     "lng": 92.2415,
     "services": [
-      "UN/WHO Health Sector Verified 24/7 Labour Room or specialized SRH facility",
+      "UN/WHO Health Sector 24/7 Labour Room or specialized SRH facility",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified 24/7 Labour Room or specialized SRH facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector 24/7 Labour Room or specialized SRH facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -17291,12 +17291,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 20.95529,
     "lng": 92.25581,
     "services": [
-      "UN/WHO Health Sector Verified 24/7 Primary Health Center (5 maternity/inpatient beds)",
+      "UN/WHO Health Sector 24/7 Primary Health Center (5 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -17314,12 +17314,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 20.87573,
     "lng": 92.2975,
     "services": [
-      "UN/WHO Health Sector Verified 24/7 Upazila Health Complex (MOH) (50 maternity/inpatient beds)",
+      "UN/WHO Health Sector 24/7 Upazila Health Complex (MOH) (50 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified 24/7 Upazila Health Complex (MOH) providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector 24/7 Upazila Health Complex (MOH) providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -17337,12 +17337,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.4161,
     "lng": 92.0358,
     "services": [
-      "UN/WHO Health Sector Verified Secondary Health Facility (40 maternity/inpatient beds)",
+      "UN/WHO Health Sector Secondary Health Facility (40 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified Secondary Health Facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector Secondary Health Facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -17360,12 +17360,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 20.95629,
     "lng": 92.25273,
     "services": [
-      "UN/WHO Health Sector Verified 24/7 Primary Health Center (25 maternity/inpatient beds)",
+      "UN/WHO Health Sector 24/7 Primary Health Center (25 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -17383,12 +17383,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.13902,
     "lng": 92.15826,
     "services": [
-      "UN/WHO Health Sector Verified 24/7 Primary Health Center (20 maternity/inpatient beds)",
+      "UN/WHO Health Sector 24/7 Primary Health Center (20 maternity/inpatient beds)",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector 24/7 Primary Health Center providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {
@@ -17406,12 +17406,12 @@ export const BANGLADESH_CENTERS = [
     "lat": 21.1838,
     "lng": 92.15112,
     "services": [
-      "UN/WHO Health Sector Verified Labour Room or specialized SRH facility",
+      "UN/WHO Health Sector Labour Room or specialized SRH facility",
       "Sexual & Reproductive Health (SRH), Safe Delivery & Maternal Care",
       "Serving Rohingya Refugee Camps & Host Communities in Cox's Bazar"
     ],
     "description": {
-      "en": "UN/WHO Health Sector verified Labour Room or specialized SRH facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
+      "en": "UN/WHO Health Sector Labour Room or specialized SRH facility providing maternity and SRH care in Cox's Bazar, Bangladesh."
     }
   },
   {

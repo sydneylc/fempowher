@@ -349,7 +349,7 @@ export default function HelplinesPage1({
             className: 'text-xs sm:text-sm leading-relaxed font-semibold',
             style: { color: '#6E0926' }
           },
-          'The NO MORE Global Directory (created in partnership with the UN and World Bank) compiles verified international support organizations, counseling centers, specialized hospital units, and helplines for women and girls affected by female genital mutilation (FGM) and gender-based violence.'
+          'The NO MORE Global Directory (created in partnership with the UN and World Bank) compiles international support organizations, counseling centers, specialized hospital units, and helplines for women and girls affected by female genital mutilation (FGM) and gender-based violence.'
         ),
         h(
           'a',

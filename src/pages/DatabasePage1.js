@@ -549,7 +549,7 @@ export default function DatabasePage1({
             name: 'Türkiye Ministry of Health (saglik.gov.tr) & Mother-Friendly Hospitals (Anne Dostu Hastaneler)',
             url: 'https://www.saglik.gov.tr/',
             description:
-              'Türkiye’s Ministry of Health (T.C. Sağlık Bakanlığı, https://www.saglik.gov.tr and https://hsgm.saglik.gov.tr) public hospital network and Mother-Friendly Hospital (Anne Dostu Hastane) directory, combined with rooftop-verified OpenStreetMap hospital records across all 81 provinces, provide State Hospitals (Devlet Hastaneleri), City Hospitals (Şehir Hastaneleri), Training & Research Hospitals, University Hospitals, dedicated Women & Maternity Hospitals (Kadın Doğum Hastaneleri), and licensed private hospitals with verified addresses and contact numbers.'
+              'Türkiye’s Ministry of Health (T.C. Sağlık Bakanlığı, https://www.saglik.gov.tr and https://hsgm.saglik.gov.tr) public hospital network and Mother-Friendly Hospital (Anne Dostu Hastane) directory, combined with OpenStreetMap hospital location records across all 81 provinces, provide State Hospitals (Devlet Hastaneleri), City Hospitals (Şehir Hastaneleri), Training & Research Hospitals, University Hospitals, dedicated Women & Maternity Hospitals (Kadın Doğum Hastaneleri), and licensed private hospitals with listed addresses and contact numbers.'
           },
           {
             name: 'Bangladesh DGHS National Health Facility Registry, Government LGED & UN/WHO Cox’s Bazar Health Facility Registry (HDX)',
@@ -579,7 +579,7 @@ export default function DatabasePage1({
             name: 'Sweden National Board of Health and Welfare (Socialstyrelsen), 1177.se & Swedish Pregnancy Register (Graviditetsregistret)',
             url: 'https://www.socialstyrelsen.se/statistik-och-data/register/medicinska-fodelseregistret/',
             description:
-              'Sweden’s National Board of Health and Welfare (Socialstyrelsen Medical Birth Register), the national 1177.se healthcare directory (https://www.1177.se/barn--gravid/forlossning/), and the Swedish Pregnancy Register (https://www.graviditetsregistret.se) provide official verification, street addresses, and direct phone numbers for all 45 active delivery wards (Förlossningskliniker) and specialist women’s clinics across Sweden’s 21 regions.'
+              'Sweden’s National Board of Health and Welfare (Socialstyrelsen Medical Birth Register), the national 1177.se healthcare directory (https://www.1177.se/barn--gravid/forlossning/), and the Swedish Pregnancy Register (https://www.graviditetsregistret.se) provide official listings, street addresses, and published phone numbers for all 45 active delivery wards (Förlossningskliniker) and specialist women’s clinics across Sweden’s 21 regions.'
           },
           {
             name: 'Portugal Ministry of Health (SNS Transparency Portal), ERS & Maternidades Abertas',
@@ -591,13 +591,13 @@ export default function DatabasePage1({
             name: 'French Ministry of Health (DREES) & ANS FINESS: Liste des Maternités de France',
             url: 'https://data.gouv.fr/datasets/la-liste-des-maternites-de-france-de-2000-a-2024',
             description:
-              'The French Ministry of Health Directorate for Research, Studies, Evaluation and Statistics (DREES) and the National Digital Health Agency (ANS FINESS) publish the official registry of certified maternity hospitals across Metropolitan France and French overseas territories, including Type 1, 2A, 2B, and 3 maternity levels, verified street addresses, phone numbers, and exact geolocation.'
+              'The French Ministry of Health Directorate for Research, Studies, Evaluation and Statistics (DREES) and the National Digital Health Agency (ANS FINESS) publish the official registry of certified maternity hospitals across Metropolitan France and French overseas territories, including Type 1, 2A, 2B, and 3 maternity levels, published street addresses, phone numbers, and geolocation.'
           },
           {
             name: 'German Federal Ministry of Health (BMG): Bundes-Klinik-Atlas',
             url: 'https://bundes-klinik-atlas.de',
             description:
-              'The German Federal Ministry of Health (Bundesministerium für Gesundheit) maintains the official Bundes-Klinik-Atlas hospital transparency directory, providing verified nationwide listings, addresses, phone numbers, coordinates, and official clinical department designations for Obstetrics & Gynecology (Frauenheilkunde und Geburtshilfe) across Germany.'
+              'The German Federal Ministry of Health (Bundesministerium für Gesundheit) maintains the official Bundes-Klinik-Atlas hospital transparency directory, providing nationwide listings, addresses, phone numbers, coordinates, and official clinical department designations for Obstetrics & Gynecology (Frauenheilkunde und Geburtshilfe) across Germany.'
           },
           {
             name: 'Spanish Ministry of Health: REGCESS & Catálogo Nacional de Hospitales (CNH)',
@@ -609,31 +609,31 @@ export default function DatabasePage1({
             name: 'UK Care Quality Commission (CQC), Public Health Scotland (NHS) & NHS Wales',
             url: 'https://www.cqc.org.uk/about-us/transparency/using-cqc-data',
             description:
-              'The UK Care Quality Commission (CQC) HSCA Active Locations open dataset identifies acute hospitals and birth centres in England regulated for Maternity and Midwifery Services, paired with Public Health Scotland (https://www.opendata.nhs.scot) and NHS Wales hospital directories for verified maternity coverage across England, Scotland, and Wales.'
+              'The UK Care Quality Commission (CQC) HSCA Active Locations open dataset identifies acute hospitals and birth centres in England regulated for Maternity and Midwifery Services, paired with Public Health Scotland (https://www.opendata.nhs.scot) and NHS Wales hospital directories for maternity coverage across England, Scotland, and Wales.'
           },
           {
             name: 'U.S. Centers for Medicare & Medicaid Services (CMS): Birthing-Friendly Hospitals & Hospital General Information',
             url: 'https://data.cms.gov/provider-data/birthing-friendly-hospitals-and-health-systems',
             description:
-              'The U.S. Centers for Medicare & Medicaid Services (CMS) Provider Data Catalog publishes the official nationwide directory of Birthing-Friendly designated hospitals and health systems across all 50 states, D.C., and Puerto Rico, along with verified street addresses, direct phone numbers, and Emergency Department status.'
+              'The U.S. Centers for Medicare & Medicaid Services (CMS) Provider Data Catalog publishes the official nationwide directory of Birthing-Friendly designated hospitals and health systems across all 50 states, D.C., and Puerto Rico, along with published street addresses, phone numbers, and Emergency Department status.'
           },
           {
             name: 'Alabama Hospital Association (AlaHA): Hospital Directory',
             url: 'https://www.alaha.org/hospital-directory/',
             description:
-              'The Alabama Hospital Association maintains the official statewide directory of Alabama hospitals, verified street addresses, direct phone numbers, and clinical service programs including Obstetrics, Birthing / LDRP Rooms, Neonatal Intensive Care, and Emergency Departments.'
+              'The Alabama Hospital Association maintains the official statewide directory of Alabama hospitals, street addresses, phone numbers, and clinical service programs including Obstetrics, Birthing / LDRP Rooms, Neonatal Intensive Care, and Emergency Departments.'
           },
           {
             name: 'NO MORE Global Directory: FGM Resources & Gender-Based Violence Support',
             url: 'https://nomoredirectory.org/fgm/',
             description:
-              'The NO MORE Global Directory compiles verified international support foundations, counseling centers, specialized medical clinics, and helplines for women and girls affected by female genital mutilation (FGM), domestic violence, and sexual assault. Their FGM Resources catalog powers FemPowHer’s initial FGM listings in the Global Helplines Directory.'
+              'The NO MORE Global Directory compiles international support foundations, counseling centers, specialized medical clinics, and helplines for women and girls affected by female genital mutilation (FGM), domestic violence, and sexual assault. Their FGM Resources catalog powers FemPowHer’s initial FGM listings in the Global Helplines Directory.'
           },
           {
             name: 'Lila.help — Global Directory of Helplines & Women’s Shelters',
             url: 'https://lila.help',
             description:
-              'Lila.help is an international directory of verified domestic abuse, sexual violence, and crisis support services created in partnership with the Global Network of Women’s Shelters (GNWS). Their global catalog of trusted local helplines and safe houses helped make FemPowHer’s worldwide Safe Haven directory possible across nearly 200 nations.'
+              'Lila.help is an international directory of domestic abuse, sexual violence, and crisis support services created in partnership with the Global Network of Women’s Shelters (GNWS). Their global catalog of local helplines and safe houses helped make FemPowHer’s worldwide Safe Haven directory possible across nearly 200 nations.'
           },
           {
             name: 'Mapa do Acolhimento & Mapa do Aborto Legal — Women’s Protection & Reproductive Health Directories (Brazil)',
@@ -663,7 +663,7 @@ export default function DatabasePage1({
             name: 'LegalApp, Casas de Igualdad & Profamilia — Women’s Justice & Reproductive Health Directories (Colombia)',
             url: 'https://profamilia.org.co/ubicaciones/',
             description:
-              'Colombia’s Ministry of Justice directory (https://www.legalapp.gov.co), Bogotá’s Secretaría Distrital de la Mujer (https://www.sdmujer.gov.co), and Profamilia’s national clinic network provided verified addresses and contact details for Comisarías de Familia, Casas Refugio, and reproductive health clinics across Colombia.'
+              'Colombia’s Ministry of Justice directory (https://www.legalapp.gov.co), Bogotá’s Secretaría Distrital de la Mujer (https://www.sdmujer.gov.co), and Profamilia’s national clinic network provided published addresses and contact details for Comisarías de Familia, Casas Refugio, and reproductive health clinics across Colombia.'
           },
           {
             name: 'Centros de Justicia para las Mujeres (CONAVIM) & Red Nacional de Refugios (Mexico)',

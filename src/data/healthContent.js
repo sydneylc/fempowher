@@ -851,7 +851,7 @@ export function getEducationTopicIssues(topicId, countryName = 'Your Country', u
           ]
         },
         selfCare: {
-          en: 'FemPowHer connects nearly 2,000 verified Women’s Safe Havens, Sakhi/One-Stop Crisis Centers, Maternity Hospitals, and Rural Health Posts across Earth — completely free, local-first, and in your native language and script.'
+          en: 'FemPowHer connects thousands of Women’s Safe Havens, Sakhi/One-Stop Crisis Centers, Maternity Hospitals, and Health Posts across Earth, completely free, local-first, and in your native language and script.'
         }
       }
     ],

@@ -13,6 +13,7 @@ import {
   renderSubpageBackButton
 } from './PregnancyHomePage.js?v=429';
 import BeingAWomanIndiaMapPage from './BeingAWomanIndiaMapPage.js?v=429';
+import BeingAWomanUsaMapPage from './BeingAWomanUsaMapPage.js?v=487';
 
 const h = React.createElement;
 
@@ -514,7 +515,7 @@ export default function BeingAWomanInHomePage({
     nationOutfitSlug === 'worldview' ||
     String(userNationVariable1 || '').toLowerCase() === 'worldview';
 
-  // India-only interactive map homepage (all other countries remain in the 4-button GIF layout!)
+  // Interactive map homepages for India & USA (other countries stay in the 4-button GIF layout)
   const normalizedNation = String(userNationVariable1 || '').trim().toLowerCase();
   const isIndiaMapShowcase =
     !isWorldview &&
@@ -524,6 +525,19 @@ export default function BeingAWomanInHomePage({
 
   if (isIndiaMapShowcase) {
     return h(BeingAWomanIndiaMapPage, { onBack, lang, t });
+  }
+
+  const isUsaMapShowcase =
+    !isWorldview &&
+    (normalizedNation === 'united states' ||
+      normalizedNation === 'united states of america' ||
+      normalizedNation === 'usa' ||
+      normalizedNation === 'u.s.a.' ||
+      normalizedNation === 'u.s.' ||
+      normalizedNation === 'us');
+
+  if (isUsaMapShowcase) {
+    return h(BeingAWomanUsaMapPage, { onBack, lang, t });
   }
 
   const beingAWomanButtons = [

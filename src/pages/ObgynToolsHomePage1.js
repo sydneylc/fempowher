@@ -12,6 +12,67 @@ import { renderSubpageBackButton } from './PregnancyHomePage.js?v=429';
 
 const h = React.createElement;
 
+const SPECULUM_SIZE_VARIANTS = [
+  {
+    id: 'pederson',
+    name: 'Pederson',
+    tag: 'Flat & narrow',
+    desc: 'Features flat, narrow blades. Often used for patients who have not given birth, have a narrower vaginal canal, or experience pelvic floor tension.'
+  },
+  {
+    id: 'graves',
+    name: 'Graves',
+    tag: 'Wider & curved',
+    desc: 'Features wider, curved ("duckbill") blades. Commonly used for patients who have given birth vaginally or when a broader view of the cervix is needed.'
+  },
+  {
+    id: 'huffman',
+    name: 'Huffman / Pediatric',
+    tag: 'Extra-narrow & short',
+    desc: 'Extra-narrow, short blades designed for adolescents, pediatric exams, or patients with significant vaginal atrophy or stenosis.'
+  }
+];
+
+function renderSpeculumSizeWidgetIcon(sizeId) {
+  if (sizeId === 'pederson') {
+    // Sleek, flat, narrow blades (side-angle profile)
+    return h(
+      'svg',
+      { viewBox: '0 0 44 44', className: 'w-9 h-9 shrink-0', fill: 'none', xmlns: 'http://www.w3.org/2000/svg' },
+      h('path', { d: 'M7 15.5 L28 21.5 L27 24.5 L8 18.2 C6.5 17.7, 6.2 16.2, 7 15.5 Z', fill: '#94A3B8', stroke: '#2B2235', strokeWidth: '1.4', strokeLinejoin: 'round' }),
+      h('path', { d: 'M24 23 L24.5 36.5 C24.6 38, 26.8 38, 27 36.5 L27 23 Z', fill: '#B8C0CC', stroke: '#2B2235', strokeWidth: '1.4', strokeLinejoin: 'round' }),
+      h('path', { d: 'M29.5 17.5 C33 18.5, 33 23, 30.5 26 L30.8 38 C30.8 40, 28 40, 27.8 38 L27.6 26 Z', fill: '#B8C0CC', stroke: '#2B2235', strokeWidth: '1.4', strokeLinejoin: 'round' }),
+      h('path', { d: 'M7.5 11.2 C7 10, 9 9.2, 11.5 10 L30 16.2 L28.5 19.6 L9.5 13.4 C8 12.9, 7.7 12, 7.5 11.2 Z', fill: '#E2E8F0', stroke: '#2B2235', strokeWidth: '1.5', strokeLinejoin: 'round' }),
+      h('line', { x1: '29.5', y1: '27', x2: '37', y2: '31.5', stroke: '#2B2235', strokeWidth: '1.7', strokeLinecap: 'round' }),
+      h('circle', { cx: '33.2', cy: '29.2', r: '2.1', fill: '#CBD5E1', stroke: '#2B2235', strokeWidth: '1.2' })
+    );
+  }
+  if (sizeId === 'graves') {
+    // Wider, deeper-curved "duckbill" blades
+    return h(
+      'svg',
+      { viewBox: '0 0 44 44', className: 'w-9 h-9 shrink-0', fill: 'none', xmlns: 'http://www.w3.org/2000/svg' },
+      h('path', { d: 'M6 17.5 C5 15, 8.5 12.8, 13.5 14.2 L29 21.5 L25.5 27.5 L10 21 C7 19.8, 6.4 18.8, 6 17.5 Z', fill: '#94A3B8', stroke: '#2B2235', strokeWidth: '1.4', strokeLinejoin: 'round' }),
+      h('path', { d: 'M22 25 L23 36.8 C23.2 38.4, 25.6 38.4, 25.8 36.6 L25.5 25.5 Z', fill: '#B8C0CC', stroke: '#2B2235', strokeWidth: '1.4', strokeLinejoin: 'round' }),
+      h('path', { d: 'M28.5 15.5 C34 16.5, 34.5 22, 31 27 L31.4 39 C31.4 41.2, 28 41.4, 27.8 39 L27.6 27.5 Z', fill: '#B8C0CC', stroke: '#2B2235', strokeWidth: '1.4', strokeLinejoin: 'round' }),
+      h('path', { d: 'M7 10.2 C6 7.4, 10.5 5.4, 15.8 7.6 L30.8 15 C32.5 16.2, 31.8 20.6, 28.5 22.8 L25.5 24 C23.5 21.8, 21 19, 17 17.2 L9.6 13.5 C7.8 12.6, 7.4 11.4, 7 10.2 Z', fill: '#D8DEE6', stroke: '#2B2235', strokeWidth: '1.5', strokeLinejoin: 'round' }),
+      h('line', { x1: '29.5', y1: '28', x2: '37.5', y2: '33', stroke: '#2B2235', strokeWidth: '1.7', strokeLinecap: 'round' }),
+      h('circle', { cx: '33.6', cy: '30.5', r: '2.2', fill: '#CBD5E1', stroke: '#2B2235', strokeWidth: '1.2' })
+    );
+  }
+  // Huffman / Pediatric: extra-narrow, noticeably shorter blades
+  return h(
+    'svg',
+    { viewBox: '0 0 44 44', className: 'w-9 h-9 shrink-0', fill: 'none', xmlns: 'http://www.w3.org/2000/svg' },
+    h('path', { d: 'M14 17 L28 21.5 L27.3 23.8 L14.5 19.2 C13.3 18.8, 13.2 17.5, 14 17 Z', fill: '#94A3B8', stroke: '#2B2235', strokeWidth: '1.3', strokeLinejoin: 'round' }),
+    h('path', { d: 'M24.2 22.5 L24.8 35.2 C25 36.6, 27 36.6, 27.2 35.2 L27 22.8 Z', fill: '#B8C0CC', stroke: '#2B2235', strokeWidth: '1.3', strokeLinejoin: 'round' }),
+    h('path', { d: 'M29.2 18.2 C32.2 19, 32.2 23, 30 25.5 L30.2 36.8 C30.2 38.6, 27.8 38.6, 27.6 36.8 L27.5 25.5 Z', fill: '#B8C0CC', stroke: '#2B2235', strokeWidth: '1.3', strokeLinejoin: 'round' }),
+    h('path', { d: 'M14.5 13.5 C14 12.4, 15.5 11.8, 17.5 12.4 L29.6 16.8 L28.5 19.4 L16 15.2 C14.8 14.8, 14.6 14.2, 14.5 13.5 Z', fill: '#F1F5F9', stroke: '#2B2235', strokeWidth: '1.4', strokeLinejoin: 'round' }),
+    h('line', { x1: '29.2', y1: '26.6', x2: '35.8', y2: '30.5', stroke: '#2B2235', strokeWidth: '1.6', strokeLinecap: 'round' }),
+    h('circle', { cx: '32.6', cy: '28.5', r: '1.9', fill: '#CBD5E1', stroke: '#2B2235', strokeWidth: '1.2' })
+  );
+}
+
 const OBGYN_TOOLS_CATALOG = [
   {
     id: 'speculum',
@@ -331,8 +392,55 @@ export default function ObgynToolsHomePage1({ onBack, lang = 'en', t = {} }) {
                     isOpen &&
                       h(
                         'div',
-                        { className: 'mt-2 pt-1.5 border-t border-[#F3C8DA] text-[10.5px] font-bold text-[#4A3B52] leading-relaxed' },
-                        tool.details
+                        { className: 'mt-2 pt-1.5 border-t border-[#F3C8DA] space-y-2' },
+                        h(
+                          'div',
+                          { className: 'text-[10.5px] font-bold text-[#4A3B52] leading-relaxed' },
+                          tool.details
+                        ),
+                        tool.id === 'speculum' &&
+                          h(
+                            'div',
+                            { className: 'pt-1.5 border-t border-[#F3C8DA]/80 space-y-1.5' },
+                            h(
+                              'div',
+                              { className: 'text-[9.5px] font-black uppercase tracking-wider text-[#9F133A]' },
+                              'Common Speculum Sizes'
+                            ),
+                            SPECULUM_SIZE_VARIANTS.map((sz) =>
+                              h(
+                                'div',
+                                {
+                                  key: sz.id,
+                                  className: 'rounded-xl border border-[#F3C8DA] bg-white p-2 flex items-start gap-2'
+                                },
+                                h(
+                                  'div',
+                                  { className: 'w-10 h-10 rounded-lg border border-[#E5DCE8] bg-[#FFFBFD] flex items-center justify-center shrink-0' },
+                                  renderSpeculumSizeWidgetIcon(sz.id)
+                                ),
+                                h(
+                                  'div',
+                                  { className: 'min-w-0 flex-1' },
+                                  h(
+                                    'div',
+                                    { className: 'flex flex-wrap items-center gap-1' },
+                                    h('span', { className: 'text-[10.5px] font-black text-[#2B2235]' }, sz.name),
+                                    h(
+                                      'span',
+                                      { className: 'px-1.5 py-0.2 rounded-full text-[8.5px] font-extrabold bg-[#FFF0F6] text-[#9F133A] border border-[#FEACEC]' },
+                                      sz.tag
+                                    )
+                                  ),
+                                  h(
+                                    'p',
+                                    { className: 'text-[9.5px] font-semibold text-[#52465C] leading-snug mt-0.5' },
+                                    sz.desc
+                                  )
+                                )
+                              )
+                            )
+                          )
                       )
                   );
                 })

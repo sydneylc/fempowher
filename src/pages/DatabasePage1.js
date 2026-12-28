@@ -546,6 +546,12 @@ export default function DatabasePage1({
         { className: 'w-full space-y-6' },
         [
           {
+            name: 'Türkiye Ministry of Health (saglik.gov.tr) & Mother-Friendly Hospitals (Anne Dostu Hastaneler)',
+            url: 'https://www.saglik.gov.tr/',
+            description:
+              'Türkiye’s Ministry of Health (T.C. Sağlık Bakanlığı, https://www.saglik.gov.tr and https://hsgm.saglik.gov.tr) public hospital network and Mother-Friendly Hospital (Anne Dostu Hastane) directory, combined with rooftop-verified OpenStreetMap hospital records across all 81 provinces, provide State Hospitals (Devlet Hastaneleri), City Hospitals (Şehir Hastaneleri), Training & Research Hospitals, University Hospitals, dedicated Women & Maternity Hospitals (Kadın Doğum Hastaneleri), and licensed private hospitals with verified addresses and contact numbers.'
+          },
+          {
             name: 'Bangladesh DGHS National Health Facility Registry, Government LGED & UN/WHO Cox’s Bazar Health Facility Registry (HDX)',
             url: 'https://data.humdata.org/dataset/health-facility-registry',
             description:

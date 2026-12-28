@@ -20,7 +20,7 @@ import {
   isRtlLanguage,
   cleanBackLabel
 } from './data/translations.js?v=445';
-import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=469';
+import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=470';
 import { AGE_SPECIFIC_ISSUES, getEducationTopicIssues } from './data/healthContent.js?v=429';
 import { fetchLiveCentersNearPoint, isInvalidFacilityName } from './data/liveOverpassDiscovery.js?v=466';
 import { getImmediateCrisisInfoForArea, getRegionalEmergencyNumberForClinic } from './data/emergencyHotlinesByArea.js?v=467';
@@ -39,7 +39,7 @@ import AnonPage1 from './pages/AnonPage1.js?v=429';
 import TOTAL_ANON_CONFIG from './pages/TotalAnon.js?v=429';
 import FemPowHerPreBoardingBPage from './pages/FemPowHerPreBoardingBPage.js?v=429';
 import MapLegend1 from './pages/MapLegend1.js?v=429';
-import DatabasePage1 from './pages/DatabasePage1.js?v=469';
+import DatabasePage1 from './pages/DatabasePage1.js?v=470';
 import HelplinesPage1 from './pages/HelplinesPage1.js?v=441';
 import MyBodyandHealthHomePage1 from './pages/MyBodyandHealthHomePage1.js?v=429';
 import { findClosestGeoPlace, resolveMultilingualAlias } from './pages/SmartSearchBtn1.js?v=435';
@@ -1760,44 +1760,6 @@ export default function App() {
     }
 
     lg.clearLayers();
-
-    if (regionId === 'coxs-bazar'&& !customRegion) {
-      COXS_BAZAR_SUBREGIONS.forEach((sub) => {
-        const poly = L.polygon(sub.coords, {
-          color: '#9F133A',
-          weight: 2,
-          fillColor: sub.color,
-          fillOpacity: mapStyle === 'satellite'? 0.28 : 0.52
-        }).addTo(lg);
-
-        const labelText =
-          lang === 'rhg'? sub.nameRhg : lang === 'bn'? sub.nameBn : sub.nameEn;
-
-        L.marker(sub.labelPos, {
-          icon: L.divIcon({
-            className: 'subregion-label-icon',
-            html: `<div style="font-family: 'Kefa', 'Noto Sans Bengali', 'Noto Sans Hanifi Rohingya', Georgia, serif;
-              font-weight: 800;
-              font-size: 12px;
-              color: #9F133A;
-              background: rgba(255,255,255,0.92);
-              padding: 2px 8px;
-              border-radius: 6px;
-              border: 1.5px solid #CF366C;
-              white-space: nowrap;
-              box-shadow: 0 1px 4px rgba(0,0,0,0.25);
-              pointer-events: none;
-              transform: translate(-50%, -50%);
-            ">${labelText}</div>`,
-            iconSize: [0, 0]
-          })
-        }).addTo(lg);
-
-        poly.on('click', () => {
-          map.flyTo(sub.labelPos, 11, { duration: 0.8 });
-        });
-      });
-    }
 
     const userLoc = currentRegion.userLocation;
     const displayUser = UserNameChoiceInsert1;

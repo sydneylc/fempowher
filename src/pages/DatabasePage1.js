@@ -546,6 +546,12 @@ export default function DatabasePage1({
         { className: 'w-full space-y-6' },
         [
           {
+            name: 'Bangladesh DGHS National Health Facility Registry, Government LGED & UN/WHO Cox’s Bazar Health Facility Registry (HDX)',
+            url: 'https://data.humdata.org/dataset/health-facility-registry',
+            description:
+              'Bangladesh’s Directorate General of Health Services (DGHS, https://hrm.dghs.gov.bd/facility-registry and https://dashboard.dghs.gov.bd), the Local Government Engineering Department (LGED) national health facility GIS layer on HDX (https://data.humdata.org/dataset/bangladesh-health-facilities-by-lged), Bangladesh Healthsites (https://data.humdata.org/dataset/bangladesh-healthsites), and the UN/WHO Health Sector Cox’s Bazar Health Facility Registry (https://data.humdata.org/dataset/health-facility-registry) enabled FemPowHer to map Medical College Hospitals, District/Sadar Hospitals, Mother & Child Welfare Centres (MCWCs), Upazila Health Complexes (UHCs), and 24/7 Rohingya camp SRH and birthing facilities across all 64 districts of Bangladesh.'
+          },
+          {
             name: 'Italy Ministry of Health Open Data Portal (dati.salute.gov.it) & AGENAS PNE (pne.agenas.it)',
             url: 'https://www.dati.salute.gov.it/',
             description:

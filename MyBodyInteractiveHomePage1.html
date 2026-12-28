@@ -580,6 +580,73 @@
           </button>
         </div>
 
+        <!-- 2B. Floating Right-Side IUD Type Selector Widgets (Required before playing IUD Insertion or How an IUD Works Inside Me!) -->
+        <div
+          id="IudTypeSelectorPanel1"
+          class="hidden absolute top-[66px] right-3 sm:top-[72px] sm:right-3.5 z-30 w-[138px] sm:w-[162px] flex-col gap-2 select-none"
+        >
+          <div
+            id="iud-type-selector-prompt"
+            class="px-2.5 py-1.5 rounded-xl border-2 border-[#D81159] bg-[#FFF0F6]/95 text-[#9F133A] text-[10px] sm:text-[10.5px] font-extrabold text-center shadow-sm leading-tight"
+          >
+            Choose an IUD to play video ↓
+          </div>
+
+          <!-- Hormonal IUD Widget -->
+          <button
+            type="button"
+            id="iud-type-btn-hormonal"
+            onclick="selectIudTypeForVideo('hormonal', event)"
+            class="w-full rounded-2xl border-2 border-[#2B2235] bg-white/95 hover:bg-[#FFF0F6] px-2.5 py-2 shadow-md flex flex-col items-center gap-1 cursor-pointer transition-all active:scale-95"
+          >
+            <div class="w-full flex items-center justify-between gap-1">
+              <span class="text-[11px] sm:text-xs font-extrabold text-[#2B2235] leading-tight text-left">Hormonal IUD</span>
+              <span id="iud-type-check-hormonal" class="hidden text-xs font-black text-[#D81159]">✓</span>
+            </div>
+            <span class="w-full text-[8.5px] sm:text-[9px] font-semibold text-[#6E5D78] leading-tight text-left">Mirena, Kyleena, Liletta, Skyla</span>
+            <svg viewBox="0 0 88 86" class="w-14 h-14 sm:w-16 sm:h-16 my-0.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Curved white flexible T-arms with rounded tip bulbs -->
+              <path d="M44 18 C32 18, 22 22, 16 25 C13.5 26.2, 12.5 24, 14 21.8 C20 15.5, 31 12.5, 44 12.5 C57 12.5, 68 15.5, 74 21.8 C75.5 24, 74.5 26.2, 72 25 C66 22, 56 18, 44 18 Z" fill="#FFFFFF" stroke="#2B2235" stroke-width="2.4" stroke-linejoin="round" />
+              <!-- Pink hormone-releasing cylinder stem -->
+              <rect x="40" y="18" width="8" height="44" rx="3" fill="#E05A93" stroke="#2B2235" stroke-width="2.4" />
+              <line x1="42.4" y1="22" x2="42.4" y2="57" stroke="#FBCFE8" stroke-width="1.6" stroke-linecap="round" />
+              <!-- Bottom removal loop ring + fine strings -->
+              <circle cx="44" cy="67" r="4.6" fill="#FFFFFF" stroke="#2B2235" stroke-width="2.4" />
+              <circle cx="44" cy="67" r="1.6" fill="#2B2235" />
+              <path d="M43 71.5 Q41 78 42.5 84" stroke="#64748B" stroke-width="1.5" stroke-linecap="round" />
+              <path d="M45 71.5 Q47 78 45.5 84" stroke="#64748B" stroke-width="1.5" stroke-linecap="round" />
+            </svg>
+          </button>
+
+          <!-- Non-Hormonal (Copper) IUD Widget -->
+          <button
+            type="button"
+            id="iud-type-btn-non_hormonal"
+            onclick="selectIudTypeForVideo('non_hormonal', event)"
+            class="w-full rounded-2xl border-2 border-[#2B2235] bg-white/95 hover:bg-[#FFFBEB] px-2.5 py-2 shadow-md flex flex-col items-center gap-1 cursor-pointer transition-all active:scale-95"
+          >
+            <div class="w-full flex items-center justify-between gap-1">
+              <span class="text-[11px] sm:text-xs font-extrabold text-[#2B2235] leading-tight text-left">Non-Hormonal IUD</span>
+              <span id="iud-type-check-non_hormonal" class="hidden text-xs font-black text-[#D81159]">✓</span>
+            </div>
+            <span class="w-full text-[8.5px] sm:text-[9px] font-semibold text-[#6E5D78] leading-tight text-left">Paragard, Copper-T</span>
+            <svg viewBox="0 0 88 86" class="w-14 h-14 sm:w-16 sm:h-16 my-0.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Curved white flexible T-arms with rounded tip bulbs -->
+              <path d="M44 18 C32 18, 22 22, 16 25 C13.5 26.2, 12.5 24, 14 21.8 C20 15.5, 31 12.5, 44 12.5 C57 12.5, 68 15.5, 74 21.8 C75.5 24, 74.5 26.2, 72 25 C66 22, 56 18, 44 18 Z" fill="#FFFFFF" stroke="#2B2235" stroke-width="2.4" stroke-linejoin="round" />
+              <!-- Small copper collars on the T-arms -->
+              <rect x="24" y="15.2" width="6.5" height="4.4" rx="1.2" transform="rotate(-14 24 15.2)" fill="#D97706" stroke="#78350F" stroke-width="1.3" />
+              <rect x="57.5" y="13.8" width="6.5" height="4.4" rx="1.2" transform="rotate(14 57.5 13.8)" fill="#D97706" stroke="#78350F" stroke-width="1.3" />
+              <!-- White plastic core + tightly wound metallic copper coil -->
+              <rect x="40" y="18" width="8" height="45" rx="2.8" fill="#B45309" stroke="#2B2235" stroke-width="2.2" />
+              <path d="M40.5 22 H47.5 M40.5 25.5 H47.5 M40.5 29 H47.5 M40.5 32.5 H47.5 M40.5 36 H47.5 M40.5 39.5 H47.5 M40.5 43 H47.5 M40.5 46.5 H47.5 M40.5 50 H47.5 M40.5 53.5 H47.5 M40.5 57 H47.5 M40.5 60.5 H47.5" stroke="#FCD34D" stroke-width="1.5" stroke-linecap="round" />
+              <!-- Bottom white bulb + fine blue/slate strings -->
+              <circle cx="44" cy="66.5" r="3.8" fill="#FFFFFF" stroke="#2B2235" stroke-width="2.2" />
+              <path d="M43 70.5 Q40.5 77.5 42.5 84.5" stroke="#2563EB" stroke-width="1.6" stroke-linecap="round" />
+              <path d="M45 70.5 Q47.5 77.5 45.5 84.5" stroke="#2563EB" stroke-width="1.6" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+
         <!-- 3. Floating Top-Left Overlay Stack: OrganButtons1 (Dropdown of 14 Organs over the map) + Selected Organ Info Card Underneath (Always pinned top-left, never overlaps BigScreenButton1, and keeps generous gap between ORGAN BUTTONS ▼ and Expand ⇥ at every screen width!) -->
         <div
           id="OrganButtonsColumn1"
@@ -2950,7 +3017,8 @@
       std_hepatitis_b: 'HepatitisBVideo',
       std_hiv: 'HIVVideo',
       std_syphilis: 'SyphilisVideo',
-      pap_smear: 'PapSmearVideo'
+      pap_smear: 'PapSmearVideo',
+      iud_insertion: 'IUDInsertionVideo'
     };
     window.PlugVideoIntoChoiceButton1 = PlugVideoIntoChoiceButton1;
 
@@ -3054,6 +3122,74 @@
       lastTickTime: 0
     };
 
+    // Selected IUD type ('hormonal' | 'non_hormonal' | null) required before playing IUD Insertion / How an IUD Works Inside Me videos
+    let selectedIudType = null;
+    let pendingAutoPlayIudVideoSeq = null;
+    window.getSelectedIudType = () => selectedIudType;
+
+    function isIudSelectorContextActive() {
+      const hasIudFilter = activeAgeFilters.some(f => f && (
+        f.id === 'iud_insertion' || f.preset === 'iud_insertion' ||
+        f.id === 'iud_inside_me' || f.preset === 'iud_inside_me'
+      ));
+      return hasIudFilter || currentPreset === 'iud_insertion' || currentPreset === 'iud_inside_me';
+    }
+
+    function syncIudTypeSelectorPanelUI() {
+      const panel = document.getElementById('IudTypeSelectorPanel1');
+      if (!panel) return;
+      const shouldShow = isIudSelectorContextActive();
+      if (!shouldShow) {
+        panel.classList.add('hidden');
+        panel.classList.remove('flex');
+        pendingAutoPlayIudVideoSeq = null;
+        return;
+      }
+      panel.classList.remove('hidden');
+      panel.classList.add('flex');
+
+      const promptEl = document.getElementById('iud-type-selector-prompt');
+      if (promptEl) {
+        if (!selectedIudType) {
+          promptEl.textContent = trMyBodyPhrase('Choose an IUD to play video ↓');
+          promptEl.style.backgroundColor = pendingAutoPlayIudVideoSeq ? '#FFE5EC' : 'rgba(255, 240, 246, 0.96)';
+          promptEl.style.borderColor = '#D81159';
+        } else {
+          const chosenLbl = selectedIudType === 'hormonal' ? 'Hormonal IUD' : 'Non-Hormonal IUD';
+          promptEl.textContent = `${trMyBodyPhrase(chosenLbl)} ✓`;
+          promptEl.style.backgroundColor = '#FDF2F8';
+          promptEl.style.borderColor = '#9F133A';
+        }
+      }
+
+      ['hormonal', 'non_hormonal'].forEach(tKey => {
+        const btn = document.getElementById(`iud-type-btn-${tKey}`);
+        const chk = document.getElementById(`iud-type-check-${tKey}`);
+        const isSel = selectedIudType === tKey;
+        if (btn) {
+          btn.style.borderColor = isSel ? '#D81159' : '#2B2235';
+          btn.style.backgroundColor = isSel ? (tKey === 'hormonal' ? '#FFF0F6' : '#FFFBEB') : 'rgba(255,255,255,0.96)';
+          btn.style.boxShadow = isSel ? '0 0 0 2.5px #D81159, 0 6px 14px rgba(159,19,58,0.16)' : '';
+        }
+        if (chk) chk.classList.toggle('hidden', !isSel);
+      });
+    }
+    window.syncIudTypeSelectorPanelUI = syncIudTypeSelectorPanelUI;
+
+    function selectIudTypeForVideo(iudType, ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      selectedIudType = iudType === 'non_hormonal' ? 'non_hormonal' : 'hormonal';
+      const seqToLaunch = pendingAutoPlayIudVideoSeq;
+      pendingAutoPlayIudVideoSeq = null;
+      syncIudTypeSelectorPanelUI();
+      syncMyBodyVideoControlsUI();
+      renderAnatomy();
+      if (seqToLaunch) {
+        playMyBodyMapVideo(null, seqToLaunch);
+      }
+    }
+    window.selectIudTypeForVideo = selectIudTypeForVideo;
+
     function isMyBodyVideoContextActive() {
       return Boolean(getActivePluggedVideoSequenceName());
     }
@@ -3065,6 +3201,7 @@
       const slowBtn = document.getElementById('MyBodyVideoSlowTurtleBtn1');
       const slowBadge = document.getElementById('MyBodyVideoSlowBadge1');
       const isVidCapableActive = isMyBodyVideoContextActive();
+      syncIudTypeSelectorPanelUI();
 
       if (!grp) return;
       if (!isVidCapableActive) {
@@ -3098,7 +3235,9 @@
                       ? 'Play Luteal Phase Video on Anatomy Map'
                       : activeVidName === 'PapSmearVideo'
                         ? 'Play Pap Smear Video on Anatomy Map'
-                        : 'Play Full Menstrual Cycle Video on Anatomy Map'
+                        : activeVidName === 'IUDInsertionVideo'
+                          ? 'Play IUD Insertion Video on Anatomy Map'
+                          : 'Play Full Menstrual Cycle Video on Anatomy Map'
         );
         playBtn.title = playLabel;
         playBtn.setAttribute('aria-label', playLabel);
@@ -3150,7 +3289,9 @@
                     ? 8.0
                     : myBodyMapVideoState.activeSequence === 'PapSmearVideo'
                       ? 13.8
-                      : myBodyMapVideoState.activeSequence === 'FullMensesCycle'
+                      : myBodyMapVideoState.activeSequence === 'IUDInsertionVideo'
+                        ? 18.5
+                        : myBodyMapVideoState.activeSequence === 'FullMensesCycle'
                       ? 9.2
                       : 12.2;
         const speedMult = myBodyMapVideoState.isSlowHalfSpeed ? 0.5 : 1.0;
@@ -3194,6 +3335,19 @@
       if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
       const assignedSeq = forcedSeq || getActivePluggedVideoSequenceName();
       if (!assignedSeq) return;
+      // Require user to pick Hormonal IUD or Non-Hormonal IUD on the right-side widgets before playing IUD videos
+      if ((assignedSeq === 'IUDInsertionVideo' || assignedSeq === 'HowIudWorksVideo') && !selectedIudType) {
+        pendingAutoPlayIudVideoSeq = assignedSeq;
+        syncIudTypeSelectorPanelUI();
+        const panel = document.getElementById('IudTypeSelectorPanel1');
+        if (panel) {
+          panel.classList.remove('animate-pulse');
+          void panel.offsetWidth;
+          panel.classList.add('animate-pulse');
+          setTimeout(() => panel.classList.remove('animate-pulse'), 1400);
+        }
+        return;
+      }
       // Tuck any open side dropdown (Conception, Pregnancy, Birth, etc.) so it never covers the video while playing
       collapseAllSideBubbleDropdowns();
 
@@ -3244,6 +3398,253 @@
       if (shouldRender) renderAnatomy();
     }
     window.stopMyBodyMapVideo = stopMyBodyMapVideo;
+
+    // =========================================================================
+    // REUSABLE SPECULUM SVG HELPER (Saved globally for IUD Insertion, IUD Removal,
+    // Pap Smear, Cervical Exam & future gynecological procedure animations!)
+    // =========================================================================
+    function renderReusableSpeculumSVG({
+      cx = 0,
+      vagTopY = 148,
+      vagBotY = 298,
+      cervBotY = 200,
+      insertP = 1,   // 0..1 sliding upward from below vaginal opening into canal
+      openP = 0,     // 0..1 parting the speculum blades apart to open the canal
+      removeP = 0,   // 0..1 closing blades and sliding back out downward
+      alpha = 1
+    }) {
+      if (alpha <= 0.02) return '';
+      const clamp01 = (v) => Math.max(0, Math.min(1, v));
+      const easeIO = (t) => 0.5 - 0.5 * Math.cos(Math.PI * clamp01(t));
+
+      const pIn = easeIO(insertP);
+      const pOut = easeIO(removeP);
+      // Blades close during the first half of removal before withdrawing
+      const closeFactor = 1 - clamp01(removeP * 2.0);
+      const spreadP = easeIO(openP) * closeFactor;
+
+      const startTipY = vagBotY + 92;
+      const seatedTipY = cervBotY + 14;
+      const withdrawP = clamp01((removeP - 0.35) / 0.65);
+      const curTipY = startTipY + (seatedTipY - startTipY) * pIn + (startTipY - seatedTipY) * easeIO(withdrawP);
+
+      const bladeLen = Math.max(76, (vagBotY - seatedTipY) + 18);
+      const bladeBaseY = curTipY + bladeLen;
+      const spreadX = 6.5 + spreadP * 19.5; // Half-width from centerline to outer blade wall
+      const tipSpreadX = 5.0 + spreadP * 15.0;
+
+      return `
+        <g class="reusable-speculum-svg pointer-events-none" transform="translate(${cx.toFixed(1)}, 0)" opacity="${clamp01(alpha).toFixed(2)}">
+          <!-- Open clear corridor tint between blades once parted -->
+          ${
+            spreadP > 0.08
+              ? `<path
+                   d="M ${(-tipSpreadX + 2).toFixed(1)} ${(curTipY + 4).toFixed(1)}
+                      L ${(tipSpreadX - 2).toFixed(1)} ${(curTipY + 4).toFixed(1)}
+                      L ${(spreadX - 2).toFixed(1)} ${(bladeBaseY - 4).toFixed(1)}
+                      L ${(-spreadX + 2).toFixed(1)} ${(bladeBaseY - 4).toFixed(1)} Z"
+                   fill="#F8FAFC"
+                   fill-opacity="${(0.36 * spreadP).toFixed(2)}"
+                 />`
+              : ''
+          }
+          <!-- Left Duckbill Speculum Blade (metallic silver/blue-slate with crisp cartoon outline) -->
+          <path
+            d="M ${(-tipSpreadX).toFixed(1)} ${(curTipY + 3).toFixed(1)}
+               C ${(-tipSpreadX - 5.5).toFixed(1)} ${(curTipY + 14).toFixed(1)}, ${(-spreadX - 5.5).toFixed(1)} ${(bladeBaseY - 22).toFixed(1)}, ${(-spreadX - 4.0).toFixed(1)} ${bladeBaseY.toFixed(1)}
+               L ${(-spreadX + 3.5).toFixed(1)} ${bladeBaseY.toFixed(1)}
+               C ${(-spreadX + 2.5).toFixed(1)} ${(bladeBaseY - 22).toFixed(1)}, ${(-tipSpreadX + 2.5).toFixed(1)} ${(curTipY + 14).toFixed(1)}, ${(-tipSpreadX + 3.8).toFixed(1)} ${(curTipY + 3).toFixed(1)}
+               Q ${(-tipSpreadX + 1.5).toFixed(1)} ${(curTipY - 2.5).toFixed(1)}, ${(-tipSpreadX).toFixed(1)} ${(curTipY + 3).toFixed(1)} Z"
+            fill="#CBD5E1"
+            stroke="#2B2235"
+            stroke-width="2.2"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M ${(-tipSpreadX - 1.5).toFixed(1)} ${(curTipY + 10).toFixed(1)} L ${(-spreadX - 1.2).toFixed(1)} ${(bladeBaseY - 6).toFixed(1)}"
+            stroke="#F8FAFC"
+            stroke-width="2.0"
+            stroke-linecap="round"
+            stroke-opacity="0.85"
+          />
+
+          <!-- Right Duckbill Speculum Blade -->
+          <path
+            d="M ${(tipSpreadX).toFixed(1)} ${(curTipY + 3).toFixed(1)}
+               C ${(tipSpreadX + 5.5).toFixed(1)} ${(curTipY + 14).toFixed(1)}, ${(spreadX + 5.5).toFixed(1)} ${(bladeBaseY - 22).toFixed(1)}, ${(spreadX + 4.0).toFixed(1)} ${bladeBaseY.toFixed(1)}
+               L ${(spreadX - 3.5).toFixed(1)} ${bladeBaseY.toFixed(1)}
+               C ${(spreadX - 2.5).toFixed(1)} ${(bladeBaseY - 22).toFixed(1)}, ${(tipSpreadX - 2.5).toFixed(1)} ${(curTipY + 14).toFixed(1)}, ${(tipSpreadX - 3.8).toFixed(1)} ${(curTipY + 3).toFixed(1)}
+               Q ${(tipSpreadX - 1.5).toFixed(1)} ${(curTipY - 2.5).toFixed(1)}, ${(tipSpreadX).toFixed(1)} ${(curTipY + 3).toFixed(1)} Z"
+            fill="#CBD5E1"
+            stroke="#2B2235"
+            stroke-width="2.2"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M ${(tipSpreadX + 1.5).toFixed(1)} ${(curTipY + 10).toFixed(1)} L ${(spreadX + 1.2).toFixed(1)} ${(bladeBaseY - 6).toFixed(1)}"
+            stroke="#F8FAFC"
+            stroke-width="2.0"
+            stroke-linecap="round"
+            stroke-opacity="0.85"
+          />
+
+          <!-- Lower Speculum Hinge Arms, Ratchet Screw & Side Handle -->
+          <path
+            d="M ${(-spreadX - 3.0).toFixed(1)} ${(bladeBaseY - 1).toFixed(1)}
+               L ${(-spreadX - 14).toFixed(1)} ${(bladeBaseY + 18).toFixed(1)}
+               L ${(-spreadX - 9).toFixed(1)} ${(bladeBaseY + 52).toFixed(1)}
+               L ${(-spreadX - 1.5).toFixed(1)} ${(bladeBaseY + 52).toFixed(1)}
+               L ${(-spreadX - 5).toFixed(1)} ${(bladeBaseY + 20).toFixed(1)}
+               L ${(-spreadX + 3.0).toFixed(1)} ${(bladeBaseY - 1).toFixed(1)} Z"
+            fill="#94A3B8"
+            stroke="#2B2235"
+            stroke-width="2.0"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M ${(spreadX + 3.0).toFixed(1)} ${(bladeBaseY - 1).toFixed(1)}
+               L ${(spreadX + 14).toFixed(1)} ${(bladeBaseY + 18).toFixed(1)}
+               L ${(spreadX + 9).toFixed(1)} ${(bladeBaseY + 52).toFixed(1)}
+               L ${(spreadX + 1.5).toFixed(1)} ${(bladeBaseY + 52).toFixed(1)}
+               L ${(spreadX + 5).toFixed(1)} ${(bladeBaseY + 20).toFixed(1)}
+               L ${(spreadX - 3.0).toFixed(1)} ${(bladeBaseY - 1).toFixed(1)} Z"
+            fill="#94A3B8"
+            stroke="#2B2235"
+            stroke-width="2.0"
+            stroke-linejoin="round"
+          />
+          <!-- Cross ratchet adjustment bar & thumb nut -->
+          <line x1="${(-spreadX - 12).toFixed(1)}" y1="${(bladeBaseY + 24).toFixed(1)}" x2="${(spreadX + 12).toFixed(1)}" y2="${(bladeBaseY + 24).toFixed(1)}" stroke="#475569" stroke-width="3.2" stroke-linecap="round" />
+          <circle cx="${(spreadX + 13).toFixed(1)}" cy="${(bladeBaseY + 24).toFixed(1)}" r="4.2" fill="#E2E8F0" stroke="#2B2235" stroke-width="1.8" />
+          <circle cx="${(-spreadX - 13).toFixed(1)}" cy="${(bladeBaseY + 24).toFixed(1)}" r="3.4" fill="#E2E8F0" stroke="#2B2235" stroke-width="1.8" />
+        </g>
+      `;
+    }
+    window.renderReusableSpeculumSVG = renderReusableSpeculumSVG;
+
+    // =========================================================================
+    // REUSABLE CARTOON IUD SVG HELPER (Hormonal pink stem OR Non-Hormonal copper coil)
+    // Supports smooth arm unfolding (armOpenP: 0 folded -> 1 open T-shape) & string trimming
+    // =========================================================================
+    function renderCartoonIudSVG({
+      iudType = 'hormonal',
+      cx = 0,
+      topY = 54,
+      botY = 110,
+      armOpenP = 1,          // 0 = arms folded up/inward inside tube, 1 = full open T-arms
+      foldUp = false,        // true for IUD removal (V folded upward)
+      stringLen = 46,        // total visible string length below bottom eyelet
+      cutGapY = null,        // optional drop gap for trimmed lower string pieces falling away
+      showMucusPlug = false,
+      opacity = 1
+    }) {
+      if (opacity <= 0.02) return '';
+      const isCopper = iudType === 'non_hormonal';
+      const armSpan = 3.5 + Math.max(0, Math.min(1, armOpenP)) * 22.5; // 3.5 -> 26
+      const tipYOffset = foldUp
+        ? -14 * (1 - armOpenP * 0.2)
+        : (1 - Math.max(0, Math.min(1, armOpenP))) * 16; // folded slightly down inside tube -> opens into smooth T
+      const armCtrlY = topY - 4.5 * armOpenP;
+      const tipY = topY + tipYOffset;
+      const stemH = Math.max(24, botY - topY);
+
+      let copperCoilsSvg = '';
+      if (isCopper) {
+        const coilStart = topY + 6;
+        const coilEnd = botY - 5;
+        const step = 3.6;
+        for (let cy = coilStart; cy <= coilEnd; cy += step) {
+          copperCoilsSvg += `<line x1="${(cx - 3.4).toFixed(1)}" y1="${cy.toFixed(1)}" x2="${(cx + 3.4).toFixed(1)}" y2="${cy.toFixed(1)}" stroke="#FCD34D" stroke-width="1.4" stroke-linecap="round" />`;
+        }
+      }
+
+      const strCol = isCopper ? '#2563EB' : '#475569';
+      const leftTipX = cx - armSpan;
+      const rightTipX = cx + armSpan;
+
+      return `
+        <g opacity="${Math.max(0, Math.min(1, opacity)).toFixed(2)}" pointer-events="none">
+          ${
+            showMucusPlug
+              ? `<ellipse cx="${cx.toFixed(1)}" cy="${(botY + 18).toFixed(1)}" rx="9.5" ry="7" fill="#FDE68A" fill-opacity="0.78" stroke="#D97706" stroke-width="1.8" stroke-dasharray="2.5,2" />`
+              : ''
+          }
+          <!-- Left & Right Flexible Curved T-Arms -->
+          <path
+            d="M ${cx.toFixed(1)} ${(topY + 2).toFixed(1)}
+               Q ${(cx - armSpan * 0.52).toFixed(1)} ${armCtrlY.toFixed(1)} ${leftTipX.toFixed(1)} ${tipY.toFixed(1)}"
+            fill="none"
+            stroke="#FFFFFF"
+            stroke-width="6.4"
+            stroke-linecap="round"
+          />
+          <path
+            d="M ${cx.toFixed(1)} ${(topY + 2).toFixed(1)}
+               Q ${(cx - armSpan * 0.52).toFixed(1)} ${armCtrlY.toFixed(1)} ${leftTipX.toFixed(1)} ${tipY.toFixed(1)}"
+            fill="none"
+            stroke="#2B2235"
+            stroke-width="2.4"
+            stroke-linecap="round"
+          />
+          <path
+            d="M ${cx.toFixed(1)} ${(topY + 2).toFixed(1)}
+               Q ${(cx + armSpan * 0.52).toFixed(1)} ${armCtrlY.toFixed(1)} ${rightTipX.toFixed(1)} ${tipY.toFixed(1)}"
+            fill="none"
+            stroke="#FFFFFF"
+            stroke-width="6.4"
+            stroke-linecap="round"
+          />
+          <path
+            d="M ${cx.toFixed(1)} ${(topY + 2).toFixed(1)}
+               Q ${(cx + armSpan * 0.52).toFixed(1)} ${armCtrlY.toFixed(1)} ${rightTipX.toFixed(1)} ${tipY.toFixed(1)}"
+            fill="none"
+            stroke="#2B2235"
+            stroke-width="2.4"
+            stroke-linecap="round"
+          />
+          <!-- Copper collars on Non-Hormonal IUD arms when open -->
+          ${
+            isCopper && armOpenP > 0.35
+              ? `<circle cx="${(cx - armSpan * 0.55).toFixed(1)}" cy="${((topY + tipY) * 0.5 - 1.5).toFixed(1)}" r="3.1" fill="#D97706" stroke="#78350F" stroke-width="1.3" />
+                 <circle cx="${(cx + armSpan * 0.55).toFixed(1)}" cy="${((topY + tipY) * 0.5 - 1.5).toFixed(1)}" r="3.1" fill="#D97706" stroke="#78350F" stroke-width="1.3" />`
+              : ''
+          }
+          <!-- Rounded arm tip bulbs -->
+          <circle cx="${leftTipX.toFixed(1)}" cy="${tipY.toFixed(1)}" r="3.3" fill="#FFFFFF" stroke="#2B2235" stroke-width="1.9" />
+          <circle cx="${rightTipX.toFixed(1)}" cy="${tipY.toFixed(1)}" r="3.3" fill="#FFFFFF" stroke="#2B2235" stroke-width="1.9" />
+
+          <!-- Vertical Stem: Pink Hormone Reservoir (Hormonal) OR Metallic Copper Coil (Non-Hormonal) -->
+          <rect
+            x="${(cx - 4.2).toFixed(1)}"
+            y="${(topY + 1).toFixed(1)}"
+            width="8.4"
+            height="${stemH.toFixed(1)}"
+            rx="3.2"
+            fill="${isCopper ? '#B45309' : '#E05A93'}"
+            stroke="#2B2235"
+            stroke-width="2.2"
+          />
+          ${
+            isCopper
+              ? copperCoilsSvg
+              : `<line x1="${(cx - 1.6).toFixed(1)}" y1="${(topY + 5).toFixed(1)}" x2="${(cx - 1.6).toFixed(1)}" y2="${(botY - 3).toFixed(1)}" stroke="#FBCFE8" stroke-width="1.7" stroke-linecap="round" />`
+          }
+
+          <!-- Bottom Removal Eyelet Loop -->
+          <circle cx="${cx.toFixed(1)}" cy="${(botY + 4).toFixed(1)}" r="4.0" fill="#FFFFFF" stroke="#2B2235" stroke-width="2.1" />
+          <circle cx="${cx.toFixed(1)}" cy="${(botY + 4).toFixed(1)}" r="1.4" fill="#2B2235" />
+
+          <!-- Two Soft Retrieval Strings -->
+          ${
+            stringLen > 2
+              ? `<path d="M ${(cx - 1.2).toFixed(1)} ${(botY + 7.8).toFixed(1)} Q ${(cx - 5.2).toFixed(1)} ${(botY + 7.8 + stringLen * 0.5).toFixed(1)} ${(cx - 2.6).toFixed(1)} ${(botY + 7.8 + stringLen).toFixed(1)}" fill="none" stroke="${strCol}" stroke-width="1.7" stroke-linecap="round" />
+                 <path d="M ${(cx + 1.2).toFixed(1)} ${(botY + 7.8).toFixed(1)} Q ${(cx + 5.2).toFixed(1)} ${(botY + 7.8 + stringLen * 0.5).toFixed(1)} ${(cx + 2.8).toFixed(1)} ${(botY + 7.8 + stringLen).toFixed(1)}" fill="none" stroke="${strCol}" stroke-width="1.7" stroke-linecap="round" />`
+              : ''
+          }
+        </g>
+      `;
+    }
+    window.renderCartoonIudSVG = renderCartoonIudSVG;
 
     // VidspecificLabel Helper: Red temporary dotted-line + dot + bold crimson label (appears with its process & disappears cleanly when done)
     function renderVidspecificLabel({ labelX, labelY, targetX, targetY, text, alpha = 1, align = 'start' }) {
@@ -3922,6 +4323,7 @@
       const isOvulationVideoActive = isMapVideoActive && myBodyMapVideoState.activeSequence === 'OvulationVideo';
       const isLutealVideoActive = isMapVideoActive && myBodyMapVideoState.activeSequence === 'LutealVideo';
       const isPapSmearVideoActive = isMapVideoActive && myBodyMapVideoState.activeSequence === 'PapSmearVideo';
+      const isIudInsertionVideoActive = isMapVideoActive && myBodyMapVideoState.activeSequence === 'IUDInsertionVideo';
       const isPapSmearRestingScene = hasActivePreset('pap_smear') && !isMapVideoActive;
       const isConceptionRestingScene = isConceptionContextActive() && !isMapVideoActive;
       const isConceptionSceneActive = isConceptionVideoActive || isConceptionRestingScene;
@@ -4008,61 +4410,48 @@
       }
 
       // If any IUD option is selected: render distinct visual state for IUD Insertion, How an IUD Works Inside Me, or IUD Removal
-      if (hasActivePreset(['iud_insertions', 'iud_insertion', 'iud_inside_me', 'iud_removal'])) {
+      // (Hidden while IUDInsertionVideo is actively playing so the step-by-step insertion animation takes full stage!)
+      if (hasActivePreset(['iud_insertions', 'iud_insertion', 'iud_inside_me', 'iud_removal']) && !isIudInsertionVideoActive) {
         const isRemoval = hasActivePreset('iud_removal') && !hasActivePreset(['iud_insertion', 'iud_inside_me']);
         const isInsertion = hasActivePreset('iud_insertion') && !hasActivePreset(['iud_inside_me', 'iud_removal']);
+        const activeIudKind = selectedIudType || 'hormonal';
         if (isRemoval) {
-          // IUD Removal: IUD sliding gently downward toward the cervix with flexible arms folding slightly upward into a gentle V
           const iudTopY = cavTopY + 34;
           const iudBotY = cavBotY + 12;
-          endoMarkup += `
-            <g filter="url(#loose-pencil)">
-              <path d="M -18 ${iudTopY - 12} L 0 ${iudTopY + 4} L 18 ${iudTopY - 12}" fill="none" stroke="#F48C06" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.78" />
-              <path d="M 0 ${iudTopY + 4} L 0 ${iudBotY}" stroke="#F48C06" stroke-width="8.5" stroke-linecap="round" stroke-opacity="0.78" />
-              <path d="M -18 ${iudTopY - 12} L 0 ${iudTopY + 4} L 18 ${iudTopY - 12} M 0 ${iudTopY + 4} L 0 ${iudBotY}" fill="none" stroke="#2B2235" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
-              <circle cx="-18" cy="${iudTopY - 12}" r="4.0" fill="#FFF3D1" stroke="#2B2235" stroke-width="1.8" />
-              <circle cx="18" cy="${iudTopY - 12}" r="4.0" fill="#FFF3D1" stroke="#2B2235" stroke-width="1.8" />
-              <circle cx="0" cy="${iudBotY}" r="3.8" fill="#FFF3D1" stroke="#2B2235" stroke-width="1.8" />
-              <path d="M 0 ${iudBotY + 3} Q -4 ${iudBotY + 26} -3 ${iudBotY + 52}" fill="none" stroke="#2B2235" stroke-width="1.8" stroke-dasharray="3,2" />
-              <path d="M 0 ${iudBotY + 3} Q 4 ${iudBotY + 26} 3 ${iudBotY + 52}" fill="none" stroke="#2B2235" stroke-width="1.8" stroke-dasharray="3,2" />
-            </g>
-          `;
+          endoMarkup += renderCartoonIudSVG({
+            iudType: activeIudKind,
+            cx: 0,
+            topY: iudTopY,
+            botY: iudBotY,
+            armOpenP: 0.72,
+            foldUp: true,
+            stringLen: 52,
+            showMucusPlug: false
+          });
         } else if (isInsertion) {
-          // IUD Insertion: Slender applicator tube passing through the cervix while the T-shaped IUD unfolds at the top of the uterus
-          const iudTopY = cavTopY + 14;
-          const iudBotY = cavBotY - 2;
-          endoMarkup += `
-            <g filter="url(#loose-pencil)">
-              <!-- Slender insertion tube passing through the cervical canal -->
-              <rect x="-4.5" y="${iudBotY - 4}" width="9" height="58" rx="4" fill="#E0F2FE" fill-opacity="0.88" stroke="#2B2235" stroke-width="2.0" />
-              <path d="M -26 ${iudTopY} L 26 ${iudTopY}" stroke="#F48C06" stroke-width="8.5" stroke-linecap="round" stroke-opacity="0.78" />
-              <path d="M 0 ${iudTopY} L 0 ${iudBotY}" stroke="#F48C06" stroke-width="8.5" stroke-linecap="round" stroke-opacity="0.78" />
-              <path d="M -26 ${iudTopY} L 26 ${iudTopY} M 0 ${iudTopY} L 0 ${iudBotY}" stroke="#2B2235" stroke-width="2.8" stroke-linecap="round" />
-              <circle cx="-26" cy="${iudTopY}" r="4.2" fill="#FFF3D1" stroke="#2B2235" stroke-width="1.8" />
-              <circle cx="26" cy="${iudTopY}" r="4.2" fill="#FFF3D1" stroke="#2B2235" stroke-width="1.8" />
-              <circle cx="0" cy="${iudBotY}" r="3.8" fill="#FFF3D1" stroke="#2B2235" stroke-width="1.8" />
-              <path d="M 0 ${iudBotY + 3} L -2 ${iudBotY + 48}" fill="none" stroke="#2B2235" stroke-width="1.6" stroke-dasharray="3,2" />
-              <path d="M 0 ${iudBotY + 3} L 2 ${iudBotY + 48}" fill="none" stroke="#2B2235" stroke-width="1.6" stroke-dasharray="3,2" />
-            </g>
-          `;
-        } else {
-          // How an IUD Works Inside Me (settled T-shaped IUD resting in uterus + protective cervical mucus plug barrier)
           const iudTopY = cavTopY + 12;
           const iudBotY = cavBotY - 4;
-          endoMarkup += `
-            <g filter="url(#loose-pencil)">
-              <!-- Protective thickened cervical mucus barrier at internal os -->
-              <ellipse cx="0" cy="${iudBotY + 15}" rx="9.5" ry="7" fill="#FDE68A" fill-opacity="0.78" stroke="#D97706" stroke-width="1.8" stroke-dasharray="2.5,2" />
-              <path d="M -26 ${iudTopY} L 26 ${iudTopY}" stroke="#F48C06" stroke-width="8.5" stroke-linecap="round" stroke-opacity="0.78" />
-              <path d="M 0 ${iudTopY} L 0 ${iudBotY}" stroke="#F48C06" stroke-width="8.5" stroke-linecap="round" stroke-opacity="0.78" />
-              <path d="M -26 ${iudTopY} L 26 ${iudTopY} M 0 ${iudTopY} L 0 ${iudBotY}" stroke="#2B2235" stroke-width="2.8" stroke-linecap="round" />
-              <circle cx="-26" cy="${iudTopY}" r="4.2" fill="#FFF3D1" stroke="#2B2235" stroke-width="1.8" />
-              <circle cx="26" cy="${iudTopY}" r="4.2" fill="#FFF3D1" stroke="#2B2235" stroke-width="1.8" />
-              <circle cx="0" cy="${iudBotY}" r="3.8" fill="#FFF3D1" stroke="#2B2235" stroke-width="1.8" />
-              <path d="M 0 ${iudBotY + 3} Q -7 ${iudBotY + 26} -5 ${iudBotY + 46}" fill="none" stroke="#2B2235" stroke-width="1.8" stroke-dasharray="3,2" />
-              <path d="M 0 ${iudBotY + 3} Q 7 ${iudBotY + 26} 6 ${iudBotY + 46}" fill="none" stroke="#2B2235" stroke-width="1.8" stroke-dasharray="3,2" />
-            </g>
-          `;
+          endoMarkup += renderCartoonIudSVG({
+            iudType: activeIudKind,
+            cx: 0,
+            topY: iudTopY,
+            botY: iudBotY,
+            armOpenP: 1,
+            stringLen: 46,
+            showMucusPlug: false
+          });
+        } else {
+          const iudTopY = cavTopY + 12;
+          const iudBotY = cavBotY - 4;
+          endoMarkup += renderCartoonIudSVG({
+            iudType: activeIudKind,
+            cx: 0,
+            topY: iudTopY,
+            botY: iudBotY,
+            armOpenP: 1,
+            stringLen: 48,
+            showMucusPlug: activeIudKind === 'hormonal'
+          });
         }
       }
 
@@ -5888,6 +6277,343 @@
               text: 'Final Collection',
               alpha: finalLblAlpha,
               align: 'start'
+            });
+          }
+        }
+      }
+
+      // -----------------------------------------------------------------------
+      // IUD INSERTION INTERACTIVE 6-STAGE VIDEO ANIMATION (IUDInsertionVideo)
+      // Stage 1 (0.00-0.16): Reusable Speculum enters vaginal canal & opens
+      // Stage 2 (0.16-0.30): Tenaculum grasps & stabilizes cervix (held until 0.76)
+      // Stage 3 (0.30-0.48): Calibrated Uterine Sound measures uterus depth
+      // Stage 4 (0.48-0.72): Insertion tube places chosen Hormonal / Non-Hormonal IUD & unfolds both arms
+      // Stage 5 (0.72-0.87): Tenaculum releases; thin long Medical Scissors snip strings (~3 cm)
+      // Stage 6 (0.87-1.00): Speculum closes & withdraws -> clean final seated IUD with trimmed strings
+      // -----------------------------------------------------------------------
+      if (isIudInsertionVideoActive) {
+        const clamp01 = (v) => Math.max(0, Math.min(1, v));
+        const easeIO = (t) => 0.5 - 0.5 * Math.cos(Math.PI * clamp01(t));
+        const normT = myBodyMapVideoState.progress;
+        const chosenIud = selectedIudType || 'hormonal';
+        const iudLabelTxt = chosenIud === 'non_hormonal' ? 'Non-Hormonal IUD' : 'Hormonal IUD';
+        const entryY = 392;
+        const seatedTopY = cavTopY + 12;
+        const seatedBotY = cavBotY - 4;
+        const longStrLen = Math.max(105, (cervBotY + 52) - (seatedBotY + 8));
+        const trimmedStrLen = Math.max(46, (cervBotY + 20) - (seatedBotY + 8));
+        const cutY = seatedBotY + 8 + trimmedStrLen;
+
+        // 1) REUSABLE SPECULUM (0.00 -> 0.94)
+        const specInsertP = clamp01(normT / 0.10);
+        const specOpenP = clamp01((normT - 0.10) / 0.06);
+        const specRemoveP = clamp01((normT - 0.87) / 0.08);
+        const specAlpha = clamp01(normT / 0.025) * (1 - clamp01((normT - 0.93) / 0.025));
+        if (specAlpha > 0.02) {
+          html += renderReusableSpeculumSVG({
+            cx: 0,
+            vagTopY,
+            vagBotY,
+            cervBotY,
+            insertP: specInsertP,
+            openP: specOpenP,
+            removeP: specRemoveP,
+            alpha: specAlpha
+          });
+          const specLblAlpha = clamp01((normT - 0.03) / 0.03) * (1 - clamp01((normT - 0.17) / 0.03));
+          if (specLblAlpha > 0.04) {
+            activeVidspecificLabelsMarkup += renderVidspecificLabel({
+              labelX: -158,
+              labelY: cervBotY + 58,
+              targetX: -22,
+              targetY: cervBotY + 54,
+              text: 'Speculum',
+              alpha: specLblAlpha,
+              align: 'end'
+            });
+          }
+        }
+
+        // 2) TENACULUM STABILIZING CERVIX (0.16 -> 0.76)
+        if (normT >= 0.155 && normT <= 0.775) {
+          const tenInP = easeIO((normT - 0.16) / 0.08);
+          const tenOutP = easeIO((normT - 0.72) / 0.05);
+          const tenGrabP = clamp01((normT - 0.24) / 0.04) * (1 - clamp01((normT - 0.70) / 0.03));
+          const tenTipTargetY = cervBotY - 3;
+          const tenTipY = entryY + (tenTipTargetY - entryY) * tenInP + (entryY - tenTipTargetY) * tenOutP;
+          const tenAlpha = clamp01((normT - 0.16) / 0.025) * (1 - clamp01((normT - 0.755) / 0.02));
+          // Tips pinch inward cleanly onto the cervix rim when tenGrabP -> 1
+          const jawSpread = 12.5 - tenGrabP * 4.5;
+          const tenCx = -11; // Offset slightly left of center so sound & inserter pass cleanly right through canal
+
+          html += `
+            <g class="tenaculum-tool pointer-events-none" opacity="${tenAlpha.toFixed(2)}">
+              <!-- Left & Right slender curved surgical tenaculum prongs + cross-hinged shafts -->
+              <path
+                d="M ${(tenCx - jawSpread).toFixed(1)} ${(tenTipY + 4).toFixed(1)}
+                   Q ${(tenCx - jawSpread - 4).toFixed(1)} ${(tenTipY + 18).toFixed(1)} ${(tenCx - 2).toFixed(1)} ${(tenTipY + 62).toFixed(1)}
+                   L ${(tenCx + 9).toFixed(1)} ${(tenTipY + 185).toFixed(1)}"
+                fill="none"
+                stroke="#64748B"
+                stroke-width="4.4"
+                stroke-linecap="round"
+              />
+              <path
+                d="M ${(tenCx - jawSpread).toFixed(1)} ${(tenTipY + 4).toFixed(1)}
+                   Q ${(tenCx - jawSpread - 4).toFixed(1)} ${(tenTipY + 18).toFixed(1)} ${(tenCx - 2).toFixed(1)} ${(tenTipY + 62).toFixed(1)}
+                   L ${(tenCx + 9).toFixed(1)} ${(tenTipY + 185).toFixed(1)}"
+                fill="none"
+                stroke="#E2E8F0"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              />
+              <path
+                d="M ${(tenCx + jawSpread).toFixed(1)} ${(tenTipY + 4).toFixed(1)}
+                   Q ${(tenCx + jawSpread + 4).toFixed(1)} ${(tenTipY + 18).toFixed(1)} ${(tenCx + 2).toFixed(1)} ${(tenTipY + 62).toFixed(1)}
+                   L ${(tenCx - 9).toFixed(1)} ${(tenTipY + 185).toFixed(1)}"
+                fill="none"
+                stroke="#64748B"
+                stroke-width="4.4"
+                stroke-linecap="round"
+              />
+              <path
+                d="M ${(tenCx + jawSpread).toFixed(1)} ${(tenTipY + 4).toFixed(1)}
+                   Q ${(tenCx + jawSpread + 4).toFixed(1)} ${(tenTipY + 18).toFixed(1)} ${(tenCx + 2).toFixed(1)} ${(tenTipY + 62).toFixed(1)}
+                   L ${(tenCx - 9).toFixed(1)} ${(tenTipY + 185).toFixed(1)}"
+                fill="none"
+                stroke="#E2E8F0"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              />
+              <!-- Sharp inward-curving tenaculum tips grasping cervix lip -->
+              <path d="M ${(tenCx - jawSpread).toFixed(1)} ${(tenTipY + 4).toFixed(1)} Q ${(tenCx - jawSpread + 3.5).toFixed(1)} ${(tenTipY - 2).toFixed(1)} ${(tenCx - jawSpread + 6).toFixed(1)} ${(tenTipY + 2).toFixed(1)}" fill="none" stroke="#2B2235" stroke-width="2.4" stroke-linecap="round" />
+              <path d="M ${(tenCx + jawSpread).toFixed(1)} ${(tenTipY + 4).toFixed(1)} Q ${(tenCx + jawSpread - 3.5).toFixed(1)} ${(tenTipY - 2).toFixed(1)} ${(tenCx + jawSpread - 6).toFixed(1)} ${(tenTipY + 2).toFixed(1)}" fill="none" stroke="#2B2235" stroke-width="2.4" stroke-linecap="round" />
+              <!-- Pivot pin & bottom finger rings -->
+              <circle cx="${tenCx.toFixed(1)}" cy="${(tenTipY + 66).toFixed(1)}" r="3.4" fill="#CBD5E1" stroke="#2B2235" stroke-width="1.6" />
+              <circle cx="${(tenCx - 11).toFixed(1)}" cy="${(tenTipY + 194).toFixed(1)}" r="9.5" fill="none" stroke="#475569" stroke-width="3.2" />
+              <circle cx="${(tenCx + 11).toFixed(1)}" cy="${(tenTipY + 194).toFixed(1)}" r="9.5" fill="none" stroke="#475569" stroke-width="3.2" />
+              ${
+                tenGrabP > 0.25 && normT < 0.32
+                  ? `<circle cx="${tenCx.toFixed(1)}" cy="${tenTipY.toFixed(1)}" r="${(10 + Math.sin(normT * 90) * 3).toFixed(1)}" fill="none" stroke="#E11D48" stroke-width="2.0" stroke-dasharray="3,2" opacity="${(0.7 * tenGrabP).toFixed(2)}" />`
+                  : ''
+              }
+            </g>
+          `;
+
+          const tenLblAlpha = clamp01((normT - 0.18) / 0.03) * (1 - clamp01((normT - 0.30) / 0.03));
+          if (tenLblAlpha > 0.04) {
+            activeVidspecificLabelsMarkup += renderVidspecificLabel({
+              labelX: -158,
+              labelY: cervBotY - 2,
+              targetX: tenCx - 6,
+              targetY: tenTipY + 8,
+              text: 'Tenaculum (Stabilizes Cervix)',
+              alpha: tenLblAlpha,
+              align: 'end'
+            });
+          }
+        }
+
+        // 3) UTERINE SOUND MEASURING UTERUS DEPTH (0.30 -> 0.48)
+        if (normT >= 0.295 && normT <= 0.49) {
+          const sndInP = easeIO((normT - 0.30) / 0.09);
+          const sndOutP = easeIO((normT - 0.42) / 0.06);
+          const sndTargetTopY = cavTopY + 7;
+          const sndTipY = entryY + (sndTargetTopY - entryY) * sndInP + (entryY - sndTargetTopY) * sndOutP;
+          const sndAlpha = clamp01((normT - 0.30) / 0.02) * (1 - clamp01((normT - 0.465) / 0.02));
+          // Measurement ring rests against outer cervix as sound advances inside uterus
+          const ringY = Math.max(sndTipY + 14, Math.min(sndTipY + 150, cervBotY + 3));
+
+          let ticksSvg = '';
+          for (let k = 1; k <= 10; k++) {
+            const ty = sndTipY + k * 14;
+            ticksSvg += `<line x1="-2.6" y1="${ty.toFixed(1)}" x2="2.6" y2="${ty.toFixed(1)}" stroke="#475569" stroke-width="1.3" />`;
+          }
+
+          html += `
+            <g class="uterine-sound-tool pointer-events-none" opacity="${sndAlpha.toFixed(2)}">
+              <!-- Slender calibrated white Accu-Sound rod -->
+              <rect x="-3.0" y="${sndTipY.toFixed(1)}" width="6.0" height="225" rx="3.0" fill="#F8FAFC" stroke="#2B2235" stroke-width="1.8" />
+              <!-- Flat white thumb handle at base -->
+              <rect x="-5.5" y="${(sndTipY + 195).toFixed(1)}" width="11.0" height="62" rx="4.5" fill="#FFFFFF" stroke="#2B2235" stroke-width="2.0" />
+              <!-- Centimeter measurement tick marks -->
+              ${ticksSvg}
+              <!-- Rounded smooth tip bead -->
+              <circle cx="0" cy="${sndTipY.toFixed(1)}" r="3.4" fill="#FFFFFF" stroke="#2B2235" stroke-width="1.8" />
+              <!-- Sliding blue depth-measurement ring stopping at the cervix os -->
+              <rect x="-6.2" y="${(ringY - 3.2).toFixed(1)}" width="12.4" height="6.4" rx="2.4" fill="#3B82F6" stroke="#1E3A8A" stroke-width="1.6" />
+            </g>
+          `;
+
+          const sndLblAlpha = clamp01((normT - 0.32) / 0.025) * (1 - clamp01((normT - 0.46) / 0.025));
+          if (sndLblAlpha > 0.04) {
+            activeVidspecificLabelsMarkup += renderVidspecificLabel({
+              labelX: -158,
+              labelY: Math.max(70, Math.min(230, sndTipY + 30)),
+              targetX: -3,
+              targetY: sndTipY + 26,
+              text: 'Uterine Sound (Measures Uterus)',
+              alpha: sndLblAlpha,
+              align: 'end'
+            });
+          }
+        }
+
+        // 4) IUD INSERTION TUBE + UNFOLDING CHOSEN IUD (0.48 -> 1.00)
+        if (normT >= 0.475) {
+          const tubeInP = easeIO((normT - 0.48) / 0.10);      // 0.48 -> 0.58: slides up into uterus
+          const armUnfoldP = easeIO((normT - 0.58) / 0.07);   // 0.58 -> 0.65: both T-arms unfold outward!
+          const tubeOutP = easeIO((normT - 0.65) / 0.07);     // 0.65 -> 0.72: applicator tube pulls back out
+
+          const iudTopY = entryY + (seatedTopY - entryY) * tubeInP;
+          const iudBotY = iudTopY + (seatedBotY - seatedTopY);
+          const iudAlpha = clamp01((normT - 0.48) / 0.025);
+
+          // Determine string length (full long strings until scissors snip at normT = 0.81!)
+          const isSnipped = normT >= 0.81;
+          const curStrLen = normT < 0.58
+            ? 14
+            : isSnipped
+              ? trimmedStrLen
+              : longStrLen;
+
+          // Render the chosen Hormonal or Non-Hormonal IUD
+          html += renderCartoonIudSVG({
+            iudType: chosenIud,
+            cx: 0,
+            topY: iudTopY,
+            botY: iudBotY,
+            armOpenP: armUnfoldP,
+            stringLen: curStrLen,
+            showMucusPlug: false,
+            opacity: iudAlpha
+          });
+
+          // Render translucent blue-white Insertion Applicator Tube (slides in 0.48-0.58, withdraws 0.65-0.72)
+          if (normT <= 0.735) {
+            const tubeTopStart = entryY - 4;
+            const tubeTopSeated = seatedTopY + 14;
+            const tubeTopY = tubeTopStart + (tubeTopSeated - tubeTopStart) * tubeInP + (tubeTopStart - tubeTopSeated) * tubeOutP;
+            const tubeAlpha = clamp01((normT - 0.48) / 0.02) * (1 - clamp01((normT - 0.71) / 0.025));
+            const flangeY = Math.max(tubeTopY + 20, Math.min(tubeTopY + 140, cervBotY + 4));
+
+            html += `
+              <g class="iud-inserter-tube pointer-events-none" opacity="${tubeAlpha.toFixed(2)}">
+                <!-- Translucent outer insertion sleeve -->
+                <rect x="-5.4" y="${tubeTopY.toFixed(1)}" width="10.8" height="196" rx="4.2" fill="#E0F2FE" fill-opacity="0.72" stroke="#0369A1" stroke-width="2.0" />
+                <!-- Ergonomic blue/white slider handle at bottom -->
+                <rect x="-10.5" y="${(tubeTopY + 168).toFixed(1)}" width="21.0" height="72" rx="8" fill="#FEF9C3" stroke="#2B2235" stroke-width="2.0" />
+                <rect x="-5.2" y="${(tubeTopY + 180 + armUnfoldP * 18).toFixed(1)}" width="10.4" height="22" rx="4" fill="#0284C7" stroke="#1E3A8A" stroke-width="1.6" />
+                <!-- Depth flange at cervix -->
+                <rect x="-8.5" y="${(flangeY - 3).toFixed(1)}" width="17.0" height="6.0" rx="2.5" fill="#0284C7" stroke="#1E3A8A" stroke-width="1.5" />
+              </g>
+            `;
+
+            const tubeLblAlpha = clamp01((normT - 0.49) / 0.025) * (1 - clamp01((normT - 0.58) / 0.025));
+            if (tubeLblAlpha > 0.04) {
+              activeVidspecificLabelsMarkup += renderVidspecificLabel({
+                labelX: -158,
+                labelY: Math.max(120, Math.min(265, tubeTopY + 60)),
+                targetX: -6,
+                targetY: tubeTopY + 54,
+                text: 'Insertion Tube',
+                alpha: tubeLblAlpha,
+                align: 'end'
+              });
+            }
+          }
+
+          // Label the unfolding Hormonal / Non-Hormonal IUD arms!
+          const unfoldLblAlpha = clamp01((normT - 0.58) / 0.025) * (1 - clamp01((normT - 0.73) / 0.03));
+          if (unfoldLblAlpha > 0.04) {
+            activeVidspecificLabelsMarkup += renderVidspecificLabel({
+              labelX: -158,
+              labelY: seatedTopY + 8,
+              targetX: -24,
+              targetY: seatedTopY + 2,
+              text: `${iudLabelTxt} (Arms Unfolding)`,
+              alpha: unfoldLblAlpha,
+              align: 'end'
+            });
+          }
+
+          // 5) THIN LONG MEDICAL SCISSORS TRIMMING STRINGS TO ~3 CM (0.74 -> 0.87)
+          if (normT >= 0.735 && normT <= 0.88) {
+            const scInP = easeIO((normT - 0.74) / 0.06);
+            const scOutP = easeIO((normT - 0.825) / 0.045);
+            const snipP = clamp01((normT - 0.80) / 0.02); // blades snap shut at 0.80 -> 0.82!
+            const bladeAngle = 18 * (1 - snipP);          // 18 deg open -> 0 deg snipped shut
+            const scX = 112 + (8 - 112) * scInP + (112 - 8) * scOutP;
+            const scY = (cutY + 68) + (cutY - (cutY + 68)) * scInP + ((cutY + 68) - cutY) * scOutP;
+            const scAlpha = clamp01((normT - 0.74) / 0.02) * (1 - clamp01((normT - 0.855) / 0.02));
+
+            html += `
+              <g class="medical-scissors-tool pointer-events-none" transform="translate(${scX.toFixed(1)}, ${scY.toFixed(1)})" opacity="${scAlpha.toFixed(2)}">
+                <!-- Upper thin long scissor blade -->
+                <g transform="rotate(${(-bladeAngle).toFixed(1)}, 14, 14)">
+                  <path d="M -14 0 L 16 14 L 86 68" fill="none" stroke="#64748B" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M -14 0 L 16 14 L 86 68" fill="none" stroke="#F1F5F9" stroke-width="1.6" stroke-linecap="round" />
+                  <circle cx="92" cy="73" r="8.5" fill="none" stroke="#475569" stroke-width="2.8" />
+                </g>
+                <!-- Lower thin long scissor blade -->
+                <g transform="rotate(${(bladeAngle).toFixed(1)}, 14, 14)">
+                  <path d="M -14 2 L 16 14 L 74 82" fill="none" stroke="#475569" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M -14 2 L 16 14 L 74 82" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round" />
+                  <circle cx="79" cy="89" r="8.5" fill="none" stroke="#475569" stroke-width="2.8" />
+                </g>
+                <circle cx="15" cy="14" r="3.0" fill="#E2E8F0" stroke="#2B2235" stroke-width="1.5" />
+              </g>
+            `;
+
+            const scLblAlpha = clamp01((normT - 0.75) / 0.02) * (1 - clamp01((normT - 0.855) / 0.02));
+            if (scLblAlpha > 0.04) {
+              activeVidspecificLabelsMarkup += renderVidspecificLabel({
+                labelX: -158,
+                labelY: cutY + 12,
+                targetX: -6,
+                targetY: cutY + 2,
+                text: 'Medical Scissors (Trimming Strings)',
+                alpha: scLblAlpha,
+                align: 'end'
+              });
+            }
+          }
+
+          // Cut lower string ends gently falling away right after the snip (0.81 -> 0.89)
+          if (isSnipped && normT <= 0.90) {
+            const dropP = easeIO((normT - 0.81) / 0.08);
+            const dropAlpha = 1 - clamp01((normT - 0.85) / 0.04);
+            const strCol = chosenIud === 'non_hormonal' ? '#2563EB' : '#475569';
+            const dropY = cutY + 4 + dropP * 55;
+            const remLen = Math.max(22, longStrLen - trimmedStrLen);
+            html += `
+              <g opacity="${dropAlpha.toFixed(2)}" pointer-events="none">
+                <path d="M -2.5 ${dropY.toFixed(1)} Q -5 ${(dropY + remLen * 0.5).toFixed(1)} -2 ${(dropY + remLen).toFixed(1)}" fill="none" stroke="${strCol}" stroke-width="1.6" stroke-linecap="round" />
+                <path d="M 2.5 ${dropY.toFixed(1)} Q 5 ${(dropY + remLen * 0.5).toFixed(1)} 3 ${(dropY + remLen).toFixed(1)}" fill="none" stroke="${strCol}" stroke-width="1.6" stroke-linecap="round" />
+              </g>
+            `;
+          }
+
+          // 6) FINAL SEATED VIEW LABELS (0.90 -> 1.00): "IUD in Place" + "Strings (~3 cm)"
+          const finalIudLblAlpha = clamp01((normT - 0.90) / 0.03) * (1 - clamp01((normT - 0.985) / 0.015));
+          if (finalIudLblAlpha > 0.04) {
+            activeVidspecificLabelsMarkup += renderVidspecificLabel({
+              labelX: -158,
+              labelY: seatedTopY + 12,
+              targetX: -22,
+              targetY: seatedTopY + 4,
+              text: `${iudLabelTxt} in Place`,
+              alpha: finalIudLblAlpha,
+              align: 'end'
+            });
+            activeVidspecificLabelsMarkup += renderVidspecificLabel({
+              labelX: -158,
+              labelY: cutY - 6,
+              targetX: -4,
+              targetY: cutY - 6,
+              text: 'Strings (~3 cm)',
+              alpha: finalIudLblAlpha,
+              align: 'end'
             });
           }
         }

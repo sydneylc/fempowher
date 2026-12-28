@@ -7,8 +7,18 @@
  * written permission is strictly prohibited.
  */
 
-import React, { useState, useMemo } from 'https://esm.sh/react@18.3.1';
+import React, { useState, useMemo, useEffect } from 'https://esm.sh/react@18.3.1';
 import { renderSubpageBackButton } from './PregnancyHomePage.js?v=429';
+import ObgynTool3DViewer from '../components/ObgynTool3DViewer.js?v=501';
+import {
+  ClinicianBetweenLegsView,
+  SideAnatomyCrossSectionView
+} from '../components/ObgynToolAnatomyViews.js?v=501';
+import {
+  MY_VAGINA_STORAGE_KEY,
+  loadSavedMyVaginaState,
+  getResolvedMyVaginaConfig
+} from '../data/myVaginaSvgData.js?v=501';
 
 const h = React.createElement;
 
@@ -35,7 +45,6 @@ const SPECULUM_SIZE_VARIANTS = [
 
 function renderSpeculumSizeWidgetIcon(sizeId) {
   if (sizeId === 'pederson') {
-    // Sleek, flat, narrow blades (side-angle profile)
     return h(
       'svg',
       { viewBox: '0 0 44 44', className: 'w-9 h-9 shrink-0', fill: 'none', xmlns: 'http://www.w3.org/2000/svg' },
@@ -48,7 +57,6 @@ function renderSpeculumSizeWidgetIcon(sizeId) {
     );
   }
   if (sizeId === 'graves') {
-    // Wider, deeper-curved "duckbill" blades
     return h(
       'svg',
       { viewBox: '0 0 44 44', className: 'w-9 h-9 shrink-0', fill: 'none', xmlns: 'http://www.w3.org/2000/svg' },
@@ -60,7 +68,6 @@ function renderSpeculumSizeWidgetIcon(sizeId) {
       h('circle', { cx: '33.6', cy: '30.5', r: '2.2', fill: '#CBD5E1', stroke: '#2B2235', strokeWidth: '1.2' })
     );
   }
-  // Huffman / Pediatric: extra-narrow, noticeably shorter blades
   return h(
     'svg',
     { viewBox: '0 0 44 44', className: 'w-9 h-9 shrink-0', fill: 'none', xmlns: 'http://www.w3.org/2000/svg' },
@@ -126,11 +133,9 @@ const OBGYN_TOOLS_CATALOG = [
 
 function renderObgynToolIcon(toolId) {
   if (toolId === 'speculum') {
-    // Original 3/4 side-angle duckbill speculum cartoon SVG (keeps front-view speculum in IUD Insertion unchanged)
     return h(
       'svg',
       { viewBox: '0 0 48 48', className: 'w-9 h-9 shrink-0', fill: 'none', xmlns: 'http://www.w3.org/2000/svg' },
-      // Inner shadow cavity of lower duckbill blade
       h('path', {
         d: 'M7.5 16.5 C6.5 14.5, 9.5 12.8, 13.5 14 L30 22.5 L26.5 27.5 L11 19.5 C8.5 18.2, 8 17.4, 7.5 16.5 Z',
         fill: '#94A3B8',
@@ -138,7 +143,6 @@ function renderObgynToolIcon(toolId) {
         strokeWidth: '1.6',
         strokeLinejoin: 'round'
       }),
-      // Lower vertical handle arm (left/front lever)
       h('path', {
         d: 'M21 25.5 L22.2 38.5 C22.5 40.2, 24.8 40.2, 25 38.2 L24.6 26.5 Z',
         fill: '#B8C0CC',
@@ -146,7 +150,6 @@ function renderObgynToolIcon(toolId) {
         strokeWidth: '1.6',
         strokeLinejoin: 'round'
       }),
-      // Curved rear arch & main lower handle (right/back lever)
       h('path', {
         d: 'M28.5 17 C33.5 17.5, 34 22.5, 30.8 27.5 L31.2 41.5 C31.2 44.2, 27.5 44.5, 27.2 41.5 L27 29.2 L24 25.5 C26.8 24, 28.5 21, 28.5 17 Z',
         fill: '#B8C0CC',
@@ -154,7 +157,6 @@ function renderObgynToolIcon(toolId) {
         strokeWidth: '1.6',
         strokeLinejoin: 'round'
       }),
-      // Upper duckbill blade (angled upper-left -> rear arch)
       h('path', {
         d: 'M9 10.5 C8 8.4, 11.2 6.8, 15.2 8.2 L30.8 16.2 C32.6 17.2, 32.2 21.5, 29.2 23.6 L26.4 25.4 C24.8 23.6, 22.8 20.8, 19.8 19 L11.4 13.4 C9.8 12.4, 9.4 11.4, 9 10.5 Z',
         fill: '#D8DEE6',
@@ -162,7 +164,6 @@ function renderObgynToolIcon(toolId) {
         strokeWidth: '1.7',
         strokeLinejoin: 'round'
       }),
-      // Subtle specular shine on upper duckbill blade
       h('path', {
         d: 'M12.5 9.8 L26.2 16.8',
         stroke: '#FFFFFF',
@@ -170,10 +171,8 @@ function renderObgynToolIcon(toolId) {
         strokeLinecap: 'round',
         strokeOpacity: '0.85'
       }),
-      // Pivot pins on hinge
       h('circle', { cx: '24.6', cy: '25', r: '1.5', fill: '#E2E8F0', stroke: '#2B2235', strokeWidth: '1.3' }),
       h('circle', { cx: '29.2', cy: '20.5', r: '1.3', fill: '#E2E8F0', stroke: '#2B2235', strokeWidth: '1.2' }),
-      // Angled rear thumb-screw adjuster rod + wing nut
       h('line', { x1: '29.5', y1: '29.5', x2: '39.5', y2: '35.2', stroke: '#2B2235', strokeWidth: '2.0', strokeLinecap: 'round' }),
       h('ellipse', { cx: '34.5', cy: '32.3', rx: '2.0', ry: '3.6', transform: 'rotate(28 34.5 32.3)', fill: '#CBD5E1', stroke: '#2B2235', strokeWidth: '1.5' }),
       h('circle', { cx: '28.8', cy: '29.6', r: '1.8', fill: '#E2E8F0', stroke: '#2B2235', strokeWidth: '1.3' })
@@ -240,6 +239,58 @@ function renderObgynToolIcon(toolId) {
 export default function ObgynToolsHomePage1({ onBack, lang = 'en', t = {} }) {
   const [expandedToolId, setExpandedToolId] = useState(null);
   const [searchQuery, setSearchQuery] = useState('');
+  const [speculumSize, setSpeculumSize] = useState('graves');
+  const [bladeOpen3D, setBladeOpen3D] = useState(0.38);
+  const [animProgress, setAnimProgress] = useState(0.78);
+  const [isPlaying, setIsPlaying] = useState(false);
+
+  // Live synced My Vagina avatar settings (matches Up Close widget in My Body!)
+  const [savedVaginaState, setSavedVaginaState] = useState(() => loadSavedMyVaginaState());
+
+  useEffect(() => {
+    const syncVagina = () => setSavedVaginaState(loadSavedMyVaginaState());
+    const onStorage = (ev) => {
+      if (!ev || !ev.key || ev.key === MY_VAGINA_STORAGE_KEY) syncVagina();
+    };
+    window.addEventListener('storage', onStorage);
+    window.addEventListener('focus', syncVagina);
+    syncVagina();
+    return () => {
+      window.removeEventListener('storage', onStorage);
+      window.removeEventListener('focus', syncVagina);
+    };
+  }, []);
+
+  const vaginaConfig = useMemo(() => getResolvedMyVaginaConfig(savedVaginaState), [savedVaginaState]);
+
+  // Smooth synced playback loop for Clinician's View + Side Anatomy View
+  useEffect(() => {
+    if (!isPlaying) return undefined;
+    let rafId = null;
+    let lastTs = performance.now();
+    let holdTimer = 0;
+
+    const tick = (now) => {
+      const dt = Math.min(0.05, (now - lastTs) / 1000);
+      lastTs = now;
+      setAnimProgress((prev) => {
+        if (prev >= 1) {
+          holdTimer += dt;
+          if (holdTimer >= 1.15) {
+            holdTimer = 0;
+            return 0;
+          }
+          return 1;
+        }
+        return Math.min(1, prev + dt * 0.32);
+      });
+      rafId = requestAnimationFrame(tick);
+    };
+    rafId = requestAnimationFrame(tick);
+    return () => {
+      if (rafId) cancelAnimationFrame(rafId);
+    };
+  }, [isPlaying]);
 
   const filteredTools = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
@@ -248,6 +299,22 @@ export default function ObgynToolsHomePage1({ onBack, lang = 'en', t = {} }) {
       `${tool.name} ${tool.subtitle} ${tool.details} ${tool.procedureTag}`.toLowerCase().includes(q)
     );
   }, [searchQuery]);
+
+  const activeTool = useMemo(
+    () => OBGYN_TOOLS_CATALOG.find((tool) => tool.id === expandedToolId) || null,
+    [expandedToolId]
+  );
+
+  const handleSelectTool = (toolId) => {
+    setExpandedToolId((prev) => {
+      const next = prev === toolId ? null : toolId;
+      if (next) {
+        setAnimProgress(0.82);
+        setIsPlaying(false);
+      }
+      return next;
+    });
+  };
 
   return h(
     'div',
@@ -277,16 +344,16 @@ export default function ObgynToolsHomePage1({ onBack, lang = 'en', t = {} }) {
         )
       ),
 
-      // Main Layout: Slimmer Tools Bubble Pinned on the LEFT Side + Open White Canvas on the Right
+      // Main Layout: Slim Tools Bubble on the LEFT + Split 3-Panel Visual Workspace on the RIGHT
       h(
         'div',
-        { className: 'flex-1 flex flex-col sm:flex-row items-start gap-5 pt-1' },
-        // Left-Side Slim Bubble Listing All OB/GYN Procedure Tools + Search Bar in its Top-Right
+        { className: 'flex-1 flex flex-col md:flex-row items-start gap-4 pt-1' },
+        // Left-Side Slim Bubble Listing All OB/GYN Procedure Tools + Search Bar in Top-Right
         h(
           'div',
           {
             id: 'ObgynToolsLeftBubble1',
-            className: 'w-full sm:w-[300px] md:w-[318px] shrink-0 rounded-3xl border-2 border-[#2B2235] bg-white p-3.5 shadow-sm space-y-2.5'
+            className: 'w-full md:w-[278px] lg:w-[300px] xl:w-[316px] shrink-0 rounded-3xl border-2 border-[#2B2235] bg-white p-3.5 shadow-sm space-y-2.5'
           },
           // Bubble Header Row: Title on Left + Search Bar in Top-Right
           h(
@@ -303,10 +370,9 @@ export default function ObgynToolsHomePage1({ onBack, lang = 'en', t = {} }) {
               h(
                 'p',
                 { className: 'text-[9.5px] font-bold text-[#6E5D78] leading-tight mt-0.5' },
-                'Tap any tool to learn more.'
+                'Tap any tool to explore in 3D.'
               )
             ),
-            // Compact Search Bar in Top-Right of the Bubble
             h(
               'div',
               { className: 'relative w-[124px] sm:w-[132px] shrink-0' },
@@ -348,7 +414,7 @@ export default function ObgynToolsHomePage1({ onBack, lang = 'en', t = {} }) {
           // Scrollable Tool Cards List
           h(
             'div',
-            { className: 'flex flex-col gap-1.5 max-h-[540px] overflow-y-auto pr-0.5' },
+            { className: 'flex flex-col gap-1.5 max-h-[580px] overflow-y-auto pr-0.5' },
             filteredTools.length === 0
               ? h(
                   'div',
@@ -358,20 +424,22 @@ export default function ObgynToolsHomePage1({ onBack, lang = 'en', t = {} }) {
               : filteredTools.map((tool) => {
                   const isOpen = expandedToolId === tool.id;
                   return h(
-                    'button',
+                    'div',
                     {
                       key: tool.id,
-                      type: 'button',
-                      onClick: () => setExpandedToolId((prev) => (prev === tool.id ? null : tool.id)),
-                      className: `w-full text-left rounded-2xl border-2 p-2 transition cursor-pointer ${
+                      className: `w-full rounded-2xl border-2 p-2 transition ${
                         isOpen
                           ? 'border-[#D81159] bg-[#FFF0F6] shadow-xs'
                           : 'border-[#E5DCE8] bg-white hover:bg-[#FFF9FC] hover:border-[#CF366C]'
                       }`
                     },
                     h(
-                      'div',
-                      { className: 'flex items-center gap-2' },
+                      'button',
+                      {
+                        type: 'button',
+                        onClick: () => handleSelectTool(tool.id),
+                        className: 'w-full text-left flex items-center gap-2 cursor-pointer'
+                      },
                       h(
                         'div',
                         { className: 'w-10 h-10 rounded-xl border border-[#F3C8DA] bg-[#FFFBFD] flex items-center justify-center shrink-0' },
@@ -405,14 +473,21 @@ export default function ObgynToolsHomePage1({ onBack, lang = 'en', t = {} }) {
                             h(
                               'div',
                               { className: 'text-[9.5px] font-black uppercase tracking-wider text-[#9F133A]' },
-                              'Common Speculum Sizes'
+                              'Common Speculum Sizes (tap to preview)'
                             ),
-                            SPECULUM_SIZE_VARIANTS.map((sz) =>
-                              h(
-                                'div',
+                            SPECULUM_SIZE_VARIANTS.map((sz) => {
+                              const isSelSize = speculumSize === sz.id;
+                              return h(
+                                'button',
                                 {
                                   key: sz.id,
-                                  className: 'rounded-xl border border-[#F3C8DA] bg-white p-2 flex items-start gap-2'
+                                  type: 'button',
+                                  onClick: () => setSpeculumSize(sz.id),
+                                  className: `w-full text-left rounded-xl border p-2 flex items-start gap-2 transition cursor-pointer ${
+                                    isSelSize
+                                      ? 'border-[#D81159] bg-[#FFF7FA] ring-1 ring-[#FEACEC]'
+                                      : 'border-[#F3C8DA] bg-white hover:bg-[#FFFBFD]'
+                                  }`
                                 },
                                 h(
                                   'div',
@@ -428,7 +503,13 @@ export default function ObgynToolsHomePage1({ onBack, lang = 'en', t = {} }) {
                                     h('span', { className: 'text-[10.5px] font-black text-[#2B2235]' }, sz.name),
                                     h(
                                       'span',
-                                      { className: 'px-1.5 py-0.2 rounded-full text-[8.5px] font-extrabold bg-[#FFF0F6] text-[#9F133A] border border-[#FEACEC]' },
+                                      {
+                                        className: `px-1.5 py-0.2 rounded-full text-[8.5px] font-extrabold border ${
+                                          isSelSize
+                                            ? 'bg-[#9F133A] text-white border-[#9F133A]'
+                                            : 'bg-[#FFF0F6] text-[#9F133A] border-[#FEACEC]'
+                                        }`
+                                      },
                                       sz.tag
                                     )
                                   ),
@@ -438,8 +519,8 @@ export default function ObgynToolsHomePage1({ onBack, lang = 'en', t = {} }) {
                                     sz.desc
                                   )
                                 )
-                              )
-                            )
+                              );
+                            })
                           )
                       )
                   );
@@ -452,8 +533,86 @@ export default function ObgynToolsHomePage1({ onBack, lang = 'en', t = {} }) {
           )
         ),
 
-        // Open white canvas on the right ready for future big tool diagrams & visual guides
-        h('div', { className: 'flex-1 min-h-[240px] sm:min-h-[540px] w-full bg-white' })
+        // Right Interactive Stage:
+        // When a tool is selected -> Top-Left 360° 3D Tool Widget + Top-Right Clinician's View,
+        // Horizontal Divider Line, and Bottom Full-Width Side Anatomy View!
+        h(
+          'div',
+          { id: 'ObgynToolsRightStage1', className: 'flex-1 w-full min-w-0' },
+          !activeTool
+            ? h(
+                'div',
+                { className: 'w-full min-h-[420px] rounded-3xl border-2 border-dashed border-[#F3C8DA] bg-[#FFFBFD] flex flex-col items-center justify-center text-center p-8 gap-2' },
+                h(
+                  'div',
+                  { className: 'w-12 h-12 rounded-2xl border-2 border-[#CF366C] bg-white flex items-center justify-center text-xl shadow-xs' },
+                  '🔎'
+                ),
+                h(
+                  'h3',
+                  { className: 'text-base sm:text-lg font-black text-[#9F133A]' },
+                  'Select a Tool to Explore'
+                ),
+                h(
+                  'p',
+                  { className: 'text-xs font-bold text-[#6E5D78] max-w-md leading-relaxed' },
+                  'Tap Speculum or any OB/GYN tool on the left to open its 360° rotatable 3D view, the between-the-legs Clinician\'s View (matched to your My Vagina avatar), and the labeled Side Anatomy View.'
+                )
+              )
+            : h(
+                'div',
+                { className: 'w-full flex flex-col gap-4' },
+                // TOP HALF: 360° 3D Tool Widget (Left) + Clinician's View (Right)
+                h(
+                  'div',
+                  { className: 'grid grid-cols-1 sm:grid-cols-12 gap-4 items-stretch' },
+                  h(
+                    'div',
+                    { className: 'sm:col-span-5 flex flex-col' },
+                    h(ObgynTool3DViewer, {
+                      toolId: activeTool.id,
+                      toolName: activeTool.name,
+                      speculumSize,
+                      onChangeSpeculumSize: setSpeculumSize,
+                      bladeOpen: bladeOpen3D,
+                      onChangeBladeOpen: setBladeOpen3D
+                    })
+                  ),
+                  h(
+                    'div',
+                    { className: 'sm:col-span-7 flex flex-col' },
+                    h(ClinicianBetweenLegsView, {
+                      toolId: activeTool.id,
+                      speculumSize,
+                      vaginaConfig,
+                      progress: animProgress,
+                      isPlaying,
+                      onTogglePlay: () => {
+                        setIsPlaying((prev) => {
+                          if (!prev && animProgress >= 0.99) setAnimProgress(0);
+                          return !prev;
+                        });
+                      },
+                      onChangeProgress: (val) => {
+                        setIsPlaying(false);
+                        setAnimProgress(val);
+                      }
+                    })
+                  )
+                ),
+
+                // Clean Horizontal Split Line separating Top Half & Bottom Half (matching Sydney's sketch!)
+                h('hr', { className: 'border-t-2 border-[#2B2235] my-0.5 rounded-full' }),
+
+                // BOTTOM HALF: Full-Width Labeled Side Anatomy View
+                h(SideAnatomyCrossSectionView, {
+                  toolId: activeTool.id,
+                  speculumSize,
+                  vaginaConfig,
+                  progress: animProgress
+                })
+              )
+        )
       )
     )
   );

@@ -9352,12 +9352,47 @@
       { pct: 100, outer: '#3D1E0D', shade: '#241005', label: 'Deep Ebony' }
     ];
 
-    const myVaginaState = {
-      selectedTypeId: 'v1', // First vagina option of the choices is the default on the Vagina page of "How it may look."
-      skinPct: 76,
-      customOuterHex: null, // null means use the selected vagina type's default outer tone until slider/swatch is moved
-      customShadeHex: null
-    };
+    const MY_VAGINA_STORAGE_KEY = 'fempowher_my_vagina_state_v1';
+    const myVaginaState = (() => {
+      const defaults = {
+        selectedTypeId: 'v1', // First vagina option of the choices is the default on the Vagina page of "How it may look."
+        skinPct: 76,
+        customOuterHex: null, // null means use the selected vagina type's default outer tone until slider/swatch is moved
+        customShadeHex: null
+      };
+      try {
+        const raw = localStorage.getItem(MY_VAGINA_STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            if (MY_VAGINA_TYPES.some(v => v.id === parsed.selectedTypeId)) {
+              defaults.selectedTypeId = parsed.selectedTypeId;
+            }
+            if (Number.isFinite(Number(parsed.skinPct))) {
+              defaults.skinPct = Number(parsed.skinPct);
+            }
+            if (typeof parsed.customOuterHex === 'string' && parsed.customOuterHex.startsWith('#')) {
+              defaults.customOuterHex = parsed.customOuterHex;
+            }
+            if (typeof parsed.customShadeHex === 'string' && parsed.customShadeHex.startsWith('#')) {
+              defaults.customShadeHex = parsed.customShadeHex;
+            }
+          }
+        }
+      } catch (e) {}
+      return defaults;
+    })();
+
+    function persistMyVaginaState() {
+      try {
+        localStorage.setItem(MY_VAGINA_STORAGE_KEY, JSON.stringify({
+          selectedTypeId: myVaginaState.selectedTypeId,
+          skinPct: myVaginaState.skinPct,
+          customOuterHex: myVaginaState.customOuterHex,
+          customShadeHex: myVaginaState.customShadeHex
+        }));
+      } catch (e) {}
+    }
 
     function interpolateMyVaginaSkinTone(pctVal) {
       const p = Math.max(0, Math.min(100, Number(pctVal) || 0));
@@ -9888,6 +9923,7 @@
     function selectMyVaginaType(vId, ev) {
       if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
       myVaginaState.selectedTypeId = vId;
+      persistMyVaginaState();
       // Intentionally does NOT affect myCharacterState or the My Character avatar!
       renderMyVaginaAppsGrid();
     }
@@ -9898,6 +9934,7 @@
       const tone = interpolateMyVaginaSkinTone(myVaginaState.skinPct);
       myVaginaState.customOuterHex = tone.outer;
       myVaginaState.customShadeHex = tone.shade;
+      persistMyVaginaState();
       renderMyVaginaAppsGrid();
     }
     window.handleMyVaginaSkinSlider = handleMyVaginaSkinSlider;

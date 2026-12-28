@@ -437,7 +437,10 @@ export function SideAnatomyCrossSectionView({
   toolId,
   speculumSize = 'graves',
   vaginaConfig,
-  progress = 0.72
+  progress = 0.72,
+  isPlaying = false,
+  onTogglePlay,
+  onChangeProgress
 }) {
   const { outer, shade } = vaginaConfig;
   const skinBase = outer;
@@ -453,9 +456,9 @@ export function SideAnatomyCrossSectionView({
   const openT = isSpec ? easeInOut((p - 0.45) / 0.55) : 0.88;
   const toolActT = isSpec ? 0 : easeInOut(p);
 
-  // Speculum geometry in sagittal view (entering along vaginal canal axis from lower-right ~ (395, 195) toward cervix ~ (298, 178))
-  const bladeLen = speculumSize === 'huffman' ? 84 : speculumSize === 'pederson' ? 108 : 114;
-  const bladeThick = speculumSize === 'graves' ? 11 : speculumSize === 'pederson' ? 7.5 : 6.2;
+  // Speculum geometry in sagittal view: Huffman is thinner (not stubby), Pederson narrow, Graves fuller duckbill
+  const bladeLen = speculumSize === 'huffman' ? 102 : speculumSize === 'pederson' ? 110 : 114;
+  const bladeThick = speculumSize === 'graves' ? 11.5 : speculumSize === 'pederson' ? 7.5 : 5.6;
   const slideOffsetX = (1 - enterT) * 92;
   const slideOffsetY = (1 - enterT) * 24;
   const openDeg = openT * (speculumSize === 'huffman' ? 11 : speculumSize === 'pederson' ? 14 : 17.5);
@@ -574,7 +577,7 @@ export function SideAnatomyCrossSectionView({
     },
     h(
       'div',
-      { className: 'flex flex-wrap items-baseline justify-between gap-2 mb-2' },
+      { className: 'flex flex-wrap items-center justify-between gap-2 mb-2' },
       h(
         'div',
         null,
@@ -590,13 +593,32 @@ export function SideAnatomyCrossSectionView({
         )
       ),
       h(
-        'span',
-        { className: 'px-2.5 py-0.5 rounded-full text-[10px] font-extrabold bg-[#FFF0F6] text-[#9F133A] border border-[#FEACEC]' },
-        speculumSize === 'pederson'
-          ? 'Pederson (Flat & Narrow)'
-          : speculumSize === 'huffman'
-            ? 'Huffman / Pediatric'
-            : 'Graves (Curved Duckbill)'
+        'div',
+        { className: 'flex items-center gap-2 shrink-0' },
+        h(
+          'span',
+          { className: 'px-2.5 py-0.5 rounded-full text-[10px] font-extrabold bg-[#FFF0F6] text-[#9F133A] border border-[#FEACEC]' },
+          speculumSize === 'pederson'
+            ? 'Pederson (Flat & Narrow)'
+            : speculumSize === 'huffman'
+              ? 'Huffman / Pediatric'
+              : 'Graves (Curved Duckbill)'
+        ),
+        h(
+          'button',
+          {
+            type: 'button',
+            id: 'SideAnatomyPlayToggleBtn1',
+            onClick: onTogglePlay,
+            className: `px-2.5 py-1.5 rounded-full border-2 text-[10.5px] font-black flex items-center gap-1 transition cursor-pointer shrink-0 ${
+              isPlaying
+                ? 'border-[#D81159] bg-[#9F133A] text-white'
+                : 'border-[#CF366C] bg-[#FFF0F6] text-[#9F133A] hover:bg-[#FCE7F3]'
+            }`
+          },
+          h('span', null, isPlaying ? '⏸' : '▶'),
+          h('span', null, isPlaying ? 'Pause' : 'Play')
+        )
       )
     ),
 
@@ -901,6 +923,26 @@ export function SideAnatomyCrossSectionView({
           h('text', { x: 586, y: 282.5, textAnchor: 'middle', fontSize: 10.5, fontWeight: 800, fill: ink, fontFamily: 'system-ui, sans-serif' }, 'Speculum')
         )
       )
+    ),
+
+    // Bottom Synced Insert & Open Dial (matches Clinician's View!)
+    h(
+      'div',
+      { className: 'flex items-center gap-2.5 pt-2.5 mt-2 border-t border-[#F3E6EE]' },
+      h(
+        'span',
+        { className: 'text-[10px] font-extrabold text-[#6E5D78] whitespace-nowrap' },
+        toolId === 'speculum' ? 'Insert & Open' : 'Step Motion'
+      ),
+      h('input', {
+        type: 'range',
+        id: 'SideAnatomyInsertSlider1',
+        min: 0,
+        max: 100,
+        value: Math.round(p * 100),
+        onChange: (e) => onChangeProgress && onChangeProgress(Number(e.target.value) / 100),
+        className: 'w-full accent-[#D81159] cursor-pointer h-1.5'
+      })
     )
   );
 }

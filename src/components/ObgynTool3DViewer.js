@@ -7,8 +7,8 @@
  * written permission is strictly prohibited.
  *
  * Interactive 360-degree 3D mesh viewer for OB/GYN procedure tools.
- * Zero external dependencies: high-DPI shaded polygon renderer with full
- * mouse + touch drag rotation across all angles.
+ * Zero external dependencies: high-DPI smooth-shaded polygon renderer (zero internal
+ * wireframe grid) with full mouse + touch drag rotation across all angles.
  */
 
 import React, { useState, useRef, useEffect } from 'https://esm.sh/react@18.3.1';
@@ -27,10 +27,10 @@ function parseHex(hex) {
 
 function shadeColor(hex, intensity, spec = 0) {
   const [r, g, b] = parseHex(hex);
-  const k = Math.max(0.32, Math.min(1.22, intensity));
-  const rr = Math.min(255, Math.round(r * k + spec * 72));
-  const gg = Math.min(255, Math.round(g * k + spec * 72));
-  const bb = Math.min(255, Math.round(b * k + spec * 78));
+  const k = Math.max(0.36, Math.min(1.22, intensity));
+  const rr = Math.min(255, Math.round(r * k + spec * 82));
+  const gg = Math.min(255, Math.round(g * k + spec * 82));
+  const bb = Math.min(255, Math.round(b * k + spec * 88));
   return `rgb(${rr},${gg},${bb})`;
 }
 
@@ -72,18 +72,38 @@ function rotatePointByQuat(p, q) {
 
 function makeDefaultQuat(toolId) {
   if (toolId === 'speculum') {
-    const qy = quatFromAxisAngle(0, 1, 0, -0.58);
-    const qx = quatFromAxisAngle(1, 0, 0, 0.22);
+    const qy = quatFromAxisAngle(0, 1, 0, -0.52);
+    const qx = quatFromAxisAngle(1, 0, 0, 0.20);
     return quatNormalize(quatMultiply(qx, qy));
   }
-  const qy = quatFromAxisAngle(0, 1, 0, -0.42);
-  const qx = quatFromAxisAngle(1, 0, 0, 0.18);
+  const qy = quatFromAxisAngle(0, 1, 0, -0.40);
+  const qx = quatFromAxisAngle(1, 0, 0, 0.16);
   return quatNormalize(quatMultiply(qx, qy));
 }
 
-// Geometry builder helpers
-function addQuad(faces, p0, p1, p2, p3, color, stroke = '#2B2235', strokeAlpha = 0.55, shiny = 0.35) {
-  faces.push({ pts: [p0, p1, p2, p3], color, stroke, strokeAlpha, shiny });
+// Smooth surface primitives:
+// Internal mesh quads use strokeAlpha = 0 (seamless fill with self-color anti-gap stroke, NO wireframe grid!)
+// Crisp dark ink strokes are drawn ONLY on explicit outer contour/rim edges.
+function addQuad(faces, p0, p1, p2, p3, color, opts = {}) {
+  faces.push({
+    type: 'poly',
+    pts: [p0, p1, p2, p3],
+    color,
+    outline: Boolean(opts.outline),
+    stroke: opts.stroke || '#2B2235',
+    strokeAlpha: opts.strokeAlpha ?? 0,
+    shiny: opts.shiny ?? 0.45
+  });
+}
+
+function addContourLine(faces, pA, pB, color = '#2B2235', width = 1.35, alpha = 0.78) {
+  faces.push({
+    type: 'line',
+    pts: [pA, pB],
+    color,
+    width,
+    alpha
+  });
 }
 
 function addBox(faces, cx, cy, cz, sx, sy, sz, color, transformFn = null, opts = {}) {
@@ -101,15 +121,13 @@ function addBox(faces, cx, cy, cz, sx, sy, sz, color, transformFn = null, opts =
     [cx - hx, cy + hy, cz + hz]
   ];
   const v = transformFn ? raw.map(transformFn) : raw;
-  const stroke = opts.stroke || '#2B2235';
-  const strokeAlpha = opts.strokeAlpha ?? 0.52;
-  const shiny = opts.shiny ?? 0.4;
-  addQuad(faces, v[4], v[5], v[6], v[7], color, stroke, strokeAlpha, shiny); // front
-  addQuad(faces, v[1], v[0], v[3], v[2], color, stroke, strokeAlpha, shiny); // back
-  addQuad(faces, v[0], v[4], v[7], v[3], color, stroke, strokeAlpha, shiny); // left
-  addQuad(faces, v[5], v[1], v[2], v[6], color, stroke, strokeAlpha, shiny); // right
-  addQuad(faces, v[3], v[7], v[6], v[2], color, stroke, strokeAlpha, shiny); // top
-  addQuad(faces, v[0], v[1], v[5], v[4], color, stroke, strokeAlpha, shiny); // bottom
+  const fOpts = { strokeAlpha: opts.strokeAlpha ?? 0.42, shiny: opts.shiny ?? 0.42 };
+  addQuad(faces, v[4], v[5], v[6], v[7], color, fOpts);
+  addQuad(faces, v[1], v[0], v[3], v[2], color, fOpts);
+  addQuad(faces, v[0], v[4], v[7], v[3], color, fOpts);
+  addQuad(faces, v[5], v[1], v[2], v[6], color, fOpts);
+  addQuad(faces, v[3], v[7], v[6], v[2], color, fOpts);
+  addQuad(faces, v[0], v[1], v[5], v[4], color, fOpts);
 }
 
 function addCylinder(faces, pA, pB, rA, rB, segs, color, opts = {}) {
@@ -120,8 +138,7 @@ function addCylinder(faces, pA, pB, rA, rB, segs, color, opts = {}) {
   const ux = dx / len;
   const uy = dy / len;
   const uz = dz / len;
-  // Orthogonal basis (vx,vy,vz) and (wx,wy,wz)
-  let ref = Math.abs(uy) < 0.85 ? [0, 1, 0] : [1, 0, 0];
+  const ref = Math.abs(uy) < 0.85 ? [0, 1, 0] : [1, 0, 0];
   let vx = uy * ref[2] - uz * ref[1];
   let vy = uz * ref[0] - ux * ref[2];
   let vz = ux * ref[1] - uy * ref[0];
@@ -148,23 +165,21 @@ function addCylinder(faces, pA, pB, rA, rB, segs, color, opts = {}) {
       pB[2] + (vz * ca + wz * sa) * rB
     ]);
   }
-  const stroke = opts.stroke || '#2B2235';
-  const strokeAlpha = opts.strokeAlpha ?? 0.35;
-  const shiny = opts.shiny ?? 0.5;
+  const shiny = opts.shiny ?? 0.55;
+  // Seamless smooth curved sides (strokeAlpha: 0 -> ZERO grid lines!)
   for (let i = 0; i < segs; i++) {
     const next = (i + 1) % segs;
-    addQuad(faces, ringA[i], ringA[next], ringB[next], ringB[i], color, stroke, strokeAlpha, shiny);
+    addQuad(faces, ringA[i], ringA[next], ringB[next], ringB[i], color, { strokeAlpha: 0, shiny });
   }
-  // End caps
   if (opts.capA !== false && rA > 0.01) {
-    faces.push({ pts: ringA.slice().reverse(), color, stroke, strokeAlpha: 0.45, shiny });
+    faces.push({ type: 'poly', pts: ringA.slice().reverse(), color, stroke: '#2B2235', strokeAlpha: 0.35, shiny });
   }
   if (opts.capB !== false && rB > 0.01) {
-    faces.push({ pts: ringB.slice(), color, stroke, strokeAlpha: 0.45, shiny });
+    faces.push({ type: 'poly', pts: ringB.slice(), color, stroke: '#2B2235', strokeAlpha: 0.35, shiny });
   }
 }
 
-function addTorusRing(faces, cx, cy, cz, majorR, minorR, majorSegs, minorSegs, planeAxis, color, opts = {}) {
+function addTorusRing(faces, cx, cy, cz, majorR, minorR, majorSegs, minorSegs, planeAxis, color) {
   const pts = [];
   for (let i = 0; i < majorSegs; i++) {
     const theta = (i / majorSegs) * Math.PI * 2;
@@ -176,41 +191,37 @@ function addTorusRing(faces, cx, cy, cz, majorR, minorR, majorSegs, minorSegs, p
       const cp = Math.cos(phi);
       const sp = Math.sin(phi);
       const r = majorR + minorR * cp;
-      let x = 0, y = 0, z = 0;
-      if (planeAxis === 'xy') {
-        x = cx + r * ct;
-        y = cy + r * st;
-        z = cz + minorR * sp;
-      } else {
-        x = cx + minorR * sp;
-        y = cy + r * st;
-        z = cz + r * ct;
-      }
+      const x = planeAxis === 'xy' ? cx + r * ct : cx + minorR * sp;
+      const y = cy + r * st;
+      const z = planeAxis === 'xy' ? cz + minorR * sp : cz + r * ct;
       ring.push([x, y, z]);
     }
     pts.push(ring);
   }
-  const stroke = opts.stroke || '#2B2235';
-  const strokeAlpha = opts.strokeAlpha ?? 0.3;
   for (let i = 0; i < majorSegs; i++) {
     const ni = (i + 1) % majorSegs;
     for (let j = 0; j < minorSegs; j++) {
       const nj = (j + 1) % minorSegs;
-      addQuad(faces, pts[i][j], pts[ni][j], pts[ni][nj], pts[i][nj], color, stroke, strokeAlpha, 0.55);
+      addQuad(faces, pts[i][j], pts[ni][j], pts[ni][nj], pts[i][nj], color, { strokeAlpha: 0, shiny: 0.58 });
     }
   }
 }
 
 /**
- * Builds a hollow, curved duckbill speculum blade mesh with outer + inner surfaces
- * so rotating 360 degrees lets the user look straight inside the blades as well as around the exterior.
+ * Smooth, grid-free hollow curved duckbill speculum blade with a true rounded spoon/duckbill tip!
+ * Matches real anatomical shapes:
+ * - Huffman / Pediatric: thin, slender bills (nearly full length) with smooth rounded curved end
+ * - Pederson: flat, narrow bills with smooth rounded curved end
+ * - Graves: wider, fuller curved duckbill spoon with broader rounded tip flare
  */
 function addDuckbillBlade(faces, cfg) {
   const {
     isUpper,
     length,
-    halfWidth,
+    baseHalfW,
+    tipFlareRatio,
     archDepth,
+    spoonDip,
     pivotX,
     pivotY,
     angleRad,
@@ -218,9 +229,9 @@ function addDuckbillBlade(faces, cfg) {
     innerColor
   } = cfg;
 
-  const uSteps = 9; // along length from rear (0) to rounded duckbill tip (1)
-  const vSteps = 7; // across arch from -1 to +1
-  const dir = isUpper ? 1 : -1; // upper blade domes +Y, lower blade domes -Y
+  const uSteps = 18; // high smoothness along bill -> zero faceting
+  const vSteps = 12; // high smoothness across curved arch
+  const dir = isUpper ? 1 : -1;
 
   const cosA = Math.cos(angleRad);
   const sinA = Math.sin(angleRad);
@@ -233,18 +244,44 @@ function addDuckbillBlade(faces, cfg) {
 
   const gridOut = [];
   const gridIn = [];
-  const thickness = 0.045;
+  const thickness = 0.042;
 
   for (let iu = 0; iu <= uSteps; iu++) {
-    const u = iu / uSteps; // 0 = rear base near hinge, 1 = rounded front tip
-    const xLocal = -u * length; // blades extend toward -X (matching 3/4 drawing orientation)
-    // Gentle duckbill taper & rounded tip width profile
-    const tipRound = u > 0.72 ? Math.sqrt(Math.max(0.04, 1 - Math.pow((u - 0.72) / 0.28, 2))) : 1;
-    const midFlare = 1 + 0.12 * Math.sin(u * Math.PI);
-    const w = halfWidth * midFlare * tipRound;
-    // Slight smooth vertical duckbill spoon curvature along length
-    const spoonY = dir * (0.11 + 0.08 * Math.sin(u * Math.PI * 0.85)) * (u > 0.86 ? 0.72 : 1);
-    const arch = archDepth * (0.45 + 0.55 * tipRound);
+    const u = iu / uSteps; // 0 = rear base near yoke, 1 = rounded duckbill nose
+    const xLocal = -u * length;
+
+    // Anatomically faithful duckbill width profile:
+    // 1. Slight waist taper in middle, gentle rounded spoon flare near u ~ 0.72..0.84,
+    // 2. Broad, smooth semi-circular rounded end (NEVER a sharp pointy triangle!).
+    let wFactor = 1.0;
+    if (u < 0.18) {
+      // Smoothly widens slightly at rear collar
+      const t = u / 0.18;
+      wFactor = 1.06 - 0.12 * t;
+    } else if (u < 0.76) {
+      // Gentle neck to subtle rounded duckbill spoon flare near distal third
+      const t = (u - 0.18) / 0.58;
+      wFactor = 0.94 + (tipFlareRatio - 0.94) * Math.pow(Math.sin(t * Math.PI * 0.65), 1.3);
+    } else {
+      // True broad circular/elliptical rounded end cap (smooth semicircle!)
+      const t = (u - 0.76) / 0.24; // 0..1
+      // Keep minimum tiny width at u=1 so end closes smoothly without pinching into a sharp point
+      const semi = Math.sqrt(Math.max(0.015, 1 - Math.pow(t, 2.2)));
+      wFactor = tipFlareRatio * semi;
+    }
+
+    const w = baseHalfW * wFactor;
+
+    // Gentle spoon-curve along the bill length (curves smoothly inward/rounded at the duckbill tip!)
+    const billCurve =
+      dir *
+      (0.11 +
+        spoonDip * Math.sin(u * Math.PI * 0.82) -
+        (u > 0.72 ? spoonDip * 0.72 * Math.pow((u - 0.72) / 0.28, 2) : 0));
+
+    // Cross-sectional arch depth tapers smoothly into the rounded nose
+    const tipArchFade = u > 0.76 ? Math.sqrt(Math.max(0.08, 1 - Math.pow((u - 0.76) / 0.24, 2))) : 1;
+    const arch = archDepth * tipArchFade;
 
     const rowOut = [];
     const rowIn = [];
@@ -252,7 +289,7 @@ function addDuckbillBlade(faces, cfg) {
       const v = (iv / vSteps) * 2 - 1; // -1..+1 across Z
       const zLocal = v * w;
       const archCurve = Math.cos(v * Math.PI * 0.5);
-      const yBase = spoonY + dir * arch * archCurve;
+      const yBase = billCurve + dir * arch * archCurve;
       rowOut.push(transformLocal(xLocal, yBase + dir * thickness * 0.5, zLocal));
       rowIn.push(transformLocal(xLocal, yBase - dir * thickness * 0.5, zLocal));
     }
@@ -260,23 +297,29 @@ function addDuckbillBlade(faces, cfg) {
     gridIn.push(rowIn);
   }
 
+  // Smooth, gridless outer and inner curved metal surfaces (strokeAlpha: 0 -> ZERO grid lines!)
   for (let iu = 0; iu < uSteps; iu++) {
     for (let iv = 0; iv < vSteps; iv++) {
-      const isEdge = iu === 0 || iu === uSteps - 1 || iv === 0 || iv === vSteps - 1;
-      const alpha = isEdge ? 0.42 : 0.16;
       if (isUpper) {
-        addQuad(faces, gridOut[iu][iv], gridOut[iu + 1][iv], gridOut[iu + 1][iv + 1], gridOut[iu][iv + 1], outerColor, '#2B2235', alpha, 0.55);
-        addQuad(faces, gridIn[iu][iv + 1], gridIn[iu + 1][iv + 1], gridIn[iu + 1][iv], gridIn[iu][iv], innerColor, '#2B2235', 0.14, 0.2);
+        addQuad(faces, gridOut[iu][iv], gridOut[iu + 1][iv], gridOut[iu + 1][iv + 1], gridOut[iu][iv + 1], outerColor, { strokeAlpha: 0, shiny: 0.65 });
+        addQuad(faces, gridIn[iu][iv + 1], gridIn[iu + 1][iv + 1], gridIn[iu + 1][iv], gridIn[iu][iv], innerColor, { strokeAlpha: 0, shiny: 0.22 });
       } else {
-        addQuad(faces, gridOut[iu][iv + 1], gridOut[iu + 1][iv + 1], gridOut[iu + 1][iv], gridOut[iu][iv], outerColor, '#2B2235', alpha, 0.55);
-        addQuad(faces, gridIn[iu][iv], gridIn[iu + 1][iv], gridIn[iu + 1][iv + 1], gridIn[iu][iv + 1], innerColor, '#2B2235', 0.14, 0.2);
+        addQuad(faces, gridOut[iu][iv + 1], gridOut[iu + 1][iv + 1], gridOut[iu + 1][iv], gridOut[iu][iv], outerColor, { strokeAlpha: 0, shiny: 0.65 });
+        addQuad(faces, gridIn[iu][iv], gridIn[iu + 1][iv], gridIn[iu + 1][iv + 1], gridIn[iu][iv + 1], innerColor, { strokeAlpha: 0, shiny: 0.22 });
       }
     }
   }
-  // Side rims closing thickness between outer & inner surfaces
+
+  // Smooth rounded side rims + crisp thin outer border contour line around the bill perimeter ONLY!
   for (let iu = 0; iu < uSteps; iu++) {
-    addQuad(faces, gridOut[iu][0], gridIn[iu][0], gridIn[iu + 1][0], gridOut[iu + 1][0], '#CBD5E1', '#2B2235', 0.5, 0.4);
-    addQuad(faces, gridOut[iu][vSteps], gridOut[iu + 1][vSteps], gridIn[iu + 1][vSteps], gridIn[iu][vSteps], '#CBD5E1', '#2B2235', 0.5, 0.4);
+    addQuad(faces, gridOut[iu][0], gridIn[iu][0], gridIn[iu + 1][0], gridOut[iu + 1][0], '#CBD5E1', { strokeAlpha: 0, shiny: 0.5 });
+    addQuad(faces, gridOut[iu][vSteps], gridOut[iu + 1][vSteps], gridIn[iu + 1][vSteps], gridIn[iu][vSteps], '#CBD5E1', { strokeAlpha: 0, shiny: 0.5 });
+    addContourLine(faces, gridOut[iu][0], gridOut[iu + 1][0], '#2B2235', 1.25, 0.72);
+    addContourLine(faces, gridOut[iu][vSteps], gridOut[iu + 1][vSteps], '#2B2235', 1.25, 0.72);
+  }
+  // Rounded nose rim contour closing the tip cleanly
+  for (let iv = 0; iv < vSteps; iv++) {
+    addContourLine(faces, gridOut[uSteps][iv], gridOut[uSteps][iv + 1], '#2B2235', 1.25, 0.72);
   }
 }
 
@@ -285,31 +328,39 @@ function buildToolMesh(toolId, opts = {}) {
 
   if (toolId === 'speculum') {
     const sizeId = opts.speculumSize || 'graves';
-    const openFrac = Math.max(0, Math.min(1, Number(opts.bladeOpen ?? 0.35)));
+    const openFrac = Math.max(0, Math.min(1, Number(opts.bladeOpen ?? 0.38)));
 
-    // Real anatomical proportions by speculum type!
+    // True anatomical proportions matching Sydney's drawing:
+    // - Huffman / Pediatric: NOT much shorter, just distinctly thinner slender bills with rounded curved tips
+    // - Pederson: narrow flat-ish bills with smooth rounded curved tips
+    // - Graves: thicker, wider, fuller curved duckbill spoon with broader rounded tip!
     const dims =
       sizeId === 'pederson'
-        ? { length: 2.05, halfWidth: 0.34, archDepth: 0.13 } // Flat & narrow
+        ? { length: 2.08, baseHalfW: 0.34, tipFlareRatio: 1.05, archDepth: 0.13, spoonDip: 0.08 }
         : sizeId === 'huffman'
-          ? { length: 1.55, halfWidth: 0.25, archDepth: 0.11 } // Extra-narrow & short
-          : { length: 2.15, halfWidth: 0.56, archDepth: 0.26 }; // Graves: wider curved duckbill
+          ? { length: 1.94, baseHalfW: 0.22, tipFlareRatio: 1.02, archDepth: 0.10, spoonDip: 0.07 }
+          : { length: 2.14, baseHalfW: 0.52, tipFlareRatio: 1.24, archDepth: 0.24, spoonDip: 0.14 };
 
-    const steelLight = '#DCE3EC';
-    const steelMid = '#BAC4D1';
+    // Center the whole speculum nicely around (0, 0, 0) so it fills the 3D widget large and centered!
+    const cxOff = 0.32;
+    const cyOff = 0.24;
+
+    const steelLight = '#E2E8F0';
+    const steelMid = '#BDC7D5';
     const steelInner = '#94A3B8';
 
-    // Upper blade pivots upward around hinge (0.45, 0.28)
-    const upperAngle = -0.14 - openFrac * 0.34;
-    const lowerAngle = 0.08 + openFrac * 0.08;
+    const upperAngle = -0.10 - openFrac * 0.34;
+    const lowerAngle = 0.06 + openFrac * 0.09;
 
     addDuckbillBlade(faces, {
       isUpper: true,
       length: dims.length,
-      halfWidth: dims.halfWidth,
+      baseHalfW: dims.baseHalfW,
+      tipFlareRatio: dims.tipFlareRatio,
       archDepth: dims.archDepth,
-      pivotX: 0.55,
-      pivotY: 0.25,
+      spoonDip: dims.spoonDip,
+      pivotX: 0.44 + cxOff,
+      pivotY: 0.20 + cyOff,
       angleRad: upperAngle,
       outerColor: steelLight,
       innerColor: steelInner
@@ -318,51 +369,54 @@ function buildToolMesh(toolId, opts = {}) {
     addDuckbillBlade(faces, {
       isUpper: false,
       length: dims.length,
-      halfWidth: dims.halfWidth,
+      baseHalfW: dims.baseHalfW,
+      tipFlareRatio: dims.tipFlareRatio,
       archDepth: dims.archDepth,
-      pivotX: 0.55,
-      pivotY: 0.12,
+      spoonDip: dims.spoonDip,
+      pivotX: 0.44 + cxOff,
+      pivotY: 0.07 + cyOff,
       angleRad: lowerAngle,
       outerColor: steelMid,
-      innerColor: '#8292A6'
+      innerColor: '#8393A7'
     });
 
     // Rear curved U-yoke / collar frame connecting blades to handle
-    const yokeHalfZ = dims.halfWidth + 0.07;
-    addCylinder(faces, [0.58, 0.38, -yokeHalfZ], [0.68, -0.14, -yokeHalfZ], 0.08, 0.08, 8, steelMid);
-    addCylinder(faces, [0.58, 0.38, yokeHalfZ], [0.68, -0.14, yokeHalfZ], 0.08, 0.08, 8, steelMid);
-    addCylinder(faces, [0.68, -0.14, -yokeHalfZ], [0.68, -0.14, yokeHalfZ], 0.085, 0.085, 8, steelMid);
-    // Upper yoke arch over the viewing window (leaves viewing window open in the back!)
-    addCylinder(faces, [0.58, 0.38, -yokeHalfZ], [0.62, 0.62, -yokeHalfZ * 0.55], 0.07, 0.07, 8, steelLight);
-    addCylinder(faces, [0.62, 0.62, -yokeHalfZ * 0.55], [0.62, 0.62, yokeHalfZ * 0.55], 0.07, 0.07, 8, steelLight);
-    addCylinder(faces, [0.62, 0.62, yokeHalfZ * 0.55], [0.58, 0.38, yokeHalfZ], 0.07, 0.07, 8, steelLight);
+    const yokeHalfZ = dims.baseHalfW + 0.08;
+    const px = 0.48 + cxOff;
+    addCylinder(faces, [px, 0.34 + cyOff, -yokeHalfZ], [px + 0.08, -0.16 + cyOff, -yokeHalfZ], 0.075, 0.075, 10, steelMid);
+    addCylinder(faces, [px, 0.34 + cyOff, yokeHalfZ], [px + 0.08, -0.16 + cyOff, yokeHalfZ], 0.075, 0.075, 10, steelMid);
+    addCylinder(faces, [px + 0.08, -0.16 + cyOff, -yokeHalfZ], [px + 0.08, -0.16 + cyOff, yokeHalfZ], 0.082, 0.082, 10, steelMid);
+    // Upper yoke arch over the viewing window
+    addCylinder(faces, [px, 0.34 + cyOff, -yokeHalfZ], [px + 0.04, 0.56 + cyOff, -yokeHalfZ * 0.52], 0.068, 0.068, 10, steelLight);
+    addCylinder(faces, [px + 0.04, 0.56 + cyOff, -yokeHalfZ * 0.52], [px + 0.04, 0.56 + cyOff, yokeHalfZ * 0.52], 0.068, 0.068, 10, steelLight);
+    addCylinder(faces, [px + 0.04, 0.56 + cyOff, yokeHalfZ * 0.52], [px, 0.34 + cyOff, yokeHalfZ], 0.068, 0.068, 10, steelLight);
 
     // Main stationary downward grip handle
-    addBox(faces, 0.68, -0.82, 0, 0.19, 1.32, 0.24, steelMid);
-    addCylinder(faces, [0.68, -1.48, -0.09], [0.68, -1.48, 0.09], 0.11, 0.11, 8, steelLight);
+    addBox(faces, px + 0.08, -0.82 + cyOff, 0, 0.18, 1.24, 0.24, steelMid, null, { strokeAlpha: 0.38 });
+    addCylinder(faces, [px + 0.08, -1.44 + cyOff, -0.09], [px + 0.08, -1.44 + cyOff, 0.09], 0.105, 0.105, 10, steelLight);
 
-    // Front thumb lever arm (tilts subtly as blades open!)
-    const leverTilt = -0.12 - openFrac * 0.22;
+    // Front thumb lever arm (tilts smoothly as blades open)
+    const leverTilt = -0.10 - openFrac * 0.22;
+    const lx0 = px - 0.22;
+    const ly0 = 0.08 + cyOff;
     const leverRot = ([x, y, z]) => {
-      const dx = x - 0.36;
-      const dy = y - 0.12;
+      const dx = x - lx0;
+      const dy = y - ly0;
       return [
-        0.36 + dx * Math.cos(leverTilt) - dy * Math.sin(leverTilt),
-        0.12 + dx * Math.sin(leverTilt) + dy * Math.cos(leverTilt),
+        lx0 + dx * Math.cos(leverTilt) - dy * Math.sin(leverTilt),
+        ly0 + dx * Math.sin(leverTilt) + dy * Math.cos(leverTilt),
         z
       ];
     };
-    addBox(faces, 0.36, -0.44, 0, 0.14, 1.02, 0.19, steelLight, leverRot);
+    addBox(faces, lx0, -0.44 + cyOff, 0, 0.13, 0.96, 0.18, steelLight, leverRot, { strokeAlpha: 0.38 });
 
-    // Hinge pivot pins on both sides
-    addCylinder(faces, [0.46, 0.12, -yokeHalfZ - 0.07], [0.46, 0.12, yokeHalfZ + 0.07], 0.07, 0.07, 8, '#E2E8F0');
+    // Hinge pivot pin across yoke
+    addCylinder(faces, [px - 0.10, 0.08 + cyOff, -yokeHalfZ - 0.06], [px - 0.10, 0.08 + cyOff, yokeHalfZ + 0.06], 0.065, 0.065, 10, '#E2E8F0');
 
     // Rear angled adjustment screw rod + knurled thumb nut
-    addCylinder(faces, [0.55, -0.22, 0], [1.46, -0.58, 0], 0.045, 0.045, 8, '#64748B');
-    // Thumb nut wheel
-    addCylinder(faces, [1.02, -0.41, 0], [1.14, -0.46, 0], 0.19, 0.19, 12, '#CBD5E1');
-    // End screw tip
-    addCylinder(faces, [1.42, -0.56, 0], [1.50, -0.60, 0], 0.06, 0.05, 8, '#475569');
+    addCylinder(faces, [px - 0.02, -0.24 + cyOff, 0], [px + 0.84, -0.58 + cyOff, 0], 0.045, 0.045, 10, '#64748B');
+    addCylinder(faces, [px + 0.42, -0.42 + cyOff, 0], [px + 0.54, -0.47 + cyOff, 0], 0.185, 0.185, 14, '#CBD5E1');
+    addCylinder(faces, [px + 0.80, -0.56 + cyOff, 0], [px + 0.88, -0.60 + cyOff, 0], 0.058, 0.05, 10, '#475569');
 
     return faces;
   }
@@ -370,116 +424,93 @@ function buildToolMesh(toolId, opts = {}) {
   if (toolId === 'tenaculum') {
     const steel = '#CBD5E1';
     const steelDark = '#94A3B8';
-    // Crossed slender shafts from finger rings (bottom) through pivot to pincer tips (top)
-    addCylinder(faces, [-0.42, -1.35, -0.05], [0.0, 0.05, -0.04], 0.055, 0.048, 8, steel);
-    addCylinder(faces, [0.0, 0.05, -0.04], [0.22, 1.28, -0.03], 0.048, 0.032, 8, steel);
-    addCylinder(faces, [0.22, 1.28, -0.03], [0.04, 1.48, -0.02], 0.032, 0.018, 8, '#475569');
+    addCylinder(faces, [-0.42, -1.28, -0.05], [0.0, 0.08, -0.04], 0.055, 0.048, 10, steel);
+    addCylinder(faces, [0.0, 0.08, -0.04], [0.22, 1.32, -0.03], 0.048, 0.032, 10, steel);
+    addCylinder(faces, [0.22, 1.32, -0.03], [0.04, 1.52, -0.02], 0.032, 0.018, 10, '#475569');
 
-    addCylinder(faces, [0.42, -1.35, 0.05], [0.0, 0.05, 0.04], 0.055, 0.048, 8, steelDark);
-    addCylinder(faces, [0.0, 0.05, 0.04], [-0.22, 1.28, 0.03], 0.048, 0.032, 8, steelDark);
-    addCylinder(faces, [-0.22, 1.28, 0.03], [-0.04, 1.48, 0.02], 0.032, 0.018, 8, '#475569');
+    addCylinder(faces, [0.42, -1.28, 0.05], [0.0, 0.08, 0.04], 0.055, 0.048, 10, steelDark);
+    addCylinder(faces, [0.0, 0.08, 0.04], [-0.22, 1.32, 0.03], 0.048, 0.032, 10, steelDark);
+    addCylinder(faces, [-0.22, 1.32, 0.03], [-0.04, 1.52, 0.02], 0.032, 0.018, 10, '#475569');
 
-    // Pivot screw
-    addCylinder(faces, [0, 0.05, -0.10], [0, 0.05, 0.10], 0.09, 0.09, 10, '#E2E8F0');
-    // Ratchet lock bar near handles
-    addBox(faces, 0, -1.08, 0, 0.68, 0.08, 0.07, steelDark);
-    // Twin finger rings
-    addTorusRing(faces, -0.48, -1.56, -0.04, 0.25, 0.055, 14, 6, 'xy', steel);
-    addTorusRing(faces, 0.48, -1.56, 0.04, 0.25, 0.055, 14, 6, 'xy', steelDark);
+    addCylinder(faces, [0, 0.08, -0.10], [0, 0.08, 0.10], 0.09, 0.09, 12, '#E2E8F0');
+    addBox(faces, 0, -1.02, 0, 0.68, 0.08, 0.07, steelDark);
+    addTorusRing(faces, -0.48, -1.50, -0.04, 0.25, 0.055, 16, 8, 'xy', steel);
+    addTorusRing(faces, 0.48, -1.50, 0.04, 0.25, 0.055, 16, 8, 'xy', steelDark);
     return faces;
   }
 
   if (toolId === 'uterine_sound') {
-    // Slender gently curved measuring rod with cm marks + blue depth flange + grip handle
     const pts = [
-      [0, -1.45, 0],
-      [0, -0.60, 0],
+      [0, -1.40, 0],
+      [0, -0.58, 0],
       [0, 0.25, 0.02],
       [0.06, 0.85, 0.06],
       [0.18, 1.42, 0.12]
     ];
-    // Ergonomic flat handle at bottom
-    addBox(faces, 0, -1.25, 0, 0.26, 0.78, 0.14, '#FFFFFF');
-    // Rod segments
+    addBox(faces, 0, -1.20, 0, 0.26, 0.78, 0.14, '#FFFFFF');
     for (let i = 1; i < pts.length - 1; i++) {
-      addCylinder(faces, pts[i], pts[i + 1], 0.065, 0.055, 10, '#F1F5F9');
+      addCylinder(faces, pts[i], pts[i + 1], 0.068, 0.056, 12, '#F1F5F9');
     }
-    // Etched centimeter rings along shaft
     [0.05, 0.35, 0.65, 0.95, 1.20].forEach((yMark, idx) => {
       const xOff = idx >= 3 ? (idx - 2) * 0.05 : 0;
-      addCylinder(faces, [xOff, yMark, 0.04], [xOff, yMark + 0.035, 0.04], 0.072, 0.072, 8, '#334155');
+      addCylinder(faces, [xOff, yMark, 0.04], [xOff, yMark + 0.035, 0.04], 0.074, 0.074, 10, '#334155');
     });
-    // Blue cervical depth-marker flange
-    addBox(faces, 0, -0.22, 0.01, 0.48, 0.16, 0.22, '#3B82F6');
-    // Smooth rounded tip
-    addCylinder(faces, [0.18, 1.40, 0.12], [0.20, 1.52, 0.13], 0.095, 0.055, 10, '#FFFFFF');
+    addBox(faces, 0, -0.20, 0.01, 0.48, 0.16, 0.22, '#3B82F6');
+    addCylinder(faces, [0.18, 1.40, 0.12], [0.20, 1.52, 0.13], 0.095, 0.055, 12, '#FFFFFF');
     return faces;
   }
 
   if (toolId === 'insertion_tube') {
-    // Translucent sky-blue insertion sheath + movable blue flange + yellow ergonomic slider handle
-    addCylinder(faces, [0, -0.35, 0], [0, 1.45, 0], 0.10, 0.09, 12, '#BAE6FD');
-    // Inner visible folded IUD white tip peeking inside upper sheath
-    addCylinder(faces, [0, 0.95, 0], [0, 1.48, 0], 0.055, 0.045, 8, '#FFFFFF');
-    // Cervical depth flange collar
+    addCylinder(faces, [0, -0.35, 0], [0, 1.45, 0], 0.10, 0.09, 14, '#BAE6FD');
+    addCylinder(faces, [0, 0.95, 0], [0, 1.48, 0], 0.055, 0.045, 10, '#FFFFFF');
     addBox(faces, 0, 0.45, 0, 0.56, 0.16, 0.26, '#0284C7');
-    // Yellow-cream contoured applicator handle
     addBox(faces, 0, -0.95, 0, 0.44, 1.15, 0.22, '#FEF08A');
-    // Blue thumb slider button on front of handle
     addBox(faces, 0, -0.82, 0.13, 0.24, 0.38, 0.10, '#0284C7');
-    // Thumb ring at base
-    addTorusRing(faces, 0, -1.66, 0, 0.22, 0.055, 12, 6, 'xy', '#FDE047');
+    addTorusRing(faces, 0, -1.66, 0, 0.22, 0.055, 14, 8, 'xy', '#FDE047');
     return faces;
   }
 
   if (toolId === 'iud_device') {
     const isCopper = opts.iudVariant === 'copper';
-    // T-shaped flexible upper arms (curved gently like Mirena/Paragard)
-    addCylinder(faces, [0, 0.88, 0], [-0.55, 0.96, 0], 0.075, 0.068, 10, '#FFFFFF');
-    addCylinder(faces, [-0.55, 0.96, 0], [-1.02, 0.78, 0], 0.068, 0.06, 10, '#FFFFFF');
-    addCylinder(faces, [0, 0.88, 0], [0.55, 0.96, 0], 0.075, 0.068, 10, '#FFFFFF');
-    addCylinder(faces, [0.55, 0.96, 0], [1.02, 0.78, 0], 0.068, 0.06, 10, '#FFFFFF');
-    // Vertical stem
-    addCylinder(faces, [0, 0.88, 0], [0, -0.85, 0], 0.075, 0.075, 10, '#FFFFFF');
-    // Hormonal progestin cylinder (rose-pink) OR copper coil wrap
+    addCylinder(faces, [0, 0.88, 0], [-0.55, 0.96, 0], 0.078, 0.070, 12, '#FFFFFF');
+    addCylinder(faces, [-0.55, 0.96, 0], [-1.02, 0.78, 0], 0.070, 0.062, 12, '#FFFFFF');
+    addCylinder(faces, [0, 0.88, 0], [0.55, 0.96, 0], 0.078, 0.070, 12, '#FFFFFF');
+    addCylinder(faces, [0.55, 0.96, 0], [1.02, 0.78, 0], 0.070, 0.062, 12, '#FFFFFF');
+    addCylinder(faces, [0, 0.88, 0], [0, -0.85, 0], 0.078, 0.078, 12, '#FFFFFF');
     if (isCopper) {
       for (let i = 0; i < 8; i++) {
         const y0 = 0.62 - i * 0.16;
-        addCylinder(faces, [0, y0, 0], [0, y0 - 0.11, 0], 0.115, 0.115, 10, '#D97706');
+        addCylinder(faces, [0, y0, 0], [0, y0 - 0.11, 0], 0.118, 0.118, 12, '#D97706');
       }
-      addCylinder(faces, [-0.46, 0.95, 0], [-0.74, 0.91, 0], 0.095, 0.095, 8, '#D97706');
-      addCylinder(faces, [0.46, 0.95, 0], [0.74, 0.91, 0], 0.095, 0.095, 8, '#D97706');
+      addCylinder(faces, [-0.46, 0.95, 0], [-0.74, 0.91, 0], 0.098, 0.098, 10, '#D97706');
+      addCylinder(faces, [0.46, 0.95, 0], [0.74, 0.91, 0], 0.098, 0.098, 10, '#D97706');
     } else {
-      addCylinder(faces, [0, 0.66, 0], [0, -0.54, 0], 0.125, 0.125, 12, '#E05A93');
+      addCylinder(faces, [0, 0.66, 0], [0, -0.54, 0], 0.128, 0.128, 14, '#E05A93');
     }
-    // Bottom retrieval loop
-    addTorusRing(faces, 0, -0.98, 0, 0.12, 0.04, 12, 6, 'xy', '#FFFFFF');
-    // Two soft strings trailing below
-    addCylinder(faces, [-0.04, -1.10, 0], [-0.14, -1.72, 0.06], 0.022, 0.018, 6, '#64748B');
-    addCylinder(faces, [0.04, -1.10, 0], [0.14, -1.72, -0.06], 0.022, 0.018, 6, '#64748B');
+    addTorusRing(faces, 0, -0.98, 0, 0.12, 0.04, 14, 8, 'xy', '#FFFFFF');
+    addCylinder(faces, [-0.04, -1.10, 0], [-0.14, -1.72, 0.06], 0.022, 0.018, 8, '#64748B');
+    addCylinder(faces, [0.04, -1.10, 0], [0.14, -1.72, -0.06], 0.022, 0.018, 8, '#64748B');
     return faces;
   }
 
   // medical_scissors
   const sLight = '#CBD5E1';
   const sDark = '#94A3B8';
-  // Left handle -> pivot -> upper-right blade
-  addCylinder(faces, [-0.36, -1.28, -0.04], [0, 0.05, -0.04], 0.055, 0.055, 8, sLight);
-  addBox(faces, 0.18, 0.72, -0.04, 0.11, 1.32, 0.045, sLight, ([x, y, z]) => {
+  addCylinder(faces, [-0.36, -1.24, -0.04], [0, 0.08, -0.04], 0.055, 0.055, 10, sLight);
+  addBox(faces, 0.18, 0.74, -0.04, 0.11, 1.32, 0.045, sLight, ([x, y, z]) => {
     const a = -0.22;
-    const dx = x; const dy = y - 0.05;
-    return [dx * Math.cos(a) - dy * Math.sin(a), 0.05 + dx * Math.sin(a) + dy * Math.cos(a), z];
+    const dx = x; const dy = y - 0.08;
+    return [dx * Math.cos(a) - dy * Math.sin(a), 0.08 + dx * Math.sin(a) + dy * Math.cos(a), z];
   });
-  // Right handle -> pivot -> upper-left blade
-  addCylinder(faces, [0.36, -1.28, 0.04], [0, 0.05, 0.04], 0.055, 0.055, 8, sDark);
-  addBox(faces, -0.18, 0.72, 0.04, 0.11, 1.32, 0.045, sDark, ([x, y, z]) => {
+  addCylinder(faces, [0.36, -1.24, 0.04], [0, 0.08, 0.04], 0.055, 0.055, 10, sDark);
+  addBox(faces, -0.18, 0.74, 0.04, 0.11, 1.32, 0.045, sDark, ([x, y, z]) => {
     const a = 0.22;
-    const dx = x; const dy = y - 0.05;
-    return [dx * Math.cos(a) - dy * Math.sin(a), 0.05 + dx * Math.sin(a) + dy * Math.cos(a), z];
+    const dx = x; const dy = y - 0.08;
+    return [dx * Math.cos(a) - dy * Math.sin(a), 0.08 + dx * Math.sin(a) + dy * Math.cos(a), z];
   });
-  addCylinder(faces, [0, 0.05, -0.09], [0, 0.05, 0.09], 0.085, 0.085, 10, '#E2E8F0');
-  addTorusRing(faces, -0.44, -1.52, -0.04, 0.25, 0.055, 14, 6, 'xy', sLight);
-  addTorusRing(faces, 0.44, -1.52, 0.04, 0.25, 0.055, 14, 6, 'xy', sDark);
+  addCylinder(faces, [0, 0.08, -0.09], [0, 0.08, 0.09], 0.085, 0.085, 12, '#E2E8F0');
+  addTorusRing(faces, -0.44, -1.48, -0.04, 0.25, 0.055, 16, 8, 'xy', sLight);
+  addTorusRing(faces, 0.44, -1.48, 0.04, 0.25, 0.055, 16, 8, 'xy', sDark);
   return faces;
 }
 
@@ -488,7 +519,7 @@ export default function ObgynTool3DViewer({
   toolName,
   speculumSize = 'graves',
   onChangeSpeculumSize,
-  bladeOpen = 0.35,
+  bladeOpen = 0.38,
   onChangeBladeOpen
 }) {
   const canvasRef = useRef(null);
@@ -502,7 +533,6 @@ export default function ObgynTool3DViewer({
   const [iudVariant, setIudVariant] = useState('hormonal');
   const [renderTick, setRenderTick] = useState(0);
 
-  // Reset orientation nicely when switching tools
   useEffect(() => {
     quatRef.current = makeDefaultQuat(toolId);
     autoSpinRef.current = false;
@@ -511,7 +541,6 @@ export default function ObgynTool3DViewer({
     setRenderTick((n) => n + 1);
   }, [toolId]);
 
-  // Continuous gentle 360 spin loop while 360 mode is spinning (stops cleanly when user grabs)
   useEffect(() => {
     let rafId = null;
     const loop = () => {
@@ -533,14 +562,13 @@ export default function ObgynTool3DViewer({
     };
   }, [is360Active]);
 
-  // Draw the 3D mesh on high-DPI canvas
   useEffect(() => {
     const canvas = canvasRef.current;
     if (!canvas) return;
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
     const rect = canvas.getBoundingClientRect();
     const cssW = Math.max(200, rect.width || 280);
-    const cssH = Math.max(175, rect.height || 210);
+    const cssH = Math.max(195, rect.height || 235);
     if (canvas.width !== Math.round(cssW * dpr) || canvas.height !== Math.round(cssH * dpr)) {
       canvas.width = Math.round(cssW * dpr);
       canvas.height = Math.round(cssH * dpr);
@@ -552,42 +580,58 @@ export default function ObgynTool3DViewer({
     ctx.scale(dpr, dpr);
     ctx.clearRect(0, 0, cssW, cssH);
 
-    // Soft studio radial backdrop shadow under the tool
-    const bgGrad = ctx.createRadialGradient(cssW * 0.5, cssH * 0.52, 12, cssW * 0.5, cssH * 0.52, Math.max(cssW, cssH) * 0.55);
+    // Clean studio radial backdrop
+    const bgGrad = ctx.createRadialGradient(cssW * 0.5, cssH * 0.5, 14, cssW * 0.5, cssH * 0.5, Math.max(cssW, cssH) * 0.58);
     bgGrad.addColorStop(0, '#FFFFFF');
     bgGrad.addColorStop(1, '#FFF7FA');
     ctx.fillStyle = bgGrad;
     ctx.fillRect(0, 0, cssW, cssH);
 
-    // Subtle ground contact oval shadow
+    // Soft subtle ground shadow beneath the tool
     ctx.save();
     ctx.fillStyle = 'rgba(159, 19, 58, 0.07)';
     ctx.beginPath();
-    ctx.ellipse(cssW * 0.5, cssH * 0.87, cssW * 0.26, 9, 0, 0, Math.PI * 2);
+    ctx.ellipse(cssW * 0.5, cssH * 0.90, cssW * 0.30, 10, 0, 0, Math.PI * 2);
     ctx.fill();
     ctx.restore();
 
-    const meshFaces = buildToolMesh(toolId, { speculumSize, bladeOpen, iudVariant });
+    const meshItems = buildToolMesh(toolId, { speculumSize, bladeOpen, iudVariant });
     const q = quatRef.current;
 
-    const camDist = 6.4;
-    const scale = Math.min(cssW, cssH) * 0.78;
+    // Closer, larger projection so the Speculum and every tool fill the widget boldly!
+    const camDist = 5.4;
+    const scale = Math.min(cssW, cssH) * (toolId === 'speculum' ? 1.46 : 1.24);
     const cx = cssW * 0.50;
-    const cy = cssH * 0.54;
+    const cy = cssH * 0.52;
 
-    // Light direction (upper-left-front)
-    const lx = -0.45, ly = 0.65, lz = 0.61;
+    const lx = -0.42, ly = 0.68, lz = 0.60;
 
     const projected = [];
-    for (let i = 0; i < meshFaces.length; i++) {
-      const f = meshFaces[i];
-      const rPts = f.pts.map((p) => rotatePointByQuat(p, q));
-      // Average Z for painter's sort
+    for (let i = 0; i < meshItems.length; i++) {
+      const item = meshItems[i];
+      const rPts = item.pts.map((p) => rotatePointByQuat(p, q));
       let avgZ = 0;
       for (let k = 0; k < rPts.length; k++) avgZ += rPts[k][2];
       avgZ /= rPts.length;
 
-      // Face normal (for directional shading + specular)
+      const screenPts = rPts.map(([px, py, pz]) => {
+        const denom = Math.max(1.6, camDist - pz);
+        const persp = scale / denom;
+        return [cx + px * persp, cy - py * persp];
+      });
+
+      if (item.type === 'line') {
+        projected.push({
+          type: 'line',
+          avgZ: avgZ + 0.025, // slightly in front of its edge quad
+          screenPts,
+          color: item.color,
+          width: item.width,
+          alpha: item.alpha
+        });
+        continue;
+      }
+
       const a = rPts[0], b = rPts[1], c = rPts[2];
       const e1x = b[0] - a[0], e1y = b[1] - a[1], e1z = b[2] - a[2];
       const e2x = c[0] - a[0], e2y = c[1] - a[1], e2z = c[2] - a[2];
@@ -596,31 +640,24 @@ export default function ObgynTool3DViewer({
       let nz = e1x * e2y - e1y * e2x;
       const nLen = Math.hypot(nx, ny, nz) || 1;
       nx /= nLen; ny /= nLen; nz /= nLen;
-      // Double-sided lighting so inside of hollow blades is cleanly shaded
       if (nz < 0) {
         nx = -nx; ny = -ny; nz = -nz;
       }
 
       const ndotl = Math.max(0, nx * lx + ny * ly + nz * lz);
-      const intensity = 0.52 + ndotl * 0.62;
-      // Specular glint
+      const intensity = 0.54 + ndotl * 0.60;
       const hx = lx, hy = ly, hz = lz + 1;
       const hLen = Math.hypot(hx, hy, hz) || 1;
       const ndoth = Math.max(0, (nx * hx + ny * hy + nz * hz) / hLen);
-      const spec = Math.pow(ndoth, 14) * (f.shiny ?? 0.35);
-
-      const screenPts = rPts.map(([px, py, pz]) => {
-        const denom = Math.max(1.8, camDist - pz);
-        const persp = scale / denom;
-        return [cx + px * persp, cy - py * persp];
-      });
+      const spec = Math.pow(ndoth, 16) * (item.shiny ?? 0.45);
 
       projected.push({
+        type: 'poly',
         avgZ,
         screenPts,
-        fill: shadeColor(f.color, intensity, spec),
-        stroke: f.stroke,
-        strokeAlpha: f.strokeAlpha
+        fill: shadeColor(item.color, intensity, spec),
+        stroke: item.stroke,
+        strokeAlpha: item.strokeAlpha
       });
     }
 
@@ -628,6 +665,20 @@ export default function ObgynTool3DViewer({
 
     for (let i = 0; i < projected.length; i++) {
       const p = projected[i];
+      if (p.type === 'line') {
+        ctx.save();
+        ctx.globalAlpha = p.alpha;
+        ctx.strokeStyle = p.color;
+        ctx.lineWidth = p.width;
+        ctx.lineCap = 'round';
+        ctx.beginPath();
+        ctx.moveTo(p.screenPts[0][0], p.screenPts[0][1]);
+        ctx.lineTo(p.screenPts[1][0], p.screenPts[1][1]);
+        ctx.stroke();
+        ctx.restore();
+        continue;
+      }
+
       ctx.beginPath();
       ctx.moveTo(p.screenPts[0][0], p.screenPts[0][1]);
       for (let k = 1; k < p.screenPts.length; k++) {
@@ -636,6 +687,7 @@ export default function ObgynTool3DViewer({
       ctx.closePath();
       ctx.fillStyle = p.fill;
       ctx.fill();
+
       if (p.strokeAlpha > 0.05) {
         ctx.save();
         ctx.globalAlpha = p.strokeAlpha;
@@ -644,6 +696,12 @@ export default function ObgynTool3DViewer({
         ctx.lineJoin = 'round';
         ctx.stroke();
         ctx.restore();
+      } else {
+        // Self-colored 0.75px hairline eliminates sub-pixel polygon seams with ZERO visible grid!
+        ctx.strokeStyle = p.fill;
+        ctx.lineWidth = 0.75;
+        ctx.lineJoin = 'round';
+        ctx.stroke();
       }
     }
 
@@ -701,9 +759,9 @@ export default function ObgynTool3DViewer({
     'div',
     {
       id: 'ObgynTool3DCard1',
-      className: 'rounded-3xl border-2 border-[#2B2235] bg-white p-3.5 shadow-sm flex flex-col justify-between h-full min-h-[275px]'
+      className: 'rounded-3xl border-2 border-[#2B2235] bg-white p-3.5 shadow-sm flex flex-col justify-between h-full min-h-[295px]'
     },
-    // Top Header: Tool Name on Left + 360 Circling Arrows Button on Top-Right (matching sketch!)
+    // Top Header: Tool Name on Left + 360 Circling Arrows Button on Top-Right
     h(
       'div',
       { className: 'flex items-start justify-between gap-2' },
@@ -737,7 +795,6 @@ export default function ObgynTool3DViewer({
             },
             'Reset'
           ),
-        // Rounded square 360° circling arrows button (just like Sydney's sketch!)
         h(
           'button',
           {
@@ -764,10 +821,8 @@ export default function ObgynTool3DViewer({
               strokeLinecap: 'round',
               strokeLinejoin: 'round'
             },
-            // Upper-right circling arrow
             h('path', { d: 'M 7 11 A 8 8 0 0 1 20.5 9.2' }),
             h('polyline', { points: '17.2,6.2 21.2,9.3 17.5,12.2' }),
-            // Lower-left circling arrow
             h('path', { d: 'M 21 17 A 8 8 0 0 1 7.5 18.8' }),
             h('polyline', { points: '10.8,21.8 6.8,18.7 10.5,15.8' })
           )
@@ -779,7 +834,7 @@ export default function ObgynTool3DViewer({
     h(
       'div',
       {
-        className: `relative flex-1 min-h-[175px] my-1.5 rounded-2xl overflow-hidden border transition ${
+        className: `relative flex-1 min-h-[195px] my-1.5 rounded-2xl overflow-hidden border transition ${
           is360Active ? 'border-[#CF366C] ring-1 ring-[#FEACEC]' : 'border-[#F3E6EE]'
         } cursor-grab active:cursor-grabbing select-none touch-none`,
         onPointerDown: handlePointerDown,
@@ -803,7 +858,6 @@ export default function ObgynTool3DViewer({
       ? h(
           'div',
           { className: 'space-y-1.5 pt-1 border-t border-[#F3E6EE]' },
-          // Speculum size switcher synced with left-side Speculum size cards
           h(
             'div',
             { className: 'flex items-center justify-between gap-1' },
@@ -828,7 +882,6 @@ export default function ObgynTool3DViewer({
               )
             )
           ),
-          // Open / Close hinged duckbill blades slider
           h(
             'div',
             { className: 'flex items-center gap-2' },

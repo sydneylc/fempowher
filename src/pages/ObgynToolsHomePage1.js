@@ -9,11 +9,11 @@
 
 import React, { useState, useMemo, useEffect } from 'https://esm.sh/react@18.3.1';
 import { renderSubpageBackButton } from './PregnancyHomePage.js?v=429';
-import ObgynTool3DViewer from '../components/ObgynTool3DViewer.js?v=501';
+import ObgynTool3DViewer from '../components/ObgynTool3DViewer.js?v=502';
 import {
   ClinicianBetweenLegsView,
   SideAnatomyCrossSectionView
-} from '../components/ObgynToolAnatomyViews.js?v=501';
+} from '../components/ObgynToolAnatomyViews.js?v=502';
 import {
   MY_VAGINA_STORAGE_KEY,
   loadSavedMyVaginaState,
@@ -604,12 +604,23 @@ export default function ObgynToolsHomePage1({ onBack, lang = 'en', t = {} }) {
                 // Clean Horizontal Split Line separating Top Half & Bottom Half (matching Sydney's sketch!)
                 h('hr', { className: 'border-t-2 border-[#2B2235] my-0.5 rounded-full' }),
 
-                // BOTTOM HALF: Full-Width Labeled Side Anatomy View
+                // BOTTOM HALF: Full-Width Labeled Side Anatomy View (with Play & Insert/Open dial!)
                 h(SideAnatomyCrossSectionView, {
                   toolId: activeTool.id,
                   speculumSize,
                   vaginaConfig,
-                  progress: animProgress
+                  progress: animProgress,
+                  isPlaying,
+                  onTogglePlay: () => {
+                    setIsPlaying((prev) => {
+                      if (!prev && animProgress >= 0.99) setAnimProgress(0);
+                      return !prev;
+                    });
+                  },
+                  onChangeProgress: (val) => {
+                    setIsPlaying(false);
+                    setAnimProgress(val);
+                  }
                 })
               )
         )

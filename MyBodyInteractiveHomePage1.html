@@ -16791,6 +16791,7 @@
         if (Array.isArray(it.subItems) && it.subItems.length > 0) {
           const isSubOpen = !!openNatCyclesSubDropdowns[it.id];
           const activeSubCount = it.subItems.filter(sub => activeIds.has(sub.id)).length;
+          const firstVideoSub = it.subItems.find(sub => isVideoCapableButton(sub));
           const subButtonsHtml = isSubOpen
             ? `
               <div class="mt-2 pt-2 border-t border-[#F3C8DA] flex flex-col gap-1.5" onclick="event.stopPropagation()">
@@ -16844,6 +16845,7 @@
                   ${trMyBodyPhrase(it.title)}${activeSubCount > 0 ? ` (${activeSubCount})` : ''}
                 </span>
                 <span class="inline-flex items-center gap-1.5 shrink-0">
+                  ${firstVideoSub ? renderMiniVideoPlayBadgeSVG(firstVideoSub.id) : ''}
                   <span class="text-xs font-black text-[#9F133A] shrink-0">${isSubOpen ? '▾' : '▸'}</span>
                 </span>
               </div>
@@ -17011,6 +17013,7 @@
                 if (stBtn.isSubFlyoutTrigger) {
                   const isSubOpen = openFormatASubFlyoutId === stBtn.id;
                   const activeSubCount = (stBtn.subFlyoutItems || []).filter(s => !s.isPlaceholderOnly && isBtnActive(s)).length;
+                  const firstVideoSub = (stBtn.subFlyoutItems || []).find(s => !s.isPlaceholderOnly && isVideoCapableButton(s));
                   const subItemsHtml = isSubOpen
                     ? `
                       <div class="mt-1.5 p-2 rounded-xl bg-[#FFF9FC] border-2 border-[#9F133A] shadow-md flex flex-col gap-1.5">
@@ -17078,7 +17081,10 @@
                         }; ${isSubOpen || activeSubCount > 0 ? 'border-color:#9F133A;' : ''}"
                       >
                         <span>${trMyBodyPhrase(stBtn.label)}${activeSubCount > 0 ? ` (${activeSubCount})` : ''}</span>
-                        <span class="text-[#9F133A] font-black text-xs leading-none">${isSubOpen ? '▾' : '▸'}</span>
+                        <span class="inline-flex items-center gap-1 shrink-0">
+                          ${firstVideoSub ? renderMiniVideoPlayBadgeSVG(firstVideoSub.id) : ''}
+                          <span class="text-[#9F133A] font-black text-xs leading-none">${isSubOpen ? '▾' : '▸'}</span>
+                        </span>
                       </button>
                       ${subItemsHtml}
                     </div>

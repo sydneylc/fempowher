@@ -8,7 +8,8 @@
  */
 
 // Regions, Upazila District Polygons (matching the Cox's Bazar sketch), Women's Safe Havens, OB/GYN Clinics, Emergency Contacts & Public Health News
-import { WORLD_CENTERS_DIRECTORY } from './worldCentersDirectory.js?v=473';
+import { WORLD_CENTERS_DIRECTORY } from './worldCentersDirectory.js?v=475';
+import { COUNTRY_DIRECTORY_CENTERS } from './countries/index.js?v=475';
 
 export const FEATURED_REGIONS = [
   {
@@ -194,6 +195,7 @@ export const COXS_BAZAR_SUBREGIONS = [
 // Red Pin Safe Havens, Hospitals & Specialized OB/GYN Clinics (matching red pins in user's sketch)
 export const CLINICS_BY_REGION = {
   'total-anon-earth': [
+    ...COUNTRY_DIRECTORY_CENTERS,
     ...WORLD_CENTERS_DIRECTORY,
     {
       id: 'global-coxs-bazar',

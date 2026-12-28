@@ -2788,7 +2788,25 @@ export default function App() {
                             h('bdi', null, regEmergNum)
                           )
                         )
+                      ),
+                  selectedClinic.website &&
+                    String(selectedClinic.website).trim() &&
+                    h(
+                      'div',
+                      { className: 'font-bold pt-0.5 break-all', style: { color: '#7A1634' } },
+                      'Website: ',
+                      h(
+                        'a',
+                        {
+                          href: String(selectedClinic.website).trim(),
+                          target: '_blank',
+                          rel: 'noopener noreferrer',
+                          className: 'underline font-extrabold hover:opacity-80',
+                          style: { color: '#CF366C' }
+                        },
+                        String(selectedClinic.website).trim()
                       )
+                    )
                 ),
                 h(
                   'div',

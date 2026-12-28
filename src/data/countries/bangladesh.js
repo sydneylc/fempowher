@@ -3845,7 +3845,8 @@ export const BANGLADESH_CENTERS = [
     "description": {
       "en": "Dedicated Child & Mother maternity hospital (~150 beds) in Segunbagicha, Dhaka offering OB/GYN, neonatology, fertility care (CARE), Special Care Baby Unit (SCABU), Pediatric ICU, and specialized gestational and pre-existing diabetes pregnancy care."
     },
-    "openHours": "Open 24 hours"
+    "openHours": "Open 24 hours",
+    "website": "http://www.birdembd.org/"
   },
   {
     "id": "bd-osm-node_4388781962",
@@ -17168,7 +17169,8 @@ export const BANGLADESH_CENTERS = [
     },
     "description": {
       "en": "Mother & Child Hospital Unit in Sector 7, Uttara, Dhaka (uchbd.com) offering prenatal check-ups, normal delivery, C-sections, postpartum counseling, 24/7 NICU, ICU, and 24-hour diagnostic imaging."
-    }
+    },
+    "website": "https://www.uchbd.com/"
   },
   {
     "id": "bd-dhaka-icmh",
@@ -17195,7 +17197,8 @@ export const BANGLADESH_CENTERS = [
     },
     "description": {
       "en": "Government statutory maternity and child health institute in Matuail, Dhaka (icmh.org.bd) providing subsidized prenatal, delivery, postnatal, and newborn care with a 50-bed SCANU and NICU/PICU."
-    }
+    },
+    "website": "http://www.icmh.org.bd/"
   },
   {
     "id": "bd-ctg-purba-bakalia",
@@ -17221,6 +17224,87 @@ export const BANGLADESH_CENTERS = [
     },
     "description": {
       "en": "24-hour Mother and Child Welfare Center in Purba Bakalia, Chattogram providing maternal, inpatient, and emergency obstetric support."
+    }
+  },
+  {
+    "id": "bd-dhaka-naripokkho",
+    "type": "safe-haven",
+    "offersObgyn": false,
+    "name": {
+      "en": "Naripokkho (নারীপক্ষ)"
+    },
+    "lat": 23.74185,
+    "lng": 90.37387,
+    "regionDistrict": "Dhaka, Bangladesh",
+    "address": {
+      "en": "House-75, 5/A Satmasjid Road, Dhaka 1209, Bangladesh"
+    },
+    "phone": "+880 2-9122474",
+    "openHours": "Sat-Wed: 10 AM - 6 PM (Thu & Fri Closed; Not 24 hours)",
+    "website": "https://naripokkho.org.bd/",
+    "services": {
+      "en": [
+        "Women's Rights, Advocacy & Survivor Support Organization",
+        "Hours: Sat-Wed 10 AM - 6 PM (Thu & Fri Closed, not open 24 hours)",
+        "Website: https://naripokkho.org.bd/"
+      ]
+    },
+    "description": {
+      "en": "Women's advocacy and support organization on Satmasjid Road, Dhanmondi, Dhaka (naripokkho.org.bd). Open Saturday through Wednesday 10 AM to 6 PM (closed Thursday and Friday; not open 24 hours)."
+    }
+  },
+  {
+    "id": "bd-dhaka-bnsk",
+    "type": "safe-haven",
+    "offersObgyn": false,
+    "name": {
+      "en": "Bangladesh Nari Sramik Kendra (BNSK)"
+    },
+    "lat": 23.778812,
+    "lng": 90.364562,
+    "regionDistrict": "Dhaka, Bangladesh",
+    "address": {
+      "en": "35, 17 Shyamoli Road No. 4, Dhaka 1207, Bangladesh"
+    },
+    "phone": "+880 1715-155198",
+    "openHours": "Sat-Thu: 8 AM - 8 PM (Fri Closed; Not 24 hours)",
+    "website": "https://www.bnsk.org/",
+    "services": {
+      "en": [
+        "Women Workers' Support, Legal Aid & Safe Space Center",
+        "Hours: Sat-Thu 8 AM - 8 PM (Fri Closed, not open 24 hours)",
+        "Website: https://www.bnsk.org/"
+      ]
+    },
+    "description": {
+      "en": "Women workers' protection, legal aid, and support center in Shyamoli, Dhaka (bnsk.org). Open Saturday through Thursday 8 AM to 8 PM (closed Friday; not open 24 hours)."
+    }
+  },
+  {
+    "id": "bd-dhaka-wide-angle",
+    "type": "safe-haven",
+    "offersObgyn": false,
+    "name": {
+      "en": "WIDE ANGLE Foundation (ওয়াইড অ্যাঙ্গেল ফাউন্ডেশন)"
+    },
+    "lat": 23.867062,
+    "lng": 90.388187,
+    "regionDistrict": "Dhaka, Bangladesh",
+    "address": {
+      "en": "House 76, Road 15, Uttara, Dhaka 1230, Bangladesh"
+    },
+    "phone": "+880 1896-051290",
+    "openHours": "Open 24 hours",
+    "website": "https://wideangleaid.org/",
+    "services": {
+      "en": [
+        "24-Hour Women's Humanitarian Aid & Support Foundation",
+        "Open 24 hours",
+        "Website: https://wideangleaid.org/"
+      ]
+    },
+    "description": {
+      "en": "24-hour women's humanitarian support foundation in Uttara, Dhaka (wideangleaid.org)."
     }
   }
 ];

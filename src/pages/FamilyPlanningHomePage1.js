@@ -552,11 +552,11 @@ export default function FamilyPlanningHomePage1({
       sections: [
         {
           id: 'larc-iud-implant',
-          heading: 'Long-Acting Reversible Contraception (IUD & Arm Implant — Over 99% Effective)',
+          heading: 'Long-Acting Reversible Contraception (IUD & Arm Implant, Over 99% Effective)',
           stickerLabel: 'PAP & HPV SCREENING',
           graphicRenderer: (sticker) => renderCervixPapScreenCartoonSvg(sticker),
           body:
-            'Hormonal and Copper IUDs (Intrauterine Devices placed gently in the uterus at a clinic) and the contraceptive arm implant (a tiny flexible rod under the skin of the upper arm) are over 99% effective for 3 to 10 years, require no daily reminders, and your natural fertility returns immediately as soon as you ask a provider to remove them.'
+            'Hormonal and Copper IUDs (Intrauterine Devices placed in the uterus at a clinic) and the contraceptive arm implant (a tiny flexible rod under the skin of the upper arm) are over 99% effective for 3 to 10 years, require no daily reminders, and your natural fertility returns immediately as soon as you ask a provider to remove them.'
         },
         {
           id: 'pills-patch-ring-injection',

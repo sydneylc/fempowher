@@ -561,11 +561,18 @@ function isInsideVettedNationalDirectory(lat, lng) {
   return false;
 }
 
+// Global Vetted-Only Safety Switch:
+// Keep live OpenStreetMap Overpass auto-discovery OFF globally so 100% of pins
+// on FemPowHer come strictly from our vetted Ministry of Health, UN, and manually
+// audited directories (preventing unvetted clinics, TB/chest hospitals, or
+// "Local District" stubs from ever appearing on the map).
+const LIVE_OVERPASS_DISCOVERY_ENABLED = false;
+
 export async function fetchLiveCentersNearPoint(lat, lng, radiusMeters = 45000, regionLabel = 'Local Area') {
-  if (isInsideVettedNationalDirectory(lat, lng)) {
+  if (!LIVE_OVERPASS_DISCOVERY_ENABLED || isInsideVettedNationalDirectory(lat, lng)) {
     return [];
   }
-  const cacheKey = `v472:${lat.toFixed(2)},${lng.toFixed(2)},${radiusMeters}`;
+  const cacheKey = `v474:${lat.toFixed(2)},${lng.toFixed(2)},${radiusMeters}`;
   if (overpassCache.has(cacheKey)) {
     return overpassCache.get(cacheKey);
   }

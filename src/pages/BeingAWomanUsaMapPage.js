@@ -59,7 +59,7 @@ export const USA_REALITIES_STORIES = [
   },
   {
     id: 'anti-abortion-crisis-pregnancy-centers',
-    title: 'Anti-Abortion "Medical Centers" (Crisis Pregnancy Centers)',
+    title: 'Anti-Abortion Crisis Pregnancy Centers',
     topic: 'Reproductive Rights & Access',
     color: '#E11D48', // Crimson Rose
     stateIds: [],

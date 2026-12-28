@@ -4431,25 +4431,27 @@
         } else if (isInsertion) {
           const iudTopY = cavTopY + 12;
           const iudBotY = cavBotY - 4;
+          const restingTrimmedStrLen = Math.max(46, (cervBotY + 34) - (iudBotY + 8));
           endoMarkup += renderCartoonIudSVG({
             iudType: activeIudKind,
             cx: 0,
             topY: iudTopY,
             botY: iudBotY,
             armOpenP: 1,
-            stringLen: 46,
+            stringLen: restingTrimmedStrLen,
             showMucusPlug: false
           });
         } else {
           const iudTopY = cavTopY + 12;
           const iudBotY = cavBotY - 4;
+          const restingTrimmedStrLen = Math.max(46, (cervBotY + 34) - (iudBotY + 8));
           endoMarkup += renderCartoonIudSVG({
             iudType: activeIudKind,
             cx: 0,
             topY: iudTopY,
             botY: iudBotY,
             armOpenP: 1,
-            stringLen: 48,
+            stringLen: restingTrimmedStrLen,
             showMucusPlug: activeIudKind === 'hormonal'
           });
         }
@@ -6300,8 +6302,8 @@
         const entryY = 392;
         const seatedTopY = cavTopY + 12;
         const seatedBotY = cavBotY - 4;
-        const longStrLen = Math.max(105, (cervBotY + 52) - (seatedBotY + 8));
-        const trimmedStrLen = Math.max(46, (cervBotY + 20) - (seatedBotY + 8));
+        const longStrLen = Math.max(230, (voY + 18) - (seatedBotY + 8));
+        const trimmedStrLen = Math.max(46, (cervBotY + 34) - (seatedBotY + 8));
         const cutY = seatedBotY + 8 + trimmedStrLen;
 
         // 1) REUSABLE SPECULUM (0.00 -> 0.94)
@@ -6544,7 +6546,8 @@
             const snipP = clamp01((normT - 0.80) / 0.02); // blades snap shut at 0.80 -> 0.82!
             const bladeAngle = 18 * (1 - snipP);          // 18 deg open -> 0 deg snipped shut
             const scX = 112 + (8 - 112) * scInP + (112 - 8) * scOutP;
-            const scY = (cutY + 68) + (cutY - (cutY + 68)) * scInP + ((cutY + 68) - cutY) * scOutP;
+            const scTargetY = cutY - 3;
+            const scY = (scTargetY + 68) + (scTargetY - (scTargetY + 68)) * scInP + ((scTargetY + 68) - scTargetY) * scOutP;
             const scAlpha = clamp01((normT - 0.74) / 0.02) * (1 - clamp01((normT - 0.855) / 0.02));
 
             html += `

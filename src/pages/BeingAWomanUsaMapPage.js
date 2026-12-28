@@ -24,7 +24,58 @@ const h = React.createElement;
 // - Tab 3: 'traditional' ("Traditional Female Reproductive Health")
 // - Tab 4: 'notes'     ("FemPowHer Notes" - clean map only, no side panel)
 // ============================================================================
-export const USA_REALITIES_STORIES = [];
+export const USA_REALITIES_STORIES = [
+  {
+    id: 'planned-parenthood-closures',
+    title: 'Closure of Planned Parenthood Health Centers',
+    topic: 'Reproductive Rights & Access',
+    color: '#F97316', // Orange
+    stateIds: [
+      'USCA',
+      'USIL',
+      'USIN',
+      'USIA',
+      'USLA',
+      'USMI',
+      'USMN',
+      'USNY',
+      'USOH',
+      'USTX',
+      'USUT',
+      'USVT',
+      'USWA'
+    ],
+    regionNote:
+      'Confirmed 2024 to 2026 closures in CA, IA, IL, IN, LA, MI, MN, NY, OH, TX, UT, VT & WA (KFF tracks 57 total closures/consolidations nationwide since Jan 2025)',
+    subtitleCredit:
+      'Tracked from regional Planned Parenthood affiliate closure announcements, KFF Women\'s Health Policy, Guttmacher Institute, and The New York Times (2024 to 2026).',
+    fieldworkNote:
+      'KFF tracks 57 Planned Parenthood closures and consolidations nationwide since January 2025; highlighted states show confirmed 2024 to 2026 closures.',
+    fullCitation:
+      'Sources include Planned Parenthood Great Northwest, Hawai\'i, Alaska, Indiana, Kentucky (PPGNHAIK) Closure Announcements; Planned Parenthood Mar Monte, Greater New York, Greater Ohio, Southwest Ohio, North Central States, Gulf Coast, and Utah affiliate notices; KFF Women\'s Health Policy (2025 to 2026); Guttmacher Institute (2025 to 2026); and Caroline Kitchener & Ashley Cai, The New York Times (December 22, 2025).',
+    sourceUrl:
+      'https://www.plannedparenthood.org/planned-parenthood-great-northwest-hawaii-alaska-indiana-kentuck/patients/health-center-locations/closure-announcements',
+    sourceUrlLabel: 'PPGNHAIK Closure Announcements'
+  },
+  {
+    id: 'anti-abortion-crisis-pregnancy-centers',
+    title: 'Anti-Abortion "Medical Centers" (Crisis Pregnancy Centers)',
+    topic: 'Reproductive Rights & Access',
+    color: '#E11D48', // Crimson Rose
+    stateIds: [],
+    isNational: true,
+    regionNote: 'All USA (Nationwide, frequently opening next to or replacing Planned Parenthood clinics)',
+    subtitleCredit:
+      'Faith-based anti-abortion centers (often called Crisis Pregnancy Centers) that present themselves as medical clinics next to or in the wake of Planned Parenthood closures, operating with the goal of deterring abortion rather than providing full reproductive medical care.',
+    fieldworkNote:
+      'Featured reporting: The New York Times (December 22, 2025), "The Planned Parenthood Closed. A Christian Clinic Seized the Moment" (Ames, Iowa).',
+    fullCitation:
+      'Kitchener, Caroline, and Ashley Cai. "The Planned Parenthood Closed. A Christian Clinic Seized the Moment." The New York Times, December 22, 2025.',
+    sourceUrl:
+      'https://www.nytimes.com/2025/12/22/us/politics/planned-parenthood-christian-clinic.html',
+    sourceUrlLabel: 'The New York Times (December 22, 2025)'
+  }
+];
 
 export const USA_POSITIVE_STORIES = [];
 

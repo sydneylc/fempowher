@@ -13,7 +13,7 @@ import {
   renderSubpageBackButton
 } from './PregnancyHomePage.js?v=429';
 import BeingAWomanIndiaMapPage from './BeingAWomanIndiaMapPage.js?v=429';
-import BeingAWomanUsaMapPage from './BeingAWomanUsaMapPage.js?v=487';
+import BeingAWomanUsaMapPage from './BeingAWomanUsaMapPage.js?v=488';
 
 const h = React.createElement;
 

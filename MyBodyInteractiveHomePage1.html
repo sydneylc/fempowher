@@ -587,13 +587,10 @@
         >
           <div
             id="iud-type-selector-prompt"
-            class="px-2.5 py-2 rounded-xl border-2 border-[#D81159] bg-[#FFF0F6]/95 text-[#9F133A] text-center shadow-sm leading-snug"
+            class="px-2.5 py-1.5 rounded-xl border-2 border-[#D81159] bg-[#FFF0F6]/95 text-[#9F133A] text-center shadow-sm leading-snug"
           >
             <div id="iud-type-selector-title" class="text-[10.5px] sm:text-[11px] font-extrabold leading-tight">
               Choose Which IUD to See Inserted
-            </div>
-            <div id="iud-type-selector-sub" class="mt-0.5 text-[9px] font-bold text-[#7A2848] leading-tight">
-              Default: Neutral White IUD
             </div>
           </div>
 
@@ -3159,21 +3156,12 @@
 
       const promptEl = document.getElementById('iud-type-selector-prompt');
       const titleEl = document.getElementById('iud-type-selector-title');
-      const subEl = document.getElementById('iud-type-selector-sub');
       const headingText = isIudInsideMeContextOnly()
         ? 'Choose Which IUD to See Inside'
         : 'Choose Which IUD to See Inserted';
 
       if (titleEl) {
         titleEl.textContent = trMyBodyPhrase(headingText);
-      }
-      if (subEl) {
-        if (!selectedIudType) {
-          subEl.textContent = trMyBodyPhrase('Default: Neutral White IUD');
-        } else {
-          const chosenLbl = selectedIudType === 'hormonal' ? 'Hormonal IUD' : 'Non-Hormonal IUD';
-          subEl.textContent = `${trMyBodyPhrase('Selected')}: ${trMyBodyPhrase(chosenLbl)} ✓`;
-        }
       }
       if (promptEl) {
         promptEl.style.backgroundColor = selectedIudType ? '#FDF2F8' : 'rgba(255, 240, 246, 0.96)';

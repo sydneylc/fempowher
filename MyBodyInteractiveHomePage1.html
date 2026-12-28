@@ -161,13 +161,15 @@
     }
 
     /* Animated Cervix Period Blood Flow (Up Close -> CERVIX tab Play/Pause animation) */
-    /* Phone-only responsive layout (<= 640px): keeps desktop view 100% untouched!
-       On phone sizes, Organs & Procedure Tools tuck into a slim left-edge peek tab (hover or tap to open),
-       the Anatomy Map stays central with top-right video controls, and the 2 IUD choice widgets flow neatly underneath the map. */
-    #MobileLeftDockTab1 {
+    /* Phone-only responsive layout (<= 480px): keeps desktop & tablet views 100% untouched!
+       On true phone widths (<= 480px), Organs and Procedure Tools each tuck off the left edge
+       with their own slim edge tab ("Organs" and, only when a procedure is active, "Tools").
+       Opening either hides its edge tab completely so nothing ever sticks out over the anatomy map. */
+    #MobileOrgansPeekTab1,
+    #MobileToolsPeekTab1 {
       display: none;
     }
-    @media (max-width: 640px) {
+    @media (max-width: 480px) {
       #MyBodyImage1 {
         min-height: 430px !important;
         padding-bottom: 12px !important;
@@ -176,46 +178,98 @@
         padding-top: 52px !important;
       }
       #anatomy-svg {
-        min-height: 390px !important;
+        min-height: 380px !important;
         max-height: 62vh !important;
       }
       #OrganButtonsColumn1 {
         left: 0 !important;
         top: 10px !important;
-        width: 236px !important;
-        max-width: calc(100% - 42px) !important;
-        padding-left: 8px;
-        transform: translateX(calc(-100% + 26px));
-        transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+        width: 232px !important;
+        max-width: calc(100% - 20px) !important;
+        padding-left: 0 !important;
+        pointer-events: none;
         z-index: 45 !important;
       }
-      #OrganButtonsColumn1:hover,
-      #OrganButtonsColumn1.mobile-dock-open {
-        transform: translateX(0);
+      #OrganButtonsColumn1 > * {
+        pointer-events: auto;
       }
-      #MobileLeftDockTab1 {
+      /* Individual tucking for Organs box */
+      #OrganButtons1 {
+        position: relative;
+        transform: translateX(-100%);
+        transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      #OrganButtons1.mobile-panel-open,
+      #OrganButtons1:hover {
+        transform: translateX(8px);
+      }
+      #MobileOrgansPeekTab1 {
         display: flex;
         position: absolute;
-        right: -24px;
+        left: 100%;
         top: 6px;
-        width: 26px;
-        min-height: 92px;
+        width: 22px;
+        min-height: 62px;
         align-items: center;
         justify-content: center;
         writing-mode: vertical-rl;
         text-orientation: mixed;
-        border-radius: 0 12px 12px 0;
+        border-radius: 0 10px 10px 0;
         border: 2px solid #9F133A;
         border-left: none;
         background: #FFF0F6;
         color: #9F133A;
         font-size: 9.5px;
         font-weight: 900;
-        letter-spacing: 0.05em;
-        box-shadow: 2px 3px 10px rgba(159, 19, 58, 0.18);
+        letter-spacing: 0.04em;
+        box-shadow: 2px 2px 8px rgba(159, 19, 58, 0.16);
         cursor: pointer;
-        padding: 8px 2px;
-        z-index: 46;
+        padding: 6px 2px;
+        transition: opacity 0.15s ease;
+      }
+      #OrganButtons1.mobile-panel-open #MobileOrgansPeekTab1,
+      #OrganButtons1:hover #MobileOrgansPeekTab1 {
+        opacity: 0;
+        pointer-events: none;
+      }
+      /* Individual tucking for Procedure Tools box (only exists visibly when a procedure is active) */
+      #ProcedureToolsPanel1 {
+        position: relative;
+        transform: translateX(-100%);
+        transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      #ProcedureToolsPanel1.mobile-panel-open,
+      #ProcedureToolsPanel1:hover {
+        transform: translateX(8px);
+      }
+      #MobileToolsPeekTab1 {
+        display: flex;
+        position: absolute;
+        left: 100%;
+        top: 6px;
+        width: 22px;
+        min-height: 54px;
+        align-items: center;
+        justify-content: center;
+        writing-mode: vertical-rl;
+        text-orientation: mixed;
+        border-radius: 0 10px 10px 0;
+        border: 2px solid #CF366C;
+        border-left: none;
+        background: #FFF0F6;
+        color: #9F133A;
+        font-size: 9.5px;
+        font-weight: 900;
+        letter-spacing: 0.04em;
+        box-shadow: 2px 2px 8px rgba(159, 19, 58, 0.16);
+        cursor: pointer;
+        padding: 6px 2px;
+        transition: opacity 0.15s ease;
+      }
+      #ProcedureToolsPanel1.mobile-panel-open #MobileToolsPeekTab1,
+      #ProcedureToolsPanel1:hover #MobileToolsPeekTab1 {
+        opacity: 0;
+        pointer-events: none;
       }
       #IudTypeSelectorPanel1 {
         position: static !important;
@@ -729,22 +783,22 @@
           id="OrganButtonsColumn1"
           class="absolute top-3 left-3 sm:top-3.5 sm:left-3.5 z-30 w-[228px] sm:w-[252px] max-w-[calc(100%-70px)] flex flex-col gap-2 transition-all duration-200"
         >
-          <!-- Phone-only slim left-edge peek tab (hidden on desktop > 640px) -->
-          <button
-            type="button"
-            id="MobileLeftDockTab1"
-            onclick="toggleMobileLeftDock(undefined, event)"
-            title="Open Organs & Procedure Tools"
-            data-mybody-i18n="Organs & Tools"
-          >
-            Organs &amp; Tools
-          </button>
           <!-- Top Box: OrganButtons1 Header + Collapsible Dropdown that Partially Covers Map When Open & Auto-Closes When Interacting With Map -->
           <div
             id="OrganButtons1"
             data-piece-name="OrganButtons1"
             class="w-full bg-white/95 backdrop-blur-xs border-2 border-[#e5dce8] rounded-2xl px-3 py-2.5 sm:p-3 shadow-md transition-all duration-200"
           >
+            <!-- Phone-only slim left-edge peek tab (ONLY visible when tucked away on <= 480px) -->
+            <button
+              type="button"
+              id="MobileOrgansPeekTab1"
+              onclick="toggleMobilePanel('OrganButtons1', event)"
+              title="Open Organs"
+              data-mybody-i18n="Organs"
+            >
+              Organs
+            </button>
             <div
               class="w-full flex items-center justify-between gap-3 sm:gap-4 cursor-pointer select-none"
               onclick="toggleOrganDropdownOpen(undefined, event)"
@@ -904,6 +958,16 @@
             data-piece-name="ProcedureToolsPanel1"
             class="hidden w-[206px] sm:w-[226px] max-w-full bg-white/95 backdrop-blur-xs border-2 border-[#CF366C] rounded-2xl px-2.5 py-2 shadow-md transition-all"
           >
+            <!-- Phone-only slim left-edge peek tab (ONLY visible when a procedure is active & tucked on <= 480px) -->
+            <button
+              type="button"
+              id="MobileToolsPeekTab1"
+              onclick="toggleMobilePanel('ProcedureToolsPanel1', event)"
+              title="Open Procedure Tools"
+              data-mybody-i18n="Tools"
+            >
+              Tools
+            </button>
             <button
               type="button"
               onclick="toggleProcedureToolsOpen(undefined, event)"
@@ -3491,20 +3555,26 @@
     }
     window.openObgynToolsPage = openObgynToolsPage;
 
-    function toggleMobileLeftDock(forceState, ev) {
+    function toggleMobilePanel(panelId, ev) {
       if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
-      const col = document.getElementById('OrganButtonsColumn1');
-      if (!col) return;
-      const shouldOpen = typeof forceState === 'boolean' ? forceState : !col.classList.contains('mobile-dock-open');
-      col.classList.toggle('mobile-dock-open', shouldOpen);
+      const el = document.getElementById(panelId);
+      if (!el) return;
+      const willOpen = !el.classList.contains('mobile-panel-open');
+      ['OrganButtons1', 'ProcedureToolsPanel1'].forEach((id) => {
+        const node = document.getElementById(id);
+        if (node) node.classList.remove('mobile-panel-open');
+      });
+      if (willOpen) el.classList.add('mobile-panel-open');
     }
-    window.toggleMobileLeftDock = toggleMobileLeftDock;
+    window.toggleMobilePanel = toggleMobilePanel;
 
     document.addEventListener('pointerdown', (e) => {
-      const col = document.getElementById('OrganButtonsColumn1');
-      if (col && col.classList.contains('mobile-dock-open') && !col.contains(e.target)) {
-        col.classList.remove('mobile-dock-open');
-      }
+      ['OrganButtons1', 'ProcedureToolsPanel1'].forEach((id) => {
+        const node = document.getElementById(id);
+        if (node && node.classList.contains('mobile-panel-open') && !node.contains(e.target)) {
+          node.classList.remove('mobile-panel-open');
+        }
+      });
     });
 
     function syncProcedureToolsPanelUI() {
@@ -15213,7 +15283,7 @@
       add('Strings (~3 cm)');
       add('Procedure Tools');
       add('OBGYN Tools');
-      add('Organs & Tools');
+      add('Tools');
       add('Tap a tool to learn what it does');
       if (typeof PROCEDURE_TOOL_DEFS === 'object' && PROCEDURE_TOOL_DEFS) {
         for (const tool of Object.values(PROCEDURE_TOOL_DEFS)) {

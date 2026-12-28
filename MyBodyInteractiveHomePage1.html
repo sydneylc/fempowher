@@ -580,16 +580,21 @@
           </button>
         </div>
 
-        <!-- 2B. Floating Right-Side IUD Type Selector Widgets (Required before playing IUD Insertion or How an IUD Works Inside Me!) -->
+        <!-- 2B. Floating Right-Side IUD Type Selector Widgets (Optional: defaults to neutral all-white IUD; click either widget anytime to switch!) -->
         <div
           id="IudTypeSelectorPanel1"
-          class="hidden absolute top-[66px] right-3 sm:top-[72px] sm:right-3.5 z-30 w-[138px] sm:w-[162px] flex-col gap-2 select-none"
+          class="hidden absolute top-[66px] right-3 sm:top-[72px] sm:right-3.5 z-30 w-[144px] sm:w-[168px] flex-col gap-2 select-none"
         >
           <div
             id="iud-type-selector-prompt"
-            class="px-2.5 py-1.5 rounded-xl border-2 border-[#D81159] bg-[#FFF0F6]/95 text-[#9F133A] text-[10px] sm:text-[10.5px] font-extrabold text-center shadow-sm leading-tight"
+            class="px-2.5 py-2 rounded-xl border-2 border-[#D81159] bg-[#FFF0F6]/95 text-[#9F133A] text-center shadow-sm leading-snug"
           >
-            Choose an IUD to play video ↓
+            <div id="iud-type-selector-title" class="text-[10.5px] sm:text-[11px] font-extrabold leading-tight">
+              Choose Which IUD to See Inserted
+            </div>
+            <div id="iud-type-selector-sub" class="mt-0.5 text-[9px] font-bold text-[#7A2848] leading-tight">
+              Default: Neutral White IUD
+            </div>
           </div>
 
           <!-- Hormonal IUD Widget -->
@@ -3122,9 +3127,8 @@
       lastTickTime: 0
     };
 
-    // Selected IUD type ('hormonal' | 'non_hormonal' | null) required before playing IUD Insertion / How an IUD Works Inside Me videos
+    // Selected IUD type ('hormonal' | 'non_hormonal' | null -> neutral all-white IUD by default)
     let selectedIudType = null;
-    let pendingAutoPlayIudVideoSeq = null;
     window.getSelectedIudType = () => selectedIudType;
 
     function isIudSelectorContextActive() {
@@ -3135,6 +3139,12 @@
       return hasIudFilter || currentPreset === 'iud_insertion' || currentPreset === 'iud_inside_me';
     }
 
+    function isIudInsideMeContextOnly() {
+      const hasInsertion = activeAgeFilters.some(f => f && (f.id === 'iud_insertion' || f.preset === 'iud_insertion')) || currentPreset === 'iud_insertion';
+      const hasInside = activeAgeFilters.some(f => f && (f.id === 'iud_inside_me' || f.preset === 'iud_inside_me')) || currentPreset === 'iud_inside_me';
+      return hasInside && !hasInsertion;
+    }
+
     function syncIudTypeSelectorPanelUI() {
       const panel = document.getElementById('IudTypeSelectorPanel1');
       if (!panel) return;
@@ -3142,24 +3152,32 @@
       if (!shouldShow) {
         panel.classList.add('hidden');
         panel.classList.remove('flex');
-        pendingAutoPlayIudVideoSeq = null;
         return;
       }
       panel.classList.remove('hidden');
       panel.classList.add('flex');
 
       const promptEl = document.getElementById('iud-type-selector-prompt');
-      if (promptEl) {
+      const titleEl = document.getElementById('iud-type-selector-title');
+      const subEl = document.getElementById('iud-type-selector-sub');
+      const headingText = isIudInsideMeContextOnly()
+        ? 'Choose Which IUD to See Inside'
+        : 'Choose Which IUD to See Inserted';
+
+      if (titleEl) {
+        titleEl.textContent = trMyBodyPhrase(headingText);
+      }
+      if (subEl) {
         if (!selectedIudType) {
-          promptEl.textContent = trMyBodyPhrase('Choose an IUD to play video ↓');
-          promptEl.style.backgroundColor = pendingAutoPlayIudVideoSeq ? '#FFE5EC' : 'rgba(255, 240, 246, 0.96)';
-          promptEl.style.borderColor = '#D81159';
+          subEl.textContent = trMyBodyPhrase('Default: Neutral White IUD');
         } else {
           const chosenLbl = selectedIudType === 'hormonal' ? 'Hormonal IUD' : 'Non-Hormonal IUD';
-          promptEl.textContent = `${trMyBodyPhrase(chosenLbl)} ✓`;
-          promptEl.style.backgroundColor = '#FDF2F8';
-          promptEl.style.borderColor = '#9F133A';
+          subEl.textContent = `${trMyBodyPhrase('Selected')}: ${trMyBodyPhrase(chosenLbl)} ✓`;
         }
+      }
+      if (promptEl) {
+        promptEl.style.backgroundColor = selectedIudType ? '#FDF2F8' : 'rgba(255, 240, 246, 0.96)';
+        promptEl.style.borderColor = selectedIudType ? '#9F133A' : '#D81159';
       }
 
       ['hormonal', 'non_hormonal'].forEach(tKey => {
@@ -3179,14 +3197,9 @@
     function selectIudTypeForVideo(iudType, ev) {
       if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
       selectedIudType = iudType === 'non_hormonal' ? 'non_hormonal' : 'hormonal';
-      const seqToLaunch = pendingAutoPlayIudVideoSeq;
-      pendingAutoPlayIudVideoSeq = null;
       syncIudTypeSelectorPanelUI();
       syncMyBodyVideoControlsUI();
-      renderAnatomy();
-      if (seqToLaunch) {
-        playMyBodyMapVideo(null, seqToLaunch);
-      }
+      renderAnatomy({ fastFrameOnly: myBodyMapVideoState.isPlaying });
     }
     window.selectIudTypeForVideo = selectIudTypeForVideo;
 
@@ -3335,19 +3348,6 @@
       if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
       const assignedSeq = forcedSeq || getActivePluggedVideoSequenceName();
       if (!assignedSeq) return;
-      // Require user to pick Hormonal IUD or Non-Hormonal IUD on the right-side widgets before playing IUD videos
-      if ((assignedSeq === 'IUDInsertionVideo' || assignedSeq === 'HowIudWorksVideo') && !selectedIudType) {
-        pendingAutoPlayIudVideoSeq = assignedSeq;
-        syncIudTypeSelectorPanelUI();
-        const panel = document.getElementById('IudTypeSelectorPanel1');
-        if (panel) {
-          panel.classList.remove('animate-pulse');
-          void panel.offsetWidth;
-          panel.classList.add('animate-pulse');
-          setTimeout(() => panel.classList.remove('animate-pulse'), 1400);
-        }
-        return;
-      }
       // Tuck any open side dropdown (Conception, Pregnancy, Birth, etc.) so it never covers the video while playing
       collapseAllSideBubbleDropdowns();
 
@@ -3527,7 +3527,7 @@
     // Supports smooth arm unfolding (armOpenP: 0 folded -> 1 open T-shape) & string trimming
     // =========================================================================
     function renderCartoonIudSVG({
-      iudType = 'hormonal',
+      iudType = 'neutral',   // 'neutral' (all-white default) | 'hormonal' (pink stem) | 'non_hormonal' (copper coil)
       cx = 0,
       topY = 54,
       botY = 110,
@@ -3540,6 +3540,7 @@
     }) {
       if (opacity <= 0.02) return '';
       const isCopper = iudType === 'non_hormonal';
+      const isHormonal = iudType === 'hormonal';
       const armSpan = 3.5 + Math.max(0, Math.min(1, armOpenP)) * 22.5; // 3.5 -> 26
       const tipYOffset = foldUp
         ? -14 * (1 - armOpenP * 0.2)
@@ -3558,7 +3559,9 @@
         }
       }
 
-      const strCol = isCopper ? '#2563EB' : '#475569';
+      const stemFill = isCopper ? '#B45309' : isHormonal ? '#E05A93' : '#FFFFFF';
+      const stemShineCol = isHormonal ? '#FBCFE8' : '#E2E8F0';
+      const strCol = isCopper ? '#2563EB' : isHormonal ? '#475569' : '#64748B';
       const leftTipX = cx - armSpan;
       const rightTipX = cx + armSpan;
 
@@ -3613,21 +3616,21 @@
           <circle cx="${leftTipX.toFixed(1)}" cy="${tipY.toFixed(1)}" r="3.3" fill="#FFFFFF" stroke="#2B2235" stroke-width="1.9" />
           <circle cx="${rightTipX.toFixed(1)}" cy="${tipY.toFixed(1)}" r="3.3" fill="#FFFFFF" stroke="#2B2235" stroke-width="1.9" />
 
-          <!-- Vertical Stem: Pink Hormone Reservoir (Hormonal) OR Metallic Copper Coil (Non-Hormonal) -->
+          <!-- Vertical Stem: Neutral All-White (default) OR Pink Hormone Reservoir (Hormonal) OR Metallic Copper Coil (Non-Hormonal) -->
           <rect
             x="${(cx - 4.2).toFixed(1)}"
             y="${(topY + 1).toFixed(1)}"
             width="8.4"
             height="${stemH.toFixed(1)}"
             rx="3.2"
-            fill="${isCopper ? '#B45309' : '#E05A93'}"
+            fill="${stemFill}"
             stroke="#2B2235"
             stroke-width="2.2"
           />
           ${
             isCopper
               ? copperCoilsSvg
-              : `<line x1="${(cx - 1.6).toFixed(1)}" y1="${(topY + 5).toFixed(1)}" x2="${(cx - 1.6).toFixed(1)}" y2="${(botY - 3).toFixed(1)}" stroke="#FBCFE8" stroke-width="1.7" stroke-linecap="round" />`
+              : `<line x1="${(cx - 1.6).toFixed(1)}" y1="${(topY + 5).toFixed(1)}" x2="${(cx - 1.6).toFixed(1)}" y2="${(botY - 3).toFixed(1)}" stroke="${stemShineCol}" stroke-width="1.7" stroke-linecap="round" />`
           }
 
           <!-- Bottom Removal Eyelet Loop -->
@@ -4414,7 +4417,7 @@
       if (hasActivePreset(['iud_insertions', 'iud_insertion', 'iud_inside_me', 'iud_removal']) && !isIudInsertionVideoActive) {
         const isRemoval = hasActivePreset('iud_removal') && !hasActivePreset(['iud_insertion', 'iud_inside_me']);
         const isInsertion = hasActivePreset('iud_insertion') && !hasActivePreset(['iud_inside_me', 'iud_removal']);
-        const activeIudKind = selectedIudType || 'hormonal';
+        const activeIudKind = selectedIudType || 'neutral';
         if (isRemoval) {
           const iudTopY = cavTopY + 34;
           const iudBotY = cavBotY + 12;
@@ -6297,8 +6300,12 @@
         const clamp01 = (v) => Math.max(0, Math.min(1, v));
         const easeIO = (t) => 0.5 - 0.5 * Math.cos(Math.PI * clamp01(t));
         const normT = myBodyMapVideoState.progress;
-        const chosenIud = selectedIudType || 'hormonal';
-        const iudLabelTxt = chosenIud === 'non_hormonal' ? 'Non-Hormonal IUD' : 'Hormonal IUD';
+        const chosenIud = selectedIudType || 'neutral';
+        const iudLabelTxt = chosenIud === 'non_hormonal'
+          ? 'Non-Hormonal IUD'
+          : chosenIud === 'hormonal'
+            ? 'Hormonal IUD'
+            : 'IUD';
         const entryY = 392;
         const seatedTopY = cavTopY + 12;
         const seatedBotY = cavBotY - 4;
@@ -6586,7 +6593,7 @@
           if (isSnipped && normT <= 0.90) {
             const dropP = easeIO((normT - 0.81) / 0.08);
             const dropAlpha = 1 - clamp01((normT - 0.85) / 0.04);
-            const strCol = chosenIud === 'non_hormonal' ? '#2563EB' : '#475569';
+            const strCol = chosenIud === 'non_hormonal' ? '#2563EB' : chosenIud === 'hormonal' ? '#475569' : '#64748B';
             const dropY = cutY + 4 + dropP * 55;
             const remLen = Math.max(22, longStrLen - trimmedStrLen);
             html += `

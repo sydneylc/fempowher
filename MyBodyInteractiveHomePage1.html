@@ -16579,10 +16579,28 @@
     }
     window.selectNatCyclesSplitTopic = selectNatCyclesSplitTopic;
 
+    function getNatCyclesTopicIdForAge(age) {
+      const a = Number(age) || 8;
+      if (a < 12) return 'puberty';
+      if (a < 18) return 'period_cycle';
+      if (a < 22) return 'contraception';
+      if (a < 29) return 'conception_pregnancy';
+      if (a < 34) return 'birth_stages';
+      if (a < 38) return 'postpartum';
+      if (a < 42) return 'breastfeeding_weaning';
+      if (a < 55) return 'perimenopause_menopause';
+      return 'post_menopause';
+    }
+    window.getNatCyclesTopicIdForAge = getNatCyclesTopicIdForAge;
+
     function handleNatCyclesMiniAgeSlider(sliderVal) {
       const pct = Math.max(0, Math.min(1, (Number(sliderVal) || 0) / 100));
-      setAgeDialPercent(pct, { scrollCarousel: false, instant: true });
       const info = getAgeFromPercent(pct);
+      activeNatCyclesTopicId = getNatCyclesTopicIdForAge(info.age);
+      if (!isNatCyclesSplitDrawerOpen) {
+        toggleNaturalCyclesSplitDrawerOpen(true);
+      }
+      setAgeDialPercent(pct, { scrollCarousel: false, instant: true });
       const lbl = document.getElementById('nat-cycles-mini-age-label');
       if (lbl) lbl.textContent = `${trMyBodyPhrase('Body Age')}: ${info.age}`;
     }
@@ -16603,7 +16621,9 @@
       const miniLbl = document.getElementById('nat-cycles-mini-age-label');
       if (miniLbl) miniLbl.textContent = `${trMyBodyPhrase('Body Age')}: ${ageInfo.age}`;
       const miniSlider = document.getElementById('nat-cycles-mini-age-slider');
-      if (miniSlider) miniSlider.value = Math.round(currentAgePercent * 100);
+      if (miniSlider && document.activeElement !== miniSlider) {
+        miniSlider.value = Math.round(currentAgePercent * 100);
+      }
 
       // 1. Render Left Topic Menu (All 8 categories visible at once!)
       leftNav.innerHTML = NATURAL_CYCLES_SPLIT_TOPICS.map(tp => {

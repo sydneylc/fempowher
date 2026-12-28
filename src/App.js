@@ -20,7 +20,7 @@ import {
   isRtlLanguage,
   cleanBackLabel
 } from './data/translations.js?v=445';
-import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=472';
+import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=473';
 import { AGE_SPECIFIC_ISSUES, getEducationTopicIssues } from './data/healthContent.js?v=429';
 import { fetchLiveCentersNearPoint, isInvalidFacilityName } from './data/liveOverpassDiscovery.js?v=472';
 import { getImmediateCrisisInfoForArea, getRegionalEmergencyNumberForClinic } from './data/emergencyHotlinesByArea.js?v=472';
@@ -2863,11 +2863,19 @@ export default function App() {
                     style: { backgroundColor: '#FFF0FA', borderColor: '#CF366C', color: '#9F133A' }
                   },
                   (() => {
+                    const fallbackDesc =
+                      selectedClinic.description?.[lang] ||
+                      selectedClinic.description?.en ||
+                      selectedClinic.notes?.[lang] ||
+                      selectedClinic.notes?.en ||
+                      '';
                     const rawDir =
                       selectedClinic.directionsText?.[lang] ||
                       selectedClinic.directionsText?.en ||
                       selectedClinic.details?.en ||
-                      '';
+                      (fallbackDesc
+                        ? `${fallbackDesc} Tap Get Directions for live route & distance.`
+                        : `Located at ${selectedClinic.address?.en || selectedClinic.regionDistrict || ''}. Tap Get Directions for live route & distance.`);
                     // Cleanly split address/location, Tel:/Phone:, and Tap Get Directions onto separate lines
                     // and bind "Tel:" to its phone number with a non-breaking space so "Tel:" never orphans alone.
                     let mainPart = rawDir;

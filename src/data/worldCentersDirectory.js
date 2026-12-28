@@ -323695,23 +323695,24 @@ export const WORLD_CENTERS_DIRECTORY = [
     "type": "hospital",
     "offersObgyn": true,
     "name": {
-      "en": "Özel Ege Hastanesi"
+      "en": "Denizli Özel Egekent Hastanesi (formerly Özel Ege Hastanesi)"
     },
     "address": {
-      "en": "Merkezefendi, Denizli, Türkiye"
+      "en": "Sırakapılar, Merkez, 495. Sk. No:27, 20125 Merkezefendi, Denizli, Türkiye"
     },
-    "phone": "",
+    "phone": "+90 258 263 51 51",
     "hotline": "112 (National Emergency) | 183 (24/7 Women & Social Support Helpline)",
     "lat": 37.78104,
     "lng": 29.08176,
     "services": [
       "Licensed Private General Hospital (Özel Hastane)",
-      "Obstetrics & Gynecology & Women's Health Services",
-      "Call ahead to confirm hours, appointments, and emergency services."
+      "24/7 Emergency Services, Obstetrics & Gynecology & Women's Health",
+      "Hours: Open 24 hours"
     ],
     "description": {
-      "en": "Licensed Private General Hospital with OB/GYN services in Merkezefendi, Denizli, Türkiye."
-    }
+      "en": "24-hour licensed private hospital with emergency and OB/GYN care in Merkezefendi, Denizli, Türkiye."
+    },
+    "openHours": "Open 24 hours"
   },
   {
     "id": "tr-moh-way_176362260",

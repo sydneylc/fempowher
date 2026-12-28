@@ -9,6 +9,7 @@
 
 import React, { useState, useEffect, useMemo } from 'https://esm.sh/react@18.3.1';
 import { renderSubpageBackButton } from './PregnancyHomePage.js?v=429';
+import UsaSpecializedMaternalAutonomyMapPage from './UsaSpecializedMaternalAutonomyMapPage.js?v=490';
 import {
   USA_MAP_VIEWBOX,
   USA_MAP_SEPARATOR_PATH,
@@ -59,14 +60,14 @@ export const USA_REALITIES_STORIES = [
   },
   {
     id: 'anti-abortion-crisis-pregnancy-centers',
-    title: 'Anti-Abortion Crisis Pregnancy Centers',
+    title: 'Crisis Pregnancy Centers (Misleading "Medical" Clinics)',
     topic: 'Reproductive Rights & Access',
     color: '#E11D48', // Crimson Rose
     stateIds: [],
     isNational: true,
     regionNote: 'All USA (Nationwide, frequently opening next to or replacing Planned Parenthood clinics)',
     subtitleCredit:
-      'Faith-based anti-abortion centers (often called Crisis Pregnancy Centers) that present themselves as medical clinics next to or in the wake of Planned Parenthood closures, operating with the goal of deterring abortion rather than providing full reproductive medical care.',
+      'Faith-based centers that market themselves as medical clinics next to or in the wake of Planned Parenthood closures, operating to steer pregnant people away from maternal autonomy rather than providing full reproductive medical care.',
     fieldworkNote:
       'Featured reporting: The New York Times (December 22, 2025), "The Planned Parenthood Closed. A Christian Clinic Seized the Moment" (Ames, Iowa).',
     fullCitation:
@@ -172,6 +173,8 @@ export default function BeingAWomanUsaMapPage({ onBack, lang = 'en', t = {} }) {
   const [hoveredStateId, setHoveredStateId] = useState(null);
   // Active blank subpage (when clicking a story button or Media Directory)
   const [activeSubPage, setActiveSubPage] = useState(null);
+  // Dedicated USA Specialized Maternal Autonomy Map page view
+  const [isMaternalAutonomyMapOpen, setIsMaternalAutonomyMapOpen] = useState(false);
 
   // Translate all UI strings, story titles, and state names whenever mapLang changes
   useEffect(() => {
@@ -212,6 +215,7 @@ export default function BeingAWomanUsaMapPage({ onBack, lang = 'en', t = {} }) {
       'By State',
       'All of USA',
       'All USA',
+      'USA Specialized Maternal Autonomy Map',
       'Hover a story to outline its states. Click to open its page.',
       'Stories coming soon. Hover any state on the map to explore.',
       ...USA_TOPIC_SECTION_ORDER,
@@ -353,9 +357,25 @@ export default function BeingAWomanUsaMapPage({ onBack, lang = 'en', t = {} }) {
   }, [activeStories, storyGroupMode]);
 
   // ============================================================================
+  // DEDICATED PAGE: USA Specialized Maternal Autonomy Map
+  // ============================================================================
+  if (isMaternalAutonomyMapOpen) {
+    return h(UsaSpecializedMaternalAutonomyMapPage, {
+      onBack: () => setIsMaternalAutonomyMapOpen(false),
+      lang,
+      t,
+      tr
+    });
+  }
+
+  // ============================================================================
   // SUBPAGE VIEW (When clicking a story button or Media Directory)
   // ============================================================================
   if (activeSubPage) {
+    const showMaternalAutonomyMapBtn =
+      activeSubPage.id === 'planned-parenthood-closures' ||
+      activeSubPage.id === 'anti-abortion-crisis-pregnancy-centers';
+
     return h(
       'div',
       {
@@ -411,8 +431,25 @@ export default function BeingAWomanUsaMapPage({ onBack, lang = 'en', t = {} }) {
               )
           )
         ),
+        // Prominent button to open the USA Specialized Maternal Autonomy Map page
+        showMaternalAutonomyMapBtn &&
+          h(
+            'div',
+            { className: 'pt-5 flex justify-center' },
+            h(
+              'button',
+              {
+                type: 'button',
+                id: 'OpenUsaMaternalAutonomyMapFromStoryBtn1',
+                onClick: () => setIsMaternalAutonomyMapOpen(true),
+                className: 'inline-flex items-center gap-2 px-5 py-2.5 rounded-full border-2 border-[#2B2235] bg-[#FFF0F6] hover:bg-[#FFE4F0] shadow-md text-xs sm:text-sm font-black text-[#9F133A] cursor-pointer transition active:scale-95'
+              },
+              h('span', null, tr('USA Specialized Maternal Autonomy Map')),
+              h('span', { className: 'font-black' }, '→')
+            )
+          ),
         // Clean canvas ready for future story or media directory content
-        h('div', { className: 'flex-1 min-h-[340px] w-full bg-white' }),
+        h('div', { className: 'flex-1 min-h-[300px] w-full bg-white' }),
         activeSubPage.fullCitation &&
           h(
             'div',
@@ -727,32 +764,45 @@ export default function BeingAWomanUsaMapPage({ onBack, lang = 'en', t = {} }) {
               isNotesTab ? 'md:col-span-12' : 'md:col-span-8'
             } relative flex flex-col items-center justify-center min-h-[380px] sm:min-h-[440px]`
           },
-          // Floating state hover readout pill
-          hoveredStateObj &&
-            h(
-              'div',
-              {
-                className: 'absolute top-2 left-1/2 -translate-x-1/2 z-30 px-3.5 py-1.5 rounded-full border-2 border-[#2B2235] bg-white/95 shadow-md text-xs font-extrabold text-[#2B2235] flex items-center gap-2 pointer-events-none whitespace-nowrap'
-              },
-              h('span', null, tr(hoveredStateObj.name)),
-              !isNotesTab &&
-                (storiesByStateId[hoveredStateObj.id] || []).length > 0 &&
-                h(
-                  'span',
-                  { className: 'inline-flex items-center gap-1.5 pl-1 border-l border-[#E5DCE8]' },
-                  (storiesByStateId[hoveredStateObj.id] || []).map((st) =>
-                    h(
-                      'span',
-                      { key: st.id, className: 'inline-flex items-center gap-1 text-[11px] text-[#9F133A]' },
-                      h('span', {
-                        className: 'w-2.5 h-2.5 rounded-full inline-block',
-                        style: { backgroundColor: st.color }
-                      }),
-                      tr(st.title)
+          // Top-center floating pill slot: shows state readout while hovering a state,
+          // OR clickable "USA Specialized Maternal Autonomy Map ->" button when on Health Concerns!
+          hoveredStateObj
+            ? h(
+                'div',
+                {
+                  className: 'absolute top-2 left-1/2 -translate-x-1/2 z-30 px-3.5 py-1.5 rounded-full border-2 border-[#2B2235] bg-white/95 shadow-md text-xs font-extrabold text-[#2B2235] flex items-center gap-2 pointer-events-none whitespace-nowrap'
+                },
+                h('span', null, tr(hoveredStateObj.name)),
+                !isNotesTab &&
+                  (storiesByStateId[hoveredStateObj.id] || []).length > 0 &&
+                  h(
+                    'span',
+                    { className: 'inline-flex items-center gap-1.5 pl-1 border-l border-[#E5DCE8]' },
+                    (storiesByStateId[hoveredStateObj.id] || []).map((st) =>
+                      h(
+                        'span',
+                        { key: st.id, className: 'inline-flex items-center gap-1 text-[11px] text-[#9F133A]' },
+                        h('span', {
+                          className: 'w-2.5 h-2.5 rounded-full inline-block',
+                          style: { backgroundColor: st.color }
+                        }),
+                        tr(st.title)
+                      )
                     )
                   )
-                )
-            ),
+              )
+            : activeLatchTab === 'realities' &&
+              h(
+                'button',
+                {
+                  type: 'button',
+                  id: 'UsaMaternalAutonomyMapPillBtn1',
+                  onClick: () => setIsMaternalAutonomyMapOpen(true),
+                  className: 'absolute top-2 left-1/2 -translate-x-1/2 z-30 px-4 py-1.5 rounded-full border-2 border-[#2B2235] bg-[#FFF0F6] hover:bg-[#FFE4F0] shadow-md text-xs font-black text-[#9F133A] inline-flex items-center gap-1.5 cursor-pointer transition whitespace-nowrap active:scale-95'
+                },
+                h('span', null, tr('USA Specialized Maternal Autonomy Map')),
+                h('span', { className: 'font-black' }, '→')
+              ),
 
           h(
             'svg',

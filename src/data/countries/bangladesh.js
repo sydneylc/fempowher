@@ -2474,7 +2474,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Sirajganj District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324815",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.45893,
     "lng": 89.71116,
@@ -2727,7 +2727,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Manikganj Sadar, Manikganj District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324782",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.86969,
     "lng": 90.00046,
@@ -2773,7 +2773,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Narayanganj District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324784",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.62677,
     "lng": 90.50791,
@@ -3026,7 +3026,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Kumarkhali, Kushtia District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324798",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.01661,
     "lng": 89.24474,
@@ -3302,7 +3302,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Bagerhat District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324793",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.67084,
     "lng": 89.76618,
@@ -3417,7 +3417,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Sherpur Sadar, Sherpur District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324791",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.01809,
     "lng": 90.02454,
@@ -3486,7 +3486,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Barisal Sadar, Barisal, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324760",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.70885,
     "lng": 90.37062,
@@ -4065,7 +4065,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Thakurgaon Sadar, Thakurgaon District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324816",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 26.03059,
     "lng": 88.47584,
@@ -4801,7 +4801,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Domar, Nilphamari District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324812",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 26.11645,
     "lng": 88.75517,
@@ -5192,7 +5192,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Sajahanpur, Bogra District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324803",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.75502,
     "lng": 89.39684,
@@ -6434,7 +6434,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Kurigram District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324663",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.65611,
     "lng": 89.62456,
@@ -6457,7 +6457,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Hospital Rd, Brahmanbaria District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324442",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.07116,
     "lng": 91.11838,
@@ -6480,7 +6480,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Tarash, Sirajganj District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324722",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.43464,
     "lng": 89.37756,
@@ -6503,7 +6503,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Chittagong, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324443",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.22433,
     "lng": 91.88905,
@@ -6526,7 +6526,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Dhunot, Bogra District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324621",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.69185,
     "lng": 89.53579,
@@ -6549,7 +6549,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Barisal, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324416",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.82733,
     "lng": 90.25173,
@@ -6572,7 +6572,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Rowmari, Kurigram District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324662",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.5717,
     "lng": 89.83221,
@@ -6595,7 +6595,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Comilla District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324465",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.23396,
     "lng": 91.1175,
@@ -6618,7 +6618,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Shapahar, Naogaon District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324677",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.12377,
     "lng": 88.58759,
@@ -6641,7 +6641,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Bandarban District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1552-140401",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 21.82349,
     "lng": 92.43835,
@@ -6664,7 +6664,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Bogra District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324623",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.8782,
     "lng": 89.44908,
@@ -6687,7 +6687,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Gournadi, Barisal, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324412",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.96261,
     "lng": 90.22567,
@@ -6710,7 +6710,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Sirajganj District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324716",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.29494,
     "lng": 89.69634,
@@ -6733,7 +6733,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Dinajpur District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324634",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.39552,
     "lng": 88.98744,
@@ -6756,7 +6756,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Rajshahi, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324705",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.55516,
     "lng": 88.64697,
@@ -6779,7 +6779,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Dinajpur District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324639",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.50165,
     "lng": 88.94867,
@@ -6802,7 +6802,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Purbadha, Netrokona District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324520",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.09006,
     "lng": 90.51325,
@@ -6825,7 +6825,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Feni District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324848",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.85029,
     "lng": 91.39656,
@@ -6848,7 +6848,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Sonatala, Bogra District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324629",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.03711,
     "lng": 89.49715,
@@ -6871,7 +6871,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Melandaha, Jamalpur District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324491",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.98222,
     "lng": 89.83629,
@@ -6894,7 +6894,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Dinajpur District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324637",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.79974,
     "lng": 88.46715,
@@ -6917,7 +6917,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "সাহেবগঞ্জ রোড, Bakergonj, Bakarganj, Barisal, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324410",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.53885,
     "lng": 90.34648,
@@ -6940,7 +6940,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Terokhada Khulna, Khulna, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324601",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.92824,
     "lng": 89.67264,
@@ -6963,7 +6963,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Bogra District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324625",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.64749,
     "lng": 89.24383,
@@ -6986,7 +6986,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Hospital Rd, Badarganj, Rangpur, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324709",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.673,
     "lng": 89.04935,
@@ -7009,7 +7009,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Jessore District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324585",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.90999,
     "lng": 89.21353,
@@ -7032,7 +7032,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Dhupchancia, Bogra District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324622",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.87616,
     "lng": 89.17223,
@@ -7055,7 +7055,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Mithapukur, Rangpur, Rangpur, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324712",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.57167,
     "lng": 89.27538,
@@ -7078,7 +7078,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Abhoynagar, Jessore District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324581",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.02223,
     "lng": 89.39559,
@@ -7124,7 +7124,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Gowinghat, Sylhet, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324755",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.08938,
     "lng": 91.9799,
@@ -7147,7 +7147,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Hospital Road, Charfasson, Bhola District, Barisal Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324418",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.18398,
     "lng": 90.76291,
@@ -7170,7 +7170,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Chouddgram, Comilla District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324460",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.22865,
     "lng": 91.31416,
@@ -7193,7 +7193,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Shibganj, Bogra District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324647",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.14252,
     "lng": 89.38629,
@@ -7216,7 +7216,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Companiganj, Sylhet, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324752",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.0854,
     "lng": 91.75662,
@@ -7239,7 +7239,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Cumilla, Chandpur District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324839",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.15361,
     "lng": 91.05811,
@@ -7262,7 +7262,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Faridpur District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324473",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.38213,
     "lng": 89.97994,
@@ -7285,7 +7285,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Biswamvarpur, Sunamganj District, Sylhet Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324740",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.10148,
     "lng": 91.30352,
@@ -7308,7 +7308,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Rowangchari, Bandarban District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1811-444605",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.17811,
     "lng": 92.33707,
@@ -7331,7 +7331,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Kahalu, Bogra District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324624",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.83177,
     "lng": 89.26937,
@@ -7354,7 +7354,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Tangail District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324567",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.60878,
     "lng": 90.02595,
@@ -7377,7 +7377,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Lalpur-Ishwardi Hwy, Lalpur, Natore, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324681",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.17739,
     "lng": 88.96206,
@@ -7423,7 +7423,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Satkhira District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324619",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.75242,
     "lng": 89.25913,
@@ -7446,7 +7446,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Katiadi, Kishorganj District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324502",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.32589,
     "lng": 90.93363,
@@ -7469,7 +7469,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Manikganj District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324509",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.89092,
     "lng": 89.87714,
@@ -7492,7 +7492,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Singarir, Manikganj District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324404",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.83866,
     "lng": 90.24787,
@@ -7515,7 +7515,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Comilla District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324464",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.68151,
     "lng": 90.78232,
@@ -7538,7 +7538,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Shariatpur District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324554",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.30853,
     "lng": 90.42853,
@@ -7561,7 +7561,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Sherpur District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324557",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.96729,
     "lng": 90.18322,
@@ -7584,7 +7584,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Netrokona District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324545",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.7168,
     "lng": 90.94533,
@@ -7607,7 +7607,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Nilphamari District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324684",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 26.11391,
     "lng": 88.85379,
@@ -7630,7 +7630,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Tangail District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324560",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.22893,
     "lng": 90.05435,
@@ -7653,7 +7653,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Chandpur District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324833",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.34108,
     "lng": 90.88947,
@@ -7676,7 +7676,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Noakhali District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324451",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.28812,
     "lng": 91.14161,
@@ -7699,7 +7699,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Borguna District, Barisal Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324759",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.13064,
     "lng": 90.23024,
@@ -7722,7 +7722,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Kathalia, Jhalokathi District, Barisal Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324406",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.41358,
     "lng": 90.1602,
@@ -7745,7 +7745,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Rampal, Bagerhat District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324594",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.59985,
     "lng": 89.51777,
@@ -7768,7 +7768,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Mongla, Bagerhat District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324574",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.47324,
     "lng": 89.61757,
@@ -7791,7 +7791,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Madaripur District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324506",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.20951,
     "lng": 90.04788,
@@ -7814,7 +7814,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Meherpur District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324610",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.81622,
     "lng": 88.74441,
@@ -7837,7 +7837,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Narayanganj District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324531",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.6294,
     "lng": 90.52513,
@@ -7860,7 +7860,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Naogaon District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324675",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.02294,
     "lng": 88.4552,
@@ -7883,7 +7883,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Natore District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324682",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.51357,
     "lng": 89.1461,
@@ -7906,7 +7906,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Rajshahi, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324708",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.57582,
     "lng": 88.57498,
@@ -7929,7 +7929,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Panchagargh District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324696",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 26.23705,
     "lng": 88.40888,
@@ -7952,7 +7952,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Comilla District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324457",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.37653,
     "lng": 91.05898,
@@ -7998,7 +7998,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Madan, Netrokona District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324543",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.65345,
     "lng": 90.82429,
@@ -8021,7 +8021,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Netrokona District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324539",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.80957,
     "lng": 90.86226,
@@ -8044,7 +8044,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Poradia-Belabo Road, Kuliarch, Kishorganj District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324534",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.10703,
     "lng": 90.85137,
@@ -8067,7 +8067,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Khulna, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324600",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.79785,
     "lng": 89.64117,
@@ -8090,7 +8090,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Nandail - Hossainpur Road, Mymenshing District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324528",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.56614,
     "lng": 90.69021,
@@ -8113,7 +8113,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Trisal, Mymenshing District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324529",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.57649,
     "lng": 90.3948,
@@ -8136,7 +8136,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Gazipur District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324482",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.20054,
     "lng": 90.47855,
@@ -8159,7 +8159,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Tangail District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324561",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.46305,
     "lng": 89.8747,
@@ -8182,7 +8182,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Dhaka, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324400",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.91371,
     "lng": 90.22752,
@@ -8205,7 +8205,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Singarir, Manikganj District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324513",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.81379,
     "lng": 90.149,
@@ -8228,7 +8228,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Moulvibazar District, Sylhet Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324737",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.52797,
     "lng": 92.0385,
@@ -8251,7 +8251,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Brahmanbaria District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324436",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.86454,
     "lng": 91.20327,
@@ -8274,7 +8274,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Noakhali, Comilla District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324864",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.99562,
     "lng": 91.23275,
@@ -8297,7 +8297,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Tazumuddin, Bhola District, Barisal Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324421",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.258,
     "lng": 90.96664,
@@ -8320,7 +8320,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Jhalokathi District, Barisal Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324425",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.56898,
     "lng": 90.13334,
@@ -8343,7 +8343,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Khulna, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324596",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.80999,
     "lng": 89.41056,
@@ -8366,7 +8366,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Satkhira District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324617",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.86056,
     "lng": 89.03594,
@@ -8389,7 +8389,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Madaripur District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324505",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.0751,
     "lng": 90.22921,
@@ -8435,7 +8435,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Kushtia District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324604",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.81058,
     "lng": 89.28861,
@@ -8458,7 +8458,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Rajbari District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324550",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.79094,
     "lng": 89.42551,
@@ -8481,7 +8481,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Santhia, Pabna District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324692",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.16071,
     "lng": 89.45711,
@@ -8504,7 +8504,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Nawabganj District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324632",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.73479,
     "lng": 88.41749,
@@ -8527,7 +8527,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Santhia, Pabna District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324694",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.05367,
     "lng": 89.54821,
@@ -8550,7 +8550,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Manikganj District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324511",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.96846,
     "lng": 90.03535,
@@ -8573,7 +8573,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Tangail District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324562",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.16378,
     "lng": 89.96691,
@@ -8596,7 +8596,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Gozaria, Munshiganj District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324514",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.55297,
     "lng": 90.65292,
@@ -8619,7 +8619,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Shariatpur District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324552",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.13797,
     "lng": 90.44264,
@@ -8642,7 +8642,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Bagerhat District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324576",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.58796,
     "lng": 89.64999,
@@ -8665,7 +8665,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "station road, Rangpur, Nilphamari District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324687",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.78363,
     "lng": 88.8954,
@@ -8688,7 +8688,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Dinajpur District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324635",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.88021,
     "lng": 88.63596,
@@ -8711,7 +8711,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Sripur, Magura District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324609",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.60482,
     "lng": 89.44839,
@@ -8734,7 +8734,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Melendah, Jamalpur District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324489",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.07802,
     "lng": 89.79952,
@@ -8757,7 +8757,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Katiadi, Kishorganj District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324499",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.24437,
     "lng": 90.79781,
@@ -8780,7 +8780,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Pakundia - Kishoreganj Road, Pakundia, Kishoreganj District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324503",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.32936,
     "lng": 90.67949,
@@ -8803,7 +8803,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Tangail District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324565",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.38967,
     "lng": 89.99027,
@@ -8826,7 +8826,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Tangail District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324568",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.0507,
     "lng": 89.87383,
@@ -8849,7 +8849,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Kurigram District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324657",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.58129,
     "lng": 89.66027,
@@ -8872,7 +8872,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Netrokona District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324541",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.12795,
     "lng": 90.67802,
@@ -8895,7 +8895,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Saghata, Gaibandha District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324650",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.113,
     "lng": 89.58181,
@@ -8918,7 +8918,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Sunamganj District, Sylhet Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324748",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.09792,
     "lng": 91.18548,
@@ -8941,7 +8941,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Moulvibazar District, Sylhet Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324735",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.69388,
     "lng": 92.18486,
@@ -8964,7 +8964,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Sylhet, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324758",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.88428,
     "lng": 92.36423,
@@ -8987,7 +8987,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Comilla District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324461",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.48753,
     "lng": 90.99713,
@@ -9010,7 +9010,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Comilla District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324463",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.60419,
     "lng": 90.98724,
@@ -9033,7 +9033,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Noakhali District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324861",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.06016,
     "lng": 90.9693,
@@ -9056,7 +9056,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Bhola District, Barisal Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324420",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.34632,
     "lng": 90.73447,
@@ -9079,7 +9079,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Patuakhali District, Barisal Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324429",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 21.98777,
     "lng": 90.21778,
@@ -9102,7 +9102,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Bagerhat District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324571",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.77753,
     "lng": 89.70052,
@@ -9125,7 +9125,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Kaligonj, Satkhira District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324616",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.4639,
     "lng": 89.0249,
@@ -9148,7 +9148,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Bagerhat District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324573",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.92804,
     "lng": 89.80108,
@@ -9171,7 +9171,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Chandpur District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324831",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.09509,
     "lng": 90.66208,
@@ -9194,7 +9194,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Alfadanga, Faridpur District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324472",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.24236,
     "lng": 89.71864,
@@ -9217,7 +9217,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Lohagora, Narail District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324613",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.1841,
     "lng": 89.64761,
@@ -9240,7 +9240,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Sibchar, Madaripur District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324507",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.34311,
     "lng": 90.17059,
@@ -9263,7 +9263,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Faridpur District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324474",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.39274,
     "lng": 89.68483,
@@ -9286,7 +9286,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Jheanidha District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324589",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.40332,
     "lng": 89.14287,
@@ -9309,7 +9309,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Pabna District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324693",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.12738,
     "lng": 89.07152,
@@ -9355,7 +9355,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Ullapara, Sirajganj District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324723",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.21899,
     "lng": 89.39113,
@@ -9378,7 +9378,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Nawabganj Sadar, Nawabganj District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324704",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.47377,
     "lng": 88.32399,
@@ -9401,7 +9401,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Dinajpur District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324641",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.28663,
     "lng": 89.01241,
@@ -9424,7 +9424,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Joypurhat District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324652",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.9673,
     "lng": 89.02259,
@@ -9447,7 +9447,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Rajbari District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324549",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.72402,
     "lng": 89.7467,
@@ -9470,7 +9470,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Bogra District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324628",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.00604,
     "lng": 89.31572,
@@ -9493,7 +9493,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Dinajpur District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324642",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.79373,
     "lng": 88.60668,
@@ -9516,7 +9516,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Chandpur District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324832",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.25026,
     "lng": 90.87384,
@@ -9539,7 +9539,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Khagrachhri District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324854",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.29721,
     "lng": 91.89991,
@@ -9585,7 +9585,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Bandarban District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324824",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 21.65236,
     "lng": 92.31193,
@@ -9608,7 +9608,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Dhaka - Dinajpur Highway, Rangpur, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324715",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.81071,
     "lng": 89.03101,
@@ -9631,7 +9631,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Habiganj District, Sylhet Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324734",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.56363,
     "lng": 91.51394,
@@ -9654,7 +9654,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Dasmina, Patuakhali District, Barisal Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324427",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.28245,
     "lng": 90.56465,
@@ -9677,7 +9677,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Mymenshing District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324524",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.77119,
     "lng": 90.5694,
@@ -9700,7 +9700,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Tarail, Kishoreganj District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324504",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.5502,
     "lng": 90.8873,
@@ -9723,7 +9723,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Khulna, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324595",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.87299,
     "lng": 89.52459,
@@ -9746,7 +9746,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Rajnagar, Moulvibazar District, Sylhet Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324749",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.655,
     "lng": 91.83651,
@@ -9769,7 +9769,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Sitakunda, Chittagong, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324456",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.60952,
     "lng": 91.66466,
@@ -9792,7 +9792,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Chittagong, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324455",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.08489,
     "lng": 92.05432,
@@ -9815,7 +9815,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Dewanganj, Jamalpur District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324488",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.16209,
     "lng": 89.75894,
@@ -9838,7 +9838,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Mymensingh-Gafargaon Highway, Gaforgoan, Mymenshing District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324523",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.46272,
     "lng": 90.54516,
@@ -9861,7 +9861,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Kishorganj District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324498",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.46579,
     "lng": 90.87188,
@@ -9884,7 +9884,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Dinajpur District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324644",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.41802,
     "lng": 89.08196,
@@ -9907,7 +9907,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Haluaght, Mymenshing District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324525",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.11797,
     "lng": 90.33872,
@@ -9930,7 +9930,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Jointiapur, Sylhet, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324756",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.13617,
     "lng": 92.12658,
@@ -9953,7 +9953,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Sylhet, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324757",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.01206,
     "lng": 92.25586,
@@ -9976,7 +9976,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Jamalpur District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324490",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.89379,
     "lng": 89.71737,
@@ -9999,7 +9999,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Kanaighat, Sylhet, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324754",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.83213,
     "lng": 92.02916,
@@ -10022,7 +10022,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Sunamganj District, Sylhet Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324746",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.99879,
     "lng": 91.2356,
@@ -10045,7 +10045,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Netrokona District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324546",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.87921,
     "lng": 90.9821,
@@ -10068,7 +10068,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Moulvibazar District, Sylhet Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324736",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.36594,
     "lng": 91.85708,
@@ -10091,7 +10091,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Rajnagar, Moulvibazar District, Sylhet Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324738",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.52774,
     "lng": 91.85296,
@@ -10114,7 +10114,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Habiganj District, Sylhet Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324733",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.09715,
     "lng": 91.28751,
@@ -10137,7 +10137,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Burichong, Comilla District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324459",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.55723,
     "lng": 91.12717,
@@ -10160,7 +10160,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Chouddgram, Comilla District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324846",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.21071,
     "lng": 91.44471,
@@ -10183,7 +10183,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Noakhali District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324860",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.00254,
     "lng": 91.09529,
@@ -10206,7 +10206,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Dasmina, Patuakhali District, Barisal Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324428",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.16598,
     "lng": 90.41946,
@@ -10229,7 +10229,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Pirojpur District, Barisal Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324431",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.48982,
     "lng": 90.05879,
@@ -10252,7 +10252,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Pirojpur District, Barisal Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324433",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.2861,
     "lng": 89.95348,
@@ -10275,7 +10275,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Mirjaganj, Patuakhali District, Barisal Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324430",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.35986,
     "lng": 90.21683,
@@ -10298,7 +10298,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Shyamnagar, Satkhira District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324618",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.3439,
     "lng": 89.10269,
@@ -10321,7 +10321,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Gopalgan District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324486",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.89381,
     "lng": 89.88907,
@@ -10344,7 +10344,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Chandpur District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324830",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.13337,
     "lng": 90.74186,
@@ -10367,7 +10367,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Gopalgan District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324485",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.31921,
     "lng": 89.87215,
@@ -10390,7 +10390,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Chuadanga District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324579",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.6142,
     "lng": 88.76271,
@@ -10413,7 +10413,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Kushtia District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324603",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.0007,
     "lng": 88.87311,
@@ -10436,7 +10436,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Jheanidha District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324592",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.68189,
     "lng": 89.2453,
@@ -10459,7 +10459,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Srinagar, Munshiganj District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324517",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.55013,
     "lng": 90.2902,
@@ -10482,7 +10482,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Pabna District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324695",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.9386,
     "lng": 89.40959,
@@ -10505,7 +10505,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Baraigram, Natore District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324691",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.23298,
     "lng": 89.28681,
@@ -10528,7 +10528,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Naogaon District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324673",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.83098,
     "lng": 88.57483,
@@ -10551,7 +10551,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Bholahat, Nawabganj District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324630",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.93638,
     "lng": 88.22183,
@@ -10574,7 +10574,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Patnitala, Naogaon District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324674",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.04921,
     "lng": 88.75557,
@@ -10597,7 +10597,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Naogaon District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324676",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.74284,
     "lng": 88.96077,
@@ -10620,7 +10620,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Joypurhat District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324655",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.19469,
     "lng": 89.04141,
@@ -10643,7 +10643,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Bogra District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324620",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.82199,
     "lng": 89.04424,
@@ -10666,7 +10666,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Manikganj District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324512",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.84652,
     "lng": 89.82155,
@@ -10689,7 +10689,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Comilla District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324462",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.52958,
     "lng": 90.78307,
@@ -10712,7 +10712,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Chandpur District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324836",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.22802,
     "lng": 90.94929,
@@ -10735,7 +10735,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Nangalkot, Comilla District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324841",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.17158,
     "lng": 91.19893,
@@ -10758,7 +10758,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Khagrachhri District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1552-140402",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.03952,
     "lng": 91.8754,
@@ -10781,7 +10781,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Diginala, Khagrachhri District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324849",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.24955,
     "lng": 92.0658,
@@ -10804,7 +10804,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Brahmanbaria District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324440",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.88629,
     "lng": 90.96767,
@@ -10827,7 +10827,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Itna, Kishorganj District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324501",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.41564,
     "lng": 91.0541,
@@ -10850,7 +10850,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Chittagong, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324448",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.50888,
     "lng": 91.80399,
@@ -10873,7 +10873,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Tongibari Bazar, Tongibari, Munshiganj District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324518",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.5123,
     "lng": 90.46748,
@@ -10896,7 +10896,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Nageswari to Newashi Road, Nageswari,Kurigram, Kurigram District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324659",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.96476,
     "lng": 89.68951,
@@ -10919,7 +10919,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Khulna, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324599",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.59435,
     "lng": 89.31824,
@@ -10942,7 +10942,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Khulna, Chuadanga District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324578",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.78855,
     "lng": 88.90295,
@@ -10965,7 +10965,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Jhalokati, Jhalokathi District, Barisal Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324424",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.63414,
     "lng": 90.26988,
@@ -11011,7 +11011,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Juri, Moulvibazar District, Sylhet Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324878",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.60743,
     "lng": 92.12702,
@@ -11034,7 +11034,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Gaibandha District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324651",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.56441,
     "lng": 89.51894,
@@ -11057,7 +11057,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Doarabazar, Sunamganj District, Sylhet Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324744",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.04296,
     "lng": 91.56784,
@@ -11080,7 +11080,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Netrokona District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324542",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.07418,
     "lng": 90.89314,
@@ -11103,7 +11103,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Sherpur District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324558",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.09342,
     "lng": 90.18889,
@@ -11126,7 +11126,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Bogra District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324626",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.8941,
     "lng": 89.57402,
@@ -11149,7 +11149,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Biswanath, Sylhet, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324751",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.84056,
     "lng": 91.7257,
@@ -11172,7 +11172,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Azmirganj, Habiganj District, Sylhet Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324728",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.55158,
     "lng": 91.23559,
@@ -11195,7 +11195,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Nabiganj, Habiganj District, Sylhet Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324730",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.5044,
     "lng": 91.36397,
@@ -11218,7 +11218,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Brahmanbaria District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324441",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.19404,
     "lng": 91.1963,
@@ -11241,7 +11241,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Srimonga, Moulvibazar District, Sylhet Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324739",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.3009,
     "lng": 91.73642,
@@ -11264,7 +11264,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Bagerhat District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324570",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.79535,
     "lng": 89.87193,
@@ -11287,7 +11287,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Gournadi, Barisal, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324408",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.96362,
     "lng": 90.18253,
@@ -11310,7 +11310,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Khulna, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324593",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.73853,
     "lng": 89.51448,
@@ -11333,7 +11333,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Gopalgan District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324484",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.98725,
     "lng": 90.00493,
@@ -11356,7 +11356,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Jessore District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324582",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.22013,
     "lng": 89.34407,
@@ -11379,7 +11379,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Monirampur, Jessore District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324586",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.00911,
     "lng": 89.23543,
@@ -11402,7 +11402,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Damudya, Shariatpur District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324553",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.07968,
     "lng": 90.42899,
@@ -11425,7 +11425,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Faridpur District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324476",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.54472,
     "lng": 89.62958,
@@ -11448,7 +11448,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Harinakunda, Jheanidha District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324588",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.64985,
     "lng": 89.04374,
@@ -11471,7 +11471,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Madhukhali, Faridpur District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324548",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.63201,
     "lng": 89.54898,
@@ -11494,7 +11494,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Kushtia District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324605",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.8596,
     "lng": 89.23677,
@@ -11517,7 +11517,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Naogaon District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324670",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.1515,
     "lng": 88.85114,
@@ -11540,7 +11540,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Manikganj District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324510",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.74222,
     "lng": 89.9756,
@@ -11563,7 +11563,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Khagrachhri District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324447",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.85019,
     "lng": 91.84118,
@@ -11586,7 +11586,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Iswarganj, Mymenshing District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324526",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.68996,
     "lng": 90.61099,
@@ -11609,7 +11609,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Kishorganj District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324496",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.41717,
     "lng": 90.6567,
@@ -11632,7 +11632,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Kishorganj District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324500",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.15729,
     "lng": 90.92889,
@@ -11655,7 +11655,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Sulla, Sunamganj District, Sylhet Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324747",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.6886,
     "lng": 91.1398,
@@ -11678,7 +11678,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Banaripara Municipality, Banaripara, Barisal, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324411",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.7799,
     "lng": 90.16075,
@@ -11701,7 +11701,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Sadullapur, Gaibandha District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324649",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.38943,
     "lng": 89.46898,
@@ -11724,7 +11724,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Jhenaigati, Sherpur District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324556",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.18248,
     "lng": 90.06599,
@@ -11747,7 +11747,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Comilla District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324458",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.61376,
     "lng": 91.09411,
@@ -11770,7 +11770,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Chhagalniya, Feni District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324844",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.03826,
     "lng": 91.51668,
@@ -11793,7 +11793,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Borhanuddin, Bhola District, Barisal Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324417",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.49653,
     "lng": 90.71923,
@@ -11816,7 +11816,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Borguna District, Barisal Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324407",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.03265,
     "lng": 89.96591,
@@ -11839,7 +11839,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Bagerhat District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324577",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.31286,
     "lng": 89.85015,
@@ -11862,7 +11862,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Barisal, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324414",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.82663,
     "lng": 90.52787,
@@ -11885,7 +11885,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Jhikargacha, Jessore District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324584",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.10524,
     "lng": 89.10907,
@@ -11908,7 +11908,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Jheanidha District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324590",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.41149,
     "lng": 89.00542,
@@ -11931,7 +11931,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Nilphamari District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324686",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.89941,
     "lng": 89.0128,
@@ -11954,7 +11954,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Mahadebpur, Naogaon District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324672",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.92166,
     "lng": 88.75094,
@@ -11977,7 +11977,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Jamalpur District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324492",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.75536,
     "lng": 89.83515,
@@ -12000,7 +12000,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Sunamganj District, Sylhet Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324745",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.77943,
     "lng": 91.56316,
@@ -12023,7 +12023,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Brahmanbaria District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324438",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.77208,
     "lng": 90.80217,
@@ -12046,7 +12046,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Companiganj, Noakhali District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324845",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.93836,
     "lng": 91.31044,
@@ -12069,7 +12069,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Kurigram District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324656",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 26.11947,
     "lng": 89.66459,
@@ -12092,7 +12092,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Baghaichari, Rangamati District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1811-120499",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.16343,
     "lng": 92.18803,
@@ -12115,7 +12115,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Rajarhat, Kurigram District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324661",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.36465,
     "lng": 89.76578,
@@ -12138,7 +12138,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Dhanbari, Tangail District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324876",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.6898,
     "lng": 89.95427,
@@ -12161,7 +12161,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Sajahanpur, Bogra District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324877",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.77219,
     "lng": 89.36967,
@@ -12207,7 +12207,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Naogaon-Badalgachhi Hwy, Badalgachhi, Naogaon, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324669",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.96131,
     "lng": 88.90574,
@@ -12230,7 +12230,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Babuganj, Barisal District, Barisal Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324409",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.82756,
     "lng": 90.30731,
@@ -12276,7 +12276,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Hizla, Barisal District, Barisal Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324413",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.91104,
     "lng": 90.50512,
@@ -12299,7 +12299,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Muladi, Barisal District, Barisal Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324415",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.91345,
     "lng": 90.41023,
@@ -12322,7 +12322,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Tazumuddin, Bhola District, Barisal Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324422",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.40811,
     "lng": 90.84921,
@@ -12368,7 +12368,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Bamna, Borguna District, Barisal Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324405",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.30647,
     "lng": 90.09853,
@@ -12391,7 +12391,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Kathalia, Jhalokathi District, Barisal Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324423",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.35278,
     "lng": 90.07649,
@@ -12414,7 +12414,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Kawkhali, Pirojpur District, Barisal Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324432",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.62722,
     "lng": 90.06077,
@@ -12437,7 +12437,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Nazirpur, Pirojpur District, Barisal Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324435",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.70937,
     "lng": 89.96859,
@@ -12460,7 +12460,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Swarupkathi, Pirojpur District, Barisal Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324434",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.74578,
     "lng": 90.10922,
@@ -12483,7 +12483,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Zianagar, Pirojpur District, Barisal Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324880",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.47579,
     "lng": 89.96359,
@@ -12506,7 +12506,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Lama, Bandarban District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324825",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 21.77172,
     "lng": 92.19933,
@@ -12529,7 +12529,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Naikhyongchari, Bandarban District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324826",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 21.42375,
     "lng": 92.17713,
@@ -12552,7 +12552,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Ruma, Bandarban District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324828",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.03974,
     "lng": 92.40803,
@@ -12575,7 +12575,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Kasba, Brahmanbaria District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324439",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.74257,
     "lng": 91.13375,
@@ -12667,7 +12667,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Banskhali, Chittagong District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324444",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 21.99623,
     "lng": 91.95342,
@@ -12690,7 +12690,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Boalkhali, Chittagong District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324445",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.36898,
     "lng": 91.92385,
@@ -12713,7 +12713,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Chandanish, Chittagong District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324446",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.16061,
     "lng": 92.06726,
@@ -12773,52 +12773,6 @@ export const BANGLADESH_CENTERS = [
     }
   },
   {
-    "id": "bd-lged-lged_chittagong_patiya",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Patiya Upazila Health Complex"
-    },
-    "address": {
-      "en": "Patiya, Chittagong District, Chittagong Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 22.28538,
-    "lng": 91.83447,
-    "services": [
-      "Government Upazila Health Complex (Public Sub-District Hospital)",
-      "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Government Upazila Health Complex providing public maternity and emergency obstetric care in Patiya, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-lged-lged_chittagong_patiya",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Patiya Upazila Health Complex"
-    },
-    "address": {
-      "en": "Patiya, Chittagong District, Chittagong Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 22.30359,
-    "lng": 91.86673,
-    "services": [
-      "Government Upazila Health Complex (Public Sub-District Hospital)",
-      "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Government Upazila Health Complex providing public maternity and emergency obstetric care in Patiya, Bangladesh."
-    }
-  },
-  {
     "id": "bd-lged-lged_chittagong_rangunia",
     "type": "hospital",
     "offersObgyn": true,
@@ -12828,7 +12782,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Rangunia, Chittagong District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324452",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.46241,
     "lng": 92.04739,
@@ -12851,7 +12805,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Raojan, Chittagong District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324453",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.51329,
     "lng": 91.9327,
@@ -12874,56 +12828,10 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Sandwip, Chittagong District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324454",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.53078,
     "lng": 91.43503,
-    "services": [
-      "Government Upazila Health Complex (Public Sub-District Hospital)",
-      "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Government Upazila Health Complex providing public maternity and emergency obstetric care in Sandwip, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-lged-lged_chittagong_sandwip",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Sandwip Upazila Health Complex"
-    },
-    "address": {
-      "en": "Sandwip, Chittagong District, Chittagong Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 22.49162,
-    "lng": 91.43179,
-    "services": [
-      "Government Upazila Health Complex (Public Sub-District Hospital)",
-      "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Government Upazila Health Complex providing public maternity and emergency obstetric care in Sandwip, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-lged-lged_chittagong_sandwip",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Sandwip Upazila Health Complex"
-    },
-    "address": {
-      "en": "Sandwip, Chittagong District, Chittagong Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 22.54559,
-    "lng": 91.46612,
     "services": [
       "Government Upazila Health Complex (Public Sub-District Hospital)",
       "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
@@ -12989,7 +12897,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Titas, Comilla District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324837",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.5941,
     "lng": 90.79744,
@@ -13012,7 +12920,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Cox'Sbazar Sadar, Cox'S Bazar District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324768",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 21.54974,
     "lng": 92.07241,
@@ -13035,7 +12943,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Kutubdia, Cox'S Bazar District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324467",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 21.81194,
     "lng": 91.85922,
@@ -13058,7 +12966,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Maheskha, Cox'S Bazar District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324468",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 21.51675,
     "lng": 91.9626,
@@ -13081,7 +12989,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Teknaf, Cox'S Bazar\tEknaf District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324470",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 20.84298,
     "lng": 92.27896,
@@ -13104,33 +13012,10 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Ukhiya, Cox'S Bazar District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324471",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 21.24332,
     "lng": 92.13758,
-    "services": [
-      "Government Upazila Health Complex (Public Sub-District Hospital)",
-      "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Government Upazila Health Complex providing public maternity and emergency obstetric care in Ukhiya, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-lged-lged_cox_s_bazar_ukhiya",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Ukhiya Upazila Health Complex"
-    },
-    "address": {
-      "en": "Ukhiya, Cox'S Bazar District, Chittagong Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 21.13898,
-    "lng": 92.17527,
     "services": [
       "Government Upazila Health Complex (Public Sub-District Hospital)",
       "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
@@ -13150,7 +13035,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Laxmichari, Khagrachhri District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324850",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.80586,
     "lng": 91.91632,
@@ -13173,7 +13058,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Ramgarh, Khagrachhri District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1811-443518",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.98258,
     "lng": 91.75204,
@@ -13196,7 +13081,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Komol Nagar, Laxmipur District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324856",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.79296,
     "lng": 90.8656,
@@ -13219,7 +13104,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Ramganj, Laxmipur District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324859",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.08844,
     "lng": 90.86056,
@@ -13242,7 +13127,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Companiganj, Noakhali District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324862",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.86645,
     "lng": 91.28105,
@@ -13265,7 +13150,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Subarna Char, Noakhali District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324866",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.65983,
     "lng": 91.09843,
@@ -13288,7 +13173,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Barkal, Rangamati District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1552-140397",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.71805,
     "lng": 92.39405,
@@ -13311,7 +13196,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Belaichari, Rangamati District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1552-140399",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.46574,
     "lng": 92.34662,
@@ -13334,7 +13219,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Juraichari, Rangamati District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1552-140398",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.6585,
     "lng": 92.40348,
@@ -13357,33 +13242,10 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Kaptai, Rangamati District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1811-443516",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.47053,
     "lng": 92.13726,
-    "services": [
-      "Government Upazila Health Complex (Public Sub-District Hospital)",
-      "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Government Upazila Health Complex providing public maternity and emergency obstetric care in Kaptai, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-lged-lged_rangamati_kaptai",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Kaptai Upazila Health Complex"
-    },
-    "address": {
-      "en": "Kaptai, Rangamati District, Chittagong Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 22.50361,
-    "lng": 92.14445,
     "services": [
       "Government Upazila Health Complex (Public Sub-District Hospital)",
       "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
@@ -13403,7 +13265,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Kaukhali, Rangamati District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324872",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.62979,
     "lng": 92.04336,
@@ -13426,33 +13288,10 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Langadu, Rangamati District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1811-443519",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.04383,
     "lng": 92.13532,
-    "services": [
-      "Government Upazila Health Complex (Public Sub-District Hospital)",
-      "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Government Upazila Health Complex providing public maternity and emergency obstetric care in Langadu, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-lged-lged_rangamati_langadu",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Langadu Upazila Health Complex"
-    },
-    "address": {
-      "en": "Langadu, Rangamati District, Chittagong Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 22.96404,
-    "lng": 92.20688,
     "services": [
       "Government Upazila Health Complex (Public Sub-District Hospital)",
       "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
@@ -13472,7 +13311,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Nanniarchar, Rangamati District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1811-444606",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.83174,
     "lng": 92.09817,
@@ -13495,7 +13334,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Rajosthali, Rangamati District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1811-443517",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.36152,
     "lng": 92.25344,
@@ -13518,33 +13357,10 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Rangamati Sadar, Rangamati District, Chittagong Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324775",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.65347,
     "lng": 92.17347,
-    "services": [
-      "Public District / Sadar General Hospital (Obstetrics & Gynecology)",
-      "Emergency Obstetric & Newborn Care (CEmONC) & Maternity Ward",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Public District / Sadar General Hospital offering maternity and OB/GYN care in Rangamati, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-lged-lged_rangamati_rangamati_sadar",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Rangamati Sadar Government Hospital"
-    },
-    "address": {
-      "en": "Rangamati Sadar, Rangamati District, Chittagong Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 22.54169,
-    "lng": 92.25201,
     "services": [
       "Public District / Sadar General Hospital (Obstetrics & Gynecology)",
       "Emergency Obstetric & Newborn Care (CEmONC) & Maternity Ward",
@@ -13564,7 +13380,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Dohar, Dhaka District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324401",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.61295,
     "lng": 90.12252,
@@ -13587,7 +13403,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Nagarkan, Faridpur District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324477",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.46204,
     "lng": 89.87757,
@@ -13610,7 +13426,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Sadarpur, Faridpur District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324776",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.47196,
     "lng": 90.04338,
@@ -13633,7 +13449,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Kaliganj, Gazipur District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324480",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.92484,
     "lng": 90.57172,
@@ -13656,7 +13472,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Kapasia, Gazipur District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324481",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.12096,
     "lng": 90.56824,
@@ -13748,7 +13564,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Ashtagra, Kishorganj District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324493",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.27314,
     "lng": 91.10491,
@@ -13771,7 +13587,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Bajitpur, Kishorganj District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324494",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.18559,
     "lng": 90.9568,
@@ -13794,7 +13610,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Itna, Kishorganj District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324497",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.52767,
     "lng": 91.08815,
@@ -13817,7 +13633,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Kishor Sadar, Kishorganj District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324780",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.35805,
     "lng": 90.74974,
@@ -13886,7 +13702,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Daulatpur, Manikganj District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324508",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.96417,
     "lng": 89.82975,
@@ -13909,7 +13725,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Fulbaria, Mymenshing District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324521",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.62544,
     "lng": 90.27998,
@@ -13978,7 +13794,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Muktagachha, Mymenshing District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324527",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.76198,
     "lng": 90.26884,
@@ -14001,7 +13817,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Rupganj, Narayanganj District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324532",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.80023,
     "lng": 90.52616,
@@ -14024,7 +13840,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Monohardi, Narshingdi District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324535",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.14892,
     "lng": 90.70245,
@@ -14047,7 +13863,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Palash, Narshingdi District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324536",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.97451,
     "lng": 90.66017,
@@ -14070,7 +13886,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Purbadha, Netrokona District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324547",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.94139,
     "lng": 90.59743,
@@ -14107,29 +13923,6 @@ export const BANGLADESH_CENTERS = [
     }
   },
   {
-    "id": "bd-lged-lged_rajbari_pangsha",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Pangsha Upazila Health Complex"
-    },
-    "address": {
-      "en": "Pangsha, Rajbari District, Dhaka Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 23.71557,
-    "lng": 89.38509,
-    "services": [
-      "Government Upazila Health Complex (Public Sub-District Hospital)",
-      "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Government Upazila Health Complex providing public maternity and emergency obstetric care in Pangsha, Bangladesh."
-    }
-  },
-  {
     "id": "bd-lged-lged_rajbari_rajbari_sadar",
     "type": "hospital",
     "offersObgyn": true,
@@ -14139,102 +13932,10 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Rajbari Sadar, Rajbari District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324789",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.60369,
     "lng": 89.70909,
-    "services": [
-      "Public District / Sadar General Hospital (Obstetrics & Gynecology)",
-      "Emergency Obstetric & Newborn Care (CEmONC) & Maternity Ward",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Public District / Sadar General Hospital offering maternity and OB/GYN care in Rajbari, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-lged-lged_rajbari_rajbari_sadar",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Rajbari Sadar Government Hospital"
-    },
-    "address": {
-      "en": "Rajbari Sadar, Rajbari District, Dhaka Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 23.63659,
-    "lng": 89.69397,
-    "services": [
-      "Public District / Sadar General Hospital (Obstetrics & Gynecology)",
-      "Emergency Obstetric & Newborn Care (CEmONC) & Maternity Ward",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Public District / Sadar General Hospital offering maternity and OB/GYN care in Rajbari, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-lged-lged_rajbari_rajbari_sadar",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Rajbari Sadar Government Hospital"
-    },
-    "address": {
-      "en": "Rajbari Sadar, Rajbari District, Dhaka Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 23.72891,
-    "lng": 89.7036,
-    "services": [
-      "Public District / Sadar General Hospital (Obstetrics & Gynecology)",
-      "Emergency Obstetric & Newborn Care (CEmONC) & Maternity Ward",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Public District / Sadar General Hospital offering maternity and OB/GYN care in Rajbari, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-lged-lged_rajbari_rajbari_sadar",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Rajbari Sadar Government Hospital"
-    },
-    "address": {
-      "en": "Rajbari Sadar, Rajbari District, Dhaka Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 23.76321,
-    "lng": 89.71809,
-    "services": [
-      "Public District / Sadar General Hospital (Obstetrics & Gynecology)",
-      "Emergency Obstetric & Newborn Care (CEmONC) & Maternity Ward",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Public District / Sadar General Hospital offering maternity and OB/GYN care in Rajbari, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-lged-lged_rajbari_rajbari_sadar",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Rajbari Sadar Government Hospital"
-    },
-    "address": {
-      "en": "Rajbari Sadar, Rajbari District, Dhaka Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 23.77928,
-    "lng": 89.54108,
     "services": [
       "Public District / Sadar General Hospital (Obstetrics & Gynecology)",
       "Emergency Obstetric & Newborn Care (CEmONC) & Maternity Ward",
@@ -14254,7 +13955,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Zanjira, Shariatpur District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324555",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.32159,
     "lng": 90.32876,
@@ -14300,7 +14001,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Sreebordi, Sherpur District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324559",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.147,
     "lng": 89.93531,
@@ -14337,52 +14038,6 @@ export const BANGLADESH_CENTERS = [
     }
   },
   {
-    "id": "bd-lged-lged_tangail_bhuapur",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Bhuapur Upazila Health Complex"
-    },
-    "address": {
-      "en": "Bhuapur, Tangail District, Dhaka Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 24.50314,
-    "lng": 89.77872,
-    "services": [
-      "Government Upazila Health Complex (Public Sub-District Hospital)",
-      "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Government Upazila Health Complex providing public maternity and emergency obstetric care in Bhuapur, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-lged-lged_tangail_bhuapur",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Bhuapur Upazila Health Complex"
-    },
-    "address": {
-      "en": "Bhuapur, Tangail District, Dhaka Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 24.52081,
-    "lng": 89.84346,
-    "services": [
-      "Government Upazila Health Complex (Public Sub-District Hospital)",
-      "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Government Upazila Health Complex providing public maternity and emergency obstetric care in Bhuapur, Bangladesh."
-    }
-  },
-  {
     "id": "bd-lged-lged_tangail_gopalpur",
     "type": "hospital",
     "offersObgyn": true,
@@ -14392,7 +14047,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Gopalpur, Tangail District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324564",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.54901,
     "lng": 89.92633,
@@ -14419,75 +14074,6 @@ export const BANGLADESH_CENTERS = [
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.3621,
     "lng": 89.85773,
-    "services": [
-      "Government Upazila Health Complex (Public Sub-District Hospital)",
-      "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Government Upazila Health Complex providing public maternity and emergency obstetric care in Kalihati, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-lged-lged_tangail_kalihati",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Kalihati Upazila Health Complex"
-    },
-    "address": {
-      "en": "Kalihati, Tangail District, Dhaka Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 24.33577,
-    "lng": 89.91666,
-    "services": [
-      "Government Upazila Health Complex (Public Sub-District Hospital)",
-      "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Government Upazila Health Complex providing public maternity and emergency obstetric care in Kalihati, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-lged-lged_tangail_kalihati",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Kalihati Upazila Health Complex"
-    },
-    "address": {
-      "en": "Kalihati, Tangail District, Dhaka Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 24.34619,
-    "lng": 90.05219,
-    "services": [
-      "Government Upazila Health Complex (Public Sub-District Hospital)",
-      "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Government Upazila Health Complex providing public maternity and emergency obstetric care in Kalihati, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-lged-lged_tangail_kalihati",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Kalihati Upazila Health Complex"
-    },
-    "address": {
-      "en": "Kalihati, Tangail District, Dhaka Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 24.40492,
-    "lng": 89.91336,
     "services": [
       "Government Upazila Health Complex (Public Sub-District Hospital)",
       "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
@@ -14530,7 +14116,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Shakhipur, Tangail District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324569",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.31074,
     "lng": 90.17199,
@@ -14553,7 +14139,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Tangail Sadar, Tangail District, Dhaka Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324792",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.2305,
     "lng": 89.86765,
@@ -14576,7 +14162,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Kachua, Bagerhat District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324572",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.65054,
     "lng": 89.88824,
@@ -14599,7 +14185,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Morrelganj, Bagerhat District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324575",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.45662,
     "lng": 89.86729,
@@ -14622,7 +14208,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Jibannagar, Chuadanga District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324580",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.42472,
     "lng": 88.82122,
@@ -14645,7 +14231,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Chowgacha, Jessore District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324583",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.253,
     "lng": 89.0238,
@@ -14668,7 +14254,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Sarsha, Jessore District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324587",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.05264,
     "lng": 88.98604,
@@ -14737,33 +14323,10 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Koyra, Khulna District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324598",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.34471,
     "lng": 89.2897,
-    "services": [
-      "Government Upazila Health Complex (Public Sub-District Hospital)",
-      "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Government Upazila Health Complex providing public maternity and emergency obstetric care in Koyra, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-lged-lged_khulna_koyra",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Koyra Upazila Health Complex"
-    },
-    "address": {
-      "en": "Koyra, Khulna District, Khulna Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 22.46072,
-    "lng": 89.28449,
     "services": [
       "Government Upazila Health Complex (Public Sub-District Hospital)",
       "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
@@ -14797,98 +14360,6 @@ export const BANGLADESH_CENTERS = [
     }
   },
   {
-    "id": "bd-lged-lged_khulna_paikgach",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Paikgach Upazila Health Complex"
-    },
-    "address": {
-      "en": "Paikgach, Khulna District, Khulna Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 22.51396,
-    "lng": 89.40233,
-    "services": [
-      "Government Upazila Health Complex (Public Sub-District Hospital)",
-      "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Government Upazila Health Complex providing public maternity and emergency obstetric care in Paikgach, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-lged-lged_khulna_paikgach",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Paikgach Upazila Health Complex"
-    },
-    "address": {
-      "en": "Paikgach, Khulna District, Khulna Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 22.64232,
-    "lng": 89.29997,
-    "services": [
-      "Government Upazila Health Complex (Public Sub-District Hospital)",
-      "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Government Upazila Health Complex providing public maternity and emergency obstetric care in Paikgach, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-lged-lged_khulna_paikgach",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Paikgach Upazila Health Complex"
-    },
-    "address": {
-      "en": "Paikgach, Khulna District, Khulna Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 22.64929,
-    "lng": 89.25945,
-    "services": [
-      "Government Upazila Health Complex (Public Sub-District Hospital)",
-      "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Government Upazila Health Complex providing public maternity and emergency obstetric care in Paikgach, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-lged-lged_khulna_paikgach",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Paikgach Upazila Health Complex"
-    },
-    "address": {
-      "en": "Paikgach, Khulna District, Khulna Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 22.68935,
-    "lng": 89.30816,
-    "services": [
-      "Government Upazila Health Complex (Public Sub-District Hospital)",
-      "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Government Upazila Health Complex providing public maternity and emergency obstetric care in Paikgach, Bangladesh."
-    }
-  },
-  {
     "id": "bd-lged-lged_kushtia_bheramara",
     "type": "hospital",
     "offersObgyn": true,
@@ -14898,7 +14369,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Bheramara, Kushtia District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324602",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.03389,
     "lng": 89.00397,
@@ -14935,29 +14406,6 @@ export const BANGLADESH_CENTERS = [
     }
   },
   {
-    "id": "bd-lged-lged_kushtia_kushtia_sadar",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Kushtia Sadar Government Hospital"
-    },
-    "address": {
-      "en": "Kushtia Sadar, Kushtia District, Khulna Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 23.84687,
-    "lng": 89.14635,
-    "services": [
-      "Public District / Sadar General Hospital (Obstetrics & Gynecology)",
-      "Emergency Obstetric & Newborn Care (CEmONC) & Maternity Ward",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Public District / Sadar General Hospital offering maternity and OB/GYN care in Kushtia, Bangladesh."
-    }
-  },
-  {
     "id": "bd-lged-lged_kushtia_mirpur",
     "type": "hospital",
     "offersObgyn": true,
@@ -14967,33 +14415,10 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Mirpur, Kushtia District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324606",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.94012,
     "lng": 88.99343,
-    "services": [
-      "Government Upazila Health Complex (Public Sub-District Hospital)",
-      "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Government Upazila Health Complex providing public maternity and emergency obstetric care in Mirpur, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-lged-lged_kushtia_mirpur",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Mirpur Upazila Health Complex"
-    },
-    "address": {
-      "en": "Mirpur, Kushtia District, Khulna Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 23.98055,
-    "lng": 89.01468,
     "services": [
       "Government Upazila Health Complex (Public Sub-District Hospital)",
       "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
@@ -15013,7 +14438,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Salikha, Magura District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324608",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.30145,
     "lng": 89.37394,
@@ -15036,7 +14461,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Kalia, Narail District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324612",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 23.03967,
     "lng": 89.63162,
@@ -15059,7 +14484,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Debhata, Satkhira District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324615",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.58842,
     "lng": 89.0006,
@@ -15082,7 +14507,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Satkhira Sadar, Satkhira District, Khulna Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324802",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 22.63291,
     "lng": 89.12638,
@@ -15165,29 +14590,6 @@ export const BANGLADESH_CENTERS = [
     }
   },
   {
-    "id": "bd-lged-lged_bogra_kahalu",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Kahalu Upazila Health Complex"
-    },
-    "address": {
-      "en": "Kahalu, Bogra District, Rajshahi Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 24.86805,
-    "lng": 89.25738,
-    "services": [
-      "Government Upazila Health Complex (Public Sub-District Hospital)",
-      "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Government Upazila Health Complex providing public maternity and emergency obstetric care in Kahalu, Bangladesh."
-    }
-  },
-  {
     "id": "bd-lged-lged_bogra_nandigram",
     "type": "hospital",
     "offersObgyn": true,
@@ -15243,7 +14645,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Khetlal, Joypurhat District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324654",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.03782,
     "lng": 89.12435,
@@ -15266,7 +14668,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Atrai, Naogaon District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324668",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.60898,
     "lng": 88.97701,
@@ -15335,7 +14737,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Manda, Naogaon District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324671",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.75492,
     "lng": 88.71303,
@@ -15372,29 +14774,6 @@ export const BANGLADESH_CENTERS = [
     }
   },
   {
-    "id": "bd-lged-lged_naogaon_raninagar",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Raninagar Upazila Health Complex"
-    },
-    "address": {
-      "en": "Raninagar, Naogaon District, Rajshahi Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 24.72227,
-    "lng": 89.05616,
-    "services": [
-      "Government Upazila Health Complex (Public Sub-District Hospital)",
-      "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Government Upazila Health Complex providing public maternity and emergency obstetric care in Raninagar, Bangladesh."
-    }
-  },
-  {
     "id": "bd-lged-lged_natore_baraigram",
     "type": "hospital",
     "offersObgyn": true,
@@ -15404,7 +14783,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Baraigram, Natore District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324679",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.33651,
     "lng": 89.13056,
@@ -15427,7 +14806,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Natore Sadar, Natore District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324811",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.40471,
     "lng": 89.02514,
@@ -15450,7 +14829,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Gomostapur, Nawabganj District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324631",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.82325,
     "lng": 88.32547,
@@ -15473,7 +14852,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Durgapur, Rajshahi District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324703",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.44693,
     "lng": 88.76062,
@@ -15496,7 +14875,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Puthia, Rajshahi District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324707",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.50829,
     "lng": 88.89951,
@@ -15542,7 +14921,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Kamarkhanda, Sirajganj District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324718",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.36128,
     "lng": 89.64153,
@@ -15565,7 +14944,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Shahzadpur, Sirajganj District, Rajshahi Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324721",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.15517,
     "lng": 89.56974,
@@ -15588,7 +14967,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Chirirbandar, Dinajpur District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324638",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.59891,
     "lng": 88.75554,
@@ -15611,7 +14990,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Khansama, Dinajpur District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324643",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.87131,
     "lng": 88.77795,
@@ -15634,33 +15013,10 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Parbatipur, Dinajpur District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324645",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.63107,
     "lng": 88.92296,
-    "services": [
-      "Government Upazila Health Complex (Public Sub-District Hospital)",
-      "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Government Upazila Health Complex providing public maternity and emergency obstetric care in Parbatipur, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-lged-lged_dinajpur_parbatipur",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Parbatipur Upazila Health Complex"
-    },
-    "address": {
-      "en": "Parbatipur, Dinajpur District, Rangpur Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 25.66066,
-    "lng": 88.88784,
     "services": [
       "Government Upazila Health Complex (Public Sub-District Hospital)",
       "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
@@ -15680,7 +15036,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Palashbari, Gaibandha District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324648",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.28505,
     "lng": 89.36513,
@@ -15703,7 +15059,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Phulbari, Kurigram District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324658",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.94719,
     "lng": 89.55219,
@@ -15726,7 +15082,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Rajarhat, Kurigram District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324660",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.40911,
     "lng": 89.76393,
@@ -15749,7 +15105,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Kaliganj, Lalmonirhat District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324666",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.96783,
     "lng": 89.20983,
@@ -15772,7 +15128,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Patgram, Lalmonirhat District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324667",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 26.34709,
     "lng": 89.018,
@@ -15795,7 +15151,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Jaldhaka, Nilphamari District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324685",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 26.02172,
     "lng": 89.00917,
@@ -15818,7 +15174,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Boda, Panchagargh District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324697",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 26.23791,
     "lng": 88.57349,
@@ -15841,7 +15197,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Kaunia, Rangpur District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324711",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.77932,
     "lng": 89.42223,
@@ -15864,7 +15220,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Pirgacha, Rangpur District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324713",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.65559,
     "lng": 89.41482,
@@ -15887,7 +15243,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Baliadangi, Thakurgaon District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324724",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 26.09696,
     "lng": 88.27335,
@@ -15910,7 +15266,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Ranisankail, Thakurgaon District, Rangpur Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324727",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.89991,
     "lng": 88.25442,
@@ -15933,7 +15289,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Bahubal, Habiganj District, Sylhet Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324729",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.33962,
     "lng": 91.53572,
@@ -15956,7 +15312,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Chunarughat, Habiganj District, Sylhet Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324731",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.19725,
     "lng": 91.51715,
@@ -15979,7 +15335,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Lakhai, Habiganj District, Sylhet Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324732",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.28107,
     "lng": 91.28216,
@@ -16048,79 +15404,10 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Chhatak, Sunamganj District, Sylhet Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324741",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 25.05359,
     "lng": 91.61114,
-    "services": [
-      "Government Upazila Health Complex (Public Sub-District Hospital)",
-      "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Government Upazila Health Complex providing public maternity and emergency obstetric care in Chhatak, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-lged-lged_sunamganj_chhatak",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Chhatak Upazila Health Complex"
-    },
-    "address": {
-      "en": "Chhatak, Sunamganj District, Sylhet Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 25.03155,
-    "lng": 91.67536,
-    "services": [
-      "Government Upazila Health Complex (Public Sub-District Hospital)",
-      "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Government Upazila Health Complex providing public maternity and emergency obstetric care in Chhatak, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-lged-lged_sunamganj_chhatak",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Chhatak Upazila Health Complex"
-    },
-    "address": {
-      "en": "Chhatak, Sunamganj District, Sylhet Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 24.98955,
-    "lng": 91.67178,
-    "services": [
-      "Government Upazila Health Complex (Public Sub-District Hospital)",
-      "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
-      "Call ahead to confirm hours, appointments, and emergency services."
-    ],
-    "description": {
-      "en": "Government Upazila Health Complex providing public maternity and emergency obstetric care in Chhatak, Bangladesh."
-    }
-  },
-  {
-    "id": "bd-lged-lged_sunamganj_chhatak",
-    "type": "hospital",
-    "offersObgyn": true,
-    "name": {
-      "en": "Chhatak Upazila Health Complex"
-    },
-    "address": {
-      "en": "Chhatak, Sunamganj District, Sylhet Division, Bangladesh"
-    },
-    "phone": "",
-    "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
-    "lat": 24.88954,
-    "lng": 91.59292,
     "services": [
       "Government Upazila Health Complex (Public Sub-District Hospital)",
       "Maternity, Antenatal & Emergency Obstetric Care (BEmONC / CEmONC)",
@@ -16140,7 +15427,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Derai, Sunamganj District, Sylhet Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324742",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.79475,
     "lng": 91.35242,
@@ -16163,7 +15450,7 @@ export const BANGLADESH_CENTERS = [
     "address": {
       "en": "Fenchuga, Sylhet District, Sylhet Division, Bangladesh"
     },
-    "phone": "",
+    "phone": "+880 1730-324753",
     "hotline": "999 (National Emergency) | 109 (24/7 Women & Children Crisis Helpline)",
     "lat": 24.69853,
     "lng": 91.93971,

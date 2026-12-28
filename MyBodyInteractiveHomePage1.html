@@ -3637,38 +3637,175 @@
     }
     window.renderCartoonIudSVG = renderCartoonIudSVG;
 
-    // VidspecificLabel Helper: Red temporary dotted-line + dot + bold crimson label (appears with its process & disappears cleanly when done)
+    // Per-frame occupied label boxes so red VidspecificLabels NEVER collide with permanent anatomy labels or each other!
+    let _activeVidLabelOccupiedBoxes = [];
+
+    function resetVidspecificLabelCollisionBoxes(includeAnatomyPins = true, avoidRightIudWidgets = false) {
+      _activeVidLabelOccupiedBoxes = [];
+      if (includeAnatomyPins) {
+        // Exact bounding boxes (with generous vertical breathing room) for every permanent anatomy organ label
+        const staticAnatomyLabelBoxes = [
+          { x1: -340, y1: -380, x2: -225, y2: -348 }, // Breasts
+          { x1: -340, y1: -320, x2: -225, y2: -288 }, // Areolas
+          { x1: -375, y1: -130, x2: -230, y2: -98 },  // Fallopian Tubes
+          { x1: -390, y1: -2,   x2: -235, y2: 32 },   // Ovaries & Follicles
+          { x1: -355, y1: 198,  x2: -200, y2: 232 },  // Vaginal Canal
+          { x1: -315, y1: 294,  x2: -200, y2: 326 },  // Clitoris
+          { x1: -390, y1: 358,  x2: -195, y2: 392 },  // Inner Lips (Labia Minora)
+          { x1: 225,  y1: -372, x2: 385,  y2: -338 }, // Mammary Glands
+          { x1: 210,  y1: -112, x2: 315,  y2: -78 },  // Uterus
+          { x1: 210,  y1: -42,  x2: 345,  y2: -8 },   // Uterine Lining
+          { x1: 225,  y1: -2,   x2: 345,  y2: 32 },   // Egg / Ovum
+          { x1: 200,  y1: 118,  x2: 295,  y2: 152 },  // Cervix
+          { x1: 195,  y1: 314,  x2: 390,  y2: 348 },  // Outer Lips (Labia Majora)
+          { x1: 195,  y1: 388,  x2: 355,  y2: 422 }   // Vaginal Opening
+        ];
+        _activeVidLabelOccupiedBoxes.push(...staticAnatomyLabelBoxes);
+      }
+      if (avoidRightIudWidgets) {
+        // Reserve right-side floating IUD Type Selector widget area so no right-side video label hides behind it
+        _activeVidLabelOccupiedBoxes.push({ x1: 205, y1: -280, x2: 395, y2: 260 });
+      }
+    }
+
+    function wrapVidspecificLabelText(txt) {
+      const s = String(txt || '').trim();
+      if (s.length <= 21) return [s];
+      const parenIdx = s.indexOf(' (');
+      if (parenIdx > 2 && parenIdx < s.length - 3) {
+        return [s.slice(0, parenIdx).trim(), s.slice(parenIdx + 1).trim()];
+      }
+      const mid = Math.floor(s.length / 2);
+      let bestSpace = -1;
+      let bestDist = 999;
+      for (let i = 0; i < s.length; i++) {
+        if (s[i] === ' ') {
+          const d = Math.abs(i - mid);
+          if (d < bestDist) {
+            bestDist = d;
+            bestSpace = i;
+          }
+        }
+      }
+      if (bestSpace > 2 && bestSpace < s.length - 2) {
+        return [s.slice(0, bestSpace).trim(), s.slice(bestSpace + 1).trim()];
+      }
+      return [s];
+    }
+
+    // VidspecificLabel Helper: High-contrast white-backed crimson pill + pointer line with automatic
+    // collision avoidance against permanent anatomy labels & other active video labels!
     function renderVidspecificLabel({ labelX, labelY, targetX, targetY, text, alpha = 1, align = 'start' }) {
       if (alpha <= 0.02) return '';
-      const textOffsetX = align === 'end' ? -8 : 8;
+      const translated = trMyBodyPhrase(text);
+      const lines = wrapVidspecificLabelText(translated);
+      const maxChars = lines.reduce((m, ln) => Math.max(m, ln.length), 0);
+      const pillW = Math.max(76, Math.min(238, Math.round(maxChars * 7.5 + 24)));
+      const pillH = lines.length > 1 ? 40 : 27;
+      const halfH = pillH * 0.5;
+
+      // Keep pill neatly inside SVG viewBox [-395..+395] and clear of the central organ column
+      const isLeft = align === 'end' || labelX < 0;
+      let pillLeft, pillRight, anchorX;
+      if (isLeft) {
+        const desiredRight = Math.min(labelX, -86);
+        pillLeft = Math.max(-386, desiredRight - pillW);
+        pillRight = pillLeft + pillW;
+        anchorX = pillRight;
+      } else {
+        const desiredLeft = Math.max(labelX, 86);
+        pillRight = Math.min(386, desiredLeft + pillW);
+        pillLeft = pillRight - pillW;
+        anchorX = pillLeft;
+      }
+
+      // Collision-avoidance vertical search: pick closest Y slot that does NOT overlap any anatomy or video label!
+      const minY = -414 + halfH;
+      const maxY = 456 - halfH;
+      const baseY = Math.max(minY, Math.min(maxY, labelY));
+      const overlapsAny = (cy) => {
+        const x1 = pillLeft - 5;
+        const x2 = pillRight + 5;
+        const y1 = cy - halfH - 5;
+        const y2 = cy + halfH + 5;
+        for (let i = 0; i < _activeVidLabelOccupiedBoxes.length; i++) {
+          const b = _activeVidLabelOccupiedBoxes[i];
+          if (x1 < b.x2 && x2 > b.x1 && y1 < b.y2 && y2 > b.y1) return true;
+        }
+        return false;
+      };
+
+      let placedY = baseY;
+      if (overlapsAny(placedY)) {
+        const offsets = [-34, 34, -68, 68, -102, 102, -136, 136, -172, 172, -210, 210, -250, 250];
+        for (const dy of offsets) {
+          const candY = Math.max(minY, Math.min(maxY, baseY + dy));
+          if (!overlapsAny(candY)) {
+            placedY = candY;
+            break;
+          }
+        }
+      }
+
+      _activeVidLabelOccupiedBoxes.push({
+        x1: pillLeft - 4,
+        y1: placedY - halfH - 4,
+        x2: pillRight + 4,
+        y2: placedY + halfH + 4
+      });
+
+      const pillTop = placedY - halfH;
+      const textCenterX = pillLeft + pillW * 0.5;
+      const textMarkup = lines.length === 1
+        ? `<text x="${textCenterX.toFixed(1)}" y="${(placedY + 4.5).toFixed(1)}" text-anchor="middle" font-size="12.5" font-weight="800" fill="#B91C1C">${lines[0]}</text>`
+        : `<text x="${textCenterX.toFixed(1)}" y="${(placedY - 2.5).toFixed(1)}" text-anchor="middle" font-size="12.2" font-weight="800" fill="#B91C1C">${lines[0]}</text>
+           <text x="${textCenterX.toFixed(1)}" y="${(placedY + 12.0).toFixed(1)}" text-anchor="middle" font-size="11.0" font-weight="700" fill="#9F133A">${lines[1]}</text>`;
+
       return `
         <g class="vidspecific-label pointer-events-none" opacity="${Math.max(0, Math.min(1, alpha)).toFixed(2)}">
+          <!-- White backing halo behind pointer line for crystal clarity over anatomy lines -->
           <line
-            x1="${labelX.toFixed(1)}"
-            y1="${labelY.toFixed(1)}"
+            x1="${anchorX.toFixed(1)}"
+            y1="${placedY.toFixed(1)}"
             x2="${targetX.toFixed(1)}"
             y2="${targetY.toFixed(1)}"
-            stroke="#2B2235"
-            stroke-opacity="0.82"
-            stroke-width="1.8"
-            stroke-dasharray="3,3"
+            stroke="#FFFFFF"
+            stroke-opacity="0.88"
+            stroke-width="4.2"
+            stroke-linecap="round"
+          />
+          <line
+            x1="${anchorX.toFixed(1)}"
+            y1="${placedY.toFixed(1)}"
+            x2="${targetX.toFixed(1)}"
+            y2="${targetY.toFixed(1)}"
+            stroke="#D90429"
+            stroke-opacity="0.95"
+            stroke-width="2.0"
+            stroke-dasharray="4,3"
+            stroke-linecap="round"
           />
           <circle
             cx="${targetX.toFixed(1)}"
             cy="${targetY.toFixed(1)}"
-            r="3.8"
+            r="4.4"
             fill="#D90429"
-            stroke="#2B2235"
-            stroke-width="1.3"
+            stroke="#FFFFFF"
+            stroke-width="1.8"
           />
-          <text
-            x="${(labelX + textOffsetX).toFixed(1)}"
-            y="${(labelY + 4).toFixed(1)}"
-            text-anchor="${align}"
-            font-size="13"
-            font-weight="800"
-            fill="#D90429"
-          >${trMyBodyPhrase(text)}</text>
+          <!-- Crisp high-contrast rounded white pill behind red video label text -->
+          <rect
+            x="${pillLeft.toFixed(1)}"
+            y="${pillTop.toFixed(1)}"
+            width="${pillW.toFixed(1)}"
+            height="${pillH.toFixed(1)}"
+            rx="10"
+            fill="#FFFFFF"
+            fill-opacity="0.97"
+            stroke="#D90429"
+            stroke-width="1.9"
+          />
+          ${textMarkup}
         </g>
       `;
     }
@@ -4742,6 +4879,7 @@
       //        at the vaginal opening and swim around inside the outer lips circle!
       // -----------------------------------------------------------------------
       let activeVidspecificLabelsMarkup = '';
+      resetVidspecificLabelCollisionBoxes(Boolean(showLabels), isIudSelectorContextActive());
       if (isMenstrualVideoActive) {
         const clamp01 = (v) => Math.max(0, Math.min(1, v));
         const normT = myBodyMapVideoState.progress;
@@ -6320,8 +6458,8 @@
           const specLblAlpha = clamp01((normT - 0.03) / 0.03) * (1 - clamp01((normT - 0.17) / 0.03));
           if (specLblAlpha > 0.04) {
             activeVidspecificLabelsMarkup += renderVidspecificLabel({
-              labelX: -158,
-              labelY: cervBotY + 58,
+              labelX: -145,
+              labelY: 262,
               targetX: -22,
               targetY: cervBotY + 54,
               text: 'Speculum',
@@ -6400,8 +6538,8 @@
           const tenLblAlpha = clamp01((normT - 0.18) / 0.03) * (1 - clamp01((normT - 0.30) / 0.03));
           if (tenLblAlpha > 0.04) {
             activeVidspecificLabelsMarkup += renderVidspecificLabel({
-              labelX: -158,
-              labelY: cervBotY - 2,
+              labelX: -145,
+              labelY: 146,
               targetX: tenCx - 6,
               targetY: tenTipY + 8,
               text: 'Tenaculum (Stabilizes Cervix)',
@@ -6445,8 +6583,8 @@
           const sndLblAlpha = clamp01((normT - 0.32) / 0.025) * (1 - clamp01((normT - 0.46) / 0.025));
           if (sndLblAlpha > 0.04) {
             activeVidspecificLabelsMarkup += renderVidspecificLabel({
-              labelX: -158,
-              labelY: Math.max(70, Math.min(230, sndTipY + 30)),
+              labelX: -145,
+              labelY: 108,
               targetX: -3,
               targetY: sndTipY + 26,
               text: 'Uterine Sound (Measures Uterus)',
@@ -6509,8 +6647,8 @@
             const tubeLblAlpha = clamp01((normT - 0.49) / 0.025) * (1 - clamp01((normT - 0.58) / 0.025));
             if (tubeLblAlpha > 0.04) {
               activeVidspecificLabelsMarkup += renderVidspecificLabel({
-                labelX: -158,
-                labelY: Math.max(120, Math.min(265, tubeTopY + 60)),
+                labelX: -145,
+                labelY: 152,
                 targetX: -6,
                 targetY: tubeTopY + 54,
                 text: 'Insertion Tube',
@@ -6524,8 +6662,8 @@
           const unfoldLblAlpha = clamp01((normT - 0.58) / 0.025) * (1 - clamp01((normT - 0.73) / 0.03));
           if (unfoldLblAlpha > 0.04) {
             activeVidspecificLabelsMarkup += renderVidspecificLabel({
-              labelX: -158,
-              labelY: seatedTopY + 8,
+              labelX: -145,
+              labelY: -176,
               targetX: -24,
               targetY: seatedTopY + 2,
               text: `${iudLabelTxt} (Arms Unfolding)`,
@@ -6566,8 +6704,8 @@
             const scLblAlpha = clamp01((normT - 0.75) / 0.02) * (1 - clamp01((normT - 0.855) / 0.02));
             if (scLblAlpha > 0.04) {
               activeVidspecificLabelsMarkup += renderVidspecificLabel({
-                labelX: -158,
-                labelY: cutY + 12,
+                labelX: -145,
+                labelY: 264,
                 targetX: -6,
                 targetY: cutY + 2,
                 text: 'Medical Scissors (Trimming Strings)',
@@ -6596,8 +6734,8 @@
           const finalIudLblAlpha = clamp01((normT - 0.90) / 0.03) * (1 - clamp01((normT - 0.985) / 0.015));
           if (finalIudLblAlpha > 0.04) {
             activeVidspecificLabelsMarkup += renderVidspecificLabel({
-              labelX: -158,
-              labelY: seatedTopY + 12,
+              labelX: -145,
+              labelY: -176,
               targetX: -22,
               targetY: seatedTopY + 4,
               text: `${iudLabelTxt} in Place`,
@@ -6605,8 +6743,8 @@
               align: 'end'
             });
             activeVidspecificLabelsMarkup += renderVidspecificLabel({
-              labelX: -158,
-              labelY: cutY - 6,
+              labelX: -145,
+              labelY: 150,
               targetX: -4,
               targetY: cutY - 6,
               text: 'Strings (~3 cm)',
@@ -6749,8 +6887,9 @@
         for (const p of pins) {
           const isSel = selectedOrgan === p.id;
           const col = ORGAN_DEFS[p.id].color;
+          const staticPinOpacity = isMapVideoActive && !isSel ? '0.40' : '1';
           html += `
-            <g class="cursor-pointer" onclick="selectOrgan('${p.id}', event)">
+            <g class="cursor-pointer" opacity="${staticPinOpacity}" onclick="selectOrgan('${p.id}', event)">
               <line x1="${p.x}" y1="${p.y}" x2="${p.tx}" y2="${p.ty}" stroke="#2B2235" stroke-opacity="${isSel ? '0.85' : '0.35'}" stroke-width="${isSel ? '2' : '1.2'}" stroke-dasharray="3,3" />
               <circle cx="${p.tx}" cy="${p.ty}" r="3.5" fill="${col}" stroke="#2B2235" stroke-width="1.2" />
               <text x="${p.x + (p.x < 0 ? -6 : 6)}" y="${p.y + 4}" text-anchor="${p.x < 0 ? 'end' : 'start'}" font-size="12" font-weight="${isSel ? '700' : '600'}" fill="${isSel ? '#D90429' : '#2B2235'}">${trMyBodyPhrase(p.label)}</text>

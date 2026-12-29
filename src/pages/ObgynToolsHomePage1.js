@@ -9,7 +9,7 @@
 
 import React, { useState, useMemo, useEffect } from 'https://esm.sh/react@18.3.1';
 import { renderSubpageBackButton } from './PregnancyHomePage.js?v=429';
-import ObgynTool3DViewer from '../components/ObgynTool3DViewer.js?v=506';
+import ObgynTool3DViewer from '../components/ObgynTool3DViewer.js?v=511';
 import {
   ClinicianBetweenLegsView,
   SideAnatomyCrossSectionView
@@ -240,7 +240,7 @@ export default function ObgynToolsHomePage1({ onBack, lang = 'en', t = {} }) {
   const [expandedToolId, setExpandedToolId] = useState(null);
   const [searchQuery, setSearchQuery] = useState('');
   const [speculumSize, setSpeculumSize] = useState('graves');
-  const [bladeOpen3D, setBladeOpen3D] = useState(0.38);
+  const [bladeOpen3D, setBladeOpen3D] = useState(0.18);
   const [animProgress, setAnimProgress] = useState(0.78);
   const [isPlaying, setIsPlaying] = useState(false);
 

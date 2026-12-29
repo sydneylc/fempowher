@@ -299,39 +299,32 @@ function addSmoothDuckbillBlade(mb, cfg) {
 
   // Compute duckbill width & longitudinal belly curve at parameter u (0 = rear collar, 1 = rounded tip)
   const evalProfile = (u) => {
-    // 1. Width profile:
-    //    - Slightly wider rear collar (u = 0..0.22)
-    //    - Curvy slender waist in middle (u ~ 0.35)
-    //    - Graceful curved duckbill flare near distal bulb (u ~ 0.68..0.82)
-    //    - Broad, smooth semi-circular rounded duckbill nose (u = 0.80..1.00)
+    // 1. Sleek real-world duckbill width profile (smooth rounded semicircular tip, gentle waist):
     let w = waistHalfW;
-    if (u < 0.25) {
-      const t = u / 0.25;
-      const collarW = waistHalfW * 1.10;
+    if (u < 0.22) {
+      const t = u / 0.22;
+      const collarW = waistHalfW * 1.06;
       w = collarW + (waistHalfW - collarW) * (0.5 - 0.5 * Math.cos(t * Math.PI));
     } else if (u < 0.78) {
-      const t = (u - 0.25) / 0.53;
-      // Smooth S-curve swelling from slender middle waist into curvy duckbill spoon bulb
+      const t = (u - 0.22) / 0.56;
       const s = 0.5 - 0.5 * Math.cos(t * Math.PI);
       w = waistHalfW + (bulbHalfW - waistHalfW) * s;
     } else {
-      // Smooth broad semicircular rounded duckbill tip!
-      const t = (u - 0.78) / 0.22; // 0..1
+      // Smooth rounded semicircular duckbill end cap
+      const t = (u - 0.78) / 0.22;
       const semi = Math.sqrt(Math.max(0.002, 1 - t * t));
       w = bulbHalfW * semi;
     }
 
-    // 2. Longitudinal duckbill curve ("curvier middle" + gently rounded duckbill spoon tip):
-    //    Curves gracefully outward through the middle belly, then curls softly inward toward the rounded tip!
-    const middleSwell = Math.sin(Math.pow(u, 0.88) * Math.PI);
-    const tipCurlIn = u > 0.65 ? Math.pow((u - 0.65) / 0.35, 2.2) * (bellyCurve * 0.92) : 0;
-    const yCenter = dir * (0.095 + bellyCurve * middleSwell - tipCurlIn);
+    // 2. Straight longitudinal rim line so upper & lower bills lie 100% FLUSH edge-to-edge when closed!
+    //    (Zero banana-bow gap in the middle; smooth subtle duckbill taper toward the rounded tip.)
+    const yRim = dir * 0.012;
 
-    // 3. Cross-sectional dome depth fades smoothly into the rounded nose
-    const noseFade = u > 0.78 ? Math.sqrt(Math.max(0.06, 1 - Math.pow((u - 0.78) / 0.22, 2))) : 1;
-    const arch = archDepth * (0.72 + 0.28 * Math.sin(u * Math.PI)) * noseFade;
+    // 3. Shallow, realistic cross-sectional dome that fades cleanly to 0 at the rounded nose
+    const noseFade = u > 0.76 ? Math.sqrt(Math.max(0.04, 1 - Math.pow((u - 0.76) / 0.24, 2))) : 1;
+    const arch = archDepth * (0.85 + 0.15 * Math.sin(u * Math.PI)) * noseFade;
 
-    return { w, yCenter, arch };
+    return { w, yCenter: yRim, arch };
   };
 
   for (let iu = 0; iu <= uSteps; iu++) {
@@ -381,16 +374,17 @@ function buildToolMesh(toolId, opts = {}) {
     const sizeId = opts.speculumSize || 'graves';
     const openFrac = Math.max(0, Math.min(1, Number(opts.bladeOpen ?? 0.36)));
 
-    // Realistic medical proportions (NEVER comically wide!):
-    // - Huffman / Pediatric: nearly full length, extra-slender curved duckbill
-    // - Pederson: narrow flat-ish curved duckbill
-    // - Graves: gracefully wider, fuller curved duckbill with rounded spoon end
+    // Realistic sleek medical speculum proportions:
+    // Straight longitudinal bills that nest 100% FLUSH together when closed for smooth insertion!
+    // - Huffman / Pediatric: nearly full length, extra-slender flat-ish bills with rounded tips
+    // - Pederson: flat, narrow sleek bills with rounded tips
+    // - Graves: slightly wider, gently cupped duckbill bills with smooth rounded tips
     const dims =
       sizeId === 'pederson'
-        ? { length: 2.12, waistHalfW: 0.21, bulbHalfW: 0.24, archDepth: 0.11, bellyCurve: 0.11 }
+        ? { length: 2.12, waistHalfW: 0.21, bulbHalfW: 0.23, archDepth: 0.055, bellyCurve: 0 }
         : sizeId === 'huffman'
-          ? { length: 1.98, waistHalfW: 0.14, bulbHalfW: 0.16, archDepth: 0.085, bellyCurve: 0.095 }
-          : { length: 2.16, waistHalfW: 0.28, bulbHalfW: 0.34, archDepth: 0.18, bellyCurve: 0.16 };
+          ? { length: 1.98, waistHalfW: 0.145, bulbHalfW: 0.16, archDepth: 0.045, bellyCurve: 0 }
+          : { length: 2.16, waistHalfW: 0.28, bulbHalfW: 0.33, archDepth: 0.095, bellyCurve: 0 };
 
     const cxOff = 0.34;
     const cyOff = 0.22;
@@ -399,8 +393,9 @@ function buildToolMesh(toolId, opts = {}) {
     const steelMid = '#C8D2DE';
     const steelInner = '#9AA7B8';
 
-    const upperAngle = -0.09 - openFrac * 0.32;
-    const lowerAngle = 0.06 + openFrac * 0.09;
+    // At openFrac = 0, both blades are parallel (0 rad) and flush edge-to-edge into one sleek closed duckbill!
+    const upperAngle = -openFrac * 0.36;
+    const lowerAngle = openFrac * 0.10;
 
     addSmoothDuckbillBlade(mb, {
       isUpper: true,
@@ -410,7 +405,7 @@ function buildToolMesh(toolId, opts = {}) {
       archDepth: dims.archDepth,
       bellyCurve: dims.bellyCurve,
       pivotX: 0.44 + cxOff,
-      pivotY: 0.19 + cyOff,
+      pivotY: 0.145 + cyOff,
       angleRad: upperAngle,
       outerHex: steelBright,
       innerHex: steelInner
@@ -424,7 +419,7 @@ function buildToolMesh(toolId, opts = {}) {
       archDepth: dims.archDepth,
       bellyCurve: dims.bellyCurve,
       pivotX: 0.44 + cxOff,
-      pivotY: 0.06 + cyOff,
+      pivotY: 0.105 + cyOff,
       angleRad: lowerAngle,
       outerHex: steelMid,
       innerHex: '#8796AA'

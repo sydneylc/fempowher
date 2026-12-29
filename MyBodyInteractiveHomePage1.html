@@ -956,38 +956,36 @@
             </div>
           </div>
 
-          <!-- 3B. PregnancyComponents1 — Collapsible AddedBubbleButtonType1 Side Dropdown (Collapsed by default so it never covers the anatomy map/videos) -->
+          <!-- 3B. PregnancyComponents1 — Collapsible Pregnancy Organs Side Dropdown (Procedure-Tools Style with Cartoon Mini-Widgets & Inline Explanations, NO blue checkboxes!) -->
           <div
             id="PregnancyComponents1"
             data-piece-name="PregnancyComponents1"
             data-bubble-type="AddedBubbleButtonType1"
-            class="hidden w-full bg-white/95 backdrop-blur-xs border-2 border-[#CF366C] rounded-2xl px-3 py-2.5 shadow-md transition-all"
+            class="hidden w-full bg-white/95 backdrop-blur-xs border-2 border-[#CF366C] rounded-2xl px-2.5 py-2 shadow-md transition-all"
           >
             <button
               type="button"
               onclick="toggleSideBubbleDropdown('pregnancy-dropdown-body', 'pregnancy-dropdown-chevron', undefined, event)"
-              title="Click to open or close Pregnancy details"
+              title="Click to open or close Pregnancy Organs"
               class="w-full flex items-center justify-between gap-2 cursor-pointer select-none text-left"
             >
-              <div class="flex items-center gap-2 min-w-0">
-                <span class="w-3 h-3 rounded-full bg-[#CF366C] inline-block shrink-0"></span>
-                <h2 data-mybody-i18n="Pregnancy & Conditions" class="text-xs font-extrabold uppercase tracking-wider text-[#9F133A] truncate">
-                  Pregnancy &amp; Conditions
-                </h2>
-              </div>
-              <div class="flex items-center gap-1.5 shrink-0">
-                <span data-mybody-i18n="Active" class="text-[9px] font-bold px-1.5 py-0.5 rounded bg-[#FFF0F6] text-[#9F133A] border border-[#CF366C]/40">
-                  Active
+              <div class="min-w-0 flex-1">
+                <div class="inline-flex items-center gap-1.5 max-w-full">
+                  <span class="w-2.5 h-2.5 rounded-full bg-[#CF366C] inline-block shrink-0"></span>
+                  <h2 data-mybody-i18n="Pregnancy Organs" class="text-[11px] sm:text-xs font-extrabold uppercase tracking-wide text-[#9F133A] leading-tight truncate">
+                    Pregnancy Organs
+                  </h2>
+                  <span class="text-[9px] font-black px-1.5 py-0.2 rounded-full bg-[#FFF0F6] text-[#9F133A] border border-[#F3C8DA] shrink-0">5</span>
+                </div>
+                <span data-mybody-i18n="Tap a part to learn what it does" class="block text-[9px] font-semibold text-[#6e5d78] truncate mt-0.5">
+                  Tap a part to learn what it does
                 </span>
-                <span id="pregnancy-dropdown-chevron" class="inline-flex items-center justify-center w-5 h-5 rounded-md bg-[#FFF0F6] border border-[#CF366C]/50 text-[10px] font-black text-[#9F133A] transition-transform duration-150">▼</span>
               </div>
+              <span id="pregnancy-dropdown-chevron" class="inline-flex items-center justify-center w-5 h-5 rounded-md bg-[#FFF0F6] border border-[#CF366C]/50 text-[10px] font-black text-[#9F133A] transition-transform duration-150 shrink-0">▼</span>
             </button>
-            <div id="pregnancy-dropdown-body" class="hidden mt-2 pt-2 border-t border-[#FEACEC] space-y-2 max-h-[360px] overflow-y-auto pr-0.5">
+            <div id="pregnancy-dropdown-body" class="hidden mt-2 pt-2 border-t border-[#F3C8DA] space-y-2 max-h-[370px] overflow-y-auto pr-0.5">
               <div id="pregnancy-format-d-controls" class="space-y-2 border-b border-[#F3C8DA] pb-2"></div>
-              <p id="pregnancy-bubble-subtitle" data-mybody-i18n="Pregnancy components active on your body image:" class="text-[10.5px] font-bold text-[#6e5d78] leading-snug">
-                Pregnancy components active on your body image:
-              </p>
-              <div id="pregnancy-pill-list" class="grid grid-cols-1 gap-1.5"></div>
+              <div id="pregnancy-pill-list" class="flex flex-col gap-1.5"></div>
             </div>
           </div>
 
@@ -1078,10 +1076,10 @@
         <div id="canvas-container" class="w-full bg-white flex flex-col items-center justify-center pt-16 sm:pt-14" style="background-color: #ffffff;">
           <svg
             id="anatomy-svg"
-            viewBox="-395 -442 790 915"
+            viewBox="-465 -448 930 925"
             preserveAspectRatio="xMidYMid meet"
             class="select-none bg-white"
-            style="width: 100%; height: auto; max-width: 960px; max-height: calc(100vh - 75px); min-height: 640px; margin: 0 auto; display: block; background-color: #ffffff;"
+            style="width: 100%; height: auto; max-width: 1020px; max-height: calc(100vh - 75px); min-height: 640px; margin: 0 auto; display: block; background-color: #ffffff;"
             xmlns="http://www.w3.org/2000/svg"
           ></svg>
         </div>
@@ -2005,6 +2003,23 @@
       const snapped = Math.max(2, Math.min(42, Math.round((Number(weekVal) || 2) / 2) * 2));
       currentPregnancyWeek = snapped;
       pregnancyWeekManualOverride = true;
+
+      // If a trimester filter is active, keep ONLY the single matching trimester selected (never multiple trimesters!)
+      const triIds = new Set(['first_trimester', 'second_trimester', 'third_trimester']);
+      if (activeAgeFilters.some(f => triIds.has(f.id))) {
+        const targetTriId = snapped <= 12 ? 'first_trimester' : snapped <= 26 ? 'second_trimester' : 'third_trimester';
+        const targetFound = findAgeButtonById(targetTriId);
+        activeAgeFilters = activeAgeFilters.filter(f => !triIds.has(f.id));
+        if (targetFound && targetFound.btn) {
+          activeAgeFilters.push({
+            id: targetTriId,
+            preset: targetFound.btn.preset,
+            label: targetFound.btn.label,
+            bracketIdx: targetFound.bracketIdx
+          });
+        }
+      }
+
       // Ensure developing baby / sac are visible as user scrubs weeks (even if inspecting a loss stage)
       if (isPregnancyContextActive()) {
         pregnancyComponentEnabled.water_sac = true;
@@ -2015,6 +2030,8 @@
       }
       syncPregnancyWeekDialUI();
       applyCombinedAgeFilters({ preserveManualWeek: true, instant: true });
+      if (typeof renderActiveAgeFilters === 'function') renderActiveAgeFilters();
+      renderAgeCarouselColumns();
     }
     window.handlePregnancyWeekDialInput = handlePregnancyWeekDialInput;
 
@@ -3063,18 +3080,26 @@
         };
       }
 
-      if (!opts.preserveManualWeek) {
-        pregnancyWeekManualOverride = false;
-        if (isPregnancyWeekDialVisible()) {
-          currentPregnancyWeek = getDefaultWeekForActivePregnancyFilters();
-        }
-      }
-
       if (activeAgeFilters.length === 0) {
         currentPreset = activeTopModeTab || 'baseline';
         activeAgeButtonId = null;
         activeAgeButtonLabel = null;
+        if (!opts.preserveManualWeek) {
+          pregnancyWeekManualOverride = false;
+        }
       } else {
+        const latest = activeAgeFilters[activeAgeFilters.length - 1];
+        currentPreset = latest.preset;
+        activeAgeButtonId = latest.id;
+        activeAgeButtonLabel = activeAgeFilters.map(f => f.label).join(' + ');
+
+        if (!opts.preserveManualWeek) {
+          pregnancyWeekManualOverride = false;
+          if (isPregnancyWeekDialVisible()) {
+            currentPregnancyWeek = getDefaultWeekForActivePregnancyFilters();
+          }
+        }
+
         // Apply each filter in order so all selected filters stack onto MyBodyImage1
         for (const f of activeAgeFilters) {
           const overrides = PRESETS[f.preset] || {};
@@ -3095,10 +3120,6 @@
             }
           }
         }
-        const latest = activeAgeFilters[activeAgeFilters.length - 1];
-        currentPreset = latest.preset;
-        activeAgeButtonId = latest.id;
-        activeAgeButtonLabel = activeAgeFilters.map(f => f.label).join(' + ');
       }
 
       if (!opts.preserveManualWeek) {
@@ -3184,12 +3205,11 @@
       return `translate(${st.dx.toFixed(1)}, ${st.dy.toFixed(1)}) translate(${pivotX}, ${pivotY}) rotate(${st.rot.toFixed(1)}) scale(${st.scaleX.toFixed(3)}, ${st.scaleY.toFixed(3)}) translate(${-pivotX}, ${-pivotY})`;
     }
 
-    // Helper A: 1st Trimester (Weeks 2-12) adorable soft-pink translucent tiny embryo with cute little red heart
-    // (inspired by the right-side pinkish tiny embryo in Sydney's reference art, scaling smoothly from week 2 to week 12!)
+    // Helper A: 1st Trimester (Weeks 2-10) adorable soft-pink translucent tiny embryo with cute little red heart
     function buildFirstTrimesterEmbryoSVG(cx, cy, weekNum = 8, isDamagedOrStill = false) {
-      const w = Math.max(2, Math.min(12, Number(weekNum) || 8));
-      const t = (w - 2) / 10; // 0.0 at week 2 -> 1.0 at week 12
-      const scale = 0.42 + t * 0.88; // grows clearly every 2 weeks (2, 4, 6, 8, 10, 12)
+      const w = Math.max(2, Math.min(10, Number(weekNum) || 8));
+      const t = (w - 2) / 8; // 0.0 at week 2 -> 1.0 at week 10
+      const scale = 0.40 + t * 0.62; // grows smoothly from 0.40 (2w) -> 1.02 (10w)
       const bodyFill = isDamagedOrStill ? '#F2B8C2' : '#FFA6B4';
       const bodyLight = isDamagedOrStill ? '#FCE3E8' : '#FFD6DD';
       const bodyRim = isDamagedOrStill ? '#C97B8A' : '#F27C92';
@@ -3197,23 +3217,21 @@
       const eyeCol = '#5E3947';
       const uid = `emb1_${w}`;
 
-      // Week 2: earliest tiny glowing implantation blastocyst / embryonic disc
       if (w <= 2) {
         return `
           <g transform="translate(${cx.toFixed(1)}, ${cy.toFixed(1)})">
-            <circle cx="0" cy="0" r="14" fill="#FFE5EC" fill-opacity="0.72" stroke="#F497AC" stroke-width="1.6" stroke-dasharray="3,2" />
-            <circle cx="0" cy="0" r="8.5" fill="${bodyFill}" stroke="${bodyRim}" stroke-width="1.5" />
-            <circle cx="-2.2" cy="-2.2" r="2.8" fill="#FFFFFF" fill-opacity="0.75" />
-            <circle cx="2" cy="1.5" r="2.2" fill="${heartCol}" fill-opacity="0.7" />
+            <circle cx="0" cy="0" r="13" fill="#FFE5EC" fill-opacity="0.72" stroke="#F497AC" stroke-width="1.5" stroke-dasharray="3,2" />
+            <circle cx="0" cy="0" r="8" fill="${bodyFill}" stroke="${bodyRim}" stroke-width="1.4" />
+            <circle cx="-2.0" cy="-2.0" r="2.5" fill="#FFFFFF" fill-opacity="0.75" />
+            <circle cx="2.0" cy="1.5" r="2.1" fill="${heartCol}" fill-opacity="0.72" />
           </g>
         `;
       }
 
-      // Weeks 4-12: Iconic soft-pink curved C-shaped embryo with rounded head dome, tiny dark eye,
-      // cute bright-red little heart on the chest, and emerging tiny limb buds (tail recedes by weeks 10-12!)
       const showLimbs = w >= 6;
-      const showTail = w <= 10;
-      const tailLen = w <= 6 ? 1.0 : w <= 8 ? 0.72 : 0.35;
+      const limbLen = w <= 6 ? 0.65 : w <= 8 ? 0.85 : 1.05;
+      const showTail = w <= 8;
+      const tailLen = w <= 4 ? 1.0 : w <= 6 ? 0.82 : 0.48;
 
       return `
         <g transform="translate(${cx.toFixed(1)}, ${cy.toFixed(1)}) scale(${scale.toFixed(3)})">
@@ -3224,11 +3242,7 @@
               <stop offset="100%" stop-color="${bodyRim}" />
             </radialGradient>
           </defs>
-
-          <!-- Soft warm translucent watercolor halo behind the pinkish embryo -->
-          <ellipse cx="0" cy="2" rx="34" ry="36" fill="#FFE5EC" fill-opacity="0.42" />
-
-          <!-- Curled C-shaped soft translucent pink embryo silhouette (matching right-side reference!) -->
+          <ellipse cx="0" cy="2" rx="31" ry="34" fill="#FFE5EC" fill-opacity="0.38" />
           <path
             d="M -10 -24
                C -2 -33, 18 -31, 25 -18
@@ -3238,7 +3252,7 @@
                  showTail
                    ? `C ${(-25 - 4 * tailLen).toFixed(1)} ${(23 + 2 * tailLen).toFixed(1)}, ${(-27 - 3 * tailLen).toFixed(1)} ${(16 - 2 * tailLen).toFixed(1)}, ${(-18 - 2 * tailLen).toFixed(1)} 16
                       C -12 16, -6 21, 0 18`
-                   : `C -20 22, -16 14, -4 14`
+                   : `C -19 22, -15 14, -4 14`
                }
                C 3 14, 6 9, 4 3
                C 2 -3, -5 -6, -8 -2
@@ -3249,25 +3263,17 @@
             stroke-width="2.0"
             stroke-linejoin="round"
           />
-
-          <!-- Soft pearlescent watercolor highlights along the forehead and curled back -->
-          <path d="M -10 -22 C -2 -26, 8 -24, 14 -16" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-opacity="0.62" />
-          <path d="M 22 -8 C 26 4, 24 16, 15 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-opacity="0.52" />
-
-          <!-- Tiny dark oval eye dot on curled embryo head -->
+          <path d="M -10 -22 C -2 -26, 8 -24, 14 -16" fill="none" stroke="#FFFFFF" stroke-width="3.0" stroke-linecap="round" stroke-opacity="0.62" />
+          <path d="M 22 -8 C 26 4, 24 16, 15 24" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.52" />
           <ellipse cx="-11.5" cy="-11.5" rx="2.7" ry="1.8" transform="rotate(-16 -11.5 -11.5)" fill="${eyeCol}" />
-
-          <!-- Cute emerging tiny arm & leg buds (Weeks 6-12) -->
           ${
             showLimbs
               ? `
-            <path d="M 2 2 C -4 2, -10 5, -13 9 C -15 11.5, -11.5 14, -8.5 12 C -5 10, 0 8, 4 7" fill="${bodyFill}" stroke="${bodyRim}" stroke-width="1.5" stroke-linecap="round" />
-            <path d="M 6 20 C -2 20, -10 23, -14 27 C -16 29.5, -12.5 32, -9 30 C -4 27, 2 25, 8 24" fill="${bodyFill}" stroke="${bodyRim}" stroke-width="1.5" stroke-linecap="round" />
+            <path d="M 2 2 C ${(-4 * limbLen).toFixed(1)} 2, ${(-10 * limbLen).toFixed(1)} 5, ${(-13 * limbLen).toFixed(1)} 9 C ${(-15 * limbLen).toFixed(1)} 11.5, ${(-11.5 * limbLen).toFixed(1)} 14, ${(-8.5 * limbLen).toFixed(1)} 12 C -5 10, 0 8, 4 7" fill="${bodyFill}" stroke="${bodyRim}" stroke-width="1.5" stroke-linecap="round" />
+            <path d="M 6 20 C ${(-2 * limbLen).toFixed(1)} 20, ${(-10 * limbLen).toFixed(1)} 23, ${(-14 * limbLen).toFixed(1)} 27 C ${(-16 * limbLen).toFixed(1)} 29.5, ${(-12.5 * limbLen).toFixed(1)} 32, ${(-9 * limbLen).toFixed(1)} 30 C -4 27, 2 25, 8 24" fill="${bodyFill}" stroke="${bodyRim}" stroke-width="1.5" stroke-linecap="round" />
           `
               : ''
           }
-
-          <!-- Cute Little Bright Red Heart visible inside chest! -->
           <g transform="translate(8.5, 1.5) rotate(-8)">
             <path
               d="M 0 6.2
@@ -3283,6 +3289,144 @@
             />
             <ellipse cx="-2.2" cy="-3.2" rx="1.4" ry="0.9" transform="rotate(-25 -2.2 -3.2)" fill="#FFFFFF" fill-opacity="0.58" />
           </g>
+        </g>
+      `;
+    }
+
+    // Helper A2: Transitional Early Fetus Bridge (Weeks 12-16) — smooth realistic metamorphosis
+    // from the soft translucent pink embryo with visible red heart into the delicate slender peach baby!
+    // - Week 12: Rose-pink translucent early fetus with softly visible red heart, newly defined tiny head/chin, slender limbs
+    // - Week 14: Warm blush-peach early fetus with softly fading heart glow, delicate formed arms/legs & tiny closed eye
+    // - Week 16: Delicate light-peach slender fetus curling gently toward the 2nd-trimester baby!
+    function buildTransitionalEarlyFetusSVG(cx, cy, weekNum = 12, isDamagedOrStill = false) {
+      const w = Math.max(12, Math.min(16, Number(weekNum) || 12));
+      const t = (w - 12) / 4; // 0.0 at 12w -> 0.5 at 14w -> 1.0 at 16w
+      const scale = 0.88 + t * 0.28; // 0.88 -> 1.02 -> 1.16
+      // Smooth skin color metamorphosis: translucent rose-pink (#FFA8B4) -> blush-peach (#FFB19F) -> warm baby peach (#FFAF8B)
+      const skinFill = isDamagedOrStill
+        ? '#F2B8C2'
+        : w <= 12
+          ? '#FFA8B4'
+          : w <= 14
+            ? '#FFB2A0'
+            : '#FFAF8D';
+      const skinLight = w <= 12 ? '#FFD6DD' : w <= 14 ? '#FFDFD6' : '#FFE3D3';
+      const rimCol = w <= 12 ? '#E8738A' : w <= 14 ? '#E27975' : '#E07A5F';
+      const inkOpacity = (0.45 + t * 0.50).toFixed(2); // outlines gently firm up from soft pink to crisp cartoon ink
+      const heartOpacity = Math.max(0, 0.82 - t * 0.72).toFixed(2); // little red heart softly fades beneath developing chest skin!
+      const uid = `fetus_trans_${w}`;
+
+      return `
+        <g transform="translate(${cx.toFixed(1)}, ${cy.toFixed(1)}) rotate(${(-18 + t * 6).toFixed(1)}) scale(${scale.toFixed(3)})">
+          <defs>
+            <radialGradient id="${uid}-skin" cx="42%" cy="35%" r="68%">
+              <stop offset="0%" stop-color="${skinLight}" />
+              <stop offset="65%" stop-color="${skinFill}" />
+              <stop offset="100%" stop-color="${rimCol}" />
+            </radialGradient>
+          </defs>
+          <ellipse cx="0" cy="2" rx="34" ry="38" fill="#FFE5EC" fill-opacity="0.32" />
+
+          <!-- Delicate slender curled fetal body (large-ish head to slender torso ratio, upright-curled like Months 3-4!) -->
+          <path
+            d="M 8 -6
+               C 22 0, 26 18, 16 32
+               C 6 42, -10 40, -16 30
+               C -20 23, -14 14, -4 14
+               C 2 14, 6 6, 4 -4 Z"
+            fill="url(#${uid}-skin)"
+            stroke="${rimCol}"
+            stroke-width="2.2"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M 8 -6 C 22 0, 26 18, 16 32 C 6 42, -10 40, -16 30"
+            fill="none"
+            stroke="#2B2235"
+            stroke-opacity="${inkOpacity}"
+            stroke-width="1.8"
+            stroke-linecap="round"
+          />
+
+          <!-- Slender curled legs & tiny feet -->
+          <path
+            d="M -12 30 C -24 26, -24 14, -14 14 C -8 14, -4 20, -6 26"
+            fill="${skinFill}"
+            stroke="${rimCol}"
+            stroke-width="1.9"
+            stroke-linecap="round"
+          />
+          <path
+            d="M -12 30 C -24 26, -24 14, -14 14"
+            fill="none"
+            stroke="#2B2235"
+            stroke-opacity="${inkOpacity}"
+            stroke-width="1.6"
+            stroke-linecap="round"
+          />
+          <ellipse cx="-22" cy="18" rx="4.5" ry="3.0" transform="rotate(-24 -22 18)" fill="${skinFill}" stroke="${rimCol}" stroke-width="1.5" />
+
+          <!-- Softly fading cute little red heart visible through the translucent early-fetal chest! -->
+          ${
+            Number(heartOpacity) > 0.08
+              ? `
+            <g transform="translate(8, 10) scale(0.72)" opacity="${heartOpacity}">
+              <path
+                d="M 0 6.2 C -1.2 4.8, -6.4 1.6, -6.4 -2.0 C -6.4 -4.6, -4.4 -6.4, -2.0 -6.4 C -0.6 -6.4, 0 -5.4, 0 -4.5 C 0 -5.4, 0.6 -6.4, 2.0 -6.4 C 4.4 -6.4, 6.4 -4.6, 6.4 -2.0 C 6.4 1.6, 1.2 4.8, 0 6.2 Z"
+                fill="#E63946"
+              />
+            </g>
+          `
+              : ''
+          }
+
+          <!-- Translucent -> peach rounded early fetal head (prominent forehead, delicate profile!) -->
+          <path
+            d="M -8 -36
+               C 8 -40, 24 -28, 22 -12
+               C 20 2, 6 8, -8 4
+               C -20 0, -24 -14, -18 -26
+               C -15 -32, -12 -35, -8 -36 Z"
+            fill="url(#${uid}-skin)"
+            stroke="${rimCol}"
+            stroke-width="2.2"
+          />
+          <path
+            d="M -8 -36 C 8 -40, 24 -28, 22 -12 C 20 2, 6 8, -8 4 C -20 0, -24 -14, -18 -26 C -15 -32, -12 -35, -8 -36 Z"
+            fill="none"
+            stroke="#2B2235"
+            stroke-opacity="${inkOpacity}"
+            stroke-width="1.8"
+            stroke-linecap="round"
+          />
+          <path d="M -11 -26 Q -14 -16 -10 -10" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-opacity="0.72" />
+
+          <!-- Eye morphs smoothly from embryo eye dot (12w) -> sweet closed sleeping curve (14w-16w) -->
+          ${
+            w <= 12
+              ? `<ellipse cx="-8" cy="-14" rx="2.6" ry="1.8" transform="rotate(-12 -8 -14)" fill="#5E3947" />`
+              : `<path d="M -11 -14 Q -7 -10 -3 -14" fill="none" stroke="#2B2235" stroke-width="1.8" stroke-linecap="round" />
+                 <ellipse cx="-8" cy="-8" rx="3.2" ry="2.0" fill="#FF758F" fill-opacity="0.38" />
+                 <path d="M -14 -6 Q -12 -4 -10 -6" fill="none" stroke="#2B2235" stroke-opacity="${inkOpacity}" stroke-width="1.4" stroke-linecap="round" />`
+          }
+
+          <!-- Slender tiny folded arm & little hand near chin -->
+          <path
+            d="M 8 6 C 4 14, -8 14, -13 6 C -16 2, -12 -3, -8 0"
+            fill="${skinFill}"
+            stroke="${rimCol}"
+            stroke-width="1.9"
+            stroke-linecap="round"
+          />
+          <path
+            d="M 8 6 C 4 14, -8 14, -13 6"
+            fill="none"
+            stroke="#2B2235"
+            stroke-opacity="${inkOpacity}"
+            stroke-width="1.6"
+            stroke-linecap="round"
+          />
+          <circle cx="-11" cy="2" r="3.4" fill="${skinFill}" stroke="${rimCol}" stroke-width="1.4" />
         </g>
       `;
     }
@@ -5509,10 +5653,11 @@
       // of 3rd trimester, and 3rd trimester curled baby takes up basically the entire uterus!).
       // -----------------------------------------------------------------------
       // -----------------------------------------------------------------------
-      // Week-driven (2..42 weeks) pregnancy growth & fetal progression:
-      // - Weeks 2-12 (1st Trimester): adorable pinkish translucent tiny embryo with cute little red heart
-      // - Weeks 14-26 (2nd Trimester): same realistic curled-up baby character, ~30% smaller & skinnier
-      // - Weeks 28-42 (3rd Trimester): adorable chubby curled-up head-down baby filling the uterus!
+      // Week-driven (2..42 weeks) smooth embryonic -> fetal metamorphosis:
+      // - Weeks 2-10: adorable pinkish translucent tiny embryo with cute little red heart
+      // - Weeks 12-16: gradual transitional early fetus (pink -> rose-peach -> light peach, heart fading beneath skin)
+      // - Weeks 18-26: same realistic curled-up baby character, ~30% smaller & skinnier
+      // - Weeks 28-42: adorable chubby curled-up head-down baby snugly framed inside the amniotic sac!
       // -----------------------------------------------------------------------
       const activePregWeek = Math.max(2, Math.min(42, Number(currentPregnancyWeek) || 36));
       const isFirstTriOnly = activePregWeek <= 12;
@@ -5522,128 +5667,135 @@
       const isAboutToBirth = hasActivePreset(['birth', 'vaginal_birth', 'water_breaking']);
       const isStillBirth = hasActivePreset('still_birth');
 
-      // Anchor coordinates inside the dynamically stretched uterine cavity scaling smoothly week-by-week!
-      const pregCenterY = ((utTopY - domeLift * 0.22) + utBotY) * 0.48 + utSt.dy;
+      // Anchor coordinates inside the dynamically stretched uterine cavity:
+      // Baby sits centered-slightly-down-right inside the Amniotic Sac so the upper-left Placenta is ALWAYS visible!
+      const pregCenterY = ((utTopY - domeLift * 0.22) + utBotY) * 0.49 + utSt.dy;
       const pregCenterX = utSt.dx;
-      const sacFactor = 0.36 + 0.64 * Math.pow(weekGrowthT, 0.72);
-      const sacRx = 62 * utSt.scaleX * sacFactor;
-      const sacRy = 76 * utSt.scaleY * sacFactor;
 
-      // 1) WATER SAC (AMNIOTIC SAC) — Clickable component: 'water_sac'
+      // Compute exact baby scale first so the Amniotic Sac ALWAYS wraps cleanly around the baby like a real membrane!
+      const post16T = Math.max(0, Math.min(1, (activePregWeek - 16) / 26));
+      const babyRenderScale =
+        activePregWeek <= 10
+          ? 0.40 + ((activePregWeek - 2) / 8) * 0.62
+          : activePregWeek <= 16
+            ? 0.88 + ((activePregWeek - 12) / 4) * 0.28
+            : 1.12 + post16T * 0.72; // 18w: 1.18 | 20w: 1.23 (~30% smaller!) | 28w: 1.45 | 36w: 1.67 | 42w: 1.84
+
+      const babyEstRx = activePregWeek <= 10 ? 28 * babyRenderScale : activePregWeek <= 16 ? 30 * babyRenderScale : 38 * babyRenderScale;
+      const babyEstRy = activePregWeek <= 10 ? 32 * babyRenderScale : activePregWeek <= 16 ? 36 * babyRenderScale : 49 * babyRenderScale;
+
+      const babyCenterX = pregCenterX + (activePregWeek >= 14 ? 8 : 3);
+      const babyCenterY = pregCenterY + (activePregWeek >= 14 ? 14 : 6);
+
+      // Amniotic sac smoothly expands around the baby with guaranteed membrane cushion (NEVER covered by baby!)
+      const sacRx = Math.max(30 + weekGrowthT * 52, babyEstRx + 18);
+      const sacRy = Math.max(36 + weekGrowthT * 66, babyEstRy + 19);
+      const sacCenterX = babyCenterX - 2;
+      const sacCenterY = babyCenterY - 2;
+
+      // Placenta attaches along the upper-left uterine wall (outside/above-left of the baby so NEVER covered!)
+      const placX = sacCenterX - Math.max(30, sacRx * 0.56);
+      const placY = sacCenterY - Math.max(34, sacRy * 0.86);
+      const placRx = Math.max(20, Math.min(44, 18 + weekGrowthT * 26));
+      const placRy = Math.max(10, Math.min(18, 9 + weekGrowthT * 9));
+
+      // 1) WATER SAC (AMNIOTIC SAC) — Contoured membrane outline shaped cleanly around the baby!
       if (isPregActive && pregnancyComponentEnabled.water_sac) {
         let waterSacMarkup = '';
         const wsPath = `
-          M ${pregCenterX} ${(pregCenterY - sacRy).toFixed(1)}
-          C ${(pregCenterX + sacRx * 1.12).toFixed(1)} ${(pregCenterY - sacRy * 0.95).toFixed(1)}, ${(pregCenterX + sacRx * 1.16).toFixed(1)} ${(pregCenterY + sacRy * 0.72).toFixed(1)}, ${pregCenterX} ${(pregCenterY + sacRy).toFixed(1)}
-          C ${(pregCenterX - sacRx * 1.16).toFixed(1)} ${(pregCenterY + sacRy * 0.72).toFixed(1)}, ${(pregCenterX - sacRx * 1.12).toFixed(1)} ${(pregCenterY - sacRy * 0.95).toFixed(1)}, ${pregCenterX} ${(pregCenterY - sacRy).toFixed(1)} Z
+          M ${sacCenterX.toFixed(1)} ${(sacCenterY - sacRy).toFixed(1)}
+          C ${(sacCenterX + sacRx * 1.14).toFixed(1)} ${(sacCenterY - sacRy * 0.90).toFixed(1)}, ${(sacCenterX + sacRx * 1.16).toFixed(1)} ${(sacCenterY + sacRy * 0.72).toFixed(1)}, ${sacCenterX.toFixed(1)} ${(sacCenterY + sacRy).toFixed(1)}
+          C ${(sacCenterX - sacRx * 1.14).toFixed(1)} ${(sacCenterY + sacRy * 0.72).toFixed(1)}, ${(sacCenterX - sacRx * 1.12).toFixed(1)} ${(sacCenterY - sacRy * 0.90).toFixed(1)}, ${sacCenterX.toFixed(1)} ${(sacCenterY - sacRy).toFixed(1)} Z
         `;
         if (isDamagedLoss || isAboutToBirth) {
-          // Damaged / ruptured water sac (dashed/frayed bottom border showing membrane rupture or loss)
-          waterSacMarkup += highlighterGroup('water_sac', wsPath, { fill: '#FFFFFF', strokeW: 2.6, whiteMix: 1.0 });
-          waterSacMarkup += `<path d="${wsPath}" fill="none" stroke="#D90429" stroke-width="2.8" stroke-dasharray="6,5" />`;
+          waterSacMarkup += `<path d="${wsPath}" fill="#FFFDF5" fill-opacity="0.72" stroke="#D90429" stroke-width="2.8" stroke-dasharray="6,5" />`;
         } else {
-          waterSacMarkup += highlighterGroup('water_sac', wsPath, { fill: '#FFFFFF', strokeW: 2.8, whiteMix: 1.0 });
+          waterSacMarkup += `<path d="${wsPath}" fill="#FFFDF5" fill-opacity="0.72" stroke="#E09F3E" stroke-width="3.0" />`;
+          waterSacMarkup += `<path d="${wsPath}" fill="none" stroke="#2B2235" stroke-width="1.3" stroke-opacity="0.55" />`;
         }
-        html += `<g class="organ-btn ${selectedOrgan === 'water_sac' ? 'selected-organ' : ''}" data-organ="water_sac" onclick="selectOrgan('water_sac', event)" transform="${organTransformAttr('water_sac', pregCenterX, pregCenterY)}">${waterSacMarkup}</g>`;
+        html += `<g class="organ-btn ${selectedOrgan === 'water_sac' ? 'selected-organ' : ''}" data-organ="water_sac" onclick="selectOrgan('water_sac', event)" transform="${organTransformAttr('water_sac', sacCenterX, sacCenterY)}">${waterSacMarkup}</g>`;
       }
 
-      // 2) AMNIOTIC FLUID (THE FLUID) — Clickable component: 'amniotic_fluid'
+      // 2) AMNIOTIC FLUID (THE FLUID) — Soft translucent cushioning fluid inside the contoured amniotic sac
       if (isPregActive && pregnancyComponentEnabled.amniotic_fluid) {
-        const flRx = sacRx * 0.92;
-        const flRy = sacRy * 0.92;
+        const flRx = sacRx * 0.91;
+        const flRy = sacRy * 0.91;
         let fluidMarkup = '';
         const flPath = `
-          M ${pregCenterX} ${(pregCenterY - flRy).toFixed(1)}
-          C ${(pregCenterX + flRx * 1.08).toFixed(1)} ${(pregCenterY - flRy * 0.92).toFixed(1)}, ${(pregCenterX + flRx * 1.10).toFixed(1)} ${(pregCenterY + flRy * 0.70).toFixed(1)}, ${pregCenterX} ${(pregCenterY + flRy).toFixed(1)}
-          C ${(pregCenterX - flRx * 1.10).toFixed(1)} ${(pregCenterY + flRy * 0.70).toFixed(1)}, ${(pregCenterX - flRx * 1.08).toFixed(1)} ${(pregCenterY - flRy * 0.92).toFixed(1)}, ${pregCenterX} ${(pregCenterY - flRy).toFixed(1)} Z
+          M ${sacCenterX.toFixed(1)} ${(sacCenterY - flRy).toFixed(1)}
+          C ${(sacCenterX + flRx * 1.10).toFixed(1)} ${(sacCenterY - flRy * 0.88).toFixed(1)}, ${(sacCenterX + flRx * 1.12).toFixed(1)} ${(sacCenterY + flRy * 0.70).toFixed(1)}, ${sacCenterX.toFixed(1)} ${(sacCenterY + flRy).toFixed(1)}
+          C ${(sacCenterX - flRx * 1.10).toFixed(1)} ${(sacCenterY + flRy * 0.70).toFixed(1)}, ${(sacCenterX - flRx * 1.08).toFixed(1)} ${(sacCenterY - flRy * 0.88).toFixed(1)}, ${sacCenterX.toFixed(1)} ${(sacCenterY - flRy).toFixed(1)} Z
         `;
-        fluidMarkup += highlighterGroup('amniotic_fluid', flPath, { fill: '#FFFFFF', strokeW: 2.0, whiteMix: 1.0 });
-        // Gentle cartoon fluid ripple arcs & warm floating droplets (no blue!)
-        fluidMarkup += `<path d="M ${(pregCenterX - flRx * 0.55).toFixed(1)} ${(pregCenterY - flRy * 0.35).toFixed(1)} Q ${pregCenterX} ${(pregCenterY - flRy * 0.52).toFixed(1)} ${(pregCenterX + flRx * 0.55).toFixed(1)} ${(pregCenterY - flRy * 0.35).toFixed(1)}" fill="none" stroke="#FFB703" stroke-width="2.4" stroke-linecap="round" stroke-opacity="0.72" />`;
-        fluidMarkup += `<circle cx="${(pregCenterX - flRx * 0.62).toFixed(1)}" cy="${(pregCenterY + flRy * 0.25).toFixed(1)}" r="4.2" fill="#FFFFFF" fill-opacity="0.80" />`;
-        fluidMarkup += `<circle cx="${(pregCenterX + flRx * 0.64).toFixed(1)}" cy="${(pregCenterY - flRy * 0.15).toFixed(1)}" r="3.4" fill="#FFFFFF" fill-opacity="0.80" />`;
+        fluidMarkup += `<path d="${flPath}" fill="#FFF3D1" fill-opacity="0.48" stroke="#F4A261" stroke-width="1.4" stroke-opacity="0.45" />`;
+        fluidMarkup += `<path d="M ${(sacCenterX - flRx * 0.50).toFixed(1)} ${(sacCenterY - flRy * 0.45).toFixed(1)} Q ${sacCenterX.toFixed(1)} ${(sacCenterY - flRy * 0.62).toFixed(1)} ${(sacCenterX + flRx * 0.50).toFixed(1)} ${(sacCenterY - flRy * 0.45).toFixed(1)}" fill="none" stroke="#FFB703" stroke-width="2.0" stroke-linecap="round" stroke-opacity="0.65" />`;
+        fluidMarkup += `<circle cx="${(sacCenterX - flRx * 0.66).toFixed(1)}" cy="${(sacCenterY + flRy * 0.25).toFixed(1)}" r="3.6" fill="#FFFFFF" fill-opacity="0.82" />`;
+        fluidMarkup += `<circle cx="${(sacCenterX + flRx * 0.66).toFixed(1)}" cy="${(sacCenterY - flRy * 0.22).toFixed(1)}" r="3.0" fill="#FFFFFF" fill-opacity="0.82" />`;
         if (isAboutToBirth) {
-          // Amniotic fluid trickling down toward cervix ("water breaking")
-          fluidMarkup += `<path d="M ${pregCenterX} ${(pregCenterY + flRy).toFixed(1)} Q ${pregCenterX - 6} ${(pregCenterY + flRy + 26).toFixed(1)} ${pregCenterX + 3} ${(pregCenterY + flRy + 48).toFixed(1)}" fill="none" stroke="#FFB703" stroke-width="3.4" stroke-dasharray="5,4" stroke-linecap="round" />`;
+          fluidMarkup += `<path d="M ${sacCenterX.toFixed(1)} ${(sacCenterY + flRy).toFixed(1)} Q ${(sacCenterX - 6).toFixed(1)} ${(sacCenterY + flRy + 26).toFixed(1)} ${(sacCenterX + 3).toFixed(1)} ${(sacCenterY + flRy + 48).toFixed(1)}" fill="none" stroke="#FFB703" stroke-width="3.4" stroke-dasharray="5,4" stroke-linecap="round" />`;
         }
-        html += `<g class="organ-btn ${selectedOrgan === 'amniotic_fluid' ? 'selected-organ' : ''}" data-organ="amniotic_fluid" onclick="selectOrgan('amniotic_fluid', event)" transform="${organTransformAttr('amniotic_fluid', pregCenterX, pregCenterY)}">${fluidMarkup}</g>`;
+        html += `<g class="organ-btn ${selectedOrgan === 'amniotic_fluid' ? 'selected-organ' : ''}" data-organ="amniotic_fluid" onclick="selectOrgan('amniotic_fluid', event)" transform="${organTransformAttr('amniotic_fluid', sacCenterX, sacCenterY)}">${fluidMarkup}</g>`;
       }
 
-      // 3) PLACENTA — Clickable component: 'placenta'
+      // 3) PLACENTA — Cushioned vascular organ clearly visible along the upper-left uterine wall (NEVER covered by baby!)
       if (isPregActive && pregnancyComponentEnabled.placenta) {
-        // Cushioned vascular disc attached along upper-left uterine fundus/lining
-        const placX = pregCenterX - sacRx * 0.42;
-        const placY = pregCenterY - sacRy * 0.78;
-        const placRx = Math.max(22, sacRx * 0.54);
-        const placRy = Math.max(12, sacRy * 0.22);
         let placentaMarkup = '';
         const placPath = buildCartoonCloudPath(placX, placY, placRx, placRy, 7, 0.14, 0.3);
-        placentaMarkup += highlighterGroup('placenta', placPath, { strokeW: 2.8, whiteMix: isDamagedLoss ? 0.70 : 0.78 });
-        // Rich cartoon vascular tree vessels inside the placenta
+        placentaMarkup += `<g transform="rotate(-24 ${placX.toFixed(1)} ${placY.toFixed(1)})">`;
+        placentaMarkup += highlighterGroup('placenta', placPath, { strokeW: 2.6, whiteMix: isDamagedLoss ? 0.68 : 0.76 });
         placentaMarkup += `
-          <path d="M ${(placX - placRx * 0.55).toFixed(1)} ${placY.toFixed(1)} Q ${placX.toFixed(1)} ${(placY - placRy * 0.35).toFixed(1)} ${(placX + placRx * 0.55).toFixed(1)} ${placY.toFixed(1)}" fill="none" stroke="#800F2F" stroke-width="2.2" stroke-linecap="round" />
-          <path d="M ${placX.toFixed(1)} ${(placY - placRy * 0.4).toFixed(1)} L ${(placX + 4).toFixed(1)} ${(placY + placRy * 0.75).toFixed(1)}" fill="none" stroke="#800F2F" stroke-width="2.4" stroke-linecap="round" />
+          <path d="M ${(placX - placRx * 0.55).toFixed(1)} ${placY.toFixed(1)} Q ${placX.toFixed(1)} ${(placY - placRy * 0.35).toFixed(1)} ${(placX + placRx * 0.55).toFixed(1)} ${placY.toFixed(1)}" fill="none" stroke="#800F2F" stroke-width="2.1" stroke-linecap="round" />
+          <path d="M ${placX.toFixed(1)} ${(placY - placRy * 0.35).toFixed(1)} L ${(placX + 3).toFixed(1)} ${(placY + placRy * 0.78).toFixed(1)}" fill="none" stroke="#800F2F" stroke-width="2.2" stroke-linecap="round" />
         `;
         if (isDamagedLoss) {
-          // Show detaching / damaged placental margin & crimson droplets when actively losing pregnancy
-          placentaMarkup += `<path d="M ${(placX - placRx * 0.8).toFixed(1)} ${(placY - placRy * 0.5).toFixed(1)} Q ${placX.toFixed(1)} ${(placY - placRy * 1.1).toFixed(1)} ${(placX + placRx * 0.8).toFixed(1)} ${(placY - placRy * 0.3).toFixed(1)}" fill="none" stroke="#D90429" stroke-width="3.0" stroke-dasharray="4,3" />`;
-          placentaMarkup += `<circle cx="${(placX - placRx * 0.3).toFixed(1)}" cy="${(placY + placRy * 1.2).toFixed(1)}" r="4.0" fill="#D90429" />`;
-          placentaMarkup += `<circle cx="${(placX + placRx * 0.25).toFixed(1)}" cy="${(placY + placRy * 1.45).toFixed(1)}" r="3.2" fill="#9E0B28" />`;
+          placentaMarkup += `<path d="M ${(placX - placRx * 0.8).toFixed(1)} ${(placY - placRy * 0.5).toFixed(1)} Q ${placX.toFixed(1)} ${(placY - placRy * 1.1).toFixed(1)} ${(placX + placRx * 0.8).toFixed(1)} ${(placY - placRy * 0.3).toFixed(1)}" fill="none" stroke="#D90429" stroke-width="2.8" stroke-dasharray="4,3" />`;
+          placentaMarkup += `<circle cx="${(placX - placRx * 0.3).toFixed(1)}" cy="${(placY + placRy * 1.2).toFixed(1)}" r="3.8" fill="#D90429" />`;
         }
+        placentaMarkup += `</g>`;
         html += `<g class="organ-btn ${selectedOrgan === 'placenta' ? 'selected-organ' : ''}" data-organ="placenta" onclick="selectOrgan('placenta', event)" transform="${organTransformAttr('placenta', placX, placY)}">${placentaMarkup}</g>`;
       }
 
-      // 4) UMBILICAL CORD — Clickable component: 'umbilical_cord'
+      // 4) UMBILICAL CORD — Loops cleanly from the visible upper-left Placenta to the baby's tucked belly
+      const cordStartX = placX + 4;
+      const cordStartY = placY + placRy * 0.75;
+      const cordEndX = babyCenterX - 10;
+      const cordEndY = babyCenterY + 2;
       if (isPregActive && pregnancyComponentEnabled.umbilical_cord) {
-        const cordStartX = pregCenterX - sacRx * 0.38;
-        const cordStartY = pregCenterY - sacRy * 0.62;
-        const cordEndX = pregCenterX - 6;
-        const cordEndY = pregCenterY + 8;
-        const ctrl1X = pregCenterX - sacRx * 0.76;
-        const ctrl1Y = pregCenterY - sacRy * 0.08;
-        const ctrl2X = pregCenterX - sacRx * 0.25;
-        const ctrl2Y = pregCenterY + sacRy * 0.28;
+        const ctrl1X = placX - 16;
+        const ctrl1Y = (cordStartY + cordEndY) * 0.5 - 8;
+        const ctrl2X = babyCenterX - sacRx * 0.58;
+        const ctrl2Y = cordEndY + 14;
         let cordMarkup = `
           <g filter="url(#loose-pencil)">
-            <path d="M ${cordStartX.toFixed(1)} ${cordStartY.toFixed(1)} C ${ctrl1X.toFixed(1)} ${ctrl1Y.toFixed(1)}, ${ctrl2X.toFixed(1)} ${ctrl2Y.toFixed(1)}, ${cordEndX.toFixed(1)} ${cordEndY.toFixed(1)}" fill="none" stroke="${organState.umbilical_cord.color}" stroke-width="8.5" stroke-linecap="round" stroke-opacity="${organState.umbilical_cord.opacity}" />
-            <path d="M ${cordStartX.toFixed(1)} ${cordStartY.toFixed(1)} C ${ctrl1X.toFixed(1)} ${ctrl1Y.toFixed(1)}, ${ctrl2X.toFixed(1)} ${ctrl2Y.toFixed(1)}, ${cordEndX.toFixed(1)} ${cordEndY.toFixed(1)}" fill="none" stroke="#FFF3D1" stroke-width="3.6" stroke-dasharray="6,5" stroke-linecap="round" />
-            <path d="M ${cordStartX.toFixed(1)} ${cordStartY.toFixed(1)} C ${ctrl1X.toFixed(1)} ${ctrl1Y.toFixed(1)}, ${ctrl2X.toFixed(1)} ${ctrl2Y.toFixed(1)}, ${cordEndX.toFixed(1)} ${cordEndY.toFixed(1)}" fill="none" stroke="#2B2235" stroke-width="2.4" stroke-linecap="round" ${isDamagedLoss ? 'stroke-dasharray="5,4"' : ''} />
+            <path d="M ${cordStartX.toFixed(1)} ${cordStartY.toFixed(1)} C ${ctrl1X.toFixed(1)} ${ctrl1Y.toFixed(1)}, ${ctrl2X.toFixed(1)} ${ctrl2Y.toFixed(1)}, ${cordEndX.toFixed(1)} ${cordEndY.toFixed(1)}" fill="none" stroke="${organState.umbilical_cord.color}" stroke-width="7.2" stroke-linecap="round" stroke-opacity="${organState.umbilical_cord.opacity}" />
+            <path d="M ${cordStartX.toFixed(1)} ${cordStartY.toFixed(1)} C ${ctrl1X.toFixed(1)} ${ctrl1Y.toFixed(1)}, ${ctrl2X.toFixed(1)} ${ctrl2Y.toFixed(1)}, ${cordEndX.toFixed(1)} ${cordEndY.toFixed(1)}" fill="none" stroke="#FFF3D1" stroke-width="3.0" stroke-dasharray="5,4" stroke-linecap="round" />
+            <path d="M ${cordStartX.toFixed(1)} ${cordStartY.toFixed(1)} C ${ctrl1X.toFixed(1)} ${ctrl1Y.toFixed(1)}, ${ctrl2X.toFixed(1)} ${ctrl2Y.toFixed(1)}, ${cordEndX.toFixed(1)} ${cordEndY.toFixed(1)}" fill="none" stroke="#2B2235" stroke-width="2.1" stroke-linecap="round" ${isDamagedLoss ? 'stroke-dasharray="5,4"' : ''} />
           </g>
         `;
-        html += `<g class="organ-btn ${selectedOrgan === 'umbilical_cord' ? 'selected-organ' : ''}" data-organ="umbilical_cord" onclick="selectOrgan('umbilical_cord', event)" transform="${organTransformAttr('umbilical_cord', pregCenterX, pregCenterY)}">${cordMarkup}</g>`;
+        html += `<g class="organ-btn ${selectedOrgan === 'umbilical_cord' ? 'selected-organ' : ''}" data-organ="umbilical_cord" onclick="selectOrgan('umbilical_cord', event)" transform="${organTransformAttr('umbilical_cord', sacCenterX, sacCenterY)}">${cordMarkup}</g>`;
       }
 
-      // 5) DEVELOPING BABY / EMBRYO — Clickable component: 'fetus_baby'
-      // Driven smoothly by Pregnancy Week Dial (2 to 42 weeks by 2s):
-      // - Weeks 2-12 (1st Trimester): pinkish tiny embryo with cute little red heart
-      // - Weeks 14-26 (2nd Trimester): same curled-up baby character, ~30% smaller & skinnier
-      // - Weeks 28-42 (3rd Trimester): adorable chubby curled-up head-down baby filling the uterus!
+      // 5) DEVELOPING BABY / EMBRYO — Smooth gradual metamorphosis across Weeks 2 to 42!
       if (isPregActive && pregnancyComponentEnabled.fetus_baby) {
         let babyMarkup = '';
-        if (isFirstTriOnly) {
-          babyMarkup += buildFirstTrimesterEmbryoSVG(pregCenterX + 2, pregCenterY + 2, activePregWeek, isDamagedLoss || isStillBirth);
+        if (activePregWeek <= 10) {
+          babyMarkup += buildFirstTrimesterEmbryoSVG(babyCenterX, babyCenterY, activePregWeek, isDamagedLoss || isStillBirth);
+        } else if (activePregWeek <= 16) {
+          babyMarkup += buildTransitionalEarlyFetusSVG(babyCenterX, babyCenterY, activePregWeek, isDamagedLoss || isStillBirth);
         } else {
-          // Smooth growth from Week 14 -> Week 42:
-          // - At Week 20 (2nd Trimester default): sizeScale ≈ 1.56 (30% smaller than Week 36's 2.24!), skinnier (chubbiness ≈ 0.16)
-          // - At Week 36 (3rd Trimester default): sizeScale ≈ 2.24, full chubby (chubbiness ≈ 0.92), settled head-down (rotDeg = 0)
-          // - Gradual realistic head-down rotation across the 9-month progression (tilted upright-curled early -> head-down by 28w+)
-          const postFirstT = Math.max(0, Math.min(1, (activePregWeek - 14) / 28)); // 0 at 14w -> 1 at 42w
-          const baseBabySize = 1.26 + postFirstT * 1.18; // 14w: 1.26 | 20w: 1.51 | 28w: 1.85 | 36w: 2.19 | 42w: 2.44
           const chubbiness = activePregWeek <= 26
-            ? 0.05 + ((activePregWeek - 14) / 12) * 0.25 // 0.05..0.30 (skinnier in 2nd trimester!)
-            : 0.45 + ((activePregWeek - 28) / 14) * 0.55; // 0.45..1.00 (chubby in 3rd trimester!)
-          // Smooth natural rotation like 9-month depiction: slightly angled in early 2nd tri, fully head-down by 3rd tri!
+            ? 0.08 + ((activePregWeek - 18) / 8) * 0.24 // 0.08..0.32 (visibly skinnier 2nd-trimester baby!)
+            : 0.48 + ((activePregWeek - 28) / 14) * 0.52; // 0.48..1.00 (chubby 3rd-trimester baby!)
           const rotDeg = activePregWeek <= 24
-            ? -26 + ((activePregWeek - 14) / 10) * 14 // -26 deg -> -12 deg
+            ? -22 + ((activePregWeek - 18) / 6) * 12
             : activePregWeek <= 30
-              ? -12 + ((activePregWeek - 24) / 6) * 12 // smoothly settles to 0 deg (head-down)
+              ? -10 + ((activePregWeek - 24) / 6) * 10
               : 0;
-          babyMarkup += buildCurledBabySVG(pregCenterX + 4, pregCenterY + 6, baseBabySize, isDamagedLoss || isStillBirth, {
+          babyMarkup += buildCurledBabySVG(babyCenterX, babyCenterY, babyRenderScale, isDamagedLoss || isStillBirth, {
             chubbiness,
             rotDeg
           });
         }
-        html += `<g class="organ-btn ${selectedOrgan === 'fetus_baby' ? 'selected-organ' : ''}" data-organ="fetus_baby" onclick="selectOrgan('fetus_baby', event)" transform="${organTransformAttr('fetus_baby', pregCenterX, pregCenterY)}">${babyMarkup}</g>`;
+        html += `<g class="organ-btn ${selectedOrgan === 'fetus_baby' ? 'selected-organ' : ''}" data-organ="fetus_baby" onclick="selectOrgan('fetus_baby', event)" transform="${organTransformAttr('fetus_baby', babyCenterX, babyCenterY)}">${babyMarkup}</g>`;
       }
 
       // -----------------------------------------------------------------------
@@ -7762,62 +7914,98 @@
       }
 
       // -----------------------------------------------------------------------
-      // OPTIONAL INTERACTIVE CALLOUT PINS
+      // GLOBAL READABLE, ANTI-OVERLAP ANATOMY CALLOUT PINS
+      // Automatically pushes labels cleanly outside the widest stretched anatomy (even at Week 42!),
+      // enforces vertical spacing between every adjacent label on both left & right sides,
+      // and draws crisp white rounded pills behind every label so text is ALWAYS legible!
       // -----------------------------------------------------------------------
       if (showLabels) {
+        // Compute safe outer margin X strictly outside the stretched ovaries, fallopian tubes & breasts!
+        const stretchedSideEdge = Math.min(312, Math.max(252, Math.round(utHalfW + 158)));
+        const Lx = -stretchedSideEdge;
+        const Rx = stretchedSideEdge;
+
         const pins = [
-          { id: 'breasts',         x: -235, y: -365, tx: -215, ty: -335, label: 'Breasts' },
-          { id: 'areolas',         x: -235, y: -305, tx: -146, ty: -309, label: 'Areolas' },
-          { id: 'mammary_glands',  x:  235, y: -355, tx:  195, ty: -325, label: 'Mammary Glands' },
-          { id: 'fallopian_tubes', x: -240, y: -115, tx: -175, ty:  -78, label: 'Fallopian Tubes' },
-          { id: 'ovaries',         x: -245, y:   15, tx: -210, ty:   15, label: 'Ovaries & Follicles' },
-          { id: 'egg_ovum',        x:  235, y:   15, tx:  195, ty:   14, label: 'Egg / Ovum' },
-          { id: 'uterus',          x:  220, y:  -95, tx:   76, ty:  -55, label: 'Uterus' },
-          { id: 'endometrium',     x:  220, y:  -25, tx:   66, ty:   -5, label: 'Uterine Lining' },
-          { id: 'cervix',          x:  210, y:  135, tx:   32, ty:  135, label: 'Cervix' },
-          { id: 'vaginal_canal',   x: -210, y:  215, tx:  -42, ty:  215, label: 'Vaginal Canal' },
-          { id: 'clitoris',        x: -210, y:  310, tx:  -12, ty:  315, label: 'Clitoris' },
-          { id: 'labia_majora',    x:  205, y:  330, tx:   62, ty:  345, label: 'Outer Lips (Labia Majora)' },
-          { id: 'labia_minora',    x: -205, y:  375, tx:  -34, ty:  365, label: 'Inner Lips (Labia Minora)' },
-          { id: 'vaginal_opening', x:  205, y:  405, tx:   16, ty:  382, label: 'Vaginal Opening' }
+          { id: 'breasts',         x: -252, y: -365, tx: -215, ty: -335, label: 'Breasts' },
+          { id: 'areolas',         x: -252, y: -305, tx: -146, ty: -309, label: 'Areolas' },
+          { id: 'mammary_glands',  x:  252, y: -355, tx:  195, ty: -325, label: 'Mammary Glands' },
+          { id: 'fallopian_tubes', x:  Lx,   y: -145, tx: -(utHalfW + 92), ty: utTopY + 18, label: 'Fallopian Tubes' },
+          { id: 'ovaries',         x:  Lx,   y:   15, tx: -(utHalfW + 102), ty: utTopY + 78, label: 'Ovaries & Follicles' },
+          { id: 'egg_ovum',        x:  Rx,   y:   22, tx:  (utHalfW + 102), ty: utTopY + 78, label: 'Egg / Ovum' },
+          { id: 'uterus',          x:  Rx,   y: -140, tx:  Math.round(utHalfW * 0.85), ty: utTopY + 16, label: 'Uterus' },
+          { id: 'endometrium',     x:  Rx,   y:  -95, tx:  Math.round(inHalfW * 0.88), ty: utTopY + 56, label: 'Uterine Lining' },
+          { id: 'cervix',          x:  Rx,   y:  160, tx:   32, ty:  135, label: 'Cervix' },
+          { id: 'vaginal_canal',   x: -225, y:  215, tx:  -42, ty:  215, label: 'Vaginal Canal' },
+          { id: 'clitoris',        x: -225, y:  310, tx:  -12, ty:  315, label: 'Clitoris' },
+          { id: 'labia_majora',    x:  225, y:  330, tx:   62, ty:  345, label: 'Outer Lips (Labia Majora)' },
+          { id: 'labia_minora',    x: -225, y:  375, tx:  -34, ty:  365, label: 'Inner Lips (Labia Minora)' },
+          { id: 'vaginal_opening', x:  225, y:  405, tx:   16, ty:  382, label: 'Vaginal Opening' }
         ];
         if (isConcepActive) {
           if (conceptionComponentEnabled.fertilized_egg_tube) {
-            pins.push({ id: 'fertilized_egg_tube', x: 225, y: -125, tx: tubeMeetX, ty: tubeMeetY, label: 'Egg in Fallopian Tube' });
+            pins.push({ id: 'fertilized_egg_tube', x: Rx, y: -178, tx: tubeMeetX, ty: tubeMeetY, label: 'Egg in Fallopian Tube' });
           }
           if (conceptionComponentEnabled.sperm_cell) {
-            pins.push({ id: 'sperm_cell', x: -235, y: -70, tx: tubeMeetX - 18, ty: tubeMeetY, label: 'Sperm Meeting Egg' });
+            pins.push({ id: 'sperm_cell', x: Lx, y: -102, tx: tubeMeetX - 18, ty: tubeMeetY, label: 'Sperm Meeting Egg' });
           }
           if (conceptionComponentEnabled.nestling_egg_uterus) {
-            pins.push({ id: 'nestling_egg_uterus', x: 225, y: -58, tx: nestleX, ty: nestleY, label: 'Egg Nestling in Uterus' });
+            pins.push({ id: 'nestling_egg_uterus', x: Rx, y: -62, tx: nestleX, ty: nestleY, label: 'Egg Nestling in Uterus' });
           }
         }
         if (isPregActive) {
           if (pregnancyComponentEnabled.placenta) {
-            pins.push({ id: 'placenta', x: -225, y: -60, tx: pregCenterX - sacRx * 0.42, ty: pregCenterY - sacRy * 0.78, label: 'Placenta' });
+            pins.push({ id: 'placenta', x: Lx, y: -76, tx: placX, ty: placY, label: 'Placenta' });
           }
           if (pregnancyComponentEnabled.umbilical_cord) {
-            pins.push({ id: 'umbilical_cord', x: -235, y: 65, tx: pregCenterX - sacRx * 0.45, ty: pregCenterY, label: 'Umbilical Cord' });
-          }
-          if (pregnancyComponentEnabled.water_sac) {
-            pins.push({ id: 'water_sac', x: 220, y: 35, tx: pregCenterX + sacRx * 0.85, ty: pregCenterY + 12, label: 'Water Sac' });
-          }
-          if (pregnancyComponentEnabled.amniotic_fluid) {
-            pins.push({ id: 'amniotic_fluid', x: 220, y: 78, tx: pregCenterX + sacRx * 0.55, ty: pregCenterY + 28, label: 'Amniotic Fluid' });
+            pins.push({ id: 'umbilical_cord', x: Lx, y: 78, tx: (cordStartX + cordEndX) * 0.5 - 6, ty: (cordStartY + cordEndY) * 0.5, label: 'Umbilical Cord' });
           }
           if (pregnancyComponentEnabled.fetus_baby) {
-            pins.push({ id: 'fetus_baby', x: 215, y: -60, tx: pregCenterX + 8, ty: pregCenterY - 8, label: isFirstTriOnly ? `Embryo (Week ${activePregWeek})` : isSecondTriOnly ? `Fetus (Week ${activePregWeek})` : `Baby (Week ${activePregWeek})` });
+            pins.push({ id: 'fetus_baby', x: Rx, y: -48, tx: babyCenterX + 8, ty: babyCenterY - 8, label: activePregWeek <= 12 ? `Embryo (Week ${activePregWeek})` : activePregWeek <= 26 ? `Fetus (Week ${activePregWeek})` : `Baby (Week ${activePregWeek})` });
+          }
+          if (pregnancyComponentEnabled.water_sac) {
+            pins.push({ id: 'water_sac', x: Rx, y: 66, tx: sacCenterX + sacRx * 0.92, ty: sacCenterY + 10, label: 'Amniotic Sac' });
+          }
+          if (pregnancyComponentEnabled.amniotic_fluid) {
+            pins.push({ id: 'amniotic_fluid', x: Rx, y: 108, tx: sacCenterX + sacRx * 0.62, ty: sacCenterY + 34, label: 'Amniotic Fluid' });
           }
         }
-        for (const p of pins) {
+
+        // Automatic vertical anti-collision solver for left & right label columns (min 28px apart!)
+        const decollideColumn = (list, minGap = 28) => {
+          list.sort((a, b) => a.y - b.y);
+          for (let i = 1; i < list.length; i++) {
+            if (list[i].y - list[i - 1].y < minGap) {
+              list[i].y = list[i - 1].y + minGap;
+            }
+          }
+        };
+        const leftPins = pins.filter(p => p.x < 0);
+        const rightPins = pins.filter(p => p.x >= 0);
+        decollideColumn(leftPins, 28);
+        decollideColumn(rightPins, 28);
+
+        for (const p of [...leftPins, ...rightPins]) {
           const isSel = selectedOrgan === p.id;
           const col = ORGAN_DEFS[p.id].color;
           const staticPinOpacity = isMapVideoActive && !isSel ? '0.40' : '1';
+          const lblText = trMyBodyPhrase(p.label);
+          const isLeft = p.x < 0;
+          const textX = p.x + (isLeft ? -8 : 8);
+          const pillW = Math.max(54, lblText.length * 6.9 + 16);
+          const pillH = 21;
+          const pillX = isLeft ? textX - pillW + 5 : textX - 5;
+          const pillY = p.y - 11.5;
+
           html += `
             <g class="cursor-pointer" opacity="${staticPinOpacity}" onclick="selectOrgan('${p.id}', event)">
-              <line x1="${p.x}" y1="${p.y}" x2="${p.tx}" y2="${p.ty}" stroke="#2B2235" stroke-opacity="${isSel ? '0.85' : '0.35'}" stroke-width="${isSel ? '2' : '1.2'}" stroke-dasharray="3,3" />
-              <circle cx="${p.tx}" cy="${p.ty}" r="3.5" fill="${col}" stroke="#2B2235" stroke-width="1.2" />
-              <text x="${p.x + (p.x < 0 ? -6 : 6)}" y="${p.y + 4}" text-anchor="${p.x < 0 ? 'end' : 'start'}" font-size="12" font-weight="${isSel ? '700' : '600'}" fill="${isSel ? '#D90429' : '#2B2235'}">${trMyBodyPhrase(p.label)}</text>
+              <!-- Crisp white halo beneath dotted pointer line so it reads cleanly over anatomy -->
+              <line x1="${p.x}" y1="${p.y}" x2="${p.tx.toFixed ? p.tx.toFixed(1) : p.tx}" y2="${p.ty.toFixed ? p.ty.toFixed(1) : p.ty}" stroke="#FFFFFF" stroke-opacity="0.82" stroke-width="${isSel ? '4.0' : '3.0'}" />
+              <line x1="${p.x}" y1="${p.y}" x2="${p.tx.toFixed ? p.tx.toFixed(1) : p.tx}" y2="${p.ty.toFixed ? p.ty.toFixed(1) : p.ty}" stroke="${isSel ? '#D81159' : '#2B2235'}" stroke-opacity="${isSel ? '0.92' : '0.48'}" stroke-width="${isSel ? '2.0' : '1.3'}" stroke-dasharray="3,3" />
+              <circle cx="${p.tx.toFixed ? p.tx.toFixed(1) : p.tx}" cy="${p.ty.toFixed ? p.ty.toFixed(1) : p.ty}" r="3.8" fill="${col}" stroke="#FFFFFF" stroke-width="1.3" />
+              <circle cx="${p.tx.toFixed ? p.tx.toFixed(1) : p.tx}" cy="${p.ty.toFixed ? p.ty.toFixed(1) : p.ty}" r="3.8" fill="none" stroke="#2B2235" stroke-width="1.1" />
+              <!-- Readable white pill backing behind every anatomy label -->
+              <rect x="${pillX.toFixed(1)}" y="${pillY.toFixed(1)}" width="${pillW.toFixed(1)}" height="${pillH}" rx="10.5" fill="#FFFFFF" fill-opacity="0.95" stroke="${isSel ? '#D81159' : '#E5DCE8'}" stroke-width="${isSel ? '1.6' : '1.1'}" />
+              <text x="${textX.toFixed(1)}" y="${(p.y + 3.5).toFixed(1)}" text-anchor="${isLeft ? 'end' : 'start'}" font-size="11.5" font-weight="${isSel ? '800' : '700'}" fill="${isSel ? '#9F133A' : '#2B2235'}">${lblText}</text>
             </g>
           `;
         }
@@ -15814,12 +16002,20 @@
         }
       }
 
-      // Also translate Pregnancy Week Dial labels
+      // Also translate Pregnancy Week Dial & Pregnancy Organs card labels
       add('Week');
       add('1st Trimester');
       add('2nd Trimester');
       add('3rd Trimester');
       add('Full Term');
+      add('Pregnancy Organs');
+      add('Tap a part to learn what it does');
+      add('Amniotic Sac');
+      for (const pCard of Object.values(PREGNANCY_ORGAN_CARD_META)) {
+        add(pCard.title);
+        add(pCard.subtitle);
+        add(pCard.details);
+      }
 
       for (const tp of NATURAL_CYCLES_SPLIT_TOPICS) {
         add(tp.label);
@@ -15904,7 +16100,7 @@
 
       const tlTarget = resolveMyBodyTranslateTarget(code);
 
-      const cacheKey = `fempowher_mybody_full_i18n_v512_${code}`;
+      const cacheKey = `fempowher_mybody_full_i18n_v513_${code}`;
       let loadedMap = {};
       if (MY_BODY_BUILTIN_UI_I18N[baseLang]) {
         Object.assign(loadedMap, MY_BODY_BUILTIN_UI_I18N[baseLang]);
@@ -16044,11 +16240,93 @@
       container.innerHTML = out;
     }
 
+    const PREGNANCY_ORGAN_CARD_META = {
+      placenta: {
+        title: 'Placenta',
+        subtitle: 'Nourishes and delivers oxygen to the baby.',
+        details: 'A temporary vascular organ that grows along the uterine wall during pregnancy. It passes oxygen and nutrients from your bloodstream to the baby through the umbilical cord and filters out waste products.'
+      },
+      umbilical_cord: {
+        title: 'Umbilical Cord',
+        subtitle: 'Connects the baby to the placenta.',
+        details: 'A flexible, coiled lifeline containing blood vessels that carry oxygen-rich blood and nutrients from the placenta to the baby and carry waste back to the placenta.'
+      },
+      water_sac: {
+        title: 'Amniotic Sac',
+        subtitle: 'Protective membrane surrounding the baby.',
+        details: 'A thin, strong double-layered membrane sac that forms around the developing embryo and fetus inside the uterus, holding the amniotic fluid safely inside until labor ("water breaking").'
+      },
+      amniotic_fluid: {
+        title: 'Amniotic Fluid',
+        subtitle: 'Warm cushioning fluid inside the sac.',
+        details: 'Clear, warm liquid inside the amniotic sac that cushions the baby from bumps, keeps a steady temperature, gives room to move and grow, and helps lungs and muscles develop.'
+      },
+      fetus_baby: {
+        title: 'Developing Baby',
+        subtitle: 'Grows week by week inside the uterus.',
+        details: 'Begins as a tiny embryo in the 1st trimester with an early beating heart, develops slender limbs and features in the 2nd trimester, and grows into a curled head-down full-term baby in the 3rd trimester.'
+      }
+    };
+
+    let expandedPregnancyOrganId = null;
+
+    function renderPregnancyOrganMiniSVG(compId) {
+      if (compId === 'placenta') {
+        return `<svg viewBox="0 0 36 36" class="w-7 h-7 shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="18" cy="18" rx="13" ry="8.5" fill="#F4A5BA" stroke="#9F133A" stroke-width="1.8" />
+          <path d="M9 18 Q18 13 27 18" stroke="#800F2F" stroke-width="1.5" stroke-linecap="round" />
+          <path d="M18 14 L18 25" stroke="#800F2F" stroke-width="1.6" stroke-linecap="round" />
+          <path d="M18 18 L12 22 M18 18 L24 22" stroke="#800F2F" stroke-width="1.2" stroke-linecap="round" />
+        </svg>`;
+      }
+      if (compId === 'umbilical_cord') {
+        return `<svg viewBox="0 0 36 36" class="w-7 h-7 shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 7 C4 14, 28 16, 12 24 C8 26, 16 30, 25 29" stroke="#E09F3E" stroke-width="5.2" stroke-linecap="round" />
+          <path d="M10 7 C4 14, 28 16, 12 24 C8 26, 16 30, 25 29" stroke="#FFF3D1" stroke-width="2.0" stroke-dasharray="4,3" stroke-linecap="round" />
+          <path d="M10 7 C4 14, 28 16, 12 24 C8 26, 16 30, 25 29" stroke="#2B2235" stroke-width="1.2" stroke-linecap="round" />
+        </svg>`;
+      }
+      if (compId === 'water_sac') {
+        return `<svg viewBox="0 0 36 36" class="w-7 h-7 shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="18" cy="18" rx="11.5" ry="13" fill="#FFFDF5" stroke="#E09F3E" stroke-width="2.2" />
+          <path d="M12 12 Q14 8 18 8" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" />
+          <ellipse cx="18" cy="18" rx="8.5" ry="10" fill="none" stroke="#F4A261" stroke-width="1.1" stroke-dasharray="3,2" />
+        </svg>`;
+      }
+      if (compId === 'amniotic_fluid') {
+        return `<svg viewBox="0 0 36 36" class="w-7 h-7 shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18 6 C18 6, 9 16, 9 22 A9 9 0 1 0 27 22 C27 16, 18 6, 18 6 Z" fill="#FFF3D1" stroke="#E09F3E" stroke-width="1.9" stroke-linejoin="round" />
+          <path d="M13 21 Q18 18 23 21" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round" />
+          <circle cx="14.5" cy="17" r="1.6" fill="#FFFFFF" />
+        </svg>`;
+      }
+      return `<svg viewBox="0 0 36 36" class="w-7 h-7 shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="18" cy="22" r="7.5" fill="#FFAD85" stroke="#2B2235" stroke-width="1.5" />
+        <path d="M22 16 C27 12, 26 5, 19 6 C13 7, 11 13, 14 16" fill="#FFAD85" stroke="#2B2235" stroke-width="1.5" stroke-linecap="round" />
+        <path d="M15 21 Q16.5 23 18 21 M19.5 21 Q21 23 22.5 21" stroke="#2B2235" stroke-width="1.2" stroke-linecap="round" />
+        <circle cx="15" cy="23.5" r="1.3" fill="#FF758F" fill-opacity="0.6" />
+        <circle cx="21.5" cy="23.5" r="1.3" fill="#FF758F" fill-opacity="0.6" />
+      </svg>`;
+    }
+
+    function togglePregnancyOrganCard(compId, ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      expandedPregnancyOrganId = expandedPregnancyOrganId === compId ? null : compId;
+      if (expandedPregnancyOrganId) {
+        if (!pregnancyComponentEnabled[compId]) pregnancyComponentEnabled[compId] = true;
+        selectedOrgan = compId;
+        syncControlsToSelected();
+        renderAnatomy();
+      } else {
+        renderPregnancyPills();
+      }
+    }
+    window.togglePregnancyOrganCard = togglePregnancyOrganCard;
+
     function renderPregnancyPills() {
       if (typeof syncPregnancyWeekDialUI === 'function') syncPregnancyWeekDialUI();
       const bubble = document.getElementById('PregnancyComponents1');
       const container = document.getElementById('pregnancy-pill-list');
-      const subtitle = document.getElementById('pregnancy-bubble-subtitle');
       const formatDContainer = document.getElementById('pregnancy-format-d-controls');
       if (!bubble || !container) return;
 
@@ -16059,14 +16337,6 @@
       }
 
       bubble.classList.remove('hidden');
-
-      if (subtitle) {
-        if (hasActivePreset(['actively_losing_pregnancy', 'pregnancy_loss', 'after_pregnancy_loss']) && !hasActivePreset(['pregnancy', 'first_trimester', 'second_trimester', 'third_trimester', 'second_pregnancy', 'pregnancy_after_loss'])) {
-          subtitle.textContent = trMyBodyPhrase('Pregnancy loss state active — click any stage, condition, or anatomy component to inspect or toggle:');
-        } else {
-          subtitle.textContent = trMyBodyPhrase('Synced with the top dial carousel! Click a trimester or check a condition here or in the carousel:');
-        }
-      }
 
       if (formatDContainer) {
         const isNaturalCyclesOnly = activeTopModeTab === 'natural_cycles';
@@ -16093,9 +16363,9 @@
             <button
               type="button"
               onclick="toggleAgeFilterById('${st.id}', event)"
-              class="flex-1 py-1 px-1.5 rounded-lg text-[10px] font-extrabold border transition ${
+              class="flex-1 py-1 px-1.5 rounded-lg text-[10px] font-extrabold border transition cursor-pointer ${
                 isAct
-                  ? 'bg-[#FEACEC] border-[#9F133A] text-[#2B2235] shadow-sm'
+                  ? 'bg-[#9F133A] border-[#9F133A] text-white shadow-sm'
                   : 'bg-white border-[#F3C8DA] text-[#6e5d78] hover:bg-[#FFF0F6]'
               }"
             >
@@ -16107,32 +16377,28 @@
         const compRowsHtml = comps.map(c => {
           const isAct = activeIds.has(c.id);
           return `
-            <label
-              onclick="toggleAgeFilterById('${c.id}', event); return false;"
-              class="flex items-start gap-2 px-2 py-1.5 rounded-xl border text-[11px] font-bold cursor-pointer transition ${
+            <button
+              type="button"
+              onclick="toggleAgeFilterById('${c.id}', event)"
+              class="w-full text-left flex items-center justify-between gap-2 px-2 py-1.5 rounded-xl border text-[10.5px] font-bold cursor-pointer transition ${
                 isAct
                   ? 'bg-[#FFE5EC] border-[#E11D48] text-[#9F133A] shadow-sm'
                   : 'bg-[#FFF9FC] border-[#F3C8DA] text-[#2B2235] hover:bg-[#FFF0F6]'
               }"
             >
-              <input
-                type="checkbox"
-                ${isAct ? 'checked' : ''}
-                readonly
-                class="mt-0.5 rounded text-[#E11D48] pointer-events-none shrink-0"
-              />
-              <span class="flex flex-col leading-tight">
-                <span>${trMyBodyPhrase(c.label)}</span>
-                <span class="text-[9.5px] font-semibold opacity-75">${trMyBodyPhrase(c.sub)}</span>
+              <span class="flex flex-col leading-tight min-w-0">
+                <span class="truncate">${trMyBodyPhrase(c.label)}</span>
+                <span class="text-[9px] font-semibold opacity-75 truncate">${trMyBodyPhrase(c.sub)}</span>
               </span>
-            </label>
+              <span class="text-[11px] font-black shrink-0">${isAct ? '✓' : '+'}</span>
+            </button>
           `;
         }).join('');
 
         const compSectionHtml = isNaturalCyclesOnly
           ? ''
           : `
-            <div>
+            <div class="pt-1 border-t border-[#F3C8DA]">
               <div class="text-[9.5px] font-extrabold uppercase tracking-wider text-[#9F133A] mb-1">${trMyBodyPhrase('Conditions / Complications')}</div>
               <div class="flex flex-col gap-1">${compRowsHtml}</div>
             </div>
@@ -16144,45 +16410,46 @@
             <div class="flex gap-1">${stagePillsHtml}</div>
           </div>
           ${compSectionHtml}
-          <div class="text-[9.5px] font-extrabold uppercase tracking-wider text-[#8A5A70] pt-1 border-t border-[#F3C8DA]">
-            ${trMyBodyPhrase('Pregnancy Anatomy Layers')}
-          </div>
         `;
       }
 
+      // Procedure-Tools-Style Accordion Cards for all 5 Pregnancy Organs (NO blue checkboxes!)
       let out = '';
       for (const id of PREGNANCY_COMPONENT_IDS) {
-        const def = ORGAN_DEFS[id];
-        const st = organState[id];
+        const meta = PREGNANCY_ORGAN_CARD_META[id];
+        if (!meta) continue;
+        const isOpen = expandedPregnancyOrganId === id;
         const isSel = selectedOrgan === id;
-        const isEnabled = !!pregnancyComponentEnabled[id];
         out += `
-          <div class="flex items-center gap-1.5">
-            <input
-              type="checkbox"
-              ${isEnabled ? 'checked' : ''}
-              onchange="togglePregnancyComponent('${id}', event)"
-              title="Show or hide ${trMyBodyPhrase(def.name)} on MyBodyImage1"
-              class="rounded text-[#CF366C] cursor-pointer shrink-0"
-            />
-            <button
-              type="button"
-              onclick="selectPregnancyComponent('${id}', event)"
-              class="flex-1 flex items-center justify-between px-3 py-2 rounded-xl text-xs font-semibold border transition text-left ${
-                isSel
-                  ? 'bg-pink-50 border-pink-500 text-pink-900 shadow-sm'
-                  : isEnabled
-                  ? 'border-[#F3C8DA] bg-[#FFF9FC] hover:bg-pink-50/50 text-[#2B2235]'
-                  : 'border-transparent bg-black/5 opacity-55 hover:opacity-85 text-[#6e5d78]'
-              }"
-            >
-              <span class="flex items-center gap-2 truncate">
-                <span class="w-3.5 h-3.5 rounded-full border border-black/30 shrink-0" style="background:${st.color}; opacity:${Math.min(1, st.opacity + 0.25)}"></span>
-                <span class="truncate">${trMyBodyPhrase(def.name)}</span>
-              </span>
-              ${!isEnabled ? `<span class="text-[11px] opacity-70 ml-1">${trMyBodyPhrase('Off')}</span>` : ''}
-            </button>
-          </div>
+          <button
+            type="button"
+            onclick="togglePregnancyOrganCard('${id}', event)"
+            class="w-full text-left rounded-xl border-2 p-1.5 transition cursor-pointer ${
+              isOpen || isSel
+                ? 'border-[#D81159] bg-[#FFF0F6] shadow-xs'
+                : 'border-[#E5DCE8] bg-white hover:bg-[#FFF9FC] hover:border-[#CF366C]'
+            }"
+          >
+            <div class="flex items-center gap-2">
+              <div class="w-8 h-8 rounded-lg border border-[#F3C8DA] bg-[#FFFBFD] flex items-center justify-center shrink-0">
+                ${renderPregnancyOrganMiniSVG(id)}
+              </div>
+              <div class="min-w-0 flex-1">
+                <div class="flex items-center justify-between gap-1">
+                  <span class="text-[11px] font-extrabold text-[#2B2235] leading-tight truncate">${trMyBodyPhrase(meta.title)}</span>
+                  <span class="text-[10px] font-black text-[#9F133A] shrink-0">${isOpen ? '▾' : '▸'}</span>
+                </div>
+                <p class="text-[9px] font-semibold text-[#6E5D78] leading-snug mt-0.5">${trMyBodyPhrase(meta.subtitle)}</p>
+              </div>
+            </div>
+            ${
+              isOpen
+                ? `<div class="mt-1.5 pt-1.5 border-t border-[#F3C8DA] text-[9.5px] font-bold text-[#4A3B52] leading-relaxed">
+                     ${trMyBodyPhrase(meta.details)}
+                   </div>`
+                : ''
+            }
+          </button>
         `;
       }
       container.innerHTML = out;
@@ -17093,6 +17360,11 @@
         removeAgeFilter(canonicalId);
       } else {
         const canonicalFound = findAgeButtonById(canonicalId) || found;
+        const trimesterIds = new Set(['first_trimester', 'second_trimester', 'third_trimester']);
+        if (trimesterIds.has(canonicalId)) {
+          // Mutually exclusive: selecting one trimester automatically deselects any other active trimester!
+          activeAgeFilters = activeAgeFilters.filter(f => !trimesterIds.has(f.id) && !trimesterIds.has(f.preset));
+        }
         if (canonicalId === 'ectopic_pregnancy') {
           const intrauterineIds = new Set(['pregnancy', 'first_trimester', 'second_trimester', 'third_trimester', 'second_pregnancy', 'pregnancy_after_loss']);
           activeAgeFilters = activeAgeFilters.filter(f => !intrauterineIds.has(f.id) && !intrauterineIds.has(f.preset));

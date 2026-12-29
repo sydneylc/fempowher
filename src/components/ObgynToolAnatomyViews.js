@@ -207,21 +207,21 @@ export function ClinicianBetweenLegsView({
         <g clip-path="url(#clin-viewport-clip)">
         <path d="M 16 184 Q 180 198 344 184 L 360 220 L 0 220 Z" fill="#F8E7F0" opacity="0.7" />
 
-        <!-- Unified, sleek, naturally proportioned Pelvis + Open Thighs extending off left & right edges (NO lumpy detached ovals, NO hands) -->
+        <!-- Unified, naturally full, proportional Pelvis + Open Thighs extending off left & right edges (NO lumpy detached ovals, NO hands) -->
         <path
-          d="M 104 20
-             L 256 20
-             C 258 34, 266 44, 286 44
-             L 382 32
-             L 382 128
-             L 272 138
-             C 250 140, 236 146, 224 156
-             Q 180 174 136 156
-             C 124 146, 110 140, 88 138
-             L -22 128
-             L -22 32
-             L 74 44
-             C 94 44, 102 34, 104 20 Z"
+          d="M 102 18
+             L 258 18
+             C 262 32, 272 38, 294 34
+             C 324 28, 354 22, 382 20
+             L 382 148
+             C 346 150, 304 150, 266 150
+             C 246 150, 234 154, 222 162
+             Q 180 178 138 162
+             C 126 154, 114 150, 94 150
+             C 56 150, 14 150, -22 148
+             L -22 20
+             C 6 22, 36 28, 66 34
+             C 88 38, 98 32, 102 18 Z"
           fill="url(#clin-pelvis-grad)"
           stroke="${ink}"
           stroke-width="1.65"
@@ -230,23 +230,23 @@ export function ClinicianBetweenLegsView({
 
         <!-- Soft natural thigh shading along left & right extended legs -->
         <path
-          d="M -22 32 L 74 44 C 94 44, 106 54, 114 78 C 122 104, 124 132, 116 146 C 106 141, 96 139, 88 138 L -22 128 Z"
+          d="M -22 20 C 6 22, 36 28, 66 34 C 88 38, 104 48, 114 76 C 122 104, 124 136, 116 152 C 106 150, 98 150, 94 150 C 56 150, 14 150, -22 148 Z"
           fill="url(#clin-thigh-l)"
           opacity="0.55"
         />
         <path
-          d="M 382 32 L 286 44 C 266 44, 254 54, 246 78 C 238 104, 236 132, 244 146 C 254 141, 264 139, 272 138 L 382 128 Z"
+          d="M 382 20 C 354 22, 324 28, 294 34 C 272 38, 256 48, 246 76 C 238 104, 236 136, 244 152 C 254 150, 262 150, 266 150 C 304 150, 346 150, 382 148 Z"
           fill="url(#clin-thigh-r)"
           opacity="0.55"
         />
 
         <!-- Subtle soft groin / inner-thigh crease lines (natural transition, NOT hard oval cutouts!) -->
-        <path d="M 106 52 C 118 78, 124 110, 122 146" fill="none" stroke="${skinDeep}" stroke-width="1.5" stroke-linecap="round" opacity="0.55" />
-        <path d="M 254 52 C 242 78, 236 110, 238 146" fill="none" stroke="${skinDeep}" stroke-width="1.5" stroke-linecap="round" opacity="0.55" />
+        <path d="M 104 48 C 118 76, 124 112, 122 152" fill="none" stroke="${skinDeep}" stroke-width="1.5" stroke-linecap="round" opacity="0.52" />
+        <path d="M 256 48 C 242 76, 236 112, 238 152" fill="none" stroke="${skinDeep}" stroke-width="1.5" stroke-linecap="round" opacity="0.52" />
 
-        <!-- Gentle top-of-thigh highlights following the sleek angled thighs off-frame -->
-        <path d="M -14 48 L 82 56" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.22" />
-        <path d="M 374 48 L 278 56" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.22" />
+        <!-- Gentle top-of-thigh highlights following the angled thighs off-frame -->
+        <path d="M -14 40 C 22 42, 56 46, 82 54" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.22" />
+        <path d="M 374 40 C 338 42, 304 46, 278 54" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.22" />
 
         <!-- Subtle soft clinic drape fold across upper waist/belly -->
         <path
@@ -723,25 +723,25 @@ export function SideAnatomyCrossSectionView({
           )
         ),
 
-        // 1. Sleek Raised Bent Thigh Silhouette continuing cleanly off the top edge of the frame
+        // 1. Natural Raised Bent Thigh Silhouette continuing cleanly off the top edge of the frame
         h(
           'g',
           { opacity: 0.88 },
           h('path', {
-            d: 'M 294 68 L 434 -18 L 552 -18 L 398 196 Z',
+            d: 'M 284 68 L 418 -18 L 570 -18 L 400 206 Z',
             fill: 'url(#side-skin-grad)',
             stroke: 'none'
           }),
           // Continuous anterior & posterior thigh contour outlines extending off the top edge
           h('path', {
-            d: 'M 296 66 L 434 -18',
+            d: 'M 286 66 L 418 -18',
             fill: 'none',
             stroke: ink,
             strokeWidth: 1.5,
             strokeLinecap: 'round'
           }),
           h('path', {
-            d: 'M 398 194 L 552 -18',
+            d: 'M 400 204 L 570 -18',
             fill: 'none',
             stroke: ink,
             strokeWidth: 1.5,

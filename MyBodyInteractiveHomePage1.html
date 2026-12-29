@@ -778,11 +778,50 @@
           </div>
         </div>
 
-        <!-- 3. Floating Top-Left Overlay Stack: OrganButtons1 (Dropdown of 14 Organs over the map) + Selected Organ Info Card Underneath (Always pinned top-left, never overlaps BigScreenButton1, and keeps generous gap between ORGAN BUTTONS ▼ and Expand ⇥ at every screen width!) -->
+        <!-- 3. Floating Top-Left Overlay Stack: Pregnancy Week Dial (when pregnancy/loss active) + OrganButtons1 + Selected Organ Info Card Underneath -->
         <div
           id="OrganButtonsColumn1"
           class="absolute top-3 left-3 sm:top-3.5 sm:left-3.5 z-30 w-[228px] sm:w-[252px] max-w-[calc(100%-70px)] flex flex-col gap-2 transition-all duration-200"
         >
+          <!-- Pregnancy Week Dial (Appears automatically above Organs whenever ANY pregnancy or pregnancy-loss filter is active!) -->
+          <div
+            id="PregnancyWeekDialCard1"
+            data-piece-name="PregnancyWeekDialCard1"
+            class="hidden w-full bg-white/95 backdrop-blur-xs border-2 border-[#CF366C] rounded-2xl px-3 py-2 shadow-md space-y-1.5 transition-all duration-200"
+          >
+            <div class="flex items-center justify-between gap-1.5">
+              <div class="flex items-center gap-1.5 min-w-0">
+                <span class="w-2.5 h-2.5 rounded-full bg-[#D81159] shrink-0"></span>
+                <span id="pregnancy-week-dial-label" class="text-[11px] font-black text-[#9F133A] truncate">
+                  Week 36
+                </span>
+              </div>
+              <span id="pregnancy-week-trimester-badge" class="px-1.5 py-0.5 rounded-full bg-[#FFF0F6] border border-[#FEACEC] text-[9px] font-extrabold text-[#9F133A] whitespace-nowrap shrink-0">
+                3rd Trimester
+              </span>
+            </div>
+            <input
+              type="range"
+              id="pregnancy-week-dial-slider"
+              min="2"
+              max="42"
+              step="2"
+              value="36"
+              oninput="handlePregnancyWeekDialInput(this.value)"
+              class="w-full accent-[#D81159] cursor-pointer h-1.5 block"
+              aria-label="Pregnancy week selector from 2 to 42 weeks"
+            />
+            <div class="flex items-center justify-between text-[8.5px] font-extrabold text-[#6E5D78] select-none px-0.5">
+              <button type="button" onclick="handlePregnancyWeekDialInput(2)" class="hover:text-[#9F133A] cursor-pointer">2w</button>
+              <button type="button" onclick="handlePregnancyWeekDialInput(8)" class="hover:text-[#9F133A] cursor-pointer">8w</button>
+              <button type="button" onclick="handlePregnancyWeekDialInput(14)" class="hover:text-[#9F133A] cursor-pointer">14w</button>
+              <button type="button" onclick="handlePregnancyWeekDialInput(20)" class="hover:text-[#9F133A] cursor-pointer">20w</button>
+              <button type="button" onclick="handlePregnancyWeekDialInput(28)" class="hover:text-[#9F133A] cursor-pointer">28w</button>
+              <button type="button" onclick="handlePregnancyWeekDialInput(36)" class="hover:text-[#9F133A] cursor-pointer">36w</button>
+              <button type="button" onclick="handlePregnancyWeekDialInput(42)" class="hover:text-[#9F133A] cursor-pointer">42w</button>
+            </div>
+          </div>
+
           <!-- Top Box: OrganButtons1 Header + Collapsible Dropdown that Partially Covers Map When Open & Auto-Closes When Interacting With Map -->
           <div
             id="OrganButtons1"
@@ -1896,6 +1935,89 @@
     let currentPreset = "baseline";
     let animFrameId = null;
 
+    // Interactive Pregnancy Week Dial state (2 to 42 weeks in steps of 2)
+    let currentPregnancyWeek = 36;
+    let pregnancyWeekManualOverride = false;
+
+    function isPregnancyWeekDialVisible() {
+      return hasActivePreset(PREGNANCY_PRESET_NAMES);
+    }
+
+    function getDefaultWeekForActivePregnancyFilters() {
+      if (hasActivePreset(['birth', 'vaginal_birth', 'c_section', 'still_birth', 'dropping_of_baby', 'water_breaking', 'early_labor', 'active_labor', 'transition_stage_labor', 'labor_cervical_dilation', 'placenta_delivery', 'shoulder_dystocia', 'postpartum_hemorrhage', 'breech_birth', 'obstructed_labor', 'labor_induction', 'onset_of_contractions'])) {
+        return 40;
+      }
+      if (hasActivePreset('braxton_hicks')) return 34;
+      if (hasActivePreset('third_trimester')) return 36;
+      if (hasActivePreset('second_trimester')) return 20;
+      if (hasActivePreset('first_trimester')) return 8;
+      if (hasActivePreset('ectopic_pregnancy')) return 8;
+      if (hasActivePreset(['actively_losing_pregnancy', 'pregnancy_loss', 'after_pregnancy_loss'])) return 10;
+      return 36;
+    }
+
+    function getTrimesterLabelForWeek(wk) {
+      const w = Number(wk) || 8;
+      if (w <= 12) return '1st Trimester';
+      if (w <= 26) return '2nd Trimester';
+      if (w >= 38) return 'Full Term';
+      return '3rd Trimester';
+    }
+
+    function computeWeekDrivenOrganOverrides(wk) {
+      const w = Math.max(2, Math.min(42, Number(wk) || 8));
+      const t = (w - 2) / 40; // 0.0 at week 2 -> 1.0 at week 42
+      const utScaleX = 1.04 + 0.50 * Math.pow(t, 0.78);
+      const utScaleY = 1.03 + 0.49 * Math.pow(t, 0.78);
+      const utMorph = Math.round(8 + 86 * Math.pow(t, 0.80));
+      const utDy = Math.round(-2 + 12 * t);
+      const breastScale = 1.04 + 0.16 * t;
+      const breastMorph = Math.round(12 + 48 * t);
+      const cervixScaleX = w >= 38 ? 1.18 : 1.0 + 0.10 * t;
+      const cervixMorph = w >= 38 ? 45 : Math.round(10 + 25 * t);
+      return {
+        uterus:         { scaleX: utScaleX, scaleY: utScaleY, morph: utMorph, dx: 0, dy: utDy },
+        endometrium:    { scaleX: utScaleX, scaleY: utScaleY, morph: Math.min(92, utMorph + 6), dx: 0, dy: utDy },
+        breasts:        { scaleX: breastScale, scaleY: breastScale, morph: breastMorph, dx: 0, dy: -2 },
+        mammary_glands: { scaleX: breastScale * 0.98, scaleY: breastScale * 0.98, morph: breastMorph, dx: 0, dy: -2 },
+        cervix:         { scaleX: cervixScaleX, scaleY: 0.96 - 0.08 * t, morph: cervixMorph, dx: 0, dy: 0 },
+        fetus_baby:     { scaleX: 1.0, scaleY: 1.0, morph: Math.round(10 + 82 * t), dx: 0, dy: 0 }
+      };
+    }
+
+    function syncPregnancyWeekDialUI() {
+      const card = document.getElementById('PregnancyWeekDialCard1');
+      if (!card) return;
+      const show = isPregnancyWeekDialVisible();
+      card.classList.toggle('hidden', !show);
+      if (!show) return;
+
+      const slider = document.getElementById('pregnancy-week-dial-slider');
+      const lbl = document.getElementById('pregnancy-week-dial-label');
+      const badge = document.getElementById('pregnancy-week-trimester-badge');
+      const wk = Math.max(2, Math.min(42, Math.round((Number(currentPregnancyWeek) || 8) / 2) * 2));
+      if (slider && Number(slider.value) !== wk) slider.value = wk;
+      if (lbl) lbl.textContent = `${trMyBodyPhrase('Week')} ${wk}`;
+      if (badge) badge.textContent = trMyBodyPhrase(getTrimesterLabelForWeek(wk));
+    }
+
+    function handlePregnancyWeekDialInput(weekVal) {
+      const snapped = Math.max(2, Math.min(42, Math.round((Number(weekVal) || 2) / 2) * 2));
+      currentPregnancyWeek = snapped;
+      pregnancyWeekManualOverride = true;
+      // Ensure developing baby / sac are visible as user scrubs weeks (even if inspecting a loss stage)
+      if (isPregnancyContextActive()) {
+        pregnancyComponentEnabled.water_sac = true;
+        pregnancyComponentEnabled.amniotic_fluid = true;
+        pregnancyComponentEnabled.placenta = true;
+        pregnancyComponentEnabled.umbilical_cord = snapped >= 6;
+        pregnancyComponentEnabled.fetus_baby = true;
+      }
+      syncPregnancyWeekDialUI();
+      applyCombinedAgeFilters({ preserveManualWeek: true, instant: true });
+    }
+    window.handlePregnancyWeekDialInput = handlePregnancyWeekDialInput;
+
     function isConceptionContextActive() {
       return hasActivePreset(CONCEPTION_PRESET_NAMES);
     }
@@ -2930,7 +3052,7 @@
     }
 
     // Combine all active filters in InteractiveActiveBodyFilters1 and apply them together to MyBodyImage1
-    function applyCombinedAgeFilters() {
+    function applyCombinedAgeFilters(opts = {}) {
       const base = createDefaultState();
       const targetState = {};
       for (const id of Object.keys(ORGAN_DEFS)) {
@@ -2939,6 +3061,13 @@
           color: organState[id].color,
           opacity: organState[id].opacity
         };
+      }
+
+      if (!opts.preserveManualWeek) {
+        pregnancyWeekManualOverride = false;
+        if (isPregnancyWeekDialVisible()) {
+          currentPregnancyWeek = getDefaultWeekForActivePregnancyFilters();
+        }
       }
 
       if (activeAgeFilters.length === 0) {
@@ -2951,7 +3080,16 @@
           const overrides = PRESETS[f.preset] || {};
           for (const [organId, patch] of Object.entries(overrides)) {
             if (!targetState[organId]) continue;
-            // Combine scale/morph/offset deltas or apply explicit preset target values so multiple organs & states combine smoothly
+            for (const [k, val] of Object.entries(patch)) {
+              targetState[organId][k] = val;
+            }
+          }
+        }
+        // When user scrubs the Pregnancy Week Dial (2..42w), drive week-by-week uterine, breast & fetal growth!
+        if (pregnancyWeekManualOverride && isPregnancyWeekDialVisible()) {
+          const wkOverrides = computeWeekDrivenOrganOverrides(currentPregnancyWeek);
+          for (const [organId, patch] of Object.entries(wkOverrides)) {
+            if (!targetState[organId]) continue;
             for (const [k, val] of Object.entries(patch)) {
               targetState[organId][k] = val;
             }
@@ -2963,11 +3101,31 @@
         activeAgeButtonLabel = activeAgeFilters.map(f => f.label).join(' + ');
       }
 
-      syncPregnancyComponentsForActiveFilters();
+      if (!opts.preserveManualWeek) {
+        syncPregnancyComponentsForActiveFilters();
+      }
       syncConceptionComponentsForActiveFilters();
       syncTopModeTabUI();
+      syncPregnancyWeekDialUI();
 
-      animateToTargetOrganState(targetState);
+      if (opts.instant) {
+        if (animFrameId) {
+          cancelAnimationFrame(animFrameId);
+          animFrameId = null;
+        }
+        for (const id of Object.keys(ORGAN_DEFS)) {
+          organState[id].scaleX = targetState[id].scaleX;
+          organState[id].scaleY = targetState[id].scaleY;
+          organState[id].morph  = targetState[id].morph;
+          organState[id].dx     = targetState[id].dx;
+          organState[id].dy     = targetState[id].dy;
+          organState[id].rot    = targetState[id].rot;
+        }
+        renderAnatomy();
+        syncControlsToSelected();
+      } else {
+        animateToTargetOrganState(targetState);
+      }
     }
 
     // =========================================================================
@@ -3026,173 +3184,347 @@
       return `translate(${st.dx.toFixed(1)}, ${st.dy.toFixed(1)}) translate(${pivotX}, ${pivotY}) rotate(${st.rot.toFixed(1)}) scale(${st.scaleX.toFixed(3)}, ${st.scaleY.toFixed(3)}) translate(${-pivotX}, ${-pivotY})`;
     }
 
-    // Helper: generate the curled-up sleeping cartoon baby character (NO blue background, NO flower)
-    function buildCurledBabySVG(cx, cy, sizeScale = 1.0, isDamagedOrStill = false) {
-      const skinCol = organState.fetus_baby?.color || '#FFAD85';
-      const rimCol  = ORGAN_DEFS.fetus_baby?.rimColor || '#E07A5F';
-      const inkCol  = '#2B2235';
-      const op      = organState.fetus_baby?.opacity ?? 0.92;
-      const cheekCol = isDamagedOrStill ? '#E5989B' : '#FF758F';
+    // Helper A: 1st Trimester (Weeks 2-12) adorable soft-pink translucent tiny embryo with cute little red heart
+    // (inspired by the right-side pinkish tiny embryo in Sydney's reference art, scaling smoothly from week 2 to week 12!)
+    function buildFirstTrimesterEmbryoSVG(cx, cy, weekNum = 8, isDamagedOrStill = false) {
+      const w = Math.max(2, Math.min(12, Number(weekNum) || 8));
+      const t = (w - 2) / 10; // 0.0 at week 2 -> 1.0 at week 12
+      const scale = 0.42 + t * 0.88; // grows clearly every 2 weeks (2, 4, 6, 8, 10, 12)
+      const bodyFill = isDamagedOrStill ? '#F2B8C2' : '#FFA6B4';
+      const bodyLight = isDamagedOrStill ? '#FCE3E8' : '#FFD6DD';
+      const bodyRim = isDamagedOrStill ? '#C97B8A' : '#F27C92';
+      const heartCol = isDamagedOrStill ? '#B96B78' : '#E63946';
+      const eyeCol = '#5E3947';
+      const uid = `emb1_${w}`;
 
-      // The baby is drawn centered around (0, 0) in local coordinates (~92px wide x 96px tall) and then scaled by sizeScale around (cx, cy)
+      // Week 2: earliest tiny glowing implantation blastocyst / embryonic disc
+      if (w <= 2) {
+        return `
+          <g transform="translate(${cx.toFixed(1)}, ${cy.toFixed(1)})">
+            <circle cx="0" cy="0" r="14" fill="#FFE5EC" fill-opacity="0.72" stroke="#F497AC" stroke-width="1.6" stroke-dasharray="3,2" />
+            <circle cx="0" cy="0" r="8.5" fill="${bodyFill}" stroke="${bodyRim}" stroke-width="1.5" />
+            <circle cx="-2.2" cy="-2.2" r="2.8" fill="#FFFFFF" fill-opacity="0.75" />
+            <circle cx="2" cy="1.5" r="2.2" fill="${heartCol}" fill-opacity="0.7" />
+          </g>
+        `;
+      }
+
+      // Weeks 4-12: Iconic soft-pink curved C-shaped embryo with rounded head dome, tiny dark eye,
+      // cute bright-red little heart on the chest, and emerging tiny limb buds (tail recedes by weeks 10-12!)
+      const showLimbs = w >= 6;
+      const showTail = w <= 10;
+      const tailLen = w <= 6 ? 1.0 : w <= 8 ? 0.72 : 0.35;
+
       return `
-        <g transform="translate(${cx.toFixed(1)}, ${cy.toFixed(1)}) scale(${sizeScale.toFixed(3)})">
-          <!-- Soft warm glow behind baby (no blue background!) -->
-          <ellipse cx="0" cy="4" rx="44" ry="46" fill="#FFE5D9" fill-opacity="0.32" />
+        <g transform="translate(${cx.toFixed(1)}, ${cy.toFixed(1)}) scale(${scale.toFixed(3)})">
+          <defs>
+            <radialGradient id="${uid}-pink" cx="42%" cy="34%" r="68%">
+              <stop offset="0%" stop-color="${bodyLight}" />
+              <stop offset="58%" stop-color="${bodyFill}" />
+              <stop offset="100%" stop-color="${bodyRim}" />
+            </radialGradient>
+          </defs>
 
-          <!-- Curled Back, Torso & Bottom (fetal position C-curve on right/bottom) -->
+          <!-- Soft warm translucent watercolor halo behind the pinkish embryo -->
+          <ellipse cx="0" cy="2" rx="34" ry="36" fill="#FFE5EC" fill-opacity="0.42" />
+
+          <!-- Curled C-shaped soft translucent pink embryo silhouette (matching right-side reference!) -->
           <path
-            d="M 16 -6
-               C 38 2, 42 28, 26 42
-               C 10 54, -18 52, -28 36
-               C -34 26, -26 10, -10 8
-               C 2 6, 8 -4, 16 -6 Z"
-            fill="${skinCol}"
-            fill-opacity="${op}"
-            stroke="${rimCol}"
-            stroke-width="3.2"
+            d="M -10 -24
+               C -2 -33, 18 -31, 25 -18
+               C 32 -4, 32 16, 20 27
+               C 10 35, -8 36, -18 28
+               ${
+                 showTail
+                   ? `C ${(-25 - 4 * tailLen).toFixed(1)} ${(23 + 2 * tailLen).toFixed(1)}, ${(-27 - 3 * tailLen).toFixed(1)} ${(16 - 2 * tailLen).toFixed(1)}, ${(-18 - 2 * tailLen).toFixed(1)} 16
+                      C -12 16, -6 21, 0 18`
+                   : `C -20 22, -16 14, -4 14`
+               }
+               C 3 14, 6 9, 4 3
+               C 2 -3, -5 -6, -8 -2
+               C -13 4, -22 3, -24 -5
+               C -26 -14, -18 -20, -10 -24 Z"
+            fill="url(#${uid}-pink)"
+            stroke="${bodyRim}"
+            stroke-width="2.0"
             stroke-linejoin="round"
           />
-          <path
-            d="M 16 -6
-               C 38 2, 42 28, 26 42
-               C 10 54, -18 52, -28 36
-               C -34 26, -26 10, -10 8"
-            fill="none"
-            stroke="${inkCol}"
-            stroke-width="2.3"
-            stroke-linecap="round"
-            filter="url(#loose-pencil)"
-          />
 
-          <!-- Tucked-up Back Leg & Little Foot with Toes (left side) -->
-          <path
-            d="M -22 26
-               C -36 16, -36 -2, -22 -4
-               C -12 -5, -6 6, -10 18"
-            fill="${skinCol}"
-            stroke="${inkCol}"
-            stroke-width="2.1"
-            stroke-linecap="round"
-          />
-          <!-- Little Foot 1 (back foot) -->
-          <path
-            d="M -32 10
-               C -40 8, -42 18, -35 22
-               C -30 25, -24 20, -26 14 Z"
-            fill="${skinCol}"
-            stroke="${inkCol}"
-            stroke-width="2.0"
-          />
-          <circle cx="-40" cy="11" r="2.1" fill="${skinCol}" stroke="${inkCol}" stroke-width="1.4" />
-          <circle cx="-41" cy="15" r="1.9" fill="${skinCol}" stroke="${inkCol}" stroke-width="1.4" />
-          <circle cx="-40" cy="19" r="1.7" fill="${skinCol}" stroke="${inkCol}" stroke-width="1.4" />
+          <!-- Soft pearlescent watercolor highlights along the forehead and curled back -->
+          <path d="M -10 -22 C -2 -26, 8 -24, 14 -16" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-opacity="0.62" />
+          <path d="M 22 -8 C 26 4, 24 16, 15 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-opacity="0.52" />
 
-          <!-- Tucked-up Front Knee, Thigh & Little Foot with Toes (curled tight against belly) -->
-          <path
-            d="M -14 38
-               C -28 30, -28 4, -12 2
-               C 0 1, 4 16, -4 30"
-            fill="${skinCol}"
-            stroke="${rimCol}"
-            stroke-width="2.8"
-          />
-          <path
-            d="M -14 38
-               C -28 30, -28 4, -12 2
-               C 0 1, 2 14, -4 26"
-            fill="none"
-            stroke="${inkCol}"
-            stroke-width="2.2"
-            stroke-linecap="round"
-          />
-          <!-- Little Foot 2 (front foot sole & toes) -->
-          <path
-            d="M -25 16
-               C -33 14, -35 26, -27 30
-               C -21 32, -16 26, -19 19 Z"
-            fill="${skinCol}"
-            stroke="${inkCol}"
-            stroke-width="2.1"
-          />
-          <circle cx="-32" cy="16" r="2.2" fill="${skinCol}" stroke="${inkCol}" stroke-width="1.4" />
-          <circle cx="-34" cy="20" r="2.0" fill="${skinCol}" stroke="${inkCol}" stroke-width="1.4" />
-          <circle cx="-34" cy="24" r="1.8" fill="${skinCol}" stroke="${inkCol}" stroke-width="1.4" />
-          <circle cx="-32" cy="28" r="1.6" fill="${skinCol}" stroke="${inkCol}" stroke-width="1.4" />
+          <!-- Tiny dark oval eye dot on curled embryo head -->
+          <ellipse cx="-11.5" cy="-11.5" rx="2.7" ry="1.8" transform="rotate(-16 -11.5 -11.5)" fill="${eyeCol}" />
 
-          <!-- Baby Head (tilted gently forward, curled in fetal posture) -->
-          <path
-            d="M -6 -38
-               C 14 -42, 32 -28, 30 -8
-               C 28 8, 12 16, -4 12
-               C -18 8, -24 -8, -18 -24
-               C -15 -32, -11 -37, -6 -38 Z"
-            fill="${skinCol}"
-            fill-opacity="${op}"
-            stroke="${rimCol}"
-            stroke-width="3.0"
-          />
-          <path
-            d="M -6 -38
-               C 14 -42, 32 -28, 30 -8
-               C 28 8, 12 16, -4 12
-               C -18 8, -24 -8, -18 -24
-               C -15 -32, -11 -37, -6 -38 Z"
-            fill="none"
-            stroke="${inkCol}"
-            stroke-width="2.3"
-            stroke-linecap="round"
-            filter="url(#loose-pencil)"
-          />
+          <!-- Cute emerging tiny arm & leg buds (Weeks 6-12) -->
+          ${
+            showLimbs
+              ? `
+            <path d="M 2 2 C -4 2, -10 5, -13 9 C -15 11.5, -11.5 14, -8.5 12 C -5 10, 0 8, 4 7" fill="${bodyFill}" stroke="${bodyRim}" stroke-width="1.5" stroke-linecap="round" />
+            <path d="M 6 20 C -2 20, -10 23, -14 27 C -16 29.5, -12.5 32, -9 30 C -4 27, 2 25, 8 24" fill="${bodyFill}" stroke="${bodyRim}" stroke-width="1.5" stroke-linecap="round" />
+          `
+              : ''
+          }
 
-          <!-- Cute Baby Ear (right side of head) -->
-          <path
-            d="M 28 -14
-               C 35 -15, 36 -4, 29 -2"
-            fill="${skinCol}"
-            stroke="${inkCol}"
-            stroke-width="2.1"
-            stroke-linecap="round"
-          />
+          <!-- Cute Little Bright Red Heart visible inside chest! -->
+          <g transform="translate(8.5, 1.5) rotate(-8)">
+            <path
+              d="M 0 6.2
+                 C -1.2 4.8, -6.4 1.6, -6.4 -2.0
+                 C -6.4 -4.6, -4.4 -6.4, -2.0 -6.4
+                 C -0.6 -6.4, 0 -5.4, 0 -4.5
+                 C 0 -5.4, 0.6 -6.4, 2.0 -6.4
+                 C 4.4 -6.4, 6.4 -4.6, 6.4 -2.0
+                 C 6.4 1.6, 1.2 4.8, 0 6.2 Z"
+              fill="${heartCol}"
+              stroke="#B51730"
+              stroke-width="0.9"
+            />
+            <ellipse cx="-2.2" cy="-3.2" rx="1.4" ry="0.9" transform="rotate(-25 -2.2 -3.2)" fill="#FFFFFF" fill-opacity="0.58" />
+          </g>
+        </g>
+      `;
+    }
 
-          <!-- Glossy White Cartoon Shine on Forehead & Hip (matching reference baby art!) -->
-          <path d="M -12 -28 Q -16 -18 -13 -10" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" stroke-opacity="0.88" />
-          <path d="M -20 18 Q -22 28 -16 35" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-opacity="0.82" />
-          <path d="M 4 42 Q 14 43 22 36" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-opacity="0.82" />
+    // Helper B: Realistic Curled-Up Fetal Position Sleeping Cartoon Baby Character!
+    // Uses the exact adorable FemPowHer baby character (sweet sleeping eyes, rosy cheeks, glossy highlights,
+    // soft outlines) in the realistic head-down curled fetal posture (head tucked below, curved back on right,
+    // arms folded in front of chest/chin, knees & little feet tucked up high!).
+    // - 3rd Trimester (chubbiness ~ 0.85..1.0): full cute chubby baby head-down filling the uterus!
+    // - 2nd Trimester (chubbiness ~ 0.05..0.35): same exact curled baby ~30% smaller & noticeably skinnier!
+    function buildCurledBabySVG(cx, cy, sizeScale = 1.0, isDamagedOrStill = false, opts = {}) {
+      const skinCol  = organState.fetus_baby?.color || '#FFAD85';
+      const rimCol   = ORGAN_DEFS.fetus_baby?.rimColor || '#E07A5F';
+      const inkCol   = '#2B2235';
+      const op       = organState.fetus_baby?.opacity ?? 0.94;
+      const cheekCol = isDamagedOrStill ? '#E5989B' : '#FF758F';
 
-          <!-- Sleeping Closed Eyes, Soft Brows, Tiny Button Nose & Gentle Smile -->
-          <path d="M -11 -18 Q -6 -21 -1 -18" fill="none" stroke="${inkCol}" stroke-width="1.8" stroke-linecap="round" />
-          <path d="M 8 -18 Q 13 -21 18 -18" fill="none" stroke="${inkCol}" stroke-width="1.8" stroke-linecap="round" />
-          <path d="M -11 -11 Q -6 -7 -1 -11" fill="none" stroke="${inkCol}" stroke-width="2.1" stroke-linecap="round" />
-          <path d="M 8 -11 Q 13 -7 18 -11" fill="none" stroke="${inkCol}" stroke-width="2.1" stroke-linecap="round" />
-          <!-- Soft Rosy Cheeks -->
-          <ellipse cx="-10" cy="-5" rx="4.8" ry="2.8" fill="${cheekCol}" fill-opacity="0.48" />
-          <ellipse cx="16" cy="-5" rx="4.8" ry="2.8" fill="${cheekCol}" fill-opacity="0.48" />
-          <!-- Tiny Nose & Peaceful Curled Mouth -->
-          <path d="M 2 -7 Q 4 -5 6 -7" fill="none" stroke="${inkCol}" stroke-width="1.8" stroke-linecap="round" />
-          <path d="M -1 -1 Q 4 3 9 -1" fill="none" stroke="${inkCol}" stroke-width="1.9" stroke-linecap="round" />
+      // chubbiness: 0.0 = slender/skinnier 2nd trimester baby, 1.0 = adorable chubby 3rd trimester baby
+      const chubby = Math.max(0, Math.min(1, Number(opts.chubbiness ?? 1.0)));
+      const rotDeg = Number(opts.rotDeg ?? 0) || 0;
 
-          <!-- Curled Arm & Tiny Tucked Hand Resting Under Chin (NO flower!) -->
-          <path
-            d="M 18 8
-               C 16 20, -2 20, -6 8
-               C -9 0, -6 -8, 0 -6"
-            fill="${skinCol}"
-            stroke="${rimCol}"
-            stroke-width="2.4"
-          />
-          <path
-            d="M 18 8
-               C 16 20, -2 20, -6 8
-               C -9 0, -6 -8, 0 -6"
-            fill="none"
-            stroke="${inkCol}"
-            stroke-width="2.1"
-            stroke-linecap="round"
-          />
-          <!-- Tiny Curled Fist Under Chin -->
-          <circle cx="1" cy="2" r="5.5" fill="${skinCol}" stroke="${inkCol}" stroke-width="2.0" />
-          <path d="M -1 0 Q 1 2 3 0" fill="none" stroke="${inkCol}" stroke-width="1.5" stroke-linecap="round" />
+      // Subtle anatomical body fullness scaling (slimmer torso/limbs in 2nd trimester, chubby in 3rd!)
+      const bodyW = 0.78 + chubby * 0.24; // 0.78 (skinnier) -> 1.02 (chubby)
+      const limbW = 0.76 + chubby * 0.26;
+      const cheekR = 3.2 + chubby * 1.9;
+      const headScale = 1.06 - chubby * 0.06; // slightly larger head-to-body ratio in 2nd trimester!
+
+      // Drawn in realistic curled-up HEAD-DOWN fetal position centered around (0, 0) (~86px x 104px):
+      // - Head tucked comfortably downward (y ≈ +22..+44) facing left-downward toward cervix
+      // - Curved back sweeping smoothly up the right side (x ≈ +14..+32, y ≈ +14..-36)
+      // - Rounded bottom/hip tucked at upper-right (y ≈ -34)
+      // - Curled thighs, knees & two tiny feet tucked up high on upper-left (x ≈ -28..+8, y ≈ -44..-10)
+      // - Folded chubby arms & tiny hands tucked cozily near chin & chest (x ≈ -24..+6, y ≈ -6..+16)
+      return `
+        <g transform="translate(${cx.toFixed(1)}, ${cy.toFixed(1)}) rotate(${rotDeg.toFixed(1)}) scale(${sizeScale.toFixed(3)})">
+          <!-- Soft warm glow behind baby -->
+          <ellipse cx="0" cy="0" rx="${(38 * bodyW + 6).toFixed(1)}" ry="48" fill="#FFE5D9" fill-opacity="0.30" />
+
+          <!-- 1. Tucked-Up Back Leg & Little Foot (upper-left, behind front leg) -->
+          <g transform="scale(${limbW.toFixed(3)}, 1)">
+            <path
+              d="M 8 -34
+                 C -4 -44, -22 -42, -26 -30
+                 C -29 -22, -20 -14, -8 -18"
+              fill="${skinCol}"
+              fill-opacity="${op}"
+              stroke="${inkCol}"
+              stroke-width="2.0"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <!-- Back Foot & Tiny Toes tucked near top fundus -->
+            <path
+              d="M -22 -36
+                 C -30 -44, -22 -52, -14 -48
+                 C -9 -45, -11 -37, -18 -34 Z"
+              fill="${skinCol}"
+              stroke="${inkCol}"
+              stroke-width="1.9"
+            />
+            <circle cx="-23" cy="-47" r="1.9" fill="${skinCol}" stroke="${inkCol}" stroke-width="1.2" />
+            <circle cx="-19" cy="-49" r="1.8" fill="${skinCol}" stroke="${inkCol}" stroke-width="1.2" />
+            <circle cx="-15" cy="-49" r="1.6" fill="${skinCol}" stroke="${inkCol}" stroke-width="1.2" />
+          </g>
+
+          <!-- 2. Curved Back, Torso & Rounded Bottom (sweeping smoothly up the right side in fetal C-curve!) -->
+          <g transform="scale(${bodyW.toFixed(3)}, 1)">
+            <path
+              d="M 6 14
+                 C 24 10, 34 -8, 30 -28
+                 C 26 -42, 10 -46, -4 -36
+                 C -12 -30, -10 -16, -2 -10
+                 C 4 -5, 4 4, -2 12 Z"
+              fill="${skinCol}"
+              fill-opacity="${op}"
+              stroke="${rimCol}"
+              stroke-width="3.0"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M 8 13
+                 C 24 9, 34 -8, 30 -28
+                 C 26 -42, 10 -46, -4 -36"
+              fill="none"
+              stroke="${inkCol}"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              filter="url(#loose-pencil)"
+            />
+            <!-- Glossy warm cartoon shine along the curved back & hip -->
+            <path d="M 23 -24 C 25 -12, 23 -1, 16 7" fill="none" stroke="#FFFFFF" stroke-width="3.1" stroke-linecap="round" stroke-opacity="0.78" />
+          </g>
+
+          <!-- 3. Curled Front Thigh, Bent Knee & Little Foot with Toes (tucked snugly up against belly!) -->
+          <g transform="scale(${limbW.toFixed(3)}, 1)">
+            <path
+              d="M 10 -24
+                 C -4 -34, -26 -30, -24 -16
+                 C -22 -6, -8 -4, 4 -10"
+              fill="${skinCol}"
+              fill-opacity="${op}"
+              stroke="${rimCol}"
+              stroke-width="2.6"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M 10 -24
+                 C -4 -34, -26 -30, -24 -16
+                 C -22 -6, -8 -4, 2 -9"
+              fill="none"
+              stroke="${inkCol}"
+              stroke-width="2.1"
+              stroke-linecap="round"
+            />
+            <!-- Front Shin & Tucked Little Foot pointing upward toward top of womb -->
+            <path
+              d="M -21 -18
+                 C -26 -24, -18 -38, -8 -40
+                 C -2 -41, 2 -35, -3 -28"
+              fill="${skinCol}"
+              stroke="${inkCol}"
+              stroke-width="2.0"
+              stroke-linecap="round"
+            />
+            <!-- Cute Front Foot Sole & Toes -->
+            <path
+              d="M -11 -39
+                 C -15 -46, -6 -52, 1 -47
+                 C 6 -43, 2 -36, -6 -36 Z"
+              fill="${skinCol}"
+              stroke="${inkCol}"
+              stroke-width="1.9"
+            />
+            <circle cx="-9" cy="-47.5" r="2.0" fill="${skinCol}" stroke="${inkCol}" stroke-width="1.2" />
+            <circle cx="-5" cy="-49.5" r="1.8" fill="${skinCol}" stroke="${inkCol}" stroke-width="1.2" />
+            <circle cx="-1" cy="-49.0" r="1.6" fill="${skinCol}" stroke="${inkCol}" stroke-width="1.2" />
+            <!-- Soft knee highlight -->
+            <path d="M -18 -20 Q -17 -13 -11 -10" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-opacity="0.72" />
+          </g>
+
+          <!-- 4. Folded Back Arm & Little Hand near Chest -->
+          <g transform="scale(${limbW.toFixed(3)}, 1)">
+            <path
+              d="M 4 2
+                 C -8 4, -18 2, -20 -4
+                 C -21 -8, -16 -10, -12 -6"
+              fill="${skinCol}"
+              stroke="${inkCol}"
+              stroke-width="1.9"
+              stroke-linecap="round"
+            />
+            <circle cx="-18" cy="-4" r="4.0" fill="${skinCol}" stroke="${inkCol}" stroke-width="1.8" />
+          </g>
+
+          <!-- 5. Adorable Sleeping Baby Head (upright face rotated +155 deg so crown rests head-down toward cervix, chin tucks up toward chest, face looks sweetly left toward folded hands!) -->
+          <g transform="translate(-4, 24) rotate(155) scale(${headScale.toFixed(3)})">
+            <path
+              d="M -6 -24
+                 C 12 -26, 25 -14, 24 2
+                 C 23 16, 10 23, -4 21
+                 C -18 19, -25 6, -22 -10
+                 C -20 -18, -13 -23, -6 -24 Z"
+              fill="${skinCol}"
+              fill-opacity="${op}"
+              stroke="${rimCol}"
+              stroke-width="2.9"
+            />
+            <path
+              d="M -6 -24
+                 C 12 -26, 25 -14, 24 2
+                 C 23 16, 10 23, -4 21
+                 C -18 19, -25 6, -22 -10
+                 C -20 -18, -13 -23, -6 -24 Z"
+              fill="none"
+              stroke="${inkCol}"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              filter="url(#loose-pencil)"
+            />
+
+            <!-- Cute Little Baby Ear (back/left side in local upright space -> rests on right/back side when head-down!) -->
+            <path
+              d="M -21 -4 C -28 -5, -28 5, -21 6"
+              fill="${skinCol}"
+              stroke="${inkCol}"
+              stroke-width="2.0"
+              stroke-linecap="round"
+            />
+
+            <!-- Sweet Tiny Hair Curl on Top Crown -->
+            <path
+              d="M -2 -24 C 2 -30, 8 -28, 6 -22"
+              fill="none"
+              stroke="${inkCol}"
+              stroke-width="1.8"
+              stroke-linecap="round"
+            />
+
+            <!-- Glossy Cartoon Forehead Shine -->
+            <path d="M 6 -17 Q 15 -14 17 -6" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-opacity="0.82" />
+
+            <!-- Sweet Sleeping Closed Eyes, Soft Brows, Rosy Cheeks, Tiny Button Nose & Peaceful Smile (all naturally upright in head frame!) -->
+            <path d="M -5 -7 Q 0 -10 4 -7" fill="none" stroke="${inkCol}" stroke-width="1.7" stroke-linecap="round" />
+            <path d="M 10 -7 Q 14 -10 18 -7" fill="none" stroke="${inkCol}" stroke-width="1.7" stroke-linecap="round" />
+            <path d="M -5 -1 Q 0 3 4 -1" fill="none" stroke="${inkCol}" stroke-width="2.1" stroke-linecap="round" />
+            <path d="M 10 -1 Q 14 3 18 -1" fill="none" stroke="${inkCol}" stroke-width="2.1" stroke-linecap="round" />
+
+            <!-- Soft Rosy Cheeks (fuller in 3rd trimester, leaner in 2nd trimester!) -->
+            <ellipse cx="-4" cy="5" rx="${cheekR.toFixed(1)}" ry="${(cheekR * 0.62).toFixed(1)}" fill="${cheekCol}" fill-opacity="0.48" />
+            <ellipse cx="16" cy="5" rx="${cheekR.toFixed(1)}" ry="${(cheekR * 0.62).toFixed(1)}" fill="${cheekCol}" fill-opacity="0.48" />
+
+            <!-- Tiny Button Nose & Peaceful Sleeping Smile -->
+            <path d="M 6 3 Q 8 5 10 3" fill="none" stroke="${inkCol}" stroke-width="1.7" stroke-linecap="round" />
+            <path d="M 3 10 Q 8 14 13 10" fill="none" stroke="${inkCol}" stroke-width="1.8" stroke-linecap="round" />
+          </g>
+
+          <!-- 6. Front Folded Chubby Arm & Tiny Curled Hand Tucked Right by Chin/Face -->
+          <g transform="scale(${limbW.toFixed(3)}, 1)">
+            <path
+              d="M 12 4
+                 C 6 12, -8 12, -16 4
+                 C -20 0, -18 -6, -12 -6
+                 C -6 -6, 0 0, 8 -2"
+              fill="${skinCol}"
+              fill-opacity="${op}"
+              stroke="${rimCol}"
+              stroke-width="2.4"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M 12 4
+                 C 6 12, -8 12, -16 4
+                 C -20 0, -18 -6, -12 -6"
+              fill="none"
+              stroke="${inkCol}"
+              stroke-width="2.0"
+              stroke-linecap="round"
+            />
+            <!-- Cute Tiny Tucked Fist under Chin -->
+            <circle cx="-13" cy="-2" r="4.6" fill="${skinCol}" stroke="${inkCol}" stroke-width="1.9" />
+            <path d="M -15 -3 Q -13 -1 -11 -3" fill="none" stroke="${inkCol}" stroke-width="1.4" stroke-linecap="round" />
+          </g>
         </g>
       `;
     }
@@ -5176,17 +5508,26 @@
       // when a pregnancy filter is active (smaller in 1st trimester, 2nd trimester curled baby is half the size
       // of 3rd trimester, and 3rd trimester curled baby takes up basically the entire uterus!).
       // -----------------------------------------------------------------------
-      const isFirstTriOnly = hasActivePreset('first_trimester') && !hasActivePreset(['second_trimester', 'third_trimester', 'pregnancy', 'second_pregnancy', 'pregnancy_after_loss', 'birth', 'vaginal_birth', 'c_section', 'still_birth']);
-      const isSecondTriOnly = hasActivePreset('second_trimester') && !hasActivePreset(['third_trimester', 'pregnancy', 'second_pregnancy', 'pregnancy_after_loss', 'birth', 'vaginal_birth', 'c_section']);
+      // -----------------------------------------------------------------------
+      // Week-driven (2..42 weeks) pregnancy growth & fetal progression:
+      // - Weeks 2-12 (1st Trimester): adorable pinkish translucent tiny embryo with cute little red heart
+      // - Weeks 14-26 (2nd Trimester): same realistic curled-up baby character, ~30% smaller & skinnier
+      // - Weeks 28-42 (3rd Trimester): adorable chubby curled-up head-down baby filling the uterus!
+      // -----------------------------------------------------------------------
+      const activePregWeek = Math.max(2, Math.min(42, Number(currentPregnancyWeek) || 36));
+      const isFirstTriOnly = activePregWeek <= 12;
+      const isSecondTriOnly = activePregWeek > 12 && activePregWeek <= 26;
+      const weekGrowthT = (activePregWeek - 2) / 40; // 0.0 at 2w -> 1.0 at 42w
       const isDamagedLoss = hasActivePreset(['actively_losing_pregnancy', 'pregnancy_loss', 'after_pregnancy_loss']);
-      const isAboutToBirth = hasActivePreset(['birth', 'vaginal_birth']);
+      const isAboutToBirth = hasActivePreset(['birth', 'vaginal_birth', 'water_breaking']);
       const isStillBirth = hasActivePreset('still_birth');
 
-      // Anchor coordinates inside the dynamically stretched uterine cavity so the 3rd-trimester sac & baby fill the uterus!
+      // Anchor coordinates inside the dynamically stretched uterine cavity scaling smoothly week-by-week!
       const pregCenterY = ((utTopY - domeLift * 0.22) + utBotY) * 0.48 + utSt.dy;
       const pregCenterX = utSt.dx;
-      const sacRx = 62 * utSt.scaleX * (isFirstTriOnly ? 0.55 : isSecondTriOnly ? 0.84 : 0.98);
-      const sacRy = 76 * utSt.scaleY * (isFirstTriOnly ? 0.55 : isSecondTriOnly ? 0.84 : 0.98);
+      const sacFactor = 0.36 + 0.64 * Math.pow(weekGrowthT, 0.72);
+      const sacRx = 62 * utSt.scaleX * sacFactor;
+      const sacRy = 76 * utSt.scaleY * sacFactor;
 
       // 1) WATER SAC (AMNIOTIC SAC) — Clickable component: 'water_sac'
       if (isPregActive && pregnancyComponentEnabled.water_sac) {
@@ -5273,23 +5614,34 @@
       }
 
       // 5) DEVELOPING BABY / EMBRYO — Clickable component: 'fetus_baby'
-      // First trimester: keeps the golden egg-type gestational sac!
-      // Second trimester: curled-up cartoon baby HALF the size (1.22x) of the 3rd-trimester baby!
-      // Third trimester / full-term pregnancy / birth: large curled-up cartoon baby (2.44x) taking up basically the entire uterus!
+      // Driven smoothly by Pregnancy Week Dial (2 to 42 weeks by 2s):
+      // - Weeks 2-12 (1st Trimester): pinkish tiny embryo with cute little red heart
+      // - Weeks 14-26 (2nd Trimester): same curled-up baby character, ~30% smaller & skinnier
+      // - Weeks 28-42 (3rd Trimester): adorable chubby curled-up head-down baby filling the uterus!
       if (isPregActive && pregnancyComponentEnabled.fetus_baby) {
         let babyMarkup = '';
         if (isFirstTriOnly) {
-          // 1st Trimester: the golden egg-type embryonic sac
-          const rx = 25, ry = 22;
-          const sacPath = `M ${(pregCenterX - rx).toFixed(1)} ${pregCenterY.toFixed(1)} a ${rx} ${ry} 0 1 0 ${rx * 2} 0 a ${rx} ${ry} 0 1 0 ${-rx * 2} 0`;
-          babyMarkup += highlighterGroup('water_sac', sacPath, { fill: '#FFB703', rim: '#FB8500', opacity: 0.90, strokeW: 2.6, whiteMix: 0.80 });
-          // Tiny curled early embryo bean inside the 1st-trimester egg
-          babyMarkup += `<circle cx="${(pregCenterX - 3).toFixed(1)}" cy="${(pregCenterY - 2).toFixed(1)}" r="6.5" fill="#FFAD85" stroke="#2B2235" stroke-width="1.8" />`;
+          babyMarkup += buildFirstTrimesterEmbryoSVG(pregCenterX + 2, pregCenterY + 2, activePregWeek, isDamagedLoss || isStillBirth);
         } else {
-          // 3rd Trimester / Full-Term curled baby (2.44x) fills basically the entire uterus;
-          // 2nd Trimester curled baby (1.22x) is half the size of the 3rd Trimester baby!
-          const baseBabySize = isSecondTriOnly ? 1.22 : 2.44;
-          babyMarkup += buildCurledBabySVG(pregCenterX + 2, pregCenterY + 6, baseBabySize, isDamagedLoss || isStillBirth);
+          // Smooth growth from Week 14 -> Week 42:
+          // - At Week 20 (2nd Trimester default): sizeScale ≈ 1.56 (30% smaller than Week 36's 2.24!), skinnier (chubbiness ≈ 0.16)
+          // - At Week 36 (3rd Trimester default): sizeScale ≈ 2.24, full chubby (chubbiness ≈ 0.92), settled head-down (rotDeg = 0)
+          // - Gradual realistic head-down rotation across the 9-month progression (tilted upright-curled early -> head-down by 28w+)
+          const postFirstT = Math.max(0, Math.min(1, (activePregWeek - 14) / 28)); // 0 at 14w -> 1 at 42w
+          const baseBabySize = 1.26 + postFirstT * 1.18; // 14w: 1.26 | 20w: 1.51 | 28w: 1.85 | 36w: 2.19 | 42w: 2.44
+          const chubbiness = activePregWeek <= 26
+            ? 0.05 + ((activePregWeek - 14) / 12) * 0.25 // 0.05..0.30 (skinnier in 2nd trimester!)
+            : 0.45 + ((activePregWeek - 28) / 14) * 0.55; // 0.45..1.00 (chubby in 3rd trimester!)
+          // Smooth natural rotation like 9-month depiction: slightly angled in early 2nd tri, fully head-down by 3rd tri!
+          const rotDeg = activePregWeek <= 24
+            ? -26 + ((activePregWeek - 14) / 10) * 14 // -26 deg -> -12 deg
+            : activePregWeek <= 30
+              ? -12 + ((activePregWeek - 24) / 6) * 12 // smoothly settles to 0 deg (head-down)
+              : 0;
+          babyMarkup += buildCurledBabySVG(pregCenterX + 4, pregCenterY + 6, baseBabySize, isDamagedLoss || isStillBirth, {
+            chubbiness,
+            rotDeg
+          });
         }
         html += `<g class="organ-btn ${selectedOrgan === 'fetus_baby' ? 'selected-organ' : ''}" data-organ="fetus_baby" onclick="selectOrgan('fetus_baby', event)" transform="${organTransformAttr('fetus_baby', pregCenterX, pregCenterY)}">${babyMarkup}</g>`;
       }
@@ -7454,7 +7806,7 @@
             pins.push({ id: 'amniotic_fluid', x: 220, y: 78, tx: pregCenterX + sacRx * 0.55, ty: pregCenterY + 28, label: 'Amniotic Fluid' });
           }
           if (pregnancyComponentEnabled.fetus_baby) {
-            pins.push({ id: 'fetus_baby', x: 215, y: -60, tx: pregCenterX + 8, ty: pregCenterY - 8, label: isFirstTriOnly ? '1st Trimester Embryo Sac' : isSecondTriOnly ? 'Baby (2nd Trimester)' : 'Baby (3rd Trimester)' });
+            pins.push({ id: 'fetus_baby', x: 215, y: -60, tx: pregCenterX + 8, ty: pregCenterY - 8, label: isFirstTriOnly ? `Embryo (Week ${activePregWeek})` : isSecondTriOnly ? `Fetus (Week ${activePregWeek})` : `Baby (Week ${activePregWeek})` });
           }
         }
         for (const p of pins) {
@@ -15462,6 +15814,13 @@
         }
       }
 
+      // Also translate Pregnancy Week Dial labels
+      add('Week');
+      add('1st Trimester');
+      add('2nd Trimester');
+      add('3rd Trimester');
+      add('Full Term');
+
       for (const tp of NATURAL_CYCLES_SPLIT_TOPICS) {
         add(tp.label);
         add(tp.subtitle);
@@ -15545,7 +15904,7 @@
 
       const tlTarget = resolveMyBodyTranslateTarget(code);
 
-      const cacheKey = `fempowher_mybody_full_i18n_v504_${code}`;
+      const cacheKey = `fempowher_mybody_full_i18n_v512_${code}`;
       let loadedMap = {};
       if (MY_BODY_BUILTIN_UI_I18N[baseLang]) {
         Object.assign(loadedMap, MY_BODY_BUILTIN_UI_I18N[baseLang]);
@@ -15686,6 +16045,7 @@
     }
 
     function renderPregnancyPills() {
+      if (typeof syncPregnancyWeekDialUI === 'function') syncPregnancyWeekDialUI();
       const bubble = document.getElementById('PregnancyComponents1');
       const container = document.getElementById('pregnancy-pill-list');
       const subtitle = document.getElementById('pregnancy-bubble-subtitle');

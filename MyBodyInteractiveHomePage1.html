@@ -7986,26 +7986,25 @@
 
         for (const p of [...leftPins, ...rightPins]) {
           const isSel = selectedOrgan === p.id;
-          const col = ORGAN_DEFS[p.id].color;
+          const rawCol = ORGAN_DEFS[p.id].color;
+          const pinCol = (!rawCol || rawCol.toUpperCase() === '#FFFFFF')
+            ? (ORGAN_DEFS[p.id].rimColor || '#2B2235')
+            : rawCol;
           const staticPinOpacity = isMapVideoActive && !isSel ? '0.40' : '1';
           const lblText = trMyBodyPhrase(p.label);
           const isLeft = p.x < 0;
-          const textX = p.x + (isLeft ? -8 : 8);
-          const pillW = Math.max(54, lblText.length * 6.9 + 16);
-          const pillH = 21;
-          const pillX = isLeft ? textX - pillW + 5 : textX - 5;
-          const pillY = p.y - 11.5;
+          const textX = p.x + (isLeft ? -7 : 7);
 
           html += `
             <g class="cursor-pointer" opacity="${staticPinOpacity}" onclick="selectOrgan('${p.id}', event)">
-              <!-- Crisp white halo beneath dotted pointer line so it reads cleanly over anatomy -->
-              <line x1="${p.x}" y1="${p.y}" x2="${p.tx.toFixed ? p.tx.toFixed(1) : p.tx}" y2="${p.ty.toFixed ? p.ty.toFixed(1) : p.ty}" stroke="#FFFFFF" stroke-opacity="0.82" stroke-width="${isSel ? '4.0' : '3.0'}" />
-              <line x1="${p.x}" y1="${p.y}" x2="${p.tx.toFixed ? p.tx.toFixed(1) : p.tx}" y2="${p.ty.toFixed ? p.ty.toFixed(1) : p.ty}" stroke="${isSel ? '#D81159' : '#2B2235'}" stroke-opacity="${isSel ? '0.92' : '0.48'}" stroke-width="${isSel ? '2.0' : '1.3'}" stroke-dasharray="3,3" />
-              <circle cx="${p.tx.toFixed ? p.tx.toFixed(1) : p.tx}" cy="${p.ty.toFixed ? p.ty.toFixed(1) : p.ty}" r="3.8" fill="${col}" stroke="#FFFFFF" stroke-width="1.3" />
-              <circle cx="${p.tx.toFixed ? p.tx.toFixed(1) : p.tx}" cy="${p.ty.toFixed ? p.ty.toFixed(1) : p.ty}" r="3.8" fill="none" stroke="#2B2235" stroke-width="1.1" />
-              <!-- Readable white pill backing behind every anatomy label -->
-              <rect x="${pillX.toFixed(1)}" y="${pillY.toFixed(1)}" width="${pillW.toFixed(1)}" height="${pillH}" rx="10.5" fill="#FFFFFF" fill-opacity="0.95" stroke="${isSel ? '#D81159' : '#E5DCE8'}" stroke-width="${isSel ? '1.6' : '1.1'}" />
-              <text x="${textX.toFixed(1)}" y="${(p.y + 3.5).toFixed(1)}" text-anchor="${isLeft ? 'end' : 'start'}" font-size="11.5" font-weight="${isSel ? '800' : '700'}" fill="${isSel ? '#9F133A' : '#2B2235'}">${lblText}</text>
+              <!-- Crisp white halo beneath colored dotted pointer line for contrast over anatomy -->
+              <line x1="${p.x}" y1="${p.y}" x2="${p.tx.toFixed ? p.tx.toFixed(1) : p.tx}" y2="${p.ty.toFixed ? p.ty.toFixed(1) : p.ty}" stroke="#FFFFFF" stroke-opacity="0.80" stroke-width="${isSel ? '4.0' : '3.0'}" />
+              <!-- Dotted pointer line matching the exact colored dot -->
+              <line x1="${p.x}" y1="${p.y}" x2="${p.tx.toFixed ? p.tx.toFixed(1) : p.tx}" y2="${p.ty.toFixed ? p.ty.toFixed(1) : p.ty}" stroke="${pinCol}" stroke-opacity="${isSel ? '1' : '0.88'}" stroke-width="${isSel ? '2.2' : '1.65'}" stroke-dasharray="3.5,3" />
+              <circle cx="${p.tx.toFixed ? p.tx.toFixed(1) : p.tx}" cy="${p.ty.toFixed ? p.ty.toFixed(1) : p.ty}" r="${isSel ? '4.6' : '3.9'}" fill="${pinCol}" stroke="#FFFFFF" stroke-width="1.3" />
+              <circle cx="${p.tx.toFixed ? p.tx.toFixed(1) : p.tx}" cy="${p.ty.toFixed ? p.ty.toFixed(1) : p.ty}" r="${isSel ? '4.6' : '3.9'}" fill="none" stroke="#2B2235" stroke-width="1.05" />
+              <!-- Clean bubble-free text with subtle white halo only behind letters -->
+              <text x="${textX.toFixed(1)}" y="${(p.y + 4).toFixed(1)}" text-anchor="${isLeft ? 'end' : 'start'}" font-size="12" font-weight="${isSel ? '800' : '600'}" fill="${isSel ? '#D90429' : '#2B2235'}" style="paint-order: stroke; stroke: #FFFFFF; stroke-width: 3.5px; stroke-linejoin: round;">${lblText}</text>
             </g>
           `;
         }

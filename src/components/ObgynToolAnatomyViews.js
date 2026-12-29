@@ -171,14 +171,19 @@ export function ClinicianBetweenLegsView({
             <stop offset="0%" stop-color="#FFF9FC" />
             <stop offset="100%" stop-color="#FDF2F8" />
           </linearGradient>
-          <linearGradient id="clin-thigh-l" x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%" stop-color="${skinShade}" />
-            <stop offset="48%" stop-color="${skinLight}" />
-            <stop offset="100%" stop-color="${skinBase}" />
+          <linearGradient id="clin-pelvis-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="${skinLight}" />
+            <stop offset="55%" stop-color="${skinBase}" />
+            <stop offset="100%" stop-color="${skinShade}" />
           </linearGradient>
-          <linearGradient id="clin-thigh-r" x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%" stop-color="${skinBase}" />
-            <stop offset="52%" stop-color="${skinLight}" />
+          <linearGradient id="clin-thigh-l" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="${skinLight}" />
+            <stop offset="48%" stop-color="${skinBase}" />
+            <stop offset="100%" stop-color="${skinShade}" />
+          </linearGradient>
+          <linearGradient id="clin-thigh-r" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="${skinLight}" />
+            <stop offset="48%" stop-color="${skinBase}" />
             <stop offset="100%" stop-color="${skinShade}" />
           </linearGradient>
           <radialGradient id="clin-cervix-grad" cx="45%" cy="40%" r="60%">
@@ -202,50 +207,58 @@ export function ClinicianBetweenLegsView({
         <g clip-path="url(#clin-viewport-clip)">
         <path d="M 16 184 Q 180 198 344 184 L 360 220 L 0 220 Z" fill="#F8E7F0" opacity="0.7" />
 
-        <!-- Soft pelvis & lower abdomen backdrop (matching user's active skin tone) -->
+        <!-- Unified, sleek, naturally proportioned Pelvis + Open Thighs extending off left & right edges (NO lumpy detached ovals, NO hands) -->
         <path
-          d="M 86 18 Q 180 4 274 18 L 288 152 Q 180 182 72 152 Z"
-          fill="${skinBase}"
+          d="M 104 20
+             L 256 20
+             C 258 34, 266 44, 286 44
+             L 382 32
+             L 382 128
+             L 272 138
+             C 250 140, 236 146, 224 156
+             Q 180 174 136 156
+             C 124 146, 110 140, 88 138
+             L -22 128
+             L -22 32
+             L 74 44
+             C 94 44, 102 34, 104 20 Z"
+          fill="url(#clin-pelvis-grad)"
           stroke="${ink}"
-          stroke-width="1.5"
+          stroke-width="1.65"
+          stroke-linejoin="round"
         />
-        <!-- Subtle soft clinic drape fold across upper belly -->
+
+        <!-- Soft natural thigh shading along left & right extended legs -->
         <path
-          d="M 78 0 L 282 0 L 278 24 Q 180 38 82 24 Z"
+          d="M -22 32 L 74 44 C 94 44, 106 54, 114 78 C 122 104, 124 132, 116 146 C 106 141, 96 139, 88 138 L -22 128 Z"
+          fill="url(#clin-thigh-l)"
+          opacity="0.55"
+        />
+        <path
+          d="M 382 32 L 286 44 C 266 44, 254 54, 246 78 C 238 104, 236 132, 244 146 C 254 141, 264 139, 272 138 L 382 128 Z"
+          fill="url(#clin-thigh-r)"
+          opacity="0.55"
+        />
+
+        <!-- Subtle soft groin / inner-thigh crease lines (natural transition, NOT hard oval cutouts!) -->
+        <path d="M 106 52 C 118 78, 124 110, 122 146" fill="none" stroke="${skinDeep}" stroke-width="1.5" stroke-linecap="round" opacity="0.55" />
+        <path d="M 254 52 C 242 78, 236 110, 238 146" fill="none" stroke="${skinDeep}" stroke-width="1.5" stroke-linecap="round" opacity="0.55" />
+
+        <!-- Gentle top-of-thigh highlights following the sleek angled thighs off-frame -->
+        <path d="M -14 48 L 82 56" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.22" />
+        <path d="M 374 48 L 278 56" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.22" />
+
+        <!-- Subtle soft clinic drape fold across upper waist/belly -->
+        <path
+          d="M 94 0 L 266 0 L 262 24 Q 180 36 98 24 Z"
           fill="#FFFFFF"
           stroke="#E5DCE8"
           stroke-width="1.4"
         />
-        <path d="M 88 18 Q 180 30 272 18" fill="none" stroke="#F3C8DA" stroke-width="1.2" />
-
-        <!-- Open Left Thigh continuing naturally off the left edge of the frame (no stubby nubs, zero hands) -->
-        <path
-          d="M -24 22 C 18 16, 62 24, 92 52 C 118 78, 134 114, 131 152 C 128 172, 108 182, 74 184 C 34 186, -4 182, -24 176 Z"
-          fill="url(#clin-thigh-l)"
-          stroke="${ink}"
-          stroke-width="1.7"
-          stroke-linejoin="round"
-        />
-        <!-- Subtle inner thigh crease shadow (left) -->
-        <path d="M 116 74 C 126 104, 128 136, 120 162" fill="none" stroke="${skinDeep}" stroke-width="1.6" stroke-linecap="round" opacity="0.48" />
-        <!-- Soft thigh curve highlight continuing off left edge -->
-        <path d="M -12 42 C 24 38, 62 46, 86 70" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.24" />
-
-        <!-- Open Right Thigh continuing naturally off the right edge of the frame (no stubby nubs, zero hands) -->
-        <path
-          d="M 384 22 C 342 16, 298 24, 268 52 C 242 78, 226 114, 229 152 C 232 172, 252 182, 286 184 C 326 186, 364 182, 384 176 Z"
-          fill="url(#clin-thigh-r)"
-          stroke="${ink}"
-          stroke-width="1.7"
-          stroke-linejoin="round"
-        />
-        <!-- Subtle inner thigh crease shadow (right) -->
-        <path d="M 244 74 C 234 104, 232 136, 240 162" fill="none" stroke="${skinDeep}" stroke-width="1.6" stroke-linecap="round" opacity="0.48" />
-        <!-- Soft thigh curve highlight continuing off right edge -->
-        <path d="M 372 42 C 336 38, 298 46, 274 70" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.24" />
+        <path d="M 102 18 Q 180 28 258 18" fill="none" stroke="#F3C8DA" stroke-width="1.2" />
 
         <!-- Subtle perineum contour below vulva -->
-        <path d="M 134 152 Q 180 174 226 152" fill="none" stroke="${skinDeep}" stroke-width="1.2" opacity="0.45" />
+        <path d="M 136 154 Q 180 170 224 154" fill="none" stroke="${skinDeep}" stroke-width="1.15" opacity="0.4" />
 
         <!-- USER'S EXACT CUSTOMIZED VAGINA FROM AVATAR SETTINGS (My Vagina) -->
         <g transform="translate(${vx}, 108) scale(1.38)">
@@ -710,25 +723,25 @@ export function SideAnatomyCrossSectionView({
           )
         ),
 
-        // 1. Raised Bent Thigh Silhouette continuing cleanly off the top edge of the frame (no stubby cap!)
+        // 1. Sleek Raised Bent Thigh Silhouette continuing cleanly off the top edge of the frame
         h(
           'g',
           { opacity: 0.88 },
           h('path', {
-            d: 'M 282 68 L 415 -18 L 578 -18 L 400 206 Z',
+            d: 'M 294 68 L 434 -18 L 552 -18 L 398 196 Z',
             fill: 'url(#side-skin-grad)',
             stroke: 'none'
           }),
           // Continuous anterior & posterior thigh contour outlines extending off the top edge
           h('path', {
-            d: 'M 284 66 L 415 -18',
+            d: 'M 296 66 L 434 -18',
             fill: 'none',
             stroke: ink,
             strokeWidth: 1.5,
             strokeLinecap: 'round'
           }),
           h('path', {
-            d: 'M 400 204 L 578 -18',
+            d: 'M 398 194 L 552 -18',
             fill: 'none',
             stroke: ink,
             strokeWidth: 1.5,

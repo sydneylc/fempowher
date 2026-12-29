@@ -1076,10 +1076,10 @@
         <div id="canvas-container" class="w-full bg-white flex flex-col items-center justify-center pt-16 sm:pt-14" style="background-color: #ffffff;">
           <svg
             id="anatomy-svg"
-            viewBox="-465 -448 930 925"
+            viewBox="-515 -448 1030 925"
             preserveAspectRatio="xMidYMid meet"
             class="select-none bg-white"
-            style="width: 100%; height: auto; max-width: 1020px; max-height: calc(100vh - 75px); min-height: 640px; margin: 0 auto; display: block; background-color: #ffffff;"
+            style="width: 100%; height: auto; max-width: 1080px; max-height: calc(100vh - 75px); min-height: 640px; margin: 0 auto; display: block; background-color: #ffffff;"
             xmlns="http://www.w3.org/2000/svg"
           ></svg>
         </div>
@@ -5754,21 +5754,80 @@
         html += `<g class="organ-btn ${selectedOrgan === 'placenta' ? 'selected-organ' : ''}" data-organ="placenta" onclick="selectOrgan('placenta', event)" transform="${organTransformAttr('placenta', placX, placY)}">${placentaMarkup}</g>`;
       }
 
-      // 4) UMBILICAL CORD — Loops cleanly from the visible upper-left Placenta to the baby's tucked belly
+      // 4) UMBILICAL CORD — Girthy, braided helical twisted umbilical rope looping from upper-left Placenta to baby's belly!
       const cordStartX = placX + 4;
-      const cordStartY = placY + placRy * 0.75;
+      const cordStartY = placY + placRy * 0.72;
       const cordEndX = babyCenterX - 10;
       const cordEndY = babyCenterY + 2;
       if (isPregActive && pregnancyComponentEnabled.umbilical_cord) {
-        const ctrl1X = placX - 16;
-        const ctrl1Y = (cordStartY + cordEndY) * 0.5 - 8;
-        const ctrl2X = babyCenterX - sacRx * 0.58;
+        const ctrl1X = placX - 18;
+        const ctrl1Y = (cordStartY + cordEndY) * 0.5 - 6;
+        const ctrl2X = babyCenterX - sacRx * 0.62;
         const ctrl2Y = cordEndY + 14;
+
+        // Evaluate cubic Bezier + perpendicular normal to weave two plump helical twisted rope strands!
+        const evalBez = (t) => {
+          const mt = 1 - t;
+          const x = mt * mt * mt * cordStartX + 3 * mt * mt * t * ctrl1X + 3 * mt * t * t * ctrl2X + t * t * t * cordEndX;
+          const y = mt * mt * mt * cordStartY + 3 * mt * mt * t * ctrl1Y + 3 * mt * t * t * ctrl2Y + t * t * t * cordEndY;
+          const dx = 3 * mt * mt * (ctrl1X - cordStartX) + 6 * mt * t * (ctrl2X - ctrl1X) + 3 * t * t * (cordEndX - ctrl2X);
+          const dy = 3 * mt * mt * (ctrl1Y - cordStartY) + 6 * mt * t * (ctrl2Y - ctrl1Y) + 3 * t * t * (cordEndY - ctrl2Y);
+          const len = Math.hypot(dx, dy) || 1;
+          return { x, y, nx: -dy / len, ny: dx / len };
+        };
+
+        // Girth grows realistically with gestational week (from ~7px early to ~14.5px full-term!)
+        const girth = 6.5 + weekGrowthT * 8.0;
+        const strandW = girth * 0.54;
+        const amp = girth * 0.34;
+        const numTwists = 6; // 6 crisp helical braids along the cord
+        const samplesPerHalf = 6;
+        const totalHalfTurns = numTwists * 2;
+
+        // Outer translucent Wharton's jelly sheath base along centerline
+        const centerPath = `M ${cordStartX.toFixed(1)} ${cordStartY.toFixed(1)} C ${ctrl1X.toFixed(1)} ${ctrl1Y.toFixed(1)}, ${ctrl2X.toFixed(1)} ${ctrl2Y.toFixed(1)}, ${cordEndX.toFixed(1)} ${cordEndY.toFixed(1)}`;
+        const strandColorA = isDamagedLoss ? '#C96B78' : '#D95D78'; // rich berry-coral vein strand
+        const strandColorB = isDamagedLoss ? '#E5A3AC' : '#F4978E'; // plump fleshy peach-rose artery strand
+        const sheathColor = isDamagedLoss ? '#F2C6CD' : '#FBC4AB';
+
+        // Build interleaved OVER/UNDER braided half-turn segments so Strand A and Strand B truly twist around each other!
+        let braidedSegmentsSvg = '';
+        for (let hIdx = 0; hIdx < totalHalfTurns; hIdx++) {
+          const t0 = hIdx / totalHalfTurns;
+          const t1 = (hIdx + 1) / totalHalfTurns;
+          let ptsA = [];
+          let ptsB = [];
+          for (let s = 0; s <= samplesPerHalf; s++) {
+            const frac = s / samplesPerHalf;
+            const t = Math.max(0, Math.min(1, t0 + (t1 - t0) * frac));
+            const b = evalBez(t);
+            const phase = t * numTwists * Math.PI * 2;
+            const off = Math.sin(phase) * amp;
+            ptsA.push(`${(b.x + b.nx * off).toFixed(1)} ${(b.y + b.ny * off).toFixed(1)}`);
+            ptsB.push(`${(b.x - b.nx * off).toFixed(1)} ${(b.y - b.ny * off).toFixed(1)}`);
+          }
+          const dA = `M ${ptsA[0]} L ${ptsA.slice(1).join(' L ')}`;
+          const dB = `M ${ptsB[0]} L ${ptsB.slice(1).join(' L ')}`;
+          const drawStrand = (dStr, fillCol) => `
+            <path d="${dStr}" fill="none" stroke="#2B2235" stroke-width="${(strandW + 2.4).toFixed(1)}" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="${dStr}" fill="none" stroke="${fillCol}" stroke-width="${strandW.toFixed(1)}" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="${dStr}" fill="none" stroke="#FFFFFF" stroke-opacity="0.42" stroke-width="${(strandW * 0.34).toFixed(1)}" stroke-linecap="round" />
+          `;
+          // Alternate which strand weaves ON TOP each half-turn for authentic 3D rope twisting!
+          if (hIdx % 2 === 0) {
+            braidedSegmentsSvg += drawStrand(dB, strandColorB) + drawStrand(dA, strandColorA);
+          } else {
+            braidedSegmentsSvg += drawStrand(dA, strandColorA) + drawStrand(dB, strandColorB);
+          }
+        }
+
         let cordMarkup = `
-          <g filter="url(#loose-pencil)">
-            <path d="M ${cordStartX.toFixed(1)} ${cordStartY.toFixed(1)} C ${ctrl1X.toFixed(1)} ${ctrl1Y.toFixed(1)}, ${ctrl2X.toFixed(1)} ${ctrl2Y.toFixed(1)}, ${cordEndX.toFixed(1)} ${cordEndY.toFixed(1)}" fill="none" stroke="${organState.umbilical_cord.color}" stroke-width="7.2" stroke-linecap="round" stroke-opacity="${organState.umbilical_cord.opacity}" />
-            <path d="M ${cordStartX.toFixed(1)} ${cordStartY.toFixed(1)} C ${ctrl1X.toFixed(1)} ${ctrl1Y.toFixed(1)}, ${ctrl2X.toFixed(1)} ${ctrl2Y.toFixed(1)}, ${cordEndX.toFixed(1)} ${cordEndY.toFixed(1)}" fill="none" stroke="#FFF3D1" stroke-width="3.0" stroke-dasharray="5,4" stroke-linecap="round" />
-            <path d="M ${cordStartX.toFixed(1)} ${cordStartY.toFixed(1)} C ${ctrl1X.toFixed(1)} ${ctrl1Y.toFixed(1)}, ${ctrl2X.toFixed(1)} ${ctrl2Y.toFixed(1)}, ${cordEndX.toFixed(1)} ${cordEndY.toFixed(1)}" fill="none" stroke="#2B2235" stroke-width="2.1" stroke-linecap="round" ${isDamagedLoss ? 'stroke-dasharray="5,4"' : ''} />
+          <g opacity="${organState.umbilical_cord.opacity}">
+            <!-- Plump translucent Wharton's jelly outer umbilical sheath -->
+            <path d="${centerPath}" fill="none" stroke="#2B2235" stroke-opacity="0.35" stroke-width="${(girth + 3.2).toFixed(1)}" stroke-linecap="round" />
+            <path d="${centerPath}" fill="none" stroke="${sheathColor}" stroke-opacity="0.58" stroke-width="${(girth + 1.2).toFixed(1)}" stroke-linecap="round" />
+            <!-- Intertwined girthy helical braided strands -->
+            ${braidedSegmentsSvg}
           </g>
         `;
         html += `<g class="organ-btn ${selectedOrgan === 'umbilical_cord' ? 'selected-organ' : ''}" data-organ="umbilical_cord" onclick="selectOrgan('umbilical_cord', event)" transform="${organTransformAttr('umbilical_cord', sacCenterX, sacCenterY)}">${cordMarkup}</g>`;
@@ -7921,14 +7980,15 @@
       // -----------------------------------------------------------------------
       if (showLabels) {
         // Compute safe outer margin X strictly outside the stretched ovaries, fallopian tubes & breasts!
-        const stretchedSideEdge = Math.min(312, Math.max(252, Math.round(utHalfW + 158)));
+        const stretchedSideEdge = Math.min(390, Math.max(288, Math.round(utHalfW + 205)));
+        const breastLabelX = Math.round(288 * Math.max(1, (organState.breasts?.scaleX || 1) * 0.96));
         const Lx = -stretchedSideEdge;
         const Rx = stretchedSideEdge;
 
         const pins = [
-          { id: 'breasts',         x: -252, y: -365, tx: -215, ty: -335, label: 'Breasts' },
-          { id: 'areolas',         x: -252, y: -305, tx: -146, ty: -309, label: 'Areolas' },
-          { id: 'mammary_glands',  x:  252, y: -355, tx:  195, ty: -325, label: 'Mammary Glands' },
+          { id: 'breasts',         x: -breastLabelX, y: -365, tx: -215, ty: -335, label: 'Breasts' },
+          { id: 'areolas',         x: -breastLabelX, y: -305, tx: -146, ty: -309, label: 'Areolas' },
+          { id: 'mammary_glands',  x:  breastLabelX, y: -355, tx:  195, ty: -325, label: 'Mammary Glands' },
           { id: 'fallopian_tubes', x:  Lx,   y: -145, tx: -(utHalfW + 92), ty: utTopY + 18, label: 'Fallopian Tubes' },
           { id: 'ovaries',         x:  Lx,   y:   15, tx: -(utHalfW + 102), ty: utTopY + 78, label: 'Ovaries & Follicles' },
           { id: 'egg_ovum',        x:  Rx,   y:   22, tx:  (utHalfW + 102), ty: utTopY + 78, label: 'Egg / Ovum' },
@@ -16280,9 +16340,11 @@
       }
       if (compId === 'umbilical_cord') {
         return `<svg viewBox="0 0 36 36" class="w-7 h-7 shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M10 7 C4 14, 28 16, 12 24 C8 26, 16 30, 25 29" stroke="#E09F3E" stroke-width="5.2" stroke-linecap="round" />
-          <path d="M10 7 C4 14, 28 16, 12 24 C8 26, 16 30, 25 29" stroke="#FFF3D1" stroke-width="2.0" stroke-dasharray="4,3" stroke-linecap="round" />
-          <path d="M10 7 C4 14, 28 16, 12 24 C8 26, 16 30, 25 29" stroke="#2B2235" stroke-width="1.2" stroke-linecap="round" />
+          <path d="M11 6 C5 12, 26 16, 12 23 C8 25, 16 30, 25 29" stroke="#FBC4AB" stroke-width="7.5" stroke-linecap="round" />
+          <path d="M9.5 6.5 C16 10, 6 15, 22 18 C10 21, 10 27, 24 29" stroke="#2B2235" stroke-width="4.4" stroke-linecap="round" />
+          <path d="M9.5 6.5 C16 10, 6 15, 22 18 C10 21, 10 27, 24 29" stroke="#D95D78" stroke-width="2.8" stroke-linecap="round" />
+          <path d="M12.5 5.5 C4 12, 27 14, 13 22 C7 25, 17 30, 26 28.5" stroke="#2B2235" stroke-width="4.2" stroke-linecap="round" />
+          <path d="M12.5 5.5 C4 12, 27 14, 13 22 C7 25, 17 30, 26 28.5" stroke="#F4978E" stroke-width="2.6" stroke-linecap="round" />
         </svg>`;
       }
       if (compId === 'water_sac') {

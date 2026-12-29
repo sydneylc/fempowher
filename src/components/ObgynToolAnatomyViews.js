@@ -192,10 +192,14 @@ export function ClinicianBetweenLegsView({
             <stop offset="65%" stop-color="#F8FAFC" />
             <stop offset="100%" stop-color="#94A3B8" />
           </linearGradient>
+          <clipPath id="clin-viewport-clip">
+            <rect x="0" y="0" width="360" height="220" rx="14" />
+          </clipPath>
         </defs>
 
         <!-- Clean clinic exam backdrop & drape sheet (NO hands anywhere) -->
         <rect x="0" y="0" width="360" height="220" rx="14" fill="url(#clin-bg-paper)" />
+        <g clip-path="url(#clin-viewport-clip)">
         <path d="M 16 184 Q 180 198 344 184 L 360 220 L 0 220 Z" fill="#F8E7F0" opacity="0.7" />
 
         <!-- Soft pelvis & lower abdomen backdrop (matching user's active skin tone) -->
@@ -214,31 +218,31 @@ export function ClinicianBetweenLegsView({
         />
         <path d="M 88 18 Q 180 30 272 18" fill="none" stroke="#F3C8DA" stroke-width="1.2" />
 
-        <!-- Open Left Bent Thigh / Knee (lithotomy position, zero hands) -->
+        <!-- Open Left Thigh continuing naturally off the left edge of the frame (no stubby nubs, zero hands) -->
         <path
-          d="M 10 38 C 28 18, 66 22, 92 48 C 118 74, 134 114, 132 152 C 130 174, 108 184, 80 182 C 42 178, 12 146, 8 98 C 5 72, 2 50, 10 38 Z"
+          d="M -24 22 C 18 16, 62 24, 92 52 C 118 78, 134 114, 131 152 C 128 172, 108 182, 74 184 C 34 186, -4 182, -24 176 Z"
           fill="url(#clin-thigh-l)"
           stroke="${ink}"
           stroke-width="1.7"
           stroke-linejoin="round"
         />
         <!-- Subtle inner thigh crease shadow (left) -->
-        <path d="M 118 76 C 128 106, 130 138, 122 162" fill="none" stroke="${skinDeep}" stroke-width="1.6" stroke-linecap="round" opacity="0.5" />
-        <!-- Soft knee curve highlight (left) -->
-        <path d="M 24 54 C 44 40, 70 46, 86 68" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.25" />
+        <path d="M 116 74 C 126 104, 128 136, 120 162" fill="none" stroke="${skinDeep}" stroke-width="1.6" stroke-linecap="round" opacity="0.48" />
+        <!-- Soft thigh curve highlight continuing off left edge -->
+        <path d="M -12 42 C 24 38, 62 46, 86 70" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.24" />
 
-        <!-- Open Right Bent Thigh / Knee (lithotomy position, zero hands) -->
+        <!-- Open Right Thigh continuing naturally off the right edge of the frame (no stubby nubs, zero hands) -->
         <path
-          d="M 350 38 C 332 18, 294 22, 268 48 C 242 74, 226 114, 228 152 C 230 174, 252 184, 280 182 C 318 178, 348 146, 352 98 C 355 72, 358 50, 350 38 Z"
+          d="M 384 22 C 342 16, 298 24, 268 52 C 242 78, 226 114, 229 152 C 232 172, 252 182, 286 184 C 326 186, 364 182, 384 176 Z"
           fill="url(#clin-thigh-r)"
           stroke="${ink}"
           stroke-width="1.7"
           stroke-linejoin="round"
         />
         <!-- Subtle inner thigh crease shadow (right) -->
-        <path d="M 242 76 C 232 106, 230 138, 238 162" fill="none" stroke="${skinDeep}" stroke-width="1.6" stroke-linecap="round" opacity="0.5" />
-        <!-- Soft knee curve highlight (right) -->
-        <path d="M 336 54 C 316 40, 290 46, 274 68" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.25" />
+        <path d="M 244 74 C 234 104, 232 136, 240 162" fill="none" stroke="${skinDeep}" stroke-width="1.6" stroke-linecap="round" opacity="0.48" />
+        <!-- Soft thigh curve highlight continuing off right edge -->
+        <path d="M 372 42 C 336 38, 298 46, 274 70" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.24" />
 
         <!-- Subtle perineum contour below vulva -->
         <path d="M 134 152 Q 180 174 226 152" fill="none" stroke="${skinDeep}" stroke-width="1.2" opacity="0.45" />
@@ -344,6 +348,7 @@ export function ClinicianBetweenLegsView({
           <line x1="${vx + 6}" y1="${(handleTopY + 34).toFixed(1)}" x2="268" y2="195" stroke="#2B2235" stroke-width="1.15" stroke-dasharray="2.5,2" />
           <rect x="268" y="183" width="80" height="22" rx="11" fill="#FFFFFF" stroke="#2B2235" stroke-width="1.2" />
           <text x="308" y="197.5" text-anchor="middle" font-size="10" font-weight="800" fill="#2B2235" font-family="system-ui, sans-serif">Speculum</text>
+        </g>
         </g>
       </svg>
     `;
@@ -705,14 +710,31 @@ export function SideAnatomyCrossSectionView({
           )
         ),
 
-        // 1. Raised Bent Thigh Silhouette in Background (matching user's skin tone, facing right like reference)
-        h('path', {
-          d: 'M 285 68 L 444 10 C 470 2, 496 14, 514 42 L 544 92 C 550 105, 540 122, 520 134 L 402 208 Z',
-          fill: 'url(#side-skin-grad)',
-          stroke: ink,
-          strokeWidth: 1.5,
-          opacity: 0.85
-        }),
+        // 1. Raised Bent Thigh Silhouette continuing cleanly off the top edge of the frame (no stubby cap!)
+        h(
+          'g',
+          { opacity: 0.88 },
+          h('path', {
+            d: 'M 282 68 L 415 -18 L 578 -18 L 400 206 Z',
+            fill: 'url(#side-skin-grad)',
+            stroke: 'none'
+          }),
+          // Continuous anterior & posterior thigh contour outlines extending off the top edge
+          h('path', {
+            d: 'M 284 66 L 415 -18',
+            fill: 'none',
+            stroke: ink,
+            strokeWidth: 1.5,
+            strokeLinecap: 'round'
+          }),
+          h('path', {
+            d: 'M 400 204 L 578 -18',
+            fill: 'none',
+            stroke: ink,
+            strokeWidth: 1.5,
+            strokeLinecap: 'round'
+          })
+        ),
 
         // 2. Outer Torso / Pelvis Body Contour (matching user's skin tone)
         h('path', {

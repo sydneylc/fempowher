@@ -6,32 +6,24 @@
  * modification, or reuse of this code or the FemPowHer name without prior
  * written permission is strictly prohibited.
  *
- * Interactive 360-degree 3D mesh viewer for OB/GYN procedure tools.
- * Zero external dependencies: high-DPI smooth-shaded polygon renderer (zero internal
- * wireframe grid) with full mouse + touch drag rotation across all angles.
+ * Interactive 360-degree 3D viewer for OB/GYN procedure tools.
+ * Zero external dependencies: native WebGL per-pixel Phong smooth shading
+ * (100% silky-smooth brushed stainless steel, zero wireframe grids or facets)
+ * with full mouse + touch drag rotation across all angles.
  */
 
 import React, { useState, useRef, useEffect } from 'https://esm.sh/react@18.3.1';
 
 const h = React.createElement;
 
-function parseHex(hex) {
+function parseHexNorm(hex) {
   const c = String(hex || '#CBD5E1').replace('#', '');
   const f = c.length === 3 ? c[0] + c[0] + c[1] + c[1] + c[2] + c[2] : c.padEnd(6, '0');
   return [
-    parseInt(f.slice(0, 2), 16) || 200,
-    parseInt(f.slice(2, 4), 16) || 208,
-    parseInt(f.slice(4, 6), 16) || 220
+    (parseInt(f.slice(0, 2), 16) || 200) / 255,
+    (parseInt(f.slice(2, 4), 16) || 208) / 255,
+    (parseInt(f.slice(4, 6), 16) || 220) / 255
   ];
-}
-
-function shadeColor(hex, intensity, spec = 0) {
-  const [r, g, b] = parseHex(hex);
-  const k = Math.max(0.36, Math.min(1.22, intensity));
-  const rr = Math.min(255, Math.round(r * k + spec * 82));
-  const gg = Math.min(255, Math.round(g * k + spec * 82));
-  const bb = Math.min(255, Math.round(b * k + spec * 88));
-  return `rgb(${rr},${gg},${bb})`;
 }
 
 // Quaternion helpers for smooth gimbal-free 360-degree rotation
@@ -56,24 +48,35 @@ function quatNormalize(q) {
   return [q[0] / len, q[1] / len, q[2] / len, q[3] / len];
 }
 
-function rotatePointByQuat(p, q) {
-  const [x, y, z] = p;
-  const [qx, qy, qz, qw] = q;
-  const ix = qw * x + qy * z - qz * y;
-  const iy = qw * y + qz * x - qx * z;
-  const iz = qw * z + qx * y - qy * x;
-  const iw = -qx * x - qy * y - qz * z;
-  return [
-    ix * qw + iw * -qx + iy * -qz - iz * -qy,
-    iy * qw + iw * -qy + iz * -qx - ix * -qz,
-    iz * qw + iw * -qz + ix * -qy - iy * -qx
-  ];
+function quatToMat4(q) {
+  const [x, y, z, w] = q;
+  const x2 = x + x, y2 = y + y, z2 = z + z;
+  const xx = x * x2, xy = x * y2, xz = x * z2;
+  const yy = y * y2, yz = y * z2, zz = z * z2;
+  const wx = w * x2, wy = w * y2, wz = w * z2;
+  return new Float32Array([
+    1 - (yy + zz), xy + wz, xz - wy, 0,
+    xy - wz, 1 - (xx + zz), yz + wx, 0,
+    xz + wy, yz - wx, 1 - (xx + yy), 0,
+    0, 0, 0, 1
+  ]);
+}
+
+function makePerspectiveMat4(fovRad, aspect, near, far) {
+  const f = 1.0 / Math.tan(fovRad * 0.5);
+  const nf = 1 / (near - far);
+  return new Float32Array([
+    f / aspect, 0, 0, 0,
+    0, f, 0, 0,
+    0, 0, (far + near) * nf, -1,
+    0, 0, 2 * far * near * nf, 0
+  ]);
 }
 
 function makeDefaultQuat(toolId) {
   if (toolId === 'speculum') {
-    const qy = quatFromAxisAngle(0, 1, 0, -0.52);
-    const qx = quatFromAxisAngle(1, 0, 0, 0.20);
+    const qy = quatFromAxisAngle(0, 1, 0, -0.56);
+    const qx = quatFromAxisAngle(1, 0, 0, 0.22);
     return quatNormalize(quatMultiply(qx, qy));
   }
   if (toolId === 'uterine_sound') {
@@ -87,35 +90,91 @@ function makeDefaultQuat(toolId) {
   return quatNormalize(quatMultiply(qx, qy));
 }
 
-// Smooth surface primitives:
-// Internal mesh quads use strokeAlpha = 0 (seamless fill with self-color anti-gap stroke, NO wireframe grid!)
-// Crisp dark ink strokes are drawn ONLY on explicit outer contour/rim edges.
-function addQuad(faces, p0, p1, p2, p3, color, opts = {}) {
-  faces.push({
-    type: 'poly',
-    pts: [p0, p1, p2, p3],
-    color,
-    outline: Boolean(opts.outline),
-    stroke: opts.stroke || '#2B2235',
-    strokeAlpha: opts.strokeAlpha ?? 0,
-    shiny: opts.shiny ?? 0.45
-  });
+// Smooth vertex-normal geometry accumulator (positions, smooth vertex normals, vertex colors)
+function createMeshBuilder() {
+  return { pos: [], norm: [], col: [] };
 }
 
-function addContourLine(faces, pA, pB, color = '#2B2235', width = 1.35, alpha = 0.78) {
-  faces.push({
-    type: 'line',
-    pts: [pA, pB],
-    color,
-    width,
-    alpha
-  });
+function pushTri(mb, p0, n0, p1, n1, p2, n2, rgb) {
+  mb.pos.push(p0[0], p0[1], p0[2], p1[0], p1[1], p1[2], p2[0], p2[1], p2[2]);
+  mb.norm.push(n0[0], n0[1], n0[2], n1[0], n1[1], n1[2], n2[0], n2[1], n2[2]);
+  mb.col.push(rgb[0], rgb[1], rgb[2], rgb[0], rgb[1], rgb[2], rgb[0], rgb[1], rgb[2]);
 }
 
-function addBox(faces, cx, cy, cz, sx, sy, sz, color, transformFn = null, opts = {}) {
-  const hx = sx / 2;
-  const hy = sy / 2;
-  const hz = sz / 2;
+function computeTriNormal(a, b, c) {
+  const e1x = b[0] - a[0], e1y = b[1] - a[1], e1z = b[2] - a[2];
+  const e2x = c[0] - a[0], e2y = c[1] - a[1], e2z = c[2] - a[2];
+  const nx = e1y * e2z - e1z * e2y;
+  const ny = e1z * e2x - e1x * e2z;
+  const nz = e1x * e2y - e1y * e2x;
+  const len = Math.hypot(nx, ny, nz) || 1;
+  return [nx / len, ny / len, nz / len];
+}
+
+function addSmoothGridSurface(mb, grid, rgb, flipWinding = false) {
+  const rows = grid.length;
+  const cols = grid[0].length;
+  // Compute averaged smooth per-vertex normals across adjacent quads -> 100% silky smooth!
+  const vNorms = Array.from({ length: rows }, () =>
+    Array.from({ length: cols }, () => [0, 0, 0])
+  );
+
+  for (let i = 0; i < rows - 1; i++) {
+    for (let j = 0; j < cols - 1; j++) {
+      const p00 = grid[i][j];
+      const p10 = grid[i + 1][j];
+      const p11 = grid[i + 1][j + 1];
+      const p01 = grid[i][j + 1];
+      const nA = flipWinding ? computeTriNormal(p00, p01, p11) : computeTriNormal(p00, p10, p11);
+      const nB = flipWinding ? computeTriNormal(p00, p11, p10) : computeTriNormal(p00, p11, p01);
+      const nx = nA[0] + nB[0], ny = nA[1] + nB[1], nz = nA[2] + nB[2];
+      [
+        [i, j],
+        [i + 1, j],
+        [i + 1, j + 1],
+        [i, j + 1]
+      ].forEach(([ri, ci]) => {
+        vNorms[ri][ci][0] += nx;
+        vNorms[ri][ci][1] += ny;
+        vNorms[ri][ci][2] += nz;
+      });
+    }
+  }
+
+  for (let i = 0; i < rows; i++) {
+    for (let j = 0; j < cols; j++) {
+      const n = vNorms[i][j];
+      const len = Math.hypot(n[0], n[1], n[2]) || 1;
+      n[0] /= len; n[1] /= len; n[2] /= len;
+    }
+  }
+
+  for (let i = 0; i < rows - 1; i++) {
+    for (let j = 0; j < cols - 1; j++) {
+      const p00 = grid[i][j], n00 = vNorms[i][j];
+      const p10 = grid[i + 1][j], n10 = vNorms[i + 1][j];
+      const p11 = grid[i + 1][j + 1], n11 = vNorms[i + 1][j + 1];
+      const p01 = grid[i][j + 1], n01 = vNorms[i][j + 1];
+      if (flipWinding) {
+        pushTri(mb, p00, n00, p01, n01, p11, n11, rgb);
+        pushTri(mb, p00, n00, p11, n11, p10, n10, rgb);
+      } else {
+        pushTri(mb, p00, n00, p10, n10, p11, n11, rgb);
+        pushTri(mb, p00, n00, p11, n11, p01, n01, rgb);
+      }
+    }
+  }
+}
+
+function addFlatQuad(mb, p0, p1, p2, p3, rgb) {
+  const n = computeTriNormal(p0, p1, p2);
+  pushTri(mb, p0, n, p1, n, p2, n, rgb);
+  pushTri(mb, p0, n, p2, n, p3, n, rgb);
+}
+
+function addRoundedBox(mb, cx, cy, cz, sx, sy, sz, hex, transformFn = null) {
+  const rgb = parseHexNorm(hex);
+  const hx = sx / 2, hy = sy / 2, hz = sz / 2;
   const raw = [
     [cx - hx, cy - hy, cz - hz],
     [cx + hx, cy - hy, cz - hz],
@@ -127,23 +186,19 @@ function addBox(faces, cx, cy, cz, sx, sy, sz, color, transformFn = null, opts =
     [cx - hx, cy + hy, cz + hz]
   ];
   const v = transformFn ? raw.map(transformFn) : raw;
-  const fOpts = { strokeAlpha: opts.strokeAlpha ?? 0.42, shiny: opts.shiny ?? 0.42 };
-  addQuad(faces, v[4], v[5], v[6], v[7], color, fOpts);
-  addQuad(faces, v[1], v[0], v[3], v[2], color, fOpts);
-  addQuad(faces, v[0], v[4], v[7], v[3], color, fOpts);
-  addQuad(faces, v[5], v[1], v[2], v[6], color, fOpts);
-  addQuad(faces, v[3], v[7], v[6], v[2], color, fOpts);
-  addQuad(faces, v[0], v[1], v[5], v[4], color, fOpts);
+  addFlatQuad(mb, v[4], v[5], v[6], v[7], rgb);
+  addFlatQuad(mb, v[1], v[0], v[3], v[2], rgb);
+  addFlatQuad(mb, v[0], v[4], v[7], v[3], rgb);
+  addFlatQuad(mb, v[5], v[1], v[2], v[6], rgb);
+  addFlatQuad(mb, v[3], v[7], v[6], v[2], rgb);
+  addFlatQuad(mb, v[0], v[1], v[5], v[4], rgb);
 }
 
-function addCylinder(faces, pA, pB, rA, rB, segs, color, opts = {}) {
-  const dx = pB[0] - pA[0];
-  const dy = pB[1] - pA[1];
-  const dz = pB[2] - pA[2];
+function addSmoothCylinder(mb, pA, pB, rA, rB, segs, hex, opts = {}) {
+  const rgb = parseHexNorm(hex);
+  const dx = pB[0] - pA[0], dy = pB[1] - pA[1], dz = pB[2] - pA[2];
   const len = Math.hypot(dx, dy, dz) || 1;
-  const ux = dx / len;
-  const uy = dy / len;
-  const uz = dz / len;
+  const ux = dx / len, uy = dy / len, uz = dz / len;
   const ref = Math.abs(uy) < 0.85 ? [0, 1, 0] : [1, 0, 0];
   let vx = uy * ref[2] - uz * ref[1];
   let vy = uz * ref[0] - ux * ref[2];
@@ -154,91 +209,81 @@ function addCylinder(faces, pA, pB, rA, rB, segs, color, opts = {}) {
   const wy = uz * vx - ux * vz;
   const wz = ux * vy - uy * vx;
 
-  const ringA = [];
-  const ringB = [];
-  for (let i = 0; i < segs; i++) {
+  const ringA = [], ringB = [], nRing = [];
+  for (let i = 0; i <= segs; i++) {
     const a = (i / segs) * Math.PI * 2;
-    const ca = Math.cos(a);
-    const sa = Math.sin(a);
-    ringA.push([
-      pA[0] + (vx * ca + wx * sa) * rA,
-      pA[1] + (vy * ca + wy * sa) * rA,
-      pA[2] + (vz * ca + wz * sa) * rA
-    ]);
-    ringB.push([
-      pB[0] + (vx * ca + wx * sa) * rB,
-      pB[1] + (vy * ca + wy * sa) * rB,
-      pB[2] + (vz * ca + wz * sa) * rB
-    ]);
+    const ca = Math.cos(a), sa = Math.sin(a);
+    const nx = vx * ca + wx * sa;
+    const ny = vy * ca + wy * sa;
+    const nz = vz * ca + wz * sa;
+    nRing.push([nx, ny, nz]);
+    ringA.push([pA[0] + nx * rA, pA[1] + ny * rA, pA[2] + nz * rA]);
+    ringB.push([pB[0] + nx * rB, pB[1] + ny * rB, pB[2] + nz * rB]);
   }
-  const shiny = opts.shiny ?? 0.55;
-  // Seamless smooth curved sides (strokeAlpha: 0 -> ZERO grid lines!)
   for (let i = 0; i < segs; i++) {
-    const next = (i + 1) % segs;
-    addQuad(faces, ringA[i], ringA[next], ringB[next], ringB[i], color, { strokeAlpha: 0, shiny });
+    pushTri(mb, ringA[i], nRing[i], ringA[i + 1], nRing[i + 1], ringB[i + 1], nRing[i + 1], rgb);
+    pushTri(mb, ringA[i], nRing[i], ringB[i + 1], nRing[i + 1], ringB[i], nRing[i], rgb);
   }
-  if (opts.capA !== false && rA > 0.01) {
-    faces.push({ type: 'poly', pts: ringA.slice().reverse(), color, stroke: '#2B2235', strokeAlpha: 0.35, shiny });
+  if (opts.capA !== false && rA > 0.005) {
+    const nA = [-ux, -uy, -uz];
+    for (let i = 0; i < segs; i++) {
+      pushTri(mb, pA, nA, ringA[i + 1], nA, ringA[i], nA, rgb);
+    }
   }
-  if (opts.capB !== false && rB > 0.01) {
-    faces.push({ type: 'poly', pts: ringB.slice(), color, stroke: '#2B2235', strokeAlpha: 0.35, shiny });
+  if (opts.capB !== false && rB > 0.005) {
+    const nB = [ux, uy, uz];
+    for (let i = 0; i < segs; i++) {
+      pushTri(mb, pB, nB, ringB[i], nB, ringB[i + 1], nB, rgb);
+    }
   }
 }
 
-function addTorusRing(faces, cx, cy, cz, majorR, minorR, majorSegs, minorSegs, planeAxis, color) {
-  const pts = [];
-  for (let i = 0; i < majorSegs; i++) {
+function addSmoothTorus(mb, cx, cy, cz, majorR, minorR, majorSegs, minorSegs, planeAxis, hex) {
+  const rgb = parseHexNorm(hex);
+  const grid = [];
+  for (let i = 0; i <= majorSegs; i++) {
     const theta = (i / majorSegs) * Math.PI * 2;
-    const ct = Math.cos(theta);
-    const st = Math.sin(theta);
-    const ring = [];
-    for (let j = 0; j < minorSegs; j++) {
+    const ct = Math.cos(theta), st = Math.sin(theta);
+    const row = [];
+    for (let j = 0; j <= minorSegs; j++) {
       const phi = (j / minorSegs) * Math.PI * 2;
-      const cp = Math.cos(phi);
-      const sp = Math.sin(phi);
+      const cp = Math.cos(phi), sp = Math.sin(phi);
       const r = majorR + minorR * cp;
       const x = planeAxis === 'xy' ? cx + r * ct : cx + minorR * sp;
       const y = cy + r * st;
       const z = planeAxis === 'xy' ? cz + minorR * sp : cz + r * ct;
-      ring.push([x, y, z]);
+      row.push([x, y, z]);
     }
-    pts.push(ring);
+    grid.push(row);
   }
-  for (let i = 0; i < majorSegs; i++) {
-    const ni = (i + 1) % majorSegs;
-    for (let j = 0; j < minorSegs; j++) {
-      const nj = (j + 1) % minorSegs;
-      addQuad(faces, pts[i][j], pts[ni][j], pts[ni][nj], pts[i][nj], color, { strokeAlpha: 0, shiny: 0.58 });
-    }
-  }
+  addSmoothGridSurface(mb, grid, rgb, false);
 }
 
 /**
- * Smooth, grid-free hollow curved duckbill speculum blade with a true rounded spoon/duckbill tip!
- * Matches real anatomical shapes:
- * - Huffman / Pediatric: thin, slender bills (nearly full length) with smooth rounded curved end
- * - Pederson: flat, narrow bills with smooth rounded curved end
- * - Graves: wider, fuller curved duckbill spoon with broader rounded tip flare
+ * Silky-smooth, anatomically accurate curved duckbill speculum blade:
+ * - True medical aspect ratios (Graves gracefully wider & curvier, Pederson flat & narrow, Huffman extra-slender)
+ * - Curvier duckbill middle (subtle waist + curved belly arch + gentle inward duckbill spoon curve)
+ * - Smooth, broadly rounded semicircular ends on BOTH top & bottom bills (NEVER pointy!)
+ * - Rounded rolled metal rim connecting outer and inner surfaces with zero grid or sharp seams
  */
-function addDuckbillBlade(faces, cfg) {
+function addSmoothDuckbillBlade(mb, cfg) {
   const {
     isUpper,
     length,
-    baseHalfW,
-    tipFlareRatio,
+    waistHalfW,
+    bulbHalfW,
     archDepth,
-    spoonDip,
+    bellyCurve,
     pivotX,
     pivotY,
     angleRad,
-    outerColor,
-    innerColor
+    outerHex,
+    innerHex
   } = cfg;
 
-  const uSteps = 18; // high smoothness along bill -> zero faceting
-  const vSteps = 12; // high smoothness across curved arch
+  const uSteps = 34; // ultra-smooth length curve
+  const vSteps = 22; // ultra-smooth curved duckbill trough
   const dir = isUpper ? 1 : -1;
-
   const cosA = Math.cos(angleRad);
   const sinA = Math.sin(angleRad);
 
@@ -250,327 +295,389 @@ function addDuckbillBlade(faces, cfg) {
 
   const gridOut = [];
   const gridIn = [];
-  const thickness = 0.042;
+  const thickness = 0.044;
 
-  for (let iu = 0; iu <= uSteps; iu++) {
-    const u = iu / uSteps; // 0 = rear base near yoke, 1 = rounded duckbill nose
-    const xLocal = -u * length;
-
-    // Anatomically faithful duckbill width profile:
-    // 1. Slight waist taper in middle, gentle rounded spoon flare near u ~ 0.72..0.84,
-    // 2. Broad, smooth semi-circular rounded end (NEVER a sharp pointy triangle!).
-    let wFactor = 1.0;
-    if (u < 0.18) {
-      // Smoothly widens slightly at rear collar
-      const t = u / 0.18;
-      wFactor = 1.06 - 0.12 * t;
-    } else if (u < 0.76) {
-      // Gentle neck to subtle rounded duckbill spoon flare near distal third
-      const t = (u - 0.18) / 0.58;
-      wFactor = 0.94 + (tipFlareRatio - 0.94) * Math.pow(Math.sin(t * Math.PI * 0.65), 1.3);
+  // Compute duckbill width & longitudinal belly curve at parameter u (0 = rear collar, 1 = rounded tip)
+  const evalProfile = (u) => {
+    // 1. Width profile:
+    //    - Slightly wider rear collar (u = 0..0.22)
+    //    - Curvy slender waist in middle (u ~ 0.35)
+    //    - Graceful curved duckbill flare near distal bulb (u ~ 0.68..0.82)
+    //    - Broad, smooth semi-circular rounded duckbill nose (u = 0.80..1.00)
+    let w = waistHalfW;
+    if (u < 0.25) {
+      const t = u / 0.25;
+      const collarW = waistHalfW * 1.10;
+      w = collarW + (waistHalfW - collarW) * (0.5 - 0.5 * Math.cos(t * Math.PI));
+    } else if (u < 0.78) {
+      const t = (u - 0.25) / 0.53;
+      // Smooth S-curve swelling from slender middle waist into curvy duckbill spoon bulb
+      const s = 0.5 - 0.5 * Math.cos(t * Math.PI);
+      w = waistHalfW + (bulbHalfW - waistHalfW) * s;
     } else {
-      // True broad circular/elliptical rounded end cap (smooth semicircle!)
-      const t = (u - 0.76) / 0.24; // 0..1
-      // Keep minimum tiny width at u=1 so end closes smoothly without pinching into a sharp point
-      const semi = Math.sqrt(Math.max(0.015, 1 - Math.pow(t, 2.2)));
-      wFactor = tipFlareRatio * semi;
+      // Smooth broad semicircular rounded duckbill tip!
+      const t = (u - 0.78) / 0.22; // 0..1
+      const semi = Math.sqrt(Math.max(0.002, 1 - t * t));
+      w = bulbHalfW * semi;
     }
 
-    const w = baseHalfW * wFactor;
+    // 2. Longitudinal duckbill curve ("curvier middle" + gently rounded duckbill spoon tip):
+    //    Curves gracefully outward through the middle belly, then curls softly inward toward the rounded tip!
+    const middleSwell = Math.sin(Math.pow(u, 0.88) * Math.PI);
+    const tipCurlIn = u > 0.65 ? Math.pow((u - 0.65) / 0.35, 2.2) * (bellyCurve * 0.92) : 0;
+    const yCenter = dir * (0.095 + bellyCurve * middleSwell - tipCurlIn);
 
-    // Gentle spoon-curve along the bill length (curves smoothly inward/rounded at the duckbill tip!)
-    const billCurve =
-      dir *
-      (0.11 +
-        spoonDip * Math.sin(u * Math.PI * 0.82) -
-        (u > 0.72 ? spoonDip * 0.72 * Math.pow((u - 0.72) / 0.28, 2) : 0));
+    // 3. Cross-sectional dome depth fades smoothly into the rounded nose
+    const noseFade = u > 0.78 ? Math.sqrt(Math.max(0.06, 1 - Math.pow((u - 0.78) / 0.22, 2))) : 1;
+    const arch = archDepth * (0.72 + 0.28 * Math.sin(u * Math.PI)) * noseFade;
 
-    // Cross-sectional arch depth tapers smoothly into the rounded nose
-    const tipArchFade = u > 0.76 ? Math.sqrt(Math.max(0.08, 1 - Math.pow((u - 0.76) / 0.24, 2))) : 1;
-    const arch = archDepth * tipArchFade;
+    return { w, yCenter, arch };
+  };
+
+  for (let iu = 0; iu <= uSteps; iu++) {
+    const u = iu / uSteps;
+    const xLocal = -u * length;
+    const { w, yCenter, arch } = evalProfile(u);
 
     const rowOut = [];
     const rowIn = [];
     for (let iv = 0; iv <= vSteps; iv++) {
-      const v = (iv / vSteps) * 2 - 1; // -1..+1 across Z
+      const v = (iv / vSteps) * 2 - 1; // -1..+1 across width
       const zLocal = v * w;
       const archCurve = Math.cos(v * Math.PI * 0.5);
-      const yBase = billCurve + dir * arch * archCurve;
-      rowOut.push(transformLocal(xLocal, yBase + dir * thickness * 0.5, zLocal));
-      rowIn.push(transformLocal(xLocal, yBase - dir * thickness * 0.5, zLocal));
+      const yBase = yCenter + dir * arch * archCurve;
+      // Smoothly bevel thickness to 0 right at very tip nose so the outer & inner shells meet seamlessly
+      const tEdge = u > 0.96 ? (1 - (u - 0.96) / 0.04) * thickness : thickness;
+      rowOut.push(transformLocal(xLocal, yBase + dir * tEdge * 0.5, zLocal));
+      rowIn.push(transformLocal(xLocal, yBase - dir * tEdge * 0.5, zLocal));
     }
     gridOut.push(rowOut);
     gridIn.push(rowIn);
   }
 
-  // Smooth, gridless outer and inner curved metal surfaces (strokeAlpha: 0 -> ZERO grid lines!)
-  for (let iu = 0; iu < uSteps; iu++) {
-    for (let iv = 0; iv < vSteps; iv++) {
-      if (isUpper) {
-        addQuad(faces, gridOut[iu][iv], gridOut[iu + 1][iv], gridOut[iu + 1][iv + 1], gridOut[iu][iv + 1], outerColor, { strokeAlpha: 0, shiny: 0.65 });
-        addQuad(faces, gridIn[iu][iv + 1], gridIn[iu + 1][iv + 1], gridIn[iu + 1][iv], gridIn[iu][iv], innerColor, { strokeAlpha: 0, shiny: 0.22 });
-      } else {
-        addQuad(faces, gridOut[iu][iv + 1], gridOut[iu + 1][iv + 1], gridOut[iu + 1][iv], gridOut[iu][iv], outerColor, { strokeAlpha: 0, shiny: 0.65 });
-        addQuad(faces, gridIn[iu][iv], gridIn[iu + 1][iv], gridIn[iu + 1][iv + 1], gridIn[iu][iv + 1], innerColor, { strokeAlpha: 0, shiny: 0.22 });
-      }
-    }
-  }
+  const outRgb = parseHexNorm(outerHex);
+  const inRgb = parseHexNorm(innerHex);
+  const rimRgb = parseHexNorm('#D8E0EA');
 
-  // Smooth rounded side rims + crisp thin outer border contour line around the bill perimeter ONLY!
-  for (let iu = 0; iu < uSteps; iu++) {
-    addQuad(faces, gridOut[iu][0], gridIn[iu][0], gridIn[iu + 1][0], gridOut[iu + 1][0], '#CBD5E1', { strokeAlpha: 0, shiny: 0.5 });
-    addQuad(faces, gridOut[iu][vSteps], gridOut[iu + 1][vSteps], gridIn[iu + 1][vSteps], gridIn[iu][vSteps], '#CBD5E1', { strokeAlpha: 0, shiny: 0.5 });
-    addContourLine(faces, gridOut[iu][0], gridOut[iu + 1][0], '#2B2235', 1.25, 0.72);
-    addContourLine(faces, gridOut[iu][vSteps], gridOut[iu + 1][vSteps], '#2B2235', 1.25, 0.72);
+  // Silky-smooth outer & inner curved surfaces (averaged per-vertex normals!)
+  addSmoothGridSurface(mb, gridOut, outRgb, !isUpper);
+  addSmoothGridSurface(mb, gridIn, inRgb, isUpper);
+
+  // Smooth rounded left & right side rims closing blade thickness cleanly
+  const leftRim = [];
+  const rightRim = [];
+  for (let iu = 0; iu <= uSteps; iu++) {
+    leftRim.push([gridOut[iu][0], gridIn[iu][0]]);
+    rightRim.push([gridIn[iu][vSteps], gridOut[iu][vSteps]]);
   }
-  // Rounded nose rim contour closing the tip cleanly
-  for (let iv = 0; iv < vSteps; iv++) {
-    addContourLine(faces, gridOut[uSteps][iv], gridOut[uSteps][iv + 1], '#2B2235', 1.25, 0.72);
-  }
+  addSmoothGridSurface(mb, leftRim, rimRgb, !isUpper);
+  addSmoothGridSurface(mb, rightRim, rimRgb, !isUpper);
 }
 
 function buildToolMesh(toolId, opts = {}) {
-  const faces = [];
+  const mb = createMeshBuilder();
 
   if (toolId === 'speculum') {
     const sizeId = opts.speculumSize || 'graves';
-    const openFrac = Math.max(0, Math.min(1, Number(opts.bladeOpen ?? 0.38)));
+    const openFrac = Math.max(0, Math.min(1, Number(opts.bladeOpen ?? 0.36)));
 
-    // True anatomical proportions matching Sydney's drawing:
-    // - Huffman / Pediatric: NOT much shorter, just distinctly thinner slender bills with rounded curved tips
-    // - Pederson: narrow flat-ish bills with smooth rounded curved tips
-    // - Graves: thicker, wider, fuller curved duckbill spoon with broader rounded tip!
+    // Realistic medical proportions (NEVER comically wide!):
+    // - Huffman / Pediatric: nearly full length, extra-slender curved duckbill
+    // - Pederson: narrow flat-ish curved duckbill
+    // - Graves: gracefully wider, fuller curved duckbill with rounded spoon end
     const dims =
       sizeId === 'pederson'
-        ? { length: 2.08, baseHalfW: 0.34, tipFlareRatio: 1.05, archDepth: 0.13, spoonDip: 0.08 }
+        ? { length: 2.12, waistHalfW: 0.21, bulbHalfW: 0.24, archDepth: 0.11, bellyCurve: 0.11 }
         : sizeId === 'huffman'
-          ? { length: 1.94, baseHalfW: 0.22, tipFlareRatio: 1.02, archDepth: 0.10, spoonDip: 0.07 }
-          : { length: 2.14, baseHalfW: 0.52, tipFlareRatio: 1.24, archDepth: 0.24, spoonDip: 0.14 };
+          ? { length: 1.98, waistHalfW: 0.14, bulbHalfW: 0.16, archDepth: 0.085, bellyCurve: 0.095 }
+          : { length: 2.16, waistHalfW: 0.28, bulbHalfW: 0.34, archDepth: 0.18, bellyCurve: 0.16 };
 
-    // Center the whole speculum nicely around (0, 0, 0) so it fills the 3D widget large and centered!
-    const cxOff = 0.32;
-    const cyOff = 0.24;
+    const cxOff = 0.34;
+    const cyOff = 0.22;
 
-    const steelLight = '#E2E8F0';
-    const steelMid = '#BDC7D5';
-    const steelInner = '#94A3B8';
+    const steelBright = '#E6ECF3';
+    const steelMid = '#C8D2DE';
+    const steelInner = '#9AA7B8';
 
-    const upperAngle = -0.10 - openFrac * 0.34;
+    const upperAngle = -0.09 - openFrac * 0.32;
     const lowerAngle = 0.06 + openFrac * 0.09;
 
-    addDuckbillBlade(faces, {
+    addSmoothDuckbillBlade(mb, {
       isUpper: true,
       length: dims.length,
-      baseHalfW: dims.baseHalfW,
-      tipFlareRatio: dims.tipFlareRatio,
+      waistHalfW: dims.waistHalfW,
+      bulbHalfW: dims.bulbHalfW,
       archDepth: dims.archDepth,
-      spoonDip: dims.spoonDip,
+      bellyCurve: dims.bellyCurve,
       pivotX: 0.44 + cxOff,
-      pivotY: 0.20 + cyOff,
+      pivotY: 0.19 + cyOff,
       angleRad: upperAngle,
-      outerColor: steelLight,
-      innerColor: steelInner
+      outerHex: steelBright,
+      innerHex: steelInner
     });
 
-    addDuckbillBlade(faces, {
+    addSmoothDuckbillBlade(mb, {
       isUpper: false,
       length: dims.length,
-      baseHalfW: dims.baseHalfW,
-      tipFlareRatio: dims.tipFlareRatio,
+      waistHalfW: dims.waistHalfW,
+      bulbHalfW: dims.bulbHalfW,
       archDepth: dims.archDepth,
-      spoonDip: dims.spoonDip,
+      bellyCurve: dims.bellyCurve,
       pivotX: 0.44 + cxOff,
-      pivotY: 0.07 + cyOff,
+      pivotY: 0.06 + cyOff,
       angleRad: lowerAngle,
-      outerColor: steelMid,
-      innerColor: '#8393A7'
+      outerHex: steelMid,
+      innerHex: '#8796AA'
     });
 
     // Rear curved U-yoke / collar frame connecting blades to handle
-    const yokeHalfZ = dims.baseHalfW + 0.08;
+    const yokeHalfZ = dims.waistHalfW + 0.085;
     const px = 0.48 + cxOff;
-    addCylinder(faces, [px, 0.34 + cyOff, -yokeHalfZ], [px + 0.08, -0.16 + cyOff, -yokeHalfZ], 0.075, 0.075, 10, steelMid);
-    addCylinder(faces, [px, 0.34 + cyOff, yokeHalfZ], [px + 0.08, -0.16 + cyOff, yokeHalfZ], 0.075, 0.075, 10, steelMid);
-    addCylinder(faces, [px + 0.08, -0.16 + cyOff, -yokeHalfZ], [px + 0.08, -0.16 + cyOff, yokeHalfZ], 0.082, 0.082, 10, steelMid);
-    // Upper yoke arch over the viewing window
-    addCylinder(faces, [px, 0.34 + cyOff, -yokeHalfZ], [px + 0.04, 0.56 + cyOff, -yokeHalfZ * 0.52], 0.068, 0.068, 10, steelLight);
-    addCylinder(faces, [px + 0.04, 0.56 + cyOff, -yokeHalfZ * 0.52], [px + 0.04, 0.56 + cyOff, yokeHalfZ * 0.52], 0.068, 0.068, 10, steelLight);
-    addCylinder(faces, [px + 0.04, 0.56 + cyOff, yokeHalfZ * 0.52], [px, 0.34 + cyOff, yokeHalfZ], 0.068, 0.068, 10, steelLight);
+    addSmoothCylinder(mb, [px, 0.33 + cyOff, -yokeHalfZ], [px + 0.07, -0.16 + cyOff, -yokeHalfZ], 0.068, 0.068, 16, steelMid);
+    addSmoothCylinder(mb, [px, 0.33 + cyOff, yokeHalfZ], [px + 0.07, -0.16 + cyOff, yokeHalfZ], 0.068, 0.068, 16, steelMid);
+    addSmoothCylinder(mb, [px + 0.07, -0.16 + cyOff, -yokeHalfZ], [px + 0.07, -0.16 + cyOff, yokeHalfZ], 0.074, 0.074, 16, steelMid);
+    addSmoothCylinder(mb, [px, 0.33 + cyOff, -yokeHalfZ], [px + 0.04, 0.52 + cyOff, -yokeHalfZ * 0.52], 0.062, 0.062, 16, steelBright);
+    addSmoothCylinder(mb, [px + 0.04, 0.52 + cyOff, -yokeHalfZ * 0.52], [px + 0.04, 0.52 + cyOff, yokeHalfZ * 0.52], 0.062, 0.062, 16, steelBright);
+    addSmoothCylinder(mb, [px + 0.04, 0.52 + cyOff, yokeHalfZ * 0.52], [px, 0.33 + cyOff, yokeHalfZ], 0.062, 0.062, 16, steelBright);
 
-    // Main stationary downward grip handle
-    addBox(faces, px + 0.08, -0.82 + cyOff, 0, 0.18, 1.24, 0.24, steelMid, null, { strokeAlpha: 0.38 });
-    addCylinder(faces, [px + 0.08, -1.44 + cyOff, -0.09], [px + 0.08, -1.44 + cyOff, 0.09], 0.105, 0.105, 10, steelLight);
+    // Smooth contoured downward grip handle
+    addRoundedBox(mb, px + 0.07, -0.80 + cyOff, 0, 0.16, 1.22, 0.20, steelMid);
+    addSmoothCylinder(mb, [px + 0.07, -1.41 + cyOff, -0.07], [px + 0.07, -1.41 + cyOff, 0.07], 0.092, 0.092, 16, steelBright);
 
     // Front thumb lever arm (tilts smoothly as blades open)
     const leverTilt = -0.10 - openFrac * 0.22;
-    const lx0 = px - 0.22;
+    const lx0 = px - 0.20;
     const ly0 = 0.08 + cyOff;
     const leverRot = ([x, y, z]) => {
-      const dx = x - lx0;
-      const dy = y - ly0;
+      const dx = x - lx0, dy = y - ly0;
       return [
         lx0 + dx * Math.cos(leverTilt) - dy * Math.sin(leverTilt),
         ly0 + dx * Math.sin(leverTilt) + dy * Math.cos(leverTilt),
         z
       ];
     };
-    addBox(faces, lx0, -0.44 + cyOff, 0, 0.13, 0.96, 0.18, steelLight, leverRot, { strokeAlpha: 0.38 });
+    addRoundedBox(mb, lx0, -0.44 + cyOff, 0, 0.12, 0.94, 0.16, steelBright, leverRot);
 
     // Hinge pivot pin across yoke
-    addCylinder(faces, [px - 0.10, 0.08 + cyOff, -yokeHalfZ - 0.06], [px - 0.10, 0.08 + cyOff, yokeHalfZ + 0.06], 0.065, 0.065, 10, '#E2E8F0');
+    addSmoothCylinder(mb, [px - 0.09, 0.07 + cyOff, -yokeHalfZ - 0.05], [px - 0.09, 0.07 + cyOff, yokeHalfZ + 0.05], 0.058, 0.058, 16, '#EDF2F7');
 
-    // Rear angled adjustment screw rod + knurled thumb nut
-    addCylinder(faces, [px - 0.02, -0.24 + cyOff, 0], [px + 0.84, -0.58 + cyOff, 0], 0.045, 0.045, 10, '#64748B');
-    addCylinder(faces, [px + 0.42, -0.42 + cyOff, 0], [px + 0.54, -0.47 + cyOff, 0], 0.185, 0.185, 14, '#CBD5E1');
-    addCylinder(faces, [px + 0.80, -0.56 + cyOff, 0], [px + 0.88, -0.60 + cyOff, 0], 0.058, 0.05, 10, '#475569');
-
-    return faces;
+    // Rear angled adjustment screw rod + smooth round thumb nut
+    addSmoothCylinder(mb, [px - 0.02, -0.24 + cyOff, 0], [px + 0.80, -0.56 + cyOff, 0], 0.040, 0.040, 16, '#64748B');
+    addSmoothCylinder(mb, [px + 0.40, -0.41 + cyOff, 0], [px + 0.52, -0.46 + cyOff, 0], 0.175, 0.175, 24, '#D8E0EA');
+    addSmoothCylinder(mb, [px + 0.76, -0.54 + cyOff, 0], [px + 0.84, -0.58 + cyOff, 0], 0.052, 0.044, 16, '#475569');
+    return mb;
   }
 
   if (toolId === 'tenaculum') {
-    const steel = '#CBD5E1';
-    const steelDark = '#94A3B8';
-    addCylinder(faces, [-0.42, -1.28, -0.05], [0.0, 0.08, -0.04], 0.055, 0.048, 10, steel);
-    addCylinder(faces, [0.0, 0.08, -0.04], [0.22, 1.32, -0.03], 0.048, 0.032, 10, steel);
-    addCylinder(faces, [0.22, 1.32, -0.03], [0.04, 1.52, -0.02], 0.032, 0.018, 10, '#475569');
+    const steel = '#DCE4EE';
+    const steelDark = '#B5C0CE';
+    addSmoothCylinder(mb, [-0.42, -1.28, -0.05], [0.0, 0.08, -0.04], 0.055, 0.048, 16, steel);
+    addSmoothCylinder(mb, [0.0, 0.08, -0.04], [0.22, 1.32, -0.03], 0.048, 0.032, 16, steel);
+    addSmoothCylinder(mb, [0.22, 1.32, -0.03], [0.04, 1.52, -0.02], 0.032, 0.018, 14, '#475569');
 
-    addCylinder(faces, [0.42, -1.28, 0.05], [0.0, 0.08, 0.04], 0.055, 0.048, 10, steelDark);
-    addCylinder(faces, [0.0, 0.08, 0.04], [-0.22, 1.32, 0.03], 0.048, 0.032, 10, steelDark);
-    addCylinder(faces, [-0.22, 1.32, 0.03], [-0.04, 1.52, 0.02], 0.032, 0.018, 10, '#475569');
+    addSmoothCylinder(mb, [0.42, -1.28, 0.05], [0.0, 0.08, 0.04], 0.055, 0.048, 16, steelDark);
+    addSmoothCylinder(mb, [0.0, 0.08, 0.04], [-0.22, 1.32, 0.03], 0.048, 0.032, 16, steelDark);
+    addSmoothCylinder(mb, [-0.22, 1.32, 0.03], [-0.04, 1.52, 0.02], 0.032, 0.018, 14, '#475569');
 
-    addCylinder(faces, [0, 0.08, -0.10], [0, 0.08, 0.10], 0.09, 0.09, 12, '#E2E8F0');
-    addBox(faces, 0, -1.02, 0, 0.68, 0.08, 0.07, steelDark);
-    addTorusRing(faces, -0.48, -1.50, -0.04, 0.25, 0.055, 16, 8, 'xy', steel);
-    addTorusRing(faces, 0.48, -1.50, 0.04, 0.25, 0.055, 16, 8, 'xy', steelDark);
-    return faces;
+    addSmoothCylinder(mb, [0, 0.08, -0.10], [0, 0.08, 0.10], 0.09, 0.09, 18, '#EDF2F7');
+    addRoundedBox(mb, 0, -1.02, 0, 0.68, 0.08, 0.07, steelDark);
+    addSmoothTorus(mb, -0.48, -1.50, -0.04, 0.25, 0.055, 24, 12, 'xy', steel);
+    addSmoothTorus(mb, 0.48, -1.50, 0.04, 0.25, 0.055, 24, 12, 'xy', steelDark);
+    return mb;
   }
 
   if (toolId === 'uterine_sound') {
-    // Seamless, single-piece metallic/white graduated Uterine Sound (zero break/gap, NO blue collar!)
-    // Ergonomic flat thumb handle at bottom (-1.55..-0.72) seamlessly tapering into a continuous
-    // gently curved graduated rod (-0.72..+1.52) with aligned cm rings and a smooth rounded olive tip.
-    const steelLight = '#E2E8F0';
+    // Seamless single-piece metallic graduated Uterine Sound (zero gap, NO blue collar!)
+    const steelLight = '#E6ECF3';
     const steelMid = '#CBD5E1';
     const steelDark = '#94A3B8';
 
-    // 1. Contoured flat thumb handle (with rounded bottom end cap)
-    addBox(faces, 0, -1.16, 0, 0.28, 0.78, 0.11, steelLight, null, { strokeAlpha: 0.36 });
-    addCylinder(faces, [-0.10, -1.55, 0], [0.10, -1.55, 0], 0.062, 0.062, 10, steelLight);
-    // Subtle grip ridges on flat handle
+    addRoundedBox(mb, 0, -1.16, 0, 0.28, 0.78, 0.11, steelLight);
+    addSmoothCylinder(mb, [-0.10, -1.55, 0], [0.10, -1.55, 0], 0.062, 0.062, 16, steelLight);
     [-1.34, -1.18, -1.02].forEach((gy) => {
-      addBox(faces, 0, gy, 0.06, 0.18, 0.032, 0.015, steelDark, null, { strokeAlpha: 0 });
-      addBox(faces, 0, gy, -0.06, 0.18, 0.032, 0.015, steelDark, null, { strokeAlpha: 0 });
+      addRoundedBox(mb, 0, gy, 0.06, 0.18, 0.032, 0.014, steelDark);
+      addRoundedBox(mb, 0, gy, -0.06, 0.18, 0.032, 0.014, steelDark);
     });
 
-    // 2. Smooth tapered neck collar connecting handle (-0.78) DIRECTLY into shaft (-0.54) — zero gap!
-    addCylinder(faces, [0, -0.82, 0], [0, -0.54, 0], 0.115, 0.068, 14, steelMid, { capA: false, capB: false });
+    // Smooth tapered neck collar connecting handle directly into rod
+    addSmoothCylinder(mb, [0, -0.82, 0], [0, -0.54, 0], 0.115, 0.068, 20, steelMid, { capA: false, capB: false });
 
-    // 3. Continuous gently curved slender measuring rod sampled smoothly along a curve
     const rodPts = [];
-    const rodSteps = 16;
+    const rodSteps = 24;
     for (let i = 0; i <= rodSteps; i++) {
-      const t = i / rodSteps; // 0 at neck (-0.56) -> 1 at rounded tip (+1.50)
+      const t = i / rodSteps;
       const y = -0.56 + t * 2.06;
-      // Realistic gentle anterior uterine curve in the upper half of the sound
       const curveT = Math.max(0, (t - 0.32) / 0.68);
       const x = Math.pow(curveT, 2.0) * 0.36;
       const z = Math.pow(curveT, 1.8) * 0.08;
-      const r = 0.068 - t * 0.016; // smoothly tapers from 0.068 to 0.052
+      const r = 0.068 - t * 0.016;
       rodPts.push({ p: [x, y, z], r });
     }
-
     for (let i = 0; i < rodSteps; i++) {
-      addCylinder(faces, rodPts[i].p, rodPts[i + 1].p, rodPts[i].r, rodPts[i + 1].r, 14, steelLight, {
+      addSmoothCylinder(mb, rodPts[i].p, rodPts[i + 1].p, rodPts[i].r, rodPts[i + 1].r, 20, steelLight, {
         capA: false,
         capB: false
       });
     }
-
-    // 4. Clean flush centimeter tick bands aligned EXACTLY along the curved rod centerline
-    [5, 7, 9, 11, 13, 14].forEach((idx) => {
+    // Flush centimeter tick bands along curved rod
+    [7, 10, 13, 16, 19, 21].forEach((idx) => {
       const pA = rodPts[idx].p;
       const pB = rodPts[idx + 1].p;
-      const midA = [
-        pA[0] + (pB[0] - pA[0]) * 0.25,
-        pA[1] + (pB[1] - pA[1]) * 0.25,
-        pA[2] + (pB[2] - pA[2]) * 0.25
-      ];
-      const midB = [
-        pA[0] + (pB[0] - pA[0]) * 0.55,
-        pA[1] + (pB[1] - pA[1]) * 0.55,
-        pA[2] + (pB[2] - pA[2]) * 0.55
-      ];
+      const midA = [pA[0] + (pB[0] - pA[0]) * 0.2, pA[1] + (pB[1] - pA[1]) * 0.2, pA[2] + (pB[2] - pA[2]) * 0.2];
+      const midB = [pA[0] + (pB[0] - pA[0]) * 0.6, pA[1] + (pB[1] - pA[1]) * 0.6, pA[2] + (pB[2] - pA[2]) * 0.6];
       const rBand = rodPts[idx].r + 0.005;
-      addCylinder(faces, midA, midB, rBand, rBand, 12, '#334155', { capA: false, capB: false });
+      addSmoothCylinder(mb, midA, midB, rBand, rBand, 18, '#334155', { capA: false, capB: false });
     });
 
-    // 5. Smooth rounded olive/bulbous atraumatic tip at the very top of the sound
+    // Smooth rounded olive tip
     const tipBase = rodPts[rodSteps].p;
     const prevPt = rodPts[rodSteps - 1].p;
-    const tdx = tipBase[0] - prevPt[0];
-    const tdy = tipBase[1] - prevPt[1];
-    const tdz = tipBase[2] - prevPt[2];
+    const tdx = tipBase[0] - prevPt[0], tdy = tipBase[1] - prevPt[1], tdz = tipBase[2] - prevPt[2];
     const tLen = Math.hypot(tdx, tdy, tdz) || 1;
     const tux = tdx / tLen, tuy = tdy / tLen, tuz = tdz / tLen;
     const tipMid = [tipBase[0] + tux * 0.06, tipBase[1] + tuy * 0.06, tipBase[2] + tuz * 0.06];
     const tipEnd = [tipBase[0] + tux * 0.13, tipBase[1] + tuy * 0.13, tipBase[2] + tuz * 0.13];
-    addCylinder(faces, tipBase, tipMid, 0.052, 0.088, 14, '#F8FAFC', { capA: false, capB: false });
-    addCylinder(faces, tipMid, tipEnd, 0.088, 0.032, 14, '#FFFFFF', { capA: false, capB: true });
-    return faces;
+    addSmoothCylinder(mb, tipBase, tipMid, 0.052, 0.088, 20, '#F8FAFC', { capA: false, capB: false });
+    addSmoothCylinder(mb, tipMid, tipEnd, 0.088, 0.025, 20, '#FFFFFF', { capA: false, capB: true });
+    return mb;
   }
 
   if (toolId === 'insertion_tube') {
-    addCylinder(faces, [0, -0.35, 0], [0, 1.45, 0], 0.10, 0.09, 14, '#BAE6FD');
-    addCylinder(faces, [0, 0.95, 0], [0, 1.48, 0], 0.055, 0.045, 10, '#FFFFFF');
-    addBox(faces, 0, 0.45, 0, 0.56, 0.16, 0.26, '#0284C7');
-    addBox(faces, 0, -0.95, 0, 0.44, 1.15, 0.22, '#FEF08A');
-    addBox(faces, 0, -0.82, 0.13, 0.24, 0.38, 0.10, '#0284C7');
-    addTorusRing(faces, 0, -1.66, 0, 0.22, 0.055, 14, 8, 'xy', '#FDE047');
-    return faces;
+    addSmoothCylinder(mb, [0, -0.35, 0], [0, 1.45, 0], 0.10, 0.09, 24, '#BAE6FD');
+    addSmoothCylinder(mb, [0, 0.95, 0], [0, 1.48, 0], 0.055, 0.045, 16, '#FFFFFF');
+    addRoundedBox(mb, 0, 0.45, 0, 0.56, 0.16, 0.26, '#0284C7');
+    addRoundedBox(mb, 0, -0.95, 0, 0.44, 1.15, 0.22, '#FEF08A');
+    addRoundedBox(mb, 0, -0.82, 0.13, 0.24, 0.38, 0.10, '#0284C7');
+    addSmoothTorus(mb, 0, -1.66, 0, 0.22, 0.055, 24, 12, 'xy', '#FDE047');
+    return mb;
   }
 
   if (toolId === 'iud_device') {
     const isCopper = opts.iudVariant === 'copper';
-    addCylinder(faces, [0, 0.88, 0], [-0.55, 0.96, 0], 0.078, 0.070, 12, '#FFFFFF');
-    addCylinder(faces, [-0.55, 0.96, 0], [-1.02, 0.78, 0], 0.070, 0.062, 12, '#FFFFFF');
-    addCylinder(faces, [0, 0.88, 0], [0.55, 0.96, 0], 0.078, 0.070, 12, '#FFFFFF');
-    addCylinder(faces, [0.55, 0.96, 0], [1.02, 0.78, 0], 0.070, 0.062, 12, '#FFFFFF');
-    addCylinder(faces, [0, 0.88, 0], [0, -0.85, 0], 0.078, 0.078, 12, '#FFFFFF');
+    addSmoothCylinder(mb, [0, 0.88, 0], [-0.55, 0.96, 0], 0.078, 0.070, 20, '#F8FAFC');
+    addSmoothCylinder(mb, [-0.55, 0.96, 0], [-1.02, 0.78, 0], 0.070, 0.062, 20, '#F8FAFC');
+    addSmoothCylinder(mb, [0, 0.88, 0], [0.55, 0.96, 0], 0.078, 0.070, 20, '#F8FAFC');
+    addSmoothCylinder(mb, [0.55, 0.96, 0], [1.02, 0.78, 0], 0.070, 0.062, 20, '#F8FAFC');
+    addSmoothCylinder(mb, [0, 0.88, 0], [0, -0.85, 0], 0.078, 0.078, 20, '#F8FAFC');
     if (isCopper) {
       for (let i = 0; i < 8; i++) {
         const y0 = 0.62 - i * 0.16;
-        addCylinder(faces, [0, y0, 0], [0, y0 - 0.11, 0], 0.118, 0.118, 12, '#D97706');
+        addSmoothCylinder(mb, [0, y0, 0], [0, y0 - 0.11, 0], 0.118, 0.118, 20, '#D97706');
       }
-      addCylinder(faces, [-0.46, 0.95, 0], [-0.74, 0.91, 0], 0.098, 0.098, 10, '#D97706');
-      addCylinder(faces, [0.46, 0.95, 0], [0.74, 0.91, 0], 0.098, 0.098, 10, '#D97706');
+      addSmoothCylinder(mb, [-0.46, 0.95, 0], [-0.74, 0.91, 0], 0.098, 0.098, 18, '#D97706');
+      addSmoothCylinder(mb, [0.46, 0.95, 0], [0.74, 0.91, 0], 0.098, 0.098, 18, '#D97706');
     } else {
-      addCylinder(faces, [0, 0.66, 0], [0, -0.54, 0], 0.128, 0.128, 14, '#E05A93');
+      addSmoothCylinder(mb, [0, 0.66, 0], [0, -0.54, 0], 0.128, 0.128, 24, '#E05A93');
     }
-    addTorusRing(faces, 0, -0.98, 0, 0.12, 0.04, 14, 8, 'xy', '#FFFFFF');
-    addCylinder(faces, [-0.04, -1.10, 0], [-0.14, -1.72, 0.06], 0.022, 0.018, 8, '#64748B');
-    addCylinder(faces, [0.04, -1.10, 0], [0.14, -1.72, -0.06], 0.022, 0.018, 8, '#64748B');
-    return faces;
+    addSmoothTorus(mb, 0, -0.98, 0, 0.12, 0.04, 24, 12, 'xy', '#F8FAFC');
+    addSmoothCylinder(mb, [-0.04, -1.10, 0], [-0.14, -1.72, 0.06], 0.022, 0.018, 12, '#64748B');
+    addSmoothCylinder(mb, [0.04, -1.10, 0], [0.14, -1.72, -0.06], 0.022, 0.018, 12, '#64748B');
+    return mb;
   }
 
   // medical_scissors
-  const sLight = '#CBD5E1';
-  const sDark = '#94A3B8';
-  addCylinder(faces, [-0.36, -1.24, -0.04], [0, 0.08, -0.04], 0.055, 0.055, 10, sLight);
-  addBox(faces, 0.18, 0.74, -0.04, 0.11, 1.32, 0.045, sLight, ([x, y, z]) => {
+  const sLight = '#DCE4EE';
+  const sDark = '#B5C0CE';
+  addSmoothCylinder(mb, [-0.36, -1.24, -0.04], [0, 0.08, -0.04], 0.055, 0.055, 16, sLight);
+  addRoundedBox(mb, 0.18, 0.74, -0.04, 0.11, 1.32, 0.045, sLight, ([x, y, z]) => {
     const a = -0.22;
-    const dx = x; const dy = y - 0.08;
+    const dx = x, dy = y - 0.08;
     return [dx * Math.cos(a) - dy * Math.sin(a), 0.08 + dx * Math.sin(a) + dy * Math.cos(a), z];
   });
-  addCylinder(faces, [0.36, -1.24, 0.04], [0, 0.08, 0.04], 0.055, 0.055, 10, sDark);
-  addBox(faces, -0.18, 0.74, 0.04, 0.11, 1.32, 0.045, sDark, ([x, y, z]) => {
+  addSmoothCylinder(mb, [0.36, -1.24, 0.04], [0, 0.08, 0.04], 0.055, 0.055, 16, sDark);
+  addRoundedBox(mb, -0.18, 0.74, 0.04, 0.11, 1.32, 0.045, sDark, ([x, y, z]) => {
     const a = 0.22;
-    const dx = x; const dy = y - 0.08;
+    const dx = x, dy = y - 0.08;
     return [dx * Math.cos(a) - dy * Math.sin(a), 0.08 + dx * Math.sin(a) + dy * Math.cos(a), z];
   });
-  addCylinder(faces, [0, 0.08, -0.09], [0, 0.08, 0.09], 0.085, 0.085, 12, '#E2E8F0');
-  addTorusRing(faces, -0.44, -1.48, -0.04, 0.25, 0.055, 16, 8, 'xy', sLight);
-  addTorusRing(faces, 0.44, -1.48, 0.04, 0.25, 0.055, 16, 8, 'xy', sDark);
-  return faces;
+  addSmoothCylinder(mb, [0, 0.08, -0.09], [0, 0.08, 0.09], 0.085, 0.085, 18, '#EDF2F7');
+  addSmoothTorus(mb, -0.44, -1.48, -0.04, 0.25, 0.055, 24, 12, 'xy', sLight);
+  addSmoothTorus(mb, 0.44, -1.48, 0.04, 0.25, 0.055, 24, 12, 'xy', sDark);
+  return mb;
+}
+
+const VERT_SHADER_SRC = `
+  attribute vec3 aPos;
+  attribute vec3 aNorm;
+  attribute vec3 aCol;
+  uniform mat4 uModel;
+  uniform mat4 uProj;
+  uniform float uCamDist;
+  varying vec3 vNorm;
+  varying vec3 vCol;
+  varying vec3 vViewPos;
+  void main() {
+    vec4 worldPos = uModel * vec4(aPos, 1.0);
+    vec4 viewPos = vec4(worldPos.x, worldPos.y, worldPos.z - uCamDist, 1.0);
+    vViewPos = viewPos.xyz;
+    vNorm = normalize((uModel * vec4(aNorm, 0.0)).xyz);
+    vCol = aCol;
+    gl_Position = uProj * viewPos;
+  }
+`;
+
+const FRAG_SHADER_SRC = `
+  precision mediump float;
+  varying vec3 vNorm;
+  varying vec3 vCol;
+  varying vec3 vViewPos;
+  void main() {
+    vec3 N = normalize(vNorm);
+    if (!gl_FrontFacing) N = -N;
+    vec3 V = normalize(-vViewPos);
+    // Warm top-left key light + soft cool right fill light for brushed stainless steel look
+    vec3 L1 = normalize(vec3(-0.45, 0.72, 0.65));
+    vec3 L2 = normalize(vec3(0.68, -0.25, 0.48));
+    float diff1 = max(dot(N, L1), 0.0);
+    float diff2 = max(dot(N, L2), 0.0);
+    vec3 H1 = normalize(L1 + V);
+    float spec1 = pow(max(dot(N, H1), 0.0), 28.0);
+    // Subtle dark silhouette fresnel edge so silver metal reads crisply on white studio canvas
+    float ndotv = clamp(dot(N, V), 0.0, 1.0);
+    float rimDark = mix(0.66, 1.0, smoothstep(0.0, 0.34, ndotv));
+    vec3 base = vCol * (0.46 + 0.56 * diff1 + 0.22 * diff2) * rimDark;
+    vec3 specCol = vec3(1.0, 0.99, 1.0) * spec1 * 0.42;
+    gl_FragColor = vec4(clamp(base + specCol, 0.0, 1.0), 1.0);
+  }
+`;
+
+function initWebGLContext(canvas) {
+  const gl =
+    canvas.getContext('webgl', { antialias: true, alpha: true, preserveDrawingBuffer: true }) ||
+    canvas.getContext('experimental-webgl', { antialias: true, alpha: true, preserveDrawingBuffer: true });
+  if (!gl) return null;
+
+  const compile = (type, src) => {
+    const sh = gl.createShader(type);
+    gl.shaderSource(sh, src);
+    gl.compileShader(sh);
+    if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) return null;
+    return sh;
+  };
+  const vs = compile(gl.VERTEX_SHADER, VERT_SHADER_SRC);
+  const fs = compile(gl.FRAGMENT_SHADER, FRAG_SHADER_SRC);
+  if (!vs || !fs) return null;
+
+  const prog = gl.createProgram();
+  gl.attachShader(prog, vs);
+  gl.attachShader(prog, fs);
+  gl.linkProgram(prog);
+  if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) return null;
+
+  gl.useProgram(prog);
+  return {
+    gl,
+    prog,
+    aPos: gl.getAttribLocation(prog, 'aPos'),
+    aNorm: gl.getAttribLocation(prog, 'aNorm'),
+    aCol: gl.getAttribLocation(prog, 'aCol'),
+    uModel: gl.getUniformLocation(prog, 'uModel'),
+    uProj: gl.getUniformLocation(prog, 'uProj'),
+    uCamDist: gl.getUniformLocation(prog, 'uCamDist'),
+    posBuf: gl.createBuffer(),
+    normBuf: gl.createBuffer(),
+    colBuf: gl.createBuffer()
+  };
 }
 
 export default function ObgynTool3DViewer({
@@ -578,10 +685,12 @@ export default function ObgynTool3DViewer({
   toolName,
   speculumSize = 'graves',
   onChangeSpeculumSize,
-  bladeOpen = 0.38,
+  bladeOpen = 0.36,
   onChangeBladeOpen
 }) {
   const canvasRef = useRef(null);
+  const glStateRef = useRef(null);
+  const meshCountRef = useRef(0);
   const quatRef = useRef(makeDefaultQuat(toolId));
   const draggingRef = useRef(false);
   const lastPtRef = useRef({ x: 0, y: 0 });
@@ -621,150 +730,80 @@ export default function ObgynTool3DViewer({
     };
   }, [is360Active]);
 
+  // Upload smooth mesh buffers whenever tool / size / bladeOpen changes
   useEffect(() => {
     const canvas = canvasRef.current;
     if (!canvas) return;
+    if (!glStateRef.current) {
+      glStateRef.current = initWebGLContext(canvas);
+    }
+    const st = glStateRef.current;
+    if (!st) return;
+
+    const { gl } = st;
+    const mb = buildToolMesh(toolId, { speculumSize, bladeOpen, iudVariant });
+    meshCountRef.current = mb.pos.length / 3;
+
+    gl.bindBuffer(gl.ARRAY_BUFFER, st.posBuf);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(mb.pos), gl.STATIC_DRAW);
+
+    gl.bindBuffer(gl.ARRAY_BUFFER, st.normBuf);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(mb.norm), gl.STATIC_DRAW);
+
+    gl.bindBuffer(gl.ARRAY_BUFFER, st.colBuf);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(mb.col), gl.STATIC_DRAW);
+
+    setRenderTick((n) => (n + 1) % 100000);
+  }, [toolId, speculumSize, bladeOpen, iudVariant]);
+
+  // Render smooth WebGL frame
+  useEffect(() => {
+    const canvas = canvasRef.current;
+    const st = glStateRef.current;
+    if (!canvas || !st || meshCountRef.current === 0) return;
+
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
     const rect = canvas.getBoundingClientRect();
     const cssW = Math.max(200, rect.width || 280);
     const cssH = Math.max(195, rect.height || 235);
-    if (canvas.width !== Math.round(cssW * dpr) || canvas.height !== Math.round(cssH * dpr)) {
-      canvas.width = Math.round(cssW * dpr);
-      canvas.height = Math.round(cssH * dpr);
-    }
-    const ctx = canvas.getContext('2d');
-    if (!ctx) return;
-
-    ctx.save();
-    ctx.scale(dpr, dpr);
-    ctx.clearRect(0, 0, cssW, cssH);
-
-    // Clean studio radial backdrop
-    const bgGrad = ctx.createRadialGradient(cssW * 0.5, cssH * 0.5, 14, cssW * 0.5, cssH * 0.5, Math.max(cssW, cssH) * 0.58);
-    bgGrad.addColorStop(0, '#FFFFFF');
-    bgGrad.addColorStop(1, '#FFF7FA');
-    ctx.fillStyle = bgGrad;
-    ctx.fillRect(0, 0, cssW, cssH);
-
-    // Soft subtle ground shadow beneath the tool
-    ctx.save();
-    ctx.fillStyle = 'rgba(159, 19, 58, 0.07)';
-    ctx.beginPath();
-    ctx.ellipse(cssW * 0.5, cssH * 0.90, cssW * 0.30, 10, 0, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.restore();
-
-    const meshItems = buildToolMesh(toolId, { speculumSize, bladeOpen, iudVariant });
-    const q = quatRef.current;
-
-    // Closer, larger projection so the Speculum, Sound, and every tool fill the widget boldly!
-    const camDist = 5.1;
-    const scale = Math.min(cssW, cssH) * (toolId === 'speculum' ? 1.46 : 1.48);
-    const cx = cssW * 0.50;
-    const cy = cssH * 0.52;
-
-    const lx = -0.42, ly = 0.68, lz = 0.60;
-
-    const projected = [];
-    for (let i = 0; i < meshItems.length; i++) {
-      const item = meshItems[i];
-      const rPts = item.pts.map((p) => rotatePointByQuat(p, q));
-      let avgZ = 0;
-      for (let k = 0; k < rPts.length; k++) avgZ += rPts[k][2];
-      avgZ /= rPts.length;
-
-      const screenPts = rPts.map(([px, py, pz]) => {
-        const denom = Math.max(1.6, camDist - pz);
-        const persp = scale / denom;
-        return [cx + px * persp, cy - py * persp];
-      });
-
-      if (item.type === 'line') {
-        projected.push({
-          type: 'line',
-          avgZ: avgZ + 0.025, // slightly in front of its edge quad
-          screenPts,
-          color: item.color,
-          width: item.width,
-          alpha: item.alpha
-        });
-        continue;
-      }
-
-      const a = rPts[0], b = rPts[1], c = rPts[2];
-      const e1x = b[0] - a[0], e1y = b[1] - a[1], e1z = b[2] - a[2];
-      const e2x = c[0] - a[0], e2y = c[1] - a[1], e2z = c[2] - a[2];
-      let nx = e1y * e2z - e1z * e2y;
-      let ny = e1z * e2x - e1x * e2z;
-      let nz = e1x * e2y - e1y * e2x;
-      const nLen = Math.hypot(nx, ny, nz) || 1;
-      nx /= nLen; ny /= nLen; nz /= nLen;
-      if (nz < 0) {
-        nx = -nx; ny = -ny; nz = -nz;
-      }
-
-      const ndotl = Math.max(0, nx * lx + ny * ly + nz * lz);
-      const intensity = 0.54 + ndotl * 0.60;
-      const hx = lx, hy = ly, hz = lz + 1;
-      const hLen = Math.hypot(hx, hy, hz) || 1;
-      const ndoth = Math.max(0, (nx * hx + ny * hy + nz * hz) / hLen);
-      const spec = Math.pow(ndoth, 16) * (item.shiny ?? 0.45);
-
-      projected.push({
-        type: 'poly',
-        avgZ,
-        screenPts,
-        fill: shadeColor(item.color, intensity, spec),
-        stroke: item.stroke,
-        strokeAlpha: item.strokeAlpha
-      });
+    const pxW = Math.round(cssW * dpr);
+    const pxH = Math.round(cssH * dpr);
+    if (canvas.width !== pxW || canvas.height !== pxH) {
+      canvas.width = pxW;
+      canvas.height = pxH;
     }
 
-    projected.sort((p1, p2) => p1.avgZ - p2.avgZ);
+    const { gl } = st;
+    gl.viewport(0, 0, pxW, pxH);
+    gl.clearColor(0, 0, 0, 0);
+    gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+    gl.enable(gl.DEPTH_TEST);
+    gl.depthFunc(gl.LEQUAL);
 
-    for (let i = 0; i < projected.length; i++) {
-      const p = projected[i];
-      if (p.type === 'line') {
-        ctx.save();
-        ctx.globalAlpha = p.alpha;
-        ctx.strokeStyle = p.color;
-        ctx.lineWidth = p.width;
-        ctx.lineCap = 'round';
-        ctx.beginPath();
-        ctx.moveTo(p.screenPts[0][0], p.screenPts[0][1]);
-        ctx.lineTo(p.screenPts[1][0], p.screenPts[1][1]);
-        ctx.stroke();
-        ctx.restore();
-        continue;
-      }
+    gl.useProgram(st.prog);
 
-      ctx.beginPath();
-      ctx.moveTo(p.screenPts[0][0], p.screenPts[0][1]);
-      for (let k = 1; k < p.screenPts.length; k++) {
-        ctx.lineTo(p.screenPts[k][0], p.screenPts[k][1]);
-      }
-      ctx.closePath();
-      ctx.fillStyle = p.fill;
-      ctx.fill();
+    const aspect = cssW / cssH;
+    const proj = makePerspectiveMat4((34 * Math.PI) / 180, aspect, 0.2, 40.0);
+    const model = quatToMat4(quatRef.current);
+    const camDist = toolId === 'speculum' ? 5.65 : 5.45;
 
-      if (p.strokeAlpha > 0.05) {
-        ctx.save();
-        ctx.globalAlpha = p.strokeAlpha;
-        ctx.strokeStyle = p.stroke;
-        ctx.lineWidth = 0.9;
-        ctx.lineJoin = 'round';
-        ctx.stroke();
-        ctx.restore();
-      } else {
-        // Self-colored 0.75px hairline eliminates sub-pixel polygon seams with ZERO visible grid!
-        ctx.strokeStyle = p.fill;
-        ctx.lineWidth = 0.75;
-        ctx.lineJoin = 'round';
-        ctx.stroke();
-      }
-    }
+    gl.uniformMatrix4fv(st.uProj, false, proj);
+    gl.uniformMatrix4fv(st.uModel, false, model);
+    gl.uniform1f(st.uCamDist, camDist);
 
-    ctx.restore();
+    gl.bindBuffer(gl.ARRAY_BUFFER, st.posBuf);
+    gl.enableVertexAttribArray(st.aPos);
+    gl.vertexAttribPointer(st.aPos, 3, gl.FLOAT, false, 0, 0);
+
+    gl.bindBuffer(gl.ARRAY_BUFFER, st.normBuf);
+    gl.enableVertexAttribArray(st.aNorm);
+    gl.vertexAttribPointer(st.aNorm, 3, gl.FLOAT, false, 0, 0);
+
+    gl.bindBuffer(gl.ARRAY_BUFFER, st.colBuf);
+    gl.enableVertexAttribArray(st.aCol);
+    gl.vertexAttribPointer(st.aCol, 3, gl.FLOAT, false, 0, 0);
+
+    gl.drawArrays(gl.TRIANGLES, 0, meshCountRef.current);
   }, [toolId, speculumSize, bladeOpen, iudVariant, renderTick]);
 
   const handlePointerDown = (e) => {
@@ -889,25 +928,33 @@ export default function ObgynTool3DViewer({
       )
     ),
 
-    // Interactive 360° Canvas Stage
+    // Interactive 360° Smooth WebGL Studio Canvas Stage
     h(
       'div',
       {
         className: `relative flex-1 min-h-[195px] my-1.5 rounded-2xl overflow-hidden border transition ${
           is360Active ? 'border-[#CF366C] ring-1 ring-[#FEACEC]' : 'border-[#F3E6EE]'
         } cursor-grab active:cursor-grabbing select-none touch-none`,
+        style: {
+          background: 'radial-gradient(circle at 50% 48%, #FFFFFF 0%, #FFF7FA 100%)'
+        },
         onPointerDown: handlePointerDown,
         onPointerMove: handlePointerMove,
         onPointerUp: handlePointerUp,
         onPointerCancel: handlePointerUp
       },
+      // Subtle studio ground shadow underneath the 3D model
+      h('div', {
+        className: 'pointer-events-none absolute left-1/2 -translate-x-1/2 bottom-3 w-3/5 h-4 rounded-full',
+        style: { background: 'radial-gradient(ellipse at center, rgba(159,19,58,0.10) 0%, rgba(159,19,58,0) 70%)' }
+      }),
       h('canvas', {
         ref: canvasRef,
-        className: 'w-full h-full block'
+        className: 'w-full h-full block relative z-10'
       }),
       h(
         'div',
-        { className: 'pointer-events-none absolute bottom-1.5 right-2 px-2 py-0.5 rounded-full bg-white/85 border border-[#F3C8DA] text-[9px] font-extrabold text-[#9F133A]' },
+        { className: 'pointer-events-none absolute bottom-1.5 right-2 z-20 px-2 py-0.5 rounded-full bg-white/90 border border-[#F3C8DA] text-[9px] font-extrabold text-[#9F133A]' },
         '360° Drag'
       )
     ),

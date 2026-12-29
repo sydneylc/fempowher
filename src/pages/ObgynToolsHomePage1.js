@@ -9,7 +9,7 @@
 
 import React, { useState, useMemo, useEffect } from 'https://esm.sh/react@18.3.1';
 import { renderSubpageBackButton } from './PregnancyHomePage.js?v=429';
-import ObgynTool3DViewer from '../components/ObgynTool3DViewer.js?v=503';
+import ObgynTool3DViewer from '../components/ObgynTool3DViewer.js?v=506';
 import {
   ClinicianBetweenLegsView,
   SideAnatomyCrossSectionView

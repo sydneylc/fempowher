@@ -1845,8 +1845,14 @@
       'vaginal_birth',
       'c_section',
       'still_birth',
+      'braxton_hicks',
       'dropping_of_baby',
       'water_breaking',
+      'labor_induction',
+      'onset_of_contractions',
+      'early_labor',
+      'active_labor',
+      'transition_stage_labor',
       'labor_cervical_dilation',
       'placenta_delivery',
       'shoulder_dystocia',
@@ -2619,6 +2625,12 @@
         mammary_glands:  { scaleX: 1.04, scaleY: 1.04, morph: 10,  dx: 0, dy: -2 },
         uterus:          { scaleX: 1.00, scaleY: 1.00, morph: 0,   dx: 0, dy: 0 }
       },
+      braxton_hicks: {
+        uterus:          { scaleX: 1.44, scaleY: 1.40, morph: 72,  dx: 0, dy: 10 },
+        endometrium:     { scaleX: 1.44, scaleY: 1.40, morph: 68,  dx: 0, dy: 10 },
+        cervix:          { scaleX: 1.06, scaleY: 0.96, morph: 18,  dx: 0, dy: 2 },
+        fetus_baby:      { scaleX: 0.98, scaleY: 0.98, morph: 84,  dx: 0, dy: 16 }
+      },
       dropping_of_baby: {
         uterus:          { scaleX: 1.48, scaleY: 1.44, morph: 80,  dx: 0, dy: 16 },
         endometrium:     { scaleX: 1.48, scaleY: 1.44, morph: 72,  dx: 0, dy: 16 },
@@ -2631,6 +2643,39 @@
         water_sac:       { scaleX: 0.92, scaleY: 0.90, morph: -85, dx: 0, dy: 14 },
         amniotic_fluid:  { scaleX: 0.72, scaleY: 0.70, morph: -85, dx: 0, dy: 22 },
         fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 90,  dx: 0, dy: 20 }
+      },
+      labor_induction: {
+        uterus:          { scaleX: 1.46, scaleY: 1.42, morph: 76,  dx: 0, dy: 14 },
+        cervix:          { scaleX: 1.24, scaleY: 0.88, morph: 55,  dx: 0, dy: 2 },
+        vaginal_canal:   { scaleX: 1.14, scaleY: 1.02, morph: 36,  dx: 0, dy: 0 },
+        fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 88,  dx: 0, dy: 22 }
+      },
+      onset_of_contractions: {
+        uterus:          { scaleX: 1.47, scaleY: 1.41, morph: 82,  dx: 0, dy: 14 },
+        cervix:          { scaleX: 1.26, scaleY: 0.86, morph: 58,  dx: 0, dy: 2 },
+        vaginal_canal:   { scaleX: 1.16, scaleY: 1.02, morph: 42,  dx: 0, dy: 0 },
+        fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 90,  dx: 0, dy: 22 }
+      },
+      early_labor: {
+        uterus:          { scaleX: 1.47, scaleY: 1.42, morph: 78,  dx: 0, dy: 14 },
+        cervix:          { scaleX: 1.30, scaleY: 0.84, morph: 66,  dx: 0, dy: 1 },
+        vaginal_canal:   { scaleX: 1.22, scaleY: 1.02, morph: 54,  dx: 0, dy: 0 },
+        vaginal_opening: { scaleX: 1.18, scaleY: 1.14, morph: 48,  dx: 0, dy: 0 },
+        fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 90,  dx: 0, dy: 22 }
+      },
+      active_labor: {
+        uterus:          { scaleX: 1.48, scaleY: 1.42, morph: 84,  dx: 0, dy: 12 },
+        cervix:          { scaleX: 1.40, scaleY: 0.78, morph: 84,  dx: 0, dy: 0 },
+        vaginal_canal:   { scaleX: 1.32, scaleY: 1.04, morph: 76,  dx: 0, dy: 0 },
+        vaginal_opening: { scaleX: 1.32, scaleY: 1.26, morph: 74,  dx: 0, dy: 0 },
+        fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 92,  dx: 0, dy: 24 }
+      },
+      transition_stage_labor: {
+        uterus:          { scaleX: 1.49, scaleY: 1.42, morph: 92,  dx: 0, dy: 12 },
+        cervix:          { scaleX: 1.50, scaleY: 0.72, morph: 100, dx: 0, dy: 0 },
+        vaginal_canal:   { scaleX: 1.40, scaleY: 1.05, morph: 94,  dx: 0, dy: 0 },
+        vaginal_opening: { scaleX: 1.44, scaleY: 1.38, morph: 96,  dx: 0, dy: 0 },
+        fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 94,  dx: 0, dy: 26 }
       },
       labor_cervical_dilation: {
         uterus:          { scaleX: 1.48, scaleY: 1.42, morph: 78,  dx: 0, dy: 12 },
@@ -13019,6 +13064,12 @@
       const periodFilterIds = new Set(['menstruation_age', 'menstruation', 'first_period', 'first_period_after_birth']);
       const activePeriodFilter = activeAgeFilters.find(f => periodFilterIds.has(f.id) || periodFilterIds.has(f.preset));
       const crampFilterIds = new Set([
+        'braxton_hicks',
+        'labor_induction',
+        'onset_of_contractions',
+        'early_labor',
+        'active_labor',
+        'transition_stage_labor',
         'labor_cervical_dilation',
         'menstruation_age',
         'menstruation',
@@ -15414,6 +15465,18 @@
       for (const tp of NATURAL_CYCLES_SPLIT_TOPICS) {
         add(tp.label);
         add(tp.subtitle);
+        for (const sec of tp.sections || []) {
+          add(sec.title);
+          for (const it of sec.items || []) {
+            add(it.title);
+            add(it.desc);
+            add(it.sectionTag);
+            for (const sub of it.subItems || []) {
+              add(sub.title);
+              add(sub.desc);
+            }
+          }
+        }
         for (const it of tp.items || []) {
           add(it.title);
           add(it.desc);
@@ -15482,7 +15545,7 @@
 
       const tlTarget = resolveMyBodyTranslateTarget(code);
 
-      const cacheKey = `fempowher_mybody_full_i18n_v500_${code}`;
+      const cacheKey = `fempowher_mybody_full_i18n_v504_${code}`;
       let loadedMap = {};
       if (MY_BODY_BUILTIN_UI_I18N[baseLang]) {
         Object.assign(loadedMap, MY_BODY_BUILTIN_UI_I18N[baseLang]);
@@ -16318,14 +16381,20 @@
         minAge: 25,
         maxAge: 30,
         buttons: [
-          { id: 'dropping_of_baby', label: 'Dropping of baby', preset: 'dropping_of_baby', bg: '#FFF0F6', note: 'Baby settles lower into the pelvis', sectionHeaderNatOnly: '1. Dropping of Baby', parentGroup: 'birth_group', naturalCyclesOnly: true },
-          { id: 'water_breaking', label: 'Water breaking', preset: 'water_breaking', bg: '#E0F2FE', note: 'Amniotic sac releases fluid', sectionHeaderNatOnly: '2. Water Breaking', parentGroup: 'birth_group', naturalCyclesOnly: true },
-          { id: 'labor_cervical_dilation', label: 'Labor & Cervical Effacement / Dilation', preset: 'labor_cervical_dilation', bg: '#FFE5EC', note: 'The cervix softening, thinning out, and opening to 10 cm.', sectionHeaderNatOnly: '3. Labor & Cervical Effacement / Dilation', parentGroup: 'birth_group', naturalCyclesOnly: true },
-          { id: 'birth', label: 'Birth', preset: 'birth', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1', sectionHeaderNatOnly: '4. Delivery Modes', parentGroup: 'birth_group', isParentDefault: true },
-          { id: 'vaginal_birth', label: 'Vaginal', preset: 'vaginal_birth', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'birth_group' },
-          { id: 'c_section', label: 'C-section', preset: 'c_section', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'birth_group' },
+          { id: 'braxton_hicks', label: 'Braxton Hicks', preset: 'braxton_hicks', bg: '#FFF7FA', note: 'Practice uterine contractions before active labor', sectionHeaderNatOnly: 'Labor Begins', parentGroup: 'birth_group', naturalCyclesOnly: true },
+          { id: 'dropping_of_baby', label: 'Dropping of Baby', preset: 'dropping_of_baby', bg: '#FFF0F6', note: 'Baby settles lower into the pelvis', parentGroup: 'birth_group', naturalCyclesOnly: true },
+          { id: 'water_breaking', label: 'Water Breaking', preset: 'water_breaking', bg: '#E0F2FE', note: 'Amniotic sac releases fluid', parentGroup: 'birth_group', naturalCyclesOnly: true },
+          { id: 'labor_induction', label: 'Induction', preset: 'labor_induction', bg: '#FEF9C3', note: 'Medical steps to soften the cervix and begin labor when needed', parentGroup: 'birth_group', naturalCyclesOnly: true },
+          { id: 'onset_of_contractions', label: 'Onset of Contractions', preset: 'onset_of_contractions', bg: '#FFE8F0', note: 'Regular rhythmic contractions that begin true labor', parentGroup: 'birth_group', naturalCyclesOnly: true },
+          { id: 'early_labor', label: 'Early Labor', preset: 'early_labor', bg: '#FFE5EC', note: 'Cervix softens, thins, and opens from 0 to 6 cm', sectionHeaderNatOnly: 'Dilation and Effacement', parentGroup: 'birth_group', naturalCyclesOnly: true },
+          { id: 'active_labor', label: 'Active Labor', preset: 'active_labor', bg: '#FFDCE8', note: 'Stronger, closer contractions open the cervix from 6 to 8 cm', parentGroup: 'birth_group', naturalCyclesOnly: true },
+          { id: 'transition_stage_labor', label: 'Transition Stage Labor', preset: 'transition_stage_labor', bg: '#FFD1E1', note: 'Intense final dilation phase opening the cervix from 8 to 10 cm', parentGroup: 'birth_group', naturalCyclesOnly: true },
+          { id: 'labor_cervical_dilation', label: 'Labor & Cervical Effacement / Dilation', preset: 'labor_cervical_dilation', bg: '#FFE5EC', note: 'The cervix softening, thinning out, and opening to 10 cm.', parentGroup: 'birth_group', naturalCyclesOnly: true },
+          { id: 'birth', label: 'Birth', preset: 'birth', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1', sectionHeaderNatOnly: 'Pushing and Birth', parentGroup: 'birth_group', isParentDefault: true },
+          { id: 'vaginal_birth', label: 'Vaginal Delivery', preset: 'vaginal_birth', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'birth_group' },
+          { id: 'c_section', label: 'C-Section Delivery', preset: 'c_section', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'birth_group' },
           { id: 'still_birth', label: 'Still birth', preset: 'still_birth', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'birth_group' },
-          { id: 'placenta_delivery', label: 'Placenta Delivery (3rd Stage of Birth)', preset: 'placenta_delivery', bg: '#FFE8F5', note: 'The uterus contracting right after baby is born to deliver the placenta.', sectionHeaderNatOnly: '5. Placenta Delivery (3rd Stage of Birth)', parentGroup: 'birth_group', naturalCyclesOnly: true },
+          { id: 'placenta_delivery', label: 'Placenta Delivery', preset: 'placenta_delivery', bg: '#FFE8F5', note: 'The uterus contracts right after baby is born to deliver the placenta.', parentGroup: 'birth_group', naturalCyclesOnly: true },
           { id: 'shoulder_dystocia', label: 'Shoulder dystocia', preset: 'shoulder_dystocia', bg: '#FFE5EC', note: 'Baby shoulder stuck at pelvis', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'birth_group', isComplication: true },
           { id: 'postpartum_hemorrhage', label: 'Postpartum hemorrhage', preset: 'postpartum_hemorrhage', bg: '#FFE5EC', note: 'Heavy bleeding after birth', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'birth_group', isComplication: true },
           { id: 'breech_birth', label: 'Breech position', preset: 'breech_birth', bg: '#FFE5EC', note: 'Feet or bottom first', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'birth_group', isComplication: true },
@@ -17098,43 +17167,88 @@
       {
         id: 'birth_stages',
         label: 'Birth',
-        subtitle: 'Natural Stages of Labor, Delivery & Placenta Birth:',
-        items: [
+        subtitle: 'Stages of Labor, Delivery & Placenta Birth:',
+        sections: [
           {
-            id: 'dropping_of_baby',
-            title: '1. Dropping of Baby',
-            desc: 'Baby settles lower down into the pelvic cradle as the body prepares for labor.',
-            bg: '#FFF0F6'
+            title: 'Labor Begins:',
+            items: [
+              {
+                id: 'braxton_hicks',
+                title: 'Braxton Hicks',
+                desc: 'Irregular practice contractions that tighten the uterus as the body prepares for labor.',
+                bg: '#FFF7FA'
+              },
+              {
+                id: 'dropping_of_baby',
+                title: 'Dropping of Baby',
+                desc: 'Baby settles lower down into the pelvic cradle as the body prepares for labor.',
+                bg: '#FFF0F6'
+              },
+              {
+                id: 'water_breaking',
+                title: 'Water Breaking',
+                desc: 'The protective amniotic water sac opens and releases warm cushioning fluid.',
+                bg: '#E0F2FE'
+              },
+              {
+                id: 'labor_induction',
+                title: 'Induction',
+                desc: 'Medications or clinical methods used to soften the cervix and start labor when medically helpful.',
+                bg: '#FEF9C3'
+              },
+              {
+                id: 'onset_of_contractions',
+                title: 'Onset of Contractions',
+                desc: 'Regular, rhythmic uterine tightenings that grow longer, stronger, and closer together to start labor.',
+                bg: '#FFE8F0'
+              }
+            ]
           },
           {
-            id: 'water_breaking',
-            title: '2. Water Breaking',
-            desc: 'The protective amniotic water sac opens and releases warm cushioning fluid.',
-            bg: '#E0F2FE'
+            title: 'Dilation and Effacement:',
+            items: [
+              {
+                id: 'early_labor',
+                title: 'Early Labor',
+                desc: 'The cervix softens, thins (effaces), and opens from about 0 to 6 cm with mild to moderate contractions.',
+                bg: '#FFE5EC'
+              },
+              {
+                id: 'active_labor',
+                title: 'Active Labor',
+                desc: 'Stronger, closer contractions steadily open the cervix from about 6 to 8 cm as baby moves deeper.',
+                bg: '#FFDCE8'
+              },
+              {
+                id: 'transition_stage_labor',
+                title: 'Transition Stage Labor',
+                desc: 'The shortest, most intense dilation phase as the cervix finishes opening from 8 to 10 cm before pushing.',
+                bg: '#FFD1E1'
+              }
+            ]
           },
           {
-            id: 'labor_cervical_dilation',
-            title: '3. Labor & Cervical Effacement / Dilation',
-            desc: 'The cervix softening, thinning out, and opening to 10 cm.',
-            bg: '#FFE5EC'
-          },
-          {
-            id: 'vaginal_birth',
-            title: '4a. Vaginal Delivery',
-            desc: 'Baby travels down through the fully dilated cervix, stretchy vaginal canal, and vaginal opening.',
-            bg: '#FFFFFF'
-          },
-          {
-            id: 'c_section',
-            title: '4b. C-Section Delivery',
-            desc: 'Baby is delivered safely through a gentle low-transverse surgical opening in the lower uterus.',
-            bg: '#FFFFFF'
-          },
-          {
-            id: 'placenta_delivery',
-            title: '5. Placenta Delivery (3rd Stage of Birth)',
-            desc: 'The uterus contracting right after baby is born to deliver the placenta.',
-            bg: '#FFE8F5'
+            title: 'Pushing and Birth:',
+            items: [
+              {
+                id: 'vaginal_birth',
+                title: 'Vaginal Delivery',
+                desc: 'Baby travels down through the fully dilated cervix, stretchy vaginal canal, and vaginal opening.',
+                bg: '#FFFFFF'
+              },
+              {
+                id: 'c_section',
+                title: 'C-Section Delivery',
+                desc: 'Baby is delivered through a low-transverse surgical opening in the lower abdomen and uterus.',
+                bg: '#FFFFFF'
+              },
+              {
+                id: 'placenta_delivery',
+                title: 'Placenta Delivery',
+                desc: 'The uterus contracts right after baby is born to separate and deliver the placenta.',
+                bg: '#FFE8F5'
+              }
+            ]
           }
         ]
       },
@@ -17361,10 +17475,15 @@
         miniSlider.value = Math.round(currentAgePercent * 100);
       }
 
-      // 1. Render Left Topic Menu (All 8 categories visible at once!)
+      // 1. Render Left Topic Menu (All categories visible at once!)
+      const getTopicFlatItems = (tp) =>
+        Array.isArray(tp.sections) && tp.sections.length > 0
+          ? tp.sections.flatMap(sec => sec.items || [])
+          : (tp.items || []);
+
       leftNav.innerHTML = NATURAL_CYCLES_SPLIT_TOPICS.map(tp => {
         const isCurrent = tp.id === curTopic.id;
-        const activeCount = tp.items.reduce((acc, it) => {
+        const activeCount = getTopicFlatItems(tp).reduce((acc, it) => {
           if (Array.isArray(it.subItems) && it.subItems.length > 0) {
             return acc + it.subItems.filter(sub => activeIds.has(sub.id)).length;
           }
@@ -17396,7 +17515,7 @@
       }).join('');
 
       // 2. Render Right Step-by-Step Detail Cards for the Selected Topic
-      const cardsHtml = curTopic.items.map(it => {
+      const renderTopicItemCard = (it) => {
         if (Array.isArray(it.subItems) && it.subItems.length > 0) {
           const isSubOpen = !!openNatCyclesSubDropdowns[it.id];
           const activeSubCount = it.subItems.filter(sub => activeIds.has(sub.id)).length;
@@ -17499,16 +17618,30 @@
             }
           </button>
         `;
-      }).join('');
+      };
 
-      rightStage.innerHTML = `
-        <div class="text-[11px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1">
-          ${trMyBodyPhrase(curTopic.subtitle)}
-        </div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 items-start">
-          ${cardsHtml}
-        </div>
-      `;
+      if (Array.isArray(curTopic.sections) && curTopic.sections.length > 0) {
+        rightStage.innerHTML = curTopic.sections.map((sec, sIdx) => `
+          <div class="${sIdx > 0 ? 'mt-3 pt-1' : ''}">
+            <div class="text-[11px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1 mb-2">
+              ${trMyBodyPhrase(sec.title)}
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 items-start">
+              ${(sec.items || []).map(renderTopicItemCard).join('')}
+            </div>
+          </div>
+        `).join('');
+      } else {
+        const cardsHtml = (curTopic.items || []).map(renderTopicItemCard).join('');
+        rightStage.innerHTML = `
+          <div class="text-[11px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1">
+            ${trMyBodyPhrase(curTopic.subtitle)}
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 items-start">
+            ${cardsHtml}
+          </div>
+        `;
+      }
     }
 
     function renderAgeCarouselColumns() {

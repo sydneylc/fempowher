@@ -786,19 +786,25 @@ export function SideAnatomyCrossSectionView({
         }),
 
         // 10. SPECULUM IN SIDE PROFILE (NO HANDS! Smoothly enters & opens synced with Clinician's View)
+        // Aligned with the natural upward-left vaginal canal axis (~ +7 deg in SVG coords),
+        // upper blade rotates CLOCKWISE (+deg) so its left tip swings UPWARD,
+        // lower blade rotates COUNTER-CLOCKWISE (-deg) so its left tip swings DOWNWARD (never crossing!).
         h(
           'g',
-          { id: 'SideSpeculumGroup' },
-          // Upper blade (pivots upward around hinge pivotX, pivotY)
+          {
+            id: 'SideSpeculumGroup',
+            transform: `rotate(7 ${pivotX.toFixed(1)} ${pivotY.toFixed(1)})`
+          },
+          // Upper blade (pivots UPWARD cleanly around upper hinge)
           h(
             'g',
-            { transform: `rotate(${(-openDeg).toFixed(2)} ${pivotX.toFixed(1)} ${pivotY.toFixed(1)})` },
+            { transform: `rotate(${(openDeg * 0.78).toFixed(2)} ${pivotX.toFixed(1)} ${(pivotY - 4).toFixed(1)})` },
             h('path', {
-              d: `M ${(pivotX - bladeLen).toFixed(1)} ${(pivotY - 12 - bladeThick * 0.5).toFixed(1)}
-                  C ${(pivotX - bladeLen - 8).toFixed(1)} ${(pivotY - 11).toFixed(1)}, ${(pivotX - bladeLen - 4).toFixed(1)} ${(pivotY - 4).toFixed(1)}, ${(pivotX - bladeLen + 8).toFixed(1)} ${(pivotY - 4).toFixed(1)}
-                  L ${(pivotX - 4).toFixed(1)} ${(pivotY - 3).toFixed(1)}
-                  L ${(pivotX + 8).toFixed(1)} ${(pivotY - 10).toFixed(1)}
-                  L ${(pivotX - 4).toFixed(1)} ${(pivotY - 12 - bladeThick * 0.45).toFixed(1)} Z`,
+              d: `M ${(pivotX - bladeLen).toFixed(1)} ${(pivotY - 10 - bladeThick * 0.45).toFixed(1)}
+                  C ${(pivotX - bladeLen - 9).toFixed(1)} ${(pivotY - 9 - bladeThick * 0.25).toFixed(1)}, ${(pivotX - bladeLen - 8).toFixed(1)} ${(pivotY - 2).toFixed(1)}, ${(pivotX - bladeLen + 6).toFixed(1)} ${(pivotY - 2).toFixed(1)}
+                  L ${(pivotX - 2).toFixed(1)} ${(pivotY - 2).toFixed(1)}
+                  L ${(pivotX + 8).toFixed(1)} ${(pivotY - 9).toFixed(1)}
+                  L ${(pivotX - 4).toFixed(1)} ${(pivotY - 10 - bladeThick * 0.42).toFixed(1)} Z`,
               fill: 'url(#side-steel-grad)',
               stroke: ink,
               strokeWidth: 1.6,
@@ -806,7 +812,7 @@ export function SideAnatomyCrossSectionView({
             }),
             // Upper rear thumb lever extending down-right from upper blade hinge
             h('path', {
-              d: `M ${(pivotX + 2).toFixed(1)} ${(pivotY - 8).toFixed(1)} L ${(pivotX + 22).toFixed(1)} ${(pivotY + 14).toFixed(1)} L ${(pivotX + 14).toFixed(1)} ${(pivotY + 20).toFixed(1)} L ${(pivotX - 4).toFixed(1)} ${(pivotY - 2).toFixed(1)} Z`,
+              d: `M ${(pivotX + 2).toFixed(1)} ${(pivotY - 7).toFixed(1)} L ${(pivotX + 22).toFixed(1)} ${(pivotY + 14).toFixed(1)} L ${(pivotX + 14).toFixed(1)} ${(pivotY + 20).toFixed(1)} L ${(pivotX - 4).toFixed(1)} ${(pivotY - 1).toFixed(1)} Z`,
               fill: '#CBD5E1',
               stroke: ink,
               strokeWidth: 1.4,
@@ -814,16 +820,16 @@ export function SideAnatomyCrossSectionView({
             })
           ),
 
-          // Lower blade (pivots gently downward around hinge)
+          // Lower blade (pivots DOWNWARD cleanly around lower hinge)
           h(
             'g',
-            { transform: `rotate(${(openDeg * 0.35).toFixed(2)} ${pivotX.toFixed(1)} ${pivotY.toFixed(1)})` },
+            { transform: `rotate(${(-openDeg * 0.42).toFixed(2)} ${pivotX.toFixed(1)} ${(pivotY + 4).toFixed(1)})` },
             h('path', {
-              d: `M ${(pivotX - bladeLen).toFixed(1)} ${(pivotY + 4).toFixed(1)}
-                  L ${(pivotX + 2).toFixed(1)} ${(pivotY + 6).toFixed(1)}
-                  L ${(pivotX + 2).toFixed(1)} ${(pivotY + 8 + bladeThick * 0.6).toFixed(1)}
-                  L ${(pivotX - bladeLen + 6).toFixed(1)} ${(pivotY + 6 + bladeThick * 0.65).toFixed(1)}
-                  C ${(pivotX - bladeLen - 6).toFixed(1)} ${(pivotY + 6 + bladeThick * 0.4).toFixed(1)}, ${(pivotX - bladeLen - 8).toFixed(1)} ${(pivotY + 4).toFixed(1)}, ${(pivotX - bladeLen).toFixed(1)} ${(pivotY + 4).toFixed(1)} Z`,
+              d: `M ${(pivotX - bladeLen).toFixed(1)} ${(pivotY + 3).toFixed(1)}
+                  L ${(pivotX + 2).toFixed(1)} ${(pivotY + 4).toFixed(1)}
+                  L ${(pivotX + 2).toFixed(1)} ${(pivotY + 7 + bladeThick * 0.55).toFixed(1)}
+                  L ${(pivotX - bladeLen + 6).toFixed(1)} ${(pivotY + 6 + bladeThick * 0.55).toFixed(1)}
+                  C ${(pivotX - bladeLen - 8).toFixed(1)} ${(pivotY + 6 + bladeThick * 0.35).toFixed(1)}, ${(pivotX - bladeLen - 9).toFixed(1)} ${(pivotY + 3).toFixed(1)}, ${(pivotX - bladeLen).toFixed(1)} ${(pivotY + 3).toFixed(1)} Z`,
               fill: 'url(#side-steel-grad)',
               stroke: ink,
               strokeWidth: 1.6,
@@ -831,10 +837,10 @@ export function SideAnatomyCrossSectionView({
             }),
             // Stationary downward handle of lower blade (clean, NO hand!)
             h('path', {
-              d: `M ${(pivotX - 4).toFixed(1)} ${(pivotY + 8).toFixed(1)}
-                  L ${(pivotX + 8).toFixed(1)} ${(pivotY + 8).toFixed(1)}
-                  L ${(pivotX + 26).toFixed(1)} ${(pivotY + 76).toFixed(1)}
-                  C ${(pivotX + 28).toFixed(1)} ${(pivotY + 84).toFixed(1)}, ${(pivotX + 16).toFixed(1)} ${(pivotY + 86).toFixed(1)}, ${(pivotX + 13).toFixed(1)} ${(pivotY + 78).toFixed(1)} Z`,
+              d: `M ${(pivotX - 4).toFixed(1)} ${(pivotY + 7).toFixed(1)}
+                  L ${(pivotX + 8).toFixed(1)} ${(pivotY + 7).toFixed(1)}
+                  L ${(pivotX + 22).toFixed(1)} ${(pivotY + 74).toFixed(1)}
+                  C ${(pivotX + 24).toFixed(1)} ${(pivotY + 82).toFixed(1)}, ${(pivotX + 12).toFixed(1)} ${(pivotY + 84).toFixed(1)}, ${(pivotX + 9).toFixed(1)} ${(pivotY + 76).toFixed(1)} Z`,
               fill: 'url(#side-steel-grad)',
               stroke: ink,
               strokeWidth: 1.6,
@@ -843,22 +849,22 @@ export function SideAnatomyCrossSectionView({
           ),
 
           // Hinge pin + threaded adjustment screw rod & knurled nut
-          h('circle', { cx: pivotX, cy: pivotY + 2, r: 4, fill: '#E2E8F0', stroke: ink, strokeWidth: 1.4 }),
+          h('circle', { cx: pivotX, cy: pivotY + 1, r: 4, fill: '#E2E8F0', stroke: ink, strokeWidth: 1.4 }),
           h('line', {
             x1: pivotX + 8,
-            y1: pivotY + 22,
+            y1: pivotY + 21,
             x2: pivotX + 44,
-            y2: pivotY + 2,
+            y2: pivotY + 1,
             stroke: '#475569',
             strokeWidth: 2.2,
             strokeLinecap: 'round'
           }),
           h('ellipse', {
             cx: pivotX + 30,
-            cy: pivotY + 10,
+            cy: pivotY + 9,
             rx: 4.5,
             ry: 8.5,
-            transform: `rotate(-30 ${(pivotX + 30).toFixed(1)} ${(pivotY + 10).toFixed(1)})`,
+            transform: `rotate(-30 ${(pivotX + 30).toFixed(1)} ${(pivotY + 9).toFixed(1)})`,
             fill: '#CBD5E1',
             stroke: ink,
             strokeWidth: 1.4

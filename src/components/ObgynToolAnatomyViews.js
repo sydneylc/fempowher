@@ -459,16 +459,56 @@ export function SideAnatomyCrossSectionView({
   const toolActT = isSpec ? 0 : easeInOut(p);
 
   // Speculum geometry in sagittal view: Huffman is thinner (not stubby), Pederson narrow, Graves fuller duckbill
-  const bladeLen = speculumSize === 'huffman' ? 102 : speculumSize === 'pederson' ? 110 : 114;
-  const bladeThick = speculumSize === 'graves' ? 11.5 : speculumSize === 'pederson' ? 7.5 : 5.6;
-  const slideOffsetX = (1 - enterT) * 92;
-  const slideOffsetY = (1 - enterT) * 24;
-  const openDeg = openT * (speculumSize === 'huffman' ? 11 : speculumSize === 'pederson' ? 14 : 17.5);
-  const canalSpread = openT * 10;
+  const bladeLen = speculumSize === 'huffman' ? 92 : speculumSize === 'pederson' ? 98 : 102;
+  const bladeThick = speculumSize === 'graves' ? 9.5 : speculumSize === 'pederson' ? 7.0 : 5.4;
+  const slideOffsetX = (1 - enterT) * 90;
+  const slideOffsetY = (1 - enterT) * 20;
 
   // Pivot point of the speculum hinge sits just outside the vaginal opening
-  const pivotX = 418 + slideOffsetX;
-  const pivotY = 181 + slideOffsetY;
+  const pivotX = 414 + slideOffsetX;
+  const pivotY = 186 + slideOffsetY;
+
+  // Exact SVG-coordinate rotation angles (SVG Y-down: +deg swings leftward blade UP, -deg swings it DOWN)
+  const baseDeg = 6;
+  const upperOpenDeg = openT * (speculumSize === 'huffman' ? 7.5 : speculumSize === 'pederson' ? 9.5 : 11.5);
+  const lowerOpenDeg = -openT * (speculumSize === 'huffman' ? 6.5 : speculumSize === 'pederson' ? 8.5 : 10.5);
+
+  // Compute exact outer-edge envelope of BOTH speculum blades inside the canal (when enterT > 0.2)
+  // so the elastic Vaginal Canal stretches wide around the blades and NEITHER bill ever leaves the canal!
+  const rotPt = (dx, dy, deg) => {
+    const r = (deg * Math.PI) / 180;
+    const c = Math.cos(r);
+    const s = Math.sin(r);
+    return { x: pivotX + dx * c - dy * s, y: pivotY + dx * s + dy * c };
+  };
+  const upTotalDeg = baseDeg + upperOpenDeg;
+  const loTotalDeg = baseDeg + lowerOpenDeg;
+  const upOuterYLocal = -(8 + bladeThick * 0.52);
+  const loOuterYLocal = 6 + bladeThick * 0.55;
+
+  const upTip = rotPt(-bladeLen, upOuterYLocal, upTotalDeg);
+  const upMid = rotPt(-bladeLen * 0.55, upOuterYLocal, upTotalDeg);
+  const upEntry = rotPt(-28, upOuterYLocal, upTotalDeg);
+
+  const loTip = rotPt(-bladeLen, loOuterYLocal, loTotalDeg);
+  const loMid = rotPt(-bladeLen * 0.55, loOuterYLocal, loTotalDeg);
+  const loEntry = rotPt(-28, loOuterYLocal, loTotalDeg);
+
+  // Smoothly blend canal walls from relaxed closed state to wide-open state wrapping outside both blades
+  const stretchInfluence = clamp01((enterT - 0.15) / 0.65);
+  const lerp = (a, b, t) => a + (b - a) * t;
+
+  const canalTopLeftY = lerp(156, Math.min(154, upTip.y - 7.5), stretchInfluence);
+  const canalTopMidY = lerp(161, Math.min(158, upMid.y - 7.5), stretchInfluence);
+  const canalTopRightY = lerp(169, Math.min(167, upEntry.y - 6.5), stretchInfluence);
+
+  const canalBotRightY = lerp(193, Math.max(195, loEntry.y + 6.5), stretchInfluence);
+  const canalBotMidY = lerp(190, Math.max(194, loMid.y + 7.5), stretchInfluence);
+  const canalBotLeftY = lerp(183, Math.max(186, loTip.y + 7.5), stretchInfluence);
+
+  // Adjacent soft pelvic organs yield gently as the elastic vaginal walls expand
+  const bladderShiftY = -openT * 9.5;
+  const rectumShiftY = openT * 8.5;
 
   // Secondary tool graphics inside the sagittal anatomy view
   const renderSecondaryToolSide = () => {
@@ -721,57 +761,78 @@ export function SideAnatomyCrossSectionView({
           )
         ),
 
-        // 5. Rectum & Lower Bowel (behind vaginal canal, warm terracotta brown)
-        h('path', {
-          d: 'M 92 172 C 148 176, 198 192, 238 214 C 266 230, 304 232, 344 214 C 356 208, 366 212, 372 222 C 358 242, 326 256, 286 254 C 242 252, 204 234, 168 214 C 142 200, 114 194, 92 192 Z',
-          fill: '#9A4436',
-          stroke: '#5C221A',
-          strokeWidth: 1.4
-        }),
-        // Subtle inner haustra folds on bowel
-        h('path', {
-          d: 'M 148 186 Q 162 198 156 208 M 196 202 Q 208 216 200 226 M 248 222 Q 258 236 252 248 M 302 226 Q 310 238 306 250',
-          fill: 'none',
-          stroke: '#7C2D22',
-          strokeWidth: 1.2,
-          opacity: 0.75
-        }),
+        // 5. Rectum & Lower Bowel (behind vaginal canal, gently yields downward as posterior vaginal wall expands)
+        h(
+          'g',
+          { transform: `translate(0, ${rectumShiftY.toFixed(1)})` },
+          h('path', {
+            d: 'M 92 184 C 148 188, 198 204, 240 222 C 272 234, 310 236, 350 224 C 362 220, 372 224, 376 232 C 360 250, 326 262, 286 260 C 242 258, 204 242, 168 224 C 142 210, 114 204, 92 202 Z',
+            fill: '#9A4436',
+            stroke: '#5C221A',
+            strokeWidth: 1.4
+          }),
+          // Subtle inner haustra folds on bowel
+          h('path', {
+            d: 'M 148 198 Q 162 208 156 218 M 196 212 Q 208 226 200 236 M 248 230 Q 258 242 252 254 M 304 234 Q 312 246 308 256',
+            fill: 'none',
+            stroke: '#7C2D22',
+            strokeWidth: 1.2,
+            opacity: 0.75
+          })
+        ),
 
-        // 6. Pubic Bone (oval cross-section anteriorly in front of bladder)
+        // 6. Pubic Bone (oval cross-section anteriorly in front of bladder, well above anterior vaginal wall)
         h('ellipse', {
-          cx: 356,
-          cy: 120,
-          rx: 13,
-          ry: 22,
-          transform: 'rotate(-26 356 120)',
+          cx: 358,
+          cy: (106 + bladderShiftY * 0.4).toFixed(1),
+          rx: 12,
+          ry: 20,
+          transform: `rotate(-28 358 ${(106 + bladderShiftY * 0.4).toFixed(1)})`,
           fill: '#FEF3C7',
           stroke: '#B45309',
           strokeWidth: 1.3
         }),
 
-        // 7. Urinary Bladder & Urethra (sky blue anteriorly, just like reference)
+        // 7. Urinary Bladder & Urethra (cleanly anterior above vaginal canal; gently shifts upward as anterior wall opens)
+        h(
+          'g',
+          { transform: `translate(0, ${bladderShiftY.toFixed(1)})` },
+          h('path', {
+            d: 'M 284 96 C 282 72, 314 66, 336 80 C 350 92, 352 114, 340 124 C 352 130, 370 136, 384 140 L 382 146 C 364 142, 344 136, 328 128 C 304 128, 286 116, 284 96 Z',
+            fill: 'url(#side-bladder-grad)',
+            stroke: '#0369A1',
+            strokeWidth: 1.4,
+            strokeLinejoin: 'round'
+          })
+        ),
+
+        // 8. Vaginal Canal (elastic muscular passage stretching WIDE OPEN around BOTH speculum blades!)
+        // Outer elastic vaginal wall tissue + deep maroon lumen guaranteeing speculum stays 100% inside the canal
         h('path', {
-          d: 'M 284 114 C 282 90, 314 82, 336 96 C 352 108, 354 134, 342 146 C 352 152, 370 156, 384 158 L 382 164 C 364 162, 344 156, 330 148 C 304 148, 286 136, 284 114 Z',
-          fill: 'url(#side-bladder-grad)',
-          stroke: '#0369A1',
-          strokeWidth: 1.4,
+          d: `M 294 ${canalTopLeftY.toFixed(1)}
+              Q 344 ${canalTopMidY.toFixed(1)} 388 ${canalTopRightY.toFixed(1)}
+              L 385 ${canalBotRightY.toFixed(1)}
+              Q 342 ${canalBotMidY.toFixed(1)} 290 ${canalBotLeftY.toFixed(1)}
+              C 282 ${((canalTopLeftY + canalBotLeftY) * 0.5).toFixed(1)}, 284 ${canalTopLeftY.toFixed(1)}, 294 ${canalTopLeftY.toFixed(1)} Z`,
+          fill: '#7F1237',
+          stroke: '#C4456E',
+          strokeWidth: 3.4,
+          strokeLinejoin: 'round'
+        }),
+        h('path', {
+          d: `M 294 ${canalTopLeftY.toFixed(1)}
+              Q 344 ${canalTopMidY.toFixed(1)} 388 ${canalTopRightY.toFixed(1)}
+              L 385 ${canalBotRightY.toFixed(1)}
+              Q 342 ${canalBotMidY.toFixed(1)} 290 ${canalBotLeftY.toFixed(1)} Z`,
+          fill: 'none',
+          stroke: '#4C0519',
+          strokeWidth: 1.2,
           strokeLinejoin: 'round'
         }),
 
-        // 8. Vaginal Canal (dynamically opens wider as the speculum blades open!)
+        // 9. Uterus & Cervix (pear-shaped organ curving over bladder, cervix framed inside the opened vaginal canal)
         h('path', {
-          d: `M 294 154
-              C 326 ${158 - canalSpread * 0.55}, 356 ${164 - canalSpread * 0.4}, 386 ${168 - canalSpread * 0.25}
-              L 382 ${194 + canalSpread * 0.45}
-              C 350 ${192 + canalSpread * 0.55}, 320 ${186 + canalSpread * 0.5}, 288 182 Z`,
-          fill: '#7F1237',
-          stroke: '#4C0519',
-          strokeWidth: 1.4
-        }),
-
-        // 9. Uterus & Cervix (pear-shaped organ curving over bladder, cervix protruding into top of vaginal canal)
-        h('path', {
-          d: 'M 206 126 C 204 104, 232 96, 260 110 C 284 122, 298 142, 314 154 C 322 160, 320 176, 308 180 C 296 184, 284 176, 272 170 C 244 164, 208 152, 206 126 Z',
+          d: 'M 206 132 C 204 110, 232 102, 260 116 C 284 128, 298 148, 314 160 C 322 166, 320 182, 308 186 C 296 190, 284 182, 272 176 C 244 170, 208 158, 206 132 Z',
           fill: 'url(#side-uterus-grad)',
           stroke: '#6B0F2E',
           strokeWidth: 1.6,
@@ -779,32 +840,29 @@ export function SideAnatomyCrossSectionView({
         }),
         // Inner uterine cavity + cervical canal
         h('path', {
-          d: 'M 222 124 C 228 114, 248 118, 266 130 C 280 140, 294 154, 312 166 C 304 170, 286 164, 268 156 C 244 148, 220 138, 222 124 Z',
+          d: 'M 222 130 C 228 120, 248 124, 266 136 C 280 146, 294 160, 312 172 C 304 176, 286 170, 268 162 C 244 154, 220 144, 222 130 Z',
           fill: '#FBCFE8',
           stroke: '#9F133A',
           strokeWidth: 1.1
         }),
 
-        // 10. SPECULUM IN SIDE PROFILE (NO HANDS! Smoothly enters & opens synced with Clinician's View)
-        // Aligned with the natural upward-left vaginal canal axis (~ +7 deg in SVG coords),
-        // upper blade rotates CLOCKWISE (+deg) so its left tip swings UPWARD,
-        // lower blade rotates COUNTER-CLOCKWISE (-deg) so its left tip swings DOWNWARD (never crossing!).
+        // 10. SPECULUM IN SIDE PROFILE (NO HANDS! Smoothly enters & opens 100% INSIDE the elastic Vaginal Canal)
         h(
           'g',
           {
             id: 'SideSpeculumGroup',
-            transform: `rotate(7 ${pivotX.toFixed(1)} ${pivotY.toFixed(1)})`
+            transform: `rotate(${baseDeg} ${pivotX.toFixed(1)} ${pivotY.toFixed(1)})`
           },
-          // Upper blade (pivots UPWARD cleanly around upper hinge)
+          // Upper blade (pivots UPWARD inside the anterior vaginal wall)
           h(
             'g',
-            { transform: `rotate(${(openDeg * 0.78).toFixed(2)} ${pivotX.toFixed(1)} ${(pivotY - 4).toFixed(1)})` },
+            { transform: `rotate(${upperOpenDeg.toFixed(2)} ${pivotX.toFixed(1)} ${(pivotY - 3).toFixed(1)})` },
             h('path', {
-              d: `M ${(pivotX - bladeLen).toFixed(1)} ${(pivotY - 10 - bladeThick * 0.45).toFixed(1)}
-                  C ${(pivotX - bladeLen - 9).toFixed(1)} ${(pivotY - 9 - bladeThick * 0.25).toFixed(1)}, ${(pivotX - bladeLen - 8).toFixed(1)} ${(pivotY - 2).toFixed(1)}, ${(pivotX - bladeLen + 6).toFixed(1)} ${(pivotY - 2).toFixed(1)}
+              d: `M ${(pivotX - bladeLen).toFixed(1)} ${(pivotY - 8 - bladeThick * 0.45).toFixed(1)}
+                  C ${(pivotX - bladeLen - 8).toFixed(1)} ${(pivotY - 7 - bladeThick * 0.25).toFixed(1)}, ${(pivotX - bladeLen - 7).toFixed(1)} ${(pivotY - 2).toFixed(1)}, ${(pivotX - bladeLen + 6).toFixed(1)} ${(pivotY - 2).toFixed(1)}
                   L ${(pivotX - 2).toFixed(1)} ${(pivotY - 2).toFixed(1)}
-                  L ${(pivotX + 8).toFixed(1)} ${(pivotY - 9).toFixed(1)}
-                  L ${(pivotX - 4).toFixed(1)} ${(pivotY - 10 - bladeThick * 0.42).toFixed(1)} Z`,
+                  L ${(pivotX + 8).toFixed(1)} ${(pivotY - 8).toFixed(1)}
+                  L ${(pivotX - 4).toFixed(1)} ${(pivotY - 8 - bladeThick * 0.42).toFixed(1)} Z`,
               fill: 'url(#side-steel-grad)',
               stroke: ink,
               strokeWidth: 1.6,
@@ -812,7 +870,7 @@ export function SideAnatomyCrossSectionView({
             }),
             // Upper rear thumb lever extending down-right from upper blade hinge
             h('path', {
-              d: `M ${(pivotX + 2).toFixed(1)} ${(pivotY - 7).toFixed(1)} L ${(pivotX + 22).toFixed(1)} ${(pivotY + 14).toFixed(1)} L ${(pivotX + 14).toFixed(1)} ${(pivotY + 20).toFixed(1)} L ${(pivotX - 4).toFixed(1)} ${(pivotY - 1).toFixed(1)} Z`,
+              d: `M ${(pivotX + 2).toFixed(1)} ${(pivotY - 6).toFixed(1)} L ${(pivotX + 22).toFixed(1)} ${(pivotY + 14).toFixed(1)} L ${(pivotX + 14).toFixed(1)} ${(pivotY + 20).toFixed(1)} L ${(pivotX - 4).toFixed(1)} ${(pivotY - 1).toFixed(1)} Z`,
               fill: '#CBD5E1',
               stroke: ink,
               strokeWidth: 1.4,
@@ -820,16 +878,16 @@ export function SideAnatomyCrossSectionView({
             })
           ),
 
-          // Lower blade (pivots DOWNWARD cleanly around lower hinge)
+          // Lower blade (pivots DOWNWARD inside the posterior vaginal wall)
           h(
             'g',
-            { transform: `rotate(${(-openDeg * 0.42).toFixed(2)} ${pivotX.toFixed(1)} ${(pivotY + 4).toFixed(1)})` },
+            { transform: `rotate(${lowerOpenDeg.toFixed(2)} ${pivotX.toFixed(1)} ${(pivotY + 3).toFixed(1)})` },
             h('path', {
-              d: `M ${(pivotX - bladeLen).toFixed(1)} ${(pivotY + 3).toFixed(1)}
-                  L ${(pivotX + 2).toFixed(1)} ${(pivotY + 4).toFixed(1)}
-                  L ${(pivotX + 2).toFixed(1)} ${(pivotY + 7 + bladeThick * 0.55).toFixed(1)}
-                  L ${(pivotX - bladeLen + 6).toFixed(1)} ${(pivotY + 6 + bladeThick * 0.55).toFixed(1)}
-                  C ${(pivotX - bladeLen - 8).toFixed(1)} ${(pivotY + 6 + bladeThick * 0.35).toFixed(1)}, ${(pivotX - bladeLen - 9).toFixed(1)} ${(pivotY + 3).toFixed(1)}, ${(pivotX - bladeLen).toFixed(1)} ${(pivotY + 3).toFixed(1)} Z`,
+              d: `M ${(pivotX - bladeLen).toFixed(1)} ${(pivotY + 2).toFixed(1)}
+                  L ${(pivotX + 2).toFixed(1)} ${(pivotY + 3).toFixed(1)}
+                  L ${(pivotX + 2).toFixed(1)} ${(pivotY + 6 + bladeThick * 0.55).toFixed(1)}
+                  L ${(pivotX - bladeLen + 6).toFixed(1)} ${(pivotY + 5 + bladeThick * 0.55).toFixed(1)}
+                  C ${(pivotX - bladeLen - 7).toFixed(1)} ${(pivotY + 5 + bladeThick * 0.35).toFixed(1)}, ${(pivotX - bladeLen - 8).toFixed(1)} ${(pivotY + 2).toFixed(1)}, ${(pivotX - bladeLen).toFixed(1)} ${(pivotY + 2).toFixed(1)} Z`,
               fill: 'url(#side-steel-grad)',
               stroke: ink,
               strokeWidth: 1.6,
@@ -837,10 +895,10 @@ export function SideAnatomyCrossSectionView({
             }),
             // Stationary downward handle of lower blade (clean, NO hand!)
             h('path', {
-              d: `M ${(pivotX - 4).toFixed(1)} ${(pivotY + 7).toFixed(1)}
-                  L ${(pivotX + 8).toFixed(1)} ${(pivotY + 7).toFixed(1)}
-                  L ${(pivotX + 22).toFixed(1)} ${(pivotY + 74).toFixed(1)}
-                  C ${(pivotX + 24).toFixed(1)} ${(pivotY + 82).toFixed(1)}, ${(pivotX + 12).toFixed(1)} ${(pivotY + 84).toFixed(1)}, ${(pivotX + 9).toFixed(1)} ${(pivotY + 76).toFixed(1)} Z`,
+              d: `M ${(pivotX - 4).toFixed(1)} ${(pivotY + 6).toFixed(1)}
+                  L ${(pivotX + 8).toFixed(1)} ${(pivotY + 6).toFixed(1)}
+                  L ${(pivotX + 22).toFixed(1)} ${(pivotY + 72).toFixed(1)}
+                  C ${(pivotX + 24).toFixed(1)} ${(pivotY + 80).toFixed(1)}, ${(pivotX + 12).toFixed(1)} ${(pivotY + 82).toFixed(1)}, ${(pivotX + 9).toFixed(1)} ${(pivotY + 74).toFixed(1)} Z`,
               fill: 'url(#side-steel-grad)',
               stroke: ink,
               strokeWidth: 1.6,
@@ -852,19 +910,19 @@ export function SideAnatomyCrossSectionView({
           h('circle', { cx: pivotX, cy: pivotY + 1, r: 4, fill: '#E2E8F0', stroke: ink, strokeWidth: 1.4 }),
           h('line', {
             x1: pivotX + 8,
-            y1: pivotY + 21,
+            y1: pivotY + 20,
             x2: pivotX + 44,
-            y2: pivotY + 1,
+            y2: pivotY,
             stroke: '#475569',
             strokeWidth: 2.2,
             strokeLinecap: 'round'
           }),
           h('ellipse', {
             cx: pivotX + 30,
-            cy: pivotY + 9,
+            cy: pivotY + 8,
             rx: 4.5,
             ry: 8.5,
-            transform: `rotate(-30 ${(pivotX + 30).toFixed(1)} ${(pivotY + 9).toFixed(1)})`,
+            transform: `rotate(-30 ${(pivotX + 30).toFixed(1)} ${(pivotY + 8).toFixed(1)})`,
             fill: '#CBD5E1',
             stroke: ink,
             strokeWidth: 1.4
@@ -874,51 +932,51 @@ export function SideAnatomyCrossSectionView({
         // 11. Secondary Tool Overlay (when Tenaculum, Sound, Tube, IUD, or Scissors is selected)
         renderSecondaryToolSide(),
 
-        // 12. Clean, Crisp Anatomical Labels with Leader Lines (Zero Overlap!)
+        // 12. Clean, Crisp Anatomical Labels with Leader Lines (tracking live shifted positions!)
         // Bladder
         h('g', null,
-          h('line', { x1: 306, y1: 100, x2: 185, y2: 46, stroke: '#0369A1', strokeWidth: 1.25 }),
-          h('circle', { cx: 306, cy: 100, r: 2.5, fill: '#0369A1' }),
+          h('line', { x1: 306, y1: (88 + bladderShiftY).toFixed(1), x2: 185, y2: 46, stroke: '#0369A1', strokeWidth: 1.25 }),
+          h('circle', { cx: 306, cy: (88 + bladderShiftY).toFixed(1), r: 2.5, fill: '#0369A1' }),
           h('rect', { x: 112, y: 34, width: 73, height: 22, rx: 11, fill: '#FFFFFF', stroke: '#0369A1', strokeWidth: 1.2 }),
           h('text', { x: 148.5, y: 48.5, textAnchor: 'middle', fontSize: 11, fontWeight: 800, fill: '#0369A1', fontFamily: 'system-ui, sans-serif' }, 'Bladder')
         ),
 
         // Uterus
         h('g', null,
-          h('line', { x1: 230, y1: 122, x2: 110, y2: 118, stroke: '#9F133A', strokeWidth: 1.25 }),
-          h('circle', { cx: 230, cy: 122, r: 2.5, fill: '#9F133A' }),
+          h('line', { x1: 230, y1: 128, x2: 110, y2: 118, stroke: '#9F133A', strokeWidth: 1.25 }),
+          h('circle', { cx: 230, cy: 128, r: 2.5, fill: '#9F133A' }),
           h('rect', { x: 26, y: 107, width: 84, height: 22, rx: 11, fill: '#FFFFFF', stroke: '#9F133A', strokeWidth: 1.2 }),
           h('text', { x: 68, y: 121.5, textAnchor: 'middle', fontSize: 11, fontWeight: 800, fill: '#9F133A', fontFamily: 'system-ui, sans-serif' }, 'Uterus')
         ),
 
         // Rectum
         h('g', null,
-          h('line', { x1: 192, y1: 214, x2: 110, y2: 242, stroke: '#7C2D22', strokeWidth: 1.25 }),
-          h('circle', { cx: 192, cy: 214, r: 2.5, fill: '#7C2D22' }),
+          h('line', { x1: 192, y1: (224 + rectumShiftY).toFixed(1), x2: 110, y2: 242, stroke: '#7C2D22', strokeWidth: 1.25 }),
+          h('circle', { cx: 192, cy: (224 + rectumShiftY).toFixed(1), r: 2.5, fill: '#7C2D22' }),
           h('rect', { x: 26, y: 231, width: 84, height: 22, rx: 11, fill: '#FFFFFF', stroke: '#7C2D22', strokeWidth: 1.2 }),
           h('text', { x: 68, y: 245.5, textAnchor: 'middle', fontSize: 11, fontWeight: 800, fill: '#7C2D22', fontFamily: 'system-ui, sans-serif' }, 'Rectum')
         ),
 
         // Pubic Bone
         h('g', null,
-          h('line', { x1: 356, y1: 114, x2: 538, y2: 68, stroke: '#B45309', strokeWidth: 1.2 }),
-          h('circle', { cx: 356, cy: 114, r: 2.4, fill: '#B45309' }),
+          h('line', { x1: 358, y1: (102 + bladderShiftY * 0.4).toFixed(1), x2: 538, y2: 68, stroke: '#B45309', strokeWidth: 1.2 }),
+          h('circle', { cx: 358, cy: (102 + bladderShiftY * 0.4).toFixed(1), r: 2.4, fill: '#B45309' }),
           h('rect', { x: 538, y: 57, width: 92, height: 22, rx: 11, fill: '#FFFFFF', stroke: '#B45309', strokeWidth: 1.2 }),
           h('text', { x: 584, y: 71.5, textAnchor: 'middle', fontSize: 10.5, fontWeight: 800, fill: '#92400E', fontFamily: 'system-ui, sans-serif' }, 'Pubic Bone')
         ),
 
         // Cervix
         h('g', null,
-          h('line', { x1: 306, y1: 162, x2: 538, y2: 114, stroke: '#D81159', strokeWidth: 1.25 }),
-          h('circle', { cx: 306, cy: 162, r: 2.6, fill: '#D81159' }),
+          h('line', { x1: 308, y1: 168, x2: 538, y2: 114, stroke: '#D81159', strokeWidth: 1.25 }),
+          h('circle', { cx: 308, cy: 168, r: 2.6, fill: '#D81159' }),
           h('rect', { x: 538, y: 103, width: 84, height: 22, rx: 11, fill: '#FFFFFF', stroke: '#D81159', strokeWidth: 1.25 }),
           h('text', { x: 580, y: 117.5, textAnchor: 'middle', fontSize: 11, fontWeight: 800, fill: '#9F133A', fontFamily: 'system-ui, sans-serif' }, 'Cervix')
         ),
 
         // Vaginal Canal
         h('g', null,
-          h('line', { x1: 344, y1: 186, x2: 538, y2: 244, stroke: '#7F1237', strokeWidth: 1.25 }),
-          h('circle', { cx: 344, cy: 186, r: 2.5, fill: '#7F1237' }),
+          h('line', { x1: 344, y1: (canalBotMidY - 4).toFixed(1), x2: 538, y2: 244, stroke: '#7F1237', strokeWidth: 1.25 }),
+          h('circle', { cx: 344, cy: (canalBotMidY - 4).toFixed(1), r: 2.5, fill: '#7F1237' }),
           h('rect', { x: 538, y: 233, width: 108, height: 22, rx: 11, fill: '#FFFFFF', stroke: '#7F1237', strokeWidth: 1.2 }),
           h('text', { x: 592, y: 247.5, textAnchor: 'middle', fontSize: 10.5, fontWeight: 800, fill: '#7F1237', fontFamily: 'system-ui, sans-serif' }, 'Vaginal Canal')
         ),

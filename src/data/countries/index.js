@@ -10,7 +10,7 @@
 // Modular Country Directories (split out from worldCentersDirectory.js country by country)
 import { BANGLADESH_CENTERS } from './bangladesh.js?v=475';
 import { UZBEKISTAN_CENTERS } from './uzbekistan.js?v=517';
-import { INDIA_CENTERS } from './india.js?v=517';
+import { INDIA_CENTERS } from './india.js?v=518';
 import { MONGOLIA_CENTERS } from './mongolia.js?v=517';
 import { TANZANIA_CENTERS } from './tanzania.js?v=517';
 

@@ -705,6 +705,18 @@ export default function DatabasePage1({
               'National women’s protection directories from Inmujeres Uruguay (https://www.gub.uy/ministerio-desarrollo-social/inmujeres), Ecuador’s Centros Violeta & Red de Casas de Acogida (https://casasdeacogidaecuador.org), Bolivia’s Casa de la Mujer (https://www.casadelamujer.org.bo), Paraguay’s Ciudad Mujer (https://www.mujer.gov.py), Central America’s INAMU / Ciudad Mujer / CAIMUS networks, and the R4V Regional Humanitarian Service Map made comprehensive Latin American shelter and maternal hospital coverage possible.'
           },
           {
+            name: 'Ministry of Health & Family Welfare (MoHFW / NHSRC): LaQshya Certified Maternity Facilities & National Hospital Directory (India)',
+            url: 'https://qps.nhsrcindia.org/laqshya/quality-Certification-Status',
+            description:
+              'Official Government of India Ministry of Health & Family Welfare (MoHFW) and NHSRC LaQshya certification records for Labour Rooms and Maternity Operation Theatres, combined with the MoHFW National Hospital Directory (data.gov.in) and HDX rooftop coordinates across all 36 Indian states and union territories.'
+          },
+          {
+            name: 'Ministry of Women & Child Development (MWCD): Sakhi One Stop Centre Directory (India)',
+            url: 'https://wcd.gov.in/women/one-stop-centre-header',
+            description:
+              'Official Government of India Ministry of Women & Child Development directory of functional Sakhi One Stop Centres (Women’s Safe Havens), providing integrated medical, shelter, police, legal, and counseling contacts across Indian states and union territories.'
+          },
+          {
             name: 'Planned Parenthood Federation of America (Health Center Directory)',
             url: 'https://www.plannedparenthood.org/health-center',
             description:

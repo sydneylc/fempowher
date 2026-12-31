@@ -273,7 +273,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-10",
     "regionDistrict": "Kurnool, Andhra Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 15.621096,
     "lng": 77.278297,
@@ -281,7 +281,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Allagada,Kurnool"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -302,7 +302,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-11",
     "regionDistrict": "Prakasam, Andhra Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 15.402988,
     "lng": 79.504529,
@@ -310,7 +310,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Kanigiri"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -331,7 +331,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-12",
     "regionDistrict": "Krishna, Andhra Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 16.539406,
     "lng": 80.798594,
@@ -339,7 +339,7 @@ export const INDIA_CENTERS = [
       "en": "CHC P Gannavaram"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -708,7 +708,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-25",
     "regionDistrict": "Namsai, Arunachal Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 27.809908,
     "lng": 96.084212,
@@ -716,7 +716,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Chowkham"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -737,7 +737,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-26",
     "regionDistrict": "Bongaigaon, Assam, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.339335,
     "lng": 90.654289,
@@ -745,7 +745,7 @@ export const INDIA_CENTERS = [
       "en": "Community Health Centre Abhayapuri"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -766,7 +766,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-27",
     "regionDistrict": "Kamrup, Assam, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.339043,
     "lng": 91.78216,
@@ -774,7 +774,7 @@ export const INDIA_CENTERS = [
       "en": "Bezera CHC"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -795,7 +795,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-28",
     "regionDistrict": "Goalpara, Assam, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.102067,
     "lng": 90.394438,
@@ -803,7 +803,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Ambari Bazar Model Hospital"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -824,7 +824,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-29",
     "regionDistrict": "Dhubri, Assam, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.0904,
     "lng": 89.959543,
@@ -832,7 +832,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Gauripur"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -853,7 +853,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-30",
     "regionDistrict": "Kamrup, Assam, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.251931,
     "lng": 91.525704,
@@ -861,7 +861,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Hajo"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -882,7 +882,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-31",
     "regionDistrict": "Barpeta, Assam, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.414308,
     "lng": 90.982782,
@@ -890,7 +890,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Howly"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -911,7 +911,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-32",
     "regionDistrict": "Darrang, Assam, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.400866,
     "lng": 91.902846,
@@ -919,7 +919,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Sipajhar"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -1114,7 +1114,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-39",
     "regionDistrict": "Tinsukia, Assam, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 27.395586,
     "lng": 95.621808,
@@ -1122,7 +1122,7 @@ export const INDIA_CENTERS = [
       "en": "Digboi, Tinsukia"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -1172,7 +1172,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-41",
     "regionDistrict": "Jorhat, Assam, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.835227,
     "lng": 94.4086,
@@ -1180,7 +1180,7 @@ export const INDIA_CENTERS = [
       "en": "Community Health Centre FRU Teok"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -1317,7 +1317,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-46",
     "regionDistrict": "Nalbari, Assam, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.271373,
     "lng": 91.349276,
@@ -1325,7 +1325,7 @@ export const INDIA_CENTERS = [
       "en": "Community Health Centre Mukalmua"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -1491,7 +1491,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-52",
     "regionDistrict": "Gaya, Bihar, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 24.967425,
     "lng": 85.091129,
@@ -1499,7 +1499,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Khizarsarai"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -1897,7 +1897,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-66",
     "regionDistrict": "Sheikhpura, Bihar, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 25.215335,
     "lng": 85.738057,
@@ -1905,7 +1905,7 @@ export const INDIA_CENTERS = [
       "en": "Referral Hospital, Barbigha"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -2216,7 +2216,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-77",
     "regionDistrict": "Korba, Chhattisgarh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 22.295607,
     "lng": 82.962207,
@@ -2224,7 +2224,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Kartala"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -2245,7 +2245,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-78",
     "regionDistrict": "Korba, Chhattisgarh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 22.509082,
     "lng": 82.551176,
@@ -2253,7 +2253,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Katghora"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -2274,7 +2274,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-79",
     "regionDistrict": "Mungeli, Chhattisgarh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 22.272256,
     "lng": 81.700023,
@@ -2282,7 +2282,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Lormi"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -2303,7 +2303,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-80",
     "regionDistrict": "Dhamtari, Chhattisgarh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 20.350877,
     "lng": 81.957065,
@@ -2311,7 +2311,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Nagri"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -2999,7 +2999,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-104",
     "regionDistrict": "Surat, Gujarat, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 21.105588,
     "lng": 73.113149,
@@ -3007,7 +3007,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Bardoli"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -3028,7 +3028,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-105",
     "regionDistrict": "Kheda, Gujarat, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 22.747677,
     "lng": 73.152612,
@@ -3036,7 +3036,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Dakor"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -3057,7 +3057,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-106",
     "regionDistrict": "Jamnagar, Gujarat, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 21.907907,
     "lng": 70.028028,
@@ -3065,7 +3065,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Jamjodhpur"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -3086,7 +3086,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-107",
     "regionDistrict": "Anand, Gujarat, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 22.326144,
     "lng": 72.629526,
@@ -3094,7 +3094,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Khambhat"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -3115,7 +3115,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-108",
     "regionDistrict": "Kheda, Gujarat, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 22.822424,
     "lng": 72.761402,
@@ -3123,7 +3123,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Mahemdavad"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -3521,7 +3521,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-122",
     "regionDistrict": "Anand, Gujarat, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 22.483673,
     "lng": 72.661451,
@@ -3529,7 +3529,7 @@ export const INDIA_CENTERS = [
       "en": "RH & CHC Tarapur"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -4130,7 +4130,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-143",
     "regionDistrict": "Kinnaur, Himachal Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 31.539149,
     "lng": 78.267835,
@@ -4138,7 +4138,7 @@ export const INDIA_CENTERS = [
       "en": "Community Health Centre Reckong Peo RH"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -4246,7 +4246,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-147",
     "regionDistrict": "Dumka, Jharkhand, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 24.388953,
     "lng": 87.076399,
@@ -4254,7 +4254,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Jarmundi"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -4275,7 +4275,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-148",
     "regionDistrict": "Ranchi, Jharkhand, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 23.417037,
     "lng": 85.229765,
@@ -4283,7 +4283,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Ratu"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -4623,7 +4623,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-160",
     "regionDistrict": "Bengaluru, Karnataka, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 13.438696,
     "lng": 77.460501,
@@ -4631,7 +4631,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Hosahalli"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -4652,7 +4652,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-161",
     "regionDistrict": "Ballari, Karnataka, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 15.406496,
     "lng": 76.603653,
@@ -4660,7 +4660,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Kampli"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -4681,7 +4681,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-162",
     "regionDistrict": "Koppal, Karnataka, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 15.518374,
     "lng": 76.151022,
@@ -4689,7 +4689,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Mangalore"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -4710,7 +4710,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-163",
     "regionDistrict": "Uttarakanada, Karnataka, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 14.035349,
     "lng": 74.528869,
@@ -4718,7 +4718,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Shirali"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -5174,7 +5174,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-179",
     "regionDistrict": "Gulbarga, Karnataka, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 17.202593,
     "lng": 76.359682,
@@ -5182,7 +5182,7 @@ export const INDIA_CENTERS = [
       "en": "Community Health Centre FRU Afzalpur"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -5232,7 +5232,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-181",
     "regionDistrict": "Koppal, Karnataka, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 15.754399,
     "lng": 76.189504,
@@ -5240,7 +5240,7 @@ export const INDIA_CENTERS = [
       "en": "FRU Kushtagi Taluka hospital"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -5667,7 +5667,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-196",
     "regionDistrict": "Bengaluru Urban, Karnataka, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 12.990144,
     "lng": 77.609741,
@@ -5675,7 +5675,7 @@ export const INDIA_CENTERS = [
       "en": "Community Health Centre RH JJ Nagara BBMP"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -6421,7 +6421,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-222",
     "regionDistrict": "Bengaluru, Karnataka, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 12.844365,
     "lng": 77.583809,
@@ -6429,7 +6429,7 @@ export const INDIA_CENTERS = [
       "en": "UCHC Banashankari"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -6450,7 +6450,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-223",
     "regionDistrict": "Bengaluru, Karnataka, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 12.934003,
     "lng": 77.584139,
@@ -6458,7 +6458,7 @@ export const INDIA_CENTERS = [
       "en": "UCHC Jayanagar"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -6827,7 +6827,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-236",
     "regionDistrict": "Hoshangabad, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 22.610751,
     "lng": 77.763249,
@@ -6835,7 +6835,7 @@ export const INDIA_CENTERS = [
       "en": "Community Health Centre CH Itarsi"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7088,7 +7088,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-245",
     "regionDistrict": "Betul, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 21.623264,
     "lng": 77.920853,
@@ -7096,7 +7096,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Athner"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7117,7 +7117,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-246",
     "regionDistrict": "Tikamgarh, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 24.571162,
     "lng": 79.018614,
@@ -7125,7 +7125,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Badagaon"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7146,7 +7146,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-247",
     "regionDistrict": "Shivpuri, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 24.973864,
     "lng": 77.566199,
@@ -7154,7 +7154,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Badarwas"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7175,7 +7175,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-248",
     "regionDistrict": "Dewas, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 22.643343,
     "lng": 76.344395,
@@ -7183,7 +7183,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Bagli"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7204,7 +7204,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-249",
     "regionDistrict": "Hoshangabad, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 22.770377,
     "lng": 78.537098,
@@ -7212,7 +7212,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Bankhedi"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7233,7 +7233,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-250",
     "regionDistrict": "Guna, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 24.186115,
     "lng": 77.033038,
@@ -7241,7 +7241,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Beenaganj"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7262,7 +7262,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-251",
     "regionDistrict": "Shahdol, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 24.028685,
     "lng": 81.374268,
@@ -7270,7 +7270,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Beohari"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7291,7 +7291,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-252",
     "regionDistrict": "Bhopal, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 23.623514,
     "lng": 77.430625,
@@ -7299,7 +7299,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Berasia"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7320,7 +7320,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-253",
     "regionDistrict": "Indore, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 22.688433,
     "lng": 75.612634,
@@ -7328,7 +7328,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Betma"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7349,7 +7349,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-254",
     "regionDistrict": "Mandla, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 22.448189,
     "lng": 80.710203,
@@ -7357,7 +7357,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Bichhya"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7378,7 +7378,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-255",
     "regionDistrict": "Shahdol, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 23.204,
     "lng": 81.532629,
@@ -7386,7 +7386,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Burhar"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7407,7 +7407,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-256",
     "regionDistrict": "Rewa, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 25.046496,
     "lng": 81.735304,
@@ -7415,7 +7415,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Chakghat"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7436,7 +7436,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-257",
     "regionDistrict": "Seoni, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 22.391836,
     "lng": 79.542398,
@@ -7444,7 +7444,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Chhapara"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7465,7 +7465,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-258",
     "regionDistrict": "Betul, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 22.009691,
     "lng": 77.67238,
@@ -7473,7 +7473,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Chicholi"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7494,7 +7494,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-259",
     "regionDistrict": "Singrauli, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 24.47383,
     "lng": 82.546223,
@@ -7502,7 +7502,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Chitrangi"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7523,7 +7523,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-260",
     "regionDistrict": "Chhindwara, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 22.191811,
     "lng": 78.461349,
@@ -7531,7 +7531,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Damua"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7552,7 +7552,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-261",
     "regionDistrict": "Sagar, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 23.400495,
     "lng": 79.020863,
@@ -7560,7 +7560,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Deori"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7581,7 +7581,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-262",
     "regionDistrict": "Dhar, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 22.202724,
     "lng": 75.470391,
@@ -7589,7 +7589,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Dhamnod"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7610,7 +7610,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-263",
     "regionDistrict": "Rewa, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 24.723396,
     "lng": 81.599952,
@@ -7618,7 +7618,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Gangeo"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7639,7 +7639,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-264",
     "regionDistrict": "Chhatarpur, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 25.266246,
     "lng": 80.195279,
@@ -7647,7 +7647,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Gaurihar"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7668,7 +7668,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-265",
     "regionDistrict": "Seoni, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 22.661779,
     "lng": 79.945377,
@@ -7676,7 +7676,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Ghansore"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7697,7 +7697,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-266",
     "regionDistrict": "Ujjain, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 23.380682,
     "lng": 75.861744,
@@ -7705,7 +7705,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Ghatiya"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7726,7 +7726,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-267",
     "regionDistrict": "Chhatarpur, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 24.494325,
     "lng": 79.077608,
@@ -7734,7 +7734,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Ghuwara"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7755,7 +7755,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-268",
     "regionDistrict": "Bhind, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.426815,
     "lng": 78.444298,
@@ -7763,7 +7763,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Gohad"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7784,7 +7784,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-269",
     "regionDistrict": "Seoni, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 21.98329,
     "lng": 79.528978,
@@ -7792,7 +7792,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Gopalganj"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7813,7 +7813,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-270",
     "regionDistrict": "Damoh, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 23.5605,
     "lng": 79.676112,
@@ -7821,7 +7821,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Jabera"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7842,7 +7842,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-271",
     "regionDistrict": "Anuppur, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 23.040676,
     "lng": 81.797295,
@@ -7850,7 +7850,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Jaithari"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7871,7 +7871,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-272",
     "regionDistrict": "Alirajpur, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 22.415572,
     "lng": 74.569182,
@@ -7879,7 +7879,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Jobat"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7900,7 +7900,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-273",
     "regionDistrict": "Jhabua, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 22.872837,
     "lng": 74.641697,
@@ -7908,7 +7908,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Kalyanpura"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7929,7 +7929,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-274",
     "regionDistrict": "Dewas, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 22.667082,
     "lng": 76.748117,
@@ -7937,7 +7937,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Kannod"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7958,7 +7958,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-275",
     "regionDistrict": "Narsinghpur, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 22.932077,
     "lng": 79.060251,
@@ -7966,7 +7966,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Kareli"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -7987,7 +7987,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-276",
     "regionDistrict": "Sagar, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 23.426164,
     "lng": 78.808341,
@@ -7995,7 +7995,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Kesli"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -8016,7 +8016,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-277",
     "regionDistrict": "Rajgarh, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 23.785519,
     "lng": 76.614597,
@@ -8024,7 +8024,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Khujner"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -8045,7 +8045,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-278",
     "regionDistrict": "Shivpuri, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 25.221773,
     "lng": 77.602523,
@@ -8053,7 +8053,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Kolaras"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -8074,7 +8074,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-279",
     "regionDistrict": "Balaghat, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 21.503542,
     "lng": 80.5392,
@@ -8082,7 +8082,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Lanji"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -8103,7 +8103,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-280",
     "regionDistrict": "Bhind, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.273393,
     "lng": 78.664825,
@@ -8111,7 +8111,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Mau, Bhind"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -8132,7 +8132,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-281",
     "regionDistrict": "Bhind, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.49501,
     "lng": 78.612829,
@@ -8140,7 +8140,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Mehgaon"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -8161,7 +8161,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-282",
     "regionDistrict": "Betul, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 21.778043,
     "lng": 78.254846,
@@ -8169,7 +8169,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Multai"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -8190,7 +8190,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-283",
     "regionDistrict": "Rajgarh, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 23.71337,
     "lng": 76.730393,
@@ -8198,7 +8198,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Pachore ug"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -8219,7 +8219,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-284",
     "regionDistrict": "Tikamgarh, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 25.022681,
     "lng": 79.225132,
@@ -8227,7 +8227,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Palera"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -8248,7 +8248,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-285",
     "regionDistrict": "Umaria, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 23.36701,
     "lng": 81.040141,
@@ -8256,7 +8256,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Pali"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -8277,7 +8277,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-286",
     "regionDistrict": "Jabalpur, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 23.282966,
     "lng": 79.993616,
@@ -8285,7 +8285,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Panagar"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -8306,7 +8306,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-287",
     "regionDistrict": "Jabalpur, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 23.283783,
     "lng": 79.694797,
@@ -8314,7 +8314,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Patan"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -8335,7 +8335,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-288",
     "regionDistrict": "Barwani, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 21.947112,
     "lng": 75.12716,
@@ -8343,7 +8343,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Rajpur"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -8364,7 +8364,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-289",
     "regionDistrict": "Jhabua, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 22.772509,
     "lng": 74.696646,
@@ -8372,7 +8372,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Rama"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -8393,7 +8393,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-290",
     "regionDistrict": "Jhabua, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 22.651669,
     "lng": 74.524536,
@@ -8401,7 +8401,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Ranapur"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -8422,7 +8422,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-291",
     "regionDistrict": "Jabalpur, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 23.194991,
     "lng": 79.991278,
@@ -8430,7 +8430,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Ranjhi"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -8451,7 +8451,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-292",
     "regionDistrict": "Ratlam, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 23.462915,
     "lng": 74.92815,
@@ -8459,7 +8459,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Sailana"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -8480,7 +8480,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-293",
     "regionDistrict": "Indore, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 22.977051,
     "lng": 75.827841,
@@ -8488,7 +8488,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Sanwer"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -8509,7 +8509,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-294",
     "regionDistrict": "Hoshangabad, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 22.451817,
     "lng": 77.462792,
@@ -8517,7 +8517,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Seoni Malwa"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -8538,7 +8538,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-295",
     "regionDistrict": "Rewa, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 24.835628,
     "lng": 81.363538,
@@ -8546,7 +8546,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Sirmour"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -8567,7 +8567,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-296",
     "regionDistrict": "Mandsaur, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 24.064314,
     "lng": 75.650394,
@@ -8575,7 +8575,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Suwasara"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -8596,7 +8596,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-297",
     "regionDistrict": "Ratlam, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 23.720187,
     "lng": 75.370948,
@@ -8604,7 +8604,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Tal, Ratlam"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -10017,7 +10017,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-346",
     "regionDistrict": "Narsinghpur, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 22.918072,
     "lng": 78.781147,
@@ -10025,7 +10025,7 @@ export const INDIA_CENTERS = [
       "en": "Community Health Centre Gadarwara"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -10105,7 +10105,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-349",
     "regionDistrict": "Anuppur, Madhya Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 22.936187,
     "lng": 81.607094,
@@ -10113,7 +10113,7 @@ export const INDIA_CENTERS = [
       "en": "Community Health Centre Pushprajgarh"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -10163,7 +10163,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-351",
     "regionDistrict": "Pune, Maharashtra, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 18.621807,
     "lng": 73.851409,
@@ -10171,7 +10171,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Bhosari"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -10192,7 +10192,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-352",
     "regionDistrict": "Thane, Maharashtra, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 19.254759,
     "lng": 73.391439,
@@ -10200,7 +10200,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Murbad"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -10221,7 +10221,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-353",
     "regionDistrict": "Pune, Maharashtra, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 18.613475,
     "lng": 73.781492,
@@ -10229,7 +10229,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Thergaon"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -10743,7 +10743,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-371",
     "regionDistrict": "Yavatmal, Maharashtra, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 20.069132,
     "lng": 77.954102,
@@ -10751,7 +10751,7 @@ export const INDIA_CENTERS = [
       "en": "RH Arni, Yavatmal"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -10772,7 +10772,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-372",
     "regionDistrict": "Pune, Maharashtra, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 19.202773,
     "lng": 73.877824,
@@ -10780,7 +10780,7 @@ export const INDIA_CENTERS = [
       "en": "Community Health Centre RH Junnar"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -12019,7 +12019,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-415",
     "regionDistrict": "East Khasi Hills, Meghalaya, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 25.27232,
     "lng": 91.735546,
@@ -12027,7 +12027,7 @@ export const INDIA_CENTERS = [
       "en": "Sohra CHC"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -12251,7 +12251,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-423",
     "regionDistrict": "Mayurbhanj, Odisha, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 21.969596,
     "lng": 86.08089,
@@ -12259,7 +12259,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Jashipur"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -12774,7 +12774,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-441",
     "regionDistrict": "Amritsar, Punjab, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 31.662386,
     "lng": 74.926434,
@@ -12782,7 +12782,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Verka"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -13064,7 +13064,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-451",
     "regionDistrict": "Sirohi, Rajasthan, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 24.593334,
     "lng": 72.708179,
@@ -13072,7 +13072,7 @@ export const INDIA_CENTERS = [
       "en": "Community Health Centre Abu Road"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -13093,7 +13093,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-452",
     "regionDistrict": "Pratapgarh, Rajasthan, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 23.891215,
     "lng": 74.809847,
@@ -13101,7 +13101,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Arnod"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -13122,7 +13122,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-453",
     "regionDistrict": "Alwar, Rajasthan, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 27.687621,
     "lng": 76.352309,
@@ -13130,7 +13130,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Bansur"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -13151,7 +13151,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-454",
     "regionDistrict": "Dholpur, Rajasthan, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.74849,
     "lng": 77.54163,
@@ -13159,7 +13159,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Baseri"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -13180,7 +13180,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-455",
     "regionDistrict": "Jaipur, Rajasthan, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.837902,
     "lng": 76.048215,
@@ -13188,7 +13188,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Bassi"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -13209,7 +13209,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-456",
     "regionDistrict": "Jodhpur, Rajasthan, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.647491,
     "lng": 73.491794,
@@ -13217,7 +13217,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Bhopalgarh"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -13238,7 +13238,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-457",
     "regionDistrict": "Sawai Madhopur, Rajasthan, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.328043,
     "lng": 76.229936,
@@ -13246,7 +13246,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Bonli"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -13267,7 +13267,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-458",
     "regionDistrict": "Rajsamand, Rajasthan, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 25.539295,
     "lng": 73.911261,
@@ -13275,7 +13275,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Deogarh"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -13296,7 +13296,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-459",
     "regionDistrict": "Dungarpur, Rajasthan, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 23.525686,
     "lng": 74.022618,
@@ -13304,7 +13304,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Galiyakot"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -13325,7 +13325,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-460",
     "regionDistrict": "Bikaner, Rajasthan, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 27.705018,
     "lng": 73.811035,
@@ -13333,7 +13333,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Jasrasar"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -13354,7 +13354,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-461",
     "regionDistrict": "Bikaner, Rajasthan, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 28.376276,
     "lng": 73.887735,
@@ -13362,7 +13362,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Kalu"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -13383,7 +13383,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-462",
     "regionDistrict": "Bundi, Rajasthan, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 25.407424,
     "lng": 76.073987,
@@ -13391,7 +13391,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Kapren"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -13412,7 +13412,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-463",
     "regionDistrict": "Tonk, Rajasthan, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.294967,
     "lng": 75.389634,
@@ -13420,7 +13420,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Malpura"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -13441,7 +13441,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-464",
     "regionDistrict": "Udaipur, Rajasthan, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 24.785491,
     "lng": 73.987867,
@@ -13449,7 +13449,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Mavli"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -13470,7 +13470,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-465",
     "regionDistrict": "Udaipur, Rajasthan, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 24.556859,
     "lng": 73.639456,
@@ -13478,7 +13478,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Nai, Udaipur"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -13499,7 +13499,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-466",
     "regionDistrict": "Chittorgarh, Rajasthan, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 24.624758,
     "lng": 74.689717,
@@ -13507,7 +13507,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Nimbahera"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -13528,7 +13528,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-467",
     "regionDistrict": "Hanumangarh, Rajasthan, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 29.191491,
     "lng": 74.766827,
@@ -13536,7 +13536,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Nohar"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -13557,7 +13557,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-468",
     "regionDistrict": "Jaisalmer, Rajasthan, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.401197,
     "lng": 71.923482,
@@ -13565,7 +13565,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Phalsund"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -13586,7 +13586,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-469",
     "regionDistrict": "Pratapgarh, Rajasthan, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 23.809634,
     "lng": 74.56094,
@@ -13594,7 +13594,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Pipalkhoont"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -13615,7 +13615,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-470",
     "regionDistrict": "Alwar, Rajasthan, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 27.237845,
     "lng": 76.617549,
@@ -13623,7 +13623,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Rajgarh"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -13644,7 +13644,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-471",
     "regionDistrict": "Sikar, Rajasthan, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 27.464695,
     "lng": 75.598245,
@@ -13652,7 +13652,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Shrimadhopur"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -13673,7 +13673,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-472",
     "regionDistrict": "Dungarpur, Rajasthan, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 23.563545,
     "lng": 73.74451,
@@ -13681,7 +13681,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Simalwara"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -13702,7 +13702,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-473",
     "regionDistrict": "Ganganagar, Rajasthan, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.181955,
     "lng": 76.966808,
@@ -13710,7 +13710,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Sri Karanpur"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -13731,7 +13731,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-474",
     "regionDistrict": "Kota, Rajasthan, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 25.292295,
     "lng": 76.183513,
@@ -13739,7 +13739,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Sultanpur"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -13760,7 +13760,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-475",
     "regionDistrict": "Karauli, Rajasthan, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.921384,
     "lng": 76.81441,
@@ -13768,7 +13768,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Todabhim"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -14224,7 +14224,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-491",
     "regionDistrict": "Rajsamand, Rajasthan, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 25.148521,
     "lng": 73.84577,
@@ -14232,7 +14232,7 @@ export const INDIA_CENTERS = [
       "en": "Kelwa, Rajsamand"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -14253,7 +14253,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-492",
     "regionDistrict": "Baran, Rajasthan, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 25.13938,
     "lng": 76.880457,
@@ -14261,7 +14261,7 @@ export const INDIA_CENTERS = [
       "en": "Kelwara, Baran"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -14282,7 +14282,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-493",
     "regionDistrict": "Sawai Madhopur, Rajasthan, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.133193,
     "lng": 76.470957,
@@ -14290,7 +14290,7 @@ export const INDIA_CENTERS = [
       "en": "Kundera, Sawai Madhopur"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -14601,7 +14601,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-504",
     "regionDistrict": "Chennai, Tamil Nadu, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 12.99795,
     "lng": 80.256212,
@@ -14609,7 +14609,7 @@ export const INDIA_CENTERS = [
       "en": "Adyar UCHC"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -14630,7 +14630,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-505",
     "regionDistrict": "Madurai, Tamil Nadu, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 10.049183,
     "lng": 78.090954,
@@ -14638,7 +14638,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Alanganallur"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -17008,7 +17008,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-587",
     "regionDistrict": "Rangareddy, Telangana, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 17.313515,
     "lng": 78.136751,
@@ -17016,7 +17016,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Chevella, Rangareddy"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -17037,7 +17037,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-588",
     "regionDistrict": "Nagarkurnool, Telangana, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 16.670234,
     "lng": 78.48958,
@@ -17045,7 +17045,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Kalwakurthy"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -17066,7 +17066,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-589",
     "regionDistrict": "Rangareddy, Telangana, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 17.076593,
     "lng": 78.206761,
@@ -17074,7 +17074,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Shadnagar, Rangareddy"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -17095,7 +17095,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-590",
     "regionDistrict": "Adilabad, Telangana, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 19.367349,
     "lng": 78.768816,
@@ -17103,7 +17103,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Utnoor"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -17124,7 +17124,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-591",
     "regionDistrict": "Kamareddy, Telangana, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 18.194566,
     "lng": 78.016343,
@@ -17132,7 +17132,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Yellareddy"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -17530,7 +17530,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-605",
     "regionDistrict": "Unnao, Uttar Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.43439,
     "lng": 80.539029,
@@ -17538,7 +17538,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Achalganj"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -17559,7 +17559,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-606",
     "regionDistrict": "Lucknow, Uttar Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 27.004122,
     "lng": 80.907322,
@@ -17567,7 +17567,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Bakshi ka Talab"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -17588,7 +17588,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-607",
     "regionDistrict": "Gorakhpur, Uttar Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.900628,
     "lng": 83.492682,
@@ -17596,7 +17596,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Bhathat"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -17617,7 +17617,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-608",
     "regionDistrict": "Rampur, Uttar Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 28.891795,
     "lng": 79.257064,
@@ -17625,7 +17625,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Bilaspur"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -17646,7 +17646,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-609",
     "regionDistrict": "Varanasi, Uttar Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 25.473806,
     "lng": 83.001283,
@@ -17654,7 +17654,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Cholapur"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -17675,7 +17675,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-610",
     "regionDistrict": "Kanpur Dehat, Uttar Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.280003,
     "lng": 80.05952,
@@ -17683,7 +17683,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Gajner"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -17704,7 +17704,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-611",
     "regionDistrict": "Saharanpur, Uttar Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 29.793212,
     "lng": 77.265124,
@@ -17712,7 +17712,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Gangoh"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -17733,7 +17733,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-612",
     "regionDistrict": "Sonbhadra, Uttar Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 24.752943,
     "lng": 82.781567,
@@ -17741,7 +17741,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Ghorawal"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -17762,7 +17762,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-613",
     "regionDistrict": "Hapur, Uttar Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 28.728239,
     "lng": 77.776815,
@@ -17770,7 +17770,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Hapur"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -17791,7 +17791,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-614",
     "regionDistrict": "Amethi, Uttar Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.462074,
     "lng": 81.617465,
@@ -17799,7 +17799,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Jagdishpur"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -17820,7 +17820,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-615",
     "regionDistrict": "Aligarh, Uttar Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 27.989029,
     "lng": 78.101068,
@@ -17828,7 +17828,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Jawan"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -17849,7 +17849,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-616",
     "regionDistrict": "Kanpur, Uttar Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.498289,
     "lng": 80.238126,
@@ -17857,7 +17857,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Kalyanpur"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -17878,7 +17878,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-617",
     "regionDistrict": "Pratapgarh, Uttar Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 25.7201,
     "lng": 81.516783,
@@ -17886,7 +17886,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Kunda"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -17907,7 +17907,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-618",
     "regionDistrict": "Deoria, Uttar Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.198764,
     "lng": 83.964316,
@@ -17915,7 +17915,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Lar, Deoria"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -17936,7 +17936,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-619",
     "regionDistrict": "Hamirpur, Uttar Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 25.686151,
     "lng": 80.093843,
@@ -17944,7 +17944,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Maudaha"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -17965,7 +17965,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-620",
     "regionDistrict": "Lucknow, Uttar Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.685878,
     "lng": 80.982093,
@@ -17973,7 +17973,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Mohanlalganj"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -17994,7 +17994,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-621",
     "regionDistrict": "Ghaziabad, Uttar Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 28.771345,
     "lng": 77.513281,
@@ -18002,7 +18002,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Muradnagar"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -18023,7 +18023,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-622",
     "regionDistrict": "Bahraich, Uttar Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 27.866143,
     "lng": 81.501325,
@@ -18031,7 +18031,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Nanpara"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -18052,7 +18052,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-623",
     "regionDistrict": "Chandauli, Uttar Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 24.830887,
     "lng": 83.255969,
@@ -18060,7 +18060,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Naugarh"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -18081,7 +18081,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-624",
     "regionDistrict": "Prayagraj, Uttar Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 25.545658,
     "lng": 82.07884,
@@ -18089,7 +18089,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Phulpur"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -18110,7 +18110,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-625",
     "regionDistrict": "Pratapgarh, Uttar Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 25.965103,
     "lng": 82.036417,
@@ -18118,7 +18118,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Raniganj"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -18139,7 +18139,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-626",
     "regionDistrict": "Unnao, Uttar Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.739872,
     "lng": 80.349319,
@@ -18147,7 +18147,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Safipur"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -18168,7 +18168,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-627",
     "regionDistrict": "Chandauli, Uttar Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 25.343651,
     "lng": 83.255945,
@@ -18176,7 +18176,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Sakaldiha"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -18197,7 +18197,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-628",
     "regionDistrict": "Lucknow, Uttar Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 26.751354,
     "lng": 80.867791,
@@ -18205,7 +18205,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Sarojini Nagar"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -18226,7 +18226,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-629",
     "regionDistrict": "Firozabad, Uttar Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 27.225981,
     "lng": 78.246304,
@@ -18234,7 +18234,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Tundla"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -18255,7 +18255,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-630",
     "regionDistrict": "Balrampur, Uttar Pradesh, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 27.317128,
     "lng": 82.41472,
@@ -18263,7 +18263,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Uttroula"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -19241,7 +19241,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-664",
     "regionDistrict": "Chamoli, Uttarakhand, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 30.053844,
     "lng": 79.289838,
@@ -19249,7 +19249,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Gairsain"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -19270,7 +19270,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-665",
     "regionDistrict": "Dehradun, Uttarakhand, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 30.30754,
     "lng": 78.100202,
@@ -19278,7 +19278,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Raipur"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -20140,7 +20140,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-695",
     "regionDistrict": "Katihar, Bihar, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 25.498659,
     "lng": 87.373801,
@@ -20148,7 +20148,7 @@ export const INDIA_CENTERS = [
       "en": "Community Health Centre Barari PHC"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -20169,7 +20169,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-laq-696",
     "regionDistrict": "Bathinda, Punjab, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 30.318196,
     "lng": 74.918541,
@@ -20177,7 +20177,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Goniana"
     },
     "categoryBadge": {
-      "en": "MoHFW LaQshya Certified Maternity Hospital"
+      "en": "MoHFW LaQshya Certified Maternity Health Centre (CHC)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -22971,7 +22971,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-mohfw-793",
     "regionDistrict": "Dibrugarh, Assam, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": false,
     "lat": 27.299143,
     "lng": 95.274974,
@@ -22979,7 +22979,7 @@ export const INDIA_CENTERS = [
       "en": "Sasoni CHC"
     },
     "categoryBadge": {
-      "en": "Public Hospital (MoHFW Directory)"
+      "en": "Public Community Health Centre / Clinic (MoHFW)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -22999,7 +22999,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-mohfw-794",
     "regionDistrict": "Dibrugarh, Assam, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": false,
     "lat": 27.182106,
     "lng": 95.110638,
@@ -23007,7 +23007,7 @@ export const INDIA_CENTERS = [
       "en": "Rajgarh CHC"
     },
     "categoryBadge": {
-      "en": "Public Hospital (MoHFW Directory)"
+      "en": "Public Community Health Centre / Clinic (MoHFW)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -24193,7 +24193,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-mohfw-836",
     "regionDistrict": "Ahmedabad, Gujarat, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": false,
     "lat": 23.333392,
     "lng": 72.187519,
@@ -24201,7 +24201,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Detroj"
     },
     "categoryBadge": {
-      "en": "Public Hospital (MoHFW Directory)"
+      "en": "Public Community Health Centre / Clinic (MoHFW)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -24222,7 +24222,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-mohfw-837",
     "regionDistrict": "Ahmedabad, Gujarat, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": false,
     "lat": 22.97614,
     "lng": 72.502222,
@@ -24230,7 +24230,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Sarkhej"
     },
     "categoryBadge": {
-      "en": "Public Hospital (MoHFW Directory)"
+      "en": "Public Community Health Centre / Clinic (MoHFW)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -26402,7 +26402,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-mohfw-914",
     "regionDistrict": "Kollam, Kerala, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": false,
     "lat": 8.94432,
     "lng": 76.540153,
@@ -26410,7 +26410,7 @@ export const INDIA_CENTERS = [
       "en": "CHC Neendakara"
     },
     "categoryBadge": {
-      "en": "Public Hospital (MoHFW Directory)"
+      "en": "Public Community Health Centre / Clinic (MoHFW)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -27226,7 +27226,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-mohfw-942",
     "regionDistrict": "Raigarh, Maharashtra, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 16.157979,
     "lng": 74.810532,
@@ -27234,7 +27234,7 @@ export const INDIA_CENTERS = [
       "en": "Mother and Child Carwe Clinic"
     },
     "categoryBadge": {
-      "en": "Maternity & OB/GYN Hospital (MoHFW)"
+      "en": "Public Community Health Centre / Clinic (MoHFW)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -30113,7 +30113,7 @@ export const INDIA_CENTERS = [
   {
     "id": "in-hdx-1045",
     "regionDistrict": "Surat, Gujarat, India",
-    "type": "hospital",
+    "type": "clinic",
     "offersObgyn": true,
     "lat": 21.151134,
     "lng": 72.83434,
@@ -30121,7 +30121,7 @@ export const INDIA_CENTERS = [
       "en": "Vasundhara Maternity Home & Women's Hospital"
     },
     "categoryBadge": {
-      "en": "Maternity & Women's Hospital"
+      "en": "Public Community Health Centre / Clinic (MoHFW)"
     },
     "phone": "",
     "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
@@ -52594,6 +52594,456 @@ export const INDIA_CENTERS = [
     },
     "directionsText": {
       "en": "Located in Lakshadweep, India. Tap Get Directions for live route and distance."
+    }
+  },
+  {
+    "id": "in-clinic-pss-1",
+    "regionDistrict": "East Delhi, Delhi, India",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 28.652055,
+    "lng": 77.294575,
+    "name": {
+      "en": "Parivar Seva Clinic (Stree Clinic), Karkardooma"
+    },
+    "categoryBadge": {
+      "en": "Reproductive Health & OB/GYN Clinic (Parivar Seva)"
+    },
+    "phone": "011-22375975 / 1800-123-7075",
+    "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
+    "address": {
+      "en": "Plot No. X-41, Karkardooma Institutional Area, Near Central School & Karkardooma Court Metro Station, New Delhi 110092, India"
+    },
+    "services": {
+      "en": [
+        "Parivar Seva Sanstha Reproductive Health & Women's Clinic",
+        "Contraception, IUD & Family Planning, Antenatal & Gynecology Consultations, Safe Reproductive Care",
+        "Website: https://parivarseva.org",
+        "Call ahead to confirm clinic hours and appointment availability."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at Karkardooma Institutional Area, East Delhi. Tap Get Directions for live route and distance."
+    }
+  },
+  {
+    "id": "in-clinic-pss-2",
+    "regionDistrict": "Central Delhi, Delhi, India",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 28.6495,
+    "lng": 77.1852,
+    "name": {
+      "en": "Parivar Seva Clinic, Karol Bagh"
+    },
+    "categoryBadge": {
+      "en": "Reproductive Health & OB/GYN Clinic (Parivar Seva)"
+    },
+    "phone": "011-25736101 / 1800-123-7075",
+    "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
+    "address": {
+      "en": "5439, Arya Samaj Road, Near Kikarwala Chowk, Dev Nagar, Karol Bagh, New Delhi 110005, India"
+    },
+    "services": {
+      "en": [
+        "Parivar Seva Sanstha Reproductive Health & Women's Clinic",
+        "Contraception, IUD & Family Planning, Antenatal & Gynecology Consultations, Safe Reproductive Care",
+        "Website: https://parivarseva.org",
+        "Call ahead to confirm clinic hours and appointment availability."
+      ]
+    },
+    "directionsText": {
+      "en": "Located on Arya Samaj Road, Karol Bagh, New Delhi. Tap Get Directions for live route and distance."
+    }
+  },
+  {
+    "id": "in-clinic-pss-3",
+    "regionDistrict": "North West Delhi, Delhi, India",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 28.7041,
+    "lng": 77.112,
+    "name": {
+      "en": "Parivar Seva Clinic (Stree Clinic), Rohini"
+    },
+    "categoryBadge": {
+      "en": "Reproductive Health & OB/GYN Clinic (Parivar Seva)"
+    },
+    "phone": "011-43071569 / 011-27510005",
+    "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
+    "address": {
+      "en": "Block-G, Pocket-31, Behind Mother Divine School, Sector-3, Near Rohini West Metro Station, New Delhi 110085, India"
+    },
+    "services": {
+      "en": [
+        "Parivar Seva Sanstha Reproductive Health & Women's Clinic",
+        "Contraception, IUD & Family Planning, Antenatal & Gynecology Consultations, Safe Reproductive Care",
+        "Website: https://parivarseva.org",
+        "Call ahead to confirm clinic hours and appointment availability."
+      ]
+    },
+    "directionsText": {
+      "en": "Located in Sector 3, Rohini, New Delhi. Tap Get Directions for live route and distance."
+    }
+  },
+  {
+    "id": "in-clinic-pss-4",
+    "regionDistrict": "South East Delhi, Delhi, India",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 28.5673,
+    "lng": 77.2474,
+    "name": {
+      "en": "Parivar Seva Clinic, Lajpat Nagar"
+    },
+    "categoryBadge": {
+      "en": "Reproductive Health & OB/GYN Clinic (Parivar Seva)"
+    },
+    "phone": "1800-123-7075 / +91-11-24335055",
+    "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
+    "address": {
+      "en": "O-22, Ground Floor, Lajpat Nagar-II, Near Vinobapuri Metro Station, New Delhi 110024, India"
+    },
+    "services": {
+      "en": [
+        "Parivar Seva Sanstha Reproductive Health & Women's Clinic",
+        "Contraception, IUD & Family Planning, Antenatal & Gynecology Consultations, Safe Reproductive Care",
+        "Website: https://parivarseva.org",
+        "Call ahead to confirm clinic hours and appointment availability."
+      ]
+    },
+    "directionsText": {
+      "en": "Located in Lajpat Nagar-II, New Delhi. Tap Get Directions for live route and distance."
+    }
+  },
+  {
+    "id": "in-clinic-pss-5",
+    "regionDistrict": "Kolkata, West Bengal, India",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 22.4721,
+    "lng": 88.3592,
+    "name": {
+      "en": "Parivar Seva Clinic, Tollygunge"
+    },
+    "categoryBadge": {
+      "en": "Reproductive Health & OB/GYN Clinic (Parivar Seva)"
+    },
+    "phone": "033-23116779 / 1800-123-7075",
+    "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
+    "address": {
+      "en": "284, N.S.C. Bose Road, Opposite Masterda Surya Sen Metro Station, Bansdroni, Tollygunge, Kolkata 700047, West Bengal, India"
+    },
+    "services": {
+      "en": [
+        "Parivar Seva Sanstha Reproductive Health & Women's Clinic",
+        "Contraception, IUD & Family Planning, Antenatal & Gynecology Consultations, Safe Reproductive Care",
+        "Website: https://parivarseva.org",
+        "Call ahead to confirm clinic hours and appointment availability."
+      ]
+    },
+    "directionsText": {
+      "en": "Located on N.S.C. Bose Road, Tollygunge, Kolkata. Tap Get Directions for live route and distance."
+    }
+  },
+  {
+    "id": "in-clinic-pss-6",
+    "regionDistrict": "Khordha, Odisha, India",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 20.2741,
+    "lng": 85.8398,
+    "name": {
+      "en": "Parivar Seva Clinic, Bhubaneswar"
+    },
+    "categoryBadge": {
+      "en": "Reproductive Health & OB/GYN Clinic (Parivar Seva)"
+    },
+    "phone": "0674-2433078 / 1800-123-7075",
+    "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
+    "address": {
+      "en": "15, Ashok Nagar, Behind Raymond Showroom, Bhubaneswar 751009, Odisha, India"
+    },
+    "services": {
+      "en": [
+        "Parivar Seva Sanstha Reproductive Health & Women's Clinic",
+        "Contraception, IUD & Family Planning, Antenatal & Gynecology Consultations, Safe Reproductive Care",
+        "Website: https://parivarseva.org",
+        "Call ahead to confirm clinic hours and appointment availability."
+      ]
+    },
+    "directionsText": {
+      "en": "Located in Ashok Nagar, Bhubaneswar, Odisha. Tap Get Directions for live route and distance."
+    }
+  },
+  {
+    "id": "in-clinic-pss-7",
+    "regionDistrict": "Jaipur, Rajasthan, India",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 26.9181,
+    "lng": 75.8056,
+    "name": {
+      "en": "Parivar Seva Clinic, Jaipur"
+    },
+    "categoryBadge": {
+      "en": "Reproductive Health & OB/GYN Clinic (Parivar Seva)"
+    },
+    "phone": "0141-2369891 / 1800-123-7075",
+    "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
+    "address": {
+      "en": "B-49, New Colony Panchbatti, M.I. Road, Jaipur 302001, Rajasthan, India"
+    },
+    "services": {
+      "en": [
+        "Parivar Seva Sanstha Reproductive Health & Women's Clinic",
+        "Contraception, IUD & Family Planning, Antenatal & Gynecology Consultations, Safe Reproductive Care",
+        "Website: https://parivarseva.org",
+        "Call ahead to confirm clinic hours and appointment availability."
+      ]
+    },
+    "directionsText": {
+      "en": "Located on M.I. Road, Jaipur, Rajasthan. Tap Get Directions for live route and distance."
+    }
+  },
+  {
+    "id": "in-clinic-pss-8",
+    "regionDistrict": "Kota, Rajasthan, India",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 25.153043,
+    "lng": 75.853204,
+    "name": {
+      "en": "Parivar Seva Clinic, Kota"
+    },
+    "categoryBadge": {
+      "en": "Reproductive Health & OB/GYN Clinic (Parivar Seva)"
+    },
+    "phone": "1800-123-7075",
+    "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
+    "address": {
+      "en": "Vigyan Nagar, Kota, Rajasthan, India"
+    },
+    "services": {
+      "en": [
+        "Parivar Seva Sanstha Reproductive Health & Women's Clinic",
+        "Contraception, IUD & Family Planning, Antenatal & Gynecology Consultations, Safe Reproductive Care",
+        "Website: https://parivarseva.org",
+        "Call ahead to confirm clinic hours and appointment availability."
+      ]
+    },
+    "directionsText": {
+      "en": "Located in Vigyan Nagar, Kota, Rajasthan. Tap Get Directions for live route and distance."
+    }
+  },
+  {
+    "id": "in-clinic-pss-9",
+    "regionDistrict": "Bhilwara, Rajasthan, India",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 25.359766,
+    "lng": 74.638793,
+    "name": {
+      "en": "Parivar Seva Clinic, Bhilwara"
+    },
+    "categoryBadge": {
+      "en": "Reproductive Health & OB/GYN Clinic (Parivar Seva)"
+    },
+    "phone": "1800-123-7075",
+    "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
+    "address": {
+      "en": "Rajiv Chowk, R K Colony, Bhilwara, Rajasthan, India"
+    },
+    "services": {
+      "en": [
+        "Parivar Seva Sanstha Reproductive Health & Women's Clinic",
+        "Contraception, IUD & Family Planning, Antenatal & Gynecology Consultations, Safe Reproductive Care",
+        "Website: https://parivarseva.org",
+        "Call ahead to confirm clinic hours and appointment availability."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at Rajiv Chowk, R K Colony, Bhilwara, Rajasthan. Tap Get Directions for live route and distance."
+    }
+  },
+  {
+    "id": "in-clinic-fpai-1",
+    "regionDistrict": "New Delhi, Delhi, India",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 28.566,
+    "lng": 77.1767,
+    "name": {
+      "en": "FPA India (Family Planning Association of India) Clinic, R.K. Puram"
+    },
+    "categoryBadge": {
+      "en": "Reproductive Health & OB/GYN Clinic (FPA India)"
+    },
+    "phone": "011-26176345",
+    "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
+    "address": {
+      "en": "FPAI Bhavan, Plot No. 10, Sector IV, R.K. Puram, New Delhi 110022, India"
+    },
+    "services": {
+      "en": [
+        "Family Planning Association of India (FPA India) Sexual & Reproductive Health Clinic",
+        "Contraception, OB/GYN Checkups, Cervical & Breast Screening, Maternal Health Counseling",
+        "Website: https://fpaindia.org",
+        "Call ahead to confirm clinic hours and appointment availability."
+      ]
+    },
+    "directionsText": {
+      "en": "Located at Sector IV, R.K. Puram, New Delhi. Tap Get Directions for live route and distance."
+    }
+  },
+  {
+    "id": "in-clinic-fpai-2",
+    "regionDistrict": "Mumbai, Maharashtra, India",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 19.0665,
+    "lng": 72.8943,
+    "name": {
+      "en": "FPA India (Family Planning Association of India) Clinic, Mumbai"
+    },
+    "categoryBadge": {
+      "en": "Reproductive Health & OB/GYN Clinic (FPA India)"
+    },
+    "phone": "+91 91679 03501 / +91 91679 03502",
+    "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
+    "address": {
+      "en": "1st Floor, Radhika Residency, Mahatma Phule Nagar, Tilak Nagar (W), Mumbai 400089, Maharashtra, India"
+    },
+    "services": {
+      "en": [
+        "Family Planning Association of India (FPA India) Sexual & Reproductive Health Clinic",
+        "Contraception, OB/GYN Checkups, Cervical & Breast Screening, Maternal Health Counseling",
+        "Website: https://fpaindia.org",
+        "Call ahead to confirm clinic hours and appointment availability."
+      ]
+    },
+    "directionsText": {
+      "en": "Located in Tilak Nagar (W), Mumbai, Maharashtra. Tap Get Directions for live route and distance."
+    }
+  },
+  {
+    "id": "in-clinic-fpai-3",
+    "regionDistrict": "Kolkata, West Bengal, India",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 22.5549,
+    "lng": 88.3724,
+    "name": {
+      "en": "FPA India (Family Planning Association of India) Clinic, Entally Kolkata"
+    },
+    "categoryBadge": {
+      "en": "Reproductive Health & OB/GYN Clinic (FPA India)"
+    },
+    "phone": "+91 94327 02580 / +91 94327 02584",
+    "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
+    "address": {
+      "en": "11 Christopher Road, Entally, Kolkata 700014, West Bengal, India"
+    },
+    "services": {
+      "en": [
+        "Family Planning Association of India (FPA India) Sexual & Reproductive Health Clinic",
+        "Contraception, OB/GYN Checkups, Cervical & Breast Screening, Maternal Health Counseling",
+        "Website: https://fpaindia.org",
+        "Call ahead to confirm clinic hours and appointment availability."
+      ]
+    },
+    "directionsText": {
+      "en": "Located on Christopher Road, Entally, Kolkata. Tap Get Directions for live route and distance."
+    }
+  },
+  {
+    "id": "in-clinic-fpai-4",
+    "regionDistrict": "Chennai, Tamil Nadu, India",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 13.0373,
+    "lng": 80.2123,
+    "name": {
+      "en": "FPA India (Family Planning Association of India) Clinic, Chennai"
+    },
+    "categoryBadge": {
+      "en": "Reproductive Health & OB/GYN Clinic (FPA India)"
+    },
+    "phone": "044-48613843",
+    "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
+    "address": {
+      "en": "No. 52, First Floor, Kamarajar Salai, Ashok Nagar, Chennai 600083, Tamil Nadu, India"
+    },
+    "services": {
+      "en": [
+        "Family Planning Association of India (FPA India) Sexual & Reproductive Health Clinic",
+        "Contraception, OB/GYN Checkups, Cervical & Breast Screening, Maternal Health Counseling",
+        "Website: https://fpaindia.org",
+        "Call ahead to confirm clinic hours and appointment availability."
+      ]
+    },
+    "directionsText": {
+      "en": "Located in Ashok Nagar, Chennai, Tamil Nadu. Tap Get Directions for live route and distance."
+    }
+  },
+  {
+    "id": "in-clinic-fpai-5",
+    "regionDistrict": "Pune, Maharashtra, India",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 18.5362,
+    "lng": 73.8383,
+    "name": {
+      "en": "FPA India (Family Planning Association of India) Clinic, Pune"
+    },
+    "categoryBadge": {
+      "en": "Reproductive Health & OB/GYN Clinic (FPA India)"
+    },
+    "phone": "020-25677733 / 020-25677735",
+    "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
+    "address": {
+      "en": "Western Court, Flat No. 202, 1082/1, Ganesh Khind Road, Opp. E-Square Cinema, Pune 411016, Maharashtra, India"
+    },
+    "services": {
+      "en": [
+        "Family Planning Association of India (FPA India) Sexual & Reproductive Health Clinic",
+        "Contraception, OB/GYN Checkups, Cervical & Breast Screening, Maternal Health Counseling",
+        "Website: https://fpaindia.org",
+        "Call ahead to confirm clinic hours and appointment availability."
+      ]
+    },
+    "directionsText": {
+      "en": "Located on Ganesh Khind Road, Pune, Maharashtra. Tap Get Directions for live route and distance."
+    }
+  },
+  {
+    "id": "in-clinic-fpai-6",
+    "regionDistrict": "Lucknow, Uttar Pradesh, India",
+    "type": "clinic",
+    "offersObgyn": true,
+    "lat": 26.8519,
+    "lng": 80.9275,
+    "name": {
+      "en": "FPA India (Family Planning Association of India) Clinic, Lucknow"
+    },
+    "categoryBadge": {
+      "en": "Reproductive Health & OB/GYN Clinic (FPA India)"
+    },
+    "phone": "0522-4045842",
+    "emergencyHotline": "108 / 112 (Emergency) • 181 (Women Helpline)",
+    "address": {
+      "en": "27, Dr. B. N. Verma Road, Lucknow 226018, Uttar Pradesh, India"
+    },
+    "services": {
+      "en": [
+        "Family Planning Association of India (FPA India) Sexual & Reproductive Health Clinic",
+        "Contraception, OB/GYN Checkups, Cervical & Breast Screening, Maternal Health Counseling",
+        "Website: https://fpaindia.org",
+        "Call ahead to confirm clinic hours and appointment availability."
+      ]
+    },
+    "directionsText": {
+      "en": "Located on Dr. B. N. Verma Road, Lucknow, Uttar Pradesh. Tap Get Directions for live route and distance."
     }
   }
 ];

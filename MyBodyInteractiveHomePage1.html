@@ -4871,31 +4871,12 @@
     }
     window.renderCartoonIudSVG = renderCartoonIudSVG;
 
-    // Per-frame occupied label boxes so red VidspecificLabels NEVER collide with permanent anatomy labels or each other!
+    // Per-frame occupied label boxes so simultaneous red VidspecificLabels do not stack on top of each other,
+    // while gliding smoothly RIGHT OVER static anatomy organ labels without ever snagging or jumping!
     let _activeVidLabelOccupiedBoxes = [];
 
-    function resetVidspecificLabelCollisionBoxes(includeAnatomyPins = true, avoidRightIudWidgets = false) {
+    function resetVidspecificLabelCollisionBoxes(_ignoreAnatomyPins = false, avoidRightIudWidgets = false) {
       _activeVidLabelOccupiedBoxes = [];
-      if (includeAnatomyPins) {
-        // Exact bounding boxes (with generous vertical breathing room) for every permanent anatomy organ label
-        const staticAnatomyLabelBoxes = [
-          { x1: -340, y1: -380, x2: -225, y2: -348 }, // Breasts
-          { x1: -340, y1: -320, x2: -225, y2: -288 }, // Areolas
-          { x1: -375, y1: -130, x2: -230, y2: -98 },  // Fallopian Tubes
-          { x1: -390, y1: -2,   x2: -235, y2: 32 },   // Ovaries & Follicles
-          { x1: -355, y1: 198,  x2: -200, y2: 232 },  // Vaginal Canal
-          { x1: -315, y1: 294,  x2: -200, y2: 326 },  // Clitoris
-          { x1: -390, y1: 358,  x2: -195, y2: 392 },  // Inner Lips (Labia Minora)
-          { x1: 225,  y1: -372, x2: 385,  y2: -338 }, // Mammary Glands
-          { x1: 210,  y1: -112, x2: 315,  y2: -78 },  // Uterus
-          { x1: 210,  y1: -42,  x2: 345,  y2: -8 },   // Uterine Lining
-          { x1: 225,  y1: -2,   x2: 345,  y2: 32 },   // Egg / Ovum
-          { x1: 200,  y1: 118,  x2: 295,  y2: 152 },  // Cervix
-          { x1: 195,  y1: 314,  x2: 390,  y2: 348 },  // Outer Lips (Labia Majora)
-          { x1: 195,  y1: 388,  x2: 355,  y2: 422 }   // Vaginal Opening
-        ];
-        _activeVidLabelOccupiedBoxes.push(...staticAnatomyLabelBoxes);
-      }
       if (avoidRightIudWidgets) {
         // Reserve right-side floating IUD Type Selector widget area so no right-side video label hides behind it
         _activeVidLabelOccupiedBoxes.push({ x1: 205, y1: -280, x2: 395, y2: 260 });
@@ -5027,7 +5008,16 @@
             stroke="#FFFFFF"
             stroke-width="1.8"
           />
-          <!-- Crisp high-contrast rounded white pill behind red video label text -->
+          <!-- Crisp opaque white pill with subtle halo so moving red video labels glide cleanly over any anatomy labels underneath -->
+          <rect
+            x="${(pillLeft - 2.5).toFixed(1)}"
+            y="${(pillTop - 2.5).toFixed(1)}"
+            width="${(pillW + 5).toFixed(1)}"
+            height="${(pillH + 5).toFixed(1)}"
+            rx="12"
+            fill="#FFFFFF"
+            fill-opacity="0.92"
+          />
           <rect
             x="${pillLeft.toFixed(1)}"
             y="${pillTop.toFixed(1)}"
@@ -5035,7 +5025,7 @@
             height="${pillH.toFixed(1)}"
             rx="10"
             fill="#FFFFFF"
-            fill-opacity="0.97"
+            fill-opacity="1"
             stroke="#D90429"
             stroke-width="1.9"
           />

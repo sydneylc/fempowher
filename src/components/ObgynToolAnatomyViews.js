@@ -415,9 +415,10 @@ export function ClinicianBetweenLegsView({
         <g opacity="${(0.35 + toolActT * 0.65).toFixed(2)}">
           <path d="M ${vx - 1.5} ${vy + 1} Q ${vx - 3} ${vy + 14} ${vx - 2} ${vy + 26}" fill="none" stroke="#334155" stroke-width="1.3" stroke-linecap="round" />
           <path d="M ${vx + 1.5} ${vy + 1} Q ${vx + 3} ${vy + 14} ${vx + 2} ${vy + 26}" fill="none" stroke="#334155" stroke-width="1.3" stroke-linecap="round" />
-          <line x1="${vx - 18}" y1="${snipY + 24}" x2="${vx + 6}" y2="${snipY - 3}" stroke="#64748B" stroke-width="2.4" stroke-linecap="round" />
-          <line x1="${vx + 18}" y1="${snipY + 24}" x2="${vx - 6}" y2="${snipY - 3}" stroke="#475569" stroke-width="2.4" stroke-linecap="round" />
-          <circle cx="${vx}" cy="${snipY + 7}" r="2.2" fill="#E2E8F0" stroke="#2B2235" stroke-width="1" />
+          <!-- Long curved OB/GYN string scissors: short curved blunt blades at cervix + long slender shanks below -->
+          <path d="M ${vx - 5.5} ${snipY - 4} Q ${vx - 1.5} ${snipY + 1} ${vx} ${snipY + 6} L ${vx + 6.5} ${snipY + 34}" fill="none" stroke="#64748B" stroke-width="1.9" stroke-linecap="round" />
+          <path d="M ${vx + 5.5} ${snipY - 4} Q ${vx + 1.5} ${snipY + 1} ${vx} ${snipY + 6} L ${vx - 6.5} ${snipY + 34}" fill="none" stroke="#475569" stroke-width="1.9" stroke-linecap="round" />
+          <circle cx="${vx}" cy="${snipY + 6}" r="1.7" fill="#E2E8F0" stroke="#2B2235" stroke-width="0.9" />
         </g>
       `;
     }
@@ -992,17 +993,26 @@ export function SideAnatomyCrossSectionView({
       return h(
         'g',
         null,
-        // IUD + strings being trimmed ~3 cm below cervix
-        h('line', { x1: 235, y1: 132, x2: 282, y2: 155, stroke: '#E05A93', strokeWidth: 4.2, strokeLinecap: 'round' }),
-        h('path', { d: 'M 284 156 Q 318 169 354 177', fill: 'none', stroke: '#334155', strokeWidth: 1.4, strokeLinecap: 'round' }),
+        // Cute rounded IUD in place + strings being trimmed ~3 cm below cervix
+        h('path', {
+          d: 'M 244 136 C 234 131, 228 124, 236 119 M 244 136 C 235 138, 226 141, 233 148',
+          fill: 'none',
+          stroke: '#FFFDF8',
+          strokeWidth: 2.8,
+          strokeLinecap: 'round'
+        }),
+        h('line', { x1: 245, y1: 137, x2: 280, y2: 156, stroke: '#F6F0E4', strokeWidth: 5.2, strokeLinecap: 'round' }),
+        h('line', { x1: 245, y1: 137, x2: 280, y2: 156, stroke: '#6E5D78', strokeWidth: 1.1, strokeLinecap: 'round' }),
+        h('path', { d: 'M 284 158 Q 318 170 356 178', fill: 'none', stroke: '#5C88B8', strokeWidth: 1.35, strokeLinecap: 'round' }),
         h(
           'g',
           { transform: `translate(${adv.toFixed(1)}, ${(adv * 0.2).toFixed(1)})` },
-          h('line', { x1: 344, y1: 170, x2: 472, y2: 196, stroke: '#64748B', strokeWidth: 3.2, strokeLinecap: 'round' }),
-          h('line', { x1: 344, y1: 184, x2: 472, y2: 188, stroke: '#475569', strokeWidth: 3.2, strokeLinecap: 'round' }),
-          h('circle', { cx: 408, cy: 184, r: 3.2, fill: '#E2E8F0', stroke: '#2B2235', strokeWidth: 1.2 }),
-          h('circle', { cx: 484, cy: 186, r: 9, fill: 'none', stroke: '#475569', strokeWidth: 2.3 }),
-          h('circle', { cx: 482, cy: 201, r: 9, fill: 'none', stroke: '#475569', strokeWidth: 2.3 })
+          // Long Curved OB/GYN String Scissors: short gently curved blunt blades at ~30% + long ultra-slender shanks (70%) + outward oval rings
+          h('path', { d: 'M 332 169 Q 354 176 376 179 L 486 184', fill: 'none', stroke: '#64748B', strokeWidth: 2.2, strokeLinecap: 'round' }),
+          h('path', { d: 'M 331 177 Q 354 181 376 179 L 484 198', fill: 'none', stroke: '#475569', strokeWidth: 2.2, strokeLinecap: 'round' }),
+          h('circle', { cx: 376, cy: 179, r: 2.2, fill: '#E2E8F0', stroke: '#2B2235', strokeWidth: 1.0 }),
+          h('ellipse', { cx: 495, cy: 180, rx: 8.5, ry: 6.5, transform: 'rotate(6 495 180)', fill: 'none', stroke: '#475569', strokeWidth: 2.0 }),
+          h('ellipse', { cx: 492, cy: 202, rx: 8.5, ry: 6.5, transform: 'rotate(8 492 202)', fill: 'none', stroke: '#475569', strokeWidth: 2.0 })
         )
       );
     }

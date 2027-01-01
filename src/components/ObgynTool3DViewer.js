@@ -95,6 +95,12 @@ function makeDefaultQuat(toolId) {
     const qx = quatFromAxisAngle(1, 0, 0, 0.08);
     return quatNormalize(quatMultiply(qx, qy));
   }
+  if (toolId === 'medical_scissors') {
+    const qz = quatFromAxisAngle(0, 0, 1, 0.16);
+    const qy = quatFromAxisAngle(0, 1, 0, -0.16);
+    const qx = quatFromAxisAngle(1, 0, 0, 0.10);
+    return quatNormalize(quatMultiply(qx, quatMultiply(qy, qz)));
+  }
   const qy = quatFromAxisAngle(0, 1, 0, -0.40);
   const qx = quatFromAxisAngle(1, 0, 0, 0.16);
   return quatNormalize(quatMultiply(qx, qy));
@@ -883,24 +889,90 @@ function buildToolMesh(toolId, opts = {}) {
     return mb;
   }
 
-  // medical_scissors
-  const sLight = '#DCE4EE';
-  const sDark = '#B5C0CE';
-  addSmoothCylinder(mb, [-0.36, -1.24, -0.04], [0, 0.08, -0.04], 0.055, 0.055, 16, sLight);
-  addRoundedBox(mb, 0.18, 0.74, -0.04, 0.11, 1.32, 0.045, sLight, ([x, y, z]) => {
-    const a = -0.22;
-    const dx = x, dy = y - 0.08;
-    return [dx * Math.cos(a) - dy * Math.sin(a), 0.08 + dx * Math.sin(a) + dy * Math.cos(a), z];
-  });
-  addSmoothCylinder(mb, [0.36, -1.24, 0.04], [0, 0.08, 0.04], 0.055, 0.055, 16, sDark);
-  addRoundedBox(mb, -0.18, 0.74, 0.04, 0.11, 1.32, 0.045, sDark, ([x, y, z]) => {
-    const a = 0.22;
-    const dx = x, dy = y - 0.08;
-    return [dx * Math.cos(a) - dy * Math.sin(a), 0.08 + dx * Math.sin(a) + dy * Math.cos(a), z];
-  });
-  addSmoothCylinder(mb, [0, 0.08, -0.09], [0, 0.08, 0.09], 0.085, 0.085, 18, '#EDF2F7');
-  addSmoothTorus(mb, -0.44, -1.48, -0.04, 0.25, 0.055, 24, 12, 'xy', sLight);
-  addSmoothTorus(mb, 0.44, -1.48, 0.04, 0.25, 0.055, 24, 12, 'xy', sDark);
+  // medical_scissors: Real Long Curved OB/GYN String Scissors (70% long slender shanks + outward oval rings, 30% short gently curved blunt blades)
+  const sLight = '#E6ECF3';
+  const sMid = '#CBD5E1';
+  const sDark = '#94A3B8';
+
+  const buildCurvedBlade = (openDeg, zOff, hex) => {
+    const rgb = parseHexNorm(hex);
+    const rad = (openDeg * Math.PI) / 180;
+    const cR = Math.cos(rad), sR = Math.sin(rad);
+    const pivX = -0.58;
+    const pivY = 0.0;
+    const len = 1.04; // ~30% of full instrument length
+    const segsU = 22;
+    const segsV = 12;
+    const grid = [];
+    for (let i = 0; i <= segsU; i++) {
+      const u = i / segsU; // 0 at pivot -> 1 at rounded blunt tip
+      const lx = -u * len;
+      // Graceful gentle upward surgical curve along the blade
+      const curveY = 0.115 * Math.pow(u, 2.05);
+      // Smoothly tapered blade height (wide at pivot, sleek & blunt-rounded at tip)
+      const tipRound = u > 0.88 ? Math.sqrt(Math.max(0.01, 1 - Math.pow((u - 0.88) / 0.12, 2))) : 1;
+      const halfH = (0.044 * (1 - u * 0.56)) * tipRound;
+      const halfT = (0.016 * (1 - u * 0.52)) * Math.max(0.45, tipRound);
+      const row = [];
+      for (let j = 0; j <= segsV; j++) {
+        const phi = (j / segsV) * Math.PI * 2;
+        const dy = Math.sin(phi) * halfH;
+        // Flat inner cutting face, smoothly convex outer spine
+        const dz = Math.cos(phi) * halfT;
+        const rx = pivX + lx * cR - (curveY + dy) * sR;
+        const ry = pivY + lx * sR + (curveY + dy) * cR;
+        const rz = zOff + dz;
+        row.push([rx, ry, rz]);
+      }
+      grid.push(row);
+    }
+    addSmoothGridSurface(mb, grid, rgb, false);
+  };
+
+  // Lower/front curved blade + upper/back curved blade slightly open at ~14 degrees
+  buildCurvedBlade(-1.5, 0.013, sLight);
+  buildCurvedBlade(-14.5, -0.013, sDark);
+
+  // Sleek flush pivot shoulder & tiny flush screw head (zero chunky block!)
+  addSmoothSphere(mb, -0.58, 0.0, 0.0, 0.095, 0.052, 0.028, 12, 18, sMid);
+  addSmoothCylinder(mb, [-0.58, 0.0, -0.030], [-0.58, 0.0, 0.030], 0.026, 0.026, 18, '#64748B');
+
+  // Helper for smooth closed oval surgical finger ring
+  const addOvalFingerRing = (cx, cy, cz, rx, ry, tubeR, hex) => {
+    const rPts = [];
+    const segs = 32;
+    for (let i = 0; i <= segs; i++) {
+      const a = (i / segs) * Math.PI * 2;
+      rPts.push([cx + Math.cos(a) * rx, cy + Math.sin(a) * ry, cz]);
+    }
+    addSmoothTubeAlongCurve(mb, rPts, tubeR, 14, hex, false);
+  };
+
+  // Long, ultra-slender upper straight shank (~70% length) flowing smoothly into outward upper finger ring
+  const upperShankPts = [];
+  const upperShankR = [];
+  for (let i = 0; i <= 20; i++) {
+    const t = i / 20;
+    const x = -0.54 + t * 1.88; // -0.54 to +1.34
+    const y = 0.018 + t * 0.165;
+    upperShankPts.push([x, y, -0.012]);
+    upperShankR.push(0.031 - t * 0.004);
+  }
+  addSmoothTubeAlongCurve(mb, upperShankPts, upperShankR, 16, sLight, true);
+  addOvalFingerRing(1.44, 0.305, -0.012, 0.155, 0.132, 0.024, sLight);
+
+  // Long, ultra-slender lower straight shank (~70% length) flowing smoothly into outward lower finger ring
+  const lowerShankPts = [];
+  const lowerShankR = [];
+  for (let i = 0; i <= 20; i++) {
+    const t = i / 20;
+    const x = -0.54 + t * 1.88; // -0.54 to +1.34
+    const y = -0.018 - t * 0.235;
+    lowerShankPts.push([x, y, 0.012]);
+    lowerShankR.push(0.031 - t * 0.004);
+  }
+  addSmoothTubeAlongCurve(mb, lowerShankPts, lowerShankR, 16, sMid, true);
+  addOvalFingerRing(1.44, -0.375, 0.012, 0.155, 0.132, 0.024, sMid);
   return mb;
 }
 
@@ -1109,7 +1181,9 @@ export default function ObgynTool3DViewer({
           ? 5.85
           : toolId === 'uterine_sound'
             ? 6.25
-            : 5.45;
+            : toolId === 'medical_scissors'
+              ? 6.45
+              : 5.45;
 
     gl.uniformMatrix4fv(st.uProj, false, proj);
     gl.uniformMatrix4fv(st.uModel, false, model);

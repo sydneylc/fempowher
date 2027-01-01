@@ -9,11 +9,11 @@
 
 import React, { useState, useMemo, useEffect } from 'https://esm.sh/react@18.3.1';
 import { renderSubpageBackButton } from './PregnancyHomePage.js?v=429';
-import ObgynTool3DViewer from '../components/ObgynTool3DViewer.js?v=536';
+import ObgynTool3DViewer from '../components/ObgynTool3DViewer.js?v=537';
 import {
   ClinicianBetweenLegsView,
   SideAnatomyCrossSectionView
-} from '../components/ObgynToolAnatomyViews.js?v=535';
+} from '../components/ObgynToolAnatomyViews.js?v=537';
 import {
   MY_VAGINA_STORAGE_KEY,
   loadSavedMyVaginaState,
@@ -313,14 +313,19 @@ function renderObgynToolIcon(toolId) {
       h('path', { d: 'M20.7 32.5 Q22.0 35.5 21.0 38.2', stroke: '#5C88B8', strokeWidth: '1.1', strokeLinecap: 'round' })
     );
   }
+  // Long Curved OB/GYN String Scissors icon (long slender shanks + outward oval rings + short gently curved blunt blades)
   return h(
     'svg',
-    { viewBox: '0 0 40 40', className: 'w-8 h-8 shrink-0', fill: 'none', xmlns: 'http://www.w3.org/2000/svg' },
-    h('path', { d: 'M9 11 L21 19 L31 30', stroke: '#64748B', strokeWidth: '2.5', strokeLinecap: 'round' }),
-    h('path', { d: 'M12 7 L21 19 L26 33', stroke: '#475569', strokeWidth: '2.5', strokeLinecap: 'round' }),
-    h('circle', { cx: '21', cy: '19', r: '2.1', fill: '#E2E8F0', stroke: '#2B2235', strokeWidth: '1.3' }),
-    h('circle', { cx: '33', cy: '32', r: '3.4', stroke: '#475569', strokeWidth: '1.8' }),
-    h('circle', { cx: '27', cy: '35', r: '3.4', stroke: '#475569', strokeWidth: '1.8' })
+    { viewBox: '0 0 44 40', className: 'w-8 h-8 shrink-0', fill: 'none', xmlns: 'http://www.w3.org/2000/svg' },
+    // Upper gently curved blade -> long slender upper shank -> outward upper oval ring
+    h('path', { d: 'M4.5 16.5 Q10.5 19.8 15.5 20.4 L35.5 17.0', stroke: '#475569', strokeWidth: '1.7', strokeLinecap: 'round' }),
+    // Lower gently curved blade -> long slender lower shank -> outward lower oval ring
+    h('path', { d: 'M4.0 20.4 Q10.5 21.8 15.5 20.4 L35.0 25.2', stroke: '#2B2235', strokeWidth: '1.7', strokeLinecap: 'round' }),
+    // Flush tiny pivot screw
+    h('circle', { cx: '15.5', cy: '20.4', r: '1.35', fill: '#E2E8F0', stroke: '#2B2235', strokeWidth: '1.0' }),
+    // Outward oval surgical finger rings
+    h('ellipse', { cx: '38.2', cy: '14.6', rx: '3.2', ry: '2.5', stroke: '#475569', strokeWidth: '1.5' }),
+    h('ellipse', { cx: '37.8', cy: '27.6', rx: '3.2', ry: '2.5', stroke: '#2B2235', strokeWidth: '1.5' })
   );
 }
 

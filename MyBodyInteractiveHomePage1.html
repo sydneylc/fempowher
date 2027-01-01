@@ -18881,17 +18881,32 @@
           id: 'pregnancy_complications',
           label: 'Pregnancy Complications & Loss',
           subtitle: 'Pregnancy Complications & Pregnancy Loss:',
-          items: [
-            { id: 'preeclampsia', title: 'Preeclampsia', desc: 'High blood pressure and placental strain during pregnancy.', bg: '#FFE5EC', keywords: 'blood pressure pregnancy complication' },
-            { id: 'gestational_diabetes', title: 'Gestational Diabetes', desc: 'Elevated blood sugar during pregnancy affecting maternal and fetal health.', bg: '#FFE5EC', keywords: 'blood sugar diabetes pregnancy' },
-            { id: 'placenta_previa', title: 'Placenta Previa', desc: 'Placenta sits low over part or all of the cervix.', bg: '#FFE5EC', keywords: 'low placenta bleeding' },
-            { id: 'ectopic_pregnancy', title: 'Ectopic Pregnancy', desc: 'Fertilized egg implants outside the uterus, most often in a Fallopian tube.', bg: '#FFE5EC', keywords: 'tubal pregnancy emergency' },
-            { id: 'placental_abruption', title: 'Placental Abruption', desc: 'Placenta separates early from the uterine wall before birth.', bg: '#FFE5EC', keywords: 'placenta separation bleeding' },
-            { id: 'hyperemesis', title: 'Hyperemesis (Severe Nausea)', desc: 'Severe, persistent vomiting and dehydration during pregnancy.', bg: '#FFE5EC', keywords: 'morning sickness vomiting' },
-            { id: 'actively_losing_pregnancy', title: 'Actively Losing a Pregnancy', desc: 'Active miscarriage bleeding and cramping as the uterus empties.', bg: '#FFE5EC', keywords: 'miscarriage loss bleeding' },
-            { id: 'pregnancy_loss', title: 'Pregnancy Loss', desc: 'Overview of miscarriage and physical changes during pregnancy loss.', bg: '#FFFFFF', keywords: 'miscarriage loss' },
-            { id: 'after_pregnancy_loss', title: 'After a Pregnancy Loss', desc: 'Physical healing and hormone recovery following a miscarriage or loss.', bg: '#FFFFFF', keywords: 'miscarriage recovery' },
-            { id: 'pregnancy_after_loss', title: 'Pregnancy After Loss', desc: 'Conceiving and navigating a new pregnancy following a previous loss.', bg: '#FFFFFF', keywords: 'rainbow baby miscarriage' }
+          sections: [
+            {
+              title: 'Maternal Health Complications:',
+              items: [
+                { id: 'preeclampsia', title: 'Preeclampsia', desc: 'High blood pressure and placental strain during pregnancy.', bg: '#FFE5EC', keywords: 'blood pressure pregnancy complication' },
+                { id: 'gestational_diabetes', title: 'Gestational Diabetes', desc: 'Elevated blood sugar during pregnancy affecting maternal and fetal health.', bg: '#FFE5EC', keywords: 'blood sugar diabetes pregnancy' },
+                { id: 'hyperemesis', title: 'Hyperemesis (Severe Nausea)', desc: 'Severe, persistent vomiting and dehydration during pregnancy.', bg: '#FFE5EC', keywords: 'morning sickness vomiting' }
+              ]
+            },
+            {
+              title: 'Placenta & Implantation Complications:',
+              items: [
+                { id: 'ectopic_pregnancy', title: 'Ectopic Pregnancy', desc: 'Fertilized egg implants outside the uterus, most often in a Fallopian tube.', bg: '#FFE5EC', keywords: 'tubal pregnancy emergency' },
+                { id: 'placenta_previa', title: 'Placenta Previa', desc: 'Placenta sits low over part or all of the cervix.', bg: '#FFE5EC', keywords: 'low placenta bleeding' },
+                { id: 'placental_abruption', title: 'Placental Abruption', desc: 'Placenta separates early from the uterine wall before birth.', bg: '#FFE5EC', keywords: 'placenta separation bleeding' }
+              ]
+            },
+            {
+              title: 'Pregnancy Loss & Recovery:',
+              items: [
+                { id: 'pregnancy_loss', title: 'Pregnancy Loss', desc: 'Overview of miscarriage and physical changes during pregnancy loss.', bg: '#FFFFFF', keywords: 'miscarriage loss' },
+                { id: 'actively_losing_pregnancy', title: 'Actively Losing a Pregnancy', desc: 'Active miscarriage bleeding and cramping as the uterus empties.', bg: '#FFE5EC', keywords: 'miscarriage loss bleeding' },
+                { id: 'after_pregnancy_loss', title: 'After a Pregnancy Loss', desc: 'Physical healing and hormone recovery following a miscarriage or loss.', bg: '#FFFFFF', keywords: 'miscarriage recovery' },
+                { id: 'pregnancy_after_loss', title: 'Pregnancy After Loss', desc: 'Conceiving and navigating a new pregnancy following a previous loss.', bg: '#FFFFFF', keywords: 'rainbow baby miscarriage' }
+              ]
+            }
           ]
         },
         {

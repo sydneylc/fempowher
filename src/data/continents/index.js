@@ -42,7 +42,7 @@ export const CONTINENT_META = {
     label: 'Europe',
     boxes: [[33.5, -28.0, 80.0, 60.0]],
     loader: async () => {
-      const mod = await import('./europe.js?v=526');
+      const mod = await import('./europe.js?v=533');
       return mod.EUROPE_CENTERS || [];
     }
   },
@@ -51,7 +51,7 @@ export const CONTINENT_META = {
     boxes: [[-36.5, -27.0, 38.5, 65.0]],
     loader: async () => {
       const [contMod, tzMod] = await Promise.all([
-        import('./africa.js?v=526'),
+        import('./africa.js?v=533'),
         import('../countries/tanzania.js?v=526')
       ]);
       return [
@@ -65,11 +65,11 @@ export const CONTINENT_META = {
     boxes: [[-12.0, 26.0, 74.0, 180.0]],
     loader: async () => {
       const [contMod, bdMod, inMod, uzMod, mnMod] = await Promise.all([
-        import('./asia.js?v=526'),
-        import('../countries/bangladesh.js?v=526'),
+        import('./asia.js?v=533'),
+        import('../countries/bangladesh.js?v=533'),
         import('../countries/india.js?v=532'),
-        import('../countries/uzbekistan.js?v=526'),
-        import('../countries/mongolia.js?v=526')
+        import('../countries/uzbekistan.js?v=533'),
+        import('../countries/mongolia.js?v=533')
       ]);
       return [
         ...(bdMod.BANGLADESH_CENTERS || []),

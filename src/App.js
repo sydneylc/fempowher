@@ -19,7 +19,7 @@ import {
   resolveUserLanguageChoice1,
   isRtlLanguage,
   cleanBackLabel
-} from './data/translations.js?v=445';
+} from './data/translations.js?v=533';
 import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=524';
 import {
   ALL_CONTINENT_KEYS,
@@ -27,7 +27,7 @@ import {
   getContinentsForBounds,
   getLoadedWorldCenters,
   loadContinents
-} from './data/continents/index.js?v=532';
+} from './data/continents/index.js?v=533';
 import { createCanvasPinLayer } from './components/CanvasPinLayer.js?v=528';
 import { AGE_SPECIFIC_ISSUES, getEducationTopicIssues } from './data/healthContent.js?v=429';
 import { isInvalidFacilityName } from './data/liveOverpassDiscovery.js?v=474';
@@ -425,7 +425,7 @@ export default function App() {
       setCustomTranslatedUi(null);
       return;
     }
-    const cacheKey = `fempowher_ai_ui_v445_${tlTarget}`;
+    const cacheKey = `fempowher_ai_ui_v533_${tlTarget}`;
     try {
       const cached = localStorage.getItem(cacheKey);
       if (cached) {
@@ -462,6 +462,14 @@ export default function App() {
       'showingRouteTo',
       'clearRouteBtn',
       'distanceAway',
+      'noPhoneNumberListed',
+      'regionsEmergencyNumberLabel',
+      'callEmergencyBtn',
+      'websiteLabel',
+      'callAheadClinicText',
+      'callAheadShelterText',
+      'locatedAtPrefix',
+      'tapGetDirectionsText',
       'tabMap',
       'tabMapSub',
       'tabEmergency',
@@ -657,6 +665,115 @@ export default function App() {
   if (typeof window !== 'undefined') {
     window.UserNameChoiceInsert1 = UserNameChoiceInsert1;
   }
+  const [translatedPopupDetails, setTranslatedPopupDetails] = useState(null);
+
+  useEffect(() => {
+    if (!selectedClinic) {
+      setTranslatedPopupDetails(null);
+      return;
+    }
+    const langMap = {
+      prs: 'fa',
+      zh: 'zh-CN',
+      ku: 'ckb',
+      bal: 'ur'
+    };
+    let tlTarget = '';
+    if (lang && lang !== 'en') {
+      if (lang === 'rhg') {
+        setTranslatedPopupDetails(null);
+        return;
+      }
+      tlTarget = langMap[lang] || lang;
+    } else {
+      const customTl = mapWrittenLanguageToTranslateTarget(writtenLanguage);
+      if (customTl && customTl !== 'en') {
+        tlTarget = customTl;
+      }
+    }
+    if (!tlTarget || tlTarget === 'en') {
+      setTranslatedPopupDetails(null);
+      return;
+    }
+
+    const cacheKey = `fpw_clinic_tr_v1_${tlTarget}_${selectedClinic.id}`;
+    try {
+      const cached = localStorage.getItem(cacheKey);
+      if (cached) {
+        setTranslatedPopupDetails(JSON.parse(cached));
+        return;
+      }
+    } catch (e) {}
+
+    // Collect clinic-specific English service bullets & narrative (never facility title or street address)
+    const rawSvcs = (
+      selectedClinic.services?.[lang] ||
+      selectedClinic.services?.en ||
+      (Array.isArray(selectedClinic.services) ? selectedClinic.services : [])
+    )
+      .map((s) => String(s || '').trim())
+      .filter((s) => s && !/^\s*(?:data\s+)?source\s*:/i.test(s));
+
+    const itemsToTranslate = [];
+    rawSvcs.forEach((srv, idx) => {
+      if (/^website\s*:/i.test(srv)) return;
+      if (/^call ahead to confirm/i.test(srv)) return;
+      if (selectedClinic.services?.[lang]?.[idx] && lang !== 'en') return;
+      itemsToTranslate.push({ kind: 'svc', idx, text: srv });
+    });
+
+    const rawDirEn = String(
+      selectedClinic.directionsText?.[lang] ||
+        selectedClinic.directionsText?.en ||
+        selectedClinic.details?.en ||
+        selectedClinic.description?.[lang] ||
+        selectedClinic.description?.en ||
+        selectedClinic.notes?.[lang] ||
+        selectedClinic.notes?.en ||
+        ''
+    ).trim();
+    const cleanedDir = rawDirEn.replace(/\s*Tap Get Directions.*$/i, '').trim();
+    const isJustLocatedAt = /^Located (?:at|in)\s+/i.test(cleanedDir);
+    if (cleanedDir && !isJustLocatedAt && !(selectedClinic.directionsText?.[lang] && lang !== 'en')) {
+      itemsToTranslate.push({ kind: 'dir', idx: 0, text: cleanedDir });
+    }
+
+    if (itemsToTranslate.length === 0) {
+      setTranslatedPopupDetails(null);
+      return;
+    }
+
+    let cancelled = false;
+    setTranslatedPopupDetails(null);
+    fetch(
+      `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=${encodeURIComponent(
+        tlTarget
+      )}&dt=t&q=${encodeURIComponent(itemsToTranslate.map((i) => i.text).join('\n'))}`
+    )
+      .then((r) => r.json())
+      .then((data) => {
+        if (cancelled || !data || !Array.isArray(data[0])) return;
+        const fullTranslated = data[0].map((seg) => seg[0] || '').join('');
+        const lines = fullTranslated.split('\n');
+        const built = { clinicId: selectedClinic.id, lang: tlTarget, svcs: {}, dir: '' };
+        itemsToTranslate.forEach((item, pos) => {
+          const tr = (lines[pos] || '').trim();
+          if (!tr) return;
+          if (item.kind === 'svc') built.svcs[item.idx] = tr;
+          if (item.kind === 'dir') built.dir = tr;
+        });
+        setTranslatedPopupDetails(built);
+        try {
+          localStorage.setItem(cacheKey, JSON.stringify(built));
+        } catch (e) {}
+      })
+      .catch(() => {});
+
+    return () => {
+      cancelled = true;
+    };
+  }, [selectedClinic, lang, writtenLanguage]);
+
   const isRtl = isRtlLanguage(lang, writtenLanguage);
 
   useEffect(() => {
@@ -796,7 +913,7 @@ export default function App() {
   }, [loadedContinentCenters, liveDiscoveredClinics]);
 
   const MATERNITY_NAME_REGEX =
-    /matern|obstet|obstét|ginec|gynec|gynaec|ob\/gyn|ob-gyn|obgyn|women|woman|female|mother|mère|mere|madre|mãe|mae|materno|mulher|mujer|femme|frauen|perinat|перинатал|роддом|родильн|акушер|гинекол|женск|zayeshgah|زایشگاه|زنان|بانوان|نسایی|ولادی|زیږنتون|زچگی|زنانہ|لیڈی|مستشفى الولادة|مستشفى النساء|الأم والطفل|توليد|نسائية|حوامل|ولادة|قابلة|妇幼|妇产|妇女|妇婴|产科|妇科|孕产|母婴|婦幼|婦產|婦女|婦科|mahila|zanana|prasuti|matru|garbh|stree|प्रसूति|महिला|गर्भ|स्त्री|প্রসূতি|গাইনি|মাতৃ|নারী|ধাত্রী|মহিলা|daktor meye|baal-bassa|umuliso|dhalmada|haweenka|uurka|birth|midwife|midwifery|fistula|tug'ruq|tug‘ruq|туғруқ|таваллудхона|амаржих|эх хүүхдийн|kokelo ya bomme|profamilia|reproductiv|reprodutiv|salud sexual|\bile\b|aborto|parto|prenatal|postpartum|postnatal|antenatal|breast|cervical|uter|ovari|menopaus|menstru|contracept|family planning|planificación familiar|planejamento familiar|c-section|cesarean|cesárea|césarienne|kvinno|kvinne|føde|förlossning|barnmorsk|kätilö|synnytys|naisten|nőgyógy|szülész|położn|ginekol|porod|rodilišt|maternit|ginecolog|doğum|kadın|jinekoloj|gebelik|ebelik/i;
+    /matern|obstet|obstét|ginec|gynec|gynaec|ob\/gyn|ob-gyn|obgyn|women|woman|female|mother|mère|mere|madre|mãe|mae|materno|mulher|mujer|femme|frauen|perinat|перинатал|роддом|родильн|родилен|акушер|гинекол|женск|zayeshgah|زایشگاه|زنان|بانوان|نسایی|ولادی|زیږنتون|زچگی|زنانہ|لیڈی|مستشفى الولادة|مستشفى النساء|الأم والطفل|توليد|نسائية|حوامل|ولادة|قابلة|妇幼|妇产|妇女|妇婴|产科|妇科|孕产|母婴|婦幼|婦產|婦女|婦科|mahila|zanana|prasuti|matru|garbh|stree|प्रसूति|महिला|गर्भ|स्त्री|প্রসূতি|গাইনি|মাতৃ|নারী|ধাত্রী|মহিলা|daktor meye|baal-bassa|umuliso|dhalmada|haweenka|uurka|birth|midwife|midwifery|fistula|tug'ruq|tug‘ruq|туғруқ|таваллудхона|амаржих|төрөх|эх хүүхдийн|эхэмүт|μαιευτ|γυναικ|phụ sản|kokelo ya bomme|profamilia|reproductiv|reprodutiv|salud sexual|\bile\b|aborto|parto|prenatal|postpartum|postnatal|antenatal|breast|cervical|uter|ovari|menopaus|menstru|contracept|family planning|planificación familiar|planejamento familiar|c-section|cesarean|cesárea|césarienne|kvinno|kvinne|føde|förlossning|barnmorsk|kätilö|synnytys|naisten|nőgyógy|szülész|położn|ginekol|porod|rodilišt|maternit|ginecolog|doğum|kadın|jinekoloj|gebelik|ebelik/i;
 
   const PREGNANT_WOMAN_SVG_PATH =
     'M36.33 2.91 L37.59 2.86 L39.43 3.31 L40.71 4.01 L41.86 5.27 L42.99 7.42 L43.87 10.27 L44.33 12.99 L44.43 15.28 L44.36 15.42 L44.24 15.37 L43.69 13.73 L43.34 12.99 L41.43 11.40 L40.44 9.21 L39.56 8.01 L38.74 7.19 L38.01 6.82 L35.20 6.12 L33.87 5.37 L33.82 4.67 L34.03 4.11 L34.76 3.42 Z M33.83 6.22 L34.12 6.44 L34.49 8.15 L35.04 9.57 L35.73 10.74 L36.17 11.29 L36.62 11.60 L37.62 11.81 L37.48 12.38 L36.88 12.87 L36.15 13.35 L35.90 13.31 L34.75 12.05 L33.87 10.52 L33.48 9.15 L33.49 7.62 Z M35.04 6.88 L37.24 7.37 L38.12 7.69 L38.63 8.06 L38.74 8.28 L38.61 8.91 L38.10 10.27 L37.37 10.96 L36.88 10.90 L36.44 10.47 L35.48 8.69 L35.04 7.38 Z M39.31 9.18 L39.49 9.17 L39.93 9.83 L40.99 12.05 L42.57 13.21 L42.99 13.88 L44.53 19.14 L44.76 20.77 L44.75 21.73 L42.52 24.11 L38.96 27.44 L36.04 29.02 L35.62 29.14 L35.16 28.94 L32.61 27.44 L31.90 26.73 L31.20 25.56 L30.88 24.47 L30.88 22.54 L31.20 21.44 L31.79 20.39 L32.77 19.40 L34.11 18.65 L35.27 18.28 L35.84 17.75 L35.98 17.39 L35.02 16.82 L34.71 16.36 L34.71 15.97 L35.29 15.02 L35.84 14.47 L37.42 13.42 L38.17 12.75 L38.41 12.00 L38.32 11.26 L39.02 10.08 Z M40.66 15.49 L40.33 15.67 L40.28 16.16 L41.46 19.91 L41.64 21.04 L37.42 26.46 L35.84 26.52 L34.11 26.87 L33.82 27.23 L34.20 27.60 L35.62 27.29 L37.75 27.22 L40.55 23.77 L42.34 21.30 L42.45 20.90 L41.79 18.38 L41.02 15.97 Z';
@@ -827,8 +944,9 @@ export default function App() {
 
   const getCleanClinicTitleAndPhone = (c) => {
     if (!c) return { cleanTitle: '', cleanPhone: '', cleanHotline: '' };
+    // Always preserve each facility's canonical local/native title regardless of UI language selection
     let rawTitle = String(
-      c.name?.[lang] || c.name?.en || c.names?.[lang] || c.names?.en || (typeof c.name === 'string' ? c.name : '')
+      c.name?.en || c.names?.en || (typeof c.name === 'string' ? c.name : '') || (c.name && typeof c.name === 'object' ? Object.values(c.name)[0] : '') || ''
     ).trim();
     let extractedPhone = '';
     const match = rawTitle.match(
@@ -2639,7 +2757,7 @@ export default function App() {
                     h(
                       'div',
                       { className: 'font-bold pt-0.5 break-all', style: { color: '#7A1634' } },
-                      'Website: ',
+                      `${t.websiteLabel || 'Website:'} `,
                       h(
                         'a',
                         {
@@ -2665,23 +2783,34 @@ export default function App() {
                           selectedClinic.services?.en ||
                           (Array.isArray(selectedClinic.services) ? selectedClinic.services : []))
                       ].filter((s) => !/^\s*(?:data\s+)?source\s*:/i.test(String(s || '')));
-                      // Dynamically append the standard call-ahead reminder if omitted during boilerplate trimming
+                      const callAheadLocal = isSafeHavenFacility(selectedClinic)
+                        ? (t.callAheadShelterText || 'Call ahead to confirm shelter availability, intake hours, and current services.')
+                        : (t.callAheadClinicText || 'Call ahead to confirm current hours and available services.');
+                      const activeTr =
+                        translatedPopupDetails && translatedPopupDetails.clinicId === selectedClinic.id
+                          ? translatedPopupDetails
+                          : null;
+                      // Dynamically append the localized call-ahead reminder if omitted during boilerplate trimming
                       const hasCallAheadAlready = rawSvcs.some((s) =>
                         /call ahead|confirm.*hours|confirm.*availability|confirm.*services/i.test(String(s || ''))
                       );
                       if (!hasCallAheadAlready) {
-                        rawSvcs.push(
-                          isSafeHavenFacility(selectedClinic)
-                            ? 'Call ahead to confirm shelter availability, intake hours, and current services.'
-                            : 'Call ahead to confirm current hours and available services.'
-                        );
+                        rawSvcs.push(callAheadLocal);
                       }
                       const decorated = rawSvcs.map((srv, idx) => {
                         const enSrv = selectedClinic.services?.en?.[idx] || '';
                         const combinedSrv = `${srv || ''} ${enSrv}`;
                         const isDisclaimerLine = /call ahead|not yet verified|not individually verified|does not|not an ob|unverified|confirm/i.test(combinedSrv);
                         const isFemaleHealthLine = !isDisclaimerLine && MATERNITY_NAME_REGEX.test(combinedSrv);
-                        return { srv, idx, isFemaleHealthLine };
+                        let displaySrv = srv;
+                        if (/^call ahead to confirm/i.test(String(srv || ''))) {
+                          displaySrv = callAheadLocal;
+                        } else if (/^website\s*:/i.test(String(srv || ''))) {
+                          displaySrv = String(srv).replace(/^website\s*:\s*/i, `${t.websiteLabel || 'Website:'} `);
+                        } else if (activeTr && activeTr.svcs && activeTr.svcs[idx]) {
+                          displaySrv = activeTr.svcs[idx];
+                        }
+                        return { srv: displaySrv, idx, isFemaleHealthLine };
                       });
                       // Place regular bullets first and any maternity-icon bullet cleanly at the bottom
                       const ordered = [
@@ -2744,6 +2873,12 @@ export default function App() {
                       selectedClinic.notes?.[lang] ||
                       selectedClinic.notes?.en ||
                       '';
+                    const localTapLine = t.tapGetDirectionsText || 'Tap Get Directions for live route & distance.';
+                    const localLocPrefix = t.locatedAtPrefix || 'Located at';
+                    const activeTr =
+                      translatedPopupDetails && translatedPopupDetails.clinicId === selectedClinic.id
+                        ? translatedPopupDetails
+                        : null;
                     const rawDir =
                       selectedClinic.directionsText?.[lang] ||
                       selectedClinic.directionsText?.en ||
@@ -2759,12 +2894,19 @@ export default function App() {
                     const tapMatch = mainPart.match(/^(.*?)\s*(Tap Get Directions.*)$/i);
                     if (tapMatch) {
                       mainPart = tapMatch[1].trim();
-                      tapPart = tapMatch[2].trim();
+                      tapPart = localTapLine;
+                    } else if (!selectedClinic.directionsText?.[lang]) {
+                      tapPart = localTapLine;
                     }
                     const telMatch = mainPart.match(/^(.*?)\s*((?:Tel|Phone|Hotline)\s*:\s*.+)$/i);
                     if (telMatch) {
                       mainPart = telMatch[1].trim();
                       telPart = telMatch[2].trim().replace(/((?:Tel|Phone|Hotline):)\s+/gi, '$1\u00A0');
+                    }
+                    if (/^Located (?:at|in)\s+/i.test(mainPart)) {
+                      mainPart = mainPart.replace(/^Located (?:at|in)\s+/i, `${localLocPrefix} `);
+                    } else if (activeTr && activeTr.dir) {
+                      mainPart = activeTr.dir;
                     }
                     const lines = [];
                     if (mainPart) lines.push(h('div', { key: 'loc' }, mainPart));

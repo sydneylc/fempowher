@@ -87,6 +87,9 @@ export function createCanvasPinLayer(L, opts = {}) {
       this._lastWidth = 0;
       this._lastHeight = 0;
       this._lastDpr = 1;
+      this._drawnCenter = null;
+      this._drawnZoom = null;
+      this._drawnTopLeft = null;
     },
 
     setData: function (clinics, selectedId) {
@@ -114,11 +117,16 @@ export function createCanvasPinLayer(L, opts = {}) {
         L.DomUtil.addClass(canvas, 'leaflet-zoom-hide');
       }
       canvas.style.pointerEvents = 'none';
+      canvas.style.position = 'absolute';
+      canvas.style.top = '0px';
+      canvas.style.left = '0px';
+      canvas.style.transformOrigin = '0 0';
       canvas.style.zIndex = '450';
       this._canvas = canvas;
       this._ctx = canvas.getContext('2d');
 
-      const pane = map.getPanes().markerPane || map.getPanes().overlayPane;
+      // Attach inside overlayPane (exact same pane Leaflet's native L.Canvas uses)
+      const pane = map.getPanes().overlayPane || map.getPanes().markerPane;
       pane.appendChild(canvas);
 
       this._tooltip = L.tooltip({
@@ -129,6 +137,7 @@ export function createCanvasPinLayer(L, opts = {}) {
       });
 
       map.on('moveend zoomend resize viewreset', this._redraw, this);
+      map.on('zoom', this._onZoom, this);
       if (map.options.zoomAnimation && L.Browser.any3d) {
         map.on('zoomanim', this._animateZoom, this);
       }
@@ -151,6 +160,7 @@ export function createCanvasPinLayer(L, opts = {}) {
         this._canvas.parentNode.removeChild(this._canvas);
       }
       map.off('moveend zoomend resize viewreset', this._redraw, this);
+      map.off('zoom', this._onZoom, this);
       map.off('zoomanim', this._animateZoom, this);
       map.off('mousemove', this._onMouseMove, this);
       map.off('mouseout', this._onMouseOut, this);
@@ -162,13 +172,38 @@ export function createCanvasPinLayer(L, opts = {}) {
       this._canvas = null;
       this._ctx = null;
       this._renderedPins = [];
+      this._drawnCenter = null;
+      this._drawnZoom = null;
+      this._drawnTopLeft = null;
+    },
+
+    // Exact Leaflet 1.9.4 L.Renderer._updateTransform math so pins stay 100% pixel-locked
+    // to map tiles during every single frame of zoom in, zoom out, and pinch-zoom!
+    _updateTransform: function (center, zoom) {
+      if (!this._map || !this._canvas || this._drawnZoom === null || !this._drawnCenter || !this._drawnTopLeft) {
+        return;
+      }
+      const scale = this._map.getZoomScale(zoom, this._drawnZoom);
+      const viewHalf = this._map.getSize().multiplyBy(0.5);
+      const currentCenterPoint = this._map.project(this._drawnCenter, zoom);
+      const destCenterPoint = this._map.project(center, zoom);
+      const centerOffset = destCenterPoint.subtract(currentCenterPoint);
+      const topLeftOffset = viewHalf
+        .multiplyBy(-scale)
+        .add(this._drawnTopLeft)
+        .add(viewHalf)
+        .subtract(centerOffset);
+      L.DomUtil.setTransform(this._canvas, topLeftOffset, scale);
+    },
+
+    _onZoom: function () {
+      if (!this._map) return;
+      this._updateTransform(this._map.getCenter(), this._map.getZoom());
     },
 
     _animateZoom: function (e) {
-      if (!this._map || !this._canvas) return;
-      const scale = this._map.getZoomScale(e.zoom);
-      const offset = this._map._getCenterOffset(e.center)._multiplyBy(-scale).subtract(this._map._getMapPanePos());
-      L.DomUtil.setTransform(this._canvas, offset, scale);
+      if (!this._map || !e) return;
+      this._updateTransform(e.center, e.zoom);
     },
 
     _hitTest: function (cx, cy, extraPad = 4) {
@@ -246,14 +281,18 @@ export function createCanvasPinLayer(L, opts = {}) {
       const map = this._map;
       const canvas = this._canvas;
       const ctx = this._ctx;
-      if (!map || !canvas || !ctx) return;
+      if (!map || !canvas || !ctx || map._animatingZoom) return;
 
       const size = map.getSize();
       if (!size || size.x <= 0 || size.y <= 0) return;
 
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
       const topLeft = map.containerPointToLayerPoint([0, 0]);
-      L.DomUtil.setPosition(canvas, topLeft);
+      // Explicitly reset transform to scale(1) at exact topLeft and record reference state for _updateTransform
+      L.DomUtil.setTransform(canvas, topLeft, 1);
+      this._drawnTopLeft = topLeft;
+      this._drawnCenter = map.getCenter();
+      this._drawnZoom = map.getZoom();
 
       if (this._lastWidth !== size.x || this._lastHeight !== size.y || this._lastDpr !== dpr) {
         canvas.width = Math.round(size.x * dpr);

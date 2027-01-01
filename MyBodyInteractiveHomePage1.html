@@ -18274,8 +18274,7 @@
       }
     ];
 
-    let activeNatCyclesTopicId = 'puberty';
-    let isNatCyclesTopicExpanded = true;
+    let openNatCyclesTopicIds = ['puberty'];
     let isNatCyclesSplitDrawerOpen = true;
     const openNatCyclesSubDropdowns = {
       iuds_group: false,
@@ -18306,14 +18305,15 @@
 
     function selectNatCyclesSplitTopic(topicId, ev) {
       if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
-      if (isNatCyclesSplitDrawerOpen && activeNatCyclesTopicId === topicId) {
-        isNatCyclesTopicExpanded = !isNatCyclesTopicExpanded;
-      } else {
-        activeNatCyclesTopicId = topicId;
-        isNatCyclesTopicExpanded = true;
-      }
       if (!isNatCyclesSplitDrawerOpen) {
+        if (!openNatCyclesTopicIds.includes(topicId)) {
+          openNatCyclesTopicIds = [...openNatCyclesTopicIds, topicId];
+        }
         toggleNaturalCyclesSplitDrawerOpen(true);
+      } else if (openNatCyclesTopicIds.includes(topicId)) {
+        openNatCyclesTopicIds = openNatCyclesTopicIds.filter(id => id !== topicId);
+      } else {
+        openNatCyclesTopicIds = [...openNatCyclesTopicIds, topicId];
       }
       renderNaturalCyclesSplitPanel();
     }
@@ -18336,8 +18336,7 @@
     function handleNatCyclesMiniAgeSlider(sliderVal) {
       const pct = Math.max(0, Math.min(1, (Number(sliderVal) || 0) / 100));
       const info = getAgeFromPercent(pct);
-      activeNatCyclesTopicId = getNatCyclesTopicIdForAge(info.age);
-      isNatCyclesTopicExpanded = true;
+      openNatCyclesTopicIds = [getNatCyclesTopicIdForAge(info.age)];
       if (!isNatCyclesSplitDrawerOpen) {
         toggleNaturalCyclesSplitDrawerOpen(true);
       }
@@ -18353,9 +18352,9 @@
       if (!leftNav || !rightStage) return;
 
       const activeIds = new Set(activeAgeFilters.map(f => f.id));
-      const curTopic =
-        NATURAL_CYCLES_SPLIT_TOPICS.find(t => t.id === activeNatCyclesTopicId) ||
-        NATURAL_CYCLES_SPLIT_TOPICS[0];
+      const openTopicSet = new Set(openNatCyclesTopicIds);
+      const openTopics = NATURAL_CYCLES_SPLIT_TOPICS.filter(t => openTopicSet.has(t.id));
+      const hasAnyOpen = openTopics.length > 0;
 
       // Sync mini age readout
       const ageInfo = getAgeFromPercent(currentAgePercent);
@@ -18477,9 +18476,9 @@
         `;
       };
 
-      const stageContentHtml =
-        Array.isArray(curTopic.sections) && curTopic.sections.length > 0
-          ? curTopic.sections.map((sec, sIdx) => `
+      const buildTopicStageHtml = (tp) =>
+        Array.isArray(tp.sections) && tp.sections.length > 0
+          ? tp.sections.map((sec, sIdx) => `
               <div class="${sIdx > 0 ? 'mt-3 pt-1' : ''}">
                 <div class="text-[11px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1 mb-2">
                   ${trMyBodyPhrase(sec.title)}
@@ -18491,21 +18490,21 @@
             `).join('')
           : `
               <div class="text-[11px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1">
-                ${trMyBodyPhrase(curTopic.subtitle)}
+                ${trMyBodyPhrase(tp.subtitle)}
               </div>
               <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 items-start">
-                ${(curTopic.items || []).map(renderTopicItemCard).join('')}
+                ${(tp.items || []).map(renderTopicItemCard).join('')}
               </div>
             `;
 
-      // 2. Render Left Topic Menu (on small screens <768px, open dropdown contents directly underneath the pressed button; clicking an open category pulls it back up!)
+      // 2. Render Left Topic Menu (multiple categories can stay open at once; clicking any open category pulls it back up!)
       const drawerBody = document.getElementById('nat-cycles-split-drawer-body');
-      if (drawerBody) drawerBody.classList.toggle('md:grid-cols-[225px_1fr]', isNatCyclesTopicExpanded);
-      leftNav.classList.toggle('md:border-r', isNatCyclesTopicExpanded);
-      leftNav.classList.toggle('md:pr-3', isNatCyclesTopicExpanded);
+      if (drawerBody) drawerBody.classList.toggle('md:grid-cols-[225px_1fr]', hasAnyOpen);
+      leftNav.classList.toggle('md:border-r', hasAnyOpen);
+      leftNav.classList.toggle('md:pr-3', hasAnyOpen);
 
       leftNav.innerHTML = NATURAL_CYCLES_SPLIT_TOPICS.map(tp => {
-        const isCurrent = isNatCyclesTopicExpanded && tp.id === curTopic.id;
+        const isCurrent = openTopicSet.has(tp.id);
         const activeCount = getTopicFlatItems(tp).reduce((acc, it) => {
           if (Array.isArray(it.subItems) && it.subItems.length > 0) {
             return acc + it.subItems.filter(sub => activeIds.has(sub.id)).length;
@@ -18535,13 +18534,23 @@
               <span class="text-[11px]">${isCurrent ? '▾' : '▸'}</span>
             </span>
           </button>
-          ${isCurrent ? `<div class="nat-cycles-mobile-inline-stage">${stageContentHtml}</div>` : ''}
+          ${isCurrent ? `<div class="nat-cycles-mobile-inline-stage">${buildTopicStageHtml(tp)}</div>` : ''}
         `;
       }).join('');
 
-      // 3. Render Right Detail Cards Pane (visible on desktop >=768px when a topic is expanded; collapses cleanly when pulled back up)
-      rightStage.classList.toggle('hidden', !isNatCyclesTopicExpanded);
-      rightStage.innerHTML = isNatCyclesTopicExpanded ? stageContentHtml : '';
+      // 3. Render Right Detail Cards Pane (shows all currently open categories stacked cleanly on desktop >=768px)
+      rightStage.classList.toggle('hidden', !hasAnyOpen);
+      rightStage.innerHTML = hasAnyOpen
+        ? openTopics
+            .map(
+              (tp, idx) => `
+                <div class="flex flex-col gap-2 ${idx > 0 ? 'pt-3 mt-1 border-t border-[#F3C8DA]' : ''}">
+                  ${buildTopicStageHtml(tp)}
+                </div>
+              `
+            )
+            .join('')
+        : '';
     }
 
     // =========================================================================
@@ -18902,13 +18911,9 @@
 
     let isCondProcSplitDrawerOpen = true;
     let activeCondProcModeTab = 'procedures'; // Default open at rest: "Exams, Procedures, & Surgeries"
-    let activeCondProcTopicByTab = {
-      procedures: 'routine_exams',
-      conditions: 'infections_stis'
-    };
-    const isCondProcTopicExpandedByTab = {
-      procedures: true,
-      conditions: true
+    const openCondProcTopicIdsByTab = {
+      procedures: ['routine_exams'],
+      conditions: ['infections_stis']
     };
     let condProcSearchQuery = '';
     const openCondProcSubDropdowns = {
@@ -18931,7 +18936,6 @@
     function selectCondProcModeTab(tabKey, ev) {
       if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
       activeCondProcModeTab = tabKey === 'conditions' ? 'conditions' : 'procedures';
-      isCondProcTopicExpandedByTab[activeCondProcModeTab] = true;
       if (!isCondProcSplitDrawerOpen) {
         toggleConditionsProceduresSplitDrawerOpen(true);
       }
@@ -18941,14 +18945,16 @@
 
     function selectCondProcSplitTopic(topicId, ev) {
       if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
-      if (isCondProcSplitDrawerOpen && activeCondProcTopicByTab[activeCondProcModeTab] === topicId) {
-        isCondProcTopicExpandedByTab[activeCondProcModeTab] = !isCondProcTopicExpandedByTab[activeCondProcModeTab];
-      } else {
-        activeCondProcTopicByTab[activeCondProcModeTab] = topicId;
-        isCondProcTopicExpandedByTab[activeCondProcModeTab] = true;
-      }
+      const curList = openCondProcTopicIdsByTab[activeCondProcModeTab] || [];
       if (!isCondProcSplitDrawerOpen) {
+        if (!curList.includes(topicId)) {
+          openCondProcTopicIdsByTab[activeCondProcModeTab] = [...curList, topicId];
+        }
         toggleConditionsProceduresSplitDrawerOpen(true);
+      } else if (curList.includes(topicId)) {
+        openCondProcTopicIdsByTab[activeCondProcModeTab] = curList.filter(id => id !== topicId);
+      } else {
+        openCondProcTopicIdsByTab[activeCondProcModeTab] = [...curList, topicId];
       }
       renderConditionsProceduresSplitPanel();
     }
@@ -19193,12 +19199,13 @@
       if (splitGrid) splitGrid.classList.remove('hidden');
 
       const topics = CONDITIONS_PROCEDURES_CATALOG[activeCondProcModeTab] || CONDITIONS_PROCEDURES_CATALOG.procedures;
-      const curTopic =
-        topics.find(t => t.id === activeCondProcTopicByTab[activeCondProcModeTab]) || topics[0];
+      const openTopicSet = new Set(openCondProcTopicIdsByTab[activeCondProcModeTab] || []);
+      const openTopics = topics.filter(t => openTopicSet.has(t.id));
+      const hasAnyOpen = openTopics.length > 0;
 
-      const stageContentHtml =
-        Array.isArray(curTopic.sections) && curTopic.sections.length > 0
-          ? curTopic.sections.map((sec, sIdx) => `
+      const buildCondProcStageHtml = (tp) =>
+        Array.isArray(tp.sections) && tp.sections.length > 0
+          ? tp.sections.map((sec, sIdx) => `
               <div class="${sIdx > 0 ? 'mt-3 pt-1' : ''}">
                 <div class="text-[11px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1 mb-2">
                   ${trMyBodyPhrase(sec.title)}
@@ -19210,21 +19217,20 @@
             `).join('')
           : `
               <div class="text-[11px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1">
-                ${trMyBodyPhrase(curTopic.subtitle)}
+                ${trMyBodyPhrase(tp.subtitle)}
               </div>
               <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 items-start">
-                ${(curTopic.items || []).map(it => renderCondProcItemCard(it)).join('')}
+                ${(tp.items || []).map(it => renderCondProcItemCard(it)).join('')}
               </div>
             `;
 
-      // Render Left Topic Nav (with inline mobile accordion directly below pressed button on <768px; clicking an open category pulls it back up!)
-      const isTabExpanded = !!isCondProcTopicExpandedByTab[activeCondProcModeTab];
-      if (splitGrid) splitGrid.classList.toggle('md:grid-cols-[225px_1fr]', isTabExpanded);
-      leftNav.classList.toggle('md:border-r', isTabExpanded);
-      leftNav.classList.toggle('md:pr-3', isTabExpanded);
+      // Render Left Topic Nav (multiple categories can stay open at once; clicking any open category pulls it back up!)
+      if (splitGrid) splitGrid.classList.toggle('md:grid-cols-[225px_1fr]', hasAnyOpen);
+      leftNav.classList.toggle('md:border-r', hasAnyOpen);
+      leftNav.classList.toggle('md:pr-3', hasAnyOpen);
 
       leftNav.innerHTML = topics.map(tp => {
-        const isCurrent = isTabExpanded && tp.id === curTopic.id;
+        const isCurrent = openTopicSet.has(tp.id);
         const activeCount = getTopicFlatItems(tp).reduce((acc, it) => {
           if (Array.isArray(it.subItems) && it.subItems.length > 0) {
             return acc + it.subItems.filter(sub => activeIds.has(sub.id)).length;
@@ -19254,12 +19260,22 @@
               <span class="text-[11px]">${isCurrent ? '▾' : '▸'}</span>
             </span>
           </button>
-          ${isCurrent ? `<div class="nat-cycles-mobile-inline-stage cond-proc-mobile-inline-stage">${stageContentHtml}</div>` : ''}
+          ${isCurrent ? `<div class="nat-cycles-mobile-inline-stage cond-proc-mobile-inline-stage">${buildCondProcStageHtml(tp)}</div>` : ''}
         `;
       }).join('');
 
-      rightStage.classList.toggle('hidden', !isTabExpanded);
-      rightStage.innerHTML = isTabExpanded ? stageContentHtml : '';
+      rightStage.classList.toggle('hidden', !hasAnyOpen);
+      rightStage.innerHTML = hasAnyOpen
+        ? openTopics
+            .map(
+              (tp, idx) => `
+                <div class="flex flex-col gap-2 ${idx > 0 ? 'pt-3 mt-1 border-t border-[#F3C8DA]' : ''}">
+                  ${buildCondProcStageHtml(tp)}
+                </div>
+              `
+            )
+            .join('')
+        : '';
     }
     window.renderConditionsProceduresSplitPanel = renderConditionsProceduresSplitPanel;
 

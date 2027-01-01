@@ -18419,10 +18419,10 @@
               onclick="toggleNatCyclesItemSubDropdown('${it.id}', event)"
               class="age-sketch-btn ${
                 activeSubCount > 0 ? 'active-age-btn' : ''
-              } p-2.5 text-left flex flex-col justify-between gap-1 cursor-pointer transition"
+              } p-2.5 text-left flex flex-col justify-start gap-1 cursor-pointer transition"
               style="background-color: ${
                 activeSubCount > 0 ? '#FFF0F6' : (isSubOpen ? '#FFF9FC' : (it.bg || '#FFFFFF'))
-              }; ${isSubOpen || activeSubCount > 0 ? 'border-color:#9F133A;' : ''}"
+              }; ${isSubOpen || activeSubCount > 0 ? 'border-color:#9F133A;' : ''} ${isSubOpen ? 'grid-column: 1 / -1;' : ''}"
             >
               <div class="w-full flex items-start justify-between gap-1.5">
                 <span class="text-xs font-extrabold text-[#2B2235] leading-snug">
@@ -18453,7 +18453,7 @@
             onclick="toggleAgeFilterById('${it.id}', event)"
             class="age-sketch-btn ${
               isAct ? 'active-age-btn' : ''
-            } p-2.5 text-left flex flex-col justify-between gap-1 cursor-pointer transition"
+            } p-2.5 text-left flex flex-col justify-start gap-1 cursor-pointer transition"
             style="background-color: ${isAct ? '#FEACEC' : (it.bg || '#FFFFFF')};"
           >
             <div class="w-full flex items-start justify-between gap-1.5">
@@ -18483,7 +18483,7 @@
                 <div class="text-[11px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1 mb-2">
                   ${trMyBodyPhrase(sec.title)}
                 </div>
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 items-start">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 items-stretch">
                   ${(sec.items || []).map(renderTopicItemCard).join('')}
                 </div>
               </div>
@@ -18492,7 +18492,7 @@
               <div class="text-[11px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1">
                 ${trMyBodyPhrase(tp.subtitle)}
               </div>
-              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 items-start">
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 items-stretch">
                 ${(tp.items || []).map(renderTopicItemCard).join('')}
               </div>
             `;
@@ -19078,8 +19078,8 @@
           return `
             <div
               onclick="toggleCondProcSubDropdown('${it.id}', event)"
-              class="age-sketch-btn ${activeSubCount > 0 ? 'active-age-btn' : ''} p-2.5 text-left flex flex-col justify-between gap-1 cursor-pointer transition"
-              style="background-color: ${activeSubCount > 0 ? '#FFF0F6' : (isSubOpen ? '#FFF9FC' : (it.bg || '#FFFFFF'))}; ${isSubOpen || activeSubCount > 0 ? 'border-color:#9F133A;' : ''}"
+              class="age-sketch-btn ${activeSubCount > 0 ? 'active-age-btn' : ''} p-2.5 text-left flex flex-col justify-start gap-1 cursor-pointer transition"
+              style="background-color: ${activeSubCount > 0 ? '#FFF0F6' : (isSubOpen ? '#FFF9FC' : (it.bg || '#FFFFFF'))}; ${isSubOpen || activeSubCount > 0 ? 'border-color:#9F133A;' : ''} ${isSubOpen ? 'grid-column: 1 / -1;' : ''}"
             >
               <div class="w-full flex items-start justify-between gap-1.5">
                 <span class="text-xs font-extrabold text-[#2B2235] leading-snug">
@@ -19102,7 +19102,7 @@
             <button
               type="button"
               onclick="toggleCondProcInfoCard('${it.id}', event)"
-              class="age-sketch-btn p-2.5 text-left flex flex-col justify-between gap-1 cursor-pointer transition"
+              class="age-sketch-btn p-2.5 text-left flex flex-col justify-start gap-1 cursor-pointer transition"
               style="background-color: ${isExp ? '#FFF0F6' : (it.bg || '#FFFFFF')}; ${isExp ? 'border-color:#9F133A;' : ''}"
             >
               <div class="w-full flex items-start justify-between gap-1.5">
@@ -19131,7 +19131,7 @@
           <button
             type="button"
             onclick="toggleAgeFilterById('${it.id}', event)"
-            class="age-sketch-btn ${isAct ? 'active-age-btn' : ''} p-2.5 text-left flex flex-col justify-between gap-1 cursor-pointer transition"
+            class="age-sketch-btn ${isAct ? 'active-age-btn' : ''} p-2.5 text-left flex flex-col justify-start gap-1 cursor-pointer transition"
             style="background-color: ${isAct ? '#FEACEC' : (it.bg || '#FFFFFF')};"
           >
             <div class="w-full flex items-start justify-between gap-1.5">
@@ -19187,7 +19187,7 @@
             <div class="text-[11px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1">
               ${trMyBodyPhrase('Search Results')} (${matches.length})
             </div>
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 items-start">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 items-stretch">
               ${matches.map(m => renderCondProcItemCard(m.item, m.tabLabel)).join('')}
             </div>
           `;
@@ -19210,7 +19210,7 @@
                 <div class="text-[11px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1 mb-2">
                   ${trMyBodyPhrase(sec.title)}
                 </div>
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 items-start">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 items-stretch">
                   ${(sec.items || []).map(it => renderCondProcItemCard(it)).join('')}
                 </div>
               </div>
@@ -19219,7 +19219,7 @@
               <div class="text-[11px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1">
                 ${trMyBodyPhrase(tp.subtitle)}
               </div>
-              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 items-start">
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 items-stretch">
                 ${(tp.items || []).map(it => renderCondProcItemCard(it)).join('')}
               </div>
             `;

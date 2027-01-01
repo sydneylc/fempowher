@@ -414,7 +414,11 @@
       <div id="NaturalCyclesSplitPanelWrapper1" class="hidden space-y-2.5 pt-3 border-t border-[#F3C8DA]">
         <div class="w-full rounded-2xl border-2 border-[#9F133A] bg-[#FFFBFD] shadow-sm overflow-hidden">
           <!-- Header Bar: Collapsible "CYCLES & PROCESSES ▲/▼" Trigger + Decentralized Compact Heart Age Mini-Slider -->
-          <div class="w-full px-3.5 py-2.5 bg-[#FFF0F6] border-b border-[#F3C8DA] flex flex-wrap items-center justify-between gap-2.5">
+          <div
+            onclick="toggleNaturalCyclesSplitDrawerOpen(undefined, event)"
+            class="w-full px-3.5 py-2.5 bg-[#FFF0F6] border-b border-[#F3C8DA] flex flex-wrap items-center justify-between gap-2.5 cursor-pointer select-none"
+            title="Click to open or collapse Cycles & Processes menu"
+          >
             <button
               type="button"
               onclick="toggleNaturalCyclesSplitDrawerOpen(undefined, event)"
@@ -426,7 +430,12 @@
             </button>
 
             <!-- Decentralized Compact Heart Age Mini-Slider Pill -->
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border-2 border-[#2B2235] shadow-2xs">
+            <div
+              onclick="event.stopPropagation()"
+              onmousedown="event.stopPropagation()"
+              ontouchstart="event.stopPropagation()"
+              class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border-2 border-[#2B2235] shadow-2xs cursor-default"
+            >
               <svg viewBox="0 0 32 32" width="15" height="15" class="shrink-0">
                 <path
                   d="M16.2 28.4 C13.5 26.2, 4.2 19.6, 3.6 11.8 C3.1 6.4, 7.2 3.2, 11.4 3.6 C14.1 3.9, 15.6 6.2, 16.3 7.9 C17.2 6.1, 19.3 4.1, 22.4 4.3 C26.8 4.6, 29.4 8.2, 28.5 13.2 C27.3 20.1, 18.8 26.5, 16.2 28.4 Z"
@@ -469,7 +478,11 @@
       <div id="ConditionsProceduresSplitPanelWrapper1" class="hidden space-y-2.5 pt-3 border-t border-[#F3C8DA]">
         <div class="w-full rounded-2xl border-2 border-[#9F133A] bg-[#FFFBFD] shadow-sm overflow-hidden">
           <!-- Header Bar: Collapsible "CONDITIONS & PROCEDURES ▲/▼" Trigger + Compact Heart Body Age Mini-Slider -->
-          <div class="w-full px-3.5 py-2.5 bg-[#FFF0F6] border-b border-[#F3C8DA] flex flex-wrap items-center justify-between gap-2.5">
+          <div
+            onclick="toggleConditionsProceduresSplitDrawerOpen(undefined, event)"
+            class="w-full px-3.5 py-2.5 bg-[#FFF0F6] border-b border-[#F3C8DA] flex flex-wrap items-center justify-between gap-2.5 cursor-pointer select-none"
+            title="Click to open or collapse Conditions & Procedures menu"
+          >
             <button
               type="button"
               onclick="toggleConditionsProceduresSplitDrawerOpen(undefined, event)"
@@ -481,7 +494,12 @@
             </button>
 
             <!-- Compact Heart Body Age Mini-Slider Pill -->
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border-2 border-[#2B2235] shadow-2xs">
+            <div
+              onclick="event.stopPropagation()"
+              onmousedown="event.stopPropagation()"
+              ontouchstart="event.stopPropagation()"
+              class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border-2 border-[#2B2235] shadow-2xs cursor-default"
+            >
               <svg viewBox="0 0 32 32" width="15" height="15" class="shrink-0">
                 <path
                   d="M16.2 28.4 C13.5 26.2, 4.2 19.6, 3.6 11.8 C3.1 6.4, 7.2 3.2, 11.4 3.6 C14.1 3.9, 15.6 6.2, 16.3 7.9 C17.2 6.1, 19.3 4.1, 22.4 4.3 C26.8 4.6, 29.4 8.2, 28.5 13.2 C27.3 20.1, 18.8 26.5, 16.2 28.4 Z"
@@ -18257,6 +18275,7 @@
     ];
 
     let activeNatCyclesTopicId = 'puberty';
+    let isNatCyclesTopicExpanded = true;
     let isNatCyclesSplitDrawerOpen = true;
     const openNatCyclesSubDropdowns = {
       iuds_group: false,
@@ -18287,7 +18306,12 @@
 
     function selectNatCyclesSplitTopic(topicId, ev) {
       if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
-      activeNatCyclesTopicId = topicId;
+      if (isNatCyclesSplitDrawerOpen && activeNatCyclesTopicId === topicId) {
+        isNatCyclesTopicExpanded = !isNatCyclesTopicExpanded;
+      } else {
+        activeNatCyclesTopicId = topicId;
+        isNatCyclesTopicExpanded = true;
+      }
       if (!isNatCyclesSplitDrawerOpen) {
         toggleNaturalCyclesSplitDrawerOpen(true);
       }
@@ -18313,6 +18337,7 @@
       const pct = Math.max(0, Math.min(1, (Number(sliderVal) || 0) / 100));
       const info = getAgeFromPercent(pct);
       activeNatCyclesTopicId = getNatCyclesTopicIdForAge(info.age);
+      isNatCyclesTopicExpanded = true;
       if (!isNatCyclesSplitDrawerOpen) {
         toggleNaturalCyclesSplitDrawerOpen(true);
       }
@@ -18473,9 +18498,14 @@
               </div>
             `;
 
-      // 2. Render Left Topic Menu (on small screens <768px, open dropdown contents directly underneath the pressed button!)
+      // 2. Render Left Topic Menu (on small screens <768px, open dropdown contents directly underneath the pressed button; clicking an open category pulls it back up!)
+      const drawerBody = document.getElementById('nat-cycles-split-drawer-body');
+      if (drawerBody) drawerBody.classList.toggle('md:grid-cols-[225px_1fr]', isNatCyclesTopicExpanded);
+      leftNav.classList.toggle('md:border-r', isNatCyclesTopicExpanded);
+      leftNav.classList.toggle('md:pr-3', isNatCyclesTopicExpanded);
+
       leftNav.innerHTML = NATURAL_CYCLES_SPLIT_TOPICS.map(tp => {
-        const isCurrent = tp.id === curTopic.id;
+        const isCurrent = isNatCyclesTopicExpanded && tp.id === curTopic.id;
         const activeCount = getTopicFlatItems(tp).reduce((acc, it) => {
           if (Array.isArray(it.subItems) && it.subItems.length > 0) {
             return acc + it.subItems.filter(sub => activeIds.has(sub.id)).length;
@@ -18486,6 +18516,7 @@
           <button
             type="button"
             onclick="selectNatCyclesSplitTopic('${tp.id}', event)"
+            aria-expanded="${isCurrent ? 'true' : 'false'}"
             class="w-full px-3 py-1.5 rounded-xl text-xs font-extrabold text-left flex items-center justify-between gap-2 transition cursor-pointer select-none ${
               isCurrent
                 ? 'bg-[#9F133A] text-white shadow-xs'
@@ -18508,8 +18539,9 @@
         `;
       }).join('');
 
-      // 3. Render Right Detail Cards Pane (visible on desktop >=768px, hidden on small screens)
-      rightStage.innerHTML = stageContentHtml;
+      // 3. Render Right Detail Cards Pane (visible on desktop >=768px when a topic is expanded; collapses cleanly when pulled back up)
+      rightStage.classList.toggle('hidden', !isNatCyclesTopicExpanded);
+      rightStage.innerHTML = isNatCyclesTopicExpanded ? stageContentHtml : '';
     }
 
     // =========================================================================
@@ -18874,6 +18906,10 @@
       procedures: 'routine_exams',
       conditions: 'infections_stis'
     };
+    const isCondProcTopicExpandedByTab = {
+      procedures: true,
+      conditions: true
+    };
     let condProcSearchQuery = '';
     const openCondProcSubDropdowns = {
       cond_iuds_group: false,
@@ -18895,6 +18931,7 @@
     function selectCondProcModeTab(tabKey, ev) {
       if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
       activeCondProcModeTab = tabKey === 'conditions' ? 'conditions' : 'procedures';
+      isCondProcTopicExpandedByTab[activeCondProcModeTab] = true;
       if (!isCondProcSplitDrawerOpen) {
         toggleConditionsProceduresSplitDrawerOpen(true);
       }
@@ -18904,7 +18941,12 @@
 
     function selectCondProcSplitTopic(topicId, ev) {
       if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
-      activeCondProcTopicByTab[activeCondProcModeTab] = topicId;
+      if (isCondProcSplitDrawerOpen && activeCondProcTopicByTab[activeCondProcModeTab] === topicId) {
+        isCondProcTopicExpandedByTab[activeCondProcModeTab] = !isCondProcTopicExpandedByTab[activeCondProcModeTab];
+      } else {
+        activeCondProcTopicByTab[activeCondProcModeTab] = topicId;
+        isCondProcTopicExpandedByTab[activeCondProcModeTab] = true;
+      }
       if (!isCondProcSplitDrawerOpen) {
         toggleConditionsProceduresSplitDrawerOpen(true);
       }
@@ -19175,9 +19217,14 @@
               </div>
             `;
 
-      // Render Left Topic Nav (with inline mobile accordion directly below pressed button on <768px!)
+      // Render Left Topic Nav (with inline mobile accordion directly below pressed button on <768px; clicking an open category pulls it back up!)
+      const isTabExpanded = !!isCondProcTopicExpandedByTab[activeCondProcModeTab];
+      if (splitGrid) splitGrid.classList.toggle('md:grid-cols-[225px_1fr]', isTabExpanded);
+      leftNav.classList.toggle('md:border-r', isTabExpanded);
+      leftNav.classList.toggle('md:pr-3', isTabExpanded);
+
       leftNav.innerHTML = topics.map(tp => {
-        const isCurrent = tp.id === curTopic.id;
+        const isCurrent = isTabExpanded && tp.id === curTopic.id;
         const activeCount = getTopicFlatItems(tp).reduce((acc, it) => {
           if (Array.isArray(it.subItems) && it.subItems.length > 0) {
             return acc + it.subItems.filter(sub => activeIds.has(sub.id)).length;
@@ -19188,6 +19235,7 @@
           <button
             type="button"
             onclick="selectCondProcSplitTopic('${tp.id}', event)"
+            aria-expanded="${isCurrent ? 'true' : 'false'}"
             class="w-full px-3 py-1.5 rounded-xl text-xs font-extrabold text-left flex items-center justify-between gap-2 transition cursor-pointer select-none ${
               isCurrent
                 ? 'bg-[#9F133A] text-white shadow-xs'
@@ -19210,7 +19258,8 @@
         `;
       }).join('');
 
-      rightStage.innerHTML = stageContentHtml;
+      rightStage.classList.toggle('hidden', !isTabExpanded);
+      rightStage.innerHTML = isTabExpanded ? stageContentHtml : '';
     }
     window.renderConditionsProceduresSplitPanel = renderConditionsProceduresSplitPanel;
 

@@ -299145,7 +299145,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "categoryBadge": {
       "en": "Planned Parenthood Health Center"
     },
-    "phone": "",
+    "phone": "+1 303-798-0963",
     "website": "https://www.plannedparenthood.org/health-center/colorado/greenwood-village/80111/south-metro-21937-90210",
     "emergencyHotline": "911",
     "address": {
@@ -300465,7 +300465,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "categoryBadge": {
       "en": "Planned Parenthood Health Center"
     },
-    "phone": "",
+    "phone": "+1 800-230-7526",
     "website": "https://www.plannedparenthood.org/health-center/illinois/carbondale/62901/carbondale-health-center-10037-90430",
     "emergencyHotline": "911",
     "address": {
@@ -302774,7 +302774,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "categoryBadge": {
       "en": "Planned Parenthood Health Center"
     },
-    "phone": "",
+    "phone": "+1 877-855-7526",
     "website": "https://www.plannedparenthood.org/health-center/nevada/north-las-vegas/89030/north-las-vegas-health-center-21949-90130",
     "emergencyHotline": "911",
     "address": {
@@ -302954,7 +302954,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "categoryBadge": {
       "en": "Planned Parenthood Health Center"
     },
-    "phone": "",
+    "phone": "+1 833-377-8474",
     "website": "https://www.plannedparenthood.org/health-center/new-jersey/absecon/08201/absecon-health-center-21895-90900",
     "emergencyHotline": "911",
     "address": {
@@ -302984,7 +302984,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "categoryBadge": {
       "en": "Planned Parenthood Health Center"
     },
-    "phone": "",
+    "phone": "+1 833-377-8474",
     "website": "https://www.plannedparenthood.org/health-center/new-jersey/camden/08103/camden-center-3312-90900",
     "emergencyHotline": "911",
     "address": {
@@ -303014,7 +303014,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "categoryBadge": {
       "en": "Planned Parenthood Health Center"
     },
-    "phone": "",
+    "phone": "+1 833-377-8474",
     "website": "https://www.plannedparenthood.org/health-center/new-jersey/delran/08075/delran-health-center-4147-90900",
     "emergencyHotline": "911",
     "address": {
@@ -303074,7 +303074,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "categoryBadge": {
       "en": "Planned Parenthood Health Center"
     },
-    "phone": "",
+    "phone": "+1 833-377-8474",
     "website": "https://www.plannedparenthood.org/health-center/new-jersey/elizabeth/07201/elizabeth-health-center-2599-90900",
     "emergencyHotline": "911",
     "address": {
@@ -303104,7 +303104,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "categoryBadge": {
       "en": "Planned Parenthood Health Center"
     },
-    "phone": "",
+    "phone": "+1 833-377-8474",
     "website": "https://www.plannedparenthood.org/health-center/new-jersey/flemington/08822/flemington-health-center-2596-90900",
     "emergencyHotline": "911",
     "address": {
@@ -303134,7 +303134,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "categoryBadge": {
       "en": "Planned Parenthood Health Center"
     },
-    "phone": "",
+    "phone": "+1 833-377-8474",
     "website": "https://www.plannedparenthood.org/health-center/new-jersey/hackensack/07601/hackensack-health-center-2947-90900",
     "emergencyHotline": "911",
     "address": {
@@ -303164,7 +303164,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "categoryBadge": {
       "en": "Planned Parenthood Health Center"
     },
-    "phone": "",
+    "phone": "+1 833-377-8474",
     "website": "https://www.plannedparenthood.org/health-center/new-jersey/hamilton-square/08690/hamilton-health-center-2343-90900",
     "emergencyHotline": "911",
     "address": {
@@ -303224,7 +303224,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "categoryBadge": {
       "en": "Planned Parenthood Health Center"
     },
-    "phone": "",
+    "phone": "+1 833-377-8474",
     "website": "https://www.plannedparenthood.org/health-center/new-jersey/morristown/07960/morristown-health-center-3307-90900",
     "emergencyHotline": "911",
     "address": {
@@ -303314,7 +303314,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "categoryBadge": {
       "en": "Planned Parenthood Health Center"
     },
-    "phone": "",
+    "phone": "+1 833-377-8474",
     "website": "https://www.plannedparenthood.org/health-center/new-jersey/newton/07860/newton-health-center-2555-90900",
     "emergencyHotline": "911",
     "address": {
@@ -303374,7 +303374,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "categoryBadge": {
       "en": "Planned Parenthood Health Center"
     },
-    "phone": "",
+    "phone": "+1 833-377-8474",
     "website": "https://www.plannedparenthood.org/health-center/new-jersey/perth-amboy/08861/perth-amboy-center-3053-90900",
     "emergencyHotline": "911",
     "address": {
@@ -303404,7 +303404,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "categoryBadge": {
       "en": "Planned Parenthood Health Center"
     },
-    "phone": "",
+    "phone": "+1 833-377-8474",
     "website": "https://www.plannedparenthood.org/health-center/new-jersey/shrewsbury/07702/shrewsbury-center-3510-90900",
     "emergencyHotline": "911",
     "address": {
@@ -303434,7 +303434,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "categoryBadge": {
       "en": "Planned Parenthood Health Center"
     },
-    "phone": "",
+    "phone": "+1 833-377-8474",
     "website": "https://www.plannedparenthood.org/health-center/new-jersey/somerset/08873/franklin-township-center-3887-90900",
     "emergencyHotline": "911",
     "address": {
@@ -303464,7 +303464,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "categoryBadge": {
       "en": "Planned Parenthood Health Center"
     },
-    "phone": "",
+    "phone": "+1 833-377-8474",
     "website": "https://www.plannedparenthood.org/health-center/new-jersey/trenton/08608/trenton-health-center-3304-90900",
     "emergencyHotline": "911",
     "address": {
@@ -303494,7 +303494,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "categoryBadge": {
       "en": "Planned Parenthood Health Center"
     },
-    "phone": "",
+    "phone": "+1 833-377-8474",
     "website": "https://www.plannedparenthood.org/health-center/new-jersey/washington/07882/washington-health-center-2598-90900",
     "emergencyHotline": "911",
     "address": {
@@ -303554,7 +303554,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "categoryBadge": {
       "en": "Planned Parenthood Health Center"
     },
-    "phone": "",
+    "phone": "+1 505-294-1577",
     "website": "https://www.plannedparenthood.org/health-center/new-mexico/albuquerque/87108/washington-street-health-center-21077-90210",
     "emergencyHotline": "911",
     "address": {
@@ -305504,7 +305504,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "categoryBadge": {
       "en": "Planned Parenthood Health Center"
     },
-    "phone": "",
+    "phone": "+1 800-230-7526",
     "website": "https://www.plannedparenthood.org/health-center/ohio/cleveland/44115/student-resource-center-21938-91230",
     "emergencyHotline": "911",
     "address": {

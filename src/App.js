@@ -2684,7 +2684,7 @@ export default function App() {
                         ...(selectedClinic.services?.[lang] ||
                           selectedClinic.services?.en ||
                           (Array.isArray(selectedClinic.services) ? selectedClinic.services : []))
-                      ];
+                      ].filter((s) => !/^\s*(?:data\s+)?source\s*:/i.test(String(s || '')));
                       // Dynamically append the standard call-ahead reminder if omitted during boilerplate trimming
                       const hasCallAheadAlready = rawSvcs.some((s) =>
                         /call ahead|confirm.*hours|confirm.*availability|confirm.*services/i.test(String(s || ''))
@@ -2823,7 +2823,7 @@ export default function App() {
                         `clinic-${selectedClinic.id}`,
                         `${cleanTitle}. ${
                           selectedClinic.address?.[lang] || selectedClinic.address?.en || ''
-                        }. ${(selectedClinic.services?.[lang] || selectedClinic.services?.en || []).join('. ')}. ${
+                        }. ${(selectedClinic.services?.[lang] || selectedClinic.services?.en || []).filter((s) => !/^\s*(?:data\s+)?source\s*:/i.test(String(s || ''))).join('. ')}. ${
                           selectedClinic.directionsText?.[lang] || selectedClinic.directionsText?.en || ''
                         }`),
                     className: 'mt-2 w-full py-2 px-3 rounded-xl font-bold text-xs flex items-center justify-center gap-1.5',

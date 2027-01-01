@@ -70674,7 +70674,7 @@ export const WORLD_CENTERS_DIRECTORY = [
     "categoryBadge": {
       "en": "Women’s Safe Haven"
     },
-    "phone": "",
+    "phone": "+1 251-342-8994",
     "emergencyHotline": "1-800-799-SAFE (7233) / Text 'START' to 88788 / 911",
     "address": {
       "en": "3590 Moffett Road, Mobile, AL 36618, United States"

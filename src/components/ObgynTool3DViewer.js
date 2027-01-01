@@ -696,58 +696,60 @@ function buildToolMesh(toolId, opts = {}) {
   }
 
   if (toolId === 'uterine_sound') {
-    // Seamless single-piece metallic graduated Uterine Sound (zero gap, NO blue collar!)
+    // Sleek, slender single-piece metallic Simpson Uterine Sound (thin graduated probe, slim handle, dainty rounded tip!)
     const steelLight = '#E6ECF3';
     const steelMid = '#CBD5E1';
     const steelDark = '#94A3B8';
 
-    addRoundedBox(mb, 0, -1.16, 0, 0.28, 0.78, 0.11, steelLight);
-    addSmoothCylinder(mb, [-0.10, -1.55, 0], [0.10, -1.55, 0], 0.062, 0.062, 16, steelLight);
-    [-1.34, -1.18, -1.02].forEach((gy) => {
-      addRoundedBox(mb, 0, gy, 0.06, 0.18, 0.032, 0.014, steelDark);
-      addRoundedBox(mb, 0, gy, -0.06, 0.18, 0.032, 0.014, steelDark);
+    // Slim, smooth flat finger-grip handle (not bulky!)
+    addRoundedBox(mb, 0, -1.06, 0, 0.145, 0.58, 0.042, steelLight);
+    addSmoothSphere(mb, 0, -1.35, 0, 0.072, 0.034, 0.024, 10, 16, steelLight);
+    [-1.22, -1.08, -0.94].forEach((gy) => {
+      addRoundedBox(mb, 0, gy, 0.024, 0.10, 0.018, 0.008, steelDark);
+      addRoundedBox(mb, 0, gy, -0.024, 0.10, 0.018, 0.008, steelDark);
     });
 
-    // Smooth tapered neck collar connecting handle directly into rod
-    addSmoothCylinder(mb, [0, -0.82, 0], [0, -0.54, 0], 0.115, 0.068, 20, steelMid, { capA: false, capB: false });
-
+    // Continuous silky-smooth tapered neck + slender curved stainless-steel probe rod
     const rodPts = [];
-    const rodSteps = 24;
+    const rodRadii = [];
+    const rodSteps = 30;
     for (let i = 0; i <= rodSteps; i++) {
       const t = i / rodSteps;
-      const y = -0.56 + t * 2.06;
-      const curveT = Math.max(0, (t - 0.32) / 0.68);
-      const x = Math.pow(curveT, 2.0) * 0.36;
-      const z = Math.pow(curveT, 1.8) * 0.08;
-      const r = 0.068 - t * 0.016;
-      rodPts.push({ p: [x, y, z], r });
+      const y = -0.78 + t * 2.18; // -0.78 up to +1.40
+      const curveT = Math.max(0, (t - 0.36) / 0.64);
+      const x = Math.pow(curveT, 2.0) * 0.32;
+      const z = Math.pow(curveT, 1.8) * 0.06;
+      // Smooth slim taper from handle junction (0.046) right into delicate 3mm-style probe (0.027 -> 0.020)
+      const r = t < 0.14
+        ? 0.046 - (t / 0.14) * 0.019
+        : 0.027 - ((t - 0.14) / 0.86) * 0.007;
+      rodPts.push([x, y, z]);
+      rodRadii.push(r);
     }
-    for (let i = 0; i < rodSteps; i++) {
-      addSmoothCylinder(mb, rodPts[i].p, rodPts[i + 1].p, rodPts[i].r, rodPts[i + 1].r, 20, steelLight, {
-        capA: false,
-        capB: false
-      });
-    }
-    // Flush centimeter tick bands along curved rod
-    [7, 10, 13, 16, 19, 21].forEach((idx) => {
-      const pA = rodPts[idx].p;
-      const pB = rodPts[idx + 1].p;
-      const midA = [pA[0] + (pB[0] - pA[0]) * 0.2, pA[1] + (pB[1] - pA[1]) * 0.2, pA[2] + (pB[2] - pA[2]) * 0.2];
-      const midB = [pA[0] + (pB[0] - pA[0]) * 0.6, pA[1] + (pB[1] - pA[1]) * 0.6, pA[2] + (pB[2] - pA[2]) * 0.6];
-      const rBand = rodPts[idx].r + 0.005;
-      addSmoothCylinder(mb, midA, midB, rBand, rBand, 18, '#334155', { capA: false, capB: false });
+    addSmoothTubeAlongCurve(mb, rodPts, rodRadii, 18, steelLight, false);
+
+    // Subtle fine flush centimeter graduation rings along the slender curved rod
+    [9, 13, 17, 21, 24, 27].forEach((idx) => {
+      const pA = rodPts[idx];
+      const pB = rodPts[idx + 1];
+      const midA = [pA[0] + (pB[0] - pA[0]) * 0.25, pA[1] + (pB[1] - pA[1]) * 0.25, pA[2] + (pB[2] - pA[2]) * 0.25];
+      const midB = [pA[0] + (pB[0] - pA[0]) * 0.55, pA[1] + (pB[1] - pA[1]) * 0.55, pA[2] + (pB[2] - pA[2]) * 0.55];
+      const rBand = rodRadii[idx] + 0.0025;
+      addSmoothCylinder(mb, midA, midB, rBand, rBand, 16, '#475569', { capA: false, capB: false });
     });
 
-    // Smooth rounded olive tip
-    const tipBase = rodPts[rodSteps].p;
-    const prevPt = rodPts[rodSteps - 1].p;
+    // Dainty, smooth rounded olive tip
+    const tipBase = rodPts[rodSteps];
+    const prevPt = rodPts[rodSteps - 1];
     const tdx = tipBase[0] - prevPt[0], tdy = tipBase[1] - prevPt[1], tdz = tipBase[2] - prevPt[2];
     const tLen = Math.hypot(tdx, tdy, tdz) || 1;
-    const tux = tdx / tLen, tuy = tdy / tLen, tuz = tdz / tLen;
-    const tipMid = [tipBase[0] + tux * 0.06, tipBase[1] + tuy * 0.06, tipBase[2] + tuz * 0.06];
-    const tipEnd = [tipBase[0] + tux * 0.13, tipBase[1] + tuy * 0.13, tipBase[2] + tuz * 0.13];
-    addSmoothCylinder(mb, tipBase, tipMid, 0.052, 0.088, 20, '#F8FAFC', { capA: false, capB: false });
-    addSmoothCylinder(mb, tipMid, tipEnd, 0.088, 0.025, 20, '#FFFFFF', { capA: false, capB: true });
+    const tipCenter = [
+      tipBase[0] + (tdx / tLen) * 0.032,
+      tipBase[1] + (tdy / tLen) * 0.032,
+      tipBase[2] + (tdz / tLen) * 0.032
+    ];
+    const tipAngle = Math.atan2(tdy, tdx) - Math.PI * 0.5;
+    addSmoothSphere(mb, tipCenter[0], tipCenter[1], tipCenter[2], 0.034, 0.046, 0.034, 14, 18, '#F8FAFC', tipAngle);
     return mb;
   }
 
@@ -1105,7 +1107,9 @@ export default function ObgynTool3DViewer({
           : 5.65
         : toolId === 'tenaculum'
           ? 5.85
-          : 5.45;
+          : toolId === 'uterine_sound'
+            ? 6.25
+            : 5.45;
 
     gl.uniformMatrix4fv(st.uProj, false, proj);
     gl.uniformMatrix4fv(st.uModel, false, model);

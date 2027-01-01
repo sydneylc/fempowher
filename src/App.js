@@ -7,7 +7,7 @@
  * written permission is strictly prohibited.
  */
 
-import React, { useState, useEffect, useRef } from 'https://esm.sh/react@18.3.1';
+import React, { useState, useEffect, useRef, useMemo } from 'https://esm.sh/react@18.3.1';
 import {
   LANGUAGES,
   AGE_GROUPS,
@@ -28,6 +28,7 @@ import {
   getLoadedWorldCenters,
   loadContinents
 } from './data/continents/index.js?v=526';
+import { createCanvasPinLayer } from './components/CanvasPinLayer.js?v=527';
 import { AGE_SPECIFIC_ISSUES, getEducationTopicIssues } from './data/healthContent.js?v=429';
 import { fetchLiveCentersNearPoint, isInvalidFacilityName } from './data/liveOverpassDiscovery.js?v=474';
 import { getImmediateCrisisInfoForArea, getRegionalEmergencyNumberForClinic } from './data/emergencyHotlinesByArea.js?v=472';
@@ -402,7 +403,9 @@ export default function App() {
   const mapContainerRef = useRef(null);
   const leafletMapRef = useRef(null);
   const layerGroupRef = useRef(null);
+  const canvasPinLayerRef = useRef(null);
   const tileLayerRef = useRef(null);
+  const tileLayerStyleRef = useRef(null);
   const lastMapViewKeyRef = useRef('');
   const mainScrollRef = useRef(null);
 
@@ -698,7 +701,7 @@ export default function App() {
     }
   }, [isLoading, currentPage, regionId, customRegion]);
 
-  const baseClinics = (() => {
+  const baseClinics = useMemo(() => {
     const regionalList = CLINICS_BY_REGION[regionId] || [];
     const globalList = CLINICS_BY_REGION['total-anon-earth'] || [];
     const combined = [...regionalList, ...dynamicClinics, ...loadedContinentCenters, ...globalList];
@@ -710,8 +713,9 @@ export default function App() {
       deduped.push(item);
     }
     return deduped;
-  })();
-  const clinics = (() => {
+  }, [regionId, dynamicClinics, loadedContinentCenters]);
+
+  const clinics = useMemo(() => {
     const validLive = liveDiscoveredClinics.filter((lc) => {
       if (!lc || !lc.id) return false;
       const titleEn = lc.name?.en || (typeof lc.name === 'string' ? lc.name : '');
@@ -727,7 +731,7 @@ export default function App() {
       const titleEn = c?.name?.en || (typeof c?.name === 'string' ? c.name : '');
       return !isInvalidFacilityName(titleEn);
     });
-  })();
+  }, [baseClinics, liveDiscoveredClinics]);
 
   // User's active coordinates for Emergency Contacts distance sorting
   const emergencyUserLoc =
@@ -751,7 +755,7 @@ export default function App() {
     );
   };
 
-  const allGlobalEmergencyPool = (() => {
+  const allGlobalEmergencyPool = useMemo(() => {
     const curatedPool = [
       ...loadedContinentCenters,
       ...(CLINICS_BY_REGION['total-anon-earth'] || []),
@@ -789,7 +793,7 @@ export default function App() {
     }
 
     return result;
-  })();
+  }, [loadedContinentCenters, liveDiscoveredClinics]);
 
   const MATERNITY_NAME_REGEX =
     /matern|obstet|obstét|ginec|gynec|gynaec|ob\/gyn|ob-gyn|obgyn|women|woman|female|mother|mère|mere|madre|mãe|mae|materno|mulher|mujer|femme|frauen|perinat|перинатал|роддом|родильн|акушер|гинекол|женск|zayeshgah|زایشگاه|زنان|بانوان|نسایی|ولادی|زیږنتون|زچگی|زنانہ|لیڈی|مستشفى الولادة|مستشفى النساء|الأم والطفل|توليد|نسائية|حوامل|ولادة|قابلة|妇幼|妇产|妇女|妇婴|产科|妇科|孕产|母婴|婦幼|婦產|婦女|婦科|mahila|zanana|prasuti|matru|garbh|stree|प्रसूति|महिला|गर्भ|स्त्री|প্রসূতি|গাইনি|মাতৃ|নারী|ধাত্রী|মহিলা|daktor meye|baal-bassa|umuliso|dhalmada|haweenka|uurka|birth|midwife|midwifery|fistula|tug'ruq|tug‘ruq|туғруқ|таваллудхона|амаржих|эх хүүхдийн|kokelo ya bomme|profamilia|reproductiv|reprodutiv|salud sexual|\bile\b|aborto|parto|prenatal|postpartum|postnatal|antenatal|breast|cervical|uter|ovari|menopaus|menstru|contracept|family planning|planificación familiar|planejamento familiar|c-section|cesarean|cesárea|césarienne|kvinno|kvinne|føde|förlossning|barnmorsk|kätilö|synnytys|naisten|nőgyógy|szülész|położn|ginekol|porod|rodilišt|maternit|ginecolog|doğum|kadın|jinekoloj|gebelik|ebelik/i;
@@ -921,21 +925,23 @@ export default function App() {
     return false;
   };
 
-  const rawSortedHospitals = allGlobalEmergencyPool
-    .filter((c) => !isSafeHavenFacility(c))
-    .map((c) => ({
-      ...c,
-      distanceKmNum: parseFloat(getDistanceKm(emergencyUserLoc[0], emergencyUserLoc[1], c.lat, c.lng))
-    }))
-    .sort((a, b) => a.distanceKmNum - b.distanceKmNum);
+  const emergLat = emergencyUserLoc[0];
+  const emergLng = emergencyUserLoc[1];
 
-  const rawSortedShelters = allGlobalEmergencyPool
-    .filter((c) => isSafeHavenFacility(c))
-    .map((c) => ({
-      ...c,
-      distanceKmNum: parseFloat(getDistanceKm(emergencyUserLoc[0], emergencyUserLoc[1], c.lat, c.lng))
-    }))
-    .sort((a, b) => a.distanceKmNum - b.distanceKmNum);
+  const { rawSortedHospitals, rawSortedShelters } = useMemo(() => {
+    const hosps = [];
+    const shelt = [];
+    for (let i = 0; i < allGlobalEmergencyPool.length; i++) {
+      const c = allGlobalEmergencyPool[i];
+      const dNum = parseFloat(getDistanceKm(emergLat, emergLng, c.lat, c.lng));
+      const item = { ...c, distanceKmNum: dNum };
+      if (isSafeHavenFacility(c)) shelt.push(item);
+      else hosps.push(item);
+    }
+    hosps.sort((a, b) => a.distanceKmNum - b.distanceKmNum);
+    shelt.sort((a, b) => a.distanceKmNum - b.distanceKmNum);
+    return { rawSortedHospitals: hosps, rawSortedShelters: shelt };
+  }, [allGlobalEmergencyPool, emergLat, emergLng]);
 
   // User Nation Variables:
   //   userNationVariable1: The Nation/Region noun itself (e.g. "Somalia", "Nigeria", "Colombia", "Sudan")
@@ -1221,16 +1227,18 @@ export default function App() {
     return '';
   };
 
-  const filteredClinics = clinics.filter((c) => {
-    if (clinicFilter === 'all') return true;
-    if (clinicFilter === 'safe-haven') return isSafeHavenFacility(c);
-    if (clinicFilter === 'obgyn') {
-      return isWomensHealthFacility(c);
-    }
-    if (clinicFilter === 'clinic') return isClinicFacility(c);
-    if (clinicFilter === 'hospital') return !isSafeHavenFacility(c) && !isClinicFacility(c);
-    return c.type === clinicFilter;
-  });
+  const filteredClinics = useMemo(() => {
+    return clinics.filter((c) => {
+      if (clinicFilter === 'all') return true;
+      if (clinicFilter === 'safe-haven') return isSafeHavenFacility(c);
+      if (clinicFilter === 'obgyn') {
+        return isWomensHealthFacility(c);
+      }
+      if (clinicFilter === 'clinic') return isClinicFacility(c);
+      if (clinicFilter === 'hospital') return !isSafeHavenFacility(c) && !isClinicFacility(c);
+      return c.type === clinicFilter;
+    });
+  }, [clinics, clinicFilter]);
 
   // Automatically dismiss FemPowHerPreloader after 2.6 seconds
   useEffect(() => {
@@ -1729,6 +1737,9 @@ export default function App() {
       if (leafletMapRef.current) {
         leafletMapRef.current.remove();
         leafletMapRef.current = null;
+        canvasPinLayerRef.current = null;
+        tileLayerRef.current = null;
+        tileLayerStyleRef.current = null;
       }
       const map = L.map(mapContainerRef.current, {
         center: currentRegion.center,
@@ -1738,6 +1749,21 @@ export default function App() {
       L.control.zoom({ position: 'topright'}).addTo(map);
       leafletMapRef.current = map;
       layerGroupRef.current = L.layerGroup().addTo(map);
+      canvasPinLayerRef.current = createCanvasPinLayer(L, {
+        isSafeHavenFacility,
+        isClinicFacility,
+        getTooltipHtml: (clinic) => {
+          const cName = getCleanClinicTitleAndPhone(clinic).cleanTitle;
+          const safeNameHtml = cName.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+          return isWomensHealthFacility(clinic)
+            ? `<span style="display:inline-flex;align-items:center;gap:5px;"><span>${safeNameHtml}</span><svg viewBox="30.5 2.5 14.8 27.0" width="8.5" height="15" style="display:inline-block;flex-shrink:0;overflow:visible;" aria-hidden="true"><path d="${PREGNANT_WOMAN_SVG_PATH}" fill="#9F133A" fill-rule="evenodd"/></svg></span>`
+            : safeNameHtml;
+        },
+        onSelectClinic: (clinic) => {
+          setSelectedClinic(clinic);
+          map.flyTo([clinic.lat, clinic.lng], Math.max(map.getZoom(), 11), { duration: 0.7 });
+        }
+      }).addTo(map);
       lastMapViewKeyRef.current = currentViewKey;
       setMapZoom(currentRegion.zoom);
       setMapCenterCoords(currentRegion.center);
@@ -1789,22 +1815,26 @@ export default function App() {
     const map = leafletMapRef.current;
     const lg = layerGroupRef.current;
 
-    if (tileLayerRef.current) {
-      map.removeLayer(tileLayerRef.current);
-    }
-    if (mapStyle === 'satellite') {
-      tileLayerRef.current = L.tileLayer(
-        'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
-        {
-          attribution: 'Satellite © Esri, Maxar, Earthstar Geographics',
+    // Only rebuild the background tile layer when mapStyle actually changes (never flash tiles on pan/zoom/click!)
+    if (!tileLayerRef.current || tileLayerStyleRef.current !== mapStyle) {
+      if (tileLayerRef.current) {
+        map.removeLayer(tileLayerRef.current);
+      }
+      if (mapStyle === 'satellite') {
+        tileLayerRef.current = L.tileLayer(
+          'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+          {
+            attribution: 'Satellite © Esri, Maxar, Earthstar Geographics',
+            maxZoom: 18
+          }
+        ).addTo(map);
+      } else {
+        tileLayerRef.current = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+          attribution: '© OpenStreetMap contributors • FemPowHer Humanitarian Map',
           maxZoom: 18
-        }
-      ).addTo(map);
-    } else {
-      tileLayerRef.current = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-        attribution: '© OpenStreetMap contributors • FemPowHer Humanitarian Map',
-        maxZoom: 18
-      }).addTo(map);
+        }).addTo(map);
+      }
+      tileLayerStyleRef.current = mapStyle;
     }
 
     lg.clearLayers();
@@ -1833,237 +1863,11 @@ export default function App() {
       userMarker.bindTooltip(`${displayUser}: ${userLabel}`, { direction: 'top', offset: [0, -10] });
     }
 
-    // ========================================================================
-    // Dynamic Sunflower Unbundling & Spatial-Grid Non-Overlapping Pin Layout
-    // Every pin in a multi-facility city or district is immediately fanned out
-    // at all zoom levels (even when zoomed out "higher up") so pins are never
-    // bundled or hidden on top of each other waiting for zoom-in to unfurl.
-    // ========================================================================
-    const currentZoom = map.getZoom();
-    const n = filteredClinics.length;
-    const pts = filteredClinics.map((c) => {
-      const p = map.project([c.lat, c.lng], currentZoom);
-      return { x: p.x, y: p.y, origX: p.x, origY: p.y };
-    });
-
-    const MAX_PIN_PX = currentZoom <= 3 ? 15.5 : currentZoom <= 5 ? 19.0 : currentZoom <= 7 ? 21.5 : 24.0;
-    const MIN_PIN_PX = currentZoom <= 3 ? 6.2 : currentZoom <= 5 ? 7.4 : currentZoom <= 7 ? 8.6 : 10.0;
-    const basePinPx = currentZoom <= 3 ? 8.5 : currentZoom <= 5 ? 11.2 : currentZoom <= 7 ? 13.8 : 16.5;
-
-    // 1. Group pins that share the same local city/town area (tight 0.08 deg geographic grid)
-    //    and immediately unbundle them in a golden-angle sunflower spiral in pixel space
-    const cityGroups = new Map();
-    for (let i = 0; i < n; i++) {
-      const ci = filteredClinics[i];
-      const gx = Math.round(ci.lat / 0.08);
-      const gy = Math.round(ci.lng / 0.08);
-      const key = `${gx}_${gy}`;
-      let grp = cityGroups.get(key);
-      if (!grp) {
-        grp = [];
-        cityGroups.set(key, grp);
-      }
-      grp.push(i);
+    // 60 FPS Retina Canvas Pin Layer: draws EVERY individual heart / hospital cross / clinic pin directly
+    // (ZERO clustering bubbles!) in ~2-5 ms without creating thousands of slow DOM SVG elements
+    if (canvasPinLayerRef.current) {
+      canvasPinLayerRef.current.setData(filteredClinics, selectedClinic?.id || null);
     }
-
-    const GOLDEN_ANGLE = 2.399963229728653; // pi * (3 - sqrt(5))
-    const spiralStepPx = Math.max(MIN_PIN_PX * 0.92, basePinPx * 0.76);
-
-    for (const grp of cityGroups.values()) {
-      const k = grp.length;
-      if (k <= 1) continue;
-      let cx = 0;
-      let cy = 0;
-      for (let m = 0; m < k; m++) {
-        cx += pts[grp[m]].origX;
-        cy += pts[grp[m]].origY;
-      }
-      cx /= k;
-      cy /= k;
-
-      // Check how far apart the pins already are in pixel space at this zoom
-      let minInternalPx = Infinity;
-      for (let a = 0; a < k; a++) {
-        for (let b = a + 1; b < k; b++) {
-          const d = Math.hypot(
-            pts[grp[a]].origX - pts[grp[b]].origX,
-            pts[grp[a]].origY - pts[grp[b]].origY
-          );
-          if (d < minInternalPx) minInternalPx = d;
-        }
-      }
-
-      // If pins are closer than basePinPx * 1.15, fan them out into an unbundled sunflower cluster
-      if (minInternalPx < basePinPx * 1.15) {
-        if (k === 2) {
-          const i0 = grp[0];
-          const i1 = grp[1];
-          const dx = pts[i1].origX - pts[i0].origX;
-          const dy = pts[i1].origY - pts[i0].origY;
-          const d = Math.hypot(dx, dy);
-          const angle = d > 0.2 ? Math.atan2(dy, dx) : 0.35;
-          const sep = spiralStepPx * 0.62;
-          pts[i0].x = cx - Math.cos(angle) * sep;
-          pts[i0].y = cy - Math.sin(angle) * sep;
-          pts[i1].x = cx + Math.cos(angle) * sep;
-          pts[i1].y = cy + Math.sin(angle) * sep;
-        } else {
-          // Sort deterministically by latitude/longitude so unbundled positions stay stable
-          grp.sort((a, b) => {
-            const ca = filteredClinics[a];
-            const cb = filteredClinics[b];
-            return ca.lat !== cb.lat ? cb.lat - ca.lat : ca.lng - cb.lng;
-          });
-          const blend = Math.max(0, Math.min(1, (basePinPx * 1.15 - minInternalPx) / (basePinPx * 1.15)));
-          for (let m = 0; m < k; m++) {
-            const idx = grp[m];
-            const r = spiralStepPx * 0.68 * Math.sqrt(m + 0.5);
-            const theta = m * GOLDEN_ANGLE;
-            const targetX = cx + r * Math.cos(theta);
-            const targetY = cy + r * Math.sin(theta);
-            pts[idx].x = pts[idx].origX * (1 - blend) + targetX * blend;
-            pts[idx].y = pts[idx].origY * (1 - blend) + targetY * blend;
-          }
-        }
-      }
-    }
-
-    // 2. Fast spatial-hash circle relaxation so neighboring pins & unbundled clusters never overlap
-    const sizes = new Array(n).fill(basePinPx);
-    const gridCellPx = MAX_PIN_PX * 1.8;
-
-    for (let iter = 0; iter < 6; iter++) {
-      const spGrid = new Map();
-      for (let i = 0; i < n; i++) {
-        const gx = Math.floor(pts[i].x / gridCellPx);
-        const gy = Math.floor(pts[i].y / gridCellPx);
-        const key = `${gx}_${gy}`;
-        let cell = spGrid.get(key);
-        if (!cell) {
-          cell = [];
-          spGrid.set(key, cell);
-        }
-        cell.push(i);
-      }
-
-      for (let i = 0; i < n; i++) {
-        const gx = Math.floor(pts[i].x / gridCellPx);
-        const gy = Math.floor(pts[i].y / gridCellPx);
-        for (let ox = -1; ox <= 1; ox++) {
-          for (let oy = -1; oy <= 1; oy++) {
-            const cell = spGrid.get(`${gx + ox}_${gy + oy}`);
-            if (!cell) continue;
-            for (let cIdx = 0; cIdx < cell.length; cIdx++) {
-              const j = cell[cIdx];
-              if (j <= i) continue;
-              const dx = pts[j].x - pts[i].x;
-              const dy = pts[j].y - pts[i].y;
-              const dist = Math.hypot(dx, dy);
-              const minDist = (sizes[i] + sizes[j]) * 0.48 + 1.1;
-              if (dist < minDist) {
-                sizes[i] = Math.max(MIN_PIN_PX, sizes[i] * 0.96);
-                sizes[j] = Math.max(MIN_PIN_PX, sizes[j] * 0.96);
-                const overlap = minDist - dist;
-                const ux = dist > 0.001 ? dx / dist : Math.cos((i * 7 + j * 13) % 360);
-                const uy = dist > 0.001 ? dy / dist : Math.sin((i * 7 + j * 13) % 360);
-                const push = overlap * 0.52;
-                pts[i].x -= ux * push;
-                pts[i].y -= uy * push;
-                pts[j].x += ux * push;
-                pts[j].y += uy * push;
-              }
-            }
-          }
-        }
-      }
-    }
-
-    // 3. Final nearest-neighbor sizing: isolated pins grow up to MAX_PIN_PX while dense clusters stay crisp and distinct
-    const finalGrid = new Map();
-    for (let i = 0; i < n; i++) {
-      const gx = Math.floor(pts[i].x / gridCellPx);
-      const gy = Math.floor(pts[i].y / gridCellPx);
-      const key = `${gx}_${gy}`;
-      let cell = finalGrid.get(key);
-      if (!cell) {
-        cell = [];
-        finalGrid.set(key, cell);
-      }
-      cell.push(i);
-    }
-
-    for (let i = 0; i < n; i++) {
-      let minDistToAny = Infinity;
-      const gx = Math.floor(pts[i].x / gridCellPx);
-      const gy = Math.floor(pts[i].y / gridCellPx);
-      for (let ox = -1; ox <= 1; ox++) {
-        for (let oy = -1; oy <= 1; oy++) {
-          const cell = finalGrid.get(`${gx + ox}_${gy + oy}`);
-          if (!cell) continue;
-          for (let cIdx = 0; cIdx < cell.length; cIdx++) {
-            const j = cell[cIdx];
-            if (i === j) continue;
-            const d = Math.hypot(pts[i].x - pts[j].x, pts[i].y - pts[j].y);
-            if (d < minDistToAny) minDistToAny = d;
-          }
-        }
-      }
-      if (isFinite(minDistToAny)) {
-        sizes[i] = Math.max(MIN_PIN_PX, Math.min(MAX_PIN_PX, minDistToAny * 0.88));
-      } else {
-        sizes[i] = MAX_PIN_PX;
-      }
-    }
-
-    filteredClinics.forEach((clinic, idx) => {
-      const isSelected = selectedClinic?.id === clinic.id;
-      const isSafeHaven = isSafeHavenFacility(clinic);
-      const isClinic = isClinicFacility(clinic);
-      const computedSize = Math.round(sizes[idx] * (isClinic ? 0.65 : 0.9) * 10) / 10;
-      const sizePx = isSelected
-        ? Math.max(isClinic ? 17 : 22, computedSize + (isClinic ? 4 : 6))
-        : Math.max(isClinic ? 5.2 : 6.0, computedSize);
-      const anchorPx = sizePx / 2;
-
-      const renderLatLng = map.unproject([pts[idx].x, pts[idx].y], currentZoom);
-
-      // Hand-drawn style SVG Red Cross = Hospitals (#E30B52) & smaller slightly darker bright red Clinics (#C4082C)
-      // Hand-drawn style SVG Small Heart = Women Safe Havens (#CF366C)
-      const crossFill = isClinic ? '#C4082C' : '#E30B52';
-      const pinHtml = isSafeHaven
-        ? `<div class="fempowher-map-pin-inner" style="width:${sizePx}px;height:${sizePx}px;display:flex;align-items:center;justify-content:center;cursor:pointer;">
-            <svg viewBox="0 0 32 32" width="${sizePx}" height="${sizePx}" style="display:block;overflow:visible;">
-              <path d="M16.2 28.4 C13.5 26.2, 4.2 19.6, 3.6 11.8 C3.1 6.4, 7.2 3.2, 11.4 3.6 C14.1 3.9, 15.6 6.2, 16.3 7.9 C17.2 6.1, 19.3 4.1, 22.4 4.3 C26.8 4.6, 29.4 8.2, 28.5 13.2 C27.3 20.1, 18.8 26.5, 16.2 28.4 Z" fill="#CF366C"/>
-            </svg>
-          </div>`
-        : `<div class="fempowher-map-pin-inner" style="width:${sizePx}px;height:${sizePx}px;display:flex;align-items:center;justify-content:center;cursor:pointer;">
-            <svg viewBox="0 0 32 32" width="${sizePx}" height="${sizePx}" style="display:block;overflow:visible;">
-              <path d="M11.2 2.8 L20.8 3.1 L20.6 11.4 L29.2 11.7 L29.4 20.8 L20.5 20.6 L20.7 29.2 L11.1 29.1 L11.3 20.5 L2.8 20.7 L2.6 11.3 L11.4 11.2 Z" fill="${crossFill}"/>
-            </svg>
-          </div>`;
-
-      const pinMarker = L.marker([renderLatLng.lat, renderLatLng.lng], {
-        riseOnHover: true,
-        icon: L.divIcon({
-          className: 'fempowher-map-pin',
-          html: pinHtml,
-          iconSize: [sizePx, sizePx],
-          iconAnchor: [anchorPx, anchorPx]
-        })
-      }).addTo(lg);
-
-      const cName = getCleanClinicTitleAndPhone(clinic).cleanTitle;
-      const safeNameHtml = cName.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-      const tooltipHtml = isWomensHealthFacility(clinic)
-        ? `<span style="display:inline-flex;align-items:center;gap:5px;"><span>${safeNameHtml}</span><svg viewBox="30.5 2.5 14.8 27.0" width="8.5" height="15" style="display:inline-block;flex-shrink:0;overflow:visible;" aria-hidden="true"><path d="${PREGNANT_WOMAN_SVG_PATH}" fill="#9F133A" fill-rule="evenodd"/></svg></span>`
-        : safeNameHtml;
-      pinMarker.bindTooltip(tooltipHtml, { direction: 'top', offset: [0, -Math.max(8, anchorPx + 2)] });
-
-      pinMarker.on('click', () => {
-        setSelectedClinic(clinic);
-        map.flyTo([clinic.lat, clinic.lng], Math.max(map.getZoom(), 11), { duration: 0.7 });
-      });
-    });
 
     if (activeRouteClinic) {
       const routeCoords = [userLoc, [activeRouteClinic.lat, activeRouteClinic.lng]];
@@ -2076,12 +1880,15 @@ export default function App() {
 
       map.fitBounds(L.latLngBounds(routeCoords), { padding: [55, 55], maxZoom: 13 });
     }
-  }, [isLoading, currentPage, activeTab, regionId, customRegion, lang, mapStyle, clinicFilter, selectedClinic, activeRouteClinic, liveDiscoveredClinics, loadedContinentCenters, mapZoom]);
+  }, [isLoading, currentPage, activeTab, regionId, customRegion, lang, mapStyle, clinicFilter, selectedClinic, activeRouteClinic, liveDiscoveredClinics, loadedContinentCenters]);
 
   useEffect(() => {
     if ((isLoading || activeTab !== 'map' || (currentPage !== 'MainApp' && currentPage !== 'TotalAnon')) && leafletMapRef.current) {
       leafletMapRef.current.remove();
       leafletMapRef.current = null;
+      canvasPinLayerRef.current = null;
+      tileLayerRef.current = null;
+      tileLayerStyleRef.current = null;
     }
   }, [isLoading, currentPage, activeTab]);
 

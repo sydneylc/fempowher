@@ -8,8 +8,8 @@
  */
 
 // Regions, Upazila District Polygons (matching the Cox's Bazar sketch), Women's Safe Havens, OB/GYN Clinics, Emergency Contacts & Public Health News
-import { WORLD_CENTERS_DIRECTORY } from './worldCentersDirectory.js?v=523';
-import { COUNTRY_DIRECTORY_CENTERS } from './countries/index.js?v=519';
+// Global facility pins are now sliced by continent in src/data/continents/ and lazy-loaded on demand
+// (full monolithic backup safely archived at src/data/archive/worldCentersDirectory.full.backup.js).
 
 export const FEATURED_REGIONS = [
   {
@@ -193,10 +193,9 @@ export const COXS_BAZAR_SUBREGIONS = [
 ];
 
 // Red Pin Safe Havens, Hospitals & Specialized OB/GYN Clinics (matching red pins in user's sketch)
+// Continent & standalone country directories load asynchronously via src/data/continents/index.js
 export const CLINICS_BY_REGION = {
   'total-anon-earth': [
-    ...COUNTRY_DIRECTORY_CENTERS,
-    ...WORLD_CENTERS_DIRECTORY,
     {
       id: 'global-coxs-bazar',
       regionDistrict: "Cox's Bazar, Bangladesh",

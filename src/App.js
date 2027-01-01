@@ -20,7 +20,14 @@ import {
   isRtlLanguage,
   cleanBackLabel
 } from './data/translations.js?v=445';
-import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=523';
+import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=524';
+import {
+  ALL_CONTINENT_KEYS,
+  getContinentsForPoint,
+  getContinentsForBounds,
+  getLoadedWorldCenters,
+  loadContinents
+} from './data/continents/index.js?v=524';
 import { AGE_SPECIFIC_ISSUES, getEducationTopicIssues } from './data/healthContent.js?v=429';
 import { fetchLiveCentersNearPoint, isInvalidFacilityName } from './data/liveOverpassDiscovery.js?v=474';
 import { getImmediateCrisisInfoForArea, getRegionalEmergencyNumberForClinic } from './data/emergencyHotlinesByArea.js?v=472';
@@ -354,7 +361,16 @@ export default function App() {
   const [searchFeedback, setSearchFeedback] = useState('');
   const [dynamicClinics, setDynamicClinics] = useState([]);
   const [liveDiscoveredClinics, setLiveDiscoveredClinics] = useState([]);
+  const [loadedContinentCenters, setLoadedContinentCenters] = useState(() => getLoadedWorldCenters());
   const [isScanningLive, setIsScanningLive] = useState(false);
+
+  const ensureContinentsLoaded = async (continentKeys) => {
+    const res = await loadContinents(continentKeys);
+    if (res && res.changed) {
+      setLoadedContinentCenters([...res.centers]);
+    }
+    return res ? res.centers : getLoadedWorldCenters();
+  };
   const [mapRuralQuery, setMapRuralQuery] = useState('');
   const [mapZoom, setMapZoom] = useState(2);
   const [mapCenterCoords, setMapCenterCoords] = useState(null);
@@ -669,10 +685,23 @@ export default function App() {
   };
 
   const currentRegion = customRegion || FEATURED_REGIONS.find((r) => r.id === regionId) || FEATURED_REGIONS[0];
+
+  // Lazy-load ONLY the continent slice(s) needed once the user enters MainApp / TotalAnon
+  // (keeps splash screen & onboarding at 0 KB of map pin downloads!)
+  useEffect(() => {
+    if (isLoading || (currentPage !== 'MainApp' && currentPage !== 'TotalAnon')) return;
+    if (regionId === 'total-anon-earth') {
+      ensureContinentsLoaded(ALL_CONTINENT_KEYS);
+    } else if (currentRegion && Array.isArray(currentRegion.center)) {
+      const needed = getContinentsForPoint(currentRegion.center[0], currentRegion.center[1]);
+      ensureContinentsLoaded(needed);
+    }
+  }, [isLoading, currentPage, regionId, customRegion]);
+
   const baseClinics = (() => {
     const regionalList = CLINICS_BY_REGION[regionId] || [];
     const globalList = CLINICS_BY_REGION['total-anon-earth'] || [];
-    const combined = [...regionalList, ...dynamicClinics, ...globalList];
+    const combined = [...regionalList, ...dynamicClinics, ...loadedContinentCenters, ...globalList];
     const seenIds = new Set();
     const deduped = [];
     for (const item of combined) {
@@ -724,6 +753,7 @@ export default function App() {
 
   const allGlobalEmergencyPool = (() => {
     const curatedPool = [
+      ...loadedContinentCenters,
       ...(CLINICS_BY_REGION['total-anon-earth'] || []),
       ...(CLINICS_BY_REGION['coxs-bazar'] || []),
       ...(CLINICS_BY_REGION['somalia-mogadishu'] || [])
@@ -1611,45 +1641,56 @@ export default function App() {
       return { regionId: 'custom', customRegion: dictReg };
     }
 
-    // 6. Offline / Fallback Lookup against our 4,463 Global Facilities in WORLD_CENTERS_DIRECTORY
-    const globalFacilities = CLINICS_BY_REGION['total-anon-earth'] || [];
+    // 6. Offline / Fallback Lookup against our Global Facilities (loads any remaining continent slices on demand)
+    let globalFacilities = [...loadedContinentCenters, ...(CLINICS_BY_REGION['total-anon-earth'] || [])];
     const searchTerms = [cleanRegion.toLowerCase(), cleanNation.toLowerCase(), lower].filter(Boolean);
-    for (const term of searchTerms) {
-      const matched = globalFacilities.filter((c) => {
-        const hay = `${c.regionDistrict || ''} ${c.name?.en || ''} ${c.address?.en || ''}`.toLowerCase();
-        if (term === 'sudan') {
-          return hay.includes('sudan') && !hay.includes('south sudan');
-        }
-        return hay.includes(term);
-      });
-      if (matched.length > 0) {
-        const avgLat = matched.reduce((acc, c) => acc + c.lat, 0) / matched.length;
-        const avgLng = matched.reduce((acc, c) => acc + c.lng, 0) / matched.length;
-        const targetZoom = cleanRegion && term === cleanRegion.toLowerCase() ? 9 : 6;
-        const labelShort = cleanRegion || cleanNation || combinedQuery;
-        const fallbackReg = {
-          id: 'custom',
-          nameEn: combinedQuery,
-          nameLocal: labelShort,
-          country: cleanNation || labelShort,
-          defaultLang: chosenLang,
-          secondaryLang: 'en',
-          center: [avgLat, avgLng],
-          zoom: targetZoom,
-          userLocation: [avgLat, avgLng],
-          userLocationLabel: {
-            en: labelShort,
-            rhg: labelShort,
-            bn: labelShort,
-            so: labelShort
+    const findOfflineMatches = (pool) => {
+      for (const term of searchTerms) {
+        const matched = pool.filter((c) => {
+          const hay = `${c.regionDistrict || ''} ${c.name?.en || ''} ${c.address?.en || ''}`.toLowerCase();
+          if (term === 'sudan') {
+            return hay.includes('sudan') && !hay.includes('south sudan');
           }
-        };
-        setCustomRegion(fallbackReg);
-        setRegionId('custom');
-        setMapCenterCoords([avgLat, avgLng]);
-        setMapZoom(targetZoom);
-        return { regionId: 'custom', customRegion: fallbackReg };
+          return hay.includes(term);
+        });
+        if (matched.length > 0) return { term, matched };
       }
+      return null;
+    };
+    let offlineHit = findOfflineMatches(globalFacilities);
+    if (!offlineHit) {
+      const allLoaded = await ensureContinentsLoaded(ALL_CONTINENT_KEYS);
+      globalFacilities = [...allLoaded, ...(CLINICS_BY_REGION['total-anon-earth'] || [])];
+      offlineHit = findOfflineMatches(globalFacilities);
+    }
+    if (offlineHit) {
+      const { term, matched } = offlineHit;
+      const avgLat = matched.reduce((acc, c) => acc + c.lat, 0) / matched.length;
+      const avgLng = matched.reduce((acc, c) => acc + c.lng, 0) / matched.length;
+      const targetZoom = cleanRegion && term === cleanRegion.toLowerCase() ? 9 : 6;
+      const labelShort = cleanRegion || cleanNation || combinedQuery;
+      const fallbackReg = {
+        id: 'custom',
+        nameEn: combinedQuery,
+        nameLocal: labelShort,
+        country: cleanNation || labelShort,
+        defaultLang: chosenLang,
+        secondaryLang: 'en',
+        center: [avgLat, avgLng],
+        zoom: targetZoom,
+        userLocation: [avgLat, avgLng],
+        userLocationLabel: {
+          en: labelShort,
+          rhg: labelShort,
+          bn: labelShort,
+          so: labelShort
+        }
+      };
+      setCustomRegion(fallbackReg);
+      setRegionId('custom');
+      setMapCenterCoords([avgLat, avgLng]);
+      setMapZoom(targetZoom);
+      return { regionId: 'custom', customRegion: fallbackReg };
     }
 
     return { regionId: regionId || 'total-anon-earth', customRegion };
@@ -1710,6 +1751,12 @@ export default function App() {
       map.on('moveend', async () => {
         const z = map.getZoom();
         const c = map.getCenter();
+        const b = map.getBounds();
+        // Dynamically lazy-load any continent slice(s) entering the visible map viewport
+        const visibleContinents = getContinentsForBounds(b.getSouth(), b.getWest(), b.getNorth(), b.getEast(), z);
+        if (visibleContinents.length > 0) {
+          ensureContinentsLoaded(visibleContinents);
+        }
         if (z >= 4) {
           setMapCenterCoords([c.lat, c.lng]);
         }
@@ -2029,7 +2076,7 @@ export default function App() {
 
       map.fitBounds(L.latLngBounds(routeCoords), { padding: [55, 55], maxZoom: 13 });
     }
-  }, [isLoading, currentPage, activeTab, regionId, customRegion, lang, mapStyle, clinicFilter, selectedClinic, activeRouteClinic, liveDiscoveredClinics, mapZoom]);
+  }, [isLoading, currentPage, activeTab, regionId, customRegion, lang, mapStyle, clinicFilter, selectedClinic, activeRouteClinic, liveDiscoveredClinics, loadedContinentCenters, mapZoom]);
 
   useEffect(() => {
     if ((isLoading || activeTab !== 'map' || (currentPage !== 'MainApp' && currentPage !== 'TotalAnon')) && leafletMapRef.current) {

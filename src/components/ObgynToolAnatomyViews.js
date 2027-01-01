@@ -32,7 +32,7 @@ function easeInOut(t) {
 
 const TOOL_CLINICIAN_SUBTITLES = {
   speculum: 'Speculum Placement',
-  tenaculum: 'Stabilizing the Cervix',
+  tenaculum: 'Holding the Cervix & Straightening the Uterus',
   uterine_sound: 'Measuring Uterine Depth',
   insertion_tube: 'Placing the Folded IUD',
   iud_device: 'IUD Positioned Inside the Uterus',
@@ -62,6 +62,370 @@ export function ClinicianBetweenLegsView({
   onTogglePlay,
   onChangeProgress
 }) {
+  // Dedicated animated front-facing "Uterus + Tenaculum Straightening" view (zoomed closer to lower uterus & cervix)
+  if (toolId === 'tenaculum') {
+    const pTen = clamp01(progress);
+    // 3-stage synced stop-motion:
+    // Stage 1 (0.00..0.38): Tenaculum approaches the cervix with tips open while uterus sits at a natural tilted angle
+    // Stage 2 (0.38..0.56): Single-tooth tips close cleanly onto the outer lip of the cervix
+    // Stage 3 (0.56..1.00): Steady downward traction pulls the cervix slightly down, straightening the uterus & opening a straight cervical path!
+    const approachT = easeInOut(pTen / 0.38);
+    const clampT = easeInOut((pTen - 0.38) / 0.18);
+    const pullT = easeInOut((pTen - 0.56) / 0.44);
+
+    // Uterus angle rotates smoothly from naturally tilted (-22 deg) -> straight vertical (0 deg)
+    const utAngleDeg = -22 * (1 - pullT);
+    const utShiftY = pullT * 10;
+    const utShiftX = -10 * (1 - pullT);
+
+    // Cervical canal widens slightly and straightens into a clear vertical channel as traction aligns it
+    const canalOpenExtra = pullT * 4.2;
+
+    // Tenaculum vertical position: glides up from bottom (+44 -> 0), then pulls down with cervix (+10)
+    const tenY = (1 - approachT) * 44 + utShiftY;
+    // Tip jaw spread: slightly open during approach (11.5px half-width), closes onto cervix lip (5.8px)
+    const jawSpread = 11.5 - clampT * 5.7;
+    const tipInward = 3.2 + clampT * 2.8;
+
+    // Pivot point near lower cervix lip in viewBox (0 0 360 225)
+    const cxCervix = 180;
+    const cyCervix = 136;
+
+    const stageLabel =
+      pTen < 0.38
+        ? '1. Natural angled uterus'
+        : pTen < 0.58
+          ? '2. Holding outer cervix'
+          : '3. Straightened open path';
+
+    return h(
+      'div',
+      {
+        id: 'ObgynToolClinicianViewCard1',
+        className: 'rounded-3xl border-2 border-[#2B2235] bg-white p-3.5 shadow-sm flex flex-col justify-between h-full min-h-[275px]'
+      },
+      // Header Row: Title + Play/Pause button
+      h(
+        'div',
+        { className: 'flex items-start justify-between gap-2' },
+        h(
+          'div',
+          { className: 'min-w-0' },
+          h(
+            'h3',
+            { className: 'text-base sm:text-lg font-black text-[#2B2235] leading-tight' },
+            "Clinician's View"
+          ),
+          h(
+            'p',
+            { className: 'text-[10px] font-bold text-[#6E5D78] mt-0.5' },
+            'Holding the Cervix & Straightening the Uterus'
+          )
+        ),
+        h(
+          'div',
+          { className: 'flex items-center gap-1.5 shrink-0' },
+          h(
+            'span',
+            { className: 'hidden sm:inline-block px-2 py-0.5 rounded-full text-[9.5px] font-extrabold bg-[#FFF0F6] text-[#9F133A] border border-[#FEACEC]' },
+            stageLabel
+          ),
+          h(
+            'button',
+            {
+              type: 'button',
+              onClick: onTogglePlay,
+              className: `px-2.5 py-1.5 rounded-full border-2 text-[10.5px] font-black flex items-center gap-1 transition cursor-pointer shrink-0 ${
+                isPlaying
+                  ? 'border-[#D81159] bg-[#9F133A] text-white'
+                  : 'border-[#CF366C] bg-[#FFF0F6] text-[#9F133A] hover:bg-[#FCE7F3]'
+              }`
+            },
+            h('span', null, isPlaying ? '⏸' : '▶'),
+            h('span', null, isPlaying ? 'Pause' : 'Play')
+          )
+        )
+      ),
+
+      // Main Zoomed-Closer Full Uterus + Tenaculum Straightening Animation SVG
+      h(
+        'div',
+        { className: 'flex-1 min-h-[185px] my-1.5 rounded-2xl overflow-hidden border border-[#F3E6EE] bg-[#FFF9FC] flex items-center justify-center' },
+        h(
+          'svg',
+          {
+            viewBox: '0 0 360 225',
+            className: 'w-full h-full select-none',
+            xmlns: 'http://www.w3.org/2000/svg'
+          },
+          h(
+            'defs',
+            null,
+            h(
+              'linearGradient',
+              { id: 'ten-ut-outer', x1: '0%', y1: '0%', x2: '0%', y2: '100%' },
+              h('stop', { offset: '0%', stopColor: '#DF6489' }),
+              h('stop', { offset: '100%', stopColor: '#9F133A' })
+            ),
+            h(
+              'linearGradient',
+              { id: 'ten-ut-cavity', x1: '0%', y1: '0%', x2: '0%', y2: '100%' },
+              h('stop', { offset: '0%', stopColor: '#FDF2F8' }),
+              h('stop', { offset: '100%', stopColor: '#FBCFE8' })
+            )
+          ),
+          h('rect', { x: 0, y: 0, width: 360, height: 225, fill: '#FFF9FC' }),
+
+          // Upper Vaginal Canal (zoomed closer around lower uterus & cervix)
+          h('path', {
+            d: 'M 142 132 C 136 154, 138 190, 140 225 L 220 225 C 222 190, 224 154, 218 132 Z',
+            fill: '#7F1237',
+            stroke: '#C4456E',
+            strokeWidth: 3.0,
+            strokeLinejoin: 'round'
+          }),
+
+          // Animated Full Uterus + Fallopian Tubes rotating smoothly from tilted (-22 deg) to straight vertical (0 deg)
+          h(
+            'g',
+            {
+              id: 'TenaculumAnimatedUterusGroup',
+              transform: `translate(${utShiftX.toFixed(1)}, ${utShiftY.toFixed(1)}) rotate(${utAngleDeg.toFixed(2)} ${cxCervix} ${cyCervix})`
+            },
+            // Soft fallopian tubes & ovaries framing the full uterus nicely
+            h('path', {
+              d: 'M 134 48 C 110 38, 88 44, 78 58',
+              fill: 'none',
+              stroke: '#D85A7F',
+              strokeWidth: 6.5,
+              strokeLinecap: 'round'
+            }),
+            h('path', {
+              d: 'M 134 48 C 110 38, 88 44, 78 58',
+              fill: 'none',
+              stroke: '#881337',
+              strokeWidth: 1.2,
+              strokeLinecap: 'round'
+            }),
+            h('ellipse', { cx: 88, cy: 73, rx: 11.5, ry: 7.5, transform: 'rotate(-14 88 73)', fill: '#F9A8D4', stroke: '#9F133A', strokeWidth: 1.2 }),
+
+            h('path', {
+              d: 'M 226 48 C 250 38, 272 44, 282 58',
+              fill: 'none',
+              stroke: '#D85A7F',
+              strokeWidth: 6.5,
+              strokeLinecap: 'round'
+            }),
+            h('path', {
+              d: 'M 226 48 C 250 38, 272 44, 282 58',
+              fill: 'none',
+              stroke: '#881337',
+              strokeWidth: 1.2,
+              strokeLinecap: 'round'
+            }),
+            h('ellipse', { cx: 272, cy: 73, rx: 11.5, ry: 7.5, transform: 'rotate(14 272 73)', fill: '#F9A8D4', stroke: '#9F133A', strokeWidth: 1.2 }),
+
+            // Muscular outer uterus body tapering down into a prominent rounded cervix lip
+            h('path', {
+              d: 'M 180 14 C 218 14, 240 36, 235 68 C 231 94, 211 115, 206 135 C 203 149, 194 155, 180 155 C 166 155, 157 149, 154 135 C 149 115, 129 94, 125 68 C 120 36, 142 14, 180 14 Z',
+              fill: 'url(#ten-ut-outer)',
+              stroke: '#6B0F2E',
+              strokeWidth: 1.85,
+              strokeLinejoin: 'round'
+            }),
+
+            // Inner uterine cavity & cervical opening (smoothly widens & aligns into an open straight channel as traction is applied!)
+            h('path', {
+              d: `M 180 32
+                  C 203 32, 216 46, 210 66
+                  C 204 86, ${(190 + canalOpenExtra * 0.5).toFixed(1)} 106, ${(186.5 + canalOpenExtra).toFixed(1)} 128
+                  L ${(185.5 + canalOpenExtra).toFixed(1)} 153
+                  C 182 155, 178 155, ${(174.5 - canalOpenExtra).toFixed(1)} 153
+                  L ${(173.5 - canalOpenExtra).toFixed(1)} 128
+                  C ${(170 - canalOpenExtra * 0.5).toFixed(1)} 106, 156 86, 150 66
+                  C 144 46, 157 32, 180 32 Z`,
+              fill: 'url(#ten-ut-cavity)',
+              stroke: '#9F133A',
+              strokeWidth: 1.25,
+              strokeLinejoin: 'round'
+            }),
+
+            // Highlighted cervical os rim so the grasp & opening read super clearly
+            h('ellipse', {
+              cx: 180,
+              cy: 152,
+              rx: (5.2 + canalOpenExtra).toFixed(1),
+              ry: 2.6,
+              fill: '#F472B6',
+              stroke: '#881337',
+              strokeWidth: 1.0,
+              opacity: 0.85
+            })
+          ),
+
+          // Straightened open pathway guide arrow (fades in smoothly as uterus aligns straight!)
+          pullT > 0.15 &&
+            h(
+              'g',
+              { opacity: Math.min(0.92, (pullT - 0.15) / 0.65) },
+              h('line', {
+                x1: 180,
+                y1: 196,
+                x2: 180,
+                y2: 72,
+                stroke: '#D81159',
+                strokeWidth: 1.8,
+                strokeDasharray: '4,3',
+                strokeLinecap: 'round'
+              }),
+              h('path', {
+                d: 'M 174 80 L 180 68 L 186 80',
+                fill: 'none',
+                stroke: '#D81159',
+                strokeWidth: 2.0,
+                strokeLinecap: 'round',
+                strokeLinejoin: 'round'
+              })
+            ),
+
+          // Sleek Schroeder Single-Tooth Tenaculum grasping the outer lip of the cervix & applying steady downward traction
+          h(
+            'g',
+            {
+              id: 'TenaculumFrontToolGroup',
+              transform: `translate(0, ${tenY.toFixed(1)})`
+            },
+            // Left slender prong with crisp tight ~90-degree rounded inward bend & pointed single-tooth tip
+            h('path', {
+              d: `M 177.8 188 L ${(180 - jawSpread).toFixed(1)} 148 Q ${(180 - jawSpread - 0.8).toFixed(1)} 142.2 ${(180 - jawSpread + 3.2).toFixed(1)} 143.0 L ${(180 - jawSpread + 3.2 + tipInward).toFixed(1)} 144.6`,
+              fill: 'none',
+              stroke: '#2B2235',
+              strokeWidth: 2.2,
+              strokeLinecap: 'round',
+              strokeLinejoin: 'round'
+            }),
+            h('path', {
+              d: `M 177.8 188 L ${(180 - jawSpread).toFixed(1)} 148 Q ${(180 - jawSpread - 0.8).toFixed(1)} 142.2 ${(180 - jawSpread + 3.2).toFixed(1)} 143.0 L ${(180 - jawSpread + 3.2 + tipInward).toFixed(1)} 144.6`,
+              fill: 'none',
+              stroke: '#E2E8F0',
+              strokeWidth: 0.9,
+              strokeLinecap: 'round',
+              strokeLinejoin: 'round'
+            }),
+
+            // Right slender prong with opposing crisp tight ~90-degree rounded inward bend & pointed single-tooth tip
+            h('path', {
+              d: `M 182.2 188 L ${(180 + jawSpread).toFixed(1)} 148 Q ${(180 + jawSpread + 0.8).toFixed(1)} 142.2 ${(180 + jawSpread - 3.2).toFixed(1)} 143.0 L ${(180 + jawSpread - 3.2 - tipInward).toFixed(1)} 144.6`,
+              fill: 'none',
+              stroke: '#475569',
+              strokeWidth: 2.2,
+              strokeLinecap: 'round',
+              strokeLinejoin: 'round'
+            }),
+            h('path', {
+              d: `M 182.2 188 L ${(180 + jawSpread).toFixed(1)} 148 Q ${(180 + jawSpread + 0.8).toFixed(1)} 142.2 ${(180 + jawSpread - 3.2).toFixed(1)} 143.0 L ${(180 + jawSpread - 3.2 - tipInward).toFixed(1)} 144.6`,
+              fill: 'none',
+              stroke: '#F1F5F9',
+              strokeWidth: 0.9,
+              strokeLinecap: 'round',
+              strokeLinejoin: 'round'
+            }),
+
+            // Flush flat rectangular box-lock joint (zero circular pivot!)
+            h('rect', {
+              x: 176.2,
+              y: 186,
+              width: 7.6,
+              height: 12.5,
+              rx: 1.4,
+              fill: '#E2E8F0',
+              stroke: '#2B2235',
+              strokeWidth: 1.25
+            }),
+
+            // Slender tapering lower shanks extending out the bottom edge of the frame
+            h('line', { x1: 177.8, y1: 198.5, x2: 171.5, y2: 230, stroke: '#475569', strokeWidth: 2.3, strokeLinecap: 'round' }),
+            h('line', { x1: 182.2, y1: 198.5, x2: 188.5, y2: 230, stroke: '#64748B', strokeWidth: 2.3, strokeLinecap: 'round' }),
+
+            // Subtle downward traction direction arrow next to the tenaculum during Stage 3
+            pullT > 0.12 &&
+              h(
+                'g',
+                { opacity: Math.min(0.88, pullT * 1.15) },
+                h('line', { x1: 204, y1: 174, x2: 204, y2: 194, stroke: '#9F133A', strokeWidth: 1.8, strokeLinecap: 'round' }),
+                h('path', { d: 'M 200 189 L 204 196 L 208 189', fill: 'none', stroke: '#9F133A', strokeWidth: 1.8, strokeLinecap: 'round', strokeLinejoin: 'round' })
+              )
+          ),
+
+          // Crisp Zero-Overlap Callout Labels
+          // Uterus
+          h('g', null,
+            h('line', { x1: (146 + utShiftX * 0.6).toFixed(1), y1: (44 + utShiftY * 0.6).toFixed(1), x2: 74, y2: 26, stroke: '#9F133A', strokeWidth: 1.15 }),
+            h('circle', { cx: (146 + utShiftX * 0.6).toFixed(1), cy: (44 + utShiftY * 0.6).toFixed(1), r: 2.2, fill: '#9F133A' }),
+            h('rect', { x: 16, y: 15, width: 58, height: 20, rx: 10, fill: '#FFFFFF', stroke: '#9F133A', strokeWidth: 1.1 }),
+            h('text', { x: 45, y: 28, textAnchor: 'middle', fontSize: 9.5, fontWeight: 800, fill: '#9F133A', fontFamily: 'system-ui, sans-serif' }, 'Uterus')
+          ),
+
+          // Straightened Path (right top callout when aligned, or Natural Tilt before straightening)
+          h('g', null,
+            h('line', { x1: 184, y1: 96, x2: 256, y2: 32, stroke: '#D81159', strokeWidth: 1.15 }),
+            h('circle', { cx: 184, cy: 96, r: 2.2, fill: '#D81159' }),
+            h('rect', { x: 252, y: 20, width: 96, height: 20, rx: 10, fill: '#FFFFFF', stroke: '#D81159', strokeWidth: 1.1 }),
+            h(
+              'text',
+              { x: 300, y: 33, textAnchor: 'middle', fontSize: 8.8, fontWeight: 800, fill: '#9F133A', fontFamily: 'system-ui, sans-serif' },
+              pullT > 0.45 ? 'Open Straight Path' : 'Cervical Pathway'
+            )
+          ),
+
+          // Cervix
+          h('g', null,
+            h('line', { x1: 196, y1: (142 + utShiftY).toFixed(1), x2: 274, y2: 126, stroke: '#D81159', strokeWidth: 1.15 }),
+            h('circle', { cx: 196, cy: (142 + utShiftY).toFixed(1), r: 2.2, fill: '#D81159' }),
+            h('rect', { x: 274, y: 116, width: 64, height: 20, rx: 10, fill: '#FFFFFF', stroke: '#D81159', strokeWidth: 1.1 }),
+            h('text', { x: 306, y: 129, textAnchor: 'middle', fontSize: 9.5, fontWeight: 800, fill: '#9F133A', fontFamily: 'system-ui, sans-serif' }, 'Cervix')
+          ),
+
+          // Tenaculum
+          h('g', null,
+            h('line', { x1: 187, y1: Math.min(206, 174 + tenY).toFixed(1), x2: 262, y2: 184, stroke: '#2B2235', strokeWidth: 1.15 }),
+            h('circle', { cx: 187, cy: Math.min(206, 174 + tenY).toFixed(1), r: 2.1, fill: '#2B2235' }),
+            h('rect', { x: 262, y: 174, width: 78, height: 20, rx: 10, fill: '#FFFFFF', stroke: '#2B2235', strokeWidth: 1.1 }),
+            h('text', { x: 301, y: 187, textAnchor: 'middle', fontSize: 9.2, fontWeight: 800, fill: '#2B2235', fontFamily: 'system-ui, sans-serif' }, 'Tenaculum')
+          ),
+
+          // Vaginal Canal
+          h('g', null,
+            h('line', { x1: 144, y1: 188, x2: 104, y2: 190, stroke: '#7F1237', strokeWidth: 1.1 }),
+            h('circle', { cx: 144, cy: 188, r: 2.1, fill: '#7F1237' }),
+            h('rect', { x: 14, y: 180, width: 90, height: 20, rx: 10, fill: '#FFFFFF', stroke: '#7F1237', strokeWidth: 1.1 }),
+            h('text', { x: 59, y: 193, textAnchor: 'middle', fontSize: 9.2, fontWeight: 800, fill: '#7F1237', fontFamily: 'system-ui, sans-serif' }, 'Vaginal Canal')
+          )
+        )
+      ),
+
+      // Bottom Synced Step Motion Scrubber
+      h(
+        'div',
+        { className: 'flex items-center gap-2 pt-1 border-t border-[#F3E6EE]' },
+        h(
+          'span',
+          { className: 'text-[9.5px] font-extrabold text-[#6E5D78] whitespace-nowrap' },
+          'Grasp & Straighten'
+        ),
+        h('input', {
+          type: 'range',
+          id: 'TenaculumClinicianSlider1',
+          min: 0,
+          max: 100,
+          value: Math.round(pTen * 100),
+          onChange: (e) => onChangeProgress && onChangeProgress(Number(e.target.value) / 100),
+          className: 'w-full accent-[#D81159] cursor-pointer h-1.5'
+        })
+      )
+    );
+  }
+
   // Dedicated front-facing "IUD in the Uterus" view when viewing the IUD Device (no speculum, no legs)
   if (toolId === 'iud_device') {
     const isCopper = iudVariant === 'copper';

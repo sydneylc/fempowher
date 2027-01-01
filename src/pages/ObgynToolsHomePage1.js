@@ -13,7 +13,7 @@ import ObgynTool3DViewer from '../components/ObgynTool3DViewer.js?v=537';
 import {
   ClinicianBetweenLegsView,
   SideAnatomyCrossSectionView
-} from '../components/ObgynToolAnatomyViews.js?v=537';
+} from '../components/ObgynToolAnatomyViews.js?v=538';
 import {
   MY_VAGINA_STORAGE_KEY,
   loadSavedMyVaginaState,

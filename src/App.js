@@ -27,7 +27,7 @@ import {
   getContinentsForBounds,
   getLoadedWorldCenters,
   loadContinents
-} from './data/continents/index.js?v=524';
+} from './data/continents/index.js?v=526';
 import { AGE_SPECIFIC_ISSUES, getEducationTopicIssues } from './data/healthContent.js?v=429';
 import { fetchLiveCentersNearPoint, isInvalidFacilityName } from './data/liveOverpassDiscovery.js?v=474';
 import { getImmediateCrisisInfoForArea, getRegionalEmergencyNumberForClinic } from './data/emergencyHotlinesByArea.js?v=472';
@@ -50,7 +50,7 @@ import DatabasePage1 from './pages/DatabasePage1.js?v=518';
 import HelplinesPage1 from './pages/HelplinesPage1.js?v=441';
 import MyBodyandHealthHomePage1 from './pages/MyBodyandHealthHomePage1.js?v=429';
 import { findClosestGeoPlace, resolveMultilingualAlias } from './pages/SmartSearchBtn1.js?v=435';
-import MyBodyHomePage from './pages/MyBodyHomePage.js?v=520';
+import MyBodyHomePage from './pages/MyBodyHomePage.js?v=526';
 import FamilyPlanningHomePage1 from './pages/FamilyPlanningHomePage1.js?v=429';
 import PregnancyAndBirthHomePage from './pages/PregnancyAndBirthHomePage.js?v=429';
 import PregnancyHomePage from './pages/PregnancyHomePage.js?v=429';
@@ -2697,7 +2697,12 @@ export default function App() {
                 h(
                   'div',
                   { className: 'mt-0.5', style: { color: '#FEACEC'} },
-                  activeRouteClinic.directionsText?.[lang] || activeRouteClinic.directionsText?.en || activeRouteClinic.details?.en || ''
+                  activeRouteClinic.directionsText?.[lang] ||
+                    activeRouteClinic.directionsText?.en ||
+                    activeRouteClinic.details?.en ||
+                    (activeRouteClinic.address?.[lang] || activeRouteClinic.address?.en
+                      ? `Located at ${activeRouteClinic.address?.[lang] || activeRouteClinic.address?.en}.`
+                      : activeRouteClinic.regionDistrict || '')
                 )
               ),
               h(
@@ -2710,7 +2715,12 @@ export default function App() {
                       speakText(
                         'route-voice',
                         `${activeRouteClinic.name?.[lang] || activeRouteClinic.name?.en || activeRouteClinic.names?.en || ''}. ${
-                          activeRouteClinic.directionsText?.[lang] || activeRouteClinic.directionsText?.en || activeRouteClinic.details?.en || ''
+                          activeRouteClinic.directionsText?.[lang] ||
+                          activeRouteClinic.directionsText?.en ||
+                          activeRouteClinic.details?.en ||
+                          activeRouteClinic.address?.[lang] ||
+                          activeRouteClinic.address?.en ||
+                          ''
                         }`),
                     className: 'px-2.5 py-1.5 rounded-lg font-bold text-xs',
                     style: { backgroundColor: '#FEACEC', color: '#9F133A'}
@@ -2863,10 +2873,22 @@ export default function App() {
                     'ul',
                     { className: 'space-y-1.5' },
                     (() => {
-                      const rawSvcs =
-                        selectedClinic.services?.[lang] ||
-                        selectedClinic.services?.en ||
-                        (Array.isArray(selectedClinic.services) ? selectedClinic.services : []);
+                      const rawSvcs = [
+                        ...(selectedClinic.services?.[lang] ||
+                          selectedClinic.services?.en ||
+                          (Array.isArray(selectedClinic.services) ? selectedClinic.services : []))
+                      ];
+                      // Dynamically append the standard call-ahead reminder if omitted during boilerplate trimming
+                      const hasCallAheadAlready = rawSvcs.some((s) =>
+                        /call ahead|confirm.*hours|confirm.*availability|confirm.*services/i.test(String(s || ''))
+                      );
+                      if (!hasCallAheadAlready) {
+                        rawSvcs.push(
+                          isSafeHavenFacility(selectedClinic)
+                            ? 'Call ahead to confirm shelter availability, intake hours, and current services.'
+                            : 'Call ahead to confirm current hours and available services.'
+                        );
+                      }
                       const decorated = rawSvcs.map((srv, idx) => {
                         const enSrv = selectedClinic.services?.en?.[idx] || '';
                         const combinedSrv = `${srv || ''} ${enSrv}`;

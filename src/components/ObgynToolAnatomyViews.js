@@ -501,47 +501,67 @@ export function SideAnatomyCrossSectionView({
   const pivotX = 414 + slideOffsetX;
   const pivotY = 186 + slideOffsetY;
 
-  // Exact SVG-coordinate rotation angles (SVG Y-down: +deg swings leftward blade UP, -deg swings it DOWN)
+  // Exact real-world speculum opening mechanics in sagittal cross-section:
+  // When closed (openT = 0), both blades sit flush together for insertion.
+  // As openT increases (0..1), the rear base of the upper blade ELEVATES vertically upward along
+  // the open side yoke AND the lower blade lowers slightly, opening the clinician's viewing
+  // entrance WIDE (so the viewer can clearly see through to the cervix), while the blades also
+  // open apart smoothly along the vaginal canal!
   const baseDeg = 6;
-  const upperOpenDeg = openT * (speculumSize === 'huffman' ? 7.5 : isPedersonLike ? 9.5 : 11.5);
-  const lowerOpenDeg = -openT * (speculumSize === 'huffman' ? 6.5 : isPedersonLike ? 8.5 : 10.5);
+  const upperBaseLift = openT * (speculumSize === 'huffman' ? 11.5 : isPedersonLike ? 14.5 : 17.5);
+  const lowerBaseDrop = openT * (speculumSize === 'huffman' ? 6.5 : isPedersonLike ? 8.5 : 10.5);
+  const upperOpenDeg = openT * (speculumSize === 'huffman' ? 4.2 : isPedersonLike ? 5.2 : 6.4);
+  const lowerOpenDeg = -openT * (speculumSize === 'huffman' ? 3.8 : isPedersonLike ? 4.6 : 5.8);
 
-  // Compute exact outer-edge envelope of BOTH speculum blades inside the canal (when enterT > 0.2)
-  // so the elastic Vaginal Canal stretches wide around the blades and NEITHER bill ever leaves the canal!
-  const rotPt = (dx, dy, deg) => {
+  const upperPivotY = pivotY - 2.5 - upperBaseLift;
+  const lowerPivotY = pivotY + 2.5 + lowerBaseDrop;
+
+  // Compute exact outer-edge envelope of BOTH speculum blades in world SVG coordinates
+  // (accounting for baseDeg around (pivotX, pivotY) AND each blade's lifted/dropped local pivot!)
+  const rotAround = (px, py, cx, cy, deg) => {
     const r = (deg * Math.PI) / 180;
     const c = Math.cos(r);
     const s = Math.sin(r);
-    return { x: pivotX + dx * c - dy * s, y: pivotY + dx * s + dy * c };
+    const dx = px - cx;
+    const dy = py - cy;
+    return { x: cx + dx * c - dy * s, y: cy + dx * s + dy * c };
   };
-  const upTotalDeg = baseDeg + upperOpenDeg;
-  const loTotalDeg = baseDeg + lowerOpenDeg;
-  const upOuterYLocal = -(8 + bladeThick * 0.52);
-  const loOuterYLocal = 6 + bladeThick * 0.55;
+  const evalUpperPt = (dx, dy) => {
+    const p1 = rotAround(pivotX + dx, upperPivotY + dy, pivotX, upperPivotY, upperOpenDeg);
+    return rotAround(p1.x, p1.y, pivotX, pivotY, baseDeg);
+  };
+  const evalLowerPt = (dx, dy) => {
+    const p1 = rotAround(pivotX + dx, lowerPivotY + dy, pivotX, lowerPivotY, lowerOpenDeg);
+    return rotAround(p1.x, p1.y, pivotX, pivotY, baseDeg);
+  };
 
-  const upTip = rotPt(-bladeLen, upOuterYLocal, upTotalDeg);
-  const upMid = rotPt(-bladeLen * 0.55, upOuterYLocal, upTotalDeg);
-  const upEntry = rotPt(-28, upOuterYLocal, upTotalDeg);
+  const upOuterYLocal = -(5.5 + bladeThick * 0.45);
+  const loOuterYLocal = 5.5 + bladeThick * 0.55;
 
-  const loTip = rotPt(-bladeLen, loOuterYLocal, loTotalDeg);
-  const loMid = rotPt(-bladeLen * 0.55, loOuterYLocal, loTotalDeg);
-  const loEntry = rotPt(-28, loOuterYLocal, loTotalDeg);
+  const upTip = evalUpperPt(-bladeLen, upOuterYLocal);
+  const upMid = evalUpperPt(-bladeLen * 0.52, upOuterYLocal);
+  const upEntry = evalUpperPt(-24, upOuterYLocal);
 
-  // Smoothly blend canal walls from relaxed closed state to wide-open state wrapping outside both blades
+  const loTip = evalLowerPt(-bladeLen, loOuterYLocal);
+  const loMid = evalLowerPt(-bladeLen * 0.52, loOuterYLocal);
+  const loEntry = evalLowerPt(-24, loOuterYLocal);
+
+  // Smoothly blend canal walls from relaxed closed state to wide-open state wrapping cleanly outside BOTH blades
+  // (at the vaginal opening entrance AND all the way along the canal to the cervix!)
   const stretchInfluence = clamp01((enterT - 0.15) / 0.65);
   const lerp = (a, b, t) => a + (b - a) * t;
 
-  const canalTopLeftY = lerp(156, Math.min(154, upTip.y - 7.5), stretchInfluence);
-  const canalTopMidY = lerp(161, Math.min(158, upMid.y - 7.5), stretchInfluence);
-  const canalTopRightY = lerp(169, Math.min(167, upEntry.y - 6.5), stretchInfluence);
+  const canalTopLeftY = lerp(156, Math.min(154, upTip.y - 6.5), stretchInfluence);
+  const canalTopMidY = lerp(161, Math.min(158, upMid.y - 6.5), stretchInfluence);
+  const canalTopRightY = lerp(169, Math.min(166, upEntry.y - 5.5), stretchInfluence);
 
-  const canalBotRightY = lerp(193, Math.max(195, loEntry.y + 6.5), stretchInfluence);
-  const canalBotMidY = lerp(190, Math.max(194, loMid.y + 7.5), stretchInfluence);
-  const canalBotLeftY = lerp(183, Math.max(186, loTip.y + 7.5), stretchInfluence);
+  const canalBotRightY = lerp(193, Math.max(196, loEntry.y + 5.5), stretchInfluence);
+  const canalBotMidY = lerp(190, Math.max(194, loMid.y + 6.5), stretchInfluence);
+  const canalBotLeftY = lerp(183, Math.max(186, loTip.y + 6.5), stretchInfluence);
 
-  // Adjacent soft pelvic organs yield gently as the elastic vaginal walls expand
-  const bladderShiftY = -openT * 9.5;
-  const rectumShiftY = openT * 8.5;
+  // Adjacent soft pelvic organs yield cleanly as the elastic vaginal walls expand
+  const bladderShiftY = -openT * 13.5;
+  const rectumShiftY = openT * 12.0;
 
   // Secondary tool graphics inside the sagittal anatomy view
   const renderSecondaryToolSide = () => {
@@ -940,48 +960,72 @@ export function SideAnatomyCrossSectionView({
           strokeWidth: 1.1
         }),
 
-        // 10. SPECULUM IN SIDE PROFILE (NO HANDS! Smoothly enters & opens 100% INSIDE the elastic Vaginal Canal)
+        // 10. SPECULUM IN SIDE PROFILE (NO HANDS! Rear viewing entrance & full canal open WIDE!)
         h(
           'g',
           {
             id: 'SideSpeculumGroup',
             transform: `rotate(${baseDeg} ${pivotX.toFixed(1)} ${pivotY.toFixed(1)})`
           },
-          // Upper blade (pivots UPWARD inside the anterior vaginal wall)
+          // Open vertical side-yoke track rail on the outer side connecting lower handle up to lifted upper blade
+          // (thin slotted side track so the wide open viewing tunnel between upper & lower blades is clearly visible!)
+          h('rect', {
+            x: (pivotX - 3.5).toFixed(1),
+            y: (upperPivotY - 7).toFixed(1),
+            width: 7,
+            height: (lowerPivotY - upperPivotY + 15).toFixed(1),
+            rx: 2.5,
+            fill: '#CBD5E1',
+            stroke: ink,
+            strokeWidth: 1.35,
+            opacity: 0.72
+          }),
+          h('line', {
+            x1: pivotX.toFixed(1),
+            y1: (upperPivotY - 2).toFixed(1),
+            x2: pivotX.toFixed(1),
+            y2: (lowerPivotY + 3).toFixed(1),
+            stroke: '#475569',
+            strokeWidth: 1.6,
+            strokeLinecap: 'round',
+            opacity: 0.7
+          }),
+
+          // Upper blade (lifts UP along the side yoke + tilts open inside the anterior vaginal wall)
           h(
             'g',
-            { transform: `rotate(${upperOpenDeg.toFixed(2)} ${pivotX.toFixed(1)} ${(pivotY - 3).toFixed(1)})` },
+            { transform: `rotate(${upperOpenDeg.toFixed(2)} ${pivotX.toFixed(1)} ${upperPivotY.toFixed(1)})` },
             h('path', {
-              d: `M ${(pivotX - bladeLen).toFixed(1)} ${(pivotY - 8 - bladeThick * 0.45).toFixed(1)}
-                  C ${(pivotX - bladeLen - 8).toFixed(1)} ${(pivotY - 7 - bladeThick * 0.25).toFixed(1)}, ${(pivotX - bladeLen - 7).toFixed(1)} ${(pivotY - 2).toFixed(1)}, ${(pivotX - bladeLen + 6).toFixed(1)} ${(pivotY - 2).toFixed(1)}
-                  L ${(pivotX - 2).toFixed(1)} ${(pivotY - 2).toFixed(1)}
-                  L ${(pivotX + 8).toFixed(1)} ${(pivotY - 8).toFixed(1)}
-                  L ${(pivotX - 4).toFixed(1)} ${(pivotY - 8 - bladeThick * 0.42).toFixed(1)} Z`,
+              d: `M ${(pivotX - bladeLen).toFixed(1)} ${(upperPivotY - 5 - bladeThick * 0.45).toFixed(1)}
+                  C ${(pivotX - bladeLen - 8).toFixed(1)} ${(upperPivotY - 4 - bladeThick * 0.25).toFixed(1)}, ${(pivotX - bladeLen - 7).toFixed(1)} ${(upperPivotY + 1).toFixed(1)}, ${(pivotX - bladeLen + 6).toFixed(1)} ${(upperPivotY + 1).toFixed(1)}
+                  L ${(pivotX + 2).toFixed(1)} ${(upperPivotY + 1).toFixed(1)}
+                  L ${(pivotX + 8).toFixed(1)} ${(upperPivotY - 5).toFixed(1)}
+                  L ${(pivotX - 4).toFixed(1)} ${(upperPivotY - 5 - bladeThick * 0.42).toFixed(1)} Z`,
               fill: 'url(#side-steel-grad)',
               stroke: ink,
               strokeWidth: 1.6,
               strokeLinejoin: 'round'
             }),
-            // Upper rear thumb lever extending down-right from upper blade hinge
+            // Compact upper rear thumb flange curving cleanly above/behind the open viewing window
             h('path', {
-              d: `M ${(pivotX + 2).toFixed(1)} ${(pivotY - 6).toFixed(1)} L ${(pivotX + 22).toFixed(1)} ${(pivotY + 14).toFixed(1)} L ${(pivotX + 14).toFixed(1)} ${(pivotY + 20).toFixed(1)} L ${(pivotX - 4).toFixed(1)} ${(pivotY - 1).toFixed(1)} Z`,
+              d: `M ${(pivotX + 3).toFixed(1)} ${(upperPivotY - 5).toFixed(1)} L ${(pivotX + 19).toFixed(1)} ${(upperPivotY - 12).toFixed(1)} L ${(pivotX + 22).toFixed(1)} ${(upperPivotY - 5).toFixed(1)} L ${(pivotX + 6).toFixed(1)} ${(upperPivotY + 1).toFixed(1)} Z`,
               fill: '#CBD5E1',
               stroke: ink,
-              strokeWidth: 1.4,
+              strokeWidth: 1.35,
               strokeLinejoin: 'round'
             })
           ),
 
-          // Lower blade (pivots DOWNWARD inside the posterior vaginal wall)
+          // Lower blade (lowers cleanly along posterior vaginal wall with stationary handle below)
           h(
             'g',
-            { transform: `rotate(${lowerOpenDeg.toFixed(2)} ${pivotX.toFixed(1)} ${(pivotY + 3).toFixed(1)})` },
+            { transform: `rotate(${lowerOpenDeg.toFixed(2)} ${pivotX.toFixed(1)} ${lowerPivotY.toFixed(1)})` },
             h('path', {
-              d: `M ${(pivotX - bladeLen).toFixed(1)} ${(pivotY + 2).toFixed(1)}
-                  L ${(pivotX + 2).toFixed(1)} ${(pivotY + 3).toFixed(1)}
-                  L ${(pivotX + 2).toFixed(1)} ${(pivotY + 6 + bladeThick * 0.55).toFixed(1)}
-                  L ${(pivotX - bladeLen + 6).toFixed(1)} ${(pivotY + 5 + bladeThick * 0.55).toFixed(1)}
-                  C ${(pivotX - bladeLen - 7).toFixed(1)} ${(pivotY + 5 + bladeThick * 0.35).toFixed(1)}, ${(pivotX - bladeLen - 8).toFixed(1)} ${(pivotY + 2).toFixed(1)}, ${(pivotX - bladeLen).toFixed(1)} ${(pivotY + 2).toFixed(1)} Z`,
+              d: `M ${(pivotX - bladeLen).toFixed(1)} ${(lowerPivotY - 1).toFixed(1)}
+                  L ${(pivotX + 3).toFixed(1)} ${(lowerPivotY - 1).toFixed(1)}
+                  L ${(pivotX + 3).toFixed(1)} ${(lowerPivotY + 4 + bladeThick * 0.55).toFixed(1)}
+                  L ${(pivotX - bladeLen + 6).toFixed(1)} ${(lowerPivotY + 3 + bladeThick * 0.55).toFixed(1)}
+                  C ${(pivotX - bladeLen - 7).toFixed(1)} ${(lowerPivotY + 3 + bladeThick * 0.35).toFixed(1)}, ${(pivotX - bladeLen - 8).toFixed(1)} ${(lowerPivotY - 1).toFixed(1)}, ${(pivotX - bladeLen).toFixed(1)} ${(lowerPivotY - 1).toFixed(1)} Z`,
               fill: 'url(#side-steel-grad)',
               stroke: ink,
               strokeWidth: 1.6,
@@ -989,10 +1033,10 @@ export function SideAnatomyCrossSectionView({
             }),
             // Stationary downward handle of lower blade (clean, NO hand!)
             h('path', {
-              d: `M ${(pivotX - 4).toFixed(1)} ${(pivotY + 6).toFixed(1)}
-                  L ${(pivotX + 8).toFixed(1)} ${(pivotY + 6).toFixed(1)}
-                  L ${(pivotX + 22).toFixed(1)} ${(pivotY + 72).toFixed(1)}
-                  C ${(pivotX + 24).toFixed(1)} ${(pivotY + 80).toFixed(1)}, ${(pivotX + 12).toFixed(1)} ${(pivotY + 82).toFixed(1)}, ${(pivotX + 9).toFixed(1)} ${(pivotY + 74).toFixed(1)} Z`,
+              d: `M ${(pivotX - 4).toFixed(1)} ${(lowerPivotY + 4).toFixed(1)}
+                  L ${(pivotX + 8).toFixed(1)} ${(lowerPivotY + 4).toFixed(1)}
+                  L ${(pivotX + 20).toFixed(1)} ${(lowerPivotY + 64).toFixed(1)}
+                  C ${(pivotX + 22).toFixed(1)} ${(lowerPivotY + 72).toFixed(1)}, ${(pivotX + 10).toFixed(1)} ${(lowerPivotY + 74).toFixed(1)}, ${(pivotX + 7).toFixed(1)} ${(lowerPivotY + 66).toFixed(1)} Z`,
               fill: 'url(#side-steel-grad)',
               stroke: ink,
               strokeWidth: 1.6,
@@ -1000,23 +1044,23 @@ export function SideAnatomyCrossSectionView({
             })
           ),
 
-          // Hinge pin + threaded adjustment screw rod & knurled nut
-          h('circle', { cx: pivotX, cy: pivotY + 1, r: 4, fill: '#E2E8F0', stroke: ink, strokeWidth: 1.4 }),
+          // Small exterior locking screw on the upper yoke collar + lower angled adjustment screw below the open portal
+          h('circle', { cx: pivotX, cy: upperPivotY - 2, r: 3.1, fill: '#E2E8F0', stroke: ink, strokeWidth: 1.25 }),
           h('line', {
             x1: pivotX + 8,
-            y1: pivotY + 20,
+            y1: lowerPivotY + 20,
             x2: pivotX + 44,
-            y2: pivotY,
+            y2: lowerPivotY + 4,
             stroke: '#475569',
             strokeWidth: 2.2,
             strokeLinecap: 'round'
           }),
           h('ellipse', {
             cx: pivotX + 30,
-            cy: pivotY + 8,
+            cy: lowerPivotY + 10,
             rx: 4.5,
-            ry: 8.5,
-            transform: `rotate(-30 ${(pivotX + 30).toFixed(1)} ${(pivotY + 8).toFixed(1)})`,
+            ry: 8.2,
+            transform: `rotate(-26 ${(pivotX + 30).toFixed(1)} ${(lowerPivotY + 10).toFixed(1)})`,
             fill: '#CBD5E1',
             stroke: ink,
             strokeWidth: 1.4

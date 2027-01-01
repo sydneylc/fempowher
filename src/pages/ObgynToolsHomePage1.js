@@ -9,11 +9,11 @@
 
 import React, { useState, useMemo, useEffect } from 'https://esm.sh/react@18.3.1';
 import { renderSubpageBackButton } from './PregnancyHomePage.js?v=429';
-import ObgynTool3DViewer from '../components/ObgynTool3DViewer.js?v=520';
+import ObgynTool3DViewer from '../components/ObgynTool3DViewer.js?v=521';
 import {
   ClinicianBetweenLegsView,
   SideAnatomyCrossSectionView
-} from '../components/ObgynToolAnatomyViews.js?v=520';
+} from '../components/ObgynToolAnatomyViews.js?v=521';
 import {
   MY_VAGINA_STORAGE_KEY,
   loadSavedMyVaginaState,
@@ -313,7 +313,7 @@ export default function ObgynToolsHomePage1({ onBack, lang = 'en', t = {} }) {
   const [speculumSize, setSpeculumSize] = useState('graves');
   const [isSpeculumTypesPinned, setIsSpeculumTypesPinned] = useState(false);
   const [isSpeculumTypesHovered, setIsSpeculumTypesHovered] = useState(false);
-  const [bladeOpen3D, setBladeOpen3D] = useState(0.18);
+  const [bladeOpen3D, setBladeOpen3D] = useState(0.55);
   const [animProgress, setAnimProgress] = useState(0.78);
   const [isPlaying, setIsPlaying] = useState(false);
   const isSpeculumTypesOpen = isSpeculumTypesPinned || isSpeculumTypesHovered;

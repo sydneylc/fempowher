@@ -401,9 +401,18 @@ function buildToolMesh(toolId, opts = {}) {
     const steelMid = '#C8D2DE';
     const steelInner = '#9AA7B8';
 
-    // At openFrac = 0, both blades are parallel (0 rad) and flush edge-to-edge into one sleek closed duckbill!
-    const upperAngle = -openFrac * 0.36;
-    const lowerAngle = openFrac * 0.10;
+    // At openFrac = 0, both blades sit 100% FLUSH edge-to-edge into one sleek closed speculum!
+    // As openFrac increases (0..1), a real speculum opens BOTH by:
+    //   1. Elevating the upper blade vertically along the open-center side yoke tracks (opening the
+    //      rear viewing window WIDE so the clinician can clearly look straight through to the cervix), AND
+    //   2. Tilting the blades open toward the distal tips inside the vaginal canal.
+    const upperLift = openFrac * (sizeId === 'huffman' ? 0.42 : sizeId === 'graves' ? 0.60 : 0.52);
+    const lowerDrop = openFrac * (sizeId === 'huffman' ? 0.10 : sizeId === 'graves' ? 0.16 : 0.13);
+    const upperAngle = -openFrac * 0.22;
+    const lowerAngle = openFrac * 0.08;
+
+    const upperBaseY = 0.145 + cyOff + upperLift;
+    const lowerBaseY = 0.105 + cyOff - lowerDrop;
 
     addSmoothDuckbillBlade(mb, {
       isUpper: true,
@@ -413,7 +422,7 @@ function buildToolMesh(toolId, opts = {}) {
       archDepth: dims.archDepth,
       bellyCurve: dims.bellyCurve,
       pivotX: 0.44 + cxOff,
-      pivotY: 0.145 + cyOff,
+      pivotY: upperBaseY,
       angleRad: upperAngle,
       outerHex: steelBright,
       innerHex: steelInner
@@ -427,30 +436,50 @@ function buildToolMesh(toolId, opts = {}) {
       archDepth: dims.archDepth,
       bellyCurve: dims.bellyCurve,
       pivotX: 0.44 + cxOff,
-      pivotY: 0.105 + cyOff,
+      pivotY: lowerBaseY,
       angleRad: lowerAngle,
       outerHex: steelMid,
       innerHex: '#8796AA'
     });
 
-    // Rear curved U-yoke / collar frame connecting blades to handle
-    const yokeHalfZ = dims.waistHalfW + 0.085;
-    const px = 0.48 + cxOff;
-    addSmoothCylinder(mb, [px, 0.33 + cyOff, -yokeHalfZ], [px + 0.07, -0.16 + cyOff, -yokeHalfZ], 0.068, 0.068, 16, steelMid);
-    addSmoothCylinder(mb, [px, 0.33 + cyOff, yokeHalfZ], [px + 0.07, -0.16 + cyOff, yokeHalfZ], 0.068, 0.068, 16, steelMid);
-    addSmoothCylinder(mb, [px + 0.07, -0.16 + cyOff, -yokeHalfZ], [px + 0.07, -0.16 + cyOff, yokeHalfZ], 0.074, 0.074, 16, steelMid);
-    addSmoothCylinder(mb, [px, 0.33 + cyOff, -yokeHalfZ], [px + 0.04, 0.52 + cyOff, -yokeHalfZ * 0.52], 0.062, 0.062, 16, steelBright);
-    addSmoothCylinder(mb, [px + 0.04, 0.52 + cyOff, -yokeHalfZ * 0.52], [px + 0.04, 0.52 + cyOff, yokeHalfZ * 0.52], 0.062, 0.062, 16, steelBright);
-    addSmoothCylinder(mb, [px + 0.04, 0.52 + cyOff, yokeHalfZ * 0.52], [px, 0.33 + cyOff, yokeHalfZ], 0.062, 0.062, 16, steelBright);
+    // Open-center rear U-yoke frame (100% HOLLOW & UNOBSTRUCTED in the center so you can look
+    // straight down the opened blades from the clinician's end to the cervix!)
+    const yokeHalfZ = dims.waistHalfW + 0.095;
+    const px = 0.47 + cxOff;
+    const yokeBottomY = lowerBaseY - dims.archDepth - 0.16;
+    const yokeTrackTopY = Math.max(upperBaseY + dims.archDepth + 0.14, 0.56 + cyOff);
 
-    // Smooth contoured downward grip handle
-    addRoundedBox(mb, px + 0.07, -0.80 + cyOff, 0, 0.16, 1.22, 0.20, steelMid);
-    addSmoothCylinder(mb, [px + 0.07, -1.41 + cyOff, -0.07], [px + 0.07, -1.41 + cyOff, 0.07], 0.092, 0.092, 16, steelBright);
+    // Left & right vertical open side-yoke rails (strictly on outer sides ±yokeHalfZ, zero center bar!)
+    addSmoothCylinder(mb, [px, yokeTrackTopY, -yokeHalfZ], [px + 0.04, yokeBottomY, -yokeHalfZ], 0.056, 0.062, 16, steelMid);
+    addSmoothCylinder(mb, [px, yokeTrackTopY, yokeHalfZ], [px + 0.04, yokeBottomY, yokeHalfZ], 0.056, 0.062, 16, steelMid);
 
-    // Front thumb lever arm (tilts smoothly as blades open)
+    // Bottom saddle bridge strictly BELOW the lower blade (never blocking the viewing opening!)
+    addSmoothCylinder(mb, [px + 0.04, yokeBottomY, -yokeHalfZ], [px + 0.04, yokeBottomY, yokeHalfZ], 0.066, 0.066, 16, steelMid);
+    // Short lower blade side attachment tabs from lower blade edges to outer rails
+    addSmoothCylinder(mb, [px - 0.03, lowerBaseY - 0.02, -dims.waistHalfW], [px + 0.01, lowerBaseY - 0.04, -yokeHalfZ], 0.042, 0.046, 14, steelMid);
+    addSmoothCylinder(mb, [px - 0.03, lowerBaseY - 0.02, dims.waistHalfW], [px + 0.01, lowerBaseY - 0.04, yokeHalfZ], 0.042, 0.046, 14, steelMid);
+
+    // Upper blade rear side-collar arms + raised top arch strictly ABOVE the upper blade (zero center obstruction!)
+    const upperArchTopY = upperBaseY + dims.archDepth + 0.20;
+    addSmoothCylinder(mb, [px - 0.03, upperBaseY + 0.02, -dims.waistHalfW], [px, upperBaseY + 0.04, -yokeHalfZ], 0.042, 0.048, 14, steelBright);
+    addSmoothCylinder(mb, [px - 0.03, upperBaseY + 0.02, dims.waistHalfW], [px, upperBaseY + 0.04, yokeHalfZ], 0.042, 0.048, 14, steelBright);
+    addSmoothCylinder(mb, [px, upperBaseY + 0.04, -yokeHalfZ], [px + 0.03, upperArchTopY, -yokeHalfZ * 0.56], 0.048, 0.048, 16, steelBright);
+    addSmoothCylinder(mb, [px + 0.03, upperArchTopY, -yokeHalfZ * 0.56], [px + 0.03, upperArchTopY, yokeHalfZ * 0.56], 0.048, 0.048, 16, steelBright);
+    addSmoothCylinder(mb, [px + 0.03, upperArchTopY, yokeHalfZ * 0.56], [px, upperBaseY + 0.04, yokeHalfZ], 0.048, 0.048, 16, steelBright);
+
+    // Exterior-only side pivot screws on left & right outer cheeks (NEVER crossing through the open viewing tunnel!)
+    addSmoothCylinder(mb, [px, upperBaseY + 0.04, -yokeHalfZ - 0.075], [px, upperBaseY + 0.04, -yokeHalfZ + 0.015], 0.052, 0.052, 16, '#EDF2F7');
+    addSmoothCylinder(mb, [px, upperBaseY + 0.04, yokeHalfZ - 0.015], [px, upperBaseY + 0.04, yokeHalfZ + 0.075], 0.052, 0.052, 16, '#EDF2F7');
+
+    // Smooth contoured downward grip handle extending cleanly below the bottom saddle
+    const handleCenterY = yokeBottomY - 0.62;
+    addRoundedBox(mb, px + 0.05, handleCenterY, 0, 0.15, 1.18, 0.19, steelMid);
+    addSmoothCylinder(mb, [px + 0.05, yokeBottomY - 1.21, -0.065], [px + 0.05, yokeBottomY - 1.21, 0.065], 0.088, 0.088, 16, steelBright);
+
+    // Front thumb lever arm attached cleanly below the lower blade (never crossing the viewing window)
     const leverTilt = -0.10 - openFrac * 0.22;
-    const lx0 = px - 0.20;
-    const ly0 = 0.08 + cyOff;
+    const lx0 = px - 0.18;
+    const ly0 = yokeBottomY - 0.04;
     const leverRot = ([x, y, z]) => {
       const dx = x - lx0, dy = y - ly0;
       return [
@@ -459,15 +488,13 @@ function buildToolMesh(toolId, opts = {}) {
         z
       ];
     };
-    addRoundedBox(mb, lx0, -0.44 + cyOff, 0, 0.12, 0.94, 0.16, steelBright, leverRot);
+    addRoundedBox(mb, lx0, yokeBottomY - 0.44, 0, 0.11, 0.82, 0.15, steelBright, leverRot);
 
-    // Hinge pivot pin across yoke
-    addSmoothCylinder(mb, [px - 0.09, 0.07 + cyOff, -yokeHalfZ - 0.05], [px - 0.09, 0.07 + cyOff, yokeHalfZ + 0.05], 0.058, 0.058, 16, '#EDF2F7');
-
-    // Rear angled adjustment screw rod + smooth round thumb nut
-    addSmoothCylinder(mb, [px - 0.02, -0.24 + cyOff, 0], [px + 0.80, -0.56 + cyOff, 0], 0.040, 0.040, 16, '#64748B');
-    addSmoothCylinder(mb, [px + 0.40, -0.41 + cyOff, 0], [px + 0.52, -0.46 + cyOff, 0], 0.175, 0.175, 24, '#D8E0EA');
-    addSmoothCylinder(mb, [px + 0.76, -0.54 + cyOff, 0], [px + 0.84, -0.58 + cyOff, 0], 0.052, 0.044, 16, '#475569');
+    // Rear angled adjustment screw rod + smooth round thumb nut strictly BELOW the open viewing window
+    const screwStartY = yokeBottomY - 0.14;
+    addSmoothCylinder(mb, [px - 0.02, screwStartY, 0], [px + 0.78, screwStartY - 0.30, 0], 0.038, 0.038, 16, '#64748B');
+    addSmoothCylinder(mb, [px + 0.38, screwStartY - 0.15, 0], [px + 0.50, screwStartY - 0.20, 0], 0.165, 0.165, 24, '#D8E0EA');
+    addSmoothCylinder(mb, [px + 0.74, screwStartY - 0.28, 0], [px + 0.82, screwStartY - 0.32, 0], 0.050, 0.042, 16, '#475569');
     return mb;
   }
 

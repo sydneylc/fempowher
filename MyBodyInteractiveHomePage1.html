@@ -11,7 +11,7 @@
   <meta name="author" content="FemPowHer / Sydney Losikoff Carey" />
   <meta name="copyright" content="Copyright (c) 2026 FemPowHer / Sydney Losikoff Carey. All Rights Reserved." />
   <title>MyBodyInteractiveHomePage1 — FemPowHer Interactive Translucent Reproductive System</title>
-  <link rel="stylesheet" href="./src/styles/tailwind.compiled.css?v=526" />
+  <link rel="stylesheet" href="./src/styles/tailwind.compiled.css?v=541" />
   <style>
     :root, html, body, #MyBodyHomePageList1, #MyBodyImage1 {
       --background: #ffffff !important;
@@ -370,12 +370,14 @@
       background-color: #FFF7FB;
     }
     @media (max-width: 767.98px) {
-      #nat-cycles-right-stage-cards {
+      #nat-cycles-right-stage-cards,
+      #cond-proc-right-stage-cards {
         display: none !important;
       }
     }
     @media (min-width: 768px) {
-      .nat-cycles-mobile-inline-stage {
+      .nat-cycles-mobile-inline-stage,
+      .cond-proc-mobile-inline-stage {
         display: none !important;
       }
     }
@@ -459,6 +461,102 @@
               id="nat-cycles-right-stage-cards"
               class="flex flex-col gap-2 min-h-[205px] overflow-visible"
             ></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CONDITIONS & PROCEDURES PANEL: Same sleek layout as Natural Cycles & Processes, with top Smart Search Bar + Two-Piece Toggle (Exams, Procedures, & Surgeries | Conditions + Diseases) + Responsive Split Menu! -->
+      <div id="ConditionsProceduresSplitPanelWrapper1" class="hidden space-y-2.5 pt-3 border-t border-[#F3C8DA]">
+        <div class="w-full rounded-2xl border-2 border-[#9F133A] bg-[#FFFBFD] shadow-sm overflow-hidden">
+          <!-- Header Bar: Collapsible "CONDITIONS & PROCEDURES ▲/▼" Trigger + Compact Heart Body Age Mini-Slider -->
+          <div class="w-full px-3.5 py-2.5 bg-[#FFF0F6] border-b border-[#F3C8DA] flex flex-wrap items-center justify-between gap-2.5">
+            <button
+              type="button"
+              onclick="toggleConditionsProceduresSplitDrawerOpen(undefined, event)"
+              class="inline-flex items-center gap-2 text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#9F133A] cursor-pointer select-none hover:opacity-85"
+              title="Click to open or collapse Conditions & Procedures menu"
+            >
+              <span id="cond-proc-split-drawer-title" data-mybody-i18n="Conditions & Procedures">Conditions &amp; Procedures</span>
+              <span id="cond-proc-split-drawer-chevron" class="text-xs font-black">▲</span>
+            </button>
+
+            <!-- Compact Heart Body Age Mini-Slider Pill -->
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border-2 border-[#2B2235] shadow-2xs">
+              <svg viewBox="0 0 32 32" width="15" height="15" class="shrink-0">
+                <path
+                  d="M16.2 28.4 C13.5 26.2, 4.2 19.6, 3.6 11.8 C3.1 6.4, 7.2 3.2, 11.4 3.6 C14.1 3.9, 15.6 6.2, 16.3 7.9 C17.2 6.1, 19.3 4.1, 22.4 4.3 C26.8 4.6, 29.4 8.2, 28.5 13.2 C27.3 20.1, 18.8 26.5, 16.2 28.4 Z"
+                  fill="#CF366C"
+                  stroke="#9F133A"
+                  stroke-width="1.5"
+                />
+              </svg>
+              <span id="cond-proc-mini-age-label" class="text-[11px] font-extrabold text-[#2B2235] whitespace-nowrap">
+                Body Age: 27
+              </span>
+              <input
+                type="range"
+                id="cond-proc-mini-age-slider"
+                min="0"
+                max="100"
+                value="27"
+                oninput="handleCondProcMiniAgeSlider(this.value)"
+                class="w-20 sm:w-24 cursor-pointer"
+                title="Optional: Slide to morph baseline body age (8-105 yrs)"
+              />
+            </div>
+          </div>
+
+          <!-- Collapsible Body: Top Search Bar -> Two-Piece Toggle -> Split Menu (or Live Search Results) -->
+          <div id="cond-proc-split-drawer-body" class="p-3 space-y-2.5">
+            <!-- Row 1: Smart Search Bar -->
+            <div class="relative w-full">
+              <span class="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-[#9F133A] text-xs font-black">🔍</span>
+              <input
+                type="text"
+                id="cond-proc-search-input"
+                oninput="handleCondProcSearchInput(this.value)"
+                placeholder="Search any exam, procedure, surgery, or condition (e.g., Hysterectomy, Pap Smear, Colposcopy, Fibroids)..."
+                class="w-full pl-8 pr-8 py-2 rounded-xl border-2 border-[#EBD6E3] focus:border-[#9F133A] focus:outline-none bg-white text-xs font-bold text-[#2B2235] placeholder:text-[#8A6D7D]"
+              />
+              <button
+                type="button"
+                id="cond-proc-search-clear-btn"
+                onclick="handleCondProcSearchInput('')"
+                class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 w-5 h-5 rounded-full bg-[#FFF0F6] hover:bg-[#FCE7F3] text-[#9F133A] text-[11px] font-black flex items-center justify-center cursor-pointer"
+                title="Clear search"
+              >✕</button>
+            </div>
+
+            <!-- Row 2: Two-Piece Segmented Toggle Button (Default Open: Exams, Procedures, & Surgeries) -->
+            <div id="cond-proc-two-piece-toggle" class="grid grid-cols-2 rounded-xl border-2 border-[#9F133A] bg-white overflow-hidden shadow-2xs">
+              <button
+                type="button"
+                id="cond-proc-tab-procedures"
+                onclick="selectCondProcModeTab('procedures', event)"
+                class="px-3 py-2 text-[11px] sm:text-xs font-extrabold text-center transition cursor-pointer select-none bg-[#9F133A] text-white"
+              >Exams, Procedures, &amp; Surgeries</button>
+              <button
+                type="button"
+                id="cond-proc-tab-conditions"
+                onclick="selectCondProcModeTab('conditions', event)"
+                class="px-3 py-2 text-[11px] sm:text-xs font-extrabold text-center transition cursor-pointer select-none bg-white text-[#9F133A] hover:bg-[#FFF0F6] border-l-2 border-[#9F133A]"
+              >Conditions + Diseases</button>
+            </div>
+
+            <!-- Live Search Results Container (shown only while searching) -->
+            <div id="cond-proc-search-results" class="hidden flex flex-col gap-2"></div>
+
+            <!-- Row 3: Responsive Split View (Desktop 2-col, Small-Screen inline accordion under pressed button) -->
+            <div id="cond-proc-split-grid" class="grid grid-cols-1 md:grid-cols-[225px_1fr] gap-3 items-start">
+              <div
+                id="cond-proc-left-topic-nav"
+                class="flex flex-col gap-1 md:border-r md:border-[#EBD6E3] md:pr-3"
+              ></div>
+              <div
+                id="cond-proc-right-stage-cards"
+                class="flex flex-col gap-2 min-h-[205px] overflow-visible"
+              ></div>
+            </div>
           </div>
         </div>
       </div>
@@ -2959,13 +3057,18 @@
     function syncTopModeTabUI() {
       const carouselWrapper = document.getElementById('AgeCarouselModeWrapper1');
       const natCyclesSplitWrapper = document.getElementById('NaturalCyclesSplitPanelWrapper1');
+      const condProcSplitWrapper = document.getElementById('ConditionsProceduresSplitPanelWrapper1');
       const isBaselineMode = activeTopModeTab === 'baseline';
       const isNatCyclesMode = activeTopModeTab === 'natural_cycles';
+      const isCondProcMode = activeTopModeTab === 'conditions_injuries' || activeTopModeTab === 'diseases';
       if (natCyclesSplitWrapper) {
         natCyclesSplitWrapper.classList.toggle('hidden', !isNatCyclesMode);
       }
+      if (condProcSplitWrapper) {
+        condProcSplitWrapper.classList.toggle('hidden', !isCondProcMode);
+      }
       if (carouselWrapper) {
-        carouselWrapper.classList.toggle('hidden', isBaselineMode || isNatCyclesMode);
+        carouselWrapper.classList.toggle('hidden', isBaselineMode || isNatCyclesMode || isCondProcMode);
       }
       document.querySelectorAll('#preset-buttons button').forEach(btn => {
         if (btn.id === 'preset-' + activeTopModeTab) {
@@ -2976,6 +3079,8 @@
       });
       if (isNatCyclesMode && typeof renderNaturalCyclesSplitPanel === 'function') {
         renderNaturalCyclesSplitPanel();
+      } else if (isCondProcMode && typeof renderConditionsProceduresSplitPanel === 'function') {
+        renderConditionsProceduresSplitPanel();
       } else if (!isBaselineMode) {
         setTimeout(() => {
           if (typeof scrollCarouselToBracket === 'function') scrollCarouselToBracket(currentBracketIndex, true);
@@ -18417,9 +18522,707 @@
       rightStage.innerHTML = stageContentHtml;
     }
 
+    // =========================================================================
+    // SPLIT-VIEW PANEL FOR "CONDITIONS & PROCEDURES"
+    // Matches Natural Cycles & Processes (with top Search Bar + Two-Piece Toggle:
+    // "Exams, Procedures, & Surgeries" [default] vs "Conditions + Diseases")!
+    // =========================================================================
+    const CONDITIONS_PROCEDURES_CATALOG = {
+      procedures: [
+        {
+          id: 'routine_exams',
+          label: 'Routine Exams & Screenings',
+          subtitle: 'Routine Exams & Screenings (Check age guidance badges for routine timing):',
+          items: [
+            {
+              id: 'pap_smear',
+              title: 'Pap Smear',
+              desc: 'Cervical cell screening using a Pap spatula & Pap brush.',
+              ageBadge: 'Usually 21+',
+              bg: '#E0F2FE',
+              keywords: 'cervical screening smear cytology speculum'
+            },
+            {
+              id: 'info_std_swabs',
+              isInfoOnly: true,
+              title: 'STI / STD Swabs',
+              desc: 'Quick vaginal, cervical, or urine swabs that test for common sexually transmitted infections.',
+              ageBadge: 'All ages',
+              bg: '#FFE8F5',
+              keywords: 'std sti test swab chlamydia gonorrhea screening'
+            },
+            {
+              id: 'info_yeast_swabs',
+              isInfoOnly: true,
+              title: 'Yeast & Discharge Swabs',
+              desc: 'Gentle cotton-swab check of vaginal fluid to identify yeast infections or bacterial vaginosis.',
+              ageBadge: 'All ages',
+              bg: '#FFF3D1',
+              keywords: 'yeast infection bv swab discharge itching'
+            },
+            {
+              id: 'info_breast_exam',
+              isInfoOnly: true,
+              title: 'Clinical Breast Exam',
+              desc: 'Physical check of breast and underarm tissue by a clinician for lumps or tissue changes.',
+              ageBadge: 'All ages',
+              bg: '#FFE2BA',
+              keywords: 'breast check lump exam screening'
+            },
+            {
+              id: 'info_mammogram',
+              isInfoOnly: true,
+              title: 'Mammogram',
+              desc: 'Low-dose X-ray imaging of breast tissue used for routine breast cancer screening in older adults.',
+              ageBadge: 'Usually 40+',
+              bg: '#FEF9C3',
+              keywords: 'breast xray cancer screening older women mammography'
+            }
+          ]
+        },
+        {
+          id: 'biopsies_closer_looks',
+          label: 'Closer Looks & Biopsies',
+          sections: [
+            {
+              title: 'Cervical Exams & Biopsies',
+              items: [
+                {
+                  id: 'info_colposcopy',
+                  isInfoOnly: true,
+                  title: 'Colposcopy',
+                  desc: 'Magnified lighted close-up look at the cervix (often done after an abnormal Pap smear).',
+                  bg: '#FFE8F5',
+                  keywords: 'abnormal pap cervical magnified exam biopsy'
+                },
+                {
+                  id: 'info_cervical_biopsy_ecc',
+                  isInfoOnly: true,
+                  title: 'Cervical Biopsy & ECC',
+                  desc: 'Tiny tissue sample taken from the outer cervix (punch biopsy) or inner cervical canal (Endocervical Curettage).',
+                  bg: '#FCE7F3',
+                  keywords: 'endocervical curettage ecc punch biopsy cervix abnormal cells'
+                },
+                {
+                  id: 'info_leep',
+                  isInfoOnly: true,
+                  title: 'LEEP Procedure',
+                  desc: 'Removes abnormal pre-cancerous cells from the cervix using a thin heated wire loop.',
+                  bg: '#F3E8FF',
+                  keywords: 'loop electrosurgical excision cervical dysplasia abnormal pap'
+                }
+              ]
+            },
+            {
+              title: 'Uterine & Vulvar Biopsies',
+              items: [
+                {
+                  id: 'info_endometrial_biopsy',
+                  isInfoOnly: true,
+                  title: 'Endometrial Biopsy (EMB)',
+                  desc: 'A thin flexible straw collects a tiny sample of the inner uterine lining (endometrium) for lab testing.',
+                  bg: '#FFF0F6',
+                  keywords: 'uterine biopsy emb lining bleeding endometrium'
+                },
+                {
+                  id: 'info_vulvar_biopsy',
+                  isInfoOnly: true,
+                  title: 'Vulvar Biopsy',
+                  desc: 'After numbing the area, a tiny skin sample is taken from the outer vulva to diagnose skin changes.',
+                  bg: '#FFE8D6',
+                  keywords: 'vulva skin biopsy labia punch'
+                }
+              ]
+            }
+          ]
+        },
+        {
+          id: 'ultrasounds_scans',
+          label: 'Ultrasounds & Scans',
+          subtitle: 'Imaging & Ultrasound Scans:',
+          items: [
+            {
+              id: 'info_transvaginal_ultrasound',
+              isInfoOnly: true,
+              title: 'Transvaginal Ultrasound',
+              desc: 'Slim covered ultrasound wand placed inside the vagina for a clear close-up picture of the uterus and ovaries.',
+              bg: '#E0F2FE',
+              keywords: 'tvus internal ultrasound scan uterus ovaries cysts fibroids'
+            },
+            {
+              id: 'info_pelvic_ultrasound',
+              isInfoOnly: true,
+              title: 'Pelvic / Abdominal Ultrasound',
+              desc: 'Sound-wave scan performed over the lower belly with warm gel to view the uterus, ovaries, and bladder.',
+              bg: '#DBEAFE',
+              keywords: 'abdominal scan belly ultrasound imaging'
+            },
+            {
+              id: 'info_pregnancy_ultrasound',
+              isInfoOnly: true,
+              title: 'Pregnancy Ultrasound',
+              desc: 'Safe sound-wave scan used during pregnancy to check fetal growth, heartbeat, and placenta position.',
+              bg: '#FFF3D1',
+              keywords: 'sonogram baby scan prenatal ultrasound'
+            }
+          ]
+        },
+        {
+          id: 'contraception_procedures',
+          label: 'Contraception Procedures',
+          subtitle: 'In-Clinic Birth Control & Permanent Procedures:',
+          items: [
+            {
+              id: 'cond_iuds_group',
+              title: 'IUD Procedures',
+              desc: 'In-clinic placement or removal of a hormonal or copper IUD.',
+              bg: '#FFFFFF',
+              keywords: 'iud mirena kyleena paragard copper hormonal insertion removal',
+              subItems: [
+                {
+                  id: 'iud_insertion',
+                  title: 'IUD Insertion',
+                  desc: 'A clinician places the folded T-shaped IUD through your cervix into your uterus.',
+                  bg: '#FFFFFF'
+                },
+                {
+                  id: 'iud_removal',
+                  title: 'IUD Removal',
+                  desc: 'A clinician pulls the IUD strings so the arms fold up and the device comes out through your cervix.',
+                  bg: '#FFFFFF'
+                }
+              ]
+            },
+            {
+              id: 'cond_arm_implants_group',
+              title: 'Arm Implant Procedures',
+              desc: 'Placement or removal of a tiny flexible contraceptive rod under the upper arm skin.',
+              bg: '#FFFFFF',
+              keywords: 'nexplanon implant rod arm insertion removal',
+              subItems: [
+                {
+                  id: 'arm_implant_insertion',
+                  title: 'Arm Implant Insertion',
+                  desc: 'A clinician numbs your inner upper arm and places the tiny rod just under the skin.',
+                  bg: '#FFFFFF'
+                },
+                {
+                  id: 'arm_implant_removal',
+                  title: 'Arm Implant Removal',
+                  desc: 'A clinician numbs your upper arm, makes a tiny opening, and pulls the rod out.',
+                  bg: '#FFFFFF'
+                }
+              ]
+            },
+            {
+              id: 'depo_injection',
+              title: 'Depo Injection',
+              desc: 'Hormone injection given every 12 to 13 weeks in the arm, hip, or stomach.',
+              bg: '#FFFFFF',
+              keywords: 'shot birth control injection progestin'
+            },
+            {
+              id: 'tubes_tied_procedure',
+              title: 'Tubes Tied Procedure',
+              desc: 'Surgical procedure that clips, ties, or seals both Fallopian tubes.',
+              bg: '#FFFFFF',
+              keywords: 'tubal ligation surgery permanent contraception'
+            },
+            {
+              id: 'sterilization_procedure',
+              title: 'Sterilization Procedure',
+              desc: 'Permanent surgical removal or sealing of both Fallopian tubes.',
+              bg: '#FFFFFF',
+              keywords: 'salpingectomy permanent surgery'
+            }
+          ]
+        },
+        {
+          id: 'surgeries_procedures',
+          label: 'Surgeries & Hospital Procedures',
+          subtitle: 'Gynecologic & Obstetric Surgeries:',
+          items: [
+            {
+              id: 'hysterectomy',
+              title: 'Hysterectomy',
+              desc: 'Surgical removal of the uterus (partial, total, or with ovaries/tubes).',
+              bg: '#FFE8F5',
+              keywords: 'uterus removed womb removal surgery total partial'
+            },
+            {
+              id: 'c_section',
+              title: 'C-Section Delivery',
+              desc: 'Surgical delivery of a baby through an incision in the lower abdomen and uterus.',
+              bg: '#FFF0F6',
+              keywords: 'cesarean surgery birth delivery'
+            },
+            {
+              id: 'labor_induction',
+              title: 'Labor Induction',
+              desc: 'Medical steps used to soften the cervix and start labor contractions when needed.',
+              bg: '#FEF9C3',
+              keywords: 'induce pitocin birth labor'
+            },
+            {
+              id: 'info_myomectomy',
+              isInfoOnly: true,
+              title: 'Fibroid Surgery (Myomectomy)',
+              desc: 'Surgery to remove uterine fibroids while keeping the uterus intact.',
+              bg: '#FFFFFF',
+              keywords: 'fibroid removal surgery uterus'
+            },
+            {
+              id: 'info_laparoscopy',
+              isInfoOnly: true,
+              title: 'Laparoscopy',
+              desc: 'Keyhole surgery using a tiny camera through the belly to diagnose or treat endometriosis, cysts, or pelvic pain.',
+              bg: '#FFFFFF',
+              keywords: 'keyhole surgery endometriosis cyst pelvic'
+            },
+            {
+              id: 'info_d_and_c',
+              isInfoOnly: true,
+              title: 'D&C Procedure',
+              desc: 'Dilation and curettage: clearing tissue from inside the uterus after miscarriage or for heavy bleeding.',
+              bg: '#FFFFFF',
+              keywords: 'dilation curettage miscarriage bleeding uterine lining'
+            },
+            {
+              id: 'info_fistula_repair',
+              isInfoOnly: true,
+              title: 'Obstetric Fistula Repair',
+              desc: 'Reconstructive surgery repairing an abnormal opening between the birth canal and bladder or rectum.',
+              bg: '#FFFFFF',
+              keywords: 'fistula childbirth injury repair surgery'
+            }
+          ]
+        }
+      ],
+      conditions: [
+        {
+          id: 'infections_stis',
+          label: 'Infections & STIs',
+          subtitle: 'Sexually Transmitted Infections (STIs / STDs):',
+          items: [
+            { id: 'std_trichomonas', title: 'Trichomonas', desc: 'Curable parasitic STI causing frothy discharge, itching, or irritation.', bg: '#FFE5F1', keywords: 'trich std sti infection' },
+            { id: 'std_hpv', title: 'HPV', desc: 'Human papillomavirus: very common viral STI linked to genital warts or cervical cell changes.', bg: '#FFEDD5', keywords: 'warts cervical virus std sti' },
+            { id: 'std_chlamydia', title: 'Chlamydia', desc: 'Common curable bacterial STI that often has no early symptoms.', bg: '#FEF9C3', keywords: 'bacterial std sti infection' },
+            { id: 'std_gonorrhea', title: 'Gonorrhea', desc: 'Curable bacterial STI affecting the cervix, urethra, throat, or rectum.', bg: '#DCFCE7', keywords: 'bacterial std sti infection' },
+            { id: 'std_hepatitis_b', title: 'Hepatitis B', desc: 'Viral infection affecting the liver, preventable with vaccination.', bg: '#E0F2FE', keywords: 'hep b liver virus sti' },
+            { id: 'std_genital_herpes', title: 'Genital Herpes', desc: 'Viral infection (HSV) causing periodic tender blisters or sores.', bg: '#DBEAFE', keywords: 'hsv sores blisters std sti' },
+            { id: 'std_hiv', title: 'HIV', desc: 'Virus affecting immune cells; manageable long-term with daily antiretroviral care.', bg: '#F3E8FF', keywords: 'virus immune std sti' },
+            { id: 'std_syphilis', title: 'Syphilis', desc: 'Curable bacterial STI that begins as a painless sore and progresses in stages if untreated.', bg: '#FCE7F3', keywords: 'chancre sore bacterial std sti' }
+          ]
+        },
+        {
+          id: 'uterus_ovary_conditions',
+          label: 'Uterus & Ovary Conditions',
+          subtitle: 'Common Uterine & Ovarian Conditions:',
+          items: [
+            { id: 'fibroids', title: 'Fibroids', desc: 'Non-cancerous muscular growths in or on the uterine wall that can cause heavy periods or pressure.', bg: '#FFE8F5', keywords: 'myoma uterine growth heavy bleeding' },
+            { id: 'ovarian_cyst', title: 'Ovarian Cyst', desc: 'Fluid-filled sac on or inside an ovary; most are harmless and resolve on their own.', bg: '#E0F2FE', keywords: 'ovary sac pelvic pain cyst' },
+            { id: 'ovarian_cancer', title: 'Ovarian Cancer', desc: 'Abnormal cell growth starting in the ovaries or Fallopian tubes.', bg: '#FCE7F3', keywords: 'cancer tumor ovary' },
+            { id: 'info_endometriosis', isInfoOnly: true, title: 'Endometriosis', desc: 'Tissue similar to the uterine lining grows outside the uterus, often causing painful periods or pelvic pain.', bg: '#FFF0F6', keywords: 'endo pelvic pain cramps' },
+            { id: 'info_pcos', isInfoOnly: true, title: 'PCOS (Polycystic Ovary Syndrome)', desc: 'Hormonal condition affecting ovulation, cycle regularity, and androgen levels.', bg: '#FFF3D1', keywords: 'irregular periods hormones cysts' }
+          ]
+        },
+        {
+          id: 'pelvic_floor_prolapse',
+          label: 'Pelvic Organ Prolapse',
+          subtitle: 'Pelvic Floor & Organ Prolapse Types:',
+          items: [
+            { id: 'prolapse_uterine', title: 'Uterine Prolapse', desc: 'Uterus drops downward into or toward the vaginal canal.', bg: '#F3E8FF', keywords: 'pelvic floor uterus drop' },
+            { id: 'prolapse_bladder_cystocele', title: 'Bladder Prolapse (Cystocele)', desc: 'Bladder bulges inward against the front vaginal wall.', bg: '#E0F2FE', keywords: 'cystocele bladder bulge' },
+            { id: 'prolapse_rectal_rectocele', title: 'Rectal Prolapse (Rectocele)', desc: 'Rectum bulges inward against the back vaginal wall.', bg: '#FFE5EC', keywords: 'rectocele rectum bulge' },
+            { id: 'prolapse_vaginal_vault', title: 'Vaginal Vault Prolapse', desc: 'Top of the vaginal canal sags downward (often after hysterectomy).', bg: '#FCE7F3', keywords: 'vault hysterectomy sag' },
+            { id: 'prolapse_small_bowel_enterocele', title: 'Small Bowel Prolapse (Enterocele)', desc: 'Small intestine presses downward against the upper vaginal wall.', bg: '#FEF3C7', keywords: 'enterocele bowel' },
+            { id: 'prolapse_urethral_urethrocele', title: 'Urethral Prolapse (Urethrocele)', desc: 'Urethra bulges downward near the vaginal opening.', bg: '#FFEDD5', keywords: 'urethrocele urethra' }
+          ]
+        },
+        {
+          id: 'pregnancy_complications',
+          label: 'Pregnancy Complications & Loss',
+          subtitle: 'Pregnancy Complications & Pregnancy Loss:',
+          items: [
+            { id: 'preeclampsia', title: 'Preeclampsia', desc: 'High blood pressure and placental strain during pregnancy.', bg: '#FFE5EC', keywords: 'blood pressure pregnancy complication' },
+            { id: 'gestational_diabetes', title: 'Gestational Diabetes', desc: 'Elevated blood sugar during pregnancy affecting maternal and fetal health.', bg: '#FFE5EC', keywords: 'blood sugar diabetes pregnancy' },
+            { id: 'placenta_previa', title: 'Placenta Previa', desc: 'Placenta sits low over part or all of the cervix.', bg: '#FFE5EC', keywords: 'low placenta bleeding' },
+            { id: 'ectopic_pregnancy', title: 'Ectopic Pregnancy', desc: 'Fertilized egg implants outside the uterus, most often in a Fallopian tube.', bg: '#FFE5EC', keywords: 'tubal pregnancy emergency' },
+            { id: 'placental_abruption', title: 'Placental Abruption', desc: 'Placenta separates early from the uterine wall before birth.', bg: '#FFE5EC', keywords: 'placenta separation bleeding' },
+            { id: 'hyperemesis', title: 'Hyperemesis (Severe Nausea)', desc: 'Severe, persistent vomiting and dehydration during pregnancy.', bg: '#FFE5EC', keywords: 'morning sickness vomiting' },
+            { id: 'actively_losing_pregnancy', title: 'Actively Losing a Pregnancy', desc: 'Active miscarriage bleeding and cramping as the uterus empties.', bg: '#FFE5EC', keywords: 'miscarriage loss bleeding' },
+            { id: 'pregnancy_loss', title: 'Pregnancy Loss', desc: 'Overview of miscarriage and physical changes during pregnancy loss.', bg: '#FFFFFF', keywords: 'miscarriage loss' },
+            { id: 'after_pregnancy_loss', title: 'After a Pregnancy Loss', desc: 'Physical healing and hormone recovery following a miscarriage or loss.', bg: '#FFFFFF', keywords: 'miscarriage recovery' },
+            { id: 'pregnancy_after_loss', title: 'Pregnancy After Loss', desc: 'Conceiving and navigating a new pregnancy following a previous loss.', bg: '#FFFFFF', keywords: 'rainbow baby miscarriage' }
+          ]
+        },
+        {
+          id: 'birth_complications',
+          label: 'Birth Complications',
+          subtitle: 'Complications During Labor & Delivery:',
+          items: [
+            { id: 'breech_birth', title: 'Breech Position', desc: 'Baby is positioned feet-first or bottom-first instead of head-down.', bg: '#FFE5EC', keywords: 'breech feet birth' },
+            { id: 'shoulder_dystocia', title: 'Shoulder Dystocia', desc: 'Baby’s shoulder becomes caught behind the pelvic bone during delivery.', bg: '#FFE5EC', keywords: 'shoulder stuck labor' },
+            { id: 'obstructed_labor', title: 'Obstructed / Prolonged Labor', desc: 'Slow or blocked labor progress through the birth canal.', bg: '#FFE5EC', keywords: 'prolonged labor obstructed' },
+            { id: 'postpartum_hemorrhage', title: 'Postpartum Hemorrhage', desc: 'Heavy bleeding after childbirth requiring rapid medical care.', bg: '#FFE5EC', keywords: 'pph heavy bleeding after birth' },
+            { id: 'still_birth', title: 'Stillbirth', desc: 'Loss of a baby at or after 20 weeks of pregnancy before or during delivery.', bg: '#FFFFFF', keywords: 'stillbirth loss delivery' }
+          ]
+        }
+      ]
+    };
+
+    let isCondProcSplitDrawerOpen = true;
+    let activeCondProcModeTab = 'procedures'; // Default open at rest: "Exams, Procedures, & Surgeries"
+    let activeCondProcTopicByTab = {
+      procedures: 'routine_exams',
+      conditions: 'infections_stis'
+    };
+    let condProcSearchQuery = '';
+    const openCondProcSubDropdowns = {
+      cond_iuds_group: false,
+      cond_arm_implants_group: false
+    };
+    const expandedCondProcInfoCards = {};
+
+    function toggleConditionsProceduresSplitDrawerOpen(forceState, ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      isCondProcSplitDrawerOpen =
+        typeof forceState === 'boolean' ? forceState : !isCondProcSplitDrawerOpen;
+      const body = document.getElementById('cond-proc-split-drawer-body');
+      const chev = document.getElementById('cond-proc-split-drawer-chevron');
+      if (body) body.classList.toggle('hidden', !isCondProcSplitDrawerOpen);
+      if (chev) chev.textContent = isCondProcSplitDrawerOpen ? '▲' : '▼';
+    }
+    window.toggleConditionsProceduresSplitDrawerOpen = toggleConditionsProceduresSplitDrawerOpen;
+
+    function selectCondProcModeTab(tabKey, ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      activeCondProcModeTab = tabKey === 'conditions' ? 'conditions' : 'procedures';
+      if (!isCondProcSplitDrawerOpen) {
+        toggleConditionsProceduresSplitDrawerOpen(true);
+      }
+      renderConditionsProceduresSplitPanel();
+    }
+    window.selectCondProcModeTab = selectCondProcModeTab;
+
+    function selectCondProcSplitTopic(topicId, ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      activeCondProcTopicByTab[activeCondProcModeTab] = topicId;
+      if (!isCondProcSplitDrawerOpen) {
+        toggleConditionsProceduresSplitDrawerOpen(true);
+      }
+      renderConditionsProceduresSplitPanel();
+    }
+    window.selectCondProcSplitTopic = selectCondProcSplitTopic;
+
+    function toggleCondProcSubDropdown(itemId, ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      openCondProcSubDropdowns[itemId] = !openCondProcSubDropdowns[itemId];
+      renderConditionsProceduresSplitPanel();
+    }
+    window.toggleCondProcSubDropdown = toggleCondProcSubDropdown;
+
+    function toggleCondProcInfoCard(itemId, ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      expandedCondProcInfoCards[itemId] = !expandedCondProcInfoCards[itemId];
+      renderConditionsProceduresSplitPanel();
+    }
+    window.toggleCondProcInfoCard = toggleCondProcInfoCard;
+
+    function handleCondProcSearchInput(val) {
+      condProcSearchQuery = String(val || '');
+      const inp = document.getElementById('cond-proc-search-input');
+      if (inp && inp.value !== condProcSearchQuery) inp.value = condProcSearchQuery;
+      const clrBtn = document.getElementById('cond-proc-search-clear-btn');
+      if (clrBtn) clrBtn.classList.toggle('hidden', !condProcSearchQuery.trim());
+      renderConditionsProceduresSplitPanel();
+    }
+    window.handleCondProcSearchInput = handleCondProcSearchInput;
+
+    function handleCondProcMiniAgeSlider(sliderVal) {
+      const pct = Math.max(0, Math.min(1, (Number(sliderVal) || 0) / 100));
+      const info = getAgeFromPercent(pct);
+      if (!isCondProcSplitDrawerOpen) {
+        toggleConditionsProceduresSplitDrawerOpen(true);
+      }
+      setAgeDialPercent(pct, { scrollCarousel: false, instant: true });
+      const lbl = document.getElementById('cond-proc-mini-age-label');
+      if (lbl) lbl.textContent = `${trMyBodyPhrase('Body Age')}: ${info.age}`;
+    }
+    window.handleCondProcMiniAgeSlider = handleCondProcMiniAgeSlider;
+
+    function renderConditionsProceduresSplitPanel() {
+      const leftNav = document.getElementById('cond-proc-left-topic-nav');
+      const rightStage = document.getElementById('cond-proc-right-stage-cards');
+      const splitGrid = document.getElementById('cond-proc-split-grid');
+      const searchResultsBox = document.getElementById('cond-proc-search-results');
+      const tabProcBtn = document.getElementById('cond-proc-tab-procedures');
+      const tabCondBtn = document.getElementById('cond-proc-tab-conditions');
+      if (!leftNav || !rightStage) return;
+
+      const activeIds = new Set(activeAgeFilters.map(f => f.id));
+
+      // Sync mini Body Age readout & slider
+      const ageInfo = getAgeFromPercent(currentAgePercent);
+      const miniLbl = document.getElementById('cond-proc-mini-age-label');
+      if (miniLbl) miniLbl.textContent = `${trMyBodyPhrase('Body Age')}: ${ageInfo.age}`;
+      const miniSlider = document.getElementById('cond-proc-mini-age-slider');
+      if (miniSlider && document.activeElement !== miniSlider) {
+        miniSlider.value = Math.round(currentAgePercent * 100);
+      }
+
+      // Sync Two-Piece Segmented Toggle visual state
+      const isProcTab = activeCondProcModeTab !== 'conditions';
+      if (tabProcBtn) {
+        tabProcBtn.textContent = trMyBodyPhrase('Exams, Procedures, & Surgeries');
+        tabProcBtn.className = `px-3 py-2 text-[11px] sm:text-xs font-extrabold text-center transition cursor-pointer select-none ${
+          isProcTab
+            ? 'bg-[#9F133A] text-white'
+            : 'bg-white text-[#9F133A] hover:bg-[#FFF0F6]'
+        }`;
+      }
+      if (tabCondBtn) {
+        tabCondBtn.textContent = trMyBodyPhrase('Conditions + Diseases');
+        tabCondBtn.className = `px-3 py-2 text-[11px] sm:text-xs font-extrabold text-center transition cursor-pointer select-none border-l-2 border-[#9F133A] ${
+          !isProcTab
+            ? 'bg-[#9F133A] text-white'
+            : 'bg-white text-[#9F133A] hover:bg-[#FFF0F6]'
+        }`;
+      }
+
+      const getTopicFlatItems = (tp) =>
+        Array.isArray(tp.sections) && tp.sections.length > 0
+          ? tp.sections.flatMap(sec => sec.items || [])
+          : (tp.items || []);
+
+      const renderCondProcItemCard = (it, extraMetaTag = '') => {
+        if (Array.isArray(it.subItems) && it.subItems.length > 0) {
+          const isSubOpen = !!openCondProcSubDropdowns[it.id];
+          const activeSubCount = it.subItems.filter(sub => activeIds.has(sub.id)).length;
+          const firstVideoSub = it.subItems.find(sub => isVideoCapableButton(sub));
+          const subButtonsHtml = isSubOpen
+            ? `
+              <div class="mt-2 pt-2 border-t border-[#F3C8DA] flex flex-col gap-1.5" onclick="event.stopPropagation()">
+                ${it.subItems.map(sub => {
+                  const isSubAct = activeIds.has(sub.id);
+                  const subHasVid = isVideoCapableButton(sub);
+                  return `
+                    <button
+                      type="button"
+                      onclick="toggleAgeFilterById('${sub.id}', event)"
+                      class="age-sketch-btn ${isSubAct ? 'active-age-btn' : ''} p-2 text-left flex flex-col justify-between gap-0.5 cursor-pointer transition"
+                      style="background-color: ${isSubAct ? '#FEACEC' : (sub.bg || '#FFF9FC')};"
+                    >
+                      <div class="w-full flex items-start justify-between gap-1.5">
+                        <span class="text-[11.5px] font-extrabold text-[#2B2235] leading-snug">
+                          ${trMyBodyPhrase(sub.title)}${isSubAct ? ' ✓' : ''}
+                        </span>
+                        <span class="inline-flex items-center gap-1.5 shrink-0">
+                          ${subHasVid ? renderMiniVideoPlayBadgeSVG(sub.id) : ''}
+                          <span class="text-xs font-black text-[#9F133A] shrink-0">${isSubAct ? '✓' : '+'}</span>
+                        </span>
+                      </div>
+                      ${sub.desc ? `<span class="text-[10px] font-semibold text-[#7A1030] leading-snug">${trMyBodyPhrase(sub.desc)}</span>` : ''}
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+            `
+            : '';
+
+          return `
+            <div
+              onclick="toggleCondProcSubDropdown('${it.id}', event)"
+              class="age-sketch-btn ${activeSubCount > 0 ? 'active-age-btn' : ''} p-2.5 text-left flex flex-col justify-between gap-1 cursor-pointer transition"
+              style="background-color: ${activeSubCount > 0 ? '#FFF0F6' : (isSubOpen ? '#FFF9FC' : (it.bg || '#FFFFFF'))}; ${isSubOpen || activeSubCount > 0 ? 'border-color:#9F133A;' : ''}"
+            >
+              <div class="w-full flex items-start justify-between gap-1.5">
+                <span class="text-xs font-extrabold text-[#2B2235] leading-snug">
+                  ${trMyBodyPhrase(it.title)}${activeSubCount > 0 ? ` (${activeSubCount})` : ''}
+                </span>
+                <span class="inline-flex items-center gap-1.5 shrink-0">
+                  ${firstVideoSub ? renderMiniVideoPlayBadgeSVG(firstVideoSub.id) : ''}
+                  <span class="text-xs font-black text-[#9F133A] shrink-0">${isSubOpen ? '▾' : '▸'}</span>
+                </span>
+              </div>
+              ${it.desc ? `<span class="text-[10.5px] font-semibold text-[#7A1030] leading-snug">${trMyBodyPhrase(it.desc)}</span>` : ''}
+              ${subButtonsHtml}
+            </div>
+          `;
+        }
+
+        if (it.isInfoOnly) {
+          const isExp = !!expandedCondProcInfoCards[it.id];
+          return `
+            <button
+              type="button"
+              onclick="toggleCondProcInfoCard('${it.id}', event)"
+              class="age-sketch-btn p-2.5 text-left flex flex-col justify-between gap-1 cursor-pointer transition"
+              style="background-color: ${isExp ? '#FFF0F6' : (it.bg || '#FFFFFF')}; ${isExp ? 'border-color:#9F133A;' : ''}"
+            >
+              <div class="w-full flex items-start justify-between gap-1.5">
+                <span class="text-xs font-extrabold text-[#2B2235] leading-snug">${trMyBodyPhrase(it.title)}</span>
+                <span class="inline-flex items-center gap-1 shrink-0">
+                  ${it.ageBadge ? `<span class="px-1.5 py-0.5 rounded-full bg-white/90 border border-[#EBD6E3] text-[9px] font-extrabold text-[#9F133A] whitespace-nowrap">${trMyBodyPhrase(it.ageBadge)}</span>` : ''}
+                  ${extraMetaTag ? `<span class="px-1.5 py-0.5 rounded-full bg-[#FFF0F6] border border-[#FEACEC] text-[9px] font-extrabold text-[#9F133A] whitespace-nowrap">${extraMetaTag}</span>` : ''}
+                  <span class="text-[11px] font-black text-[#9F133A]">${isExp ? '▾' : '▸'}</span>
+                </span>
+              </div>
+              ${it.desc ? `<span class="text-[10.5px] font-semibold text-[#7A1030] leading-snug">${trMyBodyPhrase(it.desc)}</span>` : ''}
+              ${
+                isExp
+                  ? `<div class="mt-1 pt-1.5 border-t border-[#F3C8DA] text-[10px] font-bold text-[#6E5D78]">
+                       ${trMyBodyPhrase('Interactive anatomy map view for this topic is coming soon.')}
+                     </div>`
+                  : ''
+              }
+            </button>
+          `;
+        }
+
+        const isAct = activeIds.has(it.id);
+        const hasVid = isVideoCapableButton(it);
+        return `
+          <button
+            type="button"
+            onclick="toggleAgeFilterById('${it.id}', event)"
+            class="age-sketch-btn ${isAct ? 'active-age-btn' : ''} p-2.5 text-left flex flex-col justify-between gap-1 cursor-pointer transition"
+            style="background-color: ${isAct ? '#FEACEC' : (it.bg || '#FFFFFF')};"
+          >
+            <div class="w-full flex items-start justify-between gap-1.5">
+              <span class="text-xs font-extrabold text-[#2B2235] leading-snug">
+                ${trMyBodyPhrase(it.title)}${isAct ? ' ✓' : ''}
+              </span>
+              <span class="inline-flex items-center gap-1.5 shrink-0">
+                ${it.ageBadge ? `<span class="px-1.5 py-0.5 rounded-full bg-white/90 border border-[#EBD6E3] text-[9px] font-extrabold text-[#9F133A] whitespace-nowrap">${trMyBodyPhrase(it.ageBadge)}</span>` : ''}
+                ${extraMetaTag ? `<span class="px-1.5 py-0.5 rounded-full bg-[#FFF0F6] border border-[#FEACEC] text-[9px] font-extrabold text-[#9F133A] whitespace-nowrap">${extraMetaTag}</span>` : ''}
+                ${hasVid ? renderMiniVideoPlayBadgeSVG(it.id) : ''}
+                <span class="text-xs font-black text-[#9F133A] shrink-0">${isAct ? '✓' : '+'}</span>
+              </span>
+            </div>
+            ${it.desc ? `<span class="text-[10.5px] font-semibold text-[#7A1030] leading-snug">${trMyBodyPhrase(it.desc)}</span>` : ''}
+          </button>
+        `;
+      };
+
+      // Live Search Mode: search across BOTH "Exams, Procedures, & Surgeries" AND "Conditions + Diseases" at once!
+      const q = condProcSearchQuery.trim().toLowerCase();
+      if (q && searchResultsBox && splitGrid) {
+        const matches = [];
+        const collectMatches = (tabName, tabLabel) => {
+          (CONDITIONS_PROCEDURES_CATALOG[tabName] || []).forEach(tp => {
+            getTopicFlatItems(tp).forEach(it => {
+              const hay = [
+                it.title,
+                trMyBodyPhrase(it.title),
+                it.desc || '',
+                it.keywords || '',
+                tp.label || '',
+                ...(Array.isArray(it.subItems) ? it.subItems.map(s => `${s.title} ${s.desc || ''}`) : [])
+              ].join(' ').toLowerCase();
+              if (hay.includes(q)) {
+                matches.push({ item: it, tabLabel });
+              }
+            });
+          });
+        };
+        collectMatches('procedures', trMyBodyPhrase('Procedure'));
+        collectMatches('conditions', trMyBodyPhrase('Condition'));
+
+        splitGrid.classList.add('hidden');
+        searchResultsBox.classList.remove('hidden');
+        if (matches.length === 0) {
+          searchResultsBox.innerHTML = `
+            <div class="p-4 rounded-xl border border-dashed border-[#EBD6E3] bg-white text-center text-xs font-bold text-[#6E5D78]">
+              ${trMyBodyPhrase('No matching exams, procedures, or conditions found. Try another term.')}
+            </div>
+          `;
+        } else {
+          searchResultsBox.innerHTML = `
+            <div class="text-[11px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1">
+              ${trMyBodyPhrase('Search Results')} (${matches.length})
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 items-start">
+              ${matches.map(m => renderCondProcItemCard(m.item, m.tabLabel)).join('')}
+            </div>
+          `;
+        }
+        return;
+      }
+
+      if (searchResultsBox) searchResultsBox.classList.add('hidden');
+      if (splitGrid) splitGrid.classList.remove('hidden');
+
+      const topics = CONDITIONS_PROCEDURES_CATALOG[activeCondProcModeTab] || CONDITIONS_PROCEDURES_CATALOG.procedures;
+      const curTopic =
+        topics.find(t => t.id === activeCondProcTopicByTab[activeCondProcModeTab]) || topics[0];
+
+      const stageContentHtml =
+        Array.isArray(curTopic.sections) && curTopic.sections.length > 0
+          ? curTopic.sections.map((sec, sIdx) => `
+              <div class="${sIdx > 0 ? 'mt-3 pt-1' : ''}">
+                <div class="text-[11px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1 mb-2">
+                  ${trMyBodyPhrase(sec.title)}
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 items-start">
+                  ${(sec.items || []).map(it => renderCondProcItemCard(it)).join('')}
+                </div>
+              </div>
+            `).join('')
+          : `
+              <div class="text-[11px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1">
+                ${trMyBodyPhrase(curTopic.subtitle)}
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 items-start">
+                ${(curTopic.items || []).map(it => renderCondProcItemCard(it)).join('')}
+              </div>
+            `;
+
+      // Render Left Topic Nav (with inline mobile accordion directly below pressed button on <768px!)
+      leftNav.innerHTML = topics.map(tp => {
+        const isCurrent = tp.id === curTopic.id;
+        const activeCount = getTopicFlatItems(tp).reduce((acc, it) => {
+          if (Array.isArray(it.subItems) && it.subItems.length > 0) {
+            return acc + it.subItems.filter(sub => activeIds.has(sub.id)).length;
+          }
+          return acc + (activeIds.has(it.id) ? 1 : 0);
+        }, 0);
+        return `
+          <button
+            type="button"
+            onclick="selectCondProcSplitTopic('${tp.id}', event)"
+            class="w-full px-3 py-1.5 rounded-xl text-xs font-extrabold text-left flex items-center justify-between gap-2 transition cursor-pointer select-none ${
+              isCurrent
+                ? 'bg-[#9F133A] text-white shadow-xs'
+                : 'bg-white hover:bg-[#FFF0F6] text-[#2B2235] border border-[#EBD6E3]'
+            }"
+          >
+            <span class="leading-snug">${trMyBodyPhrase(tp.label)}</span>
+            <span class="inline-flex items-center gap-1 shrink-0">
+              ${
+                activeCount > 0
+                  ? `<span class="px-1.5 py-0.2 rounded-full ${
+                      isCurrent ? 'bg-white text-[#9F133A]' : 'bg-[#9F133A] text-white'
+                    } text-[9.5px] font-black">${activeCount}</span>`
+                  : ''
+              }
+              <span class="text-[11px]">${isCurrent ? '▾' : '▸'}</span>
+            </span>
+          </button>
+          ${isCurrent ? `<div class="nat-cycles-mobile-inline-stage cond-proc-mobile-inline-stage">${stageContentHtml}</div>` : ''}
+        `;
+      }).join('');
+
+      rightStage.innerHTML = stageContentHtml;
+    }
+    window.renderConditionsProceduresSplitPanel = renderConditionsProceduresSplitPanel;
+
     function renderAgeCarouselColumns() {
       if (typeof renderNaturalCyclesSplitPanel === 'function') {
         renderNaturalCyclesSplitPanel();
+      }
+      if (typeof renderConditionsProceduresSplitPanel === 'function') {
+        renderConditionsProceduresSplitPanel();
       }
       const colsContainer = document.getElementById('age-carousel-columns');
       if (!colsContainer) return;

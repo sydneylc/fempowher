@@ -43,7 +43,7 @@ const TOOL_SIDE_SUBTITLES = {
   speculum: 'Inside Pelvic Cross-Section: Speculum Opening the Vaginal Canal',
   tenaculum: 'Inside Pelvic Cross-Section: Tenaculum Holding the Cervix',
   uterine_sound: 'Inside Pelvic Cross-Section: Uterine Sound Measuring Depth',
-  insertion_tube: 'Inside Pelvic Cross-Section: Insertion Tube Entering the Uterus',
+  insertion_tube: 'Inside Pelvic Cross-Section: IUD Insertion Tube Entering the Uterus',
   iud_device: 'Inside Pelvic Cross-Section: IUD Positioned Inside the Uterus',
   medical_scissors: 'Inside Pelvic Cross-Section: Trimming Strings Below the Cervix'
 };
@@ -78,9 +78,10 @@ export function ClinicianBetweenLegsView({
   const openT = isSpec ? easeInOut((p - 0.45) / 0.55) : 0.92;
   const toolActT = isSpec ? 0 : easeInOut(p);
 
-  // Width scaling by speculum size (Pederson narrow, Graves wider, Huffman extra-narrow)
-  const bladeHalfW = speculumSize === 'pederson' ? 11.5 : speculumSize === 'huffman' ? 9.2 : 14.8;
-  const bladeSep = 4.5 + openT * (speculumSize === 'huffman' ? 11.5 : speculumSize === 'pederson' ? 14.5 : 17.5);
+  // Width scaling by speculum size (Pederson & Long Pederson narrow, Graves wider, Huffman extra-narrow)
+  const isPedersonLike = speculumSize === 'pederson' || speculumSize === 'long_pederson';
+  const bladeHalfW = isPedersonLike ? 11.5 : speculumSize === 'huffman' ? 9.2 : 14.8;
+  const bladeSep = 4.5 + openT * (speculumSize === 'huffman' ? 11.5 : isPedersonLike ? 14.5 : 17.5);
 
   // Vulva dilation opens naturally as speculum enters & opens
   const dilationPct = Math.round(enterT * 38 + openT * 52);
@@ -119,9 +120,15 @@ export function ClinicianBetweenLegsView({
       const tipY = vy + 1 + (1 - toolActT) * 32;
       secondaryToolSvg = `
         <g opacity="${(0.35 + toolActT * 0.65).toFixed(2)}">
-          <path d="M ${vx - 6} ${tipY + 42} L ${vx - 2.5} ${tipY - 2} Q ${vx} ${tipY - 5.5} ${vx + 1} ${tipY - 3}" fill="none" stroke="#475569" stroke-width="2.1" stroke-linecap="round" />
-          <path d="M ${vx + 6} ${tipY + 42} L ${vx + 2.5} ${tipY - 2} Q ${vx} ${tipY - 5.5} ${vx - 1} ${tipY - 3}" fill="none" stroke="#64748B" stroke-width="2.1" stroke-linecap="round" />
-          <circle cx="${vx}" cy="${tipY + 18}" r="2.2" fill="#E2E8F0" stroke="#2B2235" stroke-width="1" />
+          <!-- Slender Schroeder upper prongs curving sharply inward into opposing single-tooth tips -->
+          <path d="M ${vx - 1.4} ${tipY + 15} L ${vx - 3.6} ${tipY - 1.5} C ${vx - 3.8} ${tipY - 3.2}, ${vx - 2.6} ${tipY - 4.0}, ${vx - 0.6} ${tipY - 2.8}" fill="none" stroke="#2B2235" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M ${vx + 1.4} ${tipY + 15} L ${vx + 3.6} ${tipY - 1.5} C ${vx + 3.8} ${tipY - 3.2}, ${vx + 2.6} ${tipY - 4.0}, ${vx + 0.6} ${tipY - 2.8}" fill="none" stroke="#475569" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" />
+          <!-- Flush flat rectangular box-lock joint (zero circle!) -->
+          <rect x="${vx - 2.3}" y="${tipY + 14.5}" width="4.6" height="6.8" rx="0.8" fill="#E2E8F0" stroke="#2B2235" stroke-width="1.05" />
+          <!-- Slender flaring lower shanks + serrated ratchet -->
+          <line x1="${vx - 1.4}" y1="${tipY + 21}" x2="${vx - 6.5}" y2="${tipY + 42}" stroke="#475569" stroke-width="1.75" stroke-linecap="round" />
+          <line x1="${vx + 1.4}" y1="${tipY + 21}" x2="${vx + 6.5}" y2="${tipY + 42}" stroke="#64748B" stroke-width="1.75" stroke-linecap="round" />
+          <rect x="${vx - 5.5}" y="${tipY + 38.5}" width="11" height="2.2" rx="0.6" fill="#CBD5E1" stroke="#2B2235" stroke-width="0.8" />
         </g>
       `;
     } else if (toolId === 'uterine_sound') {
@@ -476,9 +483,17 @@ export function SideAnatomyCrossSectionView({
   const openT = isSpec ? easeInOut((p - 0.45) / 0.55) : 0.88;
   const toolActT = isSpec ? 0 : easeInOut(p);
 
-  // Speculum geometry in sagittal view: Huffman is thinner (not stubby), Pederson narrow, Graves fuller duckbill
-  const bladeLen = speculumSize === 'huffman' ? 92 : speculumSize === 'pederson' ? 98 : 102;
-  const bladeThick = speculumSize === 'graves' ? 9.5 : speculumSize === 'pederson' ? 7.0 : 5.4;
+  // Speculum geometry in sagittal view: Huffman thinner, Pederson narrow, Long Pederson longer & narrow, Graves wider curved
+  const isPedersonLike = speculumSize === 'pederson' || speculumSize === 'long_pederson';
+  const bladeLen =
+    speculumSize === 'huffman'
+      ? 92
+      : speculumSize === 'pederson'
+        ? 98
+        : speculumSize === 'long_pederson'
+          ? 109
+          : 102;
+  const bladeThick = speculumSize === 'graves' ? 9.5 : isPedersonLike ? 7.0 : 5.4;
   const slideOffsetX = (1 - enterT) * 90;
   const slideOffsetY = (1 - enterT) * 20;
 
@@ -488,8 +503,8 @@ export function SideAnatomyCrossSectionView({
 
   // Exact SVG-coordinate rotation angles (SVG Y-down: +deg swings leftward blade UP, -deg swings it DOWN)
   const baseDeg = 6;
-  const upperOpenDeg = openT * (speculumSize === 'huffman' ? 7.5 : speculumSize === 'pederson' ? 9.5 : 11.5);
-  const lowerOpenDeg = -openT * (speculumSize === 'huffman' ? 6.5 : speculumSize === 'pederson' ? 8.5 : 10.5);
+  const upperOpenDeg = openT * (speculumSize === 'huffman' ? 7.5 : isPedersonLike ? 9.5 : 11.5);
+  const lowerOpenDeg = -openT * (speculumSize === 'huffman' ? 6.5 : isPedersonLike ? 8.5 : 10.5);
 
   // Compute exact outer-edge envelope of BOTH speculum blades inside the canal (when enterT > 0.2)
   // so the elastic Vaginal Canal stretches wide around the blades and NEITHER bill ever leaves the canal!
@@ -535,11 +550,53 @@ export function SideAnatomyCrossSectionView({
       return h(
         'g',
         { transform: `translate(${adv.toFixed(1)}, ${(adv * 0.2).toFixed(1)})` },
-        h('line', { x1: 314, y1: 162, x2: 472, y2: 190, stroke: '#475569', strokeWidth: 3.2, strokeLinecap: 'round' }),
-        h('line', { x1: 314, y1: 168, x2: 472, y2: 198, stroke: '#64748B', strokeWidth: 3.0, strokeLinecap: 'round' }),
-        h('path', { d: 'M 316 162 Q 308 159 306 164', fill: 'none', stroke: '#2B2235', strokeWidth: 2.2, strokeLinecap: 'round' }),
-        h('circle', { cx: 484, cy: 192, r: 9, fill: 'none', stroke: '#475569', strokeWidth: 2.4 }),
-        h('circle', { cx: 482, cy: 206, r: 9, fill: 'none', stroke: '#475569', strokeWidth: 2.4 })
+        // Upper slender Schroeder prongs with sharply inward-curved opposing single-tooth tips holding cervix
+        h('path', {
+          d: 'M 382 174 L 314 159 C 309 158, 307 160.5, 310.5 164',
+          fill: 'none',
+          stroke: '#2B2235',
+          strokeWidth: 2.3,
+          strokeLinecap: 'round',
+          strokeLinejoin: 'round'
+        }),
+        h('path', {
+          d: 'M 382 178 L 313 167 C 308.5 166.5, 307 164, 310.5 162.5',
+          fill: 'none',
+          stroke: '#475569',
+          strokeWidth: 2.2,
+          strokeLinecap: 'round',
+          strokeLinejoin: 'round'
+        }),
+        // Sleek flush flat rectangular box-lock joint (zero circle!)
+        h('rect', {
+          x: 378,
+          y: 171.5,
+          width: 18,
+          height: 8.5,
+          rx: 1.4,
+          transform: 'rotate(11 387 175.7)',
+          fill: '#E2E8F0',
+          stroke: '#2B2235',
+          strokeWidth: 1.4
+        }),
+        // Long slender tapering lower shanks flaring to ratchet + outward finger rings
+        h('line', { x1: 394, y1: 175, x2: 472, y2: 185, stroke: '#475569', strokeWidth: 2.5, strokeLinecap: 'round' }),
+        h('line', { x1: 394, y1: 179, x2: 470, y2: 201, stroke: '#64748B', strokeWidth: 2.5, strokeLinecap: 'round' }),
+        // Serrated ratchet catch between shanks
+        h('rect', {
+          x: 461,
+          y: 187.5,
+          width: 5,
+          height: 11.5,
+          rx: 1,
+          transform: 'rotate(10 463.5 193)',
+          fill: '#CBD5E1',
+          stroke: '#2B2235',
+          strokeWidth: 1.1
+        }),
+        // Outward surgical finger rings
+        h('ellipse', { cx: 484, cy: 183, rx: 9.5, ry: 7.5, transform: 'rotate(10 484 183)', fill: 'none', stroke: '#2B2235', strokeWidth: 2.3 }),
+        h('ellipse', { cx: 481, cy: 205, rx: 9.5, ry: 7.5, transform: 'rotate(10 481 205)', fill: 'none', stroke: '#2B2235', strokeWidth: 2.3 })
       );
     }
     if (toolId === 'uterine_sound') {
@@ -659,9 +716,11 @@ export function SideAnatomyCrossSectionView({
           { className: 'px-2.5 py-0.5 rounded-full text-[10px] font-extrabold bg-[#FFF0F6] text-[#9F133A] border border-[#FEACEC]' },
           speculumSize === 'pederson'
             ? 'Pederson (Flat & Narrow)'
-            : speculumSize === 'huffman'
-              ? 'Huffman / Pediatric'
-              : 'Graves (Curved Duckbill)'
+            : speculumSize === 'long_pederson'
+              ? 'Long Pederson (Narrow & Long)'
+              : speculumSize === 'huffman'
+                ? 'Huffman / Pediatric'
+                : 'Graves (Wider & Curved)'
         ),
         h(
           'button',

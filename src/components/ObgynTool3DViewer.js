@@ -85,6 +85,11 @@ function makeDefaultQuat(toolId) {
     const qx = quatFromAxisAngle(1, 0, 0, 0.14);
     return quatNormalize(quatMultiply(qx, quatMultiply(qy, qz)));
   }
+  if (toolId === 'tenaculum') {
+    const qy = quatFromAxisAngle(0, 1, 0, -0.24);
+    const qx = quatFromAxisAngle(1, 0, 0, 0.08);
+    return quatNormalize(quatMultiply(qx, qy));
+  }
   const qy = quatFromAxisAngle(0, 1, 0, -0.40);
   const qx = quatFromAxisAngle(1, 0, 0, 0.16);
   return quatNormalize(quatMultiply(qx, qy));
@@ -376,17 +381,20 @@ function buildToolMesh(toolId, opts = {}) {
 
     // Realistic sleek medical speculum proportions:
     // Straight longitudinal bills that nest 100% FLUSH together when closed for smooth insertion!
-    // - Huffman / Pediatric: nearly full length, extra-slender flat-ish bills with rounded tips
+    // - Huffman / Pediatric: extra-slender shorter flat bills with rounded tips
     // - Pederson: flat, narrow sleek bills with rounded tips
-    // - Graves: slightly wider, gently cupped duckbill bills with smooth rounded tips
+    // - Long Pederson: same flat, narrow sleek blades as Pederson, extended in length
+    // - Graves: wider, curved blades with smooth rounded tips
     const dims =
       sizeId === 'pederson'
-        ? { length: 2.12, waistHalfW: 0.21, bulbHalfW: 0.23, archDepth: 0.055, bellyCurve: 0 }
-        : sizeId === 'huffman'
-          ? { length: 1.98, waistHalfW: 0.145, bulbHalfW: 0.16, archDepth: 0.045, bellyCurve: 0 }
-          : { length: 2.16, waistHalfW: 0.28, bulbHalfW: 0.33, archDepth: 0.095, bellyCurve: 0 };
+        ? { length: 2.12, waistHalfW: 0.21, bulbHalfW: 0.23, archDepth: 0.055, bellyCurve: 0, cxOff: 0.34 }
+        : sizeId === 'long_pederson'
+          ? { length: 2.62, waistHalfW: 0.21, bulbHalfW: 0.23, archDepth: 0.055, bellyCurve: 0, cxOff: 0.56 }
+          : sizeId === 'huffman'
+            ? { length: 1.98, waistHalfW: 0.145, bulbHalfW: 0.16, archDepth: 0.045, bellyCurve: 0, cxOff: 0.32 }
+            : { length: 2.16, waistHalfW: 0.28, bulbHalfW: 0.33, archDepth: 0.095, bellyCurve: 0, cxOff: 0.34 };
 
-    const cxOff = 0.34;
+    const cxOff = dims.cxOff;
     const cyOff = 0.22;
 
     const steelBright = '#E6ECF3';
@@ -464,20 +472,85 @@ function buildToolMesh(toolId, opts = {}) {
   }
 
   if (toolId === 'tenaculum') {
-    const steel = '#DCE4EE';
-    const steelDark = '#B5C0CE';
-    addSmoothCylinder(mb, [-0.42, -1.28, -0.05], [0.0, 0.08, -0.04], 0.055, 0.048, 16, steel);
-    addSmoothCylinder(mb, [0.0, 0.08, -0.04], [0.22, 1.32, -0.03], 0.048, 0.032, 16, steel);
-    addSmoothCylinder(mb, [0.22, 1.32, -0.03], [0.04, 1.52, -0.02], 0.032, 0.018, 14, '#475569');
+    // Sleek Schroeder single-tooth tenaculum forceps:
+    // - Flush flat rectangular box-lock joint (ZERO circular pivot or screw!)
+    // - Long slender tapering shafts
+    // - Sharply bent inward-curving opposing single-tooth pointed tips
+    // - Interlocking serrated ratchet catch + outward surgical finger rings
+    const steelBright = '#E6ECF3';
+    const steelMid = '#CBD5E1';
+    const steelTip = '#94A3B8';
 
-    addSmoothCylinder(mb, [0.42, -1.28, 0.05], [0.0, 0.08, 0.04], 0.055, 0.048, 16, steelDark);
-    addSmoothCylinder(mb, [0.0, 0.08, 0.04], [-0.22, 1.32, 0.03], 0.048, 0.032, 16, steelDark);
-    addSmoothCylinder(mb, [-0.22, 1.32, 0.03], [-0.04, 1.52, 0.02], 0.032, 0.018, 14, '#475569');
+    // 1. Sleek flush rectangular box-lock joint where both halves cross cleanly
+    addRoundedBox(mb, 0, 0.28, 0, 0.165, 0.36, 0.072, steelBright);
+    // Subtle diagonal transition shoulders where upper prongs & lower shanks emerge flush from box-lock
+    addSmoothCylinder(mb, [-0.045, 0.43, -0.012], [-0.072, 0.56, -0.008], 0.040, 0.036, 16, steelBright, { capA: false, capB: false });
+    addSmoothCylinder(mb, [0.045, 0.43, 0.012], [0.072, 0.56, 0.008], 0.040, 0.036, 16, steelMid, { capA: false, capB: false });
+    addSmoothCylinder(mb, [-0.048, 0.13, 0.012], [-0.088, -0.06, 0.008], 0.042, 0.038, 16, steelMid, { capA: false, capB: false });
+    addSmoothCylinder(mb, [0.048, 0.13, -0.012], [0.088, -0.06, -0.008], 0.042, 0.038, 16, steelBright, { capA: false, capB: false });
 
-    addSmoothCylinder(mb, [0, 0.08, -0.10], [0, 0.08, 0.10], 0.09, 0.09, 18, '#EDF2F7');
-    addRoundedBox(mb, 0, -1.02, 0, 0.68, 0.08, 0.07, steelDark);
-    addSmoothTorus(mb, -0.48, -1.50, -0.04, 0.25, 0.055, 24, 12, 'xy', steel);
-    addSmoothTorus(mb, 0.48, -1.50, 0.04, 0.25, 0.055, 24, 12, 'xy', steelDark);
+    // 2. Slender upper jaws rising from box-lock, making a crisp rounded bend inward into opposing tapered single-tooth points
+    const buildUpperProng = (sideSign, shaftColor) => {
+      const s = sideSign;
+      const zOff = sideSign < 0 ? -0.006 : 0.006;
+      const pts = [
+        { p: [s * 0.072, 0.56, zOff], r: 0.036, col: shaftColor },
+        { p: [s * 0.125, 0.86, zOff], r: 0.033, col: shaftColor },
+        { p: [s * 0.175, 1.16, zOff], r: 0.030, col: shaftColor },
+        { p: [s * 0.215, 1.41, zOff], r: 0.027, col: shaftColor },
+        // Crisp rounded 90-degree elbow bend into curved inward single-tooth beak
+        { p: [s * 0.228, 1.50, zOff], r: 0.025, col: shaftColor },
+        { p: [s * 0.215, 1.568, zOff], r: 0.023, col: steelTip },
+        { p: [s * 0.172, 1.608, zOff], r: 0.020, col: steelTip },
+        { p: [s * 0.112, 1.602, zOff], r: 0.016, col: steelTip },
+        { p: [s * 0.056, 1.568, zOff], r: 0.011, col: '#64748B' },
+        { p: [s * 0.018, 1.535, zOff], r: 0.004, col: '#475569' }
+      ];
+      for (let i = 0; i < pts.length - 1; i++) {
+        addSmoothCylinder(mb, pts[i].p, pts[i + 1].p, pts[i].r, pts[i + 1].r, 16, pts[i + 1].col, {
+          capA: false,
+          capB: i === pts.length - 2
+        });
+      }
+    };
+    buildUpperProng(-1, steelBright);
+    buildUpperProng(1, steelMid);
+
+    // 3. Long slender straight-tapering lower shanks flaring to the ratchet & finger rings
+    const buildLowerShank = (sideSign, shaftColor) => {
+      const s = sideSign;
+      const zOff = sideSign < 0 ? 0.006 : -0.006;
+      const pts = [
+        { p: [s * 0.088, -0.06, zOff], r: 0.038 },
+        { p: [s * 0.152, -0.44, zOff], r: 0.036 },
+        { p: [s * 0.215, -0.82, zOff], r: 0.035 },
+        { p: [s * 0.278, -1.16, zOff], r: 0.035 },
+        // Curved neck smoothly flowing outward into the surgical finger ring
+        { p: [s * 0.325, -1.24, zOff], r: 0.036 },
+        { p: [s * 0.405, -1.28, zOff], r: 0.036 }
+      ];
+      for (let i = 0; i < pts.length - 1; i++) {
+        addSmoothCylinder(mb, pts[i].p, pts[i + 1].p, pts[i].r, pts[i + 1].r, 16, shaftColor, {
+          capA: false,
+          capB: false
+        });
+      }
+      // Smooth outward surgical finger ring
+      addSmoothTorus(mb, s * 0.56, -1.42, zOff, 0.215, 0.038, 28, 14, 'xy', shaftColor);
+    };
+    buildLowerShank(-1, steelMid);
+    buildLowerShank(1, steelBright);
+
+    // 4. Interlocking serrated ratchet catch right between lower shanks above the finger rings
+    addRoundedBox(mb, -0.145, -1.18, 0.014, 0.25, 0.056, 0.036, steelMid);
+    addRoundedBox(mb, 0.145, -1.18, -0.014, 0.25, 0.056, 0.036, steelBright);
+    // Tiny stepped locking teeth along the ratchet bars
+    [-0.19, -0.13, -0.07].forEach((tx) => {
+      addRoundedBox(mb, tx, -1.15, 0.014, 0.022, 0.036, 0.042, '#94A3B8');
+    });
+    [0.07, 0.13, 0.19].forEach((tx) => {
+      addRoundedBox(mb, tx, -1.21, -0.014, 0.022, 0.036, 0.042, '#94A3B8');
+    });
     return mb;
   }
 
@@ -780,7 +853,14 @@ export default function ObgynTool3DViewer({
     const aspect = cssW / cssH;
     const proj = makePerspectiveMat4((34 * Math.PI) / 180, aspect, 0.2, 40.0);
     const model = quatToMat4(quatRef.current);
-    const camDist = toolId === 'speculum' ? 5.65 : 5.45;
+    const camDist =
+      toolId === 'speculum'
+        ? speculumSize === 'long_pederson'
+          ? 6.08
+          : 5.65
+        : toolId === 'tenaculum'
+          ? 5.85
+          : 5.45;
 
     gl.uniformMatrix4fv(st.uProj, false, proj);
     gl.uniformMatrix4fv(st.uModel, false, model);
@@ -961,9 +1041,10 @@ export default function ObgynTool3DViewer({
           { className: 'space-y-1.5 pt-1 border-t border-[#F3E6EE]' },
           h(
             'div',
-            { className: 'flex items-center justify-between gap-1' },
+            { className: 'grid grid-cols-2 gap-1' },
             [
               { id: 'pederson', label: 'Pederson' },
+              { id: 'long_pederson', label: 'Long Pederson' },
               { id: 'graves', label: 'Graves' },
               { id: 'huffman', label: 'Huffman' }
             ].map((sz) =>
@@ -973,7 +1054,7 @@ export default function ObgynTool3DViewer({
                   key: sz.id,
                   type: 'button',
                   onClick: () => onChangeSpeculumSize && onChangeSpeculumSize(sz.id),
-                  className: `flex-1 py-1 px-1.5 rounded-full text-[10px] font-extrabold border transition cursor-pointer ${
+                  className: `py-1 px-1.5 rounded-full text-[9.5px] font-extrabold border transition cursor-pointer truncate ${
                     speculumSize === sz.id
                       ? 'bg-[#9F133A] text-white border-[#9F133A]'
                       : 'bg-[#FFFBFD] text-[#4A3B52] border-[#E5DCE8] hover:border-[#CF366C]'

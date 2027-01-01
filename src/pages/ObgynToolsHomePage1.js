@@ -9,11 +9,11 @@
 
 import React, { useState, useMemo, useEffect } from 'https://esm.sh/react@18.3.1';
 import { renderSubpageBackButton } from './PregnancyHomePage.js?v=429';
-import ObgynTool3DViewer from '../components/ObgynTool3DViewer.js?v=511';
+import ObgynTool3DViewer from '../components/ObgynTool3DViewer.js?v=520';
 import {
   ClinicianBetweenLegsView,
   SideAnatomyCrossSectionView
-} from '../components/ObgynToolAnatomyViews.js?v=510';
+} from '../components/ObgynToolAnatomyViews.js?v=520';
 import {
   MY_VAGINA_STORAGE_KEY,
   loadSavedMyVaginaState,
@@ -27,19 +27,25 @@ const SPECULUM_SIZE_VARIANTS = [
     id: 'pederson',
     name: 'Pederson',
     tag: 'Flat & narrow',
-    desc: 'Features flat, narrow blades. Often used for patients who have not given birth, have a narrower vaginal canal, or experience pelvic floor tension.'
+    desc: 'Features flat, narrow blades. Helpful for someone with a narrower vaginal canal, which is completely normal, or when pelvic floor muscles feel tense.'
+  },
+  {
+    id: 'long_pederson',
+    name: 'Long Pederson',
+    tag: 'Narrow & longer',
+    desc: 'Features the same flat, narrow blades as a standard Pederson, with extra length to reach a deeper vaginal canal or higher cervix, which is completely normal.'
   },
   {
     id: 'graves',
     name: 'Graves',
     tag: 'Wider & curved',
-    desc: 'Features wider, curved ("duckbill") blades. Commonly used for patients who have given birth vaginally or when a broader view of the cervix is needed.'
+    desc: 'Features wider, curved blades. Helpful for someone with a larger or wider vaginal canal, which is completely normal, or when a broader view of the cervix is needed.'
   },
   {
     id: 'huffman',
     name: 'Huffman / Pediatric',
     tag: 'Extra-narrow & short',
-    desc: 'Extra-narrow, short blades designed for adolescents, pediatric exams, or patients with significant vaginal atrophy or stenosis.'
+    desc: 'Features extra-narrow, shorter blades. Helpful for someone with a smaller vaginal opening or narrower canal, which is completely normal, as well as adolescent or pediatric exams.'
   }
 ];
 
@@ -54,6 +60,18 @@ function renderSpeculumSizeWidgetIcon(sizeId) {
       h('path', { d: 'M7.5 11.2 C7 10, 9 9.2, 11.5 10 L30 16.2 L28.5 19.6 L9.5 13.4 C8 12.9, 7.7 12, 7.5 11.2 Z', fill: '#E2E8F0', stroke: '#2B2235', strokeWidth: '1.5', strokeLinejoin: 'round' }),
       h('line', { x1: '29.5', y1: '27', x2: '37', y2: '31.5', stroke: '#2B2235', strokeWidth: '1.7', strokeLinecap: 'round' }),
       h('circle', { cx: '33.2', cy: '29.2', r: '2.1', fill: '#CBD5E1', stroke: '#2B2235', strokeWidth: '1.2' })
+    );
+  }
+  if (sizeId === 'long_pederson') {
+    return h(
+      'svg',
+      { viewBox: '0 0 44 44', className: 'w-9 h-9 shrink-0', fill: 'none', xmlns: 'http://www.w3.org/2000/svg' },
+      h('path', { d: 'M3.5 14 L30 22 L29 24.8 L4.5 16.6 C3.2 16.1, 2.9 14.8, 3.5 14 Z', fill: '#94A3B8', stroke: '#2B2235', strokeWidth: '1.35', strokeLinejoin: 'round' }),
+      h('path', { d: 'M26 23.2 L26.5 36.5 C26.6 38, 28.6 38, 28.8 36.5 L28.8 23.2 Z', fill: '#B8C0CC', stroke: '#2B2235', strokeWidth: '1.35', strokeLinejoin: 'round' }),
+      h('path', { d: 'M31 18 C34.2 18.8, 34.2 23, 32 26 L32.2 38 C32.2 40, 29.6 40, 29.5 38 L29.3 26 Z', fill: '#B8C0CC', stroke: '#2B2235', strokeWidth: '1.35', strokeLinejoin: 'round' }),
+      h('path', { d: 'M4 9.8 C3.6 8.6, 5.4 7.8, 8 8.7 L31.6 16.6 L30.2 19.8 L6 11.9 C4.6 11.4, 4.2 10.6, 4 9.8 Z', fill: '#E2E8F0', stroke: '#2B2235', strokeWidth: '1.45', strokeLinejoin: 'round' }),
+      h('line', { x1: '31', y1: '27', x2: '38.2', y2: '31.5', stroke: '#2B2235', strokeWidth: '1.65', strokeLinecap: 'round' }),
+      h('circle', { cx: '34.6', cy: '29.2', r: '2.0', fill: '#CBD5E1', stroke: '#2B2235', strokeWidth: '1.2' })
     );
   }
   if (sizeId === 'graves') {
@@ -84,7 +102,7 @@ const OBGYN_TOOLS_CATALOG = [
   {
     id: 'speculum',
     name: 'Speculum',
-    procedureTag: 'IUD Insertion',
+    procedureTag: 'Exams & Procedures',
     subtitle: 'Opens the vaginal canal to view the cervix.',
     details:
       'A hinged metal or plastic instrument placed into the vaginal opening and opened to hold the vaginal walls apart so your clinician can clearly see your cervix. You may feel cool pressure or fullness while it is in place. You can always ask for a smaller size or warming gel.'
@@ -92,22 +110,22 @@ const OBGYN_TOOLS_CATALOG = [
   {
     id: 'tenaculum',
     name: 'Tenaculum',
-    procedureTag: 'IUD Insertion',
-    subtitle: 'Holds and straightens the cervix during placement.',
+    procedureTag: 'Exams & Procedures',
+    subtitle: 'Holds and straightens the cervix.',
     details:
-      'A slender, scissor-like instrument with tiny curved tips that holds the outer lip of your cervix steady and straightens the path into your uterus. Many people feel a sharp pinch or cramp during this step. Ask your clinician beforehand about pain-relief options such as numbing spray, gel, or a cervical block.'
+      'A slender stainless-steel grasping instrument with fine curved tips that holds the outer lip of the cervix steady and straightens the cervical canal during exams or procedures. Many people feel a sharp pinch or cramp while it is in place.'
   },
   {
     id: 'uterine_sound',
     name: 'Uterine Sound',
-    procedureTag: 'IUD Insertion',
-    subtitle: 'Measures uterus depth before placing the IUD.',
+    procedureTag: 'Exams & Procedures',
+    subtitle: 'Measures uterus depth.',
     details:
-      'A thin, flexible rod marked in centimeters that passes through your cervix to measure the exact depth of your uterine cavity so the IUD sits in the right spot. Measuring often causes a brief, deep menstrual-like cramp.'
+      'A thin, flexible rod marked in centimeters that passes through the cervix to measure the depth and direction of the uterine cavity. Measuring often causes a brief, deep menstrual-like cramp.'
   },
   {
     id: 'insertion_tube',
-    name: 'Insertion Tube',
+    name: 'IUD Insertion Tube',
     procedureTag: 'IUD Insertion',
     subtitle: 'Thin applicator that carries the folded IUD inside.',
     details:
@@ -117,7 +135,7 @@ const OBGYN_TOOLS_CATALOG = [
     id: 'iud_device',
     name: 'IUD Device',
     procedureTag: 'IUD Insertion',
-    subtitle: 'Small T-shaped device (Hormonal or Copper) placed in the uterus.',
+    subtitle: 'Small T-shaped device placed in the uterus.',
     details:
       'A flexible T-shaped device about 1.25 inches long that prevents pregnancy for 3 to 10+ years depending on the type. Hormonal IUDs release local progestin; non-hormonal copper IUDs use copper ions to stop sperm from reaching an egg. Two soft strings remain near your cervix for future removal.'
   },
@@ -179,16 +197,69 @@ function renderObgynToolIcon(toolId) {
     );
   }
   if (toolId === 'tenaculum') {
+    // Sleek Schroeder single-tooth tenaculum forceps: flush flat box-lock (NO circle),
+    // slender upper prongs turning sharply inward into opposing single-tooth tips,
+    // serrated ratchet catch, and outward surgical finger rings
     return h(
       'svg',
-      { viewBox: '0 0 40 40', className: 'w-8 h-8 shrink-0', fill: 'none', xmlns: 'http://www.w3.org/2000/svg' },
-      h('path', { d: 'M15 8 Q14 14 20 20 L25 32', stroke: '#64748B', strokeWidth: '2.4', strokeLinecap: 'round' }),
-      h('path', { d: 'M25 8 Q26 14 20 20 L15 32', stroke: '#64748B', strokeWidth: '2.4', strokeLinecap: 'round' }),
-      h('path', { d: 'M15 8 Q17 5.5 18.5 7.5', stroke: '#2B2235', strokeWidth: '1.7', strokeLinecap: 'round' }),
-      h('path', { d: 'M25 8 Q23 5.5 21.5 7.5', stroke: '#2B2235', strokeWidth: '1.7', strokeLinecap: 'round' }),
-      h('circle', { cx: '20', cy: '20', r: '2.1', fill: '#E2E8F0', stroke: '#2B2235', strokeWidth: '1.3' }),
-      h('circle', { cx: '13.5', cy: '34', r: '3.4', stroke: '#475569', strokeWidth: '1.8' }),
-      h('circle', { cx: '26.5', cy: '34', r: '3.4', stroke: '#475569', strokeWidth: '1.8' })
+      { viewBox: '0 0 48 48', className: 'w-9 h-9 shrink-0', fill: 'none', xmlns: 'http://www.w3.org/2000/svg' },
+      // Left upper prong + inward curved single-tooth tip
+      h('path', {
+        d: 'M22.7 16.5 L20.1 4.4 C19.9 3.1, 20.6 2.5, 22.8 3.2',
+        stroke: '#2B2235',
+        strokeWidth: '1.55',
+        strokeLinecap: 'round',
+        strokeLinejoin: 'round'
+      }),
+      // Right upper prong + opposing inward curved single-tooth tip
+      h('path', {
+        d: 'M25.3 16.5 L27.9 4.4 C28.1 3.1, 27.4 2.5, 25.2 3.2',
+        stroke: '#2B2235',
+        strokeWidth: '1.55',
+        strokeLinecap: 'round',
+        strokeLinejoin: 'round'
+      }),
+      // Flush flat rectangular box-lock joint (zero circle!)
+      h('path', {
+        d: 'M22.2 16.2 L25.8 15.2 L25.8 21.4 L22.2 22.4 Z',
+        fill: '#E2E8F0',
+        stroke: '#2B2235',
+        strokeWidth: '1.35',
+        strokeLinejoin: 'round'
+      }),
+      // Slender tapering lower shanks flaring toward ratchet & rings
+      h('path', {
+        d: 'M22.6 22.1 L17.6 38.2 C17.3 39.2, 16.4 39.7, 15.2 39.5',
+        stroke: '#475569',
+        strokeWidth: '1.65',
+        strokeLinecap: 'round'
+      }),
+      h('path', {
+        d: 'M25.4 21.3 L30.4 38.2 C30.7 39.2, 31.6 39.7, 32.8 39.5',
+        stroke: '#475569',
+        strokeWidth: '1.65',
+        strokeLinecap: 'round'
+      }),
+      // Interlocking serrated ratchet catch between shanks
+      h('path', {
+        d: 'M18.3 37.6 L23.2 37.9 L23.2 39.1 L18.0 38.9 Z',
+        fill: '#CBD5E1',
+        stroke: '#2B2235',
+        strokeWidth: '1.05',
+        strokeLinejoin: 'round'
+      }),
+      h('path', {
+        d: 'M29.7 37.8 L24.6 38.0 L24.6 39.2 L29.9 39.0 Z',
+        fill: '#E2E8F0',
+        stroke: '#2B2235',
+        strokeWidth: '1.05',
+        strokeLinejoin: 'round'
+      }),
+      h('line', { x1: '20.0', y1: '37.7', x2: '20.0', y2: '39.0', stroke: '#2B2235', strokeWidth: '0.85' }),
+      h('line', { x1: '21.6', y1: '37.8', x2: '21.6', y2: '39.0', stroke: '#2B2235', strokeWidth: '0.85' }),
+      // Outward surgical finger rings
+      h('ellipse', { cx: '13.2', cy: '41.4', rx: '4.1', ry: '3.6', stroke: '#2B2235', strokeWidth: '1.7', fill: '#FFFFFF' }),
+      h('ellipse', { cx: '34.8', cy: '41.4', rx: '4.1', ry: '3.6', stroke: '#2B2235', strokeWidth: '1.7', fill: '#FFFFFF' })
     );
   }
   if (toolId === 'uterine_sound') {
@@ -240,9 +311,12 @@ export default function ObgynToolsHomePage1({ onBack, lang = 'en', t = {} }) {
   const [expandedToolId, setExpandedToolId] = useState(null);
   const [searchQuery, setSearchQuery] = useState('');
   const [speculumSize, setSpeculumSize] = useState('graves');
+  const [isSpeculumTypesPinned, setIsSpeculumTypesPinned] = useState(false);
+  const [isSpeculumTypesHovered, setIsSpeculumTypesHovered] = useState(false);
   const [bladeOpen3D, setBladeOpen3D] = useState(0.18);
   const [animProgress, setAnimProgress] = useState(0.78);
   const [isPlaying, setIsPlaying] = useState(false);
+  const isSpeculumTypesOpen = isSpeculumTypesPinned || isSpeculumTypesHovered;
 
   // Live synced My Vagina avatar settings (matches Up Close widget in My Body!)
   const [savedVaginaState, setSavedVaginaState] = useState(() => loadSavedMyVaginaState());
@@ -469,58 +543,87 @@ export default function ObgynToolsHomePage1({ onBack, lang = 'en', t = {} }) {
                         tool.id === 'speculum' &&
                           h(
                             'div',
-                            { className: 'pt-1.5 border-t border-[#F3C8DA]/80 space-y-1.5' },
+                            {
+                              id: 'SpeculumTypesDropdownWrap1',
+                              className: 'pt-1.5 border-t border-[#F3C8DA]/80',
+                              onMouseEnter: () => setIsSpeculumTypesHovered(true),
+                              onMouseLeave: () => setIsSpeculumTypesHovered(false)
+                            },
                             h(
-                              'div',
-                              { className: 'text-[9.5px] font-black uppercase tracking-wider text-[#9F133A]' },
-                              'Common Speculum Sizes (tap to preview)'
+                              'button',
+                              {
+                                type: 'button',
+                                id: 'SpeculumTypesDropdownBtn1',
+                                onClick: () => setIsSpeculumTypesPinned((prev) => !prev),
+                                'aria-expanded': isSpeculumTypesOpen,
+                                className: `w-full flex items-center justify-between gap-2 px-2.5 py-1.5 rounded-xl border transition cursor-pointer ${
+                                  isSpeculumTypesOpen
+                                    ? 'border-[#D81159] bg-[#FFF7FA] text-[#9F133A]'
+                                    : 'border-[#F3C8DA] bg-white text-[#9F133A] hover:border-[#CF366C] hover:bg-[#FFFBFD]'
+                                }`
+                              },
+                              h(
+                                'span',
+                                { className: 'text-[10px] font-black tracking-wide text-left' },
+                                'Different Common Speculum Types'
+                              ),
+                              h(
+                                'span',
+                                { className: 'text-[11px] font-black shrink-0' },
+                                isSpeculumTypesOpen ? '▾' : '▸'
+                              )
                             ),
-                            SPECULUM_SIZE_VARIANTS.map((sz) => {
-                              const isSelSize = speculumSize === sz.id;
-                              return h(
-                                'button',
-                                {
-                                  key: sz.id,
-                                  type: 'button',
-                                  onClick: () => setSpeculumSize(sz.id),
-                                  className: `w-full text-left rounded-xl border p-2 flex items-start gap-2 transition cursor-pointer ${
-                                    isSelSize
-                                      ? 'border-[#D81159] bg-[#FFF7FA] ring-1 ring-[#FEACEC]'
-                                      : 'border-[#F3C8DA] bg-white hover:bg-[#FFFBFD]'
-                                  }`
-                                },
-                                h(
-                                  'div',
-                                  { className: 'w-10 h-10 rounded-lg border border-[#E5DCE8] bg-[#FFFBFD] flex items-center justify-center shrink-0' },
-                                  renderSpeculumSizeWidgetIcon(sz.id)
-                                ),
-                                h(
-                                  'div',
-                                  { className: 'min-w-0 flex-1' },
-                                  h(
-                                    'div',
-                                    { className: 'flex flex-wrap items-center gap-1' },
-                                    h('span', { className: 'text-[10.5px] font-black text-[#2B2235]' }, sz.name),
+                            isSpeculumTypesOpen &&
+                              h(
+                                'div',
+                                { className: 'mt-1.5 space-y-1.5' },
+                                SPECULUM_SIZE_VARIANTS.map((sz) => {
+                                  const isSelSize = speculumSize === sz.id;
+                                  return h(
+                                    'button',
+                                    {
+                                      key: sz.id,
+                                      type: 'button',
+                                      onClick: () => setSpeculumSize(sz.id),
+                                      className: `w-full text-left rounded-xl border p-2 flex items-start gap-2 transition cursor-pointer ${
+                                        isSelSize
+                                          ? 'border-[#D81159] bg-[#FFF7FA] ring-1 ring-[#FEACEC]'
+                                          : 'border-[#F3C8DA] bg-white hover:bg-[#FFFBFD]'
+                                      }`
+                                    },
                                     h(
-                                      'span',
-                                      {
-                                        className: `px-1.5 py-0.2 rounded-full text-[8.5px] font-extrabold border ${
-                                          isSelSize
-                                            ? 'bg-[#9F133A] text-white border-[#9F133A]'
-                                            : 'bg-[#FFF0F6] text-[#9F133A] border-[#FEACEC]'
-                                        }`
-                                      },
-                                      sz.tag
+                                      'div',
+                                      { className: 'w-10 h-10 rounded-lg border border-[#E5DCE8] bg-[#FFFBFD] flex items-center justify-center shrink-0' },
+                                      renderSpeculumSizeWidgetIcon(sz.id)
+                                    ),
+                                    h(
+                                      'div',
+                                      { className: 'min-w-0 flex-1' },
+                                      h(
+                                        'div',
+                                        { className: 'flex flex-wrap items-center gap-1' },
+                                        h('span', { className: 'text-[10.5px] font-black text-[#2B2235]' }, sz.name),
+                                        h(
+                                          'span',
+                                          {
+                                            className: `px-1.5 py-0.2 rounded-full text-[8.5px] font-extrabold border ${
+                                              isSelSize
+                                                ? 'bg-[#9F133A] text-white border-[#9F133A]'
+                                                : 'bg-[#FFF0F6] text-[#9F133A] border-[#FEACEC]'
+                                            }`
+                                          },
+                                          sz.tag
+                                        )
+                                      ),
+                                      h(
+                                        'p',
+                                        { className: 'text-[9.5px] font-semibold text-[#52465C] leading-snug mt-0.5' },
+                                        sz.desc
+                                      )
                                     )
-                                  ),
-                                  h(
-                                    'p',
-                                    { className: 'text-[9.5px] font-semibold text-[#52465C] leading-snug mt-0.5' },
-                                    sz.desc
-                                  )
-                                )
-                              );
-                            })
+                                  );
+                                })
+                              )
                           )
                       )
                   );

@@ -355,6 +355,30 @@
     .cervix-flow-playing .fpw-cervix-lip-right {
       animation-play-state: running;
     }
+
+    /* Natural Cycles & Processes responsive accordion:
+       - Below 768px (small screens): dropdown contents appear directly under the pressed category button.
+       - 768px+ (desktop/wide): original 2-column side-by-side split layout stays unchanged. */
+    .nat-cycles-mobile-inline-stage {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      padding: 0.65rem 0.7rem;
+      margin: 0.2rem 0 0.45rem 0;
+      border-radius: 0.9rem;
+      border: 1.5px solid #F3C8DA;
+      background-color: #FFF7FB;
+    }
+    @media (max-width: 767.98px) {
+      #nat-cycles-right-stage-cards {
+        display: none !important;
+      }
+    }
+    @media (min-width: 768px) {
+      .nat-cycles-mobile-inline-stage {
+        display: none !important;
+      }
+    }
   </style>
 </head>
 <body class="bg-white text-[var(--foreground,#2b2235)] antialiased p-4 md:p-6">
@@ -18222,46 +18246,12 @@
         miniSlider.value = Math.round(currentAgePercent * 100);
       }
 
-      // 1. Render Left Topic Menu (All categories visible at once!)
+      // 1. Build Step-by-Step Detail Cards HTML for the Selected Topic
       const getTopicFlatItems = (tp) =>
         Array.isArray(tp.sections) && tp.sections.length > 0
           ? tp.sections.flatMap(sec => sec.items || [])
           : (tp.items || []);
 
-      leftNav.innerHTML = NATURAL_CYCLES_SPLIT_TOPICS.map(tp => {
-        const isCurrent = tp.id === curTopic.id;
-        const activeCount = getTopicFlatItems(tp).reduce((acc, it) => {
-          if (Array.isArray(it.subItems) && it.subItems.length > 0) {
-            return acc + it.subItems.filter(sub => activeIds.has(sub.id)).length;
-          }
-          return acc + (activeIds.has(it.id) ? 1 : 0);
-        }, 0);
-        return `
-          <button
-            type="button"
-            onclick="selectNatCyclesSplitTopic('${tp.id}', event)"
-            class="w-full px-3 py-1.5 rounded-xl text-xs font-extrabold text-left flex items-center justify-between gap-2 transition cursor-pointer select-none ${
-              isCurrent
-                ? 'bg-[#9F133A] text-white shadow-xs'
-                : 'bg-white hover:bg-[#FFF0F6] text-[#2B2235] border border-[#EBD6E3]'
-            }"
-          >
-            <span class="leading-snug">${trMyBodyPhrase(tp.label)}</span>
-            <span class="inline-flex items-center gap-1 shrink-0">
-              ${
-                activeCount > 0
-                  ? `<span class="px-1.5 py-0.2 rounded-full ${
-                      isCurrent ? 'bg-white text-[#9F133A]' : 'bg-[#9F133A] text-white'
-                    } text-[9.5px] font-black">${activeCount}</span>`
-                  : ''
-              }
-              <span class="text-[11px]">${isCurrent ? '▾' : '▸'}</span>
-            </span>
-          </button>
-        `;
-      }).join('');
-
-      // 2. Render Right Step-by-Step Detail Cards for the Selected Topic
       const renderTopicItemCard = (it) => {
         if (Array.isArray(it.subItems) && it.subItems.length > 0) {
           const isSubOpen = !!openNatCyclesSubDropdowns[it.id];
@@ -18367,28 +18357,64 @@
         `;
       };
 
-      if (Array.isArray(curTopic.sections) && curTopic.sections.length > 0) {
-        rightStage.innerHTML = curTopic.sections.map((sec, sIdx) => `
-          <div class="${sIdx > 0 ? 'mt-3 pt-1' : ''}">
-            <div class="text-[11px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1 mb-2">
-              ${trMyBodyPhrase(sec.title)}
-            </div>
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 items-start">
-              ${(sec.items || []).map(renderTopicItemCard).join('')}
-            </div>
-          </div>
-        `).join('');
-      } else {
-        const cardsHtml = (curTopic.items || []).map(renderTopicItemCard).join('');
-        rightStage.innerHTML = `
-          <div class="text-[11px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1">
-            ${trMyBodyPhrase(curTopic.subtitle)}
-          </div>
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 items-start">
-            ${cardsHtml}
-          </div>
+      const stageContentHtml =
+        Array.isArray(curTopic.sections) && curTopic.sections.length > 0
+          ? curTopic.sections.map((sec, sIdx) => `
+              <div class="${sIdx > 0 ? 'mt-3 pt-1' : ''}">
+                <div class="text-[11px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1 mb-2">
+                  ${trMyBodyPhrase(sec.title)}
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 items-start">
+                  ${(sec.items || []).map(renderTopicItemCard).join('')}
+                </div>
+              </div>
+            `).join('')
+          : `
+              <div class="text-[11px] font-extrabold uppercase tracking-wider text-[#9F133A] border-b border-[#F3C8DA] pb-1">
+                ${trMyBodyPhrase(curTopic.subtitle)}
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 items-start">
+                ${(curTopic.items || []).map(renderTopicItemCard).join('')}
+              </div>
+            `;
+
+      // 2. Render Left Topic Menu (on small screens <768px, open dropdown contents directly underneath the pressed button!)
+      leftNav.innerHTML = NATURAL_CYCLES_SPLIT_TOPICS.map(tp => {
+        const isCurrent = tp.id === curTopic.id;
+        const activeCount = getTopicFlatItems(tp).reduce((acc, it) => {
+          if (Array.isArray(it.subItems) && it.subItems.length > 0) {
+            return acc + it.subItems.filter(sub => activeIds.has(sub.id)).length;
+          }
+          return acc + (activeIds.has(it.id) ? 1 : 0);
+        }, 0);
+        return `
+          <button
+            type="button"
+            onclick="selectNatCyclesSplitTopic('${tp.id}', event)"
+            class="w-full px-3 py-1.5 rounded-xl text-xs font-extrabold text-left flex items-center justify-between gap-2 transition cursor-pointer select-none ${
+              isCurrent
+                ? 'bg-[#9F133A] text-white shadow-xs'
+                : 'bg-white hover:bg-[#FFF0F6] text-[#2B2235] border border-[#EBD6E3]'
+            }"
+          >
+            <span class="leading-snug">${trMyBodyPhrase(tp.label)}</span>
+            <span class="inline-flex items-center gap-1 shrink-0">
+              ${
+                activeCount > 0
+                  ? `<span class="px-1.5 py-0.2 rounded-full ${
+                      isCurrent ? 'bg-white text-[#9F133A]' : 'bg-[#9F133A] text-white'
+                    } text-[9.5px] font-black">${activeCount}</span>`
+                  : ''
+              }
+              <span class="text-[11px]">${isCurrent ? '▾' : '▸'}</span>
+            </span>
+          </button>
+          ${isCurrent ? `<div class="nat-cycles-mobile-inline-stage">${stageContentHtml}</div>` : ''}
         `;
-      }
+      }).join('');
+
+      // 3. Render Right Detail Cards Pane (visible on desktop >=768px, hidden on small screens)
+      rightStage.innerHTML = stageContentHtml;
     }
 
     function renderAgeCarouselColumns() {

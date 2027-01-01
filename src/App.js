@@ -27,10 +27,10 @@ import {
   getContinentsForBounds,
   getLoadedWorldCenters,
   loadContinents
-} from './data/continents/index.js?v=530';
+} from './data/continents/index.js?v=532';
 import { createCanvasPinLayer } from './components/CanvasPinLayer.js?v=528';
 import { AGE_SPECIFIC_ISSUES, getEducationTopicIssues } from './data/healthContent.js?v=429';
-import { fetchLiveCentersNearPoint, isInvalidFacilityName } from './data/liveOverpassDiscovery.js?v=474';
+import { isInvalidFacilityName } from './data/liveOverpassDiscovery.js?v=474';
 import { getImmediateCrisisInfoForArea, getRegionalEmergencyNumberForClinic } from './data/emergencyHotlinesByArea.js?v=472';
 import {
   resolveUserNationVariables,
@@ -47,7 +47,7 @@ import AnonPage1 from './pages/AnonPage1.js?v=429';
 import TOTAL_ANON_CONFIG from './pages/TotalAnon.js?v=429';
 import FemPowHerPreBoardingBPage from './pages/FemPowHerPreBoardingBPage.js?v=429';
 import MapLegend1 from './pages/MapLegend1.js?v=429';
-import DatabasePage1 from './pages/DatabasePage1.js?v=518';
+import DatabasePage1 from './pages/DatabasePage1.js?v=532';
 import HelplinesPage1 from './pages/HelplinesPage1.js?v=441';
 import MyBodyandHealthHomePage1 from './pages/MyBodyandHealthHomePage1.js?v=429';
 import { findClosestGeoPlace, resolveMultilingualAlias } from './pages/SmartSearchBtn1.js?v=435';
@@ -1610,15 +1610,6 @@ export default function App() {
         setRegionId('custom');
         setMapCenterCoords([lat, lon]);
         setMapZoom(targetZoom);
-        fetchLiveCentersNearPoint(lat, lon, 35000, labelShort).then((liveList) => {
-          if (liveList.length > 0) {
-            setLiveDiscoveredClinics((prev) => {
-              const existingIds = new Set(prev.map((item) => item.id));
-              const added = liveList.filter((item) => !existingIds.has(item.id));
-              return added.length > 0 ? [...prev, ...added] : prev;
-            });
-          }
-        });
         return { regionId: 'custom', customRegion: newReg };
       }
     }
@@ -1786,19 +1777,8 @@ export default function App() {
         if (z >= 4) {
           setMapCenterCoords([c.lat, c.lng]);
         }
-        if (z >= 5) {
-          const radius = z === 5 ? 95000 : z === 6 ? 70000 : z === 7 ? 50000 : 35000;
-          setIsScanningLive(true);
-          const liveList = await fetchLiveCentersNearPoint(c.lat, c.lng, radius, 'Local District');
-          setIsScanningLive(false);
-          if (liveList.length > 0) {
-            setLiveDiscoveredClinics((prev) => {
-              const existingIds = new Set(prev.map((item) => item.id));
-              const added = liveList.filter((item) => !existingIds.has(item.id));
-              return added.length > 0 ? [...prev, ...added] : prev;
-            });
-          }
-        }
+        // Live OpenStreetMap Overpass clinic discovery is permanently disabled:
+        // all pins come strictly from verified official government and trusted NGO directories.
       });
 
       setTimeout(() => {

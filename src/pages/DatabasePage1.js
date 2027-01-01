@@ -717,16 +717,22 @@ export default function DatabasePage1({
               'Official Government of India Ministry of Women & Child Development directory of functional Sakhi One Stop Centres (Women’s Safe Havens), providing integrated medical, shelter, police, legal, and counseling contacts across Indian states and union territories.'
           },
           {
+            name: 'Parivar Seva Sanstha (Stree Clinics), FPA India, FRHS India & Janani (India Women’s Reproductive Health Clinics)',
+            url: 'https://streeclinic.com',
+            description:
+              'Official clinic directories from Parivar Seva Sanstha (https://streeclinic.com), Family Planning Association of India (https://fpaindia.org), Foundation for Reproductive Health Services India (https://frhsindia.org), and Janani Surya Clinics (https://janani.org), providing verified women’s OB/GYN, contraception, family planning, and reproductive health clinic addresses and direct phone lines across India.'
+          },
+          {
             name: 'Planned Parenthood Federation of America (Health Center Directory)',
             url: 'https://www.plannedparenthood.org/health-center',
             description:
               'Official public health center locator providing active U.S. Planned Parenthood clinic addresses, direct phone numbers, operating hours, and reproductive health service listings across 47 states and Washington, D.C.'
           },
           {
-            name: 'OpenStreetMap (OSM) — Global Collaborative Map & Humanitarian Data',
+            name: 'OpenStreetMap (OSM): Global Base Map Tiles',
             url: 'https://www.openstreetmap.org',
             description:
-              'OpenStreetMap is a community-built, open-source map of the world maintained by local mappers and humanitarian contributors across every continent. Their open geographic infrastructure, street-level geocoding, and live medical facility data power FemPowHer’s interactive map and real-time rural clinic and hospital discovery.'
+              'OpenStreetMap is a community-built, open-source map of the world providing base cartography (roads, cities, waterways, and borders) for FemPowHer’s interactive world map.'
           }
         ].map((db) =>
           h(

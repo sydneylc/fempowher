@@ -9,11 +9,11 @@
 
 import React, { useState, useMemo, useEffect } from 'https://esm.sh/react@18.3.1';
 import { renderSubpageBackButton } from './PregnancyHomePage.js?v=429';
-import ObgynTool3DViewer from '../components/ObgynTool3DViewer.js?v=521';
+import ObgynTool3DViewer from '../components/ObgynTool3DViewer.js?v=534';
 import {
   ClinicianBetweenLegsView,
   SideAnatomyCrossSectionView
-} from '../components/ObgynToolAnatomyViews.js?v=521';
+} from '../components/ObgynToolAnatomyViews.js?v=534';
 import {
   MY_VAGINA_STORAGE_KEY,
   loadSavedMyVaginaState,
@@ -289,11 +289,28 @@ function renderObgynToolIcon(toolId) {
     return h(
       'svg',
       { viewBox: '0 0 40 40', className: 'w-8 h-8 shrink-0', fill: 'none', xmlns: 'http://www.w3.org/2000/svg' },
-      h('path', { d: 'M20 10 C14 10, 10 12, 7.5 13.5 C6.5 14, 6 12.8 6.8 11.8 C9.5 8.8, 14 7.5, 20 7.5 C26 7.5, 30.5 8.8, 33.2 11.8 C34 12.8, 33.5 14, 32.5 13.5 C30 12, 26 10, 20 10 Z', fill: '#FFFFFF', stroke: '#2B2235', strokeWidth: '1.6', strokeLinejoin: 'round' }),
-      h('rect', { x: '17.8', y: '10', width: '4.4', height: '19', rx: '1.6', fill: '#E05A93', stroke: '#2B2235', strokeWidth: '1.6' }),
-      h('circle', { cx: '20', cy: '31', r: '2.3', fill: '#FFFFFF', stroke: '#2B2235', strokeWidth: '1.5' }),
-      h('path', { d: 'M19.3 33.5 Q18 36 19 38.5', stroke: '#475569', strokeWidth: '1.2', strokeLinecap: 'round' }),
-      h('path', { d: 'M20.7 33.5 Q22 36 21 38.5', stroke: '#475569', strokeWidth: '1.2', strokeLinecap: 'round' })
+      // Soft curved rounded T-arms with cute teardrop bulb tips
+      h('path', {
+        d: 'M20 12 C19.5 8.5, 13.5 8.2, 8.2 11.4 M20 12 C20.5 8.5, 26.5 8.2, 31.8 11.4',
+        stroke: '#2B2235',
+        strokeWidth: '3.2',
+        strokeLinecap: 'round'
+      }),
+      h('path', {
+        d: 'M20 12 C19.5 8.5, 13.5 8.2, 8.2 11.4 M20 12 C20.5 8.5, 26.5 8.2, 31.8 11.4',
+        stroke: '#FFFDF8',
+        strokeWidth: '1.8',
+        strokeLinecap: 'round'
+      }),
+      h('ellipse', { cx: '7.6', cy: '11.8', rx: '2.1', ry: '1.35', transform: 'rotate(-24 7.6 11.8)', fill: '#FFFDF8', stroke: '#2B2235', strokeWidth: '1.2' }),
+      h('ellipse', { cx: '32.4', cy: '11.8', rx: '2.1', ry: '1.35', transform: 'rotate(24 32.4 11.8)', fill: '#FFFDF8', stroke: '#2B2235', strokeWidth: '1.2' }),
+      // Rounded pearl-cream vertical stem sleeve
+      h('rect', { x: '17.8', y: '11.8', width: '4.4', height: '16.8', rx: '2.2', fill: '#F6F0E4', stroke: '#2B2235', strokeWidth: '1.35' }),
+      // Cute rounded eyelet
+      h('circle', { cx: '20', cy: '30.5', r: '2.0', fill: '#FFFDF8', stroke: '#2B2235', strokeWidth: '1.3' }),
+      // Delicate soft curved strings
+      h('path', { d: 'M19.3 32.5 Q18.2 35.5 19.6 38.2', stroke: '#5C88B8', strokeWidth: '1.1', strokeLinecap: 'round' }),
+      h('path', { d: 'M20.7 32.5 Q22.0 35.5 21.0 38.2', stroke: '#5C88B8', strokeWidth: '1.1', strokeLinecap: 'round' })
     );
   }
   return h(
@@ -311,6 +328,7 @@ export default function ObgynToolsHomePage1({ onBack, lang = 'en', t = {} }) {
   const [expandedToolId, setExpandedToolId] = useState(null);
   const [searchQuery, setSearchQuery] = useState('');
   const [speculumSize, setSpeculumSize] = useState('graves');
+  const [iudVariant, setIudVariant] = useState('hormonal');
   const [isSpeculumTypesPinned, setIsSpeculumTypesPinned] = useState(false);
   const [isSpeculumTypesHovered, setIsSpeculumTypesHovered] = useState(false);
   const [bladeOpen3D, setBladeOpen3D] = useState(0.55);
@@ -678,7 +696,9 @@ export default function ObgynToolsHomePage1({ onBack, lang = 'en', t = {} }) {
                       speculumSize,
                       onChangeSpeculumSize: setSpeculumSize,
                       bladeOpen: bladeOpen3D,
-                      onChangeBladeOpen: setBladeOpen3D
+                      onChangeBladeOpen: setBladeOpen3D,
+                      iudVariant,
+                      onChangeIudVariant: setIudVariant
                     })
                   ),
                   h(
@@ -687,6 +707,7 @@ export default function ObgynToolsHomePage1({ onBack, lang = 'en', t = {} }) {
                     h(ClinicianBetweenLegsView, {
                       toolId: activeTool.id,
                       speculumSize,
+                      iudVariant,
                       vaginaConfig,
                       progress: animProgress,
                       isPlaying,
@@ -711,6 +732,7 @@ export default function ObgynToolsHomePage1({ onBack, lang = 'en', t = {} }) {
                 h(SideAnatomyCrossSectionView, {
                   toolId: activeTool.id,
                   speculumSize,
+                  iudVariant,
                   vaginaConfig,
                   progress: animProgress,
                   isPlaying,

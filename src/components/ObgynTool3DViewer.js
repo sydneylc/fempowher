@@ -90,6 +90,11 @@ function makeDefaultQuat(toolId) {
     const qx = quatFromAxisAngle(1, 0, 0, 0.08);
     return quatNormalize(quatMultiply(qx, qy));
   }
+  if (toolId === 'iud_device') {
+    const qy = quatFromAxisAngle(0, 1, 0, -0.16);
+    const qx = quatFromAxisAngle(1, 0, 0, 0.08);
+    return quatNormalize(quatMultiply(qx, qy));
+  }
   const qy = quatFromAxisAngle(0, 1, 0, -0.40);
   const qx = quatFromAxisAngle(1, 0, 0, 0.16);
   return quatNormalize(quatMultiply(qx, qy));
@@ -262,6 +267,93 @@ function addSmoothTorus(mb, cx, cy, cz, majorR, minorR, majorSegs, minorSegs, pl
     grid.push(row);
   }
   addSmoothGridSurface(mb, grid, rgb, false);
+}
+
+// Silky-smooth ellipsoid / rounded bulb primitive (for soft organic IUD tips & eyelets)
+function addSmoothSphere(mb, cx, cy, cz, rx, ry, rz, latSegs, lonSegs, hex, rotZ = 0) {
+  const rgb = parseHexNorm(hex);
+  const czR = Math.cos(rotZ), szR = Math.sin(rotZ);
+  const grid = [];
+  for (let i = 0; i <= latSegs; i++) {
+    const v = (i / latSegs) * Math.PI;
+    const sv = Math.sin(v), cv = Math.cos(v);
+    const row = [];
+    for (let j = 0; j <= lonSegs; j++) {
+      const u = (j / lonSegs) * Math.PI * 2;
+      const lx = rx * sv * Math.cos(u);
+      const ly = ry * cv;
+      const lz = rz * sv * Math.sin(u);
+      const gx = cx + lx * czR - ly * szR;
+      const gy = cy + lx * szR + ly * czR;
+      const gz = cz + lz;
+      row.push([gx, gy, gz]);
+    }
+    grid.push(row);
+  }
+  addSmoothGridSurface(mb, grid, rgb, false);
+}
+
+// Silky-smooth curved tube swept along any 3D spline with parallel-transport framing (zero kinks or seams!)
+function addSmoothTubeAlongCurve(mb, pts, radii, radialSegs, hex, capEnds = true) {
+  if (!pts || pts.length < 2) return;
+  const rgb = parseHexNorm(hex);
+  const nPts = pts.length;
+  const tangents = [];
+  for (let i = 0; i < nPts; i++) {
+    const prev = pts[Math.max(0, i - 1)];
+    const next = pts[Math.min(nPts - 1, i + 1)];
+    const tx = next[0] - prev[0], ty = next[1] - prev[1], tz = next[2] - prev[2];
+    const len = Math.hypot(tx, ty, tz) || 1;
+    tangents.push([tx / len, ty / len, tz / len]);
+  }
+  // Initial normal frame
+  const t0 = tangents[0];
+  const ref = Math.abs(t0[2]) < 0.85 ? [0, 0, 1] : [0, 1, 0];
+  let nx = t0[1] * ref[2] - t0[2] * ref[1];
+  let ny = t0[2] * ref[0] - t0[0] * ref[2];
+  let nz = t0[0] * ref[1] - t0[1] * ref[0];
+  let nLen = Math.hypot(nx, ny, nz) || 1;
+  nx /= nLen; ny /= nLen; nz /= nLen;
+
+  const grid = [];
+  for (let i = 0; i < nPts; i++) {
+    const t = tangents[i];
+    if (i > 0) {
+      // Parallel-transport previous normal onto plane perpendicular to current tangent
+      const dot = nx * t[0] + ny * t[1] + nz * t[2];
+      nx -= dot * t[0]; ny -= dot * t[1]; nz -= dot * t[2];
+      nLen = Math.hypot(nx, ny, nz) || 1;
+      nx /= nLen; ny /= nLen; nz /= nLen;
+    }
+    const bx = t[1] * nz - t[2] * ny;
+    const by = t[2] * nx - t[0] * nz;
+    const bz = t[0] * ny - t[1] * nx;
+    const r = Array.isArray(radii) ? radii[i] : radii;
+    const p = pts[i];
+    const row = [];
+    for (let j = 0; j <= radialSegs; j++) {
+      const a = (j / radialSegs) * Math.PI * 2;
+      const ca = Math.cos(a), sa = Math.sin(a);
+      row.push([
+        p[0] + (nx * ca + bx * sa) * r,
+        p[1] + (ny * ca + by * sa) * r,
+        p[2] + (nz * ca + bz * sa) * r
+      ]);
+    }
+    grid.push(row);
+  }
+  addSmoothGridSurface(mb, grid, rgb, false);
+
+  if (capEnds) {
+    const r0 = Array.isArray(radii) ? radii[0] : radii;
+    const r1 = Array.isArray(radii) ? radii[nPts - 1] : radii;
+    if (r0 > 0.008) {
+      addSmoothSphere(mb, pts[0][0], pts[0][1], pts[0][2], r0, r0, r0, 8, radialSegs, hex);
+    }
+    if (r1 > 0.008) {
+      addSmoothSphere(mb, pts[nPts - 1][0], pts[nPts - 1][1], pts[nPts - 1][2], r1, r1, r1, 8, radialSegs, hex);
+    }
+  }
 }
 
 /**
@@ -649,24 +741,121 @@ function buildToolMesh(toolId, opts = {}) {
 
   if (toolId === 'iud_device') {
     const isCopper = opts.iudVariant === 'copper';
-    addSmoothCylinder(mb, [0, 0.88, 0], [-0.55, 0.96, 0], 0.078, 0.070, 20, '#F8FAFC');
-    addSmoothCylinder(mb, [-0.55, 0.96, 0], [-1.02, 0.78, 0], 0.070, 0.062, 20, '#F8FAFC');
-    addSmoothCylinder(mb, [0, 0.88, 0], [0.55, 0.96, 0], 0.078, 0.070, 20, '#F8FAFC');
-    addSmoothCylinder(mb, [0.55, 0.96, 0], [1.02, 0.78, 0], 0.070, 0.062, 20, '#F8FAFC');
-    addSmoothCylinder(mb, [0, 0.88, 0], [0, -0.85, 0], 0.078, 0.078, 20, '#F8FAFC');
-    if (isCopper) {
-      for (let i = 0; i < 8; i++) {
-        const y0 = 0.62 - i * 0.16;
-        addSmoothCylinder(mb, [0, y0, 0], [0, y0 - 0.11, 0], 0.118, 0.118, 20, '#D97706');
+    // Soft pearl-white polyethylene frame (matches real Mirena/Kyleena & Copper IUDs: zero sharp corners!)
+    const pearlWhite = '#F4F2EE';
+    const sleeveCream = '#F1ECE0';
+    const warmCopper = '#C96F3B';
+    const stringCol = isCopper ? '#5C88B8' : '#7A6860';
+
+    // Cubic Bezier helper for smooth graceful arched T-arms
+    const cubicPt = (p0, p1, p2, p3, t) => {
+      const u = 1 - t;
+      return [
+        u * u * u * p0[0] + 3 * u * u * t * p1[0] + 3 * u * t * t * p2[0] + t * t * t * p3[0],
+        u * u * u * p0[1] + 3 * u * u * t * p1[1] + 3 * u * t * t * p2[1] + t * t * t * p3[1],
+        u * u * u * p0[2] + 3 * u * u * t * p1[2] + 3 * u * t * t * p2[2] + t * t * t * p3[2]
+      ];
+    };
+
+    // Left & Right smoothly arched flexible arms sweeping softly from the central neck to rounded teardrop bulbs
+    [-1, 1].forEach((side) => {
+      const armPts = [];
+      const armRadii = [];
+      const segs = 26;
+      const p0 = [0, 0.62, 0];
+      const p1 = [side * 0.03, 1.04, 0];
+      const p2 = [side * 0.48, 1.12, 0];
+      const p3 = [side * 0.96, 0.86, 0];
+      for (let i = 0; i <= segs; i++) {
+        const t = i / segs;
+        armPts.push(cubicPt(p0, p1, p2, p3, t));
+        // Soft slight taper along the slender flexible arm, then gently flaring into the rounded teardrop tip
+        const r = t < 0.82 ? 0.058 - t * 0.011 : 0.049 + ((t - 0.82) / 0.18) * 0.022;
+        armRadii.push(r);
       }
-      addSmoothCylinder(mb, [-0.46, 0.95, 0], [-0.74, 0.91, 0], 0.098, 0.098, 18, '#D97706');
-      addSmoothCylinder(mb, [0.46, 0.95, 0], [0.74, 0.91, 0], 0.098, 0.098, 18, '#D97706');
-    } else {
-      addSmoothCylinder(mb, [0, 0.66, 0], [0, -0.54, 0], 0.128, 0.128, 24, '#E05A93');
+      addSmoothTubeAlongCurve(mb, armPts, armRadii, 18, pearlWhite, false);
+      // Cute smooth rounded teardrop comfort bulb at each arm tip
+      addSmoothSphere(mb, side * 0.99, 0.84, 0, 0.115, 0.072, 0.066, 14, 18, pearlWhite, side * -0.44);
+    });
+
+    // Smooth central vertical stem with gentle top collar blend
+    const stemPts = [];
+    const stemRadii = [];
+    for (let i = 0; i <= 20; i++) {
+      const t = i / 20;
+      const y = 0.72 - t * 1.56; // 0.72 down to -0.84
+      stemPts.push([0, y, 0]);
+      stemRadii.push(0.056);
     }
-    addSmoothTorus(mb, 0, -0.98, 0, 0.12, 0.04, 24, 12, 'xy', '#F8FAFC');
-    addSmoothCylinder(mb, [-0.04, -1.10, 0], [-0.14, -1.72, 0.06], 0.022, 0.018, 12, '#64748B');
-    addSmoothCylinder(mb, [0.04, -1.10, 0], [0.14, -1.72, -0.06], 0.022, 0.018, 12, '#64748B');
+    addSmoothTubeAlongCurve(mb, stemPts, stemRadii, 18, pearlWhite, true);
+    addSmoothSphere(mb, 0, 0.74, 0, 0.072, 0.072, 0.062, 12, 16, pearlWhite);
+
+    if (isCopper) {
+      // Neat, fine, continuous glossy copper wire helix snugly coiled around the vertical stem
+      const coilPts = [];
+      const turns = 24;
+      const stepsPerTurn = 12;
+      const totalSteps = turns * stepsPerTurn;
+      const yTop = 0.56;
+      const yBot = -0.62;
+      const helixR = 0.082;
+      for (let i = 0; i <= totalSteps; i++) {
+        const f = i / totalSteps;
+        const ang = f * turns * Math.PI * 2;
+        const y = yTop + (yBot - yTop) * f;
+        coilPts.push([Math.cos(ang) * helixR, y, Math.sin(ang) * helixR]);
+      }
+      addSmoothTubeAlongCurve(mb, coilPts, 0.023, 10, warmCopper, true);
+    } else {
+      // Smooth, softly-tapered pearl-cream cylindrical hormone reservoir sleeve (rounded shoulders, zero sharp edges!)
+      const sleevePts = [];
+      const sleeveRadii = [];
+      const sSteps = 26;
+      const yTop = 0.58;
+      const yBot = -0.62;
+      for (let i = 0; i <= sSteps; i++) {
+        const f = i / sSteps;
+        const y = yTop + (yBot - yTop) * f;
+        // Soft rounded fillet at both ends of the hormone sleeve
+        let r = 0.108;
+        if (f < 0.12) {
+          const e = f / 0.12;
+          r = 0.060 + 0.048 * Math.sin(e * Math.PI * 0.5);
+        } else if (f > 0.88) {
+          const e = (1 - f) / 0.12;
+          r = 0.060 + 0.048 * Math.sin(e * Math.PI * 0.5);
+        }
+        sleevePts.push([0, y, 0]);
+        sleeveRadii.push(r);
+      }
+      addSmoothTubeAlongCurve(mb, sleevePts, sleeveRadii, 22, sleeveCream, false);
+    }
+
+    // Cute smooth rounded bottom eyelet bulb + delicate open eyelet loop
+    addSmoothSphere(mb, 0, -0.84, 0, 0.082, 0.092, 0.062, 12, 16, pearlWhite);
+    addSmoothTorus(mb, 0, -0.95, 0, 0.078, 0.030, 24, 12, 'xy', pearlWhite);
+
+    // Two soft, ultra-delicate gracefully curving retrieval threads (matching real IUD strings)
+    const strLeftPts = [];
+    const strRightPts = [];
+    for (let i = 0; i <= 18; i++) {
+      const f = i / 18;
+      const y = -1.02 - f * 0.76;
+      strLeftPts.push([
+        -0.055 * Math.sin(f * Math.PI * 1.15) - f * 0.04,
+        y,
+        0.025 * Math.sin(f * Math.PI)
+      ]);
+      strRightPts.push([
+        0.065 * Math.sin(f * Math.PI * 0.95) + f * 0.07,
+        y,
+        -0.025 * Math.sin(f * Math.PI)
+      ]);
+    }
+    addSmoothTubeAlongCurve(mb, strLeftPts, 0.012, 8, stringCol, true);
+    addSmoothTubeAlongCurve(mb, strRightPts, 0.012, 8, stringCol, true);
+    // Tiny soft thread knot just beneath the eyelet
+    addSmoothSphere(mb, 0.005, -1.10, 0, 0.024, 0.022, 0.022, 8, 10, stringCol);
     return mb;
   }
 
@@ -781,7 +970,9 @@ export default function ObgynTool3DViewer({
   speculumSize = 'graves',
   onChangeSpeculumSize,
   bladeOpen = 0.36,
-  onChangeBladeOpen
+  onChangeBladeOpen,
+  iudVariant: controlledIudVariant,
+  onChangeIudVariant
 }) {
   const canvasRef = useRef(null);
   const glStateRef = useRef(null);
@@ -793,7 +984,12 @@ export default function ObgynTool3DViewer({
 
   const [is360Active, setIs360Active] = useState(false);
   const [hasRotated, setHasRotated] = useState(false);
-  const [iudVariant, setIudVariant] = useState('hormonal');
+  const [internalIudVariant, setInternalIudVariant] = useState('hormonal');
+  const iudVariant = controlledIudVariant || internalIudVariant;
+  const setIudVariant = (v) => {
+    setInternalIudVariant(v);
+    if (onChangeIudVariant) onChangeIudVariant(v);
+  };
   const [renderTick, setRenderTick] = useState(0);
 
   useEffect(() => {

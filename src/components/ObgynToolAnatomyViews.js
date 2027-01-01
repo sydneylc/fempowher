@@ -35,7 +35,7 @@ const TOOL_CLINICIAN_SUBTITLES = {
   tenaculum: 'Stabilizing the Cervix',
   uterine_sound: 'Measuring Uterine Depth',
   insertion_tube: 'Placing the Folded IUD',
-  iud_device: 'IUD Strings at the Cervix',
+  iud_device: 'IUD Positioned Inside the Uterus',
   medical_scissors: 'Trimming IUD Strings'
 };
 
@@ -55,12 +55,263 @@ const TOOL_SIDE_SUBTITLES = {
 export function ClinicianBetweenLegsView({
   toolId,
   speculumSize = 'graves',
+  iudVariant = 'hormonal',
   vaginaConfig,
   progress = 0.72,
   isPlaying = false,
   onTogglePlay,
   onChangeProgress
 }) {
+  // Dedicated front-facing "IUD in the Uterus" view when viewing the IUD Device (no speculum, no legs)
+  if (toolId === 'iud_device') {
+    const isCopper = iudVariant === 'copper';
+    const variantLabel = isCopper ? 'Copper IUD' : 'Hormonal IUD';
+    const stringStroke = isCopper ? '#5C88B8' : '#7A6860';
+    const copperCoilLines = [];
+    if (isCopper) {
+      for (let i = 0; i < 15; i++) {
+        const y = 84 + i * 2.55;
+        copperCoilLines.push(
+          h('line', {
+            key: `coil-${i}`,
+            x1: 175.6,
+            y1: y,
+            x2: 184.4,
+            y2: y + 0.8,
+            stroke: i % 2 === 0 ? '#D97B42' : '#A85223',
+            strokeWidth: 1.55,
+            strokeLinecap: 'round'
+          })
+        );
+      }
+    }
+
+    return h(
+      'div',
+      {
+        id: 'ObgynToolClinicianViewCard1',
+        className: 'rounded-3xl border-2 border-[#2B2235] bg-white p-3.5 shadow-sm flex flex-col justify-between h-full min-h-[275px]'
+      },
+      h(
+        'div',
+        { className: 'flex items-start justify-between gap-2' },
+        h(
+          'div',
+          { className: 'min-w-0' },
+          h(
+            'h3',
+            { className: 'text-base sm:text-lg font-black text-[#2B2235] leading-tight' },
+            "Clinician's View"
+          ),
+          h(
+            'p',
+            { className: 'text-[10px] font-bold text-[#6E5D78] mt-0.5' },
+            'Front Anatomy View: IUD Resting Inside the Uterus'
+          )
+        ),
+        h(
+          'span',
+          { className: 'px-2.5 py-0.5 rounded-full text-[10px] font-extrabold bg-[#FFF0F6] text-[#9F133A] border border-[#FEACEC] shrink-0' },
+          variantLabel
+        )
+      ),
+      h(
+        'div',
+        { className: 'flex-1 min-h-[205px] mt-2 rounded-2xl overflow-hidden border border-[#F3E6EE] bg-[#FFF9FC] flex items-center justify-center' },
+        h(
+          'svg',
+          {
+            viewBox: '0 0 360 220',
+            className: 'w-full h-full select-none',
+            xmlns: 'http://www.w3.org/2000/svg'
+          },
+          h(
+            'defs',
+            null,
+            h(
+              'linearGradient',
+              { id: 'iud-ut-outer', x1: '0%', y1: '0%', x2: '0%', y2: '100%' },
+              h('stop', { offset: '0%', stopColor: '#DF6489' }),
+              h('stop', { offset: '100%', stopColor: '#9F133A' })
+            ),
+            h(
+              'linearGradient',
+              { id: 'iud-ut-cavity', x1: '0%', y1: '0%', x2: '0%', y2: '100%' },
+              h('stop', { offset: '0%', stopColor: '#FDF2F8' }),
+              h('stop', { offset: '100%', stopColor: '#FBCFE8' })
+            ),
+            h(
+              'linearGradient',
+              { id: 'iud-hormone-sleeve', x1: '0%', y1: '0%', x2: '100%', y2: '0%' },
+              h('stop', { offset: '0%', stopColor: '#EDE6D8' }),
+              h('stop', { offset: '45%', stopColor: '#FFFDF8' }),
+              h('stop', { offset: '100%', stopColor: '#E5DCCB' })
+            )
+          ),
+          h('rect', { x: 0, y: 0, width: 360, height: 220, fill: '#FFF9FC' }),
+
+          // Fallopian tubes & soft ovaries (left & right)
+          h('path', {
+            d: 'M 136 62 C 110 52, 86 58, 76 74 C 72 80, 78 86, 84 82 C 92 70, 110 66, 132 74',
+            fill: 'none',
+            stroke: '#D85A7F',
+            strokeWidth: 7.5,
+            strokeLinecap: 'round'
+          }),
+          h('path', {
+            d: 'M 136 62 C 110 52, 86 58, 76 74',
+            fill: 'none',
+            stroke: '#881337',
+            strokeWidth: 1.3,
+            strokeLinecap: 'round'
+          }),
+          h('ellipse', { cx: 88, cy: 92, rx: 13, ry: 8.5, transform: 'rotate(-16 88 92)', fill: '#F9A8D4', stroke: '#9F133A', strokeWidth: 1.3 }),
+
+          h('path', {
+            d: 'M 224 62 C 250 52, 274 58, 284 74 C 288 80, 282 86, 276 82 C 268 70, 250 66, 228 74',
+            fill: 'none',
+            stroke: '#D85A7F',
+            strokeWidth: 7.5,
+            strokeLinecap: 'round'
+          }),
+          h('path', {
+            d: 'M 224 62 C 250 52, 274 58, 284 74',
+            fill: 'none',
+            stroke: '#881337',
+            strokeWidth: 1.3,
+            strokeLinecap: 'round'
+          }),
+          h('ellipse', { cx: 272, cy: 92, rx: 13, ry: 8.5, transform: 'rotate(16 272 92)', fill: '#F9A8D4', stroke: '#9F133A', strokeWidth: 1.3 }),
+
+          // Upper vaginal canal below the cervix
+          h('path', {
+            d: 'M 154 152 C 148 164, 150 192, 152 214 L 208 214 C 210 192, 212 164, 206 152 Z',
+            fill: '#7F1237',
+            stroke: '#C4456E',
+            strokeWidth: 2.8,
+            strokeLinejoin: 'round'
+          }),
+
+          // Pear-shaped muscular uterus outer wall
+          h('path', {
+            d: 'M 180 30 C 214 30, 236 52, 232 82 C 228 106, 208 128, 202 150 C 199 162, 192 168, 180 168 C 168 168, 161 162, 158 150 C 152 128, 132 106, 128 82 C 124 52, 146 30, 180 30 Z',
+            fill: 'url(#iud-ut-outer)',
+            stroke: '#6B0F2E',
+            strokeWidth: 1.8,
+            strokeLinejoin: 'round'
+          }),
+
+          // Soft triangular inner uterine cavity & cervical canal
+          h('path', {
+            d: 'M 180 48 C 202 48, 215 62, 210 80 C 205 98, 192 118, 187 138 L 186 164 C 182 166, 178 166, 174 164 L 173 138 C 168 118, 155 98, 150 80 C 145 62, 158 48, 180 48 Z',
+            fill: 'url(#iud-ut-cavity)',
+            stroke: '#9F133A',
+            strokeWidth: 1.2,
+            strokeLinejoin: 'round'
+          }),
+
+          // Cute Smooth Rounded IUD Nestled Comfortably Inside the Uterine Cavity
+          h(
+            'g',
+            { id: 'FrontUterusCuteIudGroup' },
+            // Soft gently arched pearl-white T-arms with cute rounded teardrop bulb tips
+            h('path', {
+              d: 'M 180 79 C 179.5 64, 166 61, 150 70 M 180 79 C 180.5 64, 194 61, 210 70',
+              fill: 'none',
+              stroke: '#52465C',
+              strokeWidth: 5.2,
+              strokeLinecap: 'round'
+            }),
+            h('path', {
+              d: 'M 180 79 C 179.5 64, 166 61, 150 70 M 180 79 C 180.5 64, 194 61, 210 70',
+              fill: 'none',
+              stroke: '#FFFDF8',
+              strokeWidth: 3.4,
+              strokeLinecap: 'round'
+            }),
+            // Cute rounded teardrop arm tips
+            h('ellipse', { cx: 149.2, cy: 70.6, rx: 3.6, ry: 2.3, transform: 'rotate(-26 149.2 70.6)', fill: '#FFFDF8', stroke: '#52465C', strokeWidth: 1.1 }),
+            h('ellipse', { cx: 210.8, cy: 70.6, rx: 3.6, ry: 2.3, transform: 'rotate(26 210.8 70.6)', fill: '#FFFDF8', stroke: '#52465C', strokeWidth: 1.1 }),
+
+            // Central vertical pearl stem
+            h('line', { x1: 180, y1: 76, x2: 180, y2: 132, stroke: '#52465C', strokeWidth: 5.0, strokeLinecap: 'round' }),
+            h('line', { x1: 180, y1: 76, x2: 180, y2: 132, stroke: '#FFFDF8', strokeWidth: 3.2, strokeLinecap: 'round' }),
+
+            // Hormone sleeve (smooth pearl-cream) OR neat fine glossy copper wire coil
+            isCopper
+              ? h(
+                  'g',
+                  null,
+                  h('rect', { x: 175.4, y: 82.5, width: 9.2, height: 39.5, rx: 3.2, fill: '#C96F3B', stroke: '#7C3515', strokeWidth: 1.0 }),
+                  ...copperCoilLines
+                )
+              : h('rect', {
+                  x: 175.4,
+                  y: 82,
+                  width: 9.2,
+                  height: 40.5,
+                  rx: 4.5,
+                  fill: 'url(#iud-hormone-sleeve)',
+                  stroke: '#6E5D78',
+                  strokeWidth: 1.15
+                }),
+
+            // Cute rounded bottom eyelet loop
+            h('circle', { cx: 180, cy: 135, r: 3.5, fill: '#FFFDF8', stroke: '#52465C', strokeWidth: 1.2 }),
+            h('circle', { cx: 180, cy: 135, r: 1.3, fill: '#FBCFE8' }),
+
+            // Delicate soft retrieval strings emerging ~2 cm below the cervix into the upper vaginal canal
+            h('path', { d: 'M 178.8 138.5 C 177.5 154, 179.5 170, 176.5 186', fill: 'none', stroke: stringStroke, strokeWidth: 1.35, strokeLinecap: 'round' }),
+            h('path', { d: 'M 181.2 138.5 C 182.5 154, 180.5 170, 184.5 184', fill: 'none', stroke: stringStroke, strokeWidth: 1.35, strokeLinecap: 'round' })
+          ),
+
+          // Clean Labeled Callouts (Zero overlap!)
+          // Uterus
+          h('g', null,
+            h('line', { x1: 136, y1: 50, x2: 76, y2: 32, stroke: '#9F133A', strokeWidth: 1.15 }),
+            h('circle', { cx: 136, cy: 50, r: 2.2, fill: '#9F133A' }),
+            h('rect', { x: 18, y: 21, width: 58, height: 20, rx: 10, fill: '#FFFFFF', stroke: '#9F133A', strokeWidth: 1.1 }),
+            h('text', { x: 47, y: 34, textAnchor: 'middle', fontSize: 9.5, fontWeight: 800, fill: '#9F133A', fontFamily: 'system-ui, sans-serif' }, 'Uterus')
+          ),
+          // Fallopian Tube
+          h('g', null,
+            h('line', { x1: 84, y1: 72, x2: 64, y2: 124, stroke: '#BE185D', strokeWidth: 1.1 }),
+            h('circle', { cx: 84, cy: 72, r: 2.1, fill: '#BE185D' }),
+            h('rect', { x: 12, y: 120, width: 92, height: 20, rx: 10, fill: '#FFFFFF', stroke: '#BE185D', strokeWidth: 1.1 }),
+            h('text', { x: 58, y: 133, textAnchor: 'middle', fontSize: 9.2, fontWeight: 800, fill: '#BE185D', fontFamily: 'system-ui, sans-serif' }, 'Fallopian Tube')
+          ),
+          // IUD
+          h('g', null,
+            h('line', { x1: 185, y1: 96, x2: 266, y2: 34, stroke: isCopper ? '#B45309' : '#7A1634', strokeWidth: 1.15 }),
+            h('circle', { cx: 185, cy: 96, r: 2.2, fill: isCopper ? '#B45309' : '#7A1634' }),
+            h('rect', { x: 264, y: 22, width: 84, height: 20, rx: 10, fill: '#FFFFFF', stroke: isCopper ? '#B45309' : '#7A1634', strokeWidth: 1.1 }),
+            h('text', { x: 306, y: 35, textAnchor: 'middle', fontSize: 9.2, fontWeight: 800, fill: isCopper ? '#92400E' : '#7A1634', fontFamily: 'system-ui, sans-serif' }, variantLabel)
+          ),
+          // Cervix
+          h('g', null,
+            h('line', { x1: 196, y1: 152, x2: 274, y2: 142, stroke: '#D81159', strokeWidth: 1.15 }),
+            h('circle', { cx: 196, cy: 152, r: 2.2, fill: '#D81159' }),
+            h('rect', { x: 274, y: 132, width: 64, height: 20, rx: 10, fill: '#FFFFFF', stroke: '#D81159', strokeWidth: 1.1 }),
+            h('text', { x: 306, y: 145, textAnchor: 'middle', fontSize: 9.5, fontWeight: 800, fill: '#9F133A', fontFamily: 'system-ui, sans-serif' }, 'Cervix')
+          ),
+          // Retrieval Strings
+          h('g', null,
+            h('line', { x1: 183, y1: 178, x2: 254, y2: 186, stroke: '#475569', strokeWidth: 1.1 }),
+            h('circle', { cx: 183, cy: 178, r: 2.1, fill: '#475569' }),
+            h('rect', { x: 252, y: 176, width: 96, height: 20, rx: 10, fill: '#FFFFFF', stroke: '#475569', strokeWidth: 1.1 }),
+            h('text', { x: 300, y: 189, textAnchor: 'middle', fontSize: 9.0, fontWeight: 800, fill: '#334155', fontFamily: 'system-ui, sans-serif' }, 'Retrieval Strings')
+          ),
+          // Vaginal Canal
+          h('g', null,
+            h('line', { x1: 154, y1: 192, x2: 104, y2: 194, stroke: '#7F1237', strokeWidth: 1.1 }),
+            h('circle', { cx: 154, cy: 192, r: 2.1, fill: '#7F1237' }),
+            h('rect', { x: 14, y: 184, width: 90, height: 20, rx: 10, fill: '#FFFFFF', stroke: '#7F1237', strokeWidth: 1.1 }),
+            h('text', { x: 59, y: 197, textAnchor: 'middle', fontSize: 9.2, fontWeight: 800, fill: '#7F1237', fontFamily: 'system-ui, sans-serif' }, 'Vaginal Canal')
+          )
+        )
+      )
+    );
+  }
   const { vType, outer, shade } = vaginaConfig;
 
   const skinBase = outer;
@@ -463,6 +714,7 @@ export function ClinicianBetweenLegsView({
 export function SideAnatomyCrossSectionView({
   toolId,
   speculumSize = 'graves',
+  iudVariant = 'hormonal',
   vaginaConfig,
   progress = 0.72,
   isPlaying = false,
@@ -479,9 +731,12 @@ export function SideAnatomyCrossSectionView({
 
   const p = clamp01(progress);
   const isSpec = toolId === 'speculum';
-  const enterT = isSpec ? easeInOut(p / 0.48) : 1;
-  const openT = isSpec ? easeInOut((p - 0.45) / 0.55) : 0.88;
-  const toolActT = isSpec ? 0 : easeInOut(p);
+  const isIud = toolId === 'iud_device';
+  const isCopper = iudVariant === 'copper';
+  // When viewing the IUD in place, NO speculum is present: vaginal canal & surrounding organs stay naturally relaxed!
+  const enterT = isIud ? 0 : isSpec ? easeInOut(p / 0.48) : 1;
+  const openT = isIud ? 0 : isSpec ? easeInOut((p - 0.45) / 0.55) : 0.88;
+  const toolActT = isIud ? 1 : isSpec ? 0 : easeInOut(p);
 
   // Speculum geometry in sagittal view: Huffman thinner, Pederson narrow, Long Pederson longer & narrow, Graves wider curved
   const isPedersonLike = speculumSize === 'pederson' || speculumSize === 'long_pederson';
@@ -665,22 +920,71 @@ export function SideAnatomyCrossSectionView({
       );
     }
     if (toolId === 'iud_device') {
+      const stringStroke = isCopper ? '#5C88B8' : '#7A6860';
+      const copperSideLines = [];
+      if (isCopper) {
+        for (let i = 0; i < 11; i++) {
+          const f = i / 10;
+          const cx = 247 + f * 29;
+          const cy = 138 + f * 15.2;
+          copperSideLines.push(
+            h('line', {
+              key: `sc-${i}`,
+              x1: (cx - 1.5).toFixed(1),
+              y1: (cy + 3.0).toFixed(1),
+              x2: (cx + 1.5).toFixed(1),
+              y2: (cy - 3.0).toFixed(1),
+              stroke: i % 2 === 0 ? '#D97B42' : '#9A441D',
+              strokeWidth: 1.5,
+              strokeLinecap: 'round'
+            })
+          );
+        }
+      }
       return h(
         'g',
-        { opacity: 0.45 + toolActT * 0.55 },
-        // T-shaped IUD seated cleanly inside the uterine cavity
+        { id: 'SideAnatomyCuteIudGroup' },
+        // Cute smooth rounded arched pearl-white T-arms nestled softly inside the uterine fundus
         h('path', {
-          d: 'M 225 128 Q 238 117 248 126 M 225 128 Q 222 144 235 147',
+          d: 'M 244 136 C 234 131, 228 124, 236 119 M 244 136 C 235 138, 226 141, 233 148',
           fill: 'none',
-          stroke: '#FFFFFF',
-          strokeWidth: 3.4,
+          stroke: '#52465C',
+          strokeWidth: 4.4,
           strokeLinecap: 'round'
         }),
-        h('line', { x1: 235, y1: 132, x2: 282, y2: 155, stroke: '#E05A93', strokeWidth: 4.5, strokeLinecap: 'round' }),
-        h('line', { x1: 235, y1: 132, x2: 282, y2: 155, stroke: '#2B2235', strokeWidth: 1.1, strokeLinecap: 'round' }),
-        // Soft trailing strings passing through cervix into upper vaginal canal
-        h('path', { d: 'M 284 156 Q 316 169 348 175', fill: 'none', stroke: '#334155', strokeWidth: 1.5, strokeLinecap: 'round' }),
-        h('path', { d: 'M 284 156 Q 314 173 344 181', fill: 'none', stroke: '#475569', strokeWidth: 1.4, strokeLinecap: 'round' })
+        h('path', {
+          d: 'M 244 136 C 234 131, 228 124, 236 119 M 244 136 C 235 138, 226 141, 233 148',
+          fill: 'none',
+          stroke: '#FFFDF8',
+          strokeWidth: 2.8,
+          strokeLinecap: 'round'
+        }),
+        // Soft rounded teardrop arm tips
+        h('circle', { cx: 236.5, cy: 119, r: 2.3, fill: '#FFFDF8', stroke: '#52465C', strokeWidth: 0.9 }),
+        h('circle', { cx: 233.2, cy: 148.2, r: 2.3, fill: '#FFFDF8', stroke: '#52465C', strokeWidth: 0.9 }),
+
+        // Smooth pearl stem + rounded hormone sleeve OR fine warm copper coil
+        h('line', { x1: 243, y1: 136, x2: 284, y2: 158, stroke: '#52465C', strokeWidth: 4.4, strokeLinecap: 'round' }),
+        h('line', { x1: 243, y1: 136, x2: 284, y2: 158, stroke: '#FFFDF8', strokeWidth: 2.8, strokeLinecap: 'round' }),
+        isCopper
+          ? h(
+              'g',
+              null,
+              h('line', { x1: 247, y1: 138, x2: 276, y2: 153.2, stroke: '#C96F3B', strokeWidth: 6.4, strokeLinecap: 'round' }),
+              ...copperSideLines
+            )
+          : h(
+              'g',
+              null,
+              h('line', { x1: 247, y1: 138, x2: 276, y2: 153.2, stroke: '#6E5D78', strokeWidth: 7.4, strokeLinecap: 'round' }),
+              h('line', { x1: 247, y1: 138, x2: 276, y2: 153.2, stroke: '#F6F0E4', strokeWidth: 5.4, strokeLinecap: 'round' })
+            ),
+
+        // Cute tiny rounded eyelet at cervix entrance
+        h('circle', { cx: 286, cy: 159, r: 2.7, fill: '#FFFDF8', stroke: '#52465C', strokeWidth: 1.0 }),
+        // Delicate soft retrieval strings curving gently ~2 cm into the resting upper vaginal canal
+        h('path', { d: 'M 288.5 160.2 Q 312 170 336 174', fill: 'none', stroke: stringStroke, strokeWidth: 1.35, strokeLinecap: 'round' }),
+        h('path', { d: 'M 288.5 160.2 Q 310 174 333 179', fill: 'none', stroke: stringStroke, strokeWidth: 1.3, strokeLinecap: 'round' })
       );
     }
     if (toolId === 'medical_scissors') {
@@ -734,29 +1038,34 @@ export function SideAnatomyCrossSectionView({
         h(
           'span',
           { className: 'px-2.5 py-0.5 rounded-full text-[10px] font-extrabold bg-[#FFF0F6] text-[#9F133A] border border-[#FEACEC]' },
-          speculumSize === 'pederson'
-            ? 'Pederson (Flat & Narrow)'
-            : speculumSize === 'long_pederson'
-              ? 'Long Pederson (Narrow & Long)'
-              : speculumSize === 'huffman'
-                ? 'Huffman / Pediatric'
-                : 'Graves (Wider & Curved)'
+          isIud
+            ? isCopper
+              ? 'Copper IUD'
+              : 'Hormonal IUD'
+            : speculumSize === 'pederson'
+              ? 'Pederson (Flat & Narrow)'
+              : speculumSize === 'long_pederson'
+                ? 'Long Pederson (Narrow & Long)'
+                : speculumSize === 'huffman'
+                  ? 'Huffman / Pediatric'
+                  : 'Graves (Wider & Curved)'
         ),
-        h(
-          'button',
-          {
-            type: 'button',
-            id: 'SideAnatomyPlayToggleBtn1',
-            onClick: onTogglePlay,
-            className: `px-2.5 py-1.5 rounded-full border-2 text-[10.5px] font-black flex items-center gap-1 transition cursor-pointer shrink-0 ${
-              isPlaying
-                ? 'border-[#D81159] bg-[#9F133A] text-white'
-                : 'border-[#CF366C] bg-[#FFF0F6] text-[#9F133A] hover:bg-[#FCE7F3]'
-            }`
-          },
-          h('span', null, isPlaying ? '⏸' : '▶'),
-          h('span', null, isPlaying ? 'Pause' : 'Play')
-        )
+        !isIud &&
+          h(
+            'button',
+            {
+              type: 'button',
+              id: 'SideAnatomyPlayToggleBtn1',
+              onClick: onTogglePlay,
+              className: `px-2.5 py-1.5 rounded-full border-2 text-[10.5px] font-black flex items-center gap-1 transition cursor-pointer shrink-0 ${
+                isPlaying
+                  ? 'border-[#D81159] bg-[#9F133A] text-white'
+                  : 'border-[#CF366C] bg-[#FFF0F6] text-[#9F133A] hover:bg-[#FCE7F3]'
+              }`
+            },
+            h('span', null, isPlaying ? '⏸' : '▶'),
+            h('span', null, isPlaying ? 'Pause' : 'Play')
+          )
       )
     ),
 
@@ -960,9 +1269,10 @@ export function SideAnatomyCrossSectionView({
           strokeWidth: 1.1
         }),
 
-        // 10. SPECULUM IN SIDE PROFILE (NO HANDS! Rear viewing entrance & full canal open WIDE!)
-        h(
-          'g',
+        // 10. SPECULUM IN SIDE PROFILE (NO HANDS! Hidden cleanly when viewing the IUD resting in the uterus!)
+        !isIud &&
+          h(
+            'g',
           {
             id: 'SideSpeculumGroup',
             transform: `rotate(${baseDeg} ${pivotX.toFixed(1)} ${pivotY.toFixed(1)})`
@@ -1119,33 +1429,41 @@ export function SideAnatomyCrossSectionView({
           h('text', { x: 592, y: 247.5, textAnchor: 'middle', fontSize: 10.5, fontWeight: 800, fill: '#7F1237', fontFamily: 'system-ui, sans-serif' }, 'Vaginal Canal')
         ),
 
-        // Speculum callout
-        h('g', null,
-          h('line', { x1: pivotX + 18, y1: pivotY + 42, x2: 538, y2: 280, stroke: ink, strokeWidth: 1.2, strokeDasharray: '3,2' }),
-          h('rect', { x: 538, y: 268, width: 96, height: 22, rx: 11, fill: '#FFFFFF', stroke: ink, strokeWidth: 1.2 }),
-          h('text', { x: 586, y: 282.5, textAnchor: 'middle', fontSize: 10.5, fontWeight: 800, fill: ink, fontFamily: 'system-ui, sans-serif' }, 'Speculum')
-        )
+        // Speculum callout (or IUD callout when viewing the IUD in place without a speculum!)
+        isIud
+          ? h('g', null,
+              h('line', { x1: 266, y1: 148, x2: 538, y2: 168, stroke: isCopper ? '#B45309' : '#7A1634', strokeWidth: 1.25 }),
+              h('circle', { cx: 266, cy: 148, r: 2.5, fill: isCopper ? '#B45309' : '#7A1634' }),
+              h('rect', { x: 538, y: 157, width: 102, height: 22, rx: 11, fill: '#FFFFFF', stroke: isCopper ? '#B45309' : '#7A1634', strokeWidth: 1.2 }),
+              h('text', { x: 589, y: 171.5, textAnchor: 'middle', fontSize: 10.5, fontWeight: 800, fill: isCopper ? '#92400E' : '#7A1634', fontFamily: 'system-ui, sans-serif' }, isCopper ? 'Copper IUD' : 'Hormonal IUD')
+            )
+          : h('g', null,
+              h('line', { x1: pivotX + 18, y1: pivotY + 42, x2: 538, y2: 280, stroke: ink, strokeWidth: 1.2, strokeDasharray: '3,2' }),
+              h('rect', { x: 538, y: 268, width: 96, height: 22, rx: 11, fill: '#FFFFFF', stroke: ink, strokeWidth: 1.2 }),
+              h('text', { x: 586, y: 282.5, textAnchor: 'middle', fontSize: 10.5, fontWeight: 800, fill: ink, fontFamily: 'system-ui, sans-serif' }, 'Speculum')
+            )
       )
     ),
 
-    // Bottom Synced Insert & Open Dial (matches Clinician's View!)
-    h(
-      'div',
-      { className: 'flex items-center gap-2.5 pt-2.5 mt-2 border-t border-[#F3E6EE]' },
+    // Bottom Synced Insert & Open Dial (hidden when viewing static IUD in place without a speculum)
+    !isIud &&
       h(
-        'span',
-        { className: 'text-[10px] font-extrabold text-[#6E5D78] whitespace-nowrap' },
-        toolId === 'speculum' ? 'Insert & Open' : 'Step Motion'
-      ),
-      h('input', {
-        type: 'range',
-        id: 'SideAnatomyInsertSlider1',
-        min: 0,
-        max: 100,
-        value: Math.round(p * 100),
-        onChange: (e) => onChangeProgress && onChangeProgress(Number(e.target.value) / 100),
-        className: 'w-full accent-[#D81159] cursor-pointer h-1.5'
-      })
-    )
+        'div',
+        { className: 'flex items-center gap-2.5 pt-2.5 mt-2 border-t border-[#F3E6EE]' },
+        h(
+          'span',
+          { className: 'text-[10px] font-extrabold text-[#6E5D78] whitespace-nowrap' },
+          toolId === 'speculum' ? 'Insert & Open' : 'Step Motion'
+        ),
+        h('input', {
+          type: 'range',
+          id: 'SideAnatomyInsertSlider1',
+          min: 0,
+          max: 100,
+          value: Math.round(p * 100),
+          onChange: (e) => onChangeProgress && onChangeProgress(Number(e.target.value) / 100),
+          className: 'w-full accent-[#D81159] cursor-pointer h-1.5'
+        })
+      )
   );
 }

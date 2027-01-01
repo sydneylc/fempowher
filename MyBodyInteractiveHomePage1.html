@@ -19131,9 +19131,12 @@
     // Notify parent MyBodyHomePage when scrolling so the top "My Body" title area shrinks when scrolling down
     (function setupScrollShrinkNotification() {
       const topSettings = document.getElementById('InteractiveTopSettings1');
+      let lastInnerScrolled = false;
       const notifyScroll = () => {
         const scrollTop = window.scrollY || document.documentElement.scrollTop || document.body.scrollTop || 0;
-        const isScrolled = scrollTop > 20;
+        if (scrollTop > 80) lastInnerScrolled = true;
+        else if (scrollTop < 12) lastInnerScrolled = false;
+        const isScrolled = lastInnerScrolled;
         if (topSettings) {
           topSettings.style.padding = isScrolled ? '6px 12px' : '';
           topSettings.style.transition = 'padding 0.18s ease';

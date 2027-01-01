@@ -29,10 +29,19 @@ export default function MyBodyHomePage({
   useEffect(() => {
     const handleMessage = (event) => {
       if (event && event.data && event.data.type === 'MY_BODY_SCROLL') {
-        setIsScrolledDown(Boolean(event.data.isScrolled || event.data.scrollTop > 20));
+        const st = Number(event.data.scrollTop) || 0;
+        // Wide hysteresis dead-band (>80px to shrink, <12px to expand) prevents
+        // any iframe-height feedback bounce loop on short pages like My Body Settings!
+        setIsScrolledDown((prev) => {
+          if (st > 80) return true;
+          if (st < 12) return false;
+          return prev;
+        });
       }
       if (event && event.data && event.data.type === 'MY_BODY_SETTINGS_PAGE_STATE') {
-        setIsSettingsPageOpen(Boolean(event.data.isOpen));
+        const openNow = Boolean(event.data.isOpen);
+        setIsSettingsPageOpen(openNow);
+        if (openNow) setIsScrolledDown(false);
       }
       if (event && event.data && event.data.type === 'MY_BODY_FULLSCREEN_STATE') {
         setIsFullScreenMap(Boolean(event.data.isFullScreen));
@@ -184,6 +193,8 @@ export default function MyBodyHomePage({
     }
   };
 
+  const compactHeader = isScrolledDown && !isSettingsPageOpen;
+
   return h(
     'div',
     {
@@ -199,7 +210,7 @@ export default function MyBodyHomePage({
         'div',
         {
           className: `w-full px-3 sm:px-5 shrink-0 bg-white border-b border-[#FEACEC]/50 transition-all duration-150 ${
-            isScrolledDown ? 'py-0.5' : 'pt-2.5 pb-1.5'
+            compactHeader ? 'py-0.5' : 'pt-2.5 pb-1.5'
           }`
         },
       h(
@@ -209,7 +220,7 @@ export default function MyBodyHomePage({
           'div',
           {
             className: `shrink-0 origin-left transition-transform duration-150 ${
-              isScrolledDown ? 'scale-75' : 'scale-100'
+              compactHeader ? 'scale-75' : 'scale-100'
             }`
           },
           renderSubpageBackButton(handleTopBackClick, t, lang)
@@ -218,7 +229,7 @@ export default function MyBodyHomePage({
           'h1',
           {
             className: `font-extrabold text-center flex-1 transition-all duration-150 ${
-              isScrolledDown ? 'text-sm sm:text-base leading-tight' : 'text-xl sm:text-2xl'
+              compactHeader ? 'text-sm sm:text-base leading-tight' : 'text-xl sm:text-2xl'
             }`,
             style: { color: '#9F133A' }
           },
@@ -235,7 +246,7 @@ export default function MyBodyHomePage({
             type: 'button',
             onClick: handleMyBodySettingsClick,
             className: `shrink-0 origin-right flex items-center gap-2 px-2.5 py-1.5 rounded-xl border-2 border-black bg-white hover:bg-black/5 shadow-sm cursor-pointer transition-all duration-150 active:scale-95 ${
-              isScrolledDown ? 'scale-75' : 'scale-100'
+              compactHeader ? 'scale-75' : 'scale-100'
             }`,
             title: tr('mySettingsBtn', 'My Settings')
           },
@@ -251,7 +262,7 @@ export default function MyBodyHomePage({
     // Embedded MyBodyInteractiveHomePage1.html
     h('iframe', {
       ref: iframeRef,
-      src: './MyBodyInteractiveHomePage1.html?v=539&old=218',
+      src: './MyBodyInteractiveHomePage1.html?v=540&old=218',
       title: tr('eduBtnMyBody', 'My Body'),
       className: 'flex-1 w-full h-full border-0 bg-white',
       style: { backgroundColor: '#ffffff' },

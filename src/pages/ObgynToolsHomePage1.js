@@ -9,11 +9,11 @@
 
 import React, { useState, useMemo, useEffect } from 'https://esm.sh/react@18.3.1';
 import { renderSubpageBackButton } from './PregnancyHomePage.js?v=429';
-import ObgynTool3DViewer from '../components/ObgynTool3DViewer.js?v=534';
+import ObgynTool3DViewer from '../components/ObgynTool3DViewer.js?v=535';
 import {
   ClinicianBetweenLegsView,
   SideAnatomyCrossSectionView
-} from '../components/ObgynToolAnatomyViews.js?v=534';
+} from '../components/ObgynToolAnatomyViews.js?v=535';
 import {
   MY_VAGINA_STORAGE_KEY,
   loadSavedMyVaginaState,
@@ -203,17 +203,17 @@ function renderObgynToolIcon(toolId) {
     return h(
       'svg',
       { viewBox: '0 0 48 48', className: 'w-9 h-9 shrink-0', fill: 'none', xmlns: 'http://www.w3.org/2000/svg' },
-      // Left upper prong + inward curved single-tooth tip
+      // Left upper prong with crisp tight ~90-degree rounded bend straight inward into a tapered single-tooth point
       h('path', {
-        d: 'M22.7 16.5 L20.1 4.4 C19.9 3.1, 20.6 2.5, 22.8 3.2',
+        d: 'M22.7 16.5 L18.8 4.8 Q18.4 3.0 20.4 3.3 L23.0 4.0',
         stroke: '#2B2235',
         strokeWidth: '1.55',
         strokeLinecap: 'round',
         strokeLinejoin: 'round'
       }),
-      // Right upper prong + opposing inward curved single-tooth tip
+      // Right upper prong with opposing crisp tight ~90-degree rounded bend straight inward into a tapered single-tooth point
       h('path', {
-        d: 'M25.3 16.5 L27.9 4.4 C28.1 3.1, 27.4 2.5, 25.2 3.2',
+        d: 'M25.3 16.5 L29.2 4.8 Q29.6 3.0 27.6 3.3 L25.0 4.0',
         stroke: '#2B2235',
         strokeWidth: '1.55',
         strokeLinecap: 'round',

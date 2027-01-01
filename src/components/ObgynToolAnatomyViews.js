@@ -371,9 +371,9 @@ export function ClinicianBetweenLegsView({
       const tipY = vy + 1 + (1 - toolActT) * 32;
       secondaryToolSvg = `
         <g opacity="${(0.35 + toolActT * 0.65).toFixed(2)}">
-          <!-- Slender Schroeder upper prongs curving sharply inward into opposing single-tooth tips -->
-          <path d="M ${vx - 1.4} ${tipY + 15} L ${vx - 3.6} ${tipY - 1.5} C ${vx - 3.8} ${tipY - 3.2}, ${vx - 2.6} ${tipY - 4.0}, ${vx - 0.6} ${tipY - 2.8}" fill="none" stroke="#2B2235" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" />
-          <path d="M ${vx + 1.4} ${tipY + 15} L ${vx + 3.6} ${tipY - 1.5} C ${vx + 3.8} ${tipY - 3.2}, ${vx + 2.6} ${tipY - 4.0}, ${vx + 0.6} ${tipY - 2.8}" fill="none" stroke="#475569" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" />
+          <!-- Slender Schroeder upper prongs with crisp tight 90-degree rounded inward bends & opposing tapered single-tooth points -->
+          <path d="M ${vx - 1.5} ${tipY + 15} L ${vx - 4.8} ${tipY - 1.8} Q ${vx - 5.2} ${tipY - 4.0} ${vx - 3.0} ${tipY - 3.6} L ${vx - 0.7} ${tipY - 2.6}" fill="none" stroke="#2B2235" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M ${vx + 1.5} ${tipY + 15} L ${vx + 4.8} ${tipY - 1.8} Q ${vx + 5.2} ${tipY - 4.0} ${vx + 3.0} ${tipY - 3.6} L ${vx + 0.7} ${tipY - 2.6}" fill="none" stroke="#475569" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" />
           <!-- Flush flat rectangular box-lock joint (zero circle!) -->
           <rect x="${vx - 2.3}" y="${tipY + 14.5}" width="4.6" height="6.8" rx="0.8" fill="#E2E8F0" stroke="#2B2235" stroke-width="1.05" />
           <!-- Slender flaring lower shanks + serrated ratchet -->
@@ -825,20 +825,20 @@ export function SideAnatomyCrossSectionView({
       return h(
         'g',
         { transform: `translate(${adv.toFixed(1)}, ${(adv * 0.2).toFixed(1)})` },
-        // Upper slender Schroeder prongs with sharply inward-curved opposing single-tooth tips holding cervix
+        // Upper slender Schroeder prongs with crisp tight ~90-degree rounded inward bends & opposing tapered single-tooth points
         h('path', {
-          d: 'M 382 174 L 314 159 C 309 158, 307 160.5, 310.5 164',
+          d: 'M 382 174 L 315 156 Q 310.5 155 310.8 159.2 L 312.2 162.8',
           fill: 'none',
           stroke: '#2B2235',
-          strokeWidth: 2.3,
+          strokeWidth: 2.1,
           strokeLinecap: 'round',
           strokeLinejoin: 'round'
         }),
         h('path', {
-          d: 'M 382 178 L 313 167 C 308.5 166.5, 307 164, 310.5 162.5',
+          d: 'M 382 178 L 313 170 Q 308.8 169.5 310.2 165.8 L 312.0 163.8',
           fill: 'none',
           stroke: '#475569',
-          strokeWidth: 2.2,
+          strokeWidth: 2.1,
           strokeLinecap: 'round',
           strokeLinejoin: 'round'
         }),

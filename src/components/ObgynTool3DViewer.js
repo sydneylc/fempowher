@@ -608,29 +608,51 @@ function buildToolMesh(toolId, opts = {}) {
     addSmoothCylinder(mb, [-0.048, 0.13, 0.012], [-0.088, -0.06, 0.008], 0.042, 0.038, 16, steelMid, { capA: false, capB: false });
     addSmoothCylinder(mb, [0.048, 0.13, -0.012], [0.088, -0.06, -0.008], 0.042, 0.038, 16, steelBright, { capA: false, capB: false });
 
-    // 2. Slender upper jaws rising from box-lock, making a crisp rounded bend inward into opposing tapered single-tooth points
+    // 2. Slender upper jaws rising straight & sleek from box-lock, making a crisp tight ~90-degree
+    // rounded bend straight inward into smoothly tapered opposing single-tooth pointed tips
+    // (one continuous silky-smooth spline tube, zero seams or bulbous loops!)
     const buildUpperProng = (sideSign, shaftColor) => {
       const s = sideSign;
-      const zOff = sideSign < 0 ? -0.006 : 0.006;
-      const pts = [
-        { p: [s * 0.072, 0.56, zOff], r: 0.036, col: shaftColor },
-        { p: [s * 0.125, 0.86, zOff], r: 0.033, col: shaftColor },
-        { p: [s * 0.175, 1.16, zOff], r: 0.030, col: shaftColor },
-        { p: [s * 0.215, 1.41, zOff], r: 0.027, col: shaftColor },
-        // Crisp rounded 90-degree elbow bend into curved inward single-tooth beak
-        { p: [s * 0.228, 1.50, zOff], r: 0.025, col: shaftColor },
-        { p: [s * 0.215, 1.568, zOff], r: 0.023, col: steelTip },
-        { p: [s * 0.172, 1.608, zOff], r: 0.020, col: steelTip },
-        { p: [s * 0.112, 1.602, zOff], r: 0.016, col: steelTip },
-        { p: [s * 0.056, 1.568, zOff], r: 0.011, col: '#64748B' },
-        { p: [s * 0.018, 1.535, zOff], r: 0.004, col: '#475569' }
-      ];
-      for (let i = 0; i < pts.length - 1; i++) {
-        addSmoothCylinder(mb, pts[i].p, pts[i + 1].p, pts[i].r, pts[i + 1].r, 16, pts[i + 1].col, {
-          capA: false,
-          capB: i === pts.length - 2
-        });
+      const zOff = sideSign < 0 ? -0.005 : 0.005;
+      const pts = [];
+      const radii = [];
+
+      // Straight slender tapering prong rising from box-lock to outer bend shoulder
+      const shaftSegs = 12;
+      for (let i = 0; i <= shaftSegs; i++) {
+        const t = i / shaftSegs;
+        pts.push([s * (0.068 + t * 0.192), 0.52 + t * 0.98, zOff]);
+        radii.push(0.036 - t * 0.009);
       }
+
+      // Tight smooth rounded ~90-degree elbow bend turning sharply inward (cubic Bezier)
+      const b0 = [s * 0.260, 1.500, zOff];
+      const b1 = [s * 0.278, 1.588, zOff];
+      const b2 = [s * 0.258, 1.622, zOff];
+      const b3 = [s * 0.188, 1.608, zOff];
+      const bendSegs = 10;
+      for (let i = 1; i <= bendSegs; i++) {
+        const t = i / bendSegs;
+        const u = 1 - t;
+        pts.push([
+          u * u * u * b0[0] + 3 * u * u * t * b1[0] + 3 * u * t * t * b2[0] + t * t * t * b3[0],
+          u * u * u * b0[1] + 3 * u * u * t * b1[1] + 3 * u * t * t * b2[1] + t * t * t * b3[1],
+          zOff
+        ]);
+        radii.push(0.027 - t * 0.006);
+      }
+
+      // Straight-curved needle-tapered single tooth pointing cleanly across toward the opposing tip
+      const tipSegs = 10;
+      for (let i = 1; i <= tipSegs; i++) {
+        const t = i / tipSegs;
+        const x = s * (0.188 - t * 0.156); // stops at ±0.032 leaving a crisp visible gap between opposing points
+        const y = 1.608 - t * 0.044 - t * t * 0.014;
+        pts.push([x, y, zOff]);
+        radii.push(Math.max(0.0022, 0.021 * Math.pow(1 - t, 1.05)));
+      }
+
+      addSmoothTubeAlongCurve(mb, pts, radii, 18, shaftColor, false);
     };
     buildUpperProng(-1, steelBright);
     buildUpperProng(1, steelMid);

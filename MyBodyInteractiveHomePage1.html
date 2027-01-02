@@ -11,7 +11,7 @@
   <meta name="author" content="FemPowHer / Sydney Losikoff Carey" />
   <meta name="copyright" content="Copyright (c) 2026 FemPowHer / Sydney Losikoff Carey. All Rights Reserved." />
   <title>MyBodyInteractiveHomePage1 — FemPowHer Interactive Translucent Reproductive System</title>
-  <link rel="stylesheet" href="./src/styles/tailwind.compiled.css?v=565" />
+  <link rel="stylesheet" href="./src/styles/tailwind.compiled.css?v=566" />
   <style>
     :root, html, body, #MyBodyHomePageList1, #MyBodyImage1 {
       --background: #ffffff !important;
@@ -15015,20 +15015,19 @@
 
       if (!primaryLookFilter) {
         syncUpCloseOutsideStageLatch(false);
-        // Baseline state of "How it may look." when no skin-symptom condition is selected yet:
-        // Displays the user's selected My Vagina illustration cleanly without the "on my vagina." title (which only appears when Genital Herpes / a condition is clicked!)
-        const swatchUnderlay = buildVaginaSurroundingSwatchAndThighLinesSVG(activeOuterHex);
+        // Baseline natural resting state of "Up Close" when nothing is clicked yet:
+        // Displays the warm global learning circle illustration inviting users to tap any organ or topic above!
         lookWidget.innerHTML = `
           ${fullscreenBtnHtml}
-          <div class="w-full flex-1 flex flex-col items-center justify-center px-4 py-3">
-            <div class="w-72 h-76 sm:w-84 sm:h-88 flex items-center justify-center my-auto">
-              ${buildVaginaTypeIllustrationSVG(selVaginaType, {
-                overrideOuter: activeOuterHex,
-                overrideShade: activeShadeHex,
-                extraUnderlaySvg: swatchUnderlay,
-                viewBox: '-40 -33.5 80 68'
-              })}
-            </div>
+          <div class="w-full flex-1 flex flex-col items-center justify-center gap-2 px-4 py-4">
+            <img
+              src="./assets/up-close-baseline-learning.png?v=566"
+              alt="${trMyBodyPhrase('Community learning about female reproductive anatomy')}"
+              class="w-full max-w-[360px] max-h-[345px] object-contain select-none pointer-events-none"
+            />
+            <p class="text-[11px] sm:text-xs font-bold text-[#6E5D78] text-center max-w-[320px] leading-snug">
+              ${trMyBodyPhrase('Tap any organ or topic above to explore up close.')}
+            </p>
           </div>
         `;
         return;

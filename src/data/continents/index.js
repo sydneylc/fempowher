@@ -67,7 +67,7 @@ export const CONTINENT_META = {
       const [contMod, bdMod, inMod, uzMod, mnMod] = await Promise.all([
         import('./asia.js?v=533'),
         import('../countries/bangladesh.js?v=533'),
-        import('../countries/india.js?v=579'),
+        import('../countries/india.js?v=583'),
         import('../countries/uzbekistan.js?v=533'),
         import('../countries/mongolia.js?v=533')
       ]);

@@ -9904,37 +9904,81 @@
           <ellipse cx="0" cy="80" rx="6.5" ry="5.0" fill="${bsShade}" stroke="${strokeCol}" stroke-width="2.4" />
         `;
       } else if (activeHeadwear === 'headwrap') {
-        // Voluminous Sculpted Female Turban Headwrap (big, proud, layered crisscross turban wrap!)
-        const wrapFill = '#C85A32';
-        const wrapDeep = '#8C3517';
-        const wrapAccent = '#F59E0B';
-        const tbW = headRx + 12.5;
-        backSvg = `
-          ${backSvg}
-          <ellipse cx="0" cy="${(topY - 5).toFixed(1)}" rx="${(tbW + 2).toFixed(1)}" ry="24" fill="${wrapDeep}" stroke="${strokeCol}" stroke-width="2.7" />
+        // Tall Sculpted Stacked African Kente-Style Headwrap (voluminous layered high-wrapped crown, zero hair poking out!)
+        const wrapTerra = '#C85A17';
+        const wrapTerraLight = '#DF7426';
+        const wrapDeep = '#8E370C';
+        const wrapGold = '#F2B129';
+        const wrapGreen = '#2A8C47';
+        const wrapCream = '#FFF7E4';
+        const wrapInk = '#2B160C';
+        const hwUid = `hw-${Math.random().toString(36).slice(2, 9)}`;
+        const hwL = headRx + 17.5;   // proud sculpted left wrap curve
+        const hwR = headRx + 12.5;   // clean right wrap side
+        const crownOuterPath = `
+          M ${(-headRx - 1.2).toFixed(1)} ${(topY + 25).toFixed(1)}
+          C ${(-headRx - 9.5).toFixed(1)} ${(topY + 13).toFixed(1)}, ${(-hwL - 2.5).toFixed(1)} ${(topY - 2).toFixed(1)}, ${(-hwL + 1.5).toFixed(1)} ${(topY - 17).toFixed(1)}
+          C ${(-hwL + 5.5).toFixed(1)} ${(topY - 30).toFixed(1)}, ${(-headRx * 0.65).toFixed(1)} ${(topY - 36).toFixed(1)}, ${(-headRx * 0.12).toFixed(1)} ${(topY - 38).toFixed(1)}
+          C ${(headRx * 0.35).toFixed(1)} ${(topY - 43).toFixed(1)}, ${(headRx * 0.92).toFixed(1)} ${(topY - 37).toFixed(1)}, ${(hwR - 1).toFixed(1)} ${(topY - 22).toFixed(1)}
+          C ${(hwR + 3.5).toFixed(1)} ${(topY - 10).toFixed(1)}, ${(hwR + 0.5).toFixed(1)} ${(topY + 7).toFixed(1)}, ${(headRx + 1.2).toFixed(1)} ${(topY + 25).toFixed(1)}
+          C ${(headRx * 0.72).toFixed(1)} ${(topY + 14.5).toFixed(1)}, ${(headRx * 0.32).toFixed(1)} ${(topY + 10.5).toFixed(1)}, 0 ${(topY + 12.5).toFixed(1)}
+          C ${(-headRx * 0.34).toFixed(1)} ${(topY + 10.5).toFixed(1)}, ${(-headRx * 0.72).toFixed(1)} ${(topY + 14.5).toFixed(1)}, ${(-headRx - 1.2).toFixed(1)} ${(topY + 25).toFixed(1)}
+          Z
         `;
-        frontSvg += `
-          <!-- Full Tall Sculpted Female Turban Dome -->
+        // Hair is tucked cleanly inside the full sculpted headwrap
+        backSvg = `
           <path
             d="
-              M ${(-tbW + 1).toFixed(1)} ${(topY + 18).toFixed(1)}
-              C ${(-tbW - 6).toFixed(1)} ${(topY - 6).toFixed(1)}, ${(-tbW + 2).toFixed(1)} ${(topY - 26).toFixed(1)}, 0 ${(topY - 25).toFixed(1)}
-              C ${(tbW - 2).toFixed(1)} ${(topY - 26).toFixed(1)}, ${(tbW + 6).toFixed(1)} ${(topY - 6).toFixed(1)}, ${(tbW - 1).toFixed(1)} ${(topY + 18).toFixed(1)}
-              C ${(headRx + 4).toFixed(1)} ${(topY + 12).toFixed(1)}, ${(headRx * 0.55).toFixed(1)} ${(topY + 5).toFixed(1)}, 0 ${(topY + 8).toFixed(1)}
-              C ${(-headRx * 0.55).toFixed(1)} ${(topY + 5).toFixed(1)}, ${(-headRx - 4).toFixed(1)} ${(topY + 12).toFixed(1)}, ${(-tbW + 1).toFixed(1)} ${(topY + 18).toFixed(1)} Z
+              M ${(-headRx - 3).toFixed(1)} ${(topY + 28).toFixed(1)}
+              C ${(-hwL - 2).toFixed(1)} ${(topY + 6).toFixed(1)}, ${(-hwL).toFixed(1)} ${(topY - 24).toFixed(1)}, 0 ${(topY - 35).toFixed(1)}
+              C ${(hwR + 1).toFixed(1)} ${(topY - 30).toFixed(1)}, ${(hwR + 2).toFixed(1)} ${(topY + 6).toFixed(1)}, ${(headRx + 3).toFixed(1)} ${(topY + 28).toFixed(1)}
+              Z
             "
-            fill="${wrapFill}"
+            fill="${wrapDeep}"
             stroke="${strokeCol}"
-            stroke-width="2.8"
+            stroke-width="2.5"
             stroke-linejoin="round"
           />
-          <!-- Layered Crisscross Turban Wrap Pleat Bands -->
-          <path d="M ${(-tbW + 2).toFixed(1)} ${(topY + 10).toFixed(1)} C ${(-tbW * 0.5).toFixed(1)} ${(topY - 12).toFixed(1)}, ${(tbW * 0.35).toFixed(1)} ${(topY - 19).toFixed(1)}, ${(tbW - 4).toFixed(1)} ${(topY - 5).toFixed(1)}" fill="none" stroke="${wrapDeep}" stroke-width="2.8" stroke-linecap="round" />
-          <path d="M ${(tbW - 2).toFixed(1)} ${(topY + 10).toFixed(1)} C ${(tbW * 0.5).toFixed(1)} ${(topY - 12).toFixed(1)}, ${(-tbW * 0.35).toFixed(1)} ${(topY - 19).toFixed(1)}, ${(-tbW + 4).toFixed(1)} ${(topY - 5).toFixed(1)}" fill="none" stroke="${wrapDeep}" stroke-width="2.8" stroke-linecap="round" />
-          <path d="M ${(-tbW + 4).toFixed(1)} ${(topY + 14).toFixed(1)} Q 0 ${(topY - 4).toFixed(1)} ${(tbW - 4).toFixed(1)} ${(topY + 14).toFixed(1)}" fill="none" stroke="${wrapAccent}" stroke-width="2.4" stroke-linecap="round" />
-          <!-- Sculpted Front-Center Turban Twist Knot -->
-          <ellipse cx="0" cy="${(topY - 6).toFixed(1)}" rx="9.5" ry="7.8" fill="${wrapFill}" stroke="${strokeCol}" stroke-width="2.5" />
-          <path d="M -5 ${(topY - 9).toFixed(1)} Q 0 ${(topY - 3).toFixed(1)} 5 ${(topY - 9).toFixed(1)}" fill="none" stroke="${wrapAccent}" stroke-width="1.9" stroke-linecap="round" />
+        `;
+        frontSvg = `
+          <defs>
+            <clipPath id="clip-${hwUid}">
+              <path d="${crownOuterPath}" />
+            </clipPath>
+          </defs>
+          <!-- Tall Sculpted Stacked Kente Headwrap Base -->
+          <path d="${crownOuterPath}" fill="${wrapTerra}" stroke="none" />
+          <g clip-path="url(#clip-${hwUid})">
+            <!-- Top Sculpted Rounded Crown Fold (warm terracotta-orange + golden/green diagonal wrap) -->
+            <path d="M ${(-hwL).toFixed(1)} ${(topY - 18).toFixed(1)} C ${(-headRx * 0.5).toFixed(1)} ${(topY - 34).toFixed(1)}, ${(headRx * 0.4).toFixed(1)} ${(topY - 43).toFixed(1)}, ${(hwR + 2).toFixed(1)} ${(topY - 22).toFixed(1)} Q ${(headRx * 0.25).toFixed(1)} ${(topY - 26).toFixed(1)} ${(-hwL).toFixed(1)} ${(topY - 18).toFixed(1)} Z" fill="${wrapTerraLight}" />
+            <path d="M ${(-headRx * 0.55).toFixed(1)} ${(topY - 33).toFixed(1)} Q ${(headRx * 0.35).toFixed(1)} ${(topY - 35).toFixed(1)} ${(hwR + 2).toFixed(1)} ${(topY - 19).toFixed(1)}" fill="none" stroke="${wrapGold}" stroke-width="5.0" stroke-linecap="round" />
+            <path d="M ${(-headRx * 0.52).toFixed(1)} ${(topY - 29).toFixed(1)} Q ${(headRx * 0.35).toFixed(1)} ${(topY - 31).toFixed(1)} ${(hwR + 2).toFixed(1)} ${(topY - 15).toFixed(1)}" fill="none" stroke="${wrapGreen}" stroke-width="3.0" stroke-linecap="round" />
+            <path d="M ${(-headRx * 0.58).toFixed(1)} ${(topY - 35.5).toFixed(1)} Q ${(headRx * 0.34).toFixed(1)} ${(topY - 37.5).toFixed(1)} ${(hwR + 1).toFixed(1)} ${(topY - 22).toFixed(1)}" fill="none" stroke="${wrapCream}" stroke-width="1.3" stroke-linecap="round" />
+
+            <!-- Upper-Middle Overlapping Sweeping Cloth Fold (Left Bulge across to Right) -->
+            <path d="M ${(-hwL - 2).toFixed(1)} ${(topY - 14).toFixed(1)} C ${(-headRx * 0.35).toFixed(1)} ${(topY - 24).toFixed(1)}, ${(headRx * 0.55).toFixed(1)} ${(topY - 21).toFixed(1)}, ${(hwR + 3).toFixed(1)} ${(topY - 9).toFixed(1)} L ${(hwR + 3).toFixed(1)} ${(topY + 2).toFixed(1)} C ${(headRx * 0.4).toFixed(1)} ${(topY - 9).toFixed(1)}, ${(-headRx * 0.42).toFixed(1)} ${(topY - 11).toFixed(1)}, ${(-hwL - 2).toFixed(1)} ${(topY - 1).toFixed(1)} Z" fill="${wrapTerra}" />
+            <path d="M ${(-hwL - 1).toFixed(1)} ${(topY - 10).toFixed(1)} C ${(-headRx * 0.3).toFixed(1)} ${(topY - 20).toFixed(1)}, ${(headRx * 0.5).toFixed(1)} ${(topY - 17).toFixed(1)}, ${(hwR + 2).toFixed(1)} ${(topY - 5).toFixed(1)}" fill="none" stroke="${wrapGreen}" stroke-width="4.0" />
+            <path d="M ${(-hwL - 1).toFixed(1)} ${(topY - 13).toFixed(1)} C ${(-headRx * 0.3).toFixed(1)} ${(topY - 23).toFixed(1)}, ${(headRx * 0.5).toFixed(1)} ${(topY - 20).toFixed(1)}, ${(hwR + 2).toFixed(1)} ${(topY - 8).toFixed(1)}" fill="none" stroke="${wrapCream}" stroke-width="1.35" />
+
+            <!-- Broad Signature Middle Kente Woven Band (Golden Ochre + Terracotta + Black Kente Blocks) -->
+            <path d="M ${(-hwL - 1).toFixed(1)} ${(topY + 2).toFixed(1)} C ${(-headRx * 0.38).toFixed(1)} ${(topY - 9).toFixed(1)}, ${(headRx * 0.42).toFixed(1)} ${(topY - 9).toFixed(1)}, ${(hwR + 2).toFixed(1)} ${(topY + 2).toFixed(1)} L ${(hwR + 2).toFixed(1)} ${(topY + 13).toFixed(1)} C ${(headRx * 0.42).toFixed(1)} ${(topY + 2.5).toFixed(1)}, ${(-headRx * 0.38).toFixed(1)} ${(topY + 2.5).toFixed(1)}, ${(-hwL - 1).toFixed(1)} ${(topY + 13).toFixed(1)} Z" fill="${wrapGold}" />
+            <path d="M ${(-hwL).toFixed(1)} ${(topY + 6.8).toFixed(1)} C ${(-headRx * 0.38).toFixed(1)} ${(topY - 3.8).toFixed(1)}, ${(headRx * 0.42).toFixed(1)} ${(topY - 3.8).toFixed(1)}, ${(hwR + 1).toFixed(1)} ${(topY + 6.5).toFixed(1)}" fill="none" stroke="${wrapInk}" stroke-width="3.2" stroke-dasharray="3.8,7.2" />
+            <path d="M ${(-hwL + 3).toFixed(1)} ${(topY + 8.8).toFixed(1)} C ${(-headRx * 0.36).toFixed(1)} ${(topY - 1.8).toFixed(1)}, ${(headRx * 0.42).toFixed(1)} ${(topY - 1.8).toFixed(1)}, ${(hwR + 1).toFixed(1)} ${(topY + 8.5).toFixed(1)}" fill="none" stroke="${wrapTerra}" stroke-width="2.4" stroke-dasharray="5.2,4.8" />
+            <path d="M ${(-hwL).toFixed(1)} ${(topY + 2.6).toFixed(1)} C ${(-headRx * 0.38).toFixed(1)} ${(topY - 8.0).toFixed(1)}, ${(headRx * 0.42).toFixed(1)} ${(topY - 8.0).toFixed(1)}, ${(hwR + 1).toFixed(1)} ${(topY + 2.2).toFixed(1)}" fill="none" stroke="${wrapCream}" stroke-width="1.35" />
+
+            <!-- Lower Criss-Cross Forehead Hairline Bands -->
+            <path d="M ${(-headRx - 8).toFixed(1)} ${(topY + 23).toFixed(1)} Q ${(-headRx * 0.08).toFixed(1)} ${(topY + 3).toFixed(1)} ${(headRx + 6).toFixed(1)} ${(topY + 13).toFixed(1)} L ${(headRx + 6).toFixed(1)} ${(topY + 22).toFixed(1)} Q ${(-headRx * 0.05).toFixed(1)} ${(topY + 10).toFixed(1)} ${(-headRx - 8).toFixed(1)} ${(topY + 30).toFixed(1)} Z" fill="${wrapTerra}" />
+            <path d="M ${(-headRx - 6).toFixed(1)} ${(topY + 21).toFixed(1)} Q ${(-headRx * 0.08).toFixed(1)} ${(topY + 5.5).toFixed(1)} ${(headRx + 5).toFixed(1)} ${(topY + 15).toFixed(1)}" fill="none" stroke="${wrapGreen}" stroke-width="3.0" />
+            <path d="M ${(-headRx - 5).toFixed(1)} ${(topY + 18.2).toFixed(1)} Q ${(-headRx * 0.08).toFixed(1)} ${(topY + 3.0).toFixed(1)} ${(headRx + 5).toFixed(1)} ${(topY + 12.5).toFixed(1)}" fill="none" stroke="${wrapCream}" stroke-width="1.2" />
+            <path d="M ${(-headRx - 3).toFixed(1)} ${(topY + 24.5).toFixed(1)} Q ${(headRx * 0.05).toFixed(1)} ${(topY + 8.5).toFixed(1)} ${(headRx + 3).toFixed(1)} ${(topY + 20.5).toFixed(1)}" fill="none" stroke="${wrapGold}" stroke-width="3.2" />
+
+            <!-- Soft Warm Fabric Fold Shadow Creases -->
+            <path d="M ${(-hwL + 2).toFixed(1)} ${(topY - 15).toFixed(1)} C ${(-headRx * 0.55).toFixed(1)} ${(topY - 24).toFixed(1)}, ${(headRx * 0.12).toFixed(1)} ${(topY - 26).toFixed(1)}, ${(headRx * 0.72).toFixed(1)} ${(topY - 19).toFixed(1)}" fill="none" stroke="${wrapDeep}" stroke-width="1.5" stroke-opacity="0.65" stroke-linecap="round" />
+            <path d="M ${(-hwL + 2).toFixed(1)} ${(topY - 0.5).toFixed(1)} C ${(-headRx * 0.35).toFixed(1)} ${(topY - 10.5).toFixed(1)}, ${(headRx * 0.4).toFixed(1)} ${(topY - 10.5).toFixed(1)}, ${(hwR + 1).toFixed(1)} ${(topY - 1).toFixed(1)}" fill="none" stroke="${wrapDeep}" stroke-width="1.5" stroke-opacity="0.65" stroke-linecap="round" />
+            <path d="M ${(-headRx - 3).toFixed(1)} ${(topY + 14).toFixed(1)} Q 0 ${(topY + 3.0).toFixed(1)} ${(headRx + 3).toFixed(1)} ${(topY + 14).toFixed(1)}" fill="none" stroke="${wrapDeep}" stroke-width="1.4" stroke-opacity="0.6" stroke-linecap="round" />
+          </g>
+          <!-- Crisp Outer Ink Contour Around Entire Tall Sculpted Headwrap -->
+          <path d="${crownOuterPath}" fill="none" stroke="${strokeCol}" stroke-width="2.7" stroke-linejoin="round" />
         `;
       }
 
@@ -9960,10 +10004,11 @@
         `;
       } else if (hwId === 'headwrap') {
         overlay = `
-          <path d="M 7.5 17 C 5 5, 11 1, 18 1 C 25 1, 31 5, 28.5 17 Q 18 11 7.5 17 Z" fill="#C85A32" stroke="${ink}" stroke-width="1.6" stroke-linejoin="round" />
-          <path d="M 9 13 Q 18 5 27 10 M 27 13 Q 18 5 9 10" fill="none" stroke="#8C3517" stroke-width="1.4" stroke-linecap="round" />
-          <ellipse cx="18" cy="8.5" rx="3.8" ry="3.0" fill="#C85A32" stroke="${ink}" stroke-width="1.3" />
-          <path d="M 9.5 14.5 Q 18 9.5 26.5 14.5" fill="none" stroke="#F59E0B" stroke-width="1.3" stroke-linecap="round" />
+          <path d="M 9.2 16.5 C 5.2 11, 4.2 4.5, 8.8 1.5 C 12.2 -0.5, 15.8 -0.2, 18.2 -1.2 C 22.8 -2.4, 28.4 0.5, 29.0 6.8 C 29.4 11.2, 28.2 14.5, 26.8 16.5 Q 18 11.8 9.2 16.5 Z" fill="#C85A17" stroke="${ink}" stroke-width="1.5" stroke-linejoin="round" />
+          <path d="M 7.2 8.8 Q 18 4.2 28.2 8.2" fill="none" stroke="#2A8C47" stroke-width="2.1" stroke-linecap="round" />
+          <path d="M 8.2 12.6 Q 18 8.2 27.6 12.2" fill="none" stroke="#F2B129" stroke-width="2.2" stroke-linecap="round" />
+          <path d="M 10.0 4.2 Q 19 1.0 27.0 4.4" fill="none" stroke="#FFF7E4" stroke-width="1.1" stroke-linecap="round" />
+          <path d="M 9.2 16.5 C 5.2 11, 4.2 4.5, 8.8 1.5 C 12.2 -0.5, 15.8 -0.2, 18.2 -1.2 C 22.8 -2.4, 28.4 0.5, 29.0 6.8 C 29.4 11.2, 28.2 14.5, 26.8 16.5 Q 18 11.8 9.2 16.5 Z" fill="none" stroke="${ink}" stroke-width="1.5" stroke-linejoin="round" />
         `;
       } else if (hwId === 'bindi') {
         overlay = `
@@ -10219,6 +10264,7 @@
       const pelvisCreaseBotY = 231 + wNorm * 6;
 
       const maxH = opts.maxHeight || '315px';
+      const charVb = state.headwear === 'headwrap' ? '0 -44 260 488' : '0 -24 260 468';
       const activeClothId = opts.dressed === false ? 'naked' : (state.clothing || 'cobalt_office');
       const isDressed = opts.dressed !== undefined ? !!opts.dressed : (activeClothId !== 'naked');
       const scratchOnce = !!opts.scratchOnce;
@@ -10705,7 +10751,7 @@
 
         return `
           <svg
-            viewBox="0 -24 260 468"
+            viewBox="${charVb}"
             class="w-full h-auto select-none"
             style="max-height: ${maxH}; overflow: visible;"
             xmlns="http://www.w3.org/2000/svg"
@@ -10936,7 +10982,7 @@
 
         return `
           <svg
-            viewBox="0 -24 260 468"
+            viewBox="${charVb}"
             class="w-full h-auto select-none"
             style="max-height: ${maxH}; overflow: visible;"
             xmlns="http://www.w3.org/2000/svg"
@@ -11166,7 +11212,7 @@
 
       return `
         <svg
-          viewBox="0 -24 260 468"
+          viewBox="${charVb}"
           class="w-full h-auto select-none"
           style="max-height: ${maxH}; overflow: visible;"
           xmlns="http://www.w3.org/2000/svg"

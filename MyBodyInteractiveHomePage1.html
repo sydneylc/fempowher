@@ -18805,6 +18805,48 @@
               ]
             },
             {
+              title: 'Assisted Birth Maneuvers:',
+              items: [
+                {
+                  id: 'cond_shoulder_dystocia_maneuvers',
+                  title: 'Shoulder Dystocia Maneuvers',
+                  desc: 'Hands-on clinical rescue techniques (starting with McRoberts & suprapubic pressure) to free a baby’s shoulder caught behind the pubic bone.',
+                  bg: '#FFE8F5',
+                  keywords: 'shoulder dystocia stuck shoulder mcroberts suprapubic pressure woods corkscrew rubin posterior arm gaskin birth maneuver',
+                  subItems: [
+                    {
+                      id: 'info_mcroberts_suprapubic',
+                      isInfoOnly: true,
+                      title: 'Helping a Stuck Shoulder (McRoberts & Suprapubic Pressure)',
+                      desc: 'First-line rescue step: legs are flexed back toward the chest (McRoberts) to widen the pelvis while firm pressure just above the pubic bone frees the front shoulder.',
+                      bg: '#FFF0F6'
+                    },
+                    {
+                      id: 'info_woods_corkscrew',
+                      isInfoOnly: true,
+                      title: 'Internal Rotation (Rubin & Woods Corkscrew)',
+                      desc: 'Clinician places fingers inside the birth canal against the baby’s shoulder to rotate the shoulders into a wider pelvic angle.',
+                      bg: '#FFFFFF'
+                    },
+                    {
+                      id: 'info_posterior_arm_delivery',
+                      isInfoOnly: true,
+                      title: 'Posterior Arm Delivery',
+                      desc: 'Clinician guides the baby’s back arm across the chest and out first so the front shoulder has room to pass under the pubic bone.',
+                      bg: '#FFFFFF'
+                    },
+                    {
+                      id: 'info_gaskin_all_fours',
+                      isInfoOnly: true,
+                      title: 'Gaskin Maneuver (Hands & Knees)',
+                      desc: 'Birthing person moves onto hands and knees so gravity and pelvic tilt increase space and help free the shoulder.',
+                      bg: '#FFFFFF'
+                    }
+                  ]
+                }
+              ]
+            },
+            {
               title: 'After-Birth Recovery:',
               items: [
                 {
@@ -19051,7 +19093,7 @@
           subtitle: 'Complications During Labor & Delivery:',
           items: [
             { id: 'breech_birth', title: 'Breech Position', desc: 'Baby is positioned feet-first or bottom-first instead of head-down.', bg: '#FFE5EC', keywords: 'breech feet birth' },
-            { id: 'shoulder_dystocia', title: 'Shoulder Dystocia', desc: 'Baby’s shoulder becomes caught behind the pelvic bone during delivery.', bg: '#FFE5EC', keywords: 'shoulder stuck labor' },
+            { id: 'shoulder_dystocia', title: 'Shoulder Dystocia', desc: 'Baby’s shoulder becomes caught behind the pelvic bone during delivery.', bg: '#FFE5EC', keywords: 'shoulder stuck labor mcroberts suprapubic maneuver' },
             { id: 'obstructed_labor', title: 'Obstructed / Prolonged Labor', desc: 'Slow or blocked labor progress through the birth canal.', bg: '#FFE5EC', keywords: 'prolonged labor obstructed' },
             { id: 'postpartum_hemorrhage', title: 'Postpartum Hemorrhage', desc: 'Heavy bleeding after childbirth requiring rapid medical care.', bg: '#FFE5EC', keywords: 'pph heavy bleeding after birth' },
             { id: 'still_birth', title: 'Stillbirth', desc: 'Loss of a baby at or after 20 weeks of pregnancy before or during delivery.', bg: '#FFFFFF', keywords: 'stillbirth loss delivery' }
@@ -19069,7 +19111,8 @@
     let condProcSearchQuery = '';
     const openCondProcSubDropdowns = {
       cond_iuds_group: false,
-      cond_arm_implants_group: false
+      cond_arm_implants_group: false,
+      cond_shoulder_dystocia_maneuvers: false
     };
     const expandedCondProcInfoCards = {};
 
@@ -19200,13 +19243,39 @@
             ? `
               <div class="mt-2 pt-2 border-t border-[#F3C8DA] flex flex-col gap-1.5" onclick="event.stopPropagation()">
                 ${it.subItems.map(sub => {
+                  if (sub.isInfoOnly) {
+                    const isSubExp = !!expandedCondProcInfoCards[sub.id];
+                    return `
+                      <button
+                        type="button"
+                        onclick="toggleCondProcInfoCard('${sub.id}', event)"
+                        class="age-sketch-btn p-2 text-left flex flex-col justify-start gap-0.5 cursor-pointer transition"
+                        style="background-color: ${isSubExp ? '#FFF0F6' : (sub.bg || '#FFF9FC')}; ${isSubExp ? 'border-color:#9F133A;' : ''}"
+                      >
+                        <div class="w-full flex items-start justify-between gap-1.5">
+                          <span class="text-[11.5px] font-extrabold text-[#2B2235] leading-snug">
+                            ${trMyBodyPhrase(sub.title)}
+                          </span>
+                          <span class="text-[11px] font-black text-[#9F133A] shrink-0">${isSubExp ? '▾' : '▸'}</span>
+                        </div>
+                        ${sub.desc ? `<span class="text-[10px] font-semibold text-[#7A1030] leading-snug">${trMyBodyPhrase(sub.desc)}</span>` : ''}
+                        ${
+                          isSubExp
+                            ? `<div class="mt-1 pt-1 border-t border-[#F3C8DA] text-[10px] font-bold text-[#6E5D78]">
+                                 ${trMyBodyPhrase('Interactive anatomy map view for this topic is coming soon.')}
+                               </div>`
+                            : ''
+                        }
+                      </button>
+                    `;
+                  }
                   const isSubAct = activeIds.has(sub.id);
                   const subHasVid = isVideoCapableButton(sub);
                   return `
                     <button
                       type="button"
                       onclick="toggleAgeFilterById('${sub.id}', event)"
-                      class="age-sketch-btn ${isSubAct ? 'active-age-btn' : ''} p-2 text-left flex flex-col justify-between gap-0.5 cursor-pointer transition"
+                      class="age-sketch-btn ${isSubAct ? 'active-age-btn' : ''} p-2 text-left flex flex-col justify-start gap-0.5 cursor-pointer transition"
                       style="background-color: ${isSubAct ? '#FEACEC' : (sub.bg || '#FFF9FC')};"
                     >
                       <div class="w-full flex items-start justify-between gap-1.5">

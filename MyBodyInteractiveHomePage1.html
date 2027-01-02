@@ -2039,6 +2039,8 @@
       'active_labor',
       'transition_stage_labor',
       'labor_cervical_dilation',
+      'labor_pushing',
+      'labor_crowning',
       'placenta_delivery',
       'shoulder_dystocia',
       'postpartum_hemorrhage',
@@ -2090,7 +2092,7 @@
     }
 
     function getDefaultWeekForActivePregnancyFilters() {
-      if (hasActivePreset(['birth', 'vaginal_birth', 'c_section', 'still_birth', 'dropping_of_baby', 'water_breaking', 'early_labor', 'active_labor', 'transition_stage_labor', 'labor_cervical_dilation', 'placenta_delivery', 'shoulder_dystocia', 'postpartum_hemorrhage', 'breech_birth', 'obstructed_labor', 'labor_induction', 'onset_of_contractions'])) {
+      if (hasActivePreset(['birth', 'vaginal_birth', 'c_section', 'still_birth', 'dropping_of_baby', 'water_breaking', 'early_labor', 'active_labor', 'transition_stage_labor', 'labor_cervical_dilation', 'labor_pushing', 'labor_crowning', 'placenta_delivery', 'shoulder_dystocia', 'postpartum_hemorrhage', 'breech_birth', 'obstructed_labor', 'labor_induction', 'onset_of_contractions'])) {
         return 40;
       }
       if (hasActivePreset('braxton_hicks')) return 34;
@@ -2869,8 +2871,10 @@
         fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 85,  dx: 0, dy: 0 }
       },
       obstructed_labor: {
-        uterus:          { scaleX: 1.50, scaleY: 1.46, morph: 92,  dx: 0, dy: 14 },
-        cervix:          { scaleX: 1.22, scaleY: 0.88, morph: 55,  dx: 0, dy: 4 }
+        uterus:          { scaleX: 1.48, scaleY: 1.44, morph: 84,  dx: 0, dy: 12 },
+        endometrium:     { scaleX: 1.48, scaleY: 1.44, morph: 72,  dx: 0, dy: 12 },
+        cervix:          { scaleX: 1.22, scaleY: 0.88, morph: 55,  dx: 0, dy: 4 },
+        fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 88,  dx: 0, dy: 0 }
       },
       // --- Pelvic Organ Prolapse Presets (Conditions & Injuries -> Prolapse dropdown) ---
       prolapse_uterine: {
@@ -2925,51 +2929,74 @@
         fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 88,  dx: 0, dy: 0 }
       },
       water_breaking: {
-        uterus:          { scaleX: 1.46, scaleY: 1.42, morph: 72,  dx: 0, dy: 14 },
+        uterus:          { scaleX: 1.48, scaleY: 1.44, morph: 76,  dx: 0, dy: 12 },
+        endometrium:     { scaleX: 1.48, scaleY: 1.44, morph: 72,  dx: 0, dy: 12 },
         cervix:          { scaleX: 1.28, scaleY: 0.85, morph: 68,  dx: 0, dy: 2 },
-        water_sac:       { scaleX: 0.92, scaleY: 0.90, morph: -85, dx: 0, dy: 14 },
-        amniotic_fluid:  { scaleX: 0.72, scaleY: 0.70, morph: -85, dx: 0, dy: 22 },
-        fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 90,  dx: 0, dy: 20 }
+        water_sac:       { scaleX: 0.94, scaleY: 0.92, morph: -85, dx: 0, dy: 0 },
+        amniotic_fluid:  { scaleX: 0.74, scaleY: 0.72, morph: -85, dx: 0, dy: 0 },
+        fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 90,  dx: 0, dy: 0 }
       },
       labor_induction: {
-        uterus:          { scaleX: 1.46, scaleY: 1.42, morph: 76,  dx: 0, dy: 14 },
+        uterus:          { scaleX: 1.48, scaleY: 1.44, morph: 78,  dx: 0, dy: 12 },
+        endometrium:     { scaleX: 1.48, scaleY: 1.44, morph: 72,  dx: 0, dy: 12 },
         cervix:          { scaleX: 1.24, scaleY: 0.88, morph: 55,  dx: 0, dy: 2 },
         vaginal_canal:   { scaleX: 1.14, scaleY: 1.02, morph: 36,  dx: 0, dy: 0 },
-        fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 88,  dx: 0, dy: 22 }
+        fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 88,  dx: 0, dy: 0 }
       },
       onset_of_contractions: {
-        uterus:          { scaleX: 1.47, scaleY: 1.41, morph: 82,  dx: 0, dy: 14 },
+        uterus:          { scaleX: 1.48, scaleY: 1.44, morph: 82,  dx: 0, dy: 12 },
+        endometrium:     { scaleX: 1.48, scaleY: 1.44, morph: 72,  dx: 0, dy: 12 },
         cervix:          { scaleX: 1.26, scaleY: 0.86, morph: 58,  dx: 0, dy: 2 },
         vaginal_canal:   { scaleX: 1.16, scaleY: 1.02, morph: 42,  dx: 0, dy: 0 },
-        fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 90,  dx: 0, dy: 22 }
+        fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 90,  dx: 0, dy: 0 }
       },
       early_labor: {
-        uterus:          { scaleX: 1.47, scaleY: 1.42, morph: 78,  dx: 0, dy: 14 },
+        uterus:          { scaleX: 1.48, scaleY: 1.44, morph: 80,  dx: 0, dy: 12 },
+        endometrium:     { scaleX: 1.48, scaleY: 1.44, morph: 72,  dx: 0, dy: 12 },
         cervix:          { scaleX: 1.30, scaleY: 0.84, morph: 66,  dx: 0, dy: 1 },
         vaginal_canal:   { scaleX: 1.22, scaleY: 1.02, morph: 54,  dx: 0, dy: 0 },
         vaginal_opening: { scaleX: 1.18, scaleY: 1.14, morph: 48,  dx: 0, dy: 0 },
-        fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 90,  dx: 0, dy: 22 }
+        fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 90,  dx: 0, dy: 0 }
       },
       active_labor: {
-        uterus:          { scaleX: 1.48, scaleY: 1.42, morph: 84,  dx: 0, dy: 12 },
+        uterus:          { scaleX: 1.48, scaleY: 1.44, morph: 84,  dx: 0, dy: 12 },
+        endometrium:     { scaleX: 1.48, scaleY: 1.44, morph: 72,  dx: 0, dy: 12 },
         cervix:          { scaleX: 1.40, scaleY: 0.78, morph: 84,  dx: 0, dy: 0 },
         vaginal_canal:   { scaleX: 1.32, scaleY: 1.04, morph: 76,  dx: 0, dy: 0 },
         vaginal_opening: { scaleX: 1.32, scaleY: 1.26, morph: 74,  dx: 0, dy: 0 },
-        fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 92,  dx: 0, dy: 24 }
+        fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 92,  dx: 0, dy: 0 }
       },
       transition_stage_labor: {
-        uterus:          { scaleX: 1.49, scaleY: 1.42, morph: 92,  dx: 0, dy: 12 },
+        uterus:          { scaleX: 1.48, scaleY: 1.44, morph: 90,  dx: 0, dy: 12 },
+        endometrium:     { scaleX: 1.48, scaleY: 1.44, morph: 72,  dx: 0, dy: 12 },
         cervix:          { scaleX: 1.50, scaleY: 0.72, morph: 100, dx: 0, dy: 0 },
         vaginal_canal:   { scaleX: 1.40, scaleY: 1.05, morph: 94,  dx: 0, dy: 0 },
         vaginal_opening: { scaleX: 1.44, scaleY: 1.38, morph: 96,  dx: 0, dy: 0 },
-        fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 94,  dx: 0, dy: 26 }
+        fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 94,  dx: 0, dy: 0 }
       },
       labor_cervical_dilation: {
-        uterus:          { scaleX: 1.48, scaleY: 1.42, morph: 78,  dx: 0, dy: 12 },
+        uterus:          { scaleX: 1.48, scaleY: 1.44, morph: 80,  dx: 0, dy: 12 },
+        endometrium:     { scaleX: 1.48, scaleY: 1.44, morph: 72,  dx: 0, dy: 12 },
         cervix:          { scaleX: 1.48, scaleY: 0.74, morph: 100, dx: 0, dy: 0 },
         vaginal_canal:   { scaleX: 1.38, scaleY: 1.04, morph: 90,  dx: 0, dy: 0 },
         vaginal_opening: { scaleX: 1.42, scaleY: 1.36, morph: 92,  dx: 0, dy: 0 },
-        fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 92,  dx: 0, dy: 22 }
+        fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 92,  dx: 0, dy: 0 }
+      },
+      labor_pushing: {
+        uterus:          { scaleX: 1.46, scaleY: 1.40, morph: 92,  dx: 0, dy: 14 },
+        endometrium:     { scaleX: 1.46, scaleY: 1.40, morph: 72,  dx: 0, dy: 14 },
+        cervix:          { scaleX: 1.56, scaleY: 0.68, morph: 100, dx: 0, dy: 0 },
+        vaginal_canal:   { scaleX: 1.52, scaleY: 1.05, morph: 98,  dx: 0, dy: 0 },
+        vaginal_opening: { scaleX: 1.52, scaleY: 1.44, morph: 96,  dx: 0, dy: 0 },
+        fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 96,  dx: 0, dy: 0 }
+      },
+      labor_crowning: {
+        uterus:          { scaleX: 1.42, scaleY: 1.36, morph: 94,  dx: 0, dy: 16 },
+        endometrium:     { scaleX: 1.42, scaleY: 1.36, morph: 70,  dx: 0, dy: 16 },
+        cervix:          { scaleX: 1.58, scaleY: 0.66, morph: 100, dx: 0, dy: 0 },
+        vaginal_canal:   { scaleX: 1.58, scaleY: 1.06, morph: 100, dx: 0, dy: 0 },
+        vaginal_opening: { scaleX: 1.66, scaleY: 1.58, morph: 100, dx: 0, dy: 0 },
+        fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 98,  dx: 0, dy: 0 }
       },
       placenta_delivery: {
         uterus:          { scaleX: 1.24, scaleY: 1.20, morph: 35,  dx: 0, dy: 6 },
@@ -5605,11 +5632,26 @@
       const weekGrowthT = (activePregWeek - 2) / 40; // 0.0 at 2w -> 1.0 at 42w
       const isMapVideoActive = myBodyMapVideoState && myBodyMapVideoState.isPlaying;
       const isDroppingOfBabyVideoActive = isMapVideoActive && myBodyMapVideoState.activeSequence === 'DroppingOfBabyVideo';
-      const isDroppingPreset = hasActivePreset('dropping_of_baby');
+      const PRE_CANAL_HEAD_ENGAGED_LABOR_PRESETS = [
+        'dropping_of_baby',
+        'water_breaking',
+        'labor_induction',
+        'onset_of_contractions',
+        'early_labor',
+        'active_labor',
+        'transition_stage_labor',
+        'labor_cervical_dilation',
+        'obstructed_labor'
+      ];
+      const isPreCanalEngagedLabor = hasActivePreset(PRE_CANAL_HEAD_ENGAGED_LABOR_PRESETS);
+      const isPushingPreset = hasActivePreset('labor_pushing');
+      const isCrowningPreset = hasActivePreset('labor_crowning');
+      const isHeadEngagedOrLower = isPreCanalEngagedLabor || isPushingPreset || isCrowningPreset;
 
-      // Dropping of Baby GIF-style looping animation state (0 = high/tilted pre-drop -> 1 = head engaged at cervix/vaginal canal!)
+      // Dropping of Baby animation state (0 = high/tilted pre-drop -> 1 = head engaged at cervix!)
+      // Default resting pose for Dropping of Baby and all pre-birth-canal labor stages is 1.0 (head engaged at lowest point with cervix).
       const dropEaseSine = (v) => 0.5 - 0.5 * Math.cos(Math.max(0, Math.min(1, v)) * Math.PI);
-      let dropAnimEase = isDroppingPreset ? 1.0 : 0.0;
+      let dropAnimEase = isHeadEngagedOrLower ? 1.0 : 0.0;
       let dropVideoPhaseP = 0;
       if (isDroppingOfBabyVideoActive) {
         dropVideoPhaseP = myBodyMapVideoState.progress;
@@ -5620,14 +5662,14 @@
         } else if (dropVideoPhaseP < 0.94) {
           dropAnimEase = 1.0;
         } else {
-          // Gentle ease-reset back to top for seamless looping GIF playback
+          // Reset back to top for seamless looping GIF playback while playing
           dropAnimEase = 1.0 - dropEaseSine((dropVideoPhaseP - 0.94) / 0.06);
         }
       }
 
-      // Smooth baby-hugging ovoid morph & organic uterine contortion during Dropping of Baby!
+      // Baby-hugging ovoid morph & organic uterine contortion for engaged/labor stages
       const pregWrapT = isPregActive ? Math.max(0, Math.min(1, (activePregWeek - 18) / 22)) : 0;
-      const isDropMotionActive = isPregActive && (isDroppingOfBabyVideoActive || isDroppingPreset);
+      const isDropMotionActive = isPregActive && (isDroppingOfBabyVideoActive || isHeadEngagedOrLower);
       const dropRipple = isDroppingOfBabyVideoActive ? Math.sin(dropAnimEase * Math.PI) : 0;
       const utDropFundusY = isDropMotionActive ? (-9 + 21 * dropAnimEase) : 0;
       const utDropTiltX = isDropMotionActive ? (6 * (1 - dropAnimEase)) : 0;
@@ -5958,7 +6000,7 @@
       // - Weeks 28-42: adorable chubby curled-up head-down baby snugly framed inside the amniotic sac!
       // -----------------------------------------------------------------------
       const isDamagedLoss = hasActivePreset(['actively_losing_pregnancy', 'pregnancy_loss', 'after_pregnancy_loss']);
-      const isAboutToBirth = hasActivePreset(['birth', 'vaginal_birth', 'water_breaking']);
+      const isAboutToBirth = hasActivePreset(['birth', 'vaginal_birth', 'water_breaking', 'labor_pushing', 'labor_crowning']);
       const isStillBirth = hasActivePreset('still_birth');
 
       // Anchor coordinates inside the dynamically stretched & baby-hugging uterine cavity:
@@ -5980,26 +6022,37 @@
       const babyEstRy = activePregWeek <= 10 ? 32 * babyRenderScale : activePregWeek <= 16 ? 36 * babyRenderScale : 49 * babyRenderScale;
 
       // Compute baby X/Y/Rotation:
-      // - Before dropping (or 34-38w resting): baby sits higher in the uterine dome with a gentle natural head tilt
-      // - Once dropped (or as DroppingOfBabyVideo plays): baby centers straight head-down and descends so the
-      //   head engages snugly right into the cervix & top of the vaginal canal!
-      const fullTermEngageBias = (isDroppingOfBabyVideoActive || isDroppingPreset)
+      // - Before dropping (or 34-38w resting): baby sits higher in the uterine dome with a natural head tilt
+      // - Dropping of Baby default & all pre-birth-canal labor stages (Water Breaking, Induction, Onset of Contractions,
+      //   Early Labor, Active Labor, Transition Stage, Dilation & Effacement): baby centers straight head-down with
+      //   head at its lowest engaged point directly against the cervix (+22)
+      // - Pushing: baby descends into the stretched vaginal canal (+92)
+      // - Crowning: widest part of baby's head reaches and stretches the vaginal opening (+188)
+      const fullTermEngageBias = isDroppingOfBabyVideoActive
         ? (-28 + 50 * dropAnimEase)
-        : (activePregWeek >= 38 ? 6 : (activePregWeek >= 14 ? 8 : 4));
-      const dropCenterDx = (isDroppingOfBabyVideoActive || isDroppingPreset)
+        : isCrowningPreset
+          ? 188
+          : isPushingPreset
+            ? 92
+            : isPreCanalEngagedLabor
+              ? 22
+              : (activePregWeek >= 38 ? 6 : (activePregWeek >= 14 ? 8 : 4));
+      const dropCenterDx = isDroppingOfBabyVideoActive
         ? (14 * (1 - dropAnimEase))
-        : (activePregWeek >= 14 ? 8 : 3);
+        : isHeadEngagedOrLower
+          ? 0
+          : (activePregWeek >= 14 ? 8 : 3);
 
       const babyCenterX = pregCenterX + dropCenterDx;
       const babyCenterY = pregCenterY + fullTermEngageBias;
 
-      // Amniotic sac tightly contours around baby like real full-term anatomy (snug membrane outline!)
+      // Amniotic sac tightly contours around baby (stays anchored inside the uterus once baby descends into the birth canal during Pushing/Crowning)
       const sacPadX = activePregWeek >= 36 ? 12 : 16;
       const sacPadY = activePregWeek >= 36 ? 12 : 17;
       const sacRx = Math.max(30 + weekGrowthT * 52, babyEstRx + sacPadX);
       const sacRy = Math.max(36 + weekGrowthT * 66, babyEstRy + sacPadY);
-      const sacCenterX = babyCenterX - 2;
-      const sacCenterY = babyCenterY - 2;
+      const sacCenterX = (isPushingPreset || isCrowningPreset) ? (pregCenterX - 2) : (babyCenterX - 2);
+      const sacCenterY = (isPushingPreset || isCrowningPreset) ? (pregCenterY + 14) : (babyCenterY - 2);
 
       // Placenta attaches along the upper-left uterine fundus wall (stays anchored cleanly up-left even as baby drops!)
       const placX = pregCenterX - Math.min(98, Math.max(38, sacRx * 0.72));
@@ -6152,15 +6205,17 @@
           const chubbiness = activePregWeek <= 26
             ? 0.08 + ((activePregWeek - 18) / 8) * 0.24 // 0.08..0.32 (visibly skinnier 2nd-trimester baby!)
             : 0.48 + ((activePregWeek - 28) / 14) * 0.52; // 0.48..1.00 (chubby 3rd-trimester baby!)
-          const rotDeg = (isDroppingOfBabyVideoActive || isDroppingPreset)
+          const rotDeg = isDroppingOfBabyVideoActive
             ? (-18 * (1 - dropAnimEase))
-            : activePregWeek <= 24
-              ? -22 + ((activePregWeek - 18) / 6) * 12
-              : activePregWeek <= 30
-                ? -10 + ((activePregWeek - 24) / 6) * 10
-                : activePregWeek <= 38
-                  ? -8
-                  : 0;
+            : isHeadEngagedOrLower
+              ? 0
+              : activePregWeek <= 24
+                ? -22 + ((activePregWeek - 18) / 6) * 12
+                : activePregWeek <= 30
+                  ? -10 + ((activePregWeek - 24) / 6) * 10
+                  : activePregWeek <= 38
+                    ? -8
+                    : 0;
           babyMarkup += buildCurledBabySVG(babyCenterX, babyCenterY, babyRenderScale, isDamagedLoss || isStillBirth, {
             chubbiness,
             rotDeg
@@ -14606,6 +14661,8 @@
         'active_labor',
         'transition_stage_labor',
         'labor_cervical_dilation',
+        'labor_pushing',
+        'labor_crowning',
         'menstruation_age',
         'menstruation',
         'first_period',
@@ -18074,6 +18131,8 @@
           { id: 'active_labor', label: 'Active Labor', preset: 'active_labor', bg: '#FFDCE8', note: 'Stronger, closer contractions open the cervix from 6 to 8 cm', parentGroup: 'birth_group', naturalCyclesOnly: true },
           { id: 'transition_stage_labor', label: 'Transition Stage Labor', preset: 'transition_stage_labor', bg: '#FFD1E1', note: 'Intense final dilation phase opening the cervix from 8 to 10 cm', parentGroup: 'birth_group', naturalCyclesOnly: true },
           { id: 'labor_cervical_dilation', label: 'Labor & Cervical Effacement / Dilation', preset: 'labor_cervical_dilation', bg: '#FFE5EC', note: 'The cervix softening, thinning out, and opening to 10 cm.', parentGroup: 'birth_group', naturalCyclesOnly: true },
+          { id: 'labor_pushing', label: 'Pushing', preset: 'labor_pushing', bg: '#FFC9DC', note: 'With the cervix open to 10 cm, contractions and pushing move the baby down the birth canal', parentGroup: 'birth_group', naturalCyclesOnly: true },
+          { id: 'labor_crowning', label: 'Crowning', preset: 'labor_crowning', bg: '#FFB8D2', note: 'The widest part of the newborn’s head stretches the birthing mother’s vaginal opening right before birth', parentGroup: 'birth_group', naturalCyclesOnly: true },
           { id: 'birth', label: 'Birth', preset: 'birth', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1', sectionHeaderNatOnly: 'Pushing and Birth', parentGroup: 'birth_group', isParentDefault: true },
           { id: 'vaginal_birth', label: 'Vaginal Delivery', preset: 'vaginal_birth', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'birth_group' },
           { id: 'c_section', label: 'C-Section Delivery', preset: 'c_section', bg: '#FFFFFF', bubbleType: 'AddedBubbleButtonType1', parentGroup: 'birth_group' },
@@ -18433,10 +18492,6 @@
             canonicalFound.btn.label,
             canonicalFound.bracketIdx
           );
-          // Auto-play the looping Dropping of Baby GIF animation as soon as the user selects Dropping of Baby!
-          if (canonicalId === 'dropping_of_baby' && typeof playMyBodyMapVideo === 'function') {
-            playMyBodyMapVideo(null, 'DroppingOfBabyVideo');
-          }
         }
       }
     }
@@ -18917,6 +18972,18 @@
                 title: 'Transition Stage Labor',
                 desc: 'The shortest, most intense dilation phase as the cervix finishes opening from 8 to 10 cm before pushing.',
                 bg: '#FFD1E1'
+              },
+              {
+                id: 'labor_pushing',
+                title: 'Pushing',
+                desc: 'Once the cervix is open to 10 cm, rhythmic uterine contractions and pushing guide the newborn down through the birthing mother’s birth canal.',
+                bg: '#FFC9DC'
+              },
+              {
+                id: 'labor_crowning',
+                title: 'Crowning',
+                desc: 'The widest part of the newborn’s head reaches and stretches the birthing mother’s vaginal opening right before the head is born.',
+                bg: '#FFB8D2'
               }
             ]
           },
@@ -21109,8 +21176,12 @@
       }
       applyCombinedAgeFilters();
       updateAttachedBadge();
-      if (PlugVideoIntoChoiceButton1[btnId] || (presetName && PlugVideoIntoChoiceButton1[presetName])) {
+      const autoPluggedSeq = PlugVideoIntoChoiceButton1[btnId] || (presetName && PlugVideoIntoChoiceButton1[presetName]);
+      if (autoPluggedSeq && autoPluggedSeq !== 'DroppingOfBabyVideo') {
         playMyBodyMapVideo();
+      } else if (autoPluggedSeq === 'DroppingOfBabyVideo') {
+        // Default resting state for Dropping of Baby is the final head-engaged-with-cervix position; user clicks Play to run the dropping animation
+        stopMyBodyMapVideo(true);
       }
     }
 

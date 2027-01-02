@@ -16937,7 +16937,17 @@
       const formatDContainer = document.getElementById('birth-format-d-controls');
       if (!bubble || !formatDContainer) return;
 
-      if (!isBirthContextActive()) {
+      const showDeliveryModeSideBox = hasActivePreset([
+        'birth',
+        'vaginal_birth',
+        'c_section',
+        'still_birth',
+        'shoulder_dystocia',
+        'postpartum_hemorrhage',
+        'breech_birth',
+        'obstructed_labor'
+      ]);
+      if (!showDeliveryModeSideBox) {
         bubble.classList.add('hidden');
         return;
       }

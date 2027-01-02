@@ -11,7 +11,7 @@
   <meta name="author" content="FemPowHer / Sydney Losikoff Carey" />
   <meta name="copyright" content="Copyright (c) 2026 FemPowHer / Sydney Losikoff Carey. All Rights Reserved." />
   <title>MyBodyInteractiveHomePage1 — FemPowHer Interactive Translucent Reproductive System</title>
-  <link rel="stylesheet" href="./src/styles/tailwind.compiled.css?v=541" />
+  <link rel="stylesheet" href="./src/styles/tailwind.compiled.css?v=565" />
   <style>
     :root, html, body, #MyBodyHomePageList1, #MyBodyImage1 {
       --background: #ffffff !important;
@@ -548,19 +548,25 @@
               >✕</button>
             </div>
 
-            <!-- Row 2: Two-Piece Segmented Toggle Button (Default Open: Exams, Procedures, & Surgeries) -->
+            <!-- Row 2: Two-Piece (Conditions & Procedures) or Three-Piece (User's Body) Segmented Toggle Button -->
             <div id="cond-proc-two-piece-toggle" class="grid grid-cols-2 rounded-xl border-2 border-[#9F133A] bg-white overflow-hidden shadow-2xs">
+              <button
+                type="button"
+                id="cond-proc-tab-cycles"
+                onclick="selectCondProcModeTab('cycles', event)"
+                class="hidden px-2.5 py-2 text-[11px] sm:text-xs font-extrabold text-center transition cursor-pointer select-none bg-[#9F133A] text-white"
+              >Cycles &amp; Processes</button>
               <button
                 type="button"
                 id="cond-proc-tab-procedures"
                 onclick="selectCondProcModeTab('procedures', event)"
-                class="px-3 py-2 text-[11px] sm:text-xs font-extrabold text-center transition cursor-pointer select-none bg-[#9F133A] text-white"
+                class="px-2.5 py-2 text-[11px] sm:text-xs font-extrabold text-center transition cursor-pointer select-none bg-[#9F133A] text-white"
               >Exams, Procedures, &amp; Surgeries</button>
               <button
                 type="button"
                 id="cond-proc-tab-conditions"
                 onclick="selectCondProcModeTab('conditions', event)"
-                class="px-3 py-2 text-[11px] sm:text-xs font-extrabold text-center transition cursor-pointer select-none bg-white text-[#9F133A] hover:bg-[#FFF0F6] border-l-2 border-[#9F133A]"
+                class="px-2.5 py-2 text-[11px] sm:text-xs font-extrabold text-center transition cursor-pointer select-none bg-white text-[#9F133A] hover:bg-[#FFF0F6] border-l-2 border-[#9F133A]"
               >Conditions + Diseases</button>
             </div>
 
@@ -3082,14 +3088,15 @@
       const isBaselineMode = activeTopModeTab === 'baseline';
       const isNatCyclesMode = activeTopModeTab === 'natural_cycles';
       const isCondProcMode = activeTopModeTab === 'conditions_injuries' || activeTopModeTab === 'diseases';
+      const isUserBodyMode = activeTopModeTab === 'user_body';
       if (natCyclesSplitWrapper) {
         natCyclesSplitWrapper.classList.toggle('hidden', !isNatCyclesMode);
       }
       if (condProcSplitWrapper) {
-        condProcSplitWrapper.classList.toggle('hidden', !isCondProcMode);
+        condProcSplitWrapper.classList.toggle('hidden', !(isCondProcMode || isUserBodyMode));
       }
       if (carouselWrapper) {
-        carouselWrapper.classList.toggle('hidden', isBaselineMode || isNatCyclesMode || isCondProcMode);
+        carouselWrapper.classList.toggle('hidden', isBaselineMode || isNatCyclesMode || isCondProcMode || isUserBodyMode);
       }
       document.querySelectorAll('#preset-buttons button').forEach(btn => {
         if (btn.id === 'preset-' + activeTopModeTab) {
@@ -3100,7 +3107,7 @@
       });
       if (isNatCyclesMode && typeof renderNaturalCyclesSplitPanel === 'function') {
         renderNaturalCyclesSplitPanel();
-      } else if (isCondProcMode && typeof renderConditionsProceduresSplitPanel === 'function') {
+      } else if ((isCondProcMode || isUserBodyMode) && typeof renderConditionsProceduresSplitPanel === 'function') {
         renderConditionsProceduresSplitPanel();
       } else if (!isBaselineMode) {
         setTimeout(() => {
@@ -3153,9 +3160,7 @@
       return bodyWord && bodyWord !== 'My Body' ? `${nameStr} (${bodyWord})!` : `${nameStr}’s Body!`;
     }
 
-    function syncMyBodyUsernameButtonLabel() {
-      const labelEl = document.getElementById('preset-user-body-label');
-      if (!labelEl) return;
+    function getActiveUserBodyDisplayTitle() {
       let activeUser = 'Anonymous';
       try {
         if (window.parent && window.parent.UserNameChoiceInsert1) {
@@ -3164,7 +3169,17 @@
           activeUser = String(window.UserNameChoiceInsert1).trim() || 'Anonymous';
         }
       } catch (e) {}
-      labelEl.textContent = formatUserBodyTabLabel(activeUser);
+      return formatUserBodyTabLabel(activeUser);
+    }
+
+    function syncMyBodyUsernameButtonLabel() {
+      const formatted = getActiveUserBodyDisplayTitle();
+      const labelEl = document.getElementById('preset-user-body-label');
+      if (labelEl) labelEl.textContent = formatted;
+      if (activeTopModeTab === 'user_body') {
+        const drawerTitleEl = document.getElementById('cond-proc-split-drawer-title');
+        if (drawerTitleEl) drawerTitleEl.textContent = formatted;
+      }
     }
     setInterval(syncMyBodyUsernameButtonLabel, 800);
     setTimeout(syncMyBodyUsernameButtonLabel, 50);
@@ -16135,7 +16150,9 @@
       const condSearchInput = document.getElementById('cond-proc-search-input');
       if (condSearchInput) {
         condSearchInput.placeholder = trMyBodyPhrase(
-          'Search any exam, procedure, surgery, or condition (e.g., Hysterectomy, Pap Smear, Colposcopy, Fibroids)...'
+          activeTopModeTab === 'user_body'
+            ? 'Search any cycle, process, exam, procedure, surgery, or condition (e.g., Puberty, Dropping of Baby, Hysterectomy, Pap Smear)...'
+            : 'Search any exam, procedure, surgery, or condition (e.g., Hysterectomy, Pap Smear, Colposcopy, Fibroids)...'
         );
       }
 
@@ -16509,12 +16526,15 @@
         add('Conditions & Procedures');
         add('Exams, Procedures, & Surgeries');
         add('Conditions + Diseases');
+        add('Cycle / Process');
         add('Procedure');
         add('Condition');
         add('Related Procedure');
         add('Search Results');
+        add('No matching cycles, exams, procedures, or conditions found. Try another term.');
         add('No matching exams, procedures, or conditions found. Try another term.');
         add('Interactive anatomy map view for this topic is coming soon.');
+        add('Search any cycle, process, exam, procedure, surgery, or condition (e.g., Puberty, Dropping of Baby, Hysterectomy, Pap Smear)...');
         add('Search any exam, procedure, surgery, or condition (e.g., Hysterectomy, Pap Smear, Colposcopy, Fibroids)...');
         for (const tabTopics of [
           CONDITIONS_PROCEDURES_CATALOG.procedures || [],
@@ -19412,18 +19432,30 @@
     };
 
     let isCondProcSplitDrawerOpen = true;
-    let activeCondProcModeTab = 'procedures'; // Default open at rest: "Exams, Procedures, & Surgeries"
+    let activeCondProcModeTab = 'procedures'; // Default for Conditions & Procedures: "Exams, Procedures, & Surgeries"
+    let activeUserBodySubTab = 'cycles';      // Default for User's Body!: "Cycles & Processes" (leftmost of 3-piece button)
     const openCondProcTopicIdsByTab = {
+      cycles: ['puberty'],
       procedures: ['checkups_tests_scans'],
       conditions: ['infections_stis']
     };
     let condProcSearchQuery = '';
     const openCondProcSubDropdowns = {
+      iuds_group: false,
+      arm_implants_group: false,
+      pill_group: false,
+      depo_group: false,
+      tubes_tied_group: false,
+      sterilization_group: false,
       cond_iuds_group: false,
       cond_arm_implants_group: false,
       cond_shoulder_dystocia_maneuvers: false
     };
     const expandedCondProcInfoCards = {};
+
+    function getEffectiveCondProcTab() {
+      return activeTopModeTab === 'user_body' ? activeUserBodySubTab : activeCondProcModeTab;
+    }
 
     function toggleConditionsProceduresSplitDrawerOpen(forceState, ev) {
       if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
@@ -19438,7 +19470,11 @@
 
     function selectCondProcModeTab(tabKey, ev) {
       if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
-      activeCondProcModeTab = tabKey === 'conditions' ? 'conditions' : 'procedures';
+      if (activeTopModeTab === 'user_body') {
+        activeUserBodySubTab = (tabKey === 'cycles' || tabKey === 'conditions') ? tabKey : 'procedures';
+      } else {
+        activeCondProcModeTab = tabKey === 'conditions' ? 'conditions' : 'procedures';
+      }
       if (!isCondProcSplitDrawerOpen) {
         toggleConditionsProceduresSplitDrawerOpen(true);
       }
@@ -19448,16 +19484,17 @@
 
     function selectCondProcSplitTopic(topicId, ev) {
       if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
-      const curList = openCondProcTopicIdsByTab[activeCondProcModeTab] || [];
+      const curTab = getEffectiveCondProcTab();
+      const curList = openCondProcTopicIdsByTab[curTab] || [];
       if (!isCondProcSplitDrawerOpen) {
         if (!curList.includes(topicId)) {
-          openCondProcTopicIdsByTab[activeCondProcModeTab] = [...curList, topicId];
+          openCondProcTopicIdsByTab[curTab] = [...curList, topicId];
         }
         toggleConditionsProceduresSplitDrawerOpen(true);
       } else if (curList.includes(topicId)) {
-        openCondProcTopicIdsByTab[activeCondProcModeTab] = curList.filter(id => id !== topicId);
+        openCondProcTopicIdsByTab[curTab] = curList.filter(id => id !== topicId);
       } else {
-        openCondProcTopicIdsByTab[activeCondProcModeTab] = [...curList, topicId];
+        openCondProcTopicIdsByTab[curTab] = [...curList, topicId];
       }
       renderConditionsProceduresSplitPanel();
     }
@@ -19486,13 +19523,20 @@
         const clrBtn = document.getElementById('cond-proc-search-clear-btn');
         if (clrBtn) clrBtn.classList.add('hidden');
       }
-      activeCondProcModeTab = targetTab === 'conditions' ? 'conditions' : 'procedures';
+      const nextTab = (targetTab === 'cycles' && activeTopModeTab === 'user_body')
+        ? 'cycles'
+        : (targetTab === 'conditions' ? 'conditions' : 'procedures');
+      if (activeTopModeTab === 'user_body') {
+        activeUserBodySubTab = nextTab;
+      } else {
+        activeCondProcModeTab = nextTab;
+      }
       if (!isCondProcSplitDrawerOpen) {
         toggleConditionsProceduresSplitDrawerOpen(true);
       }
-      const curList = openCondProcTopicIdsByTab[activeCondProcModeTab] || [];
+      const curList = openCondProcTopicIdsByTab[nextTab] || [];
       if (targetTopicId && !curList.includes(targetTopicId)) {
-        openCondProcTopicIdsByTab[activeCondProcModeTab] = [...curList, targetTopicId];
+        openCondProcTopicIdsByTab[nextTab] = [...curList, targetTopicId];
       }
       if (targetSubDropdownId) {
         if (Object.prototype.hasOwnProperty.call(openCondProcSubDropdowns, targetSubDropdownId)) {
@@ -19526,6 +19570,9 @@
     function handleCondProcMiniAgeSlider(sliderVal) {
       const pct = Math.max(0, Math.min(1, (Number(sliderVal) || 0) / 100));
       const info = getAgeFromPercent(pct);
+      if (activeTopModeTab === 'user_body' && activeUserBodySubTab === 'cycles') {
+        openCondProcTopicIdsByTab.cycles = [getNatCyclesTopicIdForAge(info.age)];
+      }
       if (!isCondProcSplitDrawerOpen) {
         toggleConditionsProceduresSplitDrawerOpen(true);
       }
@@ -19540,11 +19587,31 @@
       const rightStage = document.getElementById('cond-proc-right-stage-cards');
       const splitGrid = document.getElementById('cond-proc-split-grid');
       const searchResultsBox = document.getElementById('cond-proc-search-results');
+      const toggleBar = document.getElementById('cond-proc-two-piece-toggle');
+      const tabCyclesBtn = document.getElementById('cond-proc-tab-cycles');
       const tabProcBtn = document.getElementById('cond-proc-tab-procedures');
       const tabCondBtn = document.getElementById('cond-proc-tab-conditions');
+      const drawerTitleEl = document.getElementById('cond-proc-split-drawer-title');
+      const searchInp = document.getElementById('cond-proc-search-input');
       if (!leftNav || !rightStage) return;
 
+      const isUserBodyMode = activeTopModeTab === 'user_body';
+      const curTab = getEffectiveCondProcTab();
       const activeIds = new Set(activeAgeFilters.map(f => f.id));
+
+      // Sync Drawer Title ("username's Body!" in User's Body mode vs "Conditions & Procedures")
+      if (drawerTitleEl) {
+        drawerTitleEl.textContent = isUserBodyMode
+          ? getActiveUserBodyDisplayTitle()
+          : trMyBodyPhrase('Conditions & Procedures');
+      }
+      if (searchInp) {
+        searchInp.placeholder = trMyBodyPhrase(
+          isUserBodyMode
+            ? 'Search any cycle, process, exam, procedure, surgery, or condition (e.g., Puberty, Dropping of Baby, Hysterectomy, Pap Smear)...'
+            : 'Search any exam, procedure, surgery, or condition (e.g., Hysterectomy, Pap Smear, Colposcopy, Fibroids)...'
+        );
+      }
 
       // Sync mini Body Age readout & slider
       const ageInfo = getAgeFromPercent(currentAgePercent);
@@ -19555,20 +19622,36 @@
         miniSlider.value = Math.round(currentAgePercent * 100);
       }
 
-      // Sync Two-Piece Segmented Toggle visual state
-      const isProcTab = activeCondProcModeTab !== 'conditions';
+      // Sync Two-Piece (Conditions & Procedures) or Three-Piece (User's Body!) Segmented Toggle visual state
+      if (toggleBar) {
+        toggleBar.classList.toggle('grid-cols-3', isUserBodyMode);
+        toggleBar.classList.toggle('grid-cols-2', !isUserBodyMode);
+        toggleBar.style.gridTemplateColumns = isUserBodyMode
+          ? 'repeat(3, minmax(0, 1fr))'
+          : 'repeat(2, minmax(0, 1fr))';
+      }
+      if (tabCyclesBtn) {
+        tabCyclesBtn.textContent = trMyBodyPhrase('Cycles & Processes');
+        tabCyclesBtn.className = `${isUserBodyMode ? '' : 'hidden '}px-2.5 py-2 text-[11px] sm:text-xs font-extrabold text-center transition cursor-pointer select-none ${
+          curTab === 'cycles'
+            ? 'bg-[#9F133A] text-white'
+            : 'bg-white text-[#9F133A] hover:bg-[#FFF0F6]'
+        }`;
+      }
       if (tabProcBtn) {
         tabProcBtn.textContent = trMyBodyPhrase('Exams, Procedures, & Surgeries');
-        tabProcBtn.className = `px-3 py-2 text-[11px] sm:text-xs font-extrabold text-center transition cursor-pointer select-none ${
-          isProcTab
+        tabProcBtn.className = `px-2.5 py-2 text-[11px] sm:text-xs font-extrabold text-center transition cursor-pointer select-none ${
+          isUserBodyMode ? 'border-l-2 border-[#9F133A] ' : ''
+        }${
+          curTab === 'procedures'
             ? 'bg-[#9F133A] text-white'
             : 'bg-white text-[#9F133A] hover:bg-[#FFF0F6]'
         }`;
       }
       if (tabCondBtn) {
         tabCondBtn.textContent = trMyBodyPhrase('Conditions + Diseases');
-        tabCondBtn.className = `px-3 py-2 text-[11px] sm:text-xs font-extrabold text-center transition cursor-pointer select-none border-l-2 border-[#9F133A] ${
-          !isProcTab
+        tabCondBtn.className = `px-2.5 py-2 text-[11px] sm:text-xs font-extrabold text-center transition cursor-pointer select-none border-l-2 border-[#9F133A] ${
+          curTab === 'conditions'
             ? 'bg-[#9F133A] text-white'
             : 'bg-white text-[#9F133A] hover:bg-[#FFF0F6]'
         }`;
@@ -19766,13 +19849,16 @@
         `;
       };
 
-      // Live Search Mode: search across BOTH "Exams, Procedures, & Surgeries" AND "Conditions + Diseases" at once!
+      // Live Search Mode: in User's Body! search across ALL 3 (Cycles & Processes + Exams, Procedures, & Surgeries + Conditions + Diseases);
+      // in Conditions & Procedures search across Procedures + Conditions!
       const q = condProcSearchQuery.trim().toLowerCase();
       if (q && searchResultsBox && splitGrid) {
         const matches = [];
-        const collectMatches = (tabName, tabLabel) => {
-          (CONDITIONS_PROCEDURES_CATALOG[tabName] || []).forEach(tp => {
+        const seenMatchIds = new Set();
+        const collectMatchesFromList = (topicList, tabLabel) => {
+          (topicList || []).forEach(tp => {
             getTopicFlatItems(tp).forEach(it => {
+              if (seenMatchIds.has(it.id)) return;
               const hay = [
                 it.title,
                 trMyBodyPhrase(it.title),
@@ -19782,20 +19868,28 @@
                 ...(Array.isArray(it.subItems) ? it.subItems.map(s => `${s.title} ${s.desc || ''}`) : [])
               ].join(' ').toLowerCase();
               if (hay.includes(q)) {
+                seenMatchIds.add(it.id);
                 matches.push({ item: it, tabLabel });
               }
             });
           });
         };
-        collectMatches('procedures', trMyBodyPhrase('Procedure'));
-        collectMatches('conditions', trMyBodyPhrase('Condition'));
+        if (isUserBodyMode) {
+          collectMatchesFromList(NATURAL_CYCLES_SPLIT_TOPICS, trMyBodyPhrase('Cycle / Process'));
+        }
+        collectMatchesFromList(CONDITIONS_PROCEDURES_CATALOG.procedures, trMyBodyPhrase('Procedure'));
+        collectMatchesFromList(CONDITIONS_PROCEDURES_CATALOG.conditions, trMyBodyPhrase('Condition'));
 
         splitGrid.classList.add('hidden');
         searchResultsBox.classList.remove('hidden');
         if (matches.length === 0) {
           searchResultsBox.innerHTML = `
             <div class="p-4 rounded-xl border border-dashed border-[#EBD6E3] bg-white text-center text-xs font-bold text-[#6E5D78]">
-              ${trMyBodyPhrase('No matching exams, procedures, or conditions found. Try another term.')}
+              ${trMyBodyPhrase(
+                isUserBodyMode
+                  ? 'No matching cycles, exams, procedures, or conditions found. Try another term.'
+                  : 'No matching exams, procedures, or conditions found. Try another term.'
+              )}
             </div>
           `;
         } else {
@@ -19814,8 +19908,11 @@
       if (searchResultsBox) searchResultsBox.classList.add('hidden');
       if (splitGrid) splitGrid.classList.remove('hidden');
 
-      const topics = CONDITIONS_PROCEDURES_CATALOG[activeCondProcModeTab] || CONDITIONS_PROCEDURES_CATALOG.procedures;
-      const openTopicSet = new Set(openCondProcTopicIdsByTab[activeCondProcModeTab] || []);
+      const topics =
+        curTab === 'cycles'
+          ? NATURAL_CYCLES_SPLIT_TOPICS
+          : (CONDITIONS_PROCEDURES_CATALOG[curTab] || CONDITIONS_PROCEDURES_CATALOG.procedures);
+      const openTopicSet = new Set(openCondProcTopicIdsByTab[curTab] || []);
       const openTopics = topics.filter(t => openTopicSet.has(t.id));
       const hasAnyOpen = openTopics.length > 0;
 

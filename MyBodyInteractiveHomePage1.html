@@ -477,7 +477,7 @@
         </div>
       </div>
 
-      <!-- CONDITIONS & PROCEDURES PANEL: Same sleek layout as Natural Cycles & Processes, with top Smart Search Bar + Two-Piece Toggle (Exams, Procedures, & Surgeries | Conditions + Diseases) + Responsive Split Menu! -->
+      <!-- CONDITIONS & PROCEDURES PANEL: Same sleek layout as Natural Cycles & Processes, with top Smart Search Bar + Two-Piece Toggle (Exams, Procedures, & Surgeries | Conditions & Diseases) + Responsive Split Menu! -->
       <div id="ConditionsProceduresSplitPanelWrapper1" class="hidden space-y-2.5 pt-3 border-t border-[#F3C8DA]">
         <div class="w-full rounded-2xl border-2 border-[#9F133A] bg-[#FFFBFD] shadow-sm overflow-hidden">
           <!-- Header Bar: Collapsible "CONDITIONS & PROCEDURES ▲/▼" Trigger + Compact Heart Body Age Mini-Slider -->
@@ -567,7 +567,7 @@
                 id="cond-proc-tab-conditions"
                 onclick="selectCondProcModeTab('conditions', event)"
                 class="px-2.5 py-2 text-[11px] sm:text-xs font-extrabold text-center transition cursor-pointer select-none bg-white text-[#9F133A] hover:bg-[#FFF0F6] border-l-2 border-[#9F133A]"
-              >Conditions + Diseases</button>
+              >Conditions & Diseases</button>
             </div>
 
             <!-- Live Search Results Container (shown only while searching) -->
@@ -16524,7 +16524,7 @@
       if (typeof CONDITIONS_PROCEDURES_CATALOG !== 'undefined' && CONDITIONS_PROCEDURES_CATALOG) {
         add('Conditions & Procedures');
         add('Exams, Procedures, & Surgeries');
-        add('Conditions + Diseases');
+        add('Conditions & Diseases');
         add('Cycle / Process');
         add('Procedure');
         add('Condition');
@@ -18814,7 +18814,7 @@
     // =========================================================================
     // SPLIT-VIEW PANEL FOR "CONDITIONS & PROCEDURES"
     // Matches Natural Cycles & Processes (with top Search Bar + Two-Piece Toggle:
-    // "Exams, Procedures, & Surgeries" [default] vs "Conditions + Diseases")!
+    // "Exams, Procedures, & Surgeries" [default] vs "Conditions & Diseases")!
     // =========================================================================
     const CONDITIONS_PROCEDURES_CATALOG = {
       procedures: [
@@ -19648,7 +19648,7 @@
         }`;
       }
       if (tabCondBtn) {
-        tabCondBtn.textContent = trMyBodyPhrase('Conditions + Diseases');
+        tabCondBtn.textContent = trMyBodyPhrase('Conditions & Diseases');
         tabCondBtn.className = `px-2.5 py-2 text-[11px] sm:text-xs font-extrabold text-center transition cursor-pointer select-none border-l-2 border-[#9F133A] ${
           curTab === 'conditions'
             ? 'bg-[#9F133A] text-white'
@@ -19848,7 +19848,7 @@
         `;
       };
 
-      // Live Search Mode: in User's Body! search across ALL 3 (Cycles & Processes + Exams, Procedures, & Surgeries + Conditions + Diseases);
+      // Live Search Mode: in User's Body! search across ALL 3 (Cycles & Processes + Exams, Procedures, & Surgeries + Conditions & Diseases);
       // in Conditions & Procedures search across Procedures + Conditions!
       const q = condProcSearchQuery.trim().toLowerCase();
       if (q && searchResultsBox && splitGrid) {

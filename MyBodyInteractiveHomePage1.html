@@ -1682,8 +1682,31 @@
                         <div id="my-char-hair-swatches-row" class="flex flex-wrap items-center justify-between gap-1 pt-0.5"></div>
                       </div>
 
-                      <!-- 5-Across App-Style Hair & Cultural Headwear Tiles (10 tiles = 2 rows of 5!) -->
+                      <!-- 5-Across App-Style Hair Tiles -->
                       <div id="my-char-hair-apps-grid" class="grid grid-cols-5 gap-2"></div>
+                    </div>
+                  </div>
+
+                  <!-- Collapsible Dropdown of Headwear & Cultural Details -> Separate from Hair so Bindi, Hijab, Headwrap, and Cap layer cleanly without cluttering Hair -->
+                  <div class="bg-white border-2 border-[#F3C8DA] rounded-2xl p-3.5 shadow-2xs">
+                    <button
+                      type="button"
+                      onclick="toggleMyCharacterHeadwearDropdown(event)"
+                      class="w-full flex items-center justify-between gap-2 text-left cursor-pointer select-none"
+                    >
+                      <div class="flex items-center gap-2">
+                        <span id="my-char-headwear-label" class="text-xs font-extrabold uppercase tracking-wider text-[#9F133A]">
+                          Headwear &amp; Cultural Details
+                        </span>
+                        <span id="my-char-headwear-active-pill" class="text-[11px] font-extrabold text-[#2B2235] bg-[#FFF0F6] border border-[#CF366C]/40 px-2 py-0.5 rounded-lg">
+                          None
+                        </span>
+                      </div>
+                      <span id="my-char-headwear-chevron" class="text-xs font-black text-[#9F133A]">▼</span>
+                    </button>
+
+                    <div id="my-char-headwear-dropdown-body" class="hidden mt-3 pt-3 border-t border-[#F3C8DA]">
+                      <div id="my-char-headwear-apps-grid" class="grid grid-cols-5 gap-2"></div>
                     </div>
                   </div>
 
@@ -8876,6 +8899,7 @@
     };
     let isMyCharBodyTypeDropdownOpen = true;
     let isMyCharHairDropdownOpen = false;
+    let isMyCharHeadwearDropdownOpen = false;
     let isMyCharClothingDropdownOpen = false;
 
     // =========================================================================
@@ -8925,11 +8949,16 @@
       { id: 'curly_afro',  label: 'Curly' },
       { id: 'high_bun',    label: 'Bun' },
       { id: 'braids',      label: 'Braids' },
-      { id: 'hijab',       label: 'Hijab' },
-      { id: 'niqab',       label: 'Niqab' },
-      { id: 'bindi',       label: 'Bindi' },
       { id: 'pixie',       label: 'Pixie' },
       { id: 'none',        label: 'No Hair' }
+    ];
+
+    const MY_CHAR_HEADWEAR_OPTIONS = [
+      { id: 'none',     label: 'None' },
+      { id: 'hijab',    label: 'Hijab' },
+      { id: 'bindi',    label: 'Bindi & Sindoor' },
+      { id: 'headwrap', label: 'Headwrap' },
+      { id: 'cap',      label: 'Cap' }
     ];
 
     const MY_CHAR_CLOTHING_OPTIONS = [
@@ -8939,6 +8968,7 @@
       { id: 'sari',             label: 'Sari' },
       { id: 'salwar_kameez',    label: 'Salwar Kameez' },
       { id: 'athletic_outfit',  label: 'Athletic Outfit' },
+      { id: 'niqab',            label: 'Niqab' },
       { id: 'naked',            label: 'Naked Baseline' }
     ];
 
@@ -8952,6 +8982,7 @@
       hairColorPct: 0,               // 0 = Jet Black (#141118)
       hairColorHex: '#141118',
       hairColorLabel: 'Jet Black',
+      headwear: 'none',              // 'none' | 'hijab' | 'bindi' | 'headwrap' | 'cap'
       clothing: 'cobalt_office'      // Default: Cobalt Blue Bell-Sleeve Top + Office Black Pants + Black Shoes!
     };
 
@@ -9211,8 +9242,56 @@
             stroke-linejoin="round"
           />
         `;
-      } else if (styleId === 'hijab') {
-        // Modest Hijab Headscarf Wrapping Head, Neck & Upper Chest Collarbone (Open Blank Face Oval — NO facial features!)
+      }
+
+      // Layer Headwear & Cultural Details (or full-body Niqab garment when selected in Clothing!)
+      const activeHeadwear = state.headwear || 'none';
+      const isNiqabCloth = state.clothing === 'niqab' && state._renderDressed !== false;
+
+      if (isNiqabCloth) {
+        // Full Niqab Headscarf + Face Veil matching the full-body Abaya (leaves clean blank skin eye band, NO facial features!)
+        const nqCol = '#1B1C22';
+        const nqOut = headRx + 11.5;
+        backSvg = `
+          <path
+            d="
+              M 0 ${(topY - 7).toFixed(1)}
+              C ${(nqOut + 5).toFixed(1)} ${(topY - 5).toFixed(1)}, ${(nqOut + 8).toFixed(1)} 42, ${(nqOut + 7).toFixed(1)} 88
+              L ${(-nqOut - 7).toFixed(1)} 88
+              C ${(-nqOut - 8).toFixed(1)} 42, ${(-nqOut - 5).toFixed(1)} ${(topY - 5).toFixed(1)}, 0 ${(topY - 7).toFixed(1)}
+              Z
+            "
+            fill="${nqCol}"
+            stroke="${strokeCol}"
+            stroke-width="2.8"
+          />
+        `;
+        frontSvg = `
+          <path
+            d="
+              M 0 ${(topY - 7).toFixed(1)}
+              C ${(nqOut + 5).toFixed(1)} ${(topY - 5).toFixed(1)}, ${(nqOut + 8).toFixed(1)} 44, ${(nqOut + 11).toFixed(1)} 90
+              Q 0 114 ${(-nqOut - 11).toFixed(1)} 90
+              C ${(-nqOut - 8).toFixed(1)} 44, ${(-nqOut - 5).toFixed(1)} ${(topY - 5).toFixed(1)}, 0 ${(topY - 7).toFixed(1)}
+              Z
+              M ${(-headRx + 4).toFixed(1)} ${(cy - 10).toFixed(1)}
+              L ${(headRx - 4).toFixed(1)} ${(cy - 10).toFixed(1)}
+              C ${(headRx - 2).toFixed(1)} ${(cy - 6).toFixed(1)}, ${(headRx - 2).toFixed(1)} ${(cy + 1).toFixed(1)}, ${(headRx - 4).toFixed(1)} ${(cy + 3).toFixed(1)}
+              L ${(-headRx + 4).toFixed(1)} ${(cy + 3).toFixed(1)}
+              C ${(-headRx + 2).toFixed(1)} ${(cy + 1).toFixed(1)}, ${(-headRx + 2).toFixed(1)} ${(cy - 6).toFixed(1)}, ${(-headRx + 4).toFixed(1)} ${(cy - 10).toFixed(1)}
+              Z
+            "
+            fill="${nqCol}"
+            fill-rule="evenodd"
+            stroke="${strokeCol}"
+            stroke-width="2.7"
+            stroke-linejoin="round"
+          />
+          <line x1="${(-headRx + 1).toFixed(1)}" y1="${(cy + 3).toFixed(1)}" x2="${(headRx - 1).toFixed(1)}" y2="${(cy + 3).toFixed(1)}" stroke="${strokeCol}" stroke-width="2.2" />
+        `;
+      } else if (activeHeadwear === 'hijab') {
+        const hjCol = '#6B2145';
+        const hjShade = '#4A122E';
         const hjOut = headRx + 11;
         backSvg = `
           <path
@@ -9223,14 +9302,13 @@
               C ${(-hjOut - 8).toFixed(1)} 42, ${(-hjOut - 5).toFixed(1)} ${(topY - 5).toFixed(1)}, 0 ${(topY - 7).toFixed(1)}
               Z
             "
-            fill="${hairCol}"
+            fill="${hjCol}"
             stroke="${strokeCol}"
             stroke-width="2.8"
             stroke-linejoin="round"
           />
         `;
         frontSvg = `
-          <!-- Hijab Drape Over Forehead, Around Blank Face Oval, and Wrapping Neck & Upper Chest -->
           <path
             d="
               M 0 ${(topY - 7).toFixed(1)}
@@ -9243,101 +9321,27 @@
               C ${(headRx - 2).toFixed(1)} ${(botY - 3).toFixed(1)}, ${(headRx - 2).toFixed(1)} ${(topY + 5).toFixed(1)}, 0 ${(topY + 5).toFixed(1)}
               Z
             "
-            fill="${hairCol}"
+            fill="${hjCol}"
             fill-rule="evenodd"
             stroke="${strokeCol}"
             stroke-width="2.7"
             stroke-linejoin="round"
           />
-          <!-- Soft Hijab Fold Crease Lines Across Neck Wrap -->
-          <path d="M ${(-headRx - 2).toFixed(1)} ${(botY + 5).toFixed(1)} Q 0 ${(botY + 17).toFixed(1)} ${(headRx + 2).toFixed(1)} ${(botY + 5).toFixed(1)}" fill="none" stroke="${strokeCol}" stroke-width="2.0" stroke-linecap="round" />
+          <path d="M ${(-headRx - 2).toFixed(1)} ${(botY + 5).toFixed(1)} Q 0 ${(botY + 17).toFixed(1)} ${(headRx + 2).toFixed(1)} ${(botY + 5).toFixed(1)}" fill="none" stroke="${hjShade}" stroke-width="2.2" stroke-linecap="round" />
         `;
-      } else if (styleId === 'niqab') {
-        // Full Niqab Headscarf + Face Veil Leaving a Blank Skin Forehead/Eye Band (NO eyes or facial features!)
-        const nqOut = headRx + 11.5;
-        backSvg = `
-          <path
-            d="
-              M 0 ${(topY - 7).toFixed(1)}
-              C ${(nqOut + 5).toFixed(1)} ${(topY - 5).toFixed(1)}, ${(nqOut + 8).toFixed(1)} 42, ${(nqOut + 6).toFixed(1)} 84
-              L ${(-nqOut - 6).toFixed(1)} 84
-              C ${(-nqOut - 8).toFixed(1)} 42, ${(-nqOut - 5).toFixed(1)} ${(topY - 5).toFixed(1)}, 0 ${(topY - 7).toFixed(1)}
-              Z
-            "
-            fill="${hairCol}"
-            stroke="${strokeCol}"
-            stroke-width="2.8"
-          />
-        `;
-        frontSvg = `
-          <!-- Outer Niqab Drape + Lower Face Veil with Blank Skin Eye Band Opening (No eyes drawn!) -->
-          <path
-            d="
-              M 0 ${(topY - 7).toFixed(1)}
-              C ${(nqOut + 5).toFixed(1)} ${(topY - 5).toFixed(1)}, ${(nqOut + 8).toFixed(1)} 44, ${(nqOut + 10).toFixed(1)} 87
-              Q 0 109 ${(-nqOut - 10).toFixed(1)} 87
-              C ${(-nqOut - 8).toFixed(1)} 44, ${(-nqOut - 5).toFixed(1)} ${(topY - 5).toFixed(1)}, 0 ${(topY - 7).toFixed(1)}
-              Z
-              M ${(-headRx + 4).toFixed(1)} ${(cy - 10).toFixed(1)}
-              L ${(headRx - 4).toFixed(1)} ${(cy - 10).toFixed(1)}
-              C ${(headRx - 2).toFixed(1)} ${(cy - 6).toFixed(1)}, ${(headRx - 2).toFixed(1)} ${(cy + 1).toFixed(1)}, ${(headRx - 4).toFixed(1)} ${(cy + 3).toFixed(1)}
-              L ${(-headRx + 4).toFixed(1)} ${(cy + 3).toFixed(1)}
-              C ${(-headRx + 2).toFixed(1)} ${(cy + 1).toFixed(1)}, ${(-headRx + 2).toFixed(1)} ${(cy - 6).toFixed(1)}, ${(-headRx + 4).toFixed(1)} ${(cy - 10).toFixed(1)}
-              Z
-            "
-            fill="${hairCol}"
-            fill-rule="evenodd"
-            stroke="${strokeCol}"
-            stroke-width="2.7"
-            stroke-linejoin="round"
-          />
-          <line x1="${(-headRx + 1).toFixed(1)}" y1="${(cy + 3).toFixed(1)}" x2="${(headRx - 1).toFixed(1)}" y2="${(cy + 3).toFixed(1)}" stroke="${strokeCol}" stroke-width="2.2" />
-        `;
-      } else if (styleId === 'bindi') {
-        // Center-Parted Hair + Traditional Red Bindi on Forehead + Red Sindoor Strip Going Up Into the Center Hairline Part! (NO eyes or facial features!)
-        const bnW = headRx + 8;
-        backSvg = `
-          <circle cx="0" cy="${(topY - 4).toFixed(1)}" r="15" fill="${hairCol}" stroke="${strokeCol}" stroke-width="2.6" />
-          <path
-            d="
-              M 0 ${(topY - 6).toFixed(1)}
-              C ${(bnW + 4).toFixed(1)} ${(topY - 4).toFixed(1)}, ${(bnW + 4).toFixed(1)} ${(cy + 15).toFixed(1)}, ${(headRx).toFixed(1)} ${(botY - 2).toFixed(1)}
-              L ${(-headRx).toFixed(1)} ${(botY - 2).toFixed(1)}
-              C ${(-bnW - 4).toFixed(1)} ${(cy + 15).toFixed(1)}, ${(-bnW - 4).toFixed(1)} ${(topY - 4).toFixed(1)}, 0 ${(topY - 6).toFixed(1)}
-              Z
-            "
-            fill="${hairCol}"
-            stroke="${strokeCol}"
-            stroke-width="2.7"
-          />
-        `;
-        frontSvg = `
-          <!-- Center-Parted Hair Framing Top of Forehead -->
-          <path
-            d="
-              M ${(-headRx - 1).toFixed(1)} ${(cy + 3).toFixed(1)}
-              C ${(-headRx - 4).toFixed(1)} ${(topY - 6).toFixed(1)}, ${(headRx + 4).toFixed(1)} ${(topY - 6).toFixed(1)}, ${(headRx + 1).toFixed(1)} ${(cy + 3).toFixed(1)}
-              C ${(headRx - 2).toFixed(1)} ${(topY + 13).toFixed(1)}, 6 ${(topY + 10).toFixed(1)}, 0 ${(topY + 12).toFixed(1)}
-              C -6 ${(topY + 10).toFixed(1)}, ${(-headRx + 2).toFixed(1)} ${(topY + 13).toFixed(1)}, ${(-headRx - 1).toFixed(1)} ${(cy + 3).toFixed(1)}
-              Z
-            "
-            fill="${hairCol}"
-            stroke="${strokeCol}"
-            stroke-width="2.6"
-            stroke-linejoin="round"
-          />
-          <!-- Red Sindoor Strip Going Up Into the Center Hairline Part -->
+      } else if (activeHeadwear === 'bindi') {
+        // Traditional Red Sindoor Strip into Hairline Part + Red Circular Bindi layered cleanly over ANY hairstyle!
+        frontSvg += `
           <rect
             x="-2.1"
-            y="${(topY - 5).toFixed(1)}"
+            y="${(topY - 4).toFixed(1)}"
             width="4.2"
-            height="17.5"
+            height="16.5"
             rx="2.0"
             fill="#D90429"
             stroke="#78051B"
             stroke-width="1.1"
           />
-          <!-- Red Circular Bindi on Forehead Below the Hairline (Still zero facial features!) -->
           <circle
             cx="0"
             cy="${(topY + 21).toFixed(1)}"
@@ -9347,9 +9351,93 @@
             stroke-width="1.2"
           />
         `;
+      } else if (activeHeadwear === 'headwrap') {
+        // Cultural Wrapped Headwrap / Turban layered cleanly over any hairstyle
+        const wrapFill = '#C85A32';
+        const wrapAccent = '#F59E0B';
+        const wrW = headRx + 5.5;
+        frontSvg += `
+          <!-- Draped Cultural Headwrap Band & Sculpted Crown Knot -->
+          <path
+            d="
+              M ${(-wrW).toFixed(1)} ${(topY + 15).toFixed(1)}
+              C ${(-wrW - 2).toFixed(1)} ${(topY - 9).toFixed(1)}, ${(wrW + 2).toFixed(1)} ${(topY - 9).toFixed(1)}, ${(wrW).toFixed(1)} ${(topY + 15).toFixed(1)}
+              Q 0 ${(topY + 4).toFixed(1)} ${(-wrW).toFixed(1)} ${(topY + 15).toFixed(1)} Z
+            "
+            fill="${wrapFill}"
+            stroke="${strokeCol}"
+            stroke-width="2.6"
+            stroke-linejoin="round"
+          />
+          <ellipse cx="0" cy="${(topY - 6).toFixed(1)}" rx="10.5" ry="7.2" fill="${wrapFill}" stroke="${strokeCol}" stroke-width="2.5" />
+          <path d="M ${(-wrW + 3).toFixed(1)} ${(topY + 8).toFixed(1)} Q 0 ${(topY - 2).toFixed(1)} ${(wrW - 3).toFixed(1)} ${(topY + 8).toFixed(1)}" fill="none" stroke="${wrapAccent}" stroke-width="2.2" stroke-linecap="round" />
+        `;
+      } else if (activeHeadwear === 'cap') {
+        // Relaxed Rounded Cap with Curved Front Brim layered cleanly over any hairstyle
+        const capFill = '#334155';
+        const capBrim = '#1E293B';
+        const capW = headRx + 3.5;
+        frontSvg += `
+          <!-- Cap Crown Dome -->
+          <path
+            d="
+              M ${(-capW).toFixed(1)} ${(topY + 13).toFixed(1)}
+              C ${(-capW - 1).toFixed(1)} ${(topY - 10).toFixed(1)}, ${(capW + 1).toFixed(1)} ${(topY - 10).toFixed(1)}, ${(capW).toFixed(1)} ${(topY + 13).toFixed(1)}
+              Q 0 ${(topY + 7).toFixed(1)} ${(-capW).toFixed(1)} ${(topY + 13).toFixed(1)} Z
+            "
+            fill="${capFill}"
+            stroke="${strokeCol}"
+            stroke-width="2.6"
+            stroke-linejoin="round"
+          />
+          <!-- Cap Top Button & Curved Front Visor Brim -->
+          <circle cx="0" cy="${(topY - 7).toFixed(1)}" r="2.6" fill="${capBrim}" stroke="${strokeCol}" stroke-width="1.4" />
+          <path
+            d="
+              M ${(-capW - 3).toFixed(1)} ${(topY + 12.5).toFixed(1)}
+              Q 0 ${(topY + 4).toFixed(1)} ${(capW + 3).toFixed(1)} ${(topY + 12.5).toFixed(1)}
+              Q 0 ${(topY + 21).toFixed(1)} ${(-capW - 3).toFixed(1)} ${(topY + 12.5).toFixed(1)} Z
+            "
+            fill="${capBrim}"
+            stroke="${strokeCol}"
+            stroke-width="2.5"
+            stroke-linejoin="round"
+          />
+        `;
       }
 
       return { backSvg, frontSvg };
+    }
+
+    function buildHeadwearAppIconSVG(hwId) {
+      const sCol = '#FFFFFF';
+      const ink = '#141118';
+      let overlay = '';
+      if (hwId === 'hijab') {
+        overlay = `<path d="M 18 4 C 30 4, 31 20, 31 33 Q 18 36 5 33 C 5 20, 6 4, 18 4 Z M 18 11 C 13 11, 13 24, 18 24 C 23 24, 23 11, 18 11 Z" fill="#6B2145" fill-rule="evenodd" stroke="${ink}" stroke-width="1.7" />`;
+      } else if (hwId === 'bindi') {
+        overlay = `
+          <rect x="16.8" y="7" width="2.4" height="6.8" rx="1" fill="#D90429" />
+          <circle cx="18" cy="17.2" r="2.4" fill="#D90429" stroke="#78051B" stroke-width="0.7" />
+        `;
+      } else if (hwId === 'headwrap') {
+        overlay = `
+          <path d="M 9 16 C 8 6, 28 6, 27 16 Q 18 11 9 16 Z" fill="#C85A32" stroke="${ink}" stroke-width="1.6" />
+          <ellipse cx="18" cy="7.5" rx="4.5" ry="3.2" fill="#C85A32" stroke="${ink}" stroke-width="1.5" />
+          <path d="M 10.5 13 Q 18 9.5 25.5 13" fill="none" stroke="#F59E0B" stroke-width="1.4" stroke-linecap="round" />
+        `;
+      } else if (hwId === 'cap') {
+        overlay = `
+          <path d="M 9.5 15 C 9 6.5, 27 6.5, 26.5 15 Q 18 12.5 9.5 15 Z" fill="#334155" stroke="${ink}" stroke-width="1.6" />
+          <path d="M 8 15 Q 18 11.5 28 15 Q 18 19.5 8 15 Z" fill="#1E293B" stroke="${ink}" stroke-width="1.5" />
+        `;
+      }
+      return `
+        <svg viewBox="0 0 36 36" class="w-8 h-8 overflow-visible">
+          <ellipse cx="18" cy="18" rx="8" ry="9.5" fill="${sCol}" stroke="${ink}" stroke-width="1.9" />
+          ${overlay}
+        </svg>
+      `;
     }
 
     function buildHairStyleAppIconSVG(styleId, hairHex) {
@@ -9403,8 +9491,8 @@
           <svg viewBox="0 0 36 36" class="w-8 h-8">
             <!-- Cobalt Blue Bell-Sleeve Top -->
             <path d="M 12 6 Q 18 10 24 6 L 29 9 L 33 21 L 27 22 L 25 13 L 24 20 L 12 20 L 11 13 L 9 22 L 3 21 L 7 9 Z" fill="#1D4ED8" stroke="${ink}" stroke-width="1.7" stroke-linejoin="round" />
-            <!-- Office Black Pants -->
-            <path d="M 12 20 L 24 20 L 25 33 L 19.5 33 L 18 24 L 16.5 33 L 11 33 Z" fill="#1E1E26" stroke="${ink}" stroke-width="1.7" stroke-linejoin="round" />
+            <!-- Relaxed Flare Office Black Pants -->
+            <path d="M 12 20 L 24 20 L 26.8 33 L 19.3 33 L 18 24 L 16.7 33 L 9.2 33 Z" fill="#1E1E26" stroke="${ink}" stroke-width="1.7" stroke-linejoin="round" />
           </svg>
         `;
       }
@@ -9445,8 +9533,8 @@
       if (clothId === 'salwar_kameez') {
         return `
           <svg viewBox="0 0 36 36" class="w-8 h-8">
-            <!-- Loose Golden-Mustard Salwar Pants -->
-            <path d="M 12 24 L 24 24 L 26 33 L 19.5 33 L 18 27.5 L 16.5 33 L 10 33 Z" fill="#EAB308" stroke="${ink}" stroke-width="1.6" stroke-linejoin="round" />
+            <!-- Loose Wide-Leg Flared Golden-Mustard Salwar Pants -->
+            <path d="M 11.5 24 L 24.5 24 L 28.5 33 L 19.2 33 L 18 27.5 L 16.8 33 L 7.5 33 Z" fill="#EAB308" stroke="${ink}" stroke-width="1.6" stroke-linejoin="round" />
             <!-- Berry-Coral Knee-Length Kameez Tunic -->
             <path d="M 12 5 Q 18 9 24 5 L 29 8.5 L 31 18.5 L 26.5 19.5 L 24.5 13 L 25 26.5 L 11 26.5 L 11.5 13 L 9.5 19.5 L 5 18.5 L 7 8.5 Z" fill="#C83E5B" stroke="${ink}" stroke-width="1.6" stroke-linejoin="round" />
             <!-- Gold Hem Trim -->
@@ -9462,10 +9550,20 @@
           <svg viewBox="0 0 36 36" class="w-8 h-8">
             <!-- Heather-Gray Crew T-Shirt -->
             <path d="M 12 5 Q 18 8.5 24 5 L 30 9 L 28.5 15 L 24.5 13.5 L 24 19.5 L 12 19.5 L 11.5 13.5 L 7.5 15 L 6 9 Z" fill="#9CA3AF" stroke="${ink}" stroke-width="1.6" stroke-linejoin="round" />
-            <!-- Loose Black Track Pants with Single White Side Stripe -->
-            <path d="M 12 19.5 L 24 19.5 L 26 33 L 19.5 33 L 18 24.5 L 16.5 33 L 10 33 Z" fill="#181A20" stroke="${ink}" stroke-width="1.6" stroke-linejoin="round" />
-            <line x1="12.2" y1="20.5" x2="10.8" y2="32" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" />
-            <line x1="23.8" y1="20.5" x2="25.2" y2="32" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" />
+            <!-- Loose Wide-Leg Black Track Pants with Single White Side Stripe -->
+            <path d="M 11.5 19.5 L 24.5 19.5 L 28.5 33 L 19.2 33 L 18 24.5 L 16.8 33 L 7.5 33 Z" fill="#181A20" stroke="${ink}" stroke-width="1.6" stroke-linejoin="round" />
+            <line x1="12.2" y1="20.5" x2="9.2" y2="32" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" />
+            <line x1="23.8" y1="20.5" x2="26.8" y2="32" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+        `;
+      }
+      if (clothId === 'niqab') {
+        return `
+          <svg viewBox="0 0 36 36" class="w-8 h-8">
+            <!-- Full-Body Modest Niqab & Flowing Abaya -->
+            <path d="M 18 3 C 24 3, 25 9, 25 14 L 30 17 L 31 24 L 27 24.5 L 25.5 19 L 28 33 L 8 33 L 10.5 19 L 9 24.5 L 5 24 L 6 17 L 11 14 C 11 9, 12 3, 18 3 Z" fill="#1B1C22" stroke="${ink}" stroke-width="1.6" stroke-linejoin="round" />
+            <!-- Blank Skin Eye-Band Opening -->
+            <rect x="13.5" y="8.2" width="9" height="2.6" rx="1" fill="#FFFFFF" stroke="${ink}" stroke-width="0.9" />
           </svg>
         `;
       }
@@ -9585,7 +9683,7 @@
       const activeClothId = opts.dressed === false ? 'naked' : (state.clothing || 'cobalt_office');
       const isDressed = opts.dressed !== undefined ? !!opts.dressed : (activeClothId !== 'naked');
       const scratchOnce = !!opts.scratchOnce;
-      const hairLayers = buildMyCharacterHairLayersSVG(state, headRx, headRy);
+      const hairLayers = buildMyCharacterHairLayersSVG({ ...state, _renderDressed: isDressed }, headRx, headRy);
 
       // Elbow pivot coordinates for the single quick itch-once right arm (adapts to every body fullness & body type!)
       const elbowOutX = (armOutTop + armOutMid) * 0.5;
@@ -9867,7 +9965,7 @@
           `;
           showBustContour = false;
         } else if (activeClothId === 'salwar_kameez') {
-          // 4. Salwar Kameez Set (Berry-Coral Knee-Length Kameez #C83E5B with Gold Hem Trim + Loose Golden-Mustard Salwar Pants #EAB308 + Draped Teal Dupatta Scarf #1F8A70!)
+          // 4. Salwar Kameez Set (Berry-Coral Knee-Length Kameez #C83E5B with Gold Hem Trim + Very Loose Relaxed Wide-Leg Flared Golden-Mustard Salwar Pants #EAB308 + Draped Teal Dupatta Scarf #1F8A70!)
           const kameezFill = '#C83E5B';
           const salwarFill = '#EAB308';
           const salwarShade = '#B45309';
@@ -9876,33 +9974,39 @@
           const tunicBotW = Math.max(hipW + 5, midThighW + 8);
           const sleeve34OutX = (armOutMid + armOutWrist) * 0.5;
           const sleeve34InX = (armInMid + armInWrist) * 0.5;
+          const salwarKneeOut = kneeOutW + 14.0;
+          const salwarCalfOut = calfOutW + 17.5;
+          const salwarHemOut = Math.max(calfOutW + 20.0, ankleOutW + 22.5);
+          const salwarKneeIn = Math.max(2.5, kneeInW - 3.0);
+          const salwarHemIn = Math.max(2.0, ankleInW - 7.0);
           outfitBodyMarkup = `
             ${buildShoesMarkup(false)}
             <!-- Exposed Lower Forearms & Hands Peeking From 3/4 Kameez Sleeves -->
             <path d="M ${(-sleeve34OutX).toFixed(1)} 195 L ${(-armOutWrist).toFixed(1)} 228 C ${(-armOutWrist - 2.5).toFixed(1)} 242, ${(-armOutWrist - 0.5).toFixed(1)} 253, ${(-armOutWrist + 3.8).toFixed(1)} 253 C ${(-armInWrist + 2).toFixed(1)} 253, ${(-armInWrist + 1).toFixed(1)} 241, ${(-armInWrist).toFixed(1)} 226 L ${(-sleeve34InX).toFixed(1)} 196 Z" fill="${fillHex}" stroke="${strokeCol}" stroke-width="2.8" stroke-linejoin="round" />
             <path d="M ${(sleeve34OutX).toFixed(1)} 195 L ${(armOutWrist).toFixed(1)} 228 C ${(armOutWrist + 2.5).toFixed(1)} 242, ${(armOutWrist + 0.5).toFixed(1)} 253, ${(armOutWrist - 3.8).toFixed(1)} 253 C ${(armInWrist - 2).toFixed(1)} 253, ${(armInWrist - 1).toFixed(1)} 241, ${(armInWrist).toFixed(1)} 226 L ${(sleeve34InX).toFixed(1)} 196 Z" fill="${fillHex}" stroke="${strokeCol}" stroke-width="2.8" stroke-linejoin="round" />
-            <!-- Loose Golden-Mustard Salwar Pants With Gathered Ankles -->
+            <!-- Very Loose Relaxed Wide-Leg Flared Golden-Mustard Salwar Pants -->
             <path
               d="
-                M ${(-hipW - 2).toFixed(1)} 255
-                C ${(-midThighW - 7).toFixed(1)} 296, ${(-kneeOutW - 9).toFixed(1)} 338, ${(-calfOutW - 7).toFixed(1)} 364
-                C ${(-calfOutW - 3).toFixed(1)} 378, ${(-ankleOutW - 1.5).toFixed(1)} 384, ${(-ankleOutW - 1).toFixed(1)} 389
-                L ${(-ankleInW + 0.5).toFixed(1)} 389
-                C ${(-ankleInW - 2).toFixed(1)} 372, ${(-kneeInW - 2).toFixed(1)} 342, ${(-kneeInW + 1).toFixed(1)} 318
+                M ${(-hipW - 4).toFixed(1)} 255
+                C ${(-midThighW - 10).toFixed(1)} 296, ${(-salwarKneeOut).toFixed(1)} 332, ${(-salwarCalfOut).toFixed(1)} 362
+                C ${(-salwarHemOut + 1).toFixed(1)} 378, ${(-salwarHemOut).toFixed(1)} 388, ${(-salwarHemOut).toFixed(1)} 394
+                Q ${((-salwarHemOut - salwarHemIn) * 0.5).toFixed(1)} 398 ${(-salwarHemIn).toFixed(1)} 394
+                C ${(-salwarHemIn - 1).toFixed(1)} 374, ${(-salwarKneeIn - 1).toFixed(1)} 344, ${(-salwarKneeIn).toFixed(1)} 318
                 L 0 284
-                L ${(kneeInW - 1).toFixed(1)} 318
-                C ${(kneeInW + 2).toFixed(1)} 342, ${(ankleInW + 2).toFixed(1)} 372, ${(ankleInW - 0.5).toFixed(1)} 389
-                L ${(ankleOutW + 1).toFixed(1)} 389
-                C ${(ankleOutW + 1.5).toFixed(1)} 384, ${(calfOutW + 3).toFixed(1)} 378, ${(calfOutW + 7).toFixed(1)} 364
-                C ${(kneeOutW + 9).toFixed(1)} 338, ${(midThighW + 7).toFixed(1)} 296, ${(hipW + 2).toFixed(1)} 255 Z
+                L ${(salwarKneeIn).toFixed(1)} 318
+                C ${(salwarKneeIn + 1).toFixed(1)} 344, ${(salwarHemIn + 1).toFixed(1)} 374, ${(salwarHemIn).toFixed(1)} 394
+                Q ${((salwarHemOut + salwarHemIn) * 0.5).toFixed(1)} 398 ${(salwarHemOut).toFixed(1)} 394
+                C ${(salwarHemOut).toFixed(1)} 388, ${(salwarHemOut - 1).toFixed(1)} 378, ${(salwarCalfOut).toFixed(1)} 362
+                C ${(salwarKneeOut).toFixed(1)} 332, ${(midThighW + 10).toFixed(1)} 296, ${(hipW + 4).toFixed(1)} 255 Z
               "
               fill="${salwarFill}"
               stroke="${strokeCol}"
               stroke-width="2.9"
               stroke-linejoin="round"
             />
-            <!-- Subtle Salwar Gather Folds & Gold Ankle Trim -->
-            <path d="M ${(-ankleOutW - 0.5).toFixed(1)} 385 L ${(-ankleInW + 0.5).toFixed(1)} 385 M ${(ankleInW - 0.5).toFixed(1)} 385 L ${(ankleOutW + 0.5).toFixed(1)} 385" fill="none" stroke="${salwarShade}" stroke-width="2.2" />
+            <!-- Flowing Salwar Drape Folds & Subtle Hem Trim -->
+            <path d="M ${((-salwarKneeOut - salwarKneeIn) * 0.5).toFixed(1)} 304 L ${((-salwarHemOut - salwarHemIn) * 0.52).toFixed(1)} 391 M ${((salwarKneeOut + salwarKneeIn) * 0.5).toFixed(1)} 304 L ${((salwarHemOut + salwarHemIn) * 0.52).toFixed(1)} 391" fill="none" stroke="${salwarShade}" stroke-width="1.6" stroke-linecap="round" opacity="0.6" />
+            <path d="M ${(-salwarHemOut + 1.5).toFixed(1)} 389 Q ${((-salwarHemOut - salwarHemIn) * 0.5).toFixed(1)} 393 ${(-salwarHemIn - 1.5).toFixed(1)} 389 M ${(salwarHemIn + 1.5).toFixed(1)} 389 Q ${((salwarHemOut + salwarHemIn) * 0.5).toFixed(1)} 393 ${(salwarHemOut - 1.5).toFixed(1)} 389" fill="none" stroke="${salwarShade}" stroke-width="2.1" stroke-linecap="round" />
             <!-- Berry-Coral Knee-Length Kameez Tunic With 3/4 Sleeves -->
             <path
               d="
@@ -9950,47 +10054,49 @@
           `;
           showBustContour = false;
         } else if (activeClothId === 'athletic_outfit') {
-          // 5. Athletic Outfit (Relaxed Heather-Gray Crew T-Shirt #9CA3AF — full modest coverage, NO midriff! — + Loose Black Athletic Pants #181A20 with ONE crisp white side stripe + White Sneakers!)
+          // 5. Athletic Outfit (Relaxed Heather-Gray Crew T-Shirt #9CA3AF — full modest coverage, NO midriff! — + Very Loose Wide-Leg Flared Black Athletic Pants #181A20 with ONE crisp white side stripe + White Sneakers!)
           const teeFill = '#9CA3AF';
           const teeCollar = '#6B7280';
           const trackFill = '#181A20';
           const slOutX = (armOutTop + armOutMid) * 0.52 + 2.5;
           const slInX = (armInTop + armInMid) * 0.48 - 1;
-          const looseKnee = kneeOutW + 5.5;
-          const looseCalf = calfOutW + 5.5;
-          const looseAnkle = ankleOutW + 4.5;
+          const looseKnee = kneeOutW + 11.0;
+          const looseCalf = calfOutW + 15.5;
+          const looseAnkle = Math.max(calfOutW + 19.0, ankleOutW + 22.0);
+          const looseKneeIn = Math.max(2.5, kneeInW - 2.5);
+          const looseAnkleIn = Math.max(2.0, ankleInW - 6.5);
           outfitBodyMarkup = `
             ${buildShoesMarkup(true)}
             ${buildBareArmsMarkup(true)}
-            <!-- Loose Black Athletic Track Pants -->
+            <!-- Very Loose Wide-Leg Flared Black Athletic Track Pants -->
             <path
               d="
-                M ${(-hemW - 1).toFixed(1)} ${(hemSideY - 4).toFixed(1)}
-                C ${(-hipW - 2).toFixed(1)} 206, ${(-hipW - 3).toFixed(1)} 218, ${(-hipW - 3).toFixed(1)} 228
-                C ${(-hipW - 4).toFixed(1)} 256, ${(-midThighW - 5).toFixed(1)} 292, ${(-looseKnee).toFixed(1)} 328
-                C ${(-looseCalf).toFixed(1)} 354, ${(-looseAnkle).toFixed(1)} 378, ${(-looseAnkle).toFixed(1)} 391
-                L ${(-ankleInW + 1).toFixed(1)} 391
-                C ${(-ankleInW - 1).toFixed(1)} 370, ${(-kneeInW - 1).toFixed(1)} 346, ${(-kneeInW).toFixed(1)} 324
-                C ${(-kneeInW + 1).toFixed(1)} 292, ${(-crotchInW - 1).toFixed(1)} 260, 0 ${(pelvisCreaseBotY + 4).toFixed(1)}
-                C ${(crotchInW + 1).toFixed(1)} 260, ${(kneeInW - 1).toFixed(1)} 292, ${(kneeInW).toFixed(1)} 324
-                C ${(kneeInW + 1).toFixed(1)} 346, ${(ankleInW + 1).toFixed(1)} 370, ${(ankleInW - 1).toFixed(1)} 391
-                L ${(looseAnkle).toFixed(1)} 391
-                C ${(looseAnkle).toFixed(1)} 378, ${(looseCalf).toFixed(1)} 354, ${(looseKnee).toFixed(1)} 328
-                C ${(midThighW + 5).toFixed(1)} 292, ${(hipW + 4).toFixed(1)} 256, ${(hipW + 3).toFixed(1)} 228
-                C ${(hipW + 3).toFixed(1)} 218, ${(hipW + 2).toFixed(1)} 206, ${(hemW + 1).toFixed(1)} ${(hemSideY - 4).toFixed(1)} Z
+                M ${(-hemW - 1.5).toFixed(1)} ${(hemSideY - 4).toFixed(1)}
+                C ${(-hipW - 3).toFixed(1)} 206, ${(-hipW - 4.5).toFixed(1)} 218, ${(-hipW - 5).toFixed(1)} 228
+                C ${(-hipW - 6).toFixed(1)} 256, ${(-midThighW - 7.5).toFixed(1)} 292, ${(-looseKnee).toFixed(1)} 328
+                C ${(-looseCalf).toFixed(1)} 356, ${(-looseAnkle + 0.5).toFixed(1)} 380, ${(-looseAnkle).toFixed(1)} 394
+                Q ${((-looseAnkle - looseAnkleIn) * 0.5).toFixed(1)} 397 ${(-looseAnkleIn).toFixed(1)} 394
+                C ${(-looseAnkleIn - 0.5).toFixed(1)} 372, ${(-looseKneeIn - 1).toFixed(1)} 346, ${(-looseKneeIn).toFixed(1)} 324
+                C ${(-looseKneeIn + 1).toFixed(1)} 292, ${(-crotchInW - 1).toFixed(1)} 260, 0 ${(pelvisCreaseBotY + 4).toFixed(1)}
+                C ${(crotchInW + 1).toFixed(1)} 260, ${(looseKneeIn - 1).toFixed(1)} 292, ${(looseKneeIn).toFixed(1)} 324
+                C ${(looseKneeIn + 1).toFixed(1)} 346, ${(looseAnkleIn + 0.5).toFixed(1)} 372, ${(looseAnkleIn).toFixed(1)} 394
+                Q ${((looseAnkle + looseAnkleIn) * 0.5).toFixed(1)} 397 ${(looseAnkle).toFixed(1)} 394
+                C ${(looseAnkle - 0.5).toFixed(1)} 380, ${(looseCalf).toFixed(1)} 356, ${(looseKnee).toFixed(1)} 328
+                C ${(midThighW + 7.5).toFixed(1)} 292, ${(hipW + 6).toFixed(1)} 256, ${(hipW + 5).toFixed(1)} 228
+                C ${(hipW + 4.5).toFixed(1)} 218, ${(hipW + 3).toFixed(1)} 206, ${(hemW + 1.5).toFixed(1)} ${(hemSideY - 4).toFixed(1)} Z
               "
               fill="${trackFill}"
               stroke="${strokeCol}"
               stroke-width="3.0"
               stroke-linejoin="round"
             />
-            <!-- ONE Crisp White Vertical Athletic Stripe Down Each Outer Leg (Not Adidas!) -->
+            <!-- ONE Crisp White Vertical Athletic Stripe Down Each Loose Flared Outer Leg (Not Adidas!) -->
             <path
-              d="M ${(-hipW + 1.5).toFixed(1)} 208 C ${(-hipW + 0.5).toFixed(1)} 245, ${(-midThighW - 0.5).toFixed(1)} 290, ${(-looseKnee + 4.2).toFixed(1)} 328 C ${(-looseCalf + 4.2).toFixed(1)} 354, ${(-looseAnkle + 4.2).toFixed(1)} 378, ${(-looseAnkle + 4.2).toFixed(1)} 389"
+              d="M ${(-hipW - 0.5).toFixed(1)} 208 C ${(-hipW - 1.5).toFixed(1)} 245, ${(-midThighW - 3.0).toFixed(1)} 290, ${(-looseKnee + 4.5).toFixed(1)} 328 C ${(-looseCalf + 4.5).toFixed(1)} 356, ${(-looseAnkle + 4.5).toFixed(1)} 380, ${(-looseAnkle + 4.5).toFixed(1)} 392"
               fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"
             />
             <path
-              d="M ${(hipW - 1.5).toFixed(1)} 208 C ${(hipW - 0.5).toFixed(1)} 245, ${(midThighW + 0.5).toFixed(1)} 290, ${(looseKnee - 4.2).toFixed(1)} 328 C ${(looseCalf - 4.2).toFixed(1)} 354, ${(looseAnkle - 4.2).toFixed(1)} 378, ${(looseAnkle - 4.2).toFixed(1)} 389"
+              d="M ${(hipW + 0.5).toFixed(1)} 208 C ${(hipW + 1.5).toFixed(1)} 245, ${(midThighW + 3.0).toFixed(1)} 290, ${(looseKnee - 4.5).toFixed(1)} 328 C ${(looseCalf - 4.5).toFixed(1)} 356, ${(looseAnkle - 4.5).toFixed(1)} 380, ${(looseAnkle - 4.5).toFixed(1)} 392"
               fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"
             />
             <!-- Relaxed Heather-Gray Short-Sleeve Workout T-Shirt (Full Coverage Over Waist & Upper Hips) -->
@@ -10017,6 +10123,45 @@
             <!-- Crew-Neck Ribbed Collar Band -->
             <path d="M ${(-19 - wNorm * 2.5).toFixed(1)} 81 C -9 95, 9 95, ${(19 + wNorm * 2.5).toFixed(1)} 81" fill="none" stroke="${teeCollar}" stroke-width="3.0" stroke-linecap="round" />
           `;
+        } else if (activeClothId === 'niqab') {
+          // 6. Full-Body Niqab & Flowing Modest Abaya (#1B1C22 with deep slate drape folds, paired with matching Niqab face veil!)
+          const abayaFill = '#1B1C22';
+          const abayaFold = '#343746';
+          const abayaBotW = Math.max(hipW + 14, kneeOutW + 26);
+          const cuffOutX = armOutWrist + 3.5;
+          const cuffInX = armInWrist - 1.5;
+          outfitBodyMarkup = `
+            ${buildShoesMarkup(false)}
+            <!-- Hands Peeking Below Modest Abaya Sleeves -->
+            <path d="M ${(-armOutWrist + 0.5).toFixed(1)} 228 C ${(-armOutWrist - 2.5).toFixed(1)} 241, ${(-armOutWrist - 0.5).toFixed(1)} 253, ${(-armOutWrist + 3.8).toFixed(1)} 253 C ${(-armInWrist + 2).toFixed(1)} 253, ${(-armInWrist + 1).toFixed(1)} 241, ${(-armInWrist + 0.5).toFixed(1)} 228 Z" fill="${fillHex}" stroke="${strokeCol}" stroke-width="2.8" stroke-linejoin="round" />
+            <path d="M ${(armOutWrist - 0.5).toFixed(1)} 228 C ${(armOutWrist + 2.5).toFixed(1)} 241, ${(armOutWrist + 0.5).toFixed(1)} 253, ${(armOutWrist - 3.8).toFixed(1)} 253 C ${(armInWrist - 2).toFixed(1)} 253, ${(armInWrist - 1).toFixed(1)} 241, ${(armInWrist - 0.5).toFixed(1)} 228 Z" fill="${fillHex}" stroke="${strokeCol}" stroke-width="2.8" stroke-linejoin="round" />
+            <!-- Flowing Full-Length Abaya Garment -->
+            <path
+              d="
+                M ${(-22 - wNorm * 2.5).toFixed(1)} 80
+                L ${(22 + wNorm * 2.5).toFixed(1)} 80
+                L ${(shoulderW - 4).toFixed(1)} 82
+                C ${(shoulderW + 4).toFixed(1)} 85, ${(armOutTop + 3).toFixed(1)} 95, ${(armOutTop + 4).toFixed(1)} 114
+                C ${(armOutMid + 3).toFixed(1)} 158, ${(armOutWrist + 3).toFixed(1)} 200, ${cuffOutX.toFixed(1)} 230
+                L ${cuffInX.toFixed(1)} 232
+                C ${(armInMid - 2).toFixed(1)} 192, ${(armInTop + 1).toFixed(1)} 148, ${(armpitW + 2).toFixed(1)} 122
+                C ${(hipW + 8).toFixed(1)} 195, ${(abayaBotW - 3).toFixed(1)} 302, ${(abayaBotW).toFixed(1)} 390
+                Q 0 399 ${(-abayaBotW).toFixed(1)} 390
+                C ${(-abayaBotW + 3).toFixed(1)} 302, ${(-hipW - 8).toFixed(1)} 195, ${(-armpitW - 2).toFixed(1)} 122
+                C ${(-armInTop - 1).toFixed(1)} 148, ${(-armInMid + 2).toFixed(1)} 192, ${(-cuffInX).toFixed(1)} 232
+                L ${(-cuffOutX).toFixed(1)} 230
+                C ${(-armOutWrist - 3).toFixed(1)} 200, ${(-armOutMid - 3).toFixed(1)} 158, ${(-armOutTop - 4).toFixed(1)} 114
+                C ${(-armOutTop - 3).toFixed(1)} 95, ${(-shoulderW - 4).toFixed(1)} 85, ${(-shoulderW + 4).toFixed(1)} 82 Z
+              "
+              fill="${abayaFill}"
+              stroke="${strokeCol}"
+              stroke-width="3.1"
+              stroke-linejoin="round"
+            />
+            <!-- Subtle Vertical Abaya Fabric Drape Lines -->
+            <path d="M ${(-waistW * 0.45).toFixed(1)} 150 C ${(-hipW * 0.5).toFixed(1)} 245, ${(-abayaBotW * 0.48).toFixed(1)} 325, ${(-abayaBotW * 0.44).toFixed(1)} 386 M ${(waistW * 0.45).toFixed(1)} 150 C ${(hipW * 0.5).toFixed(1)} 245, ${(abayaBotW * 0.48).toFixed(1)} 325, ${(abayaBotW * 0.44).toFixed(1)} 386" fill="none" stroke="${abayaFold}" stroke-width="1.8" stroke-linecap="round" opacity="0.75" />
+          `;
+          showBustContour = false;
         }
 
         return `
@@ -10292,36 +10437,7 @@
                 stroke-linejoin="round"
               />
 
-              <!-- 2. Tailored Office Black Pants (Follows exact morphed waist/hip/thigh/knee/calf silhouette down to the ankles) -->
-              <path
-                d="
-                  M ${(-hemW).toFixed(1)} ${(hemSideY - 3).toFixed(1)}
-                  C ${(-hipW + 1).toFixed(1)} 204, ${(-hipW).toFixed(1)} 214, ${(-hipW).toFixed(1)} 222
-                  C ${(-hipW - 1.5).toFixed(1)} 248, ${(-midThighW).toFixed(1)} 285, ${(-kneeOutW).toFixed(1)} 325
-                  C ${(-calfOutW).toFixed(1)} 350, ${(-ankleOutW - 1).toFixed(1)} 376, ${(-ankleOutW - 1).toFixed(1)} 388
-                  L ${(-ankleInW + 0.5).toFixed(1)} 388
-                  C ${(-ankleInW - 1).toFixed(1)} 370, ${(-kneeInW - 1).toFixed(1)} 348, ${(-kneeInW).toFixed(1)} 325
-                  C ${(-kneeInW + 1).toFixed(1)} 292, ${(-crotchInW - 1).toFixed(1)} 258, 0 ${pelvisCreaseBotY.toFixed(1)}
-                  C ${(crotchInW + 1).toFixed(1)} 258, ${(kneeInW - 1).toFixed(1)} 292, ${(kneeInW).toFixed(1)} 325
-                  C ${(kneeInW + 1).toFixed(1)} 348, ${(ankleInW + 1).toFixed(1)} 370, ${(ankleInW - 0.5).toFixed(1)} 388
-                  L ${(ankleOutW + 1).toFixed(1)} 388
-                  C ${(ankleOutW + 1).toFixed(1)} 376, ${(calfOutW).toFixed(1)} 350, ${(kneeOutW).toFixed(1)} 325
-                  C ${(midThighW).toFixed(1)} 285, ${(hipW + 1.5).toFixed(1)} 248, ${(hipW).toFixed(1)} 222
-                  C ${(hipW).toFixed(1)} 214, ${(hipW - 1).toFixed(1)} 204, ${(hemW).toFixed(1)} ${(hemSideY - 3).toFixed(1)}
-                  Z
-                "
-                fill="${pantsFill}"
-                stroke="${strokeCol}"
-                stroke-width="3.0"
-                stroke-linejoin="round"
-              />
-
-              <!-- Subtle Tailored Office Trouser Center Seam & Pocket Lines -->
-              <line x1="0" y1="${(hemCenterY).toFixed(1)}" x2="0" y2="${pelvisCreaseBotY.toFixed(1)}" stroke="${strokeCol}" stroke-width="2.2" stroke-linecap="round" />
-              <path d="M ${((-hipW - crotchInW) * 0.46).toFixed(1)} 235 L ${((-kneeOutW - kneeInW) * 0.5).toFixed(1)} 382" stroke="${pantsCrease}" stroke-width="1.5" stroke-linecap="round" opacity="0.7" />
-              <path d="M ${((hipW + crotchInW) * 0.46).toFixed(1)} 235 L ${((kneeOutW + kneeInW) * 0.5).toFixed(1)} 382" stroke="${pantsCrease}" stroke-width="1.5" stroke-linecap="round" opacity="0.7" />
-
-              <!-- 3. Simple Black Office Shoes (Matching the clean cartoon women in the GIF buttons) -->
+              <!-- 2. Simple Black Office Shoes (Drawn beneath the relaxed flared trouser hems) -->
               <path
                 d="
                   M ${(-ankleOutW - 0.5).toFixed(1)} 388
@@ -10334,7 +10450,6 @@
                 stroke-width="2.8"
                 stroke-linejoin="round"
               />
-              <!-- Small skin peek at top of shoe opening (like a classic flat) -->
               <ellipse
                 cx="${((-ankleOutW - ankleInW) / 2).toFixed(1)}"
                 cy="393"
@@ -10344,7 +10459,6 @@
                 stroke="${strokeCol}"
                 stroke-width="1.6"
               />
-
               <path
                 d="
                   M ${(ankleOutW + 0.5).toFixed(1)} 388
@@ -10366,6 +10480,35 @@
                 stroke="${strokeCol}"
                 stroke-width="1.6"
               />
+
+              <!-- 3. Tailored Office Black Pants With Relaxed Subtle Flare in Calf & Hem -->
+              <path
+                d="
+                  M ${(-hemW).toFixed(1)} ${(hemSideY - 3).toFixed(1)}
+                  C ${(-hipW + 1).toFixed(1)} 204, ${(-hipW).toFixed(1)} 214, ${(-hipW).toFixed(1)} 222
+                  C ${(-hipW - 2.0).toFixed(1)} 248, ${(-midThighW - 1.5).toFixed(1)} 285, ${(-kneeOutW - 2.5).toFixed(1)} 325
+                  C ${(-calfOutW - 7.5).toFixed(1)} 354, ${(-Math.max(calfOutW + 10.5, ankleOutW + 13.5)).toFixed(1)} 380, ${(-Math.max(calfOutW + 10.5, ankleOutW + 13.5)).toFixed(1)} 394
+                  Q ${((-Math.max(calfOutW + 10.5, ankleOutW + 13.5) - Math.max(2.0, ankleInW - 4.0)) * 0.5).toFixed(1)} 397 ${(-Math.max(2.0, ankleInW - 4.0)).toFixed(1)} 394
+                  C ${(-Math.max(2.0, ankleInW - 4.0) - 0.5).toFixed(1)} 372, ${(-Math.max(2.5, kneeInW - 1.0) - 1).toFixed(1)} 348, ${(-Math.max(2.5, kneeInW - 1.0)).toFixed(1)} 325
+                  C ${(-kneeInW + 1).toFixed(1)} 292, ${(-crotchInW - 1).toFixed(1)} 258, 0 ${pelvisCreaseBotY.toFixed(1)}
+                  C ${(crotchInW + 1).toFixed(1)} 258, ${(kneeInW - 1).toFixed(1)} 292, ${(Math.max(2.5, kneeInW - 1.0)).toFixed(1)} 325
+                  C ${(Math.max(2.5, kneeInW - 1.0) + 1).toFixed(1)} 348, ${(Math.max(2.0, ankleInW - 4.0) + 0.5).toFixed(1)} 372, ${(Math.max(2.0, ankleInW - 4.0)).toFixed(1)} 394
+                  Q ${((Math.max(calfOutW + 10.5, ankleOutW + 13.5) + Math.max(2.0, ankleInW - 4.0)) * 0.5).toFixed(1)} 397 ${(Math.max(calfOutW + 10.5, ankleOutW + 13.5)).toFixed(1)} 394
+                  C ${(Math.max(calfOutW + 10.5, ankleOutW + 13.5)).toFixed(1)} 380, ${(calfOutW + 7.5).toFixed(1)} 354, ${(kneeOutW + 2.5).toFixed(1)} 325
+                  C ${(midThighW + 1.5).toFixed(1)} 285, ${(hipW + 2.0).toFixed(1)} 248, ${(hipW).toFixed(1)} 222
+                  C ${(hipW).toFixed(1)} 214, ${(hipW - 1).toFixed(1)} 204, ${(hemW).toFixed(1)} ${(hemSideY - 3).toFixed(1)}
+                  Z
+                "
+                fill="${pantsFill}"
+                stroke="${strokeCol}"
+                stroke-width="3.0"
+                stroke-linejoin="round"
+              />
+
+              <!-- Subtle Tailored Office Trouser Center Seam & Vertical Press Creases -->
+              <line x1="0" y1="${(hemCenterY).toFixed(1)}" x2="0" y2="${pelvisCreaseBotY.toFixed(1)}" stroke="${strokeCol}" stroke-width="2.2" stroke-linecap="round" />
+              <path d="M ${((-hipW - crotchInW) * 0.46).toFixed(1)} 235 L ${((-Math.max(calfOutW + 10.5, ankleOutW + 13.5) - Math.max(2.0, ankleInW - 4.0)) * 0.5).toFixed(1)} 389" stroke="${pantsCrease}" stroke-width="1.5" stroke-linecap="round" opacity="0.7" />
+              <path d="M ${((hipW + crotchInW) * 0.46).toFixed(1)} 235 L ${((Math.max(calfOutW + 10.5, ankleOutW + 13.5) + Math.max(2.0, ankleInW - 4.0)) * 0.5).toFixed(1)} 389" stroke="${pantsCrease}" stroke-width="1.5" stroke-linecap="round" opacity="0.7" />
 
               <!-- 4. Feminine-Fitting Cobalt Blue Long-Sleeve Top & Right Arm -->
               ${dressedTopAndRightArmMarkup}
@@ -10743,7 +10886,36 @@
         }).join('');
       }
 
-      // 5. Render 5-Across Clothing App Tiles (Blue Top & Office Pants, Naked Baseline)
+      // 4B. Render 5-Across Headwear & Cultural Details App Tiles (None, Hijab, Bindi & Sindoor, Headwrap, Cap)
+      const activeHeadwearObj = MY_CHAR_HEADWEAR_OPTIONS.find(x => x.id === myCharacterState.headwear) || MY_CHAR_HEADWEAR_OPTIONS[0];
+      const headwearActivePill = document.getElementById('my-char-headwear-active-pill');
+      if (headwearActivePill) headwearActivePill.textContent = trMyBodyPhrase(activeHeadwearObj.label);
+
+      const headwearGrid = document.getElementById('my-char-headwear-apps-grid');
+      if (headwearGrid) {
+        headwearGrid.innerHTML = MY_CHAR_HEADWEAR_OPTIONS.map(hw => {
+          const isSel = hw.id === myCharacterState.headwear;
+          return `
+            <button
+              type="button"
+              onclick="selectMyCharacterHeadwear('${hw.id}', event)"
+              title="${hw.label}"
+              class="flex flex-col items-center justify-center py-2 px-1 rounded-2xl border-2 transition cursor-pointer select-none ${
+                isSel
+                  ? 'bg-[#FFF0F6] border-[#9F133A] shadow-sm scale-[1.03]'
+                  : 'bg-white border-[#2B2235] hover:bg-[#FFF9FC]'
+              }"
+            >
+              ${buildHeadwearAppIconSVG(hw.id)}
+              <span class="mt-1 text-[9.5px] font-extrabold text-[#2B2235] leading-tight text-center truncate w-full">
+                ${trMyBodyPhrase(hw.label)}
+              </span>
+            </button>
+          `;
+        }).join('');
+      }
+
+      // 5. Render 5-Across Clothing App Tiles (Blue Top & Office Pants, Long Plain Dress, Shirt & Long Skirt, Sari, Salwar Kameez, Athletic Outfit, Niqab, Naked Baseline)
       const activeClothObj = MY_CHAR_CLOTHING_OPTIONS.find(x => x.id === myCharacterState.clothing) || MY_CHAR_CLOTHING_OPTIONS[0];
       const clothActivePill = document.getElementById('my-char-clothing-active-pill');
       if (clothActivePill) clothActivePill.textContent = trMyBodyPhrase(activeClothObj.label);
@@ -10862,6 +11034,23 @@
     }
     window.selectMyCharacterHairStyle = selectMyCharacterHairStyle;
 
+    function toggleMyCharacterHeadwearDropdown(ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      isMyCharHeadwearDropdownOpen = !isMyCharHeadwearDropdownOpen;
+      const body = document.getElementById('my-char-headwear-dropdown-body');
+      const chev = document.getElementById('my-char-headwear-chevron');
+      if (body) body.classList.toggle('hidden', !isMyCharHeadwearDropdownOpen);
+      if (chev) chev.textContent = isMyCharHeadwearDropdownOpen ? '▲' : '▼';
+    }
+    window.toggleMyCharacterHeadwearDropdown = toggleMyCharacterHeadwearDropdown;
+
+    function selectMyCharacterHeadwear(hwId, ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      myCharacterState.headwear = hwId;
+      renderMyCharacterControlsAndAvatar();
+    }
+    window.selectMyCharacterHeadwear = selectMyCharacterHeadwear;
+
     function toggleMyCharacterClothingDropdown(ev) {
       if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
       isMyCharClothingDropdownOpen = !isMyCharClothingDropdownOpen;
@@ -10886,6 +11075,7 @@
       myCharacterState.bodyType = 'hourglass';
       myCharacterState.hairStyle = 'bob';
       myCharacterState.hairColorPct = 0;
+      myCharacterState.headwear = 'none';
       myCharacterState.clothing = 'cobalt_office';
       renderMyCharacterControlsAndAvatar();
     }
@@ -15981,6 +16171,9 @@
 
       const hairColorLabelEl = document.getElementById('my-char-hair-color-label');
       if (hairColorLabelEl) hairColorLabelEl.textContent = trMyBodyPhrase('Hair Color Dial');
+
+      const headwearLabelEl = document.getElementById('my-char-headwear-label');
+      if (headwearLabelEl) headwearLabelEl.textContent = trMyBodyPhrase('Headwear & Cultural Details');
 
       const clothLabelEl = document.getElementById('my-char-clothing-label');
       if (clothLabelEl) clothLabelEl.textContent = trMyBodyPhrase('Clothing');

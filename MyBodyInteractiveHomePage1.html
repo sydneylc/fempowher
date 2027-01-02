@@ -18844,6 +18844,14 @@
                   desc: 'Sound-wave scan used during pregnancy to check fetal growth, heartbeat, and placenta position.',
                   bg: '#FFF3D1',
                   keywords: 'sonogram baby scan prenatal pregnancy ultrasound'
+                },
+                {
+                  id: 'info_ecv_procedure',
+                  isInfoOnly: true,
+                  title: 'External Cephalic Version (ECV)',
+                  desc: 'Hands-on procedure where a clinician presses on the pregnant mother’s lower belly to turn a breech (feet-first or bottom-first) baby into a head-down position before labor begins.',
+                  bg: '#FFE8F5',
+                  keywords: 'ecv external cephalic version breech turn baby flip pregnancy'
                 }
               ]
             },
@@ -18905,6 +18913,38 @@
                       bg: '#FFFFFF'
                     }
                   ]
+                },
+                {
+                  id: 'info_vacuum_flexion_point',
+                  isInfoOnly: true,
+                  title: 'Flexion Point Placement (Vacuum)',
+                  desc: 'Placing the vacuum cup along the sagittal suture (about 3 cm in front of the newborn’s back soft spot) tucks the newborn’s chin toward the chest so the smallest width of the head passes through the birthing mother’s pelvis.',
+                  bg: '#E0F2FE',
+                  keywords: 'vacuum flexion point sagittal suture posterior fontanelle assisted vaginal delivery'
+                },
+                {
+                  id: 'info_pajot_axis_traction',
+                  isInfoOnly: true,
+                  title: 'Axis Traction (Pajot’s Maneuver)',
+                  desc: 'Applying downward and outward traction along the natural J-shaped curve of the birthing mother’s pelvis, timed with the mother’s uterine contractions and pushing.',
+                  bg: '#DBEAFE',
+                  keywords: 'axis traction pajot maneuver forceps vacuum pelvic curve operative vaginal delivery'
+                },
+                {
+                  id: 'info_scanzoni_forceps',
+                  isInfoOnly: true,
+                  title: 'Scanzoni Maneuver (Forceps)',
+                  desc: 'Two-step rotational maneuver using curved forceps (such as Kielland or Tucker-McLane forceps) to turn the newborn’s head more than 45 degrees from a face-up (posterior) position to a face-down (anterior) position before guiding the newborn downward through the birthing mother’s birth canal.',
+                  bg: '#F3E8FF',
+                  keywords: 'scanzoni maneuver forceps kielland tucker mclane rotation posterior anterior'
+                },
+                {
+                  id: 'info_ritgen_maneuver',
+                  isInfoOnly: true,
+                  title: 'Ritgen’s Maneuver',
+                  desc: 'Applying steady upward pressure on the newborn’s chin through the birthing mother’s perineum while controlling the speed of the newborn’s head emerging to protect the mother’s perineal tissue as the head crowns.',
+                  bg: '#FFF0F6',
+                  keywords: 'ritgen maneuver perineum crowning head extension protection birth'
                 }
               ]
             },
@@ -19158,7 +19198,20 @@
           label: 'Birth Complications',
           subtitle: 'Complications During Labor & Delivery:',
           items: [
-            { id: 'breech_birth', title: 'Breech Position', desc: 'Baby is positioned feet-first or bottom-first instead of head-down.', bg: '#FFE5EC', keywords: 'breech feet birth' },
+            {
+              id: 'breech_birth',
+              title: 'Breech Position',
+              desc: 'The newborn is positioned feet-first or bottom-first instead of head-down.',
+              bg: '#FFE5EC',
+              keywords: 'breech feet birth ecv external cephalic version',
+              relatedBrother: {
+                badge: 'Related Procedure',
+                label: 'External Cephalic Version (ECV)',
+                targetTab: 'procedures',
+                targetTopicId: 'pregnancy_birth_procedures',
+                targetSubDropdownId: 'info_ecv_procedure'
+              }
+            },
             {
               id: 'shoulder_dystocia',
               title: 'Shoulder Dystocia',
@@ -19265,7 +19318,11 @@
         openCondProcTopicIdsByTab[activeCondProcModeTab] = [...curList, targetTopicId];
       }
       if (targetSubDropdownId) {
-        openCondProcSubDropdowns[targetSubDropdownId] = true;
+        if (Object.prototype.hasOwnProperty.call(openCondProcSubDropdowns, targetSubDropdownId)) {
+          openCondProcSubDropdowns[targetSubDropdownId] = true;
+        } else if (String(targetSubDropdownId).startsWith('info_')) {
+          expandedCondProcInfoCards[targetSubDropdownId] = true;
+        }
       }
       renderConditionsProceduresSplitPanel();
       if (targetSubDropdownId) {
@@ -19433,6 +19490,7 @@
           return `
             <button
               type="button"
+              data-cond-proc-card-id="${it.id}"
               onclick="toggleCondProcInfoCard('${it.id}', event)"
               class="age-sketch-btn p-2.5 text-left flex flex-col justify-start gap-1 cursor-pointer transition"
               style="background-color: ${isExp ? '#FFF0F6' : (it.bg || '#FFFFFF')}; ${isExp ? 'border-color:#9F133A;' : ''}"

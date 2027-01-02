@@ -27,7 +27,7 @@ import {
   getContinentsForBounds,
   getLoadedWorldCenters,
   loadContinents
-} from './data/continents/index.js?v=573';
+} from './data/continents/index.js?v=574';
 import { createCanvasPinLayer } from './components/CanvasPinLayer.js?v=528';
 import { AGE_SPECIFIC_ISSUES, getEducationTopicIssues } from './data/healthContent.js?v=429';
 import { isInvalidFacilityName } from './data/liveOverpassDiscovery.js?v=474';

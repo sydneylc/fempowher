@@ -1687,7 +1687,7 @@
                     </div>
                   </div>
 
-                  <!-- Collapsible Dropdown of Headwear & Cultural Details -> Separate from Hair so Bindi, Hijab, Headwrap, and Cap layer cleanly without cluttering Hair -->
+                  <!-- Collapsible Dropdown of Headwear -> Separate from Hair (None, Hijab, Scarf, Head Scarf, Headwrap, Bindi & Sindoor) -->
                   <div class="bg-white border-2 border-[#F3C8DA] rounded-2xl p-3.5 shadow-2xs">
                     <button
                       type="button"
@@ -1696,7 +1696,7 @@
                     >
                       <div class="flex items-center gap-2">
                         <span id="my-char-headwear-label" class="text-xs font-extrabold uppercase tracking-wider text-[#9F133A]">
-                          Headwear &amp; Cultural Details
+                          Headwear
                         </span>
                         <span id="my-char-headwear-active-pill" class="text-[11px] font-extrabold text-[#2B2235] bg-[#FFF0F6] border border-[#CF366C]/40 px-2 py-0.5 rounded-lg">
                           None
@@ -9272,11 +9272,12 @@
     ];
 
     const MY_CHAR_HEADWEAR_OPTIONS = [
-      { id: 'none',     label: 'None' },
-      { id: 'hijab',    label: 'Hijab' },
-      { id: 'bindi',    label: 'Bindi & Sindoor' },
-      { id: 'headwrap', label: 'Headwrap' },
-      { id: 'cap',      label: 'Cap' }
+      { id: 'none',        label: 'None' },
+      { id: 'hijab',       label: 'Hijab' },
+      { id: 'loose_scarf', label: 'Scarf' },
+      { id: 'head_scarf',  label: 'Head Scarf' },
+      { id: 'headwrap',    label: 'Headwrap' },
+      { id: 'bindi',       label: 'Bindi & Sindoor' }
     ];
 
     const MY_CHAR_CLOTHING_OPTIONS = [
@@ -9300,7 +9301,7 @@
       hairColorPct: 0,               // 0 = Jet Black (#141118)
       hairColorHex: '#141118',
       hairColorLabel: 'Jet Black',
-      headwear: 'none',              // 'none' | 'hijab' | 'bindi' | 'headwrap' | 'cap'
+      headwear: 'none',              // 'none' | 'hijab' | 'loose_scarf' | 'head_scarf' | 'headwrap' | 'bindi'
       clothing: 'cobalt_office'      // Default: Cobalt Blue Bell-Sleeve Top + Office Black Pants + Black Shoes!
     };
 
@@ -9369,10 +9370,6 @@
 
       let backSvg = '';
       let frontSvg = '';
-
-      if (styleId === 'none') {
-        return { backSvg: '', frontSvg: '' };
-      }
 
       if (styleId === 'bob') {
         // Classic Chin/Jaw-Length Bob (Default black bob hair framing the blank face oval!)
@@ -9669,58 +9666,141 @@
             stroke-width="1.2"
           />
         `;
-      } else if (activeHeadwear === 'headwrap') {
-        // Cultural Wrapped Headwrap / Turban layered cleanly over any hairstyle
-        const wrapFill = '#C85A32';
-        const wrapAccent = '#F59E0B';
-        const wrW = headRx + 5.5;
-        frontSvg += `
-          <!-- Draped Cultural Headwrap Band & Sculpted Crown Knot -->
+      } else if (activeHeadwear === 'loose_scarf') {
+        // Looser Long Scarf Draped Over the Head (sits slightly back so front hair shows a bit, with long flowing ends over shoulders/chest!)
+        const scFill = '#2A7B88';
+        const scShade = '#1B5560';
+        const scTrim = '#E0F2FE';
+        const scW = headRx + 14;
+        backSvg = `
+          ${backSvg}
+          <!-- Loose Scarf Back Drape Framing Head & Shoulders -->
           <path
             d="
-              M ${(-wrW).toFixed(1)} ${(topY + 15).toFixed(1)}
-              C ${(-wrW - 2).toFixed(1)} ${(topY - 9).toFixed(1)}, ${(wrW + 2).toFixed(1)} ${(topY - 9).toFixed(1)}, ${(wrW).toFixed(1)} ${(topY + 15).toFixed(1)}
-              Q 0 ${(topY + 4).toFixed(1)} ${(-wrW).toFixed(1)} ${(topY + 15).toFixed(1)} Z
+              M 0 ${(topY - 10).toFixed(1)}
+              C ${(scW + 6).toFixed(1)} ${(topY - 8).toFixed(1)}, ${(scW + 10).toFixed(1)} 42, ${(scW + 9).toFixed(1)} 92
+              C ${(scW + 12).toFixed(1)} 122, ${(scW + 6).toFixed(1)} 148, ${(scW - 2).toFixed(1)} 164
+              L ${(-scW + 2).toFixed(1)} 164
+              C ${(-scW - 6).toFixed(1)} 148, ${(-scW - 12).toFixed(1)} 122, ${(-scW - 9).toFixed(1)} 92
+              C ${(-scW - 10).toFixed(1)} 42, ${(-scW - 6).toFixed(1)} ${(topY - 8).toFixed(1)}, 0 ${(topY - 10).toFixed(1)} Z
+            "
+            fill="${scFill}"
+            stroke="${strokeCol}"
+            stroke-width="2.7"
+            stroke-linejoin="round"
+          />
+        `;
+        frontSvg += `
+          <!-- Loose Scarf Crown Arch Set Slightly Back So Front Hair Still Peeks Out + Two Long Flowing Front Tails -->
+          <path
+            d="
+              M ${(-headRx - 4).toFixed(1)} ${(topY + 18).toFixed(1)}
+              C ${(-scW - 4).toFixed(1)} ${(topY - 4).toFixed(1)}, ${(-headRx * 0.6).toFixed(1)} ${(topY - 11).toFixed(1)}, 0 ${(topY - 11).toFixed(1)}
+              C ${(headRx * 0.6).toFixed(1)} ${(topY - 11).toFixed(1)}, ${(scW + 4).toFixed(1)} ${(topY - 4).toFixed(1)}, ${(headRx + 4).toFixed(1)} ${(topY + 18).toFixed(1)}
+              C ${(headRx + 6).toFixed(1)} 46, ${(headRx + 8).toFixed(1)} 72, ${(headRx + 14).toFixed(1)} 104
+              C ${(headRx + 18).toFixed(1)} 132, ${(headRx + 13).toFixed(1)} 158, ${(headRx + 6).toFixed(1)} 172
+              L ${(headRx - 6).toFixed(1)} 166
+              C ${(headRx - 1).toFixed(1)} 144, ${(headRx + 1).toFixed(1)} 114, ${(headRx - 1).toFixed(1)} 84
+              C ${(headRx + 3).toFixed(1)} 56, ${(headRx + 2).toFixed(1)} 28, ${(headRx - 1).toFixed(1)} ${(topY + 13).toFixed(1)}
+              C ${(headRx * 0.55).toFixed(1)} ${(topY - 2).toFixed(1)}, ${(-headRx * 0.55).toFixed(1)} ${(topY - 2).toFixed(1)}, ${(-headRx + 1).toFixed(1)} ${(topY + 13).toFixed(1)}
+              C ${(-headRx - 2).toFixed(1)} 28, ${(-headRx - 3).toFixed(1)} 56, ${(-headRx + 1).toFixed(1)} 84
+              C ${(-headRx - 1).toFixed(1)} 114, ${(-headRx + 1).toFixed(1)} 144, ${(-headRx + 6).toFixed(1)} 166
+              L ${(-headRx - 6).toFixed(1)} 172
+              C ${(-headRx - 13).toFixed(1)} 158, ${(-headRx - 18).toFixed(1)} 132, ${(-headRx - 14).toFixed(1)} 104
+              C ${(-headRx - 8).toFixed(1)} 72, ${(-headRx - 6).toFixed(1)} 46, ${(-headRx - 4).toFixed(1)} ${(topY + 18).toFixed(1)} Z
+            "
+            fill="${scFill}"
+            stroke="${strokeCol}"
+            stroke-width="2.6"
+            stroke-linejoin="round"
+          />
+          <!-- Soft Flowing Scarf Edge Trim & Drape Folds -->
+          <path d="M ${(-headRx + 0.5).toFixed(1)} ${(topY + 11).toFixed(1)} Q 0 ${(topY - 5).toFixed(1)} ${(headRx - 0.5).toFixed(1)} ${(topY + 11).toFixed(1)}" fill="none" stroke="${scTrim}" stroke-width="2.1" stroke-linecap="round" />
+          <path d="M ${(-headRx - 4).toFixed(1)} 95 Q ${(-headRx - 7).toFixed(1)} 132 ${(-headRx - 1).toFixed(1)} 164 M ${(headRx + 4).toFixed(1)} 95 Q ${(headRx + 7).toFixed(1)} 132 ${(headRx + 1).toFixed(1)} 164" fill="none" stroke="${scShade}" stroke-width="1.8" stroke-linecap="round" />
+        `;
+      } else if (activeHeadwear === 'head_scarf') {
+        // Classic Triangular Babushka / Kerchief Head Scarf (draped closely over head with triangular side wings & tied neatly under chin with two pointed tails!)
+        const bsFill = '#B91C3B';
+        const bsShade = '#881337';
+        const bsTrim = '#FDE68A';
+        const bsW = headRx + 15;
+        backSvg = `
+          <path
+            d="
+              M 0 ${(topY - 8).toFixed(1)}
+              C ${(headRx + 11).toFixed(1)} ${(topY - 4).toFixed(1)}, ${(bsW + 2).toFixed(1)} 36, ${(bsW + 3).toFixed(1)} 68
+              Q 0 88 ${(-bsW - 3).toFixed(1)} 68
+              C ${(-bsW - 2).toFixed(1)} 36, ${(-headRx - 11).toFixed(1)} ${(topY - 4).toFixed(1)}, 0 ${(topY - 8).toFixed(1)} Z
+            "
+            fill="${bsFill}"
+            stroke="${strokeCol}"
+            stroke-width="2.8"
+            stroke-linejoin="round"
+          />
+        `;
+        frontSvg = `
+          <!-- Triangular Babushka Head Scarf Framing the Blank Face Oval & Sweeping Under Chin -->
+          <path
+            d="
+              M 0 ${(topY - 8).toFixed(1)}
+              C ${(headRx + 11).toFixed(1)} ${(topY - 4).toFixed(1)}, ${(bsW + 2).toFixed(1)} 38, ${(bsW + 3).toFixed(1)} 68
+              C ${(headRx + 10).toFixed(1)} 75, 14 82, 0 82
+              C -14 82, ${(-headRx - 10).toFixed(1)} 75, ${(-bsW - 3).toFixed(1)} 68
+              C ${(-bsW - 2).toFixed(1)} 38, ${(-headRx - 11).toFixed(1)} ${(topY - 4).toFixed(1)}, 0 ${(topY - 8).toFixed(1)}
+              Z
+              M 0 ${(topY + 4).toFixed(1)}
+              C ${(-headRx + 2).toFixed(1)} ${(topY + 5).toFixed(1)}, ${(-headRx + 1).toFixed(1)} ${(botY - 4).toFixed(1)}, 0 ${(botY - 1).toFixed(1)}
+              C ${(headRx - 1).toFixed(1)} ${(botY - 4).toFixed(1)}, ${(headRx - 2).toFixed(1)} ${(topY + 5).toFixed(1)}, 0 ${(topY + 4).toFixed(1)}
+              Z
+            "
+            fill="${bsFill}"
+            fill-rule="evenodd"
+            stroke="${strokeCol}"
+            stroke-width="2.7"
+            stroke-linejoin="round"
+          />
+          <!-- Decorative Cream-Gold Babushka Forehead Border Trim -->
+          <path d="M ${(-headRx + 2).toFixed(1)} ${(cy - 2).toFixed(1)} C ${(-headRx + 1).toFixed(1)} ${(topY + 7).toFixed(1)}, ${(headRx - 1).toFixed(1)} ${(topY + 7).toFixed(1)}, ${(headRx - 2).toFixed(1)} ${(cy - 2).toFixed(1)}" fill="none" stroke="${bsTrim}" stroke-width="2.6" stroke-dasharray="3.5,2.5" stroke-linecap="round" />
+          <!-- Pointed Scarf Tails Hanging Below the Chin Knot -->
+          <path d="M -3 80 L -17 112 L -3 104 L 0 84 Z" fill="${bsFill}" stroke="${strokeCol}" stroke-width="2.4" stroke-linejoin="round" />
+          <path d="M 3 80 L 17 112 L 3 104 L 0 84 Z" fill="${bsFill}" stroke="${strokeCol}" stroke-width="2.4" stroke-linejoin="round" />
+          <line x1="-13" y1="106" x2="-4" y2="100" stroke="${bsTrim}" stroke-width="1.8" stroke-linecap="round" />
+          <line x1="13" y1="106" x2="4" y2="100" stroke="${bsTrim}" stroke-width="1.8" stroke-linecap="round" />
+          <!-- Neat Babushka Knot Under the Chin -->
+          <ellipse cx="0" cy="80" rx="6.5" ry="5.0" fill="${bsShade}" stroke="${strokeCol}" stroke-width="2.4" />
+        `;
+      } else if (activeHeadwear === 'headwrap') {
+        // Voluminous Sculpted Female Turban Headwrap (big, proud, layered crisscross turban wrap!)
+        const wrapFill = '#C85A32';
+        const wrapDeep = '#8C3517';
+        const wrapAccent = '#F59E0B';
+        const tbW = headRx + 12.5;
+        backSvg = `
+          ${backSvg}
+          <ellipse cx="0" cy="${(topY - 5).toFixed(1)}" rx="${(tbW + 2).toFixed(1)}" ry="24" fill="${wrapDeep}" stroke="${strokeCol}" stroke-width="2.7" />
+        `;
+        frontSvg += `
+          <!-- Full Tall Sculpted Female Turban Dome -->
+          <path
+            d="
+              M ${(-tbW + 1).toFixed(1)} ${(topY + 18).toFixed(1)}
+              C ${(-tbW - 6).toFixed(1)} ${(topY - 6).toFixed(1)}, ${(-tbW + 2).toFixed(1)} ${(topY - 26).toFixed(1)}, 0 ${(topY - 25).toFixed(1)}
+              C ${(tbW - 2).toFixed(1)} ${(topY - 26).toFixed(1)}, ${(tbW + 6).toFixed(1)} ${(topY - 6).toFixed(1)}, ${(tbW - 1).toFixed(1)} ${(topY + 18).toFixed(1)}
+              C ${(headRx + 4).toFixed(1)} ${(topY + 12).toFixed(1)}, ${(headRx * 0.55).toFixed(1)} ${(topY + 5).toFixed(1)}, 0 ${(topY + 8).toFixed(1)}
+              C ${(-headRx * 0.55).toFixed(1)} ${(topY + 5).toFixed(1)}, ${(-headRx - 4).toFixed(1)} ${(topY + 12).toFixed(1)}, ${(-tbW + 1).toFixed(1)} ${(topY + 18).toFixed(1)} Z
             "
             fill="${wrapFill}"
             stroke="${strokeCol}"
-            stroke-width="2.6"
+            stroke-width="2.8"
             stroke-linejoin="round"
           />
-          <ellipse cx="0" cy="${(topY - 6).toFixed(1)}" rx="10.5" ry="7.2" fill="${wrapFill}" stroke="${strokeCol}" stroke-width="2.5" />
-          <path d="M ${(-wrW + 3).toFixed(1)} ${(topY + 8).toFixed(1)} Q 0 ${(topY - 2).toFixed(1)} ${(wrW - 3).toFixed(1)} ${(topY + 8).toFixed(1)}" fill="none" stroke="${wrapAccent}" stroke-width="2.2" stroke-linecap="round" />
-        `;
-      } else if (activeHeadwear === 'cap') {
-        // Relaxed Rounded Cap with Curved Front Brim layered cleanly over any hairstyle
-        const capFill = '#334155';
-        const capBrim = '#1E293B';
-        const capW = headRx + 3.5;
-        frontSvg += `
-          <!-- Cap Crown Dome -->
-          <path
-            d="
-              M ${(-capW).toFixed(1)} ${(topY + 13).toFixed(1)}
-              C ${(-capW - 1).toFixed(1)} ${(topY - 10).toFixed(1)}, ${(capW + 1).toFixed(1)} ${(topY - 10).toFixed(1)}, ${(capW).toFixed(1)} ${(topY + 13).toFixed(1)}
-              Q 0 ${(topY + 7).toFixed(1)} ${(-capW).toFixed(1)} ${(topY + 13).toFixed(1)} Z
-            "
-            fill="${capFill}"
-            stroke="${strokeCol}"
-            stroke-width="2.6"
-            stroke-linejoin="round"
-          />
-          <!-- Cap Top Button & Curved Front Visor Brim -->
-          <circle cx="0" cy="${(topY - 7).toFixed(1)}" r="2.6" fill="${capBrim}" stroke="${strokeCol}" stroke-width="1.4" />
-          <path
-            d="
-              M ${(-capW - 3).toFixed(1)} ${(topY + 12.5).toFixed(1)}
-              Q 0 ${(topY + 4).toFixed(1)} ${(capW + 3).toFixed(1)} ${(topY + 12.5).toFixed(1)}
-              Q 0 ${(topY + 21).toFixed(1)} ${(-capW - 3).toFixed(1)} ${(topY + 12.5).toFixed(1)} Z
-            "
-            fill="${capBrim}"
-            stroke="${strokeCol}"
-            stroke-width="2.5"
-            stroke-linejoin="round"
-          />
+          <!-- Layered Crisscross Turban Wrap Pleat Bands -->
+          <path d="M ${(-tbW + 2).toFixed(1)} ${(topY + 10).toFixed(1)} C ${(-tbW * 0.5).toFixed(1)} ${(topY - 12).toFixed(1)}, ${(tbW * 0.35).toFixed(1)} ${(topY - 19).toFixed(1)}, ${(tbW - 4).toFixed(1)} ${(topY - 5).toFixed(1)}" fill="none" stroke="${wrapDeep}" stroke-width="2.8" stroke-linecap="round" />
+          <path d="M ${(tbW - 2).toFixed(1)} ${(topY + 10).toFixed(1)} C ${(tbW * 0.5).toFixed(1)} ${(topY - 12).toFixed(1)}, ${(-tbW * 0.35).toFixed(1)} ${(topY - 19).toFixed(1)}, ${(-tbW + 4).toFixed(1)} ${(topY - 5).toFixed(1)}" fill="none" stroke="${wrapDeep}" stroke-width="2.8" stroke-linecap="round" />
+          <path d="M ${(-tbW + 4).toFixed(1)} ${(topY + 14).toFixed(1)} Q 0 ${(topY - 4).toFixed(1)} ${(tbW - 4).toFixed(1)} ${(topY + 14).toFixed(1)}" fill="none" stroke="${wrapAccent}" stroke-width="2.4" stroke-linecap="round" />
+          <!-- Sculpted Front-Center Turban Twist Knot -->
+          <ellipse cx="0" cy="${(topY - 6).toFixed(1)}" rx="9.5" ry="7.8" fill="${wrapFill}" stroke="${strokeCol}" stroke-width="2.5" />
+          <path d="M -5 ${(topY - 9).toFixed(1)} Q 0 ${(topY - 3).toFixed(1)} 5 ${(topY - 9).toFixed(1)}" fill="none" stroke="${wrapAccent}" stroke-width="1.9" stroke-linecap="round" />
         `;
       }
 
@@ -9733,21 +9813,28 @@
       let overlay = '';
       if (hwId === 'hijab') {
         overlay = `<path d="M 18 4 C 30 4, 31 20, 31 33 Q 18 36 5 33 C 5 20, 6 4, 18 4 Z M 18 11 C 13 11, 13 24, 18 24 C 23 24, 23 11, 18 11 Z" fill="#6B2145" fill-rule="evenodd" stroke="${ink}" stroke-width="1.7" />`;
+      } else if (hwId === 'loose_scarf') {
+        overlay = `
+          <path d="M 18 4 C 30 4, 31 19, 30 34 L 25 34 L 25 18 C 24 10, 12 10, 11 18 L 11 34 L 6 34 C 5 19, 6 4, 18 4 Z" fill="#2A7B88" stroke="${ink}" stroke-width="1.6" stroke-linejoin="round" />
+          <path d="M 11.5 13 Q 18 8.5 24.5 13" fill="none" stroke="#E0F2FE" stroke-width="1.4" stroke-linecap="round" />
+        `;
+      } else if (hwId === 'head_scarf') {
+        overlay = `
+          <path d="M 18 4 C 28 5, 31 18, 31 26 C 26 28, 22 29, 18 29 C 14 29, 10 28, 5 26 C 5 18, 8 5, 18 4 Z M 18 10 C 13 10, 13 24, 18 24 C 23 24, 23 10, 18 10 Z" fill="#B91C3B" fill-rule="evenodd" stroke="${ink}" stroke-width="1.6" stroke-linejoin="round" />
+          <path d="M 16 28 L 12 35 L 17 33 Z M 20 28 L 24 35 L 19 33 Z" fill="#B91C3B" stroke="${ink}" stroke-width="1.3" stroke-linejoin="round" />
+          <circle cx="18" cy="28" r="2.2" fill="#881337" stroke="${ink}" stroke-width="1.2" />
+        `;
+      } else if (hwId === 'headwrap') {
+        overlay = `
+          <path d="M 7.5 17 C 5 5, 11 1, 18 1 C 25 1, 31 5, 28.5 17 Q 18 11 7.5 17 Z" fill="#C85A32" stroke="${ink}" stroke-width="1.6" stroke-linejoin="round" />
+          <path d="M 9 13 Q 18 5 27 10 M 27 13 Q 18 5 9 10" fill="none" stroke="#8C3517" stroke-width="1.4" stroke-linecap="round" />
+          <ellipse cx="18" cy="8.5" rx="3.8" ry="3.0" fill="#C85A32" stroke="${ink}" stroke-width="1.3" />
+          <path d="M 9.5 14.5 Q 18 9.5 26.5 14.5" fill="none" stroke="#F59E0B" stroke-width="1.3" stroke-linecap="round" />
+        `;
       } else if (hwId === 'bindi') {
         overlay = `
           <rect x="16.8" y="7" width="2.4" height="6.8" rx="1" fill="#D90429" />
           <circle cx="18" cy="17.2" r="2.4" fill="#D90429" stroke="#78051B" stroke-width="0.7" />
-        `;
-      } else if (hwId === 'headwrap') {
-        overlay = `
-          <path d="M 9 16 C 8 6, 28 6, 27 16 Q 18 11 9 16 Z" fill="#C85A32" stroke="${ink}" stroke-width="1.6" />
-          <ellipse cx="18" cy="7.5" rx="4.5" ry="3.2" fill="#C85A32" stroke="${ink}" stroke-width="1.5" />
-          <path d="M 10.5 13 Q 18 9.5 25.5 13" fill="none" stroke="#F59E0B" stroke-width="1.4" stroke-linecap="round" />
-        `;
-      } else if (hwId === 'cap') {
-        overlay = `
-          <path d="M 9.5 15 C 9 6.5, 27 6.5, 26.5 15 Q 18 12.5 9.5 15 Z" fill="#334155" stroke="${ink}" stroke-width="1.6" />
-          <path d="M 8 15 Q 18 11.5 28 15 Q 18 19.5 8 15 Z" fill="#1E293B" stroke="${ink}" stroke-width="1.5" />
         `;
       }
       return `
@@ -16491,7 +16578,7 @@
       if (hairColorLabelEl) hairColorLabelEl.textContent = trMyBodyPhrase('Hair Color Dial');
 
       const headwearLabelEl = document.getElementById('my-char-headwear-label');
-      if (headwearLabelEl) headwearLabelEl.textContent = trMyBodyPhrase('Headwear & Cultural Details');
+      if (headwearLabelEl) headwearLabelEl.textContent = trMyBodyPhrase('Headwear');
 
       const clothLabelEl = document.getElementById('my-char-clothing-label');
       if (clothLabelEl) clothLabelEl.textContent = trMyBodyPhrase('Clothing');

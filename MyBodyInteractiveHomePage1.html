@@ -5580,24 +5580,64 @@
       }
 
       // -----------------------------------------------------------------------
-      // 6. UTERUS (OPTION 2: ROUNDED PEAR SILHOUETTE WITH SOFT ROUNDED SHOULDERS & FUNDUS DOME) - BUTTON: 'uterus'
+      // 6. UTERUS (OPTION 2: ROUNDED PEAR SILHOUETTE -> SNUG BABY-WRAPPING OVOID IN LATE PREGNANCY & CONTORTING WITH BABY DROP) - BUTTON: 'uterus'
       // Soft rose-pink (lighter pink than the raspberry dark-pink fallopian tubes!)
       // -----------------------------------------------------------------------
+      const isPregActive = isPregnancyContextActive();
+      const activePregWeek = Math.max(2, Math.min(42, Number(currentPregnancyWeek) || 36));
+      const isFirstTriOnly = activePregWeek <= 12;
+      const isSecondTriOnly = activePregWeek > 12 && activePregWeek <= 26;
+      const weekGrowthT = (activePregWeek - 2) / 40; // 0.0 at 2w -> 1.0 at 42w
+      const isMapVideoActive = myBodyMapVideoState && myBodyMapVideoState.isPlaying;
+      const isDroppingOfBabyVideoActive = isMapVideoActive && myBodyMapVideoState.activeSequence === 'DroppingOfBabyVideo';
+      const isDroppingPreset = hasActivePreset('dropping_of_baby');
+
+      // Dropping of Baby GIF-style looping animation state (0 = high/tilted pre-drop -> 1 = head engaged at cervix/vaginal canal!)
+      const dropEaseSine = (v) => 0.5 - 0.5 * Math.cos(Math.max(0, Math.min(1, v)) * Math.PI);
+      let dropAnimEase = isDroppingPreset ? 1.0 : 0.0;
+      let dropVideoPhaseP = 0;
+      if (isDroppingOfBabyVideoActive) {
+        dropVideoPhaseP = myBodyMapVideoState.progress;
+        if (dropVideoPhaseP < 0.22) {
+          dropAnimEase = 0.0;
+        } else if (dropVideoPhaseP < 0.68) {
+          dropAnimEase = dropEaseSine((dropVideoPhaseP - 0.22) / 0.46);
+        } else if (dropVideoPhaseP < 0.94) {
+          dropAnimEase = 1.0;
+        } else {
+          // Gentle ease-reset back to top for seamless looping GIF playback
+          dropAnimEase = 1.0 - dropEaseSine((dropVideoPhaseP - 0.94) / 0.06);
+        }
+      }
+
+      // Smooth baby-hugging ovoid morph & organic uterine contortion during Dropping of Baby!
+      const pregWrapT = isPregActive ? Math.max(0, Math.min(1, (activePregWeek - 18) / 22)) : 0;
+      const isDropMotionActive = isPregActive && (isDroppingOfBabyVideoActive || isDroppingPreset);
+      const dropRipple = isDroppingOfBabyVideoActive ? Math.sin(dropAnimEase * Math.PI) : 0;
+      const utDropFundusY = isDropMotionActive ? (-9 + 21 * dropAnimEase) : 0;
+      const utDropTiltX = isDropMotionActive ? (6 * (1 - dropAnimEase)) : 0;
+      const utDropLowerWiden = isDropMotionActive ? (14 * dropAnimEase) : (8 * pregWrapT);
+      const utDropLowerBulgeY = isDropMotionActive ? (7 * dropAnimEase) : 0;
+      const utDropMidFlex = isDropMotionActive ? (6 * dropRipple) : 0;
+
       const domeLift = 30 * (1.0 + (utSt.morph / 100) * 0.45);
-      const uW = utHalfW * 1.024;
-      const shW = utHalfW * 0.571;
-      const shY = utTopY - 13 - (domeLift - 30) * 0.45;
-      const domeCtrlY = utTopY - domeLift;
+      const uW = utHalfW * (1.024 - 0.12 * pregWrapT) - utDropMidFlex;
+      const shW = utHalfW * (0.571 - 0.06 * pregWrapT);
+      const shY = utTopY - 13 - (domeLift - 30) * 0.45 + utDropFundusY;
+      const domeCtrlY = utTopY - domeLift + utDropFundusY;
+      const utLowerCtrlW = cervixW * (1.61 + 0.46 * pregWrapT) + utDropLowerWiden;
+      const utLowerSeatW = cervixW * (1.167 + 0.24 * pregWrapT) + utDropLowerWiden * 0.62;
+      const utBotContortY = utBotY + utDropLowerBulgeY;
       const uterusPath = `
-        M ${(-uW).toFixed(1)} ${(utTopY + 22).toFixed(1)}
-        C ${(-uW * 1.046).toFixed(1)} ${utTopY.toFixed(1)}, ${(-utHalfW * 0.786).toFixed(1)} ${shY.toFixed(1)}, ${(-shW).toFixed(1)} ${shY.toFixed(1)}
-        C ${(-utHalfW * 0.286).toFixed(1)} ${domeCtrlY.toFixed(1)}, ${(utHalfW * 0.286).toFixed(1)} ${domeCtrlY.toFixed(1)}, ${shW.toFixed(1)} ${shY.toFixed(1)}
-        C ${(utHalfW * 0.786).toFixed(1)} ${shY.toFixed(1)}, ${(uW * 1.046).toFixed(1)} ${utTopY.toFixed(1)}, ${uW.toFixed(1)} ${(utTopY + 22).toFixed(1)}
-        C ${(uW * 0.976).toFixed(1)} ${((utTopY + utBotY) * 0.25).toFixed(1)}, ${(cervixW * 1.61).toFixed(1)} ${(utBotY - 62).toFixed(1)}, ${(cervixW * 1.167).toFixed(1)} ${(utBotY - 30).toFixed(1)}
-        Q ${cervixW.toFixed(1)} ${(utBotY - 16).toFixed(1)} ${cervixW.toFixed(1)} ${(utBotY - 6).toFixed(1)}
-        Q 0 ${(utBotY + 2).toFixed(1)} ${(-cervixW).toFixed(1)} ${(utBotY - 6).toFixed(1)}
-        Q ${(-cervixW).toFixed(1)} ${(utBotY - 16).toFixed(1)} ${(-cervixW * 1.167).toFixed(1)} ${(utBotY - 30).toFixed(1)}
-        C ${(-cervixW * 1.61).toFixed(1)} ${(utBotY - 62).toFixed(1)}, ${(-uW * 0.976).toFixed(1)} ${((utTopY + utBotY) * 0.25).toFixed(1)}, ${(-uW).toFixed(1)} ${(utTopY + 22).toFixed(1)} Z
+        M ${(-uW + utDropTiltX * 0.4).toFixed(1)} ${(utTopY + 22 + utDropFundusY * 0.55).toFixed(1)}
+        C ${(-uW * 1.046 + utDropTiltX * 0.5).toFixed(1)} ${(utTopY + utDropFundusY * 0.75).toFixed(1)}, ${(-utHalfW * (0.786 - 0.09 * pregWrapT) + utDropTiltX * 0.8).toFixed(1)} ${shY.toFixed(1)}, ${(-shW + utDropTiltX).toFixed(1)} ${shY.toFixed(1)}
+        C ${(-utHalfW * 0.286 + utDropTiltX).toFixed(1)} ${domeCtrlY.toFixed(1)}, ${(utHalfW * 0.286 + utDropTiltX).toFixed(1)} ${domeCtrlY.toFixed(1)}, ${(shW + utDropTiltX).toFixed(1)} ${shY.toFixed(1)}
+        C ${(utHalfW * (0.786 - 0.09 * pregWrapT) + utDropTiltX * 0.8).toFixed(1)} ${shY.toFixed(1)}, ${(uW * 1.046 + utDropTiltX * 0.5).toFixed(1)} ${(utTopY + utDropFundusY * 0.75).toFixed(1)}, ${(uW + utDropTiltX * 0.4).toFixed(1)} ${(utTopY + 22 + utDropFundusY * 0.55).toFixed(1)}
+        C ${(uW * 0.976 + utDropTiltX * 0.2).toFixed(1)} ${((utTopY + utBotContortY) * 0.25 + utDropFundusY * 0.35).toFixed(1)}, ${utLowerCtrlW.toFixed(1)} ${(utBotContortY - 58 + utDropLowerBulgeY * 0.4).toFixed(1)}, ${utLowerSeatW.toFixed(1)} ${(utBotContortY - 28).toFixed(1)}
+        Q ${(cervixW + utDropLowerWiden * 0.35).toFixed(1)} ${(utBotContortY - 15).toFixed(1)} ${(cervixW + utDropLowerWiden * 0.22).toFixed(1)} ${(utBotContortY - 6).toFixed(1)}
+        Q 0 ${(utBotContortY + 3).toFixed(1)} ${(-(cervixW + utDropLowerWiden * 0.22)).toFixed(1)} ${(utBotContortY - 6).toFixed(1)}
+        Q ${(-(cervixW + utDropLowerWiden * 0.35)).toFixed(1)} ${(utBotContortY - 15).toFixed(1)} ${(-utLowerSeatW).toFixed(1)} ${(utBotContortY - 28).toFixed(1)}
+        C ${(-utLowerCtrlW).toFixed(1)} ${(utBotContortY - 58 + utDropLowerBulgeY * 0.4).toFixed(1)}, ${(-uW * 0.976 + utDropTiltX * 0.2).toFixed(1)} ${((utTopY + utBotContortY) * 0.25 + utDropFundusY * 0.35).toFixed(1)}, ${(-uW + utDropTiltX * 0.4).toFixed(1)} ${(utTopY + 22 + utDropFundusY * 0.55).toFixed(1)} Z
       `;
       let uterusMarkup = '';
       if (hasActivePreset(['hysterectomy', 'prolapse_vaginal_vault'])) {
@@ -5686,30 +5726,30 @@
       // Hugs the rounded shoulders & dome of the Option 2 Uterus with a plush, wavy inner lining edge!
       // -----------------------------------------------------------------------
       const eSt = organState.endometrium;
-      const isPregActive = isPregnancyContextActive();
       const endoThick = Math.max(0.55, 1.0 + (eSt.morph / 100) * 0.35);
-      const inHalfW = utHalfW * 0.881;
-      const inShW = utHalfW * 0.452;
+      const inHalfW = utHalfW * (0.881 - 0.12 * pregWrapT) - utDropMidFlex;
+      const inShW = utHalfW * (0.452 - 0.05 * pregWrapT);
       const inShY = shY + 9;
       const inDomeCtrlY = domeCtrlY + 12;
-      const inTopY = utTopY + 5.5;
-      const inBotY = utBotY - 14;
+      const inTopY = utTopY + 5.5 + utDropFundusY * 0.7;
+      const inBotY = utBotContortY - 14;
+      const inLowerCtrlW = cervixW * (1.333 + 0.42 * pregWrapT) + utDropLowerWiden * 0.85;
+      const inLowerSeatW = cervixW * (0.861 + 0.26 * pregWrapT) + utDropLowerWiden * 0.52;
 
-      // Outer edge of the Option 2 Uterine Lining hugs the inner contour of the Option 2 Uterus wall
+      // Outer edge of the Option 2 Uterine Lining hugs the inner contour of the Option 2 Uterus wall (and contorts with baby drop!)
       const endoOuterPath = `
-        M ${(-inHalfW).toFixed(1)} ${(utTopY + 26).toFixed(1)}
-        C ${(-inHalfW * 1.014).toFixed(1)} ${(utTopY + 7).toFixed(1)}, ${(-utHalfW * 0.619).toFixed(1)} ${(inShY + 1).toFixed(1)}, ${(-inShW).toFixed(1)} ${inShY.toFixed(1)}
-        C ${(-utHalfW * 0.214).toFixed(1)} ${inDomeCtrlY.toFixed(1)}, ${(utHalfW * 0.214).toFixed(1)} ${inDomeCtrlY.toFixed(1)}, ${inShW.toFixed(1)} ${inShY.toFixed(1)}
-        C ${(utHalfW * 0.619).toFixed(1)} ${(inShY + 1).toFixed(1)}, ${(inHalfW * 1.014).toFixed(1)} ${(utTopY + 7).toFixed(1)}, ${inHalfW.toFixed(1)} ${(utTopY + 26).toFixed(1)}
-        C ${(inHalfW * 0.973).toFixed(1)} ${(utTopY + 68).toFixed(1)}, ${(cervixW * 1.333).toFixed(1)} ${(utBotY - 66).toFixed(1)}, ${(cervixW * 0.861).toFixed(1)} ${(utBotY - 32).toFixed(1)}
-        Q ${(cervixW * 0.5).toFixed(1)} ${inBotY.toFixed(1)} 0 ${inBotY.toFixed(1)}
-        Q ${(-cervixW * 0.5).toFixed(1)} ${inBotY.toFixed(1)} ${(-cervixW * 0.861).toFixed(1)} ${(utBotY - 32).toFixed(1)}
-        C ${(-cervixW * 1.333).toFixed(1)} ${(utBotY - 66).toFixed(1)}, ${(-inHalfW * 0.973).toFixed(1)} ${(utTopY + 68).toFixed(1)}, ${(-inHalfW).toFixed(1)} ${(utTopY + 26).toFixed(1)} Z
+        M ${(-inHalfW + utDropTiltX * 0.4).toFixed(1)} ${(utTopY + 26 + utDropFundusY * 0.55).toFixed(1)}
+        C ${(-inHalfW * 1.014 + utDropTiltX * 0.5).toFixed(1)} ${(utTopY + 7 + utDropFundusY * 0.75).toFixed(1)}, ${(-utHalfW * (0.619 - 0.08 * pregWrapT) + utDropTiltX * 0.8).toFixed(1)} ${(inShY + 1).toFixed(1)}, ${(-inShW + utDropTiltX).toFixed(1)} ${inShY.toFixed(1)}
+        C ${(-utHalfW * 0.214 + utDropTiltX).toFixed(1)} ${inDomeCtrlY.toFixed(1)}, ${(utHalfW * 0.214 + utDropTiltX).toFixed(1)} ${inDomeCtrlY.toFixed(1)}, ${(inShW + utDropTiltX).toFixed(1)} ${inShY.toFixed(1)}
+        C ${(utHalfW * (0.619 - 0.08 * pregWrapT) + utDropTiltX * 0.8).toFixed(1)} ${(inShY + 1).toFixed(1)}, ${(inHalfW * 1.014 + utDropTiltX * 0.5).toFixed(1)} ${(utTopY + 7 + utDropFundusY * 0.75).toFixed(1)}, ${(inHalfW + utDropTiltX * 0.4).toFixed(1)} ${(utTopY + 26 + utDropFundusY * 0.55).toFixed(1)}
+        C ${(inHalfW * 0.973 + utDropTiltX * 0.2).toFixed(1)} ${(utTopY + 68 + utDropFundusY * 0.35).toFixed(1)}, ${inLowerCtrlW.toFixed(1)} ${(utBotContortY - 62 + utDropLowerBulgeY * 0.4).toFixed(1)}, ${inLowerSeatW.toFixed(1)} ${(utBotContortY - 30).toFixed(1)}
+        Q ${(cervixW * 0.5 + utDropLowerWiden * 0.24).toFixed(1)} ${inBotY.toFixed(1)} 0 ${inBotY.toFixed(1)}
+        Q ${(-(cervixW * 0.5 + utDropLowerWiden * 0.24)).toFixed(1)} ${inBotY.toFixed(1)} ${(-inLowerSeatW).toFixed(1)} ${(utBotContortY - 30).toFixed(1)}
+        C ${(-inLowerCtrlW).toFixed(1)} ${(utBotContortY - 62 + utDropLowerBulgeY * 0.4).toFixed(1)}, ${(-inHalfW * 0.973 + utDropTiltX * 0.2).toFixed(1)} ${(utTopY + 68 + utDropFundusY * 0.35).toFixed(1)}, ${(-inHalfW + utDropTiltX * 0.4).toFixed(1)} ${(utTopY + 26 + utDropFundusY * 0.55).toFixed(1)} Z
       `;
 
       // Inner uterine cavity enclosed by the extra-wide pillowy scalloped Option 2 Uterine Lining
       // If FullMenstrualCycle or FullMensesCycle video is actively playing, dynamically animate the uterine lining thickness across thickening -> peeling -> shedding!
-      const isMapVideoActive = myBodyMapVideoState && myBodyMapVideoState.isPlaying;
       const isMenstrualVideoActive = isMapVideoActive && (
         myBodyMapVideoState.activeSequence === 'FullMenstrualCycle' ||
         myBodyMapVideoState.activeSequence === 'FullMensesCycle'
@@ -5721,7 +5761,6 @@
       const isLutealVideoActive = isMapVideoActive && myBodyMapVideoState.activeSequence === 'LutealVideo';
       const isPapSmearVideoActive = isMapVideoActive && myBodyMapVideoState.activeSequence === 'PapSmearVideo';
       const isIudInsertionVideoActive = isMapVideoActive && myBodyMapVideoState.activeSequence === 'IUDInsertionVideo';
-      const isDroppingOfBabyVideoActive = isMapVideoActive && myBodyMapVideoState.activeSequence === 'DroppingOfBabyVideo';
       let activeVidspecificLabelsMarkup = '';
       resetVidspecificLabelCollisionBoxes(Boolean(showLabels), isIudSelectorContextActive());
       const isPapSmearRestingScene = hasActivePreset('pap_smear') && !isMapVideoActive;
@@ -5771,27 +5810,50 @@
 
       const liningBand = videoLiningBandOverride !== null
         ? videoLiningBandOverride
-        : (isPregActive ? 14 : Math.max(16, Math.min(31, 25.5 * endoThick)));
+        : (isPregActive ? (14 + 10 * pregWrapT) : Math.max(16, Math.min(31, 25.5 * endoThick)));
       const cavW = Math.max(24, inHalfW - liningBand);
       const cavScaleX = cavW / 46.0;
-      const cavTopY = utTopY + 32;
-      const cavBotY = utBotY - 36;
+      const cavTopY = utTopY + 32 + utDropFundusY * 0.85;
+      const cavBotY = utBotContortY - (36 - 14 * pregWrapT);
       const cavSpanY = Math.max(60, cavBotY - cavTopY);
       const cyAt = (normY) => (cavTopY + normY * cavSpanY).toFixed(1);
       const cxAt = (baseX) => (baseX * cavScaleX).toFixed(1);
 
-      const cavityPath = `
-        M ${cxAt(-46)} ${cyAt(0.0)}
-        Q ${cxAt(-24)} ${cyAt(-0.196)} 0 ${cyAt(-0.143)}
-        Q ${cxAt(24)} ${cyAt(-0.196)} ${cxAt(46)} ${cyAt(0.0)}
-        Q ${cxAt(52)} ${cyAt(0.196)} ${cxAt(40)} ${cyAt(0.375)}
-        Q ${cxAt(42)} ${cyAt(0.554)} ${cxAt(28)} ${cyAt(0.714)}
-        Q ${cxAt(24)} ${cyAt(0.893)} ${cxAt(10)} ${cyAt(1.0)}
-        Q 0 ${cyAt(1.071)} ${cxAt(-10)} ${cyAt(1.0)}
-        Q ${cxAt(-24)} ${cyAt(0.893)} ${cxAt(-28)} ${cyAt(0.714)}
-        Q ${cxAt(-42)} ${cyAt(0.554)} ${cxAt(-40)} ${cyAt(0.375)}
-        Q ${cxAt(-52)} ${cyAt(0.196)} ${cxAt(-46)} ${cyAt(0.0)} Z
-      `;
+      // In late pregnancy (pregWrapT > 0), the innermost uterine lining smoothly wraps like a snug muscular ovoid
+      // around the baby & amniotic sac, shifting & contorting organically downward as baby drops!
+      let cavityPath;
+      if (isPregActive && pregWrapT > 0.05) {
+        const wTop = cavW * (0.94 - 0.14 * pregWrapT);
+        const wMid = cavW * (0.98 - 0.06 * pregWrapT) - utDropMidFlex * 0.7;
+        const wLow = Math.max(cervixW * 0.88, cavW * (0.58 + 0.16 * pregWrapT) + utDropLowerWiden * 0.55);
+        const wCerv = Math.max(18, cervixW * (0.55 + 0.24 * pregWrapT) + utDropLowerWiden * 0.35);
+        const tY = cavTopY - 14 * (1 - 0.35 * pregWrapT);
+        const bY = cavBotY + 6 * pregWrapT;
+        const mY = (tY + bY) * 0.48;
+        const shiftX = utDropTiltX * 0.75;
+        const midShiftX = utDropTiltX * 0.35;
+        cavityPath = `
+          M ${shiftX.toFixed(1)} ${tY.toFixed(1)}
+          C ${(wTop + shiftX).toFixed(1)} ${(tY + 4).toFixed(1)}, ${(wMid + midShiftX).toFixed(1)} ${(mY - 26).toFixed(1)}, ${(wMid + midShiftX).toFixed(1)} ${mY.toFixed(1)}
+          C ${(wMid + midShiftX * 0.4).toFixed(1)} ${(mY + 44).toFixed(1)}, ${wLow.toFixed(1)} ${(bY - 34).toFixed(1)}, ${wCerv.toFixed(1)} ${(bY - 8).toFixed(1)}
+          Q 0 ${(bY + 6).toFixed(1)} ${(-wCerv).toFixed(1)} ${(bY - 8).toFixed(1)}
+          C ${(-wLow).toFixed(1)} ${(bY - 34).toFixed(1)}, ${(-wMid + midShiftX * 0.4).toFixed(1)} ${(mY + 44).toFixed(1)}, ${(-wMid + midShiftX).toFixed(1)} ${mY.toFixed(1)}
+          C ${(-wMid + midShiftX).toFixed(1)} ${(mY - 26).toFixed(1)}, ${(-wTop + shiftX).toFixed(1)} ${(tY + 4).toFixed(1)}, ${shiftX.toFixed(1)} ${tY.toFixed(1)} Z
+        `;
+      } else {
+        cavityPath = `
+          M ${cxAt(-46)} ${cyAt(0.0)}
+          Q ${cxAt(-24)} ${cyAt(-0.196)} 0 ${cyAt(-0.143)}
+          Q ${cxAt(24)} ${cyAt(-0.196)} ${cxAt(46)} ${cyAt(0.0)}
+          Q ${cxAt(52)} ${cyAt(0.196)} ${cxAt(40)} ${cyAt(0.375)}
+          Q ${cxAt(42)} ${cyAt(0.554)} ${cxAt(28)} ${cyAt(0.714)}
+          Q ${cxAt(24)} ${cyAt(0.893)} ${cxAt(10)} ${cyAt(1.0)}
+          Q 0 ${cyAt(1.071)} ${cxAt(-10)} ${cyAt(1.0)}
+          Q ${cxAt(-24)} ${cyAt(0.893)} ${cxAt(-28)} ${cyAt(0.714)}
+          Q ${cxAt(-42)} ${cyAt(0.554)} ${cxAt(-40)} ${cyAt(0.375)}
+          Q ${cxAt(-52)} ${cyAt(0.196)} ${cxAt(-46)} ${cyAt(0.0)} Z
+        `;
+      }
 
       let endoMarkup = '';
       let innerCavityUterusMarkup = '';
@@ -5880,35 +5942,12 @@
       // - Weeks 18-26: same realistic curled-up baby character, ~30% smaller & skinnier
       // - Weeks 28-42: adorable chubby curled-up head-down baby snugly framed inside the amniotic sac!
       // -----------------------------------------------------------------------
-      const activePregWeek = Math.max(2, Math.min(42, Number(currentPregnancyWeek) || 36));
-      const isFirstTriOnly = activePregWeek <= 12;
-      const isSecondTriOnly = activePregWeek > 12 && activePregWeek <= 26;
-      const weekGrowthT = (activePregWeek - 2) / 40; // 0.0 at 2w -> 1.0 at 42w
       const isDamagedLoss = hasActivePreset(['actively_losing_pregnancy', 'pregnancy_loss', 'after_pregnancy_loss']);
       const isAboutToBirth = hasActivePreset(['birth', 'vaginal_birth', 'water_breaking']);
       const isStillBirth = hasActivePreset('still_birth');
-      const isDroppingPreset = hasActivePreset('dropping_of_baby');
 
-      // Dropping of Baby GIF-style looping animation state (0 = high/tilted pre-drop -> 1 = head engaged at cervix/vaginal canal!)
-      const dropEaseSine = (v) => 0.5 - 0.5 * Math.cos(Math.max(0, Math.min(1, v)) * Math.PI);
-      let dropAnimEase = isDroppingPreset ? 1.0 : 0.0;
-      let dropVideoPhaseP = 0;
-      if (isDroppingOfBabyVideoActive) {
-        dropVideoPhaseP = myBodyMapVideoState.progress;
-        if (dropVideoPhaseP < 0.22) {
-          dropAnimEase = 0.0;
-        } else if (dropVideoPhaseP < 0.68) {
-          dropAnimEase = dropEaseSine((dropVideoPhaseP - 0.22) / 0.46);
-        } else if (dropVideoPhaseP < 0.94) {
-          dropAnimEase = 1.0;
-        } else {
-          // Gentle ease-reset back to top for seamless looping GIF playback
-          dropAnimEase = 1.0 - dropEaseSine((dropVideoPhaseP - 0.94) / 0.06);
-        }
-      }
-
-      // Anchor coordinates inside the dynamically stretched uterine cavity:
-      // Full-term baby (38-42w) fills the uterus snugly so the uterus outlines baby cleanly (not giant roomy space!)
+      // Anchor coordinates inside the dynamically stretched & baby-hugging uterine cavity:
+      // Full-term baby (38-42w) fills the uterus snugly so the uterus & innermost lining wrap around baby cleanly!
       const pregCenterY = ((utTopY - domeLift * 0.16) + utBotY) * 0.48 + utSt.dy;
       const pregCenterX = utSt.dx;
 

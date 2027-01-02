@@ -19,7 +19,7 @@ import {
   resolveUserLanguageChoice1,
   isRtlLanguage,
   cleanBackLabel
-} from './data/translations.js?v=533';
+} from './data/translations.js?v=585';
 import { FEATURED_REGIONS, COXS_BAZAR_SUBREGIONS, CLINICS_BY_REGION, PUBLIC_HEALTH_NEWS } from './data/regionsData.js?v=524';
 import {
   ALL_CONTINENT_KEYS,
@@ -1021,6 +1021,68 @@ export default function App() {
     const emergencyVal = emergParts.join(' / ').trim() || (womenParts.length ? fallback : raw);
     const womenVal = womenParts.join(' / ').trim();
     return { emergencyVal, womenVal };
+  };
+
+  // Universal FemPowHer standard stacked contact block used across Map Popups AND Emergency Contacts Hospital/Shelter cards
+  const renderStackedContactRows = (cleanPhone, cleanHotline, regEmergNum, firstEmergDial, textSizeClass = 'text-xs') => {
+    const { emergencyVal, womenVal } = splitEmergencyAndWomenHelpline(cleanHotline, regEmergNum);
+    const emergDialMatch = String(emergencyVal || firstEmergDial).match(/[\d+][\d\s-]{1,}/);
+    const emergDialHref = emergDialMatch ? emergDialMatch[0].replace(/[^\d+]/g, '') : firstEmergDial;
+    const womenDialMatch = String(womenVal || '').match(/[\d+][\d\s-]{1,}/);
+    const womenDialHref = womenDialMatch ? womenDialMatch[0].replace(/[^\d+]/g, '') : '';
+    const cleanPhoneHref = cleanPhone ? cleanPhone.replace(/[^\d+]/g, '') : '';
+    return h(
+      'div',
+      { className: 'space-y-0.5 pt-0.5' },
+      h(
+        'div',
+        { className: `${textSizeClass} font-bold break-words`, style: { color: cleanPhone ? '#CF366C' : '#7A1634' } },
+        h('span', { style: { color: '#7A1634' } }, `${t.contactLabel || 'Contact:'} `),
+        cleanPhone
+          ? h(
+              'a',
+              {
+                href: `tel:${cleanPhoneHref}`,
+                className: 'underline font-extrabold hover:opacity-80',
+                style: { color: '#CF366C' }
+              },
+              h('bdi', null, cleanPhone)
+            )
+          : (t.noPhoneNumberListed || 'No Phone Number Listed')
+      ),
+      emergencyVal &&
+        h(
+          'div',
+          { className: `${textSizeClass} font-bold break-words`, style: { color: '#CF366C' } },
+          h('span', { style: { color: '#7A1634' } }, `${t.emergencyHotlineLabel || 'Emergency Hotline:'} `),
+          h(
+            'a',
+            {
+              href: `tel:${emergDialHref}`,
+              className: 'underline font-extrabold hover:opacity-80',
+              style: { color: '#E30B52' }
+            },
+            h('bdi', null, emergencyVal)
+          )
+        ),
+      womenVal &&
+        h(
+          'div',
+          { className: `${textSizeClass} font-bold break-words`, style: { color: '#CF366C' } },
+          h('span', { style: { color: '#7A1634' } }, `${t.womenHelpLineLabel || 'Women Help Line:'} `),
+          womenDialHref
+            ? h(
+                'a',
+                {
+                  href: `tel:${womenDialHref}`,
+                  className: 'underline font-extrabold hover:opacity-80',
+                  style: { color: '#CF366C' }
+                },
+                h('bdi', null, womenVal)
+              )
+            : h('bdi', null, womenVal)
+        )
+    );
   };
 
   const getHospitalMainTitleAndPertinentCenters = (c) => {
@@ -2771,66 +2833,7 @@ export default function App() {
                     ),
                     ` ${t.distanceAway})`
                   ),
-                  (() => {
-                    const { emergencyVal, womenVal } = splitEmergencyAndWomenHelpline(cleanHotline, regEmergNum);
-                    const emergDialMatch = String(emergencyVal || firstEmergDial).match(/[\d+][\d\s-]{1,}/);
-                    const emergDialHref = emergDialMatch ? emergDialMatch[0].replace(/[^\d+]/g, '') : firstEmergDial;
-                    const womenDialMatch = String(womenVal || '').match(/[\d+][\d\s-]{1,}/);
-                    const womenDialHref = womenDialMatch ? womenDialMatch[0].replace(/[^\d+]/g, '') : '';
-                    const cleanPhoneHref = cleanPhone ? cleanPhone.replace(/[^\d+]/g, '') : '';
-                    return h(
-                      'div',
-                      { className: 'space-y-0.5 pt-1' },
-                      h(
-                        'div',
-                        { className: 'font-bold', style: { color: cleanPhone ? '#CF366C' : '#7A1634' } },
-                        h('span', { style: { color: '#7A1634' } }, `${t.contactLabel || 'Contact:'} `),
-                        cleanPhone
-                          ? h(
-                              'a',
-                              {
-                                href: `tel:${cleanPhoneHref}`,
-                                className: 'underline font-extrabold',
-                                style: { color: '#CF366C' }
-                              },
-                              h('bdi', null, cleanPhone)
-                            )
-                          : (t.noPhoneNumberListed || 'No Phone Number Listed')
-                      ),
-                      emergencyVal &&
-                        h(
-                          'div',
-                          { className: 'font-bold', style: { color: '#CF366C' } },
-                          h('span', { style: { color: '#7A1634' } }, `${t.emergencyHotlineLabel || 'Emergency Hotline:'} `),
-                          h(
-                            'a',
-                            {
-                              href: `tel:${emergDialHref}`,
-                              className: 'underline font-extrabold',
-                              style: { color: '#E30B52' }
-                            },
-                            h('bdi', null, emergencyVal)
-                          )
-                        ),
-                      womenVal &&
-                        h(
-                          'div',
-                          { className: 'font-bold', style: { color: '#CF366C' } },
-                          h('span', { style: { color: '#7A1634' } }, `${t.womenHelpLineLabel || 'Women Help Line:'} `),
-                          womenDialHref
-                            ? h(
-                                'a',
-                                {
-                                  href: `tel:${womenDialHref}`,
-                                  className: 'underline font-extrabold',
-                                  style: { color: '#CF366C' }
-                                },
-                                h('bdi', null, womenVal)
-                              )
-                            : h('bdi', null, womenVal)
-                        )
-                    );
-                  })(),
+                  renderStackedContactRows(cleanPhone, cleanHotline, regEmergNum, firstEmergDial, 'text-xs'),
                   selectedClinic.website &&
                     String(selectedClinic.website).trim() &&
                     h(
@@ -2982,7 +2985,7 @@ export default function App() {
                       mainPart = telMatch[1].trim();
                       telPart = telMatch[2].trim().replace(/((?:Tel|Phone|Hotline):)\s+/gi, '$1\u00A0');
                     } else if (cleanPhone) {
-                      telPart = `Tel:\u00A0${cleanPhone}.`;
+                      telPart = `${t.telLabel || 'Tel:'}\u00A0${cleanPhone}.`;
                     }
                     if (/^Located (?:at|in)\s+/i.test(mainPart)) {
                       mainPart = mainPart.replace(/^Located (?:at|in)\s+/i, `${localLocPrefix} `);
@@ -3209,31 +3212,14 @@ export default function App() {
                         },
                         t.contactColumnLabel || 'CONTACT'
                       ),
-                      !hasPhoneLine &&
-                        h(
-                          'div',
-                          { className: 'space-y-0.5' },
-                          h(
-                            'div',
-                            { className: 'text-xs sm:text-sm font-bold', style: { color: '#7A1634' } },
-                            t.noPhoneNumberListed || 'No Phone Number Listed'
-                          ),
-                          h(
-                            'div',
-                            { className: 'text-xs sm:text-sm font-bold', style: { color: '#CF366C' } },
-                            `${t.regionsEmergencyNumberLabel || "Region's Emergency Number:"} `,
-                            h(
-                              'a',
-                              {
-                                href: `tel:${firstEmergDial}`,
-                                className: 'underline font-extrabold hover:opacity-80',
-                                style: { color: '#E30B52' }
-                              },
-                              h('bdi', null, regEmergNum)
-                            )
-                          )
-                        ),
-                      contactLines.map((line, idx) =>
+                      renderStackedContactRows(
+                        getCleanClinicTitleAndPhone(clinic).cleanPhone,
+                        getCleanClinicTitleAndPhone(clinic).cleanHotline,
+                        regEmergNum,
+                        firstEmergDial,
+                        'text-xs sm:text-sm'
+                      ),
+                      contactLines.filter((l) => l.label !== 'Phone').map((line, idx) =>
                         h(
                           'div',
                           { key: idx, className: 'text-xs sm:text-sm font-bold break-words', style: { color: '#CF366C'} },
@@ -3363,31 +3349,14 @@ export default function App() {
                         },
                         t.contactColumnLabel || 'CONTACT'
                       ),
-                      !hasPhoneLine &&
-                        h(
-                          'div',
-                          { className: 'space-y-0.5' },
-                          h(
-                            'div',
-                            { className: 'text-xs sm:text-sm font-bold', style: { color: '#7A1634' } },
-                            t.noPhoneNumberListed || 'No Phone Number Listed'
-                          ),
-                          h(
-                            'div',
-                            { className: 'text-xs sm:text-sm font-bold', style: { color: '#CF366C' } },
-                            `${t.regionsEmergencyNumberLabel || "Region's Emergency Number:"} `,
-                            h(
-                              'a',
-                              {
-                                href: `tel:${firstEmergDial}`,
-                                className: 'underline font-extrabold hover:opacity-80',
-                                style: { color: '#E30B52' }
-                              },
-                              h('bdi', null, regEmergNum)
-                            )
-                          )
-                        ),
-                      contactLines.map((line, idx) =>
+                      renderStackedContactRows(
+                        getCleanClinicTitleAndPhone(clinic).cleanPhone,
+                        getCleanClinicTitleAndPhone(clinic).cleanHotline,
+                        regEmergNum,
+                        firstEmergDial,
+                        'text-xs sm:text-sm'
+                      ),
+                      contactLines.filter((l) => l.label !== 'Phone').map((line, idx) =>
                         h(
                           'div',
                           { key: idx, className: 'text-xs sm:text-sm font-bold break-words', style: { color: '#CF366C'} },

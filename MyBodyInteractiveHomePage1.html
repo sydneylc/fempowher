@@ -13084,6 +13084,86 @@
     HOW_IT_LOOKS_CONDITIONS_CATALOG.menstruation = buildPeriodHowItLooksConfig('menstruation', 'Menstruation');
     HOW_IT_LOOKS_CONDITIONS_CATALOG.first_period_after_birth = buildPeriodHowItLooksConfig('first_period_after_birth', 'First period after birth');
 
+    function buildLaborDilationHowItLooksConfig(id, filterLabel, dotColor, cervixTitle, cervixRedLine, cervixExplanation) {
+      return {
+        id,
+        filterLabel,
+        filterDotColor: dotColor,
+        filterDotBorderColor: '#9F133A',
+        pages: [
+          {
+            id: 'dilation_fruit_guide',
+            tabLabel: 'DILATION',
+            subtitle: 'A Fruit Guide!',
+            color: '#6769E0',
+            dotColor,
+            hideCallouts: true,
+            calloutTitle: 'Cervical Dilation Fruit Guide',
+            calloutRedLine: 'Shows how your cervix opens in centimeters across, using fruit.',
+            calloutExplanation: 'During labor, your cervix opens from 1 cm (blueberry) to 10 cm (melon) so your baby can move through the birth canal.',
+            signs: []
+          },
+          {
+            id: 'cervix',
+            tabLabel: 'CERVIX',
+            subtitle: 'in my body.',
+            color: '#9F133A',
+            dotColor,
+            calloutTitle: cervixTitle,
+            calloutRedLine: cervixRedLine,
+            calloutExplanation: cervixExplanation,
+            signs: [
+              {
+                id: `${id}_cervix_dilation`,
+                title: cervixTitle,
+                redLine: cervixRedLine,
+                explanation: cervixExplanation,
+                dotColor,
+                dotBorderColor: '#9F133A',
+                dotX: 31.5,
+                dotY: 28.0,
+                calloutX: 56.4,
+                calloutY: 18.2
+              }
+            ]
+          }
+        ]
+      };
+    }
+
+    HOW_IT_LOOKS_CONDITIONS_CATALOG.onset_of_contractions = buildLaborDilationHowItLooksConfig(
+      'onset_of_contractions',
+      'Onset of Contractions',
+      '#FFE8F0',
+      'Cervix Starts Opening',
+      'Softens and begins opening to about 1 to 2 cm (blueberry to grape).',
+      'Regular contractions begin pulling up on the cervix so it softens, thins out, and opens its first 1 to 2 centimeters.'
+    );
+    HOW_IT_LOOKS_CONDITIONS_CATALOG.early_labor = buildLaborDilationHowItLooksConfig(
+      'early_labor',
+      'Early Labor',
+      '#FFE5EC',
+      'Early Dilation (0 to 6 cm)',
+      'Cervix thins and widens from a blueberry up to a kiwi fruit.',
+      'As early labor progresses, steady contractions help the cervix thin (efface) and open up to 6 centimeters across.'
+    );
+    HOW_IT_LOOKS_CONDITIONS_CATALOG.active_labor = buildLaborDilationHowItLooksConfig(
+      'active_labor',
+      'Active Labor',
+      '#FFDCE8',
+      'Active Dilation (6 to 8 cm)',
+      'Stronger contractions open the cervix from a kiwi to an orange.',
+      'During active labor, contractions grow stronger and closer together, widening the cervix from 6 to 8 centimeters while the baby presses downward.'
+    );
+    HOW_IT_LOOKS_CONDITIONS_CATALOG.labor_pushing = buildLaborDilationHowItLooksConfig(
+      'labor_pushing',
+      'Pushing',
+      '#FFC9DC',
+      'Fully Dilated (10 cm)',
+      'Open to 10 cm (melon size) so baby moves down the birth canal.',
+      'At full dilation (10 centimeters across), the cervix has pulled back completely and contractions with pushing move the baby through the birth canal.'
+    );
+
     const howItLooksWidgetState = {
       activePageIdx: 0,
       lastPrimaryCondId: null,
@@ -13464,23 +13544,43 @@
     function buildStandardCervixCutawayInnerSVG(mode = 'healthy', uidSuffix = 'std') {
       const safeId = String(uidSuffix || 'std').replace(/[^a-z0-9_-]/gi, '');
       const isMenstruation = mode === 'menstruation';
+      const laborDilationMap = {
+        labor_onset: { openHalf: 2.8, cmLabel: '1-2 cm', effaceLift: 1.5, showCrown: false },
+        labor_early: { openHalf: 5.5, cmLabel: '0-6 cm', effaceLift: 4.0, showCrown: false },
+        labor_active: { openHalf: 8.2, cmLabel: '6-8 cm', effaceLift: 6.8, showCrown: true, crownY: 16.5 },
+        labor_pushing: { openHalf: 10.6, cmLabel: '10 cm', effaceLift: 9.2, showCrown: true, crownY: 25.5 }
+      };
+      const laborCfg = laborDilationMap[mode] || null;
       const leftLipCls = isMenstruation ? 'fpw-cervix-lip-left' : '';
       const rightLipCls = isMenstruation ? 'fpw-cervix-lip-right' : '';
 
-      // Cervical canal geometry: slightly wider for menstruation flow, naturally narrow/closed for non-menstruating cervix
-      const leftUterusCervixPath = isMenstruation
+      // Cervical canal geometry: progressively wider & thinner for labor stages, slightly open for menstruation, naturally closed otherwise
+      let leftUterusCervixPath = isMenstruation
         ? 'M 8 2 L 22 2 C 25 9, 27.2 15, 27.6 22 C 27.8 25.5, 27.2 28.5, 26.5 30.8 C 22.5 32.8, 17.5 29.8, 15.8 25.2 C 13.8 21.8, 11.2 22.2, 8 24 Z'
         : 'M 8 2 L 23 2 C 26 9, 28.4 15, 28.8 22 C 29.0 25.5, 28.6 28.5, 28.0 30.8 C 23.2 32.8, 17.5 29.8, 15.8 25.2 C 13.8 21.8, 11.2 22.2, 8 24 Z';
-      const rightUterusCervixPath = isMenstruation
+      let rightUterusCervixPath = isMenstruation
         ? 'M 52 2 L 38 2 C 35 9, 32.8 15, 32.4 22 C 32.2 25.5, 32.8 28.5, 33.5 30.8 C 37.5 32.8, 42.5 29.8, 44.2 25.2 C 46.2 21.8, 48.8 22.2, 52 24 Z'
         : 'M 52 2 L 37 2 C 34 9, 31.6 15, 31.2 22 C 31.0 25.5, 31.4 28.5, 32.0 30.8 C 36.8 32.8, 42.5 29.8, 44.2 25.2 C 46.2 21.8, 48.8 22.2, 52 24 Z';
 
-      const leftLipShadePath = isMenstruation
+      let leftLipShadePath = isMenstruation
         ? 'M 16.2 24.5 C 18.2 29.2, 22.5 31.6, 26.2 30.2 C 26.9 27.5, 27.2 23.8, 26.8 19.5 C 23.2 19.8, 19.2 21.4, 16.2 24.5 Z'
         : 'M 16.2 24.5 C 18.2 29.2, 23.0 31.6, 27.6 30.2 C 28.2 27.5, 28.4 23.8, 28.0 19.5 C 23.8 19.8, 19.4 21.4, 16.2 24.5 Z';
-      const rightLipShadePath = isMenstruation
+      let rightLipShadePath = isMenstruation
         ? 'M 43.8 24.5 C 41.8 29.2, 37.5 31.6, 33.8 30.2 C 33.1 27.5, 32.8 23.8, 33.2 19.5 C 36.8 19.8, 40.8 21.4, 43.8 24.5 Z'
         : 'M 43.8 24.5 C 41.8 29.2, 37.0 31.6, 32.4 30.2 C 31.8 27.5, 31.6 23.8, 32.0 19.5 C 36.2 19.8, 40.6 21.4, 43.8 24.5 Z';
+
+      if (laborCfg) {
+        const lx = +(30 - laborCfg.openHalf).toFixed(1);
+        const rx = +(30 + laborCfg.openHalf).toFixed(1);
+        const lipBotY = +(30.5 - laborCfg.effaceLift).toFixed(1);
+        const lipMidY = +(23.5 - laborCfg.effaceLift * 0.55).toFixed(1);
+        const topLx = Math.max(13.5, +(lx - 3.0).toFixed(1));
+        const topRx = Math.min(46.5, +(rx + 3.0).toFixed(1));
+        leftUterusCervixPath = `M 8 2 L ${topLx} 2 C ${(topLx + 1.8).toFixed(1)} 9, ${lx} 14, ${lx} ${lipMidY} C ${lx} ${(lipBotY - 1.5).toFixed(1)}, ${(lx - 0.5).toFixed(1)} ${lipBotY}, ${(lx - 1.2).toFixed(1)} ${lipBotY} C ${(lx - 4.2).toFixed(1)} ${(lipBotY + 1.0).toFixed(1)}, 16.5 ${(lipBotY - 0.6).toFixed(1)}, 14.8 24.5 C 13.0 22.0, 10.8 22.4, 8 24 Z`;
+        rightUterusCervixPath = `M 52 2 L ${topRx} 2 C ${(topRx - 1.8).toFixed(1)} 9, ${rx} 14, ${rx} ${lipMidY} C ${rx} ${(lipBotY - 1.5).toFixed(1)}, ${(rx + 0.5).toFixed(1)} ${lipBotY}, ${(rx + 1.2).toFixed(1)} ${lipBotY} C ${(rx + 4.2).toFixed(1)} ${(lipBotY + 1.0).toFixed(1)}, 43.5 ${(lipBotY - 0.6).toFixed(1)}, 45.2 24.5 C 47.0 22.0, 49.2 22.4, 52 24 Z`;
+        leftLipShadePath = `M 15.6 24.0 C 17.4 ${(lipBotY + 0.4).toFixed(1)}, ${(lx - 2.4).toFixed(1)} ${(lipBotY + 0.6).toFixed(1)}, ${(lx - 0.6).toFixed(1)} ${(lipBotY - 0.4).toFixed(1)} L ${lx} ${(lipMidY - 2.5).toFixed(1)} C ${(lx - 3.0).toFixed(1)} ${(lipMidY - 1.5).toFixed(1)}, 18.0 21.6, 15.6 24.0 Z`;
+        rightLipShadePath = `M 44.4 24.0 C 42.6 ${(lipBotY + 0.4).toFixed(1)}, ${(rx + 2.4).toFixed(1)} ${(lipBotY + 0.6).toFixed(1)}, ${(rx + 0.6).toFixed(1)} ${(lipBotY - 0.4).toFixed(1)} L ${rx} ${(lipMidY - 2.5).toFixed(1)} C ${(rx + 3.0).toFixed(1)} ${(lipMidY - 1.5).toFixed(1)}, 42.0 21.6, 44.4 24.0 Z`;
+      }
 
       let conditionOverlay = '';
       if (isMenstruation) {
@@ -13583,6 +13683,27 @@
             <!-- Gentle Pap/HPV swab reaching cleanly up the vaginal canal to the cervix opening -->
             <line x1="20.5" y1="53.5" x2="28.4" y2="34.2" stroke="#0284C7" stroke-width="1.45" stroke-linecap="round" />
             <ellipse cx="29.2" cy="32.2" rx="2.8" ry="1.6" transform="rotate(-68 29.2 32.2)" fill="#E0F2FE" stroke="#0369A1" stroke-width="0.75" />
+          </g>
+        `;
+      } else if (laborCfg) {
+        const lx = +(30 - laborCfg.openHalf + 0.6).toFixed(1);
+        const rx = +(30 + laborCfg.openHalf - 0.6).toFixed(1);
+        const arrowY = +(32.5 - laborCfg.effaceLift * 0.45).toFixed(1);
+        const crownHtml = laborCfg.showCrown
+          ? `
+            <ellipse cx="30" cy="${(laborCfg.crownY - 12).toFixed(1)}" rx="10.2" ry="12.2" fill="#F5D3B8" stroke="#7A4B34" stroke-width="1.05" />
+            <path d="M 22.8 ${(laborCfg.crownY - 8.5).toFixed(1)} Q 30 ${(laborCfg.crownY - 3.0).toFixed(1)} 37.2 ${(laborCfg.crownY - 8.5).toFixed(1)}" fill="none" stroke="#9C6A4E" stroke-width="0.65" stroke-opacity="0.55" />
+          `
+          : '';
+        conditionOverlay = `
+          <g>
+            ${crownHtml}
+            <!-- Crisp cervical dilation measurement span -->
+            <line x1="${lx}" y1="${arrowY}" x2="${rx}" y2="${arrowY}" stroke="#4F46E5" stroke-width="1.05" stroke-linecap="round" />
+            <path d="M ${(lx + 1.5).toFixed(1)} ${(arrowY - 1.4).toFixed(1)} L ${lx} ${arrowY} L ${(lx + 1.5).toFixed(1)} ${(arrowY + 1.4).toFixed(1)}" fill="none" stroke="#4F46E5" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M ${(rx - 1.5).toFixed(1)} ${(arrowY - 1.4).toFixed(1)} L ${rx} ${arrowY} L ${(rx - 1.5).toFixed(1)} ${(arrowY + 1.4).toFixed(1)}" fill="none" stroke="#4F46E5" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" />
+            <rect x="22.8" y="${(arrowY + 2.0).toFixed(1)}" width="14.4" height="5.4" rx="2.7" fill="#FFFFFF" fill-opacity="0.94" stroke="#4F46E5" stroke-width="0.65" />
+            <text x="30" y="${(arrowY + 5.7).toFixed(1)}" text-anchor="middle" font-size="3.1" font-weight="900" fill="#4338CA">${laborCfg.cmLabel}</text>
           </g>
         `;
       } else {
@@ -13691,7 +13812,333 @@
     }
     window.buildStandardCervixCutawaySVG = buildStandardCervixCutawaySVG;
 
+    function buildDilationFruitGuideSVG(stageId) {
+      const stageMetaMap = {
+        onset_of_contractions: {
+          badge: 'Onset of Contractions: 1 to 2 cm',
+          highlights: new Set(['1cm', '2cm'])
+        },
+        early_labor: {
+          badge: 'Early Labor: 0 to 6 cm',
+          highlights: new Set(['1cm', '2cm', '4cm', '5cm', '6cm'])
+        },
+        active_labor: {
+          badge: 'Active Labor: 6 to 8 cm',
+          highlights: new Set(['6cm', '7cm', '8cm'])
+        },
+        labor_pushing: {
+          badge: 'Pushing: 10 cm (Full Dilation)',
+          highlights: new Set(['10cm'])
+        }
+      };
+      const stageMeta = stageMetaMap[stageId] || { badge: '1 cm to 10 cm', highlights: new Set() };
+      const uid = String(stageId || 'labor').replace(/[^a-z0-9]/gi, '');
+
+      // Proportional diameter scaling: 12.6px per cm (1cm blueberry ~15px up to 10cm melon 126px)
+      // Row 1 bottom line: y = 92; Row 2 bottom line: y = 298
+      // Columns balanced across 600px width: x = 79.5, 203.5, 340, 495.5
+      const buildHighlightAura = (key, cx, cy, rx, ry) => {
+        if (!stageMeta.highlights.has(key)) return '';
+        const pad = 6.5;
+        return `
+          <g>
+            <ellipse cx="${cx}" cy="${cy}" rx="${(rx + pad + 2).toFixed(1)}" ry="${(ry + pad + 2).toFixed(1)}" fill="#FFFFFF" fill-opacity="0.16" />
+            <ellipse cx="${cx}" cy="${cy}" rx="${(rx + pad).toFixed(1)}" ry="${(ry + pad).toFixed(1)}" fill="none" stroke="#FFFFFF" stroke-opacity="0.88" stroke-width="2" stroke-dasharray="4.5,3.5" />
+          </g>
+        `;
+      };
+
+      // Helper to build citrus wedges (6 for lemon, 8 for orange)
+      const buildCitrusWedges = (cx, cy, count, rIn, rOut, fillId, highlightFill, startAngle) => {
+        const step = (Math.PI * 2) / count;
+        const gap = count === 6 ? 0.085 : 0.068;
+        let out = '';
+        for (let i = 0; i < count; i++) {
+          const a1 = startAngle + i * step + gap;
+          const a2 = startAngle + (i + 1) * step - gap;
+          const aMid = (a1 + a2) / 2;
+          const x1In = cx + Math.cos(a1) * rIn;
+          const y1In = cy + Math.sin(a1) * rIn;
+          const x1Out = cx + Math.cos(a1) * rOut;
+          const y1Out = cy + Math.sin(a1) * rOut;
+          const x2Out = cx + Math.cos(a2) * rOut;
+          const y2Out = cy + Math.sin(a2) * rOut;
+          const x2In = cx + Math.cos(a2) * rIn;
+          const y2In = cy + Math.sin(a2) * rIn;
+          const rHi = rOut * 0.68;
+          const xHi1 = cx + Math.cos(aMid - 0.16) * rHi;
+          const yHi1 = cy + Math.sin(aMid - 0.16) * rHi;
+          const xHi2 = cx + Math.cos(aMid + 0.16) * rHi;
+          const yHi2 = cy + Math.sin(aMid + 0.16) * rHi;
+          out += `
+            <path
+              d="M ${x1In.toFixed(1)} ${y1In.toFixed(1)} L ${x1Out.toFixed(1)} ${y1Out.toFixed(1)} A ${rOut.toFixed(1)} ${rOut.toFixed(1)} 0 0 1 ${x2Out.toFixed(1)} ${y2Out.toFixed(1)} L ${x2In.toFixed(1)} ${y2In.toFixed(1)} Z"
+              fill="url(#${fillId})"
+            />
+            <path
+              d="M ${xHi1.toFixed(1)} ${yHi1.toFixed(1)} Q ${(cx + Math.cos(aMid) * (rHi + 3.2)).toFixed(1)} ${(cy + Math.sin(aMid) * (rHi + 3.2)).toFixed(1)} ${xHi2.toFixed(1)} ${yHi2.toFixed(1)}"
+              fill="none"
+              stroke="${highlightFill}"
+              stroke-opacity="0.52"
+              stroke-width="1.6"
+              stroke-linecap="round"
+            />
+          `;
+        }
+        return out;
+      };
+
+      // Kiwi radial lines, starburst core, and black seeds (cx=79.5, cy=260, r=38)
+      const kiwiCx = 79.5;
+      const kiwiCy = 260;
+      let kiwiRays = '';
+      let kiwiCorePts = [];
+      let kiwiSeeds = '';
+      for (let i = 0; i < 22; i++) {
+        const ang = (i / 22) * Math.PI * 2;
+        const x1 = kiwiCx + Math.cos(ang) * 10.5;
+        const y1 = kiwiCy + Math.sin(ang) * 10.5;
+        const x2 = kiwiCx + Math.cos(ang) * 32.5;
+        const y2 = kiwiCy + Math.sin(ang) * 32.5;
+        kiwiRays += `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="#4D8A1A" stroke-opacity="0.34" stroke-width="0.95" stroke-linecap="round" />`;
+        const seedR = i % 2 === 0 ? 15.2 : 18.0;
+        const sx = kiwiCx + Math.cos(ang + 0.08) * seedR;
+        const sy = kiwiCy + Math.sin(ang + 0.08) * seedR;
+        const deg = ((ang + 0.08) * 180) / Math.PI;
+        kiwiSeeds += `<ellipse cx="${sx.toFixed(1)}" cy="${sy.toFixed(1)}" rx="2.1" ry="1.05" transform="rotate(${deg.toFixed(1)} ${sx.toFixed(1)} ${sy.toFixed(1)})" fill="#1F2414" />`;
+      }
+      for (let i = 0; i < 28; i++) {
+        const ang = (i / 28) * Math.PI * 2;
+        const rr = i % 2 === 0 ? 13.8 : 7.8;
+        kiwiCorePts.push(`${(kiwiCx + Math.cos(ang) * rr).toFixed(1)},${(kiwiCy + Math.sin(ang) * rr).toFixed(1)}`);
+      }
+
+      // Melon seeds packed neatly in both left & right seed cavity halves (cx=495.5, cy=235)
+      const melonCx = 495.5;
+      const melonCy = 235;
+      let melonSeeds = '';
+      const seedRows = [-25, -17, -9, -1, 7, 15, 23];
+      seedRows.forEach((dy, rowIdx) => {
+        const widthFactor = Math.max(0.45, 1 - Math.abs(dy) / 36);
+        [-1, 1].forEach((side) => {
+          const innerX = melonCx + side * (6.2 + (rowIdx % 2) * 1.4);
+          const outerX = melonCx + side * (12.8 * widthFactor + 2.8);
+          const rotIn = side * (-26 + dy * 0.6);
+          const rotOut = side * (-14 + dy * 0.5);
+          melonSeeds += `
+            <ellipse cx="${innerX.toFixed(1)}" cy="${(melonCy + dy).toFixed(1)}" rx="4.4" ry="2.2" transform="rotate(${rotIn.toFixed(1)} ${innerX.toFixed(1)} ${(melonCy + dy).toFixed(1)})" fill="#FFF3DC" stroke="#9A481A" stroke-width="0.75" />
+          `;
+          if (widthFactor > 0.58) {
+            melonSeeds += `
+              <ellipse cx="${outerX.toFixed(1)}" cy="${(melonCy + dy + 2.5).toFixed(1)}" rx="4.0" ry="2.0" transform="rotate(${rotOut.toFixed(1)} ${outerX.toFixed(1)} ${(melonCy + dy + 2.5).toFixed(1)})" fill="#FDE8C4" stroke="#9A481A" stroke-width="0.7" />
+            `;
+          }
+        });
+      });
+
+      return `
+        <svg viewBox="0 0 600 382" class="w-full h-full select-none block rounded-[22px] overflow-hidden shadow-xs">
+          <defs>
+            <linearGradient id="dfg-bg-${uid}" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#767AEF" />
+              <stop offset="55%" stop-color="#696BE4" />
+              <stop offset="100%" stop-color="#5B5CD7" />
+            </linearGradient>
+            <radialGradient id="dfg-blueberry-${uid}" cx="35%" cy="32%" r="70%">
+              <stop offset="0%" stop-color="#7984C9" />
+              <stop offset="55%" stop-color="#4A5594" />
+              <stop offset="100%" stop-color="#2E3668" />
+            </radialGradient>
+            <radialGradient id="dfg-grape-${uid}" cx="45%" cy="38%" r="65%">
+              <stop offset="0%" stop-color="#FAF6BC" />
+              <stop offset="68%" stop-color="#DFDF83" />
+              <stop offset="100%" stop-color="#B9C862" />
+            </radialGradient>
+            <radialGradient id="dfg-banana-${uid}" cx="44%" cy="40%" r="66%">
+              <stop offset="0%" stop-color="#FFFDE8" />
+              <stop offset="68%" stop-color="#F6EDC2" />
+              <stop offset="100%" stop-color="#E4D498" />
+            </radialGradient>
+            <radialGradient id="dfg-lemon-pulp-${uid}" cx="50%" cy="50%" r="55%">
+              <stop offset="0%" stop-color="#FFF378" />
+              <stop offset="70%" stop-color="#FDE03A" />
+              <stop offset="100%" stop-color="#E8BE18" />
+            </radialGradient>
+            <radialGradient id="dfg-kiwi-flesh-${uid}" cx="50%" cy="50%" r="52%">
+              <stop offset="0%" stop-color="#D6F48A" />
+              <stop offset="48%" stop-color="#96DA3E" />
+              <stop offset="100%" stop-color="#62A521" />
+            </radialGradient>
+            <radialGradient id="dfg-apple-flesh-${uid}" cx="44%" cy="40%" r="66%">
+              <stop offset="0%" stop-color="#FFFDF0" />
+              <stop offset="72%" stop-color="#F4F0C4" />
+              <stop offset="100%" stop-color="#E2E59F" />
+            </radialGradient>
+            <radialGradient id="dfg-orange-pulp-${uid}" cx="50%" cy="50%" r="56%">
+              <stop offset="0%" stop-color="#FFC25C" />
+              <stop offset="65%" stop-color="#FF861E" />
+              <stop offset="100%" stop-color="#E25A0A" />
+            </radialGradient>
+            <radialGradient id="dfg-melon-flesh-${uid}" cx="50%" cy="48%" r="54%">
+              <stop offset="0%" stop-color="#F9D0A5" />
+              <stop offset="68%" stop-color="#E8AE7D" />
+              <stop offset="100%" stop-color="#CF966B" />
+            </radialGradient>
+          </defs>
+
+          <!-- Periwinkle-Violet Fruit Guide Card Background -->
+          <rect x="0" y="0" width="600" height="382" rx="22" fill="url(#dfg-bg-${uid})" />
+
+          <!-- Subtle Top-Left Active Stage Indicator Pill in Open Sky Above Blueberry/Grape -->
+          <g transform="translate(16, 13)">
+            <rect x="0" y="0" width="218" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.18" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.2" />
+            <circle cx="13" cy="12" r="4" fill="#FFF38A" />
+            <text x="23" y="16" font-size="11.2" font-weight="800" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">
+              ${trMyBodyPhrase(stageMeta.badge)}
+            </text>
+          </g>
+
+          <!-- ===================== ROW 1: 1cm, 2cm, 4cm, 5cm ===================== -->
+
+          <!-- 1cm Blueberry (cx=79.5, cy=84.5, r=7.5) -->
+          ${buildHighlightAura('1cm', 79.5, 84.5, 8.5, 8.5)}
+          <g transform="translate(79.5, 84.5)">
+            <circle cx="0" cy="0" r="7.5" fill="url(#dfg-blueberry-${uid})" stroke="#2B325E" stroke-width="0.9" />
+            <path d="M -2.6 -5.5 L -1.0 -4.2 L 0 -5.9 L 1.0 -4.2 L 2.6 -5.5" fill="none" stroke="#22284E" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" />
+            <ellipse cx="-2.4" cy="-2.2" rx="2.0" ry="1.2" transform="rotate(-32 -2.4 -2.2)" fill="#C7D2FE" fill-opacity="0.65" />
+          </g>
+          <text x="79.5" y="113" text-anchor="middle" font-size="16" font-weight="800" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">1cm</text>
+          <text x="79.5" y="131" text-anchor="middle" font-size="14.5" font-weight="700" fill="#FFFFFF" fill-opacity="0.96" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">${trMyBodyPhrase('blueberry')}</text>
+
+          <!-- 2cm Grape (cx=203.5, cy=77.5, rx=11.2, ry=14.5) -->
+          ${buildHighlightAura('2cm', 203.5, 77.5, 12.2, 15.2)}
+          <g transform="translate(203.5, 77.5)">
+            <ellipse cx="0" cy="0" rx="11.2" ry="14.5" fill="url(#dfg-grape-${uid})" stroke="#8EA346" stroke-width="1.35" />
+            <ellipse cx="-2.6" cy="-4.6" rx="4.2" ry="6.2" fill="#FFFFFF" fill-opacity="0.28" />
+            <!-- Two cute brown teardrop grape seeds -->
+            <path d="M -2.6 -3.8 C -5.0 -1.2, -5.0 3.6, -2.5 5.2 C -0.8 4.2, -0.6 -0.8, -2.6 -3.8 Z" fill="#8C6239" stroke="#5A3B1E" stroke-width="0.65" />
+            <path d="M 2.6 -3.8 C 5.0 -1.2, 5.0 3.6, 2.5 5.2 C 0.8 4.2, 0.6 -0.8, 2.6 -3.8 Z" fill="#8C6239" stroke="#5A3B1E" stroke-width="0.65" />
+            <circle cx="-2.8" cy="0.2" r="0.7" fill="#E6CFAF" fill-opacity="0.7" />
+            <circle cx="2.8" cy="0.2" r="0.7" fill="#E6CFAF" fill-opacity="0.7" />
+          </g>
+          <text x="203.5" y="113" text-anchor="middle" font-size="16" font-weight="800" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">2cm</text>
+          <text x="203.5" y="131" text-anchor="middle" font-size="14.5" font-weight="700" fill="#FFFFFF" fill-opacity="0.96" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">${trMyBodyPhrase('grape')}</text>
+
+          <!-- 4cm Banana Slice (cx=340, cy=66.8, r=25.2) -->
+          ${buildHighlightAura('4cm', 340, 66.8, 26.0, 26.0)}
+          <g transform="translate(340, 66.8)">
+            <path
+              d="M 0 -25.2 C 13.8 -25.5, 25.0 -14.2, 25.2 -0.6 C 25.4 13.6, 14.4 25.0, 0.4 25.2 C -13.6 25.4, -25.2 14.2, -25.2 0.2 C -25.2 -13.8, -14.2 -24.8, 0 -25.2 Z"
+              fill="url(#dfg-banana-${uid})"
+              stroke="#DDD094"
+              stroke-width="1.35"
+            />
+            <!-- Subtle inner 3-petal banana core + tiny dark seed flecks -->
+            <path d="M 0 -11.5 C 4.5 -5.5, 9.5 -2.5, 11.2 4.5 C 4.2 5.2, 1.0 7.2, 0 10.5 C -1.0 7.2, -4.2 5.2, -11.2 4.5 C -9.5 -2.5, -4.5 -5.5, 0 -11.5 Z" fill="#D9C585" fill-opacity="0.42" />
+            <ellipse cx="-1.8" cy="-5.8" rx="1.4" ry="2.2" transform="rotate(-14 -1.8 -5.8)" fill="#6C5335" fill-opacity="0.82" />
+            <ellipse cx="2.6" cy="-4.6" rx="1.2" ry="2.0" transform="rotate(20 2.6 -4.6)" fill="#6C5335" fill-opacity="0.82" />
+            <ellipse cx="-5.6" cy="2.0" rx="2.0" ry="1.2" transform="rotate(-24 -5.6 2.0)" fill="#6C5335" fill-opacity="0.78" />
+            <ellipse cx="5.4" cy="2.4" rx="2.0" ry="1.2" transform="rotate(26 5.4 2.4)" fill="#6C5335" fill-opacity="0.78" />
+            <circle cx="-1.4" cy="5.8" r="1.2" fill="#6C5335" fill-opacity="0.72" />
+            <circle cx="2.4" cy="6.2" r="1.05" fill="#6C5335" fill-opacity="0.72" />
+          </g>
+          <text x="340" y="113" text-anchor="middle" font-size="16" font-weight="800" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">4cm</text>
+          <text x="340" y="131" text-anchor="middle" font-size="14.5" font-weight="700" fill="#FFFFFF" fill-opacity="0.96" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">${trMyBodyPhrase('banana')}</text>
+
+          <!-- 5cm Lemon Slice (cx=495.5, cy=60.5, r=31.5) -->
+          ${buildHighlightAura('5cm', 495.5, 60.5, 32.2, 32.2)}
+          <g>
+            <circle cx="495.5" cy="60.5" r="31.5" fill="#F8DA2E" stroke="#DFBD16" stroke-width="1.35" />
+            <circle cx="495.5" cy="60.5" r="28.3" fill="#FFFDF0" />
+            ${buildCitrusWedges(495.5, 60.5, 6, 3.0, 26.2, `dfg-lemon-pulp-${uid}`, '#FFFFFF', -Math.PI / 2)}
+            <circle cx="495.5" cy="60.5" r="2.6" fill="#FFFDF0" />
+          </g>
+          <text x="495.5" y="113" text-anchor="middle" font-size="16" font-weight="800" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">5cm</text>
+          <text x="495.5" y="131" text-anchor="middle" font-size="14.5" font-weight="700" fill="#FFFFFF" fill-opacity="0.96" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">${trMyBodyPhrase('lemon')}</text>
+
+          <!-- ===================== ROW 2: 6cm, 7cm, 8cm, 10cm ===================== -->
+
+          <!-- 6cm Kiwi Fruit (cx=79.5, cy=260, r=38) -->
+          ${buildHighlightAura('6cm', 79.5, 260, 38.6, 38.6)}
+          <g>
+            <circle cx="79.5" cy="260" r="38" fill="#9A7C56" stroke="#7A5E3D" stroke-width="1.5" />
+            <circle cx="79.5" cy="260" r="34.8" fill="url(#dfg-kiwi-flesh-${uid})" />
+            ${kiwiRays}
+            <polygon points="${kiwiCorePts.join(' ')}" fill="#F4F9D6" fill-opacity="0.92" />
+            <ellipse cx="79.5" cy="260" rx="6.8" ry="6.2" fill="#FFFEEB" />
+            ${kiwiSeeds}
+          </g>
+          <text x="79.5" y="321" text-anchor="middle" font-size="16" font-weight="800" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">6cm</text>
+          <text x="79.5" y="339" text-anchor="middle" font-size="14.5" font-weight="700" fill="#FFFFFF" fill-opacity="0.96" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">${trMyBodyPhrase('kiwi fruit')}</text>
+
+          <!-- 7cm Apple Half (cx=203.5, cy=254, width=88, bottom=298) -->
+          ${buildHighlightAura('7cm', 203.5, 255, 45.2, 44.5)}
+          <g transform="translate(203.5, 254)">
+            <!-- Curved brown woody apple stem rising from top dip -->
+            <path d="M 0 -24 C 0 -34, -4 -43, -9.5 -49.5" fill="none" stroke="#614026" stroke-width="3.4" stroke-linecap="round" />
+            <!-- Halved green-skinned apple body -->
+            <path
+              d="M 0 -27 C -8 -39, -29 -42, -39 -26 C -47 -12, -45 14, -31 32 C -21 44, -8 45, 0 40 C 8 45, 21 44, 31 32 C 45 14, 47 -12, 39 -26 C 29 -42, 8 -39, 0 -27 Z"
+              fill="url(#dfg-apple-flesh-${uid})"
+              stroke="#A5C34F"
+              stroke-width="3.6"
+              stroke-linejoin="round"
+            />
+            <!-- Faint core outline -->
+            <path d="M 0 -17 C 11 -11, 14 2, 11 16 C 7 24, -7 24, -11 16 C -14 2, -11 -11, 0 -17 Z" fill="none" stroke="#D5D49B" stroke-width="1.2" stroke-opacity="0.6" />
+            <!-- Two glossy brown apple seeds -->
+            <path d="M -5.8 -4.5 C -9.8 0.2, -9.8 8.2, -5.6 10.6 C -2.6 8.6, -2.2 0.2, -5.8 -4.5 Z" fill="#5D3722" stroke="#3E2214" stroke-width="0.7" />
+            <path d="M 5.8 -4.5 C 9.8 0.2, 9.8 8.2, 5.6 10.6 C 2.6 8.6, 2.2 0.2, 5.8 -4.5 Z" fill="#5D3722" stroke="#3E2214" stroke-width="0.7" />
+            <ellipse cx="-6.3" cy="2.2" rx="1.0" ry="2.2" fill="#E8C7AC" fill-opacity="0.58" />
+            <ellipse cx="6.3" cy="2.2" rx="1.0" ry="2.2" fill="#E8C7AC" fill-opacity="0.58" />
+            <!-- Subtle bottom calyx dimple -->
+            <path d="M -2.5 40.5 Q 0 43.2 2.5 40.5" fill="none" stroke="#6E7C36" stroke-width="1.4" stroke-linecap="round" />
+          </g>
+          <text x="203.5" y="321" text-anchor="middle" font-size="16" font-weight="800" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">7cm</text>
+          <text x="203.5" y="339" text-anchor="middle" font-size="14.5" font-weight="700" fill="#FFFFFF" fill-opacity="0.96" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">${trMyBodyPhrase('apple')}</text>
+
+          <!-- 8cm Orange Slice (cx=340, cy=247.5, r=50.5) -->
+          ${buildHighlightAura('8cm', 340, 247.5, 51.2, 51.2)}
+          <g>
+            <circle cx="340" cy="247.5" r="50.5" fill="#E97B24" stroke="#CC5D14" stroke-width="1.5" />
+            <circle cx="340" cy="247.5" r="46.2" fill="#FFF7EE" />
+            ${buildCitrusWedges(340, 247.5, 8, 4.4, 43.2, `dfg-orange-pulp-${uid}`, '#FFE2B3', -Math.PI / 2 - 0.14)}
+            <circle cx="340" cy="247.5" r="3.8" fill="#FFF7EE" />
+          </g>
+          <text x="340" y="321" text-anchor="middle" font-size="16" font-weight="800" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">8cm</text>
+          <text x="340" y="339" text-anchor="middle" font-size="14.5" font-weight="700" fill="#FFFFFF" fill-opacity="0.96" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">${trMyBodyPhrase('orange')}</text>
+
+          <!-- 10cm Melon Half (cx=495.5, cy=235, r=63) -->
+          ${buildHighlightAura('10cm', 495.5, 235, 64.0, 64.0)}
+          <g>
+            <!-- Cute tiny stem nub at top of cantaloupe -->
+            <path d="M 491.5 172.5 Q 495.5 163.5 500.2 172.5 Z" fill="#C79E68" stroke="#6E7E4D" stroke-width="1.1" />
+            <!-- Mottled sage-green cantaloupe rind -->
+            <circle cx="495.5" cy="235" r="63" fill="#8D9E68" stroke="#6A7C49" stroke-width="1.6" />
+            <circle cx="495.5" cy="235" r="59.4" fill="#B5C38A" />
+            <!-- Soft peach-cantaloupe flesh -->
+            <circle cx="495.5" cy="235" r="56.8" fill="url(#dfg-melon-flesh-${uid})" />
+            <!-- Deep amber central seed cavity -->
+            <ellipse cx="495.5" cy="236" rx="22.8" ry="34.8" fill="#BE5E24" stroke="#DA8246" stroke-width="2.2" />
+            <!-- Pale cream vertical septum rib down the middle -->
+            <rect x="493.3" y="201.8" width="4.4" height="68.4" rx="2.2" fill="#F4CAA0" />
+            ${melonSeeds}
+          </g>
+          <text x="495.5" y="321" text-anchor="middle" font-size="16" font-weight="800" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">10cm</text>
+          <text x="495.5" y="339" text-anchor="middle" font-size="14.5" font-weight="700" fill="#FFFFFF" fill-opacity="0.96" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">${trMyBodyPhrase('melon')}</text>
+
+          <!-- Clean Bottom Explanatory Line -->
+          <text x="300" y="367" text-anchor="middle" font-size="12.6" font-weight="700" fill="#FFFFFF" fill-opacity="0.94" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">
+            ${trMyBodyPhrase('How your cervix opens in centimeters across, using fruit.')}
+          </text>
+        </svg>
+      `;
+    }
+
     function buildHowItLooksAnatomyStageSVG(condConfig, pageObj, selVaginaType, activeOuterHex, activeShadeHex, signsList) {
+      if (pageObj && pageObj.id === 'dilation_fruit_guide') {
+        return buildDilationFruitGuideSVG(condConfig && condConfig.id);
+      }
       // Every sign on the anatomy uses its condition's indicator circle color (Light Blue #DBEAFE with #64748B border for Genital Herpes across VAGINA, LIPS, and MALE ANATOMY!)
       const resolvedSigns = Array.isArray(signsList) && signsList.length
         ? signsList
@@ -14025,13 +14472,21 @@
         const isMenstruation = ['first_period', 'menstruation_age', 'menstruation', 'first_period_after_birth'].includes(condId);
         const mode = isMenstruation
           ? 'menstruation'
-          : condId === 'std_hpv'
-            ? 'hpv'
-            : condId === 'std_chlamydia'
-              ? 'chlamydia'
-              : condId === 'std_gonorrhea'
-                ? 'gonorrhea'
-                : 'healthy';
+          : condId === 'onset_of_contractions'
+            ? 'labor_onset'
+            : condId === 'early_labor'
+              ? 'labor_early'
+              : condId === 'active_labor'
+                ? 'labor_active'
+                : condId === 'labor_pushing'
+                  ? 'labor_pushing'
+                  : condId === 'std_hpv'
+                    ? 'hpv'
+                    : condId === 'std_chlamydia'
+                      ? 'chlamydia'
+                      : condId === 'std_gonorrhea'
+                        ? 'gonorrhea'
+                        : 'healthy';
         return buildStandardCervixCutawaySVG(mode, condId || 'cervix', signMarkersAndLinesSvg);
       }
 
@@ -16566,14 +17021,23 @@
         `;
       }).join('');
 
-      const centerStageHtml = `
-        <div class="w-full flex-1 flex items-center justify-center px-1 sm:px-2 py-0">
-          <div class="relative w-full max-w-[560px] mx-auto" style="aspect-ratio: 100 / 66;">
-            ${buildHowItLooksAnatomyStageSVG(condConfig, activePage, selVaginaType, activeOuterHex, activeShadeHex, combinedSigns)}
-            ${calloutBoxesHtml}
+      const isFullWidthStage = !!(activePage && (activePage.hideCallouts || activePage.id === 'dilation_fruit_guide'));
+      const centerStageHtml = isFullWidthStage
+        ? `
+          <div class="w-full flex-1 flex items-center justify-center px-2.5 sm:px-3 py-1.5">
+            <div class="relative w-full max-w-[580px] mx-auto" style="aspect-ratio: 600 / 382;">
+              ${buildHowItLooksAnatomyStageSVG(condConfig, activePage, selVaginaType, activeOuterHex, activeShadeHex, [])}
+            </div>
           </div>
-        </div>
-      `;
+        `
+        : `
+          <div class="w-full flex-1 flex items-center justify-center px-1 sm:px-2 py-0">
+            <div class="relative w-full max-w-[560px] mx-auto" style="aspect-ratio: 100 / 66;">
+              ${buildHowItLooksAnatomyStageSVG(condConfig, activePage, selVaginaType, activeOuterHex, activeShadeHex, combinedSigns)}
+              ${calloutBoxesHtml}
+            </div>
+          </div>
+        `;
 
       // 4. Bottom Ombre Palette Navigation Bar (3 Tabs for Genital Herpes: VAGINA | LIPS | MALE ANATOMY, with a crisp white rim around the chosen tab!)
       const bottomTabsHtml = pages.map((p, idx) => {
@@ -17768,6 +18232,19 @@
       }
       add('Normal');
       add('Dark Tea');
+      add('blueberry');
+      add('grape');
+      add('banana');
+      add('lemon');
+      add('kiwi fruit');
+      add('apple');
+      add('orange');
+      add('melon');
+      add('How your cervix opens in centimeters across, using fruit.');
+      add('Onset of Contractions: 1 to 2 cm');
+      add('Early Labor: 0 to 6 cm');
+      add('Active Labor: 6 to 8 cm');
+      add('Pushing: 10 cm (Full Dilation)');
       add('Fertilized Egg Implanted');
       add('in Fallopian Tube');
       add('Dangerous stretching of tube');

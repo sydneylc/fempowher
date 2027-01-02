@@ -381,6 +381,9 @@
         display: none !important;
       }
     }
+    [dir="rtl"] .text-left {
+      text-align: right;
+    }
   </style>
 </head>
 <body class="bg-white text-[var(--foreground,#2b2235)] antialiased p-4 md:p-6">
@@ -8535,6 +8538,7 @@
     let myBodyTranslatedMap = {};
     const myBodyOnDemandPendingSet = new Set();
     let myBodyOnDemandTimer = null;
+    let myBodyOnDemandInFlight = false;
 
     function resolveMyBodyTranslateTarget(code) {
       const c = String(code || 'en').toLowerCase().trim();
@@ -8551,6 +8555,7 @@
 
     function flushMyBodyOnDemandTranslations() {
       myBodyOnDemandTimer = null;
+      if (myBodyOnDemandInFlight) return;
       if (!currentMyBodyLangCode || currentMyBodyLangCode === 'en') {
         myBodyOnDemandPendingSet.clear();
         return;
@@ -8560,17 +8565,42 @@
         myBodyOnDemandPendingSet.clear();
         return;
       }
-      const batch = Array.from(myBodyOnDemandPendingSet).filter((p) => !myBodyTranslatedMap[p]).slice(0, 12);
+      const pending = Array.from(myBodyOnDemandPendingSet).filter((p) => !myBodyTranslatedMap[p]);
+      if (!pending.length) {
+        myBodyOnDemandPendingSet.clear();
+        return;
+      }
+      const batch = [];
+      let curLen = 0;
+      for (const p of pending) {
+        if (batch.length >= 14 || (curLen + p.length > 1050 && batch.length > 0)) break;
+        batch.push(p);
+        curLen += p.length + 1;
+      }
       batch.forEach((p) => myBodyOnDemandPendingSet.delete(p));
       if (!batch.length) return;
 
       const reqLang = currentMyBodyLangCode;
+      myBodyOnDemandInFlight = true;
+      const finishAndContinue = (delayMs) => {
+        myBodyOnDemandInFlight = false;
+        if (reqLang === currentMyBodyLangCode && myBodyOnDemandPendingSet.size > 0 && !myBodyOnDemandTimer) {
+          myBodyOnDemandTimer = setTimeout(flushMyBodyOnDemandTranslations, delayMs);
+        }
+      };
+
       fetch(
         `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=${encodeURIComponent(tlTarget)}&dt=t&q=${encodeURIComponent(batch.join('\n'))}`
       )
-        .then((r) => r.json())
+        .then((r) => {
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          return r.json();
+        })
         .then((data) => {
-          if (reqLang !== currentMyBodyLangCode || !data || !Array.isArray(data[0])) return;
+          if (reqLang !== currentMyBodyLangCode || !data || !Array.isArray(data[0])) {
+            finishAndContinue(200);
+            return;
+          }
           const lines = data[0].map((seg) => seg[0] || '').join('').split('\n');
           let changed = false;
           batch.forEach((orig, idx) => {
@@ -8581,12 +8611,15 @@
           });
           if (changed) {
             try {
-              localStorage.setItem(`fempowher_mybody_full_i18n_v406_${reqLang}`, JSON.stringify(myBodyTranslatedMap));
+              localStorage.setItem(`fempowher_mybody_full_i18n_v513_${reqLang}`, JSON.stringify(myBodyTranslatedMap));
             } catch (e) {}
             if (typeof refreshAllMyBodyTranslatedUI === 'function') refreshAllMyBodyTranslatedUI();
           }
+          finishAndContinue(140);
         })
-        .catch(() => {});
+        .catch(() => {
+          finishAndContinue(500);
+        });
     }
 
     function trMyBodyPhrase(phrase) {
@@ -15936,6 +15969,19 @@
         readout.textContent = `${trMyBodyPhrase('My Body at')} ${ageInfo.age}`;
       }
 
+      const condSearchInput = document.getElementById('cond-proc-search-input');
+      if (condSearchInput) {
+        condSearchInput.placeholder = trMyBodyPhrase(
+          'Search any exam, procedure, surgery, or condition (e.g., Hysterectomy, Pap Smear, Colposcopy, Fibroids)...'
+        );
+      }
+
+      const isRtlLang = /^(ar|fa|prs|ps|ur|he|sd|ug|yi|bal|ckb)\b/i.test(currentMyBodyLangCode || '');
+      const natWrapper = document.getElementById('NaturalCyclesSplitPanelWrapper1');
+      if (natWrapper) natWrapper.setAttribute('dir', isRtlLang ? 'rtl' : 'ltr');
+      const condWrapper = document.getElementById('ConditionsProceduresSplitPanelWrapper1');
+      if (condWrapper) condWrapper.setAttribute('dir', isRtlLang ? 'rtl' : 'ltr');
+
       syncMyBodyUsernameButtonLabel();
     }
 
@@ -15950,6 +15996,9 @@
       renderAgeCarouselColumns();
       if (typeof renderNaturalCyclesSplitPanel === 'function') {
         renderNaturalCyclesSplitPanel();
+      }
+      if (typeof renderConditionsProceduresSplitPanel === 'function') {
+        renderConditionsProceduresSplitPanel();
       }
       if (typeof syncIudTypeSelectorPanelUI === 'function') {
         syncIudTypeSelectorPanelUI();
@@ -16293,6 +16342,57 @@
         }
       }
 
+      if (typeof CONDITIONS_PROCEDURES_CATALOG !== 'undefined' && CONDITIONS_PROCEDURES_CATALOG) {
+        add('Conditions & Procedures');
+        add('Exams, Procedures, & Surgeries');
+        add('Conditions + Diseases');
+        add('Procedure');
+        add('Condition');
+        add('Related Procedure');
+        add('Search Results');
+        add('No matching exams, procedures, or conditions found. Try another term.');
+        add('Interactive anatomy map view for this topic is coming soon.');
+        add('Search any exam, procedure, surgery, or condition (e.g., Hysterectomy, Pap Smear, Colposcopy, Fibroids)...');
+        for (const tabTopics of [
+          CONDITIONS_PROCEDURES_CATALOG.procedures || [],
+          CONDITIONS_PROCEDURES_CATALOG.conditions || []
+        ]) {
+          for (const tp of tabTopics) {
+            add(tp.label);
+            add(tp.subtitle);
+            for (const sec of tp.sections || []) {
+              add(sec.title);
+              for (const it of sec.items || []) {
+                add(it.title);
+                add(it.desc);
+                add(it.ageBadge);
+                if (it.relatedBrother) {
+                  add(it.relatedBrother.badge);
+                  add(it.relatedBrother.label);
+                }
+                for (const sub of it.subItems || []) {
+                  add(sub.title);
+                  add(sub.desc);
+                }
+              }
+            }
+            for (const it of tp.items || []) {
+              add(it.title);
+              add(it.desc);
+              add(it.ageBadge);
+              if (it.relatedBrother) {
+                add(it.relatedBrother.badge);
+                add(it.relatedBrother.label);
+              }
+              for (const sub of it.subItems || []) {
+                add(sub.title);
+                add(sub.desc);
+              }
+            }
+          }
+        }
+      }
+
       for (const cfg of Object.values(PARENT_CATEGORY_CONFIG)) {
         add(cfg.label);
         add(cfg.note);
@@ -16340,7 +16440,12 @@
       const code = String(langCode || 'en').toLowerCase().trim();
       const baseLang = code.split('-')[0];
       currentMyBodyLangCode = code;
-      const reqId = ++myBodyLangFetchReqId;
+      ++myBodyLangFetchReqId;
+      myBodyOnDemandPendingSet.clear();
+      if (myBodyOnDemandTimer) {
+        clearTimeout(myBodyOnDemandTimer);
+        myBodyOnDemandTimer = null;
+      }
 
       if (!code || code === 'en') {
         myBodyTranslatedMap = {};
@@ -16366,58 +16471,15 @@
       } catch (e) {}
 
       myBodyTranslatedMap = loadedMap;
+      // Rendering the currently visible UI queues only the visible phrases into the polite sequential
+      // on-demand translator (1 request at a time, cached in localStorage) — avoiding burst HTTP 429s!
       refreshAllMyBodyTranslatedUI();
 
       if (tlTarget === 'en') return;
-
-      const allPhrases = collectAllMyBodyTranslatablePhrases();
-      const missingPhrases = allPhrases.filter((p) => !myBodyTranslatedMap[p]);
-      if (missingPhrases.length === 0) return;
-
-      // Chunk missing phrases into small batches (<= 10 phrases and <= 700 chars per batch)
-      // so translate.googleapis.com GET URLs never exceed length limits or fail with HTTP 400/414!
-      const batches = [];
-      let curBatch = [];
-      let curLen = 0;
-      for (const phrase of missingPhrases) {
-        if (curBatch.length >= 10 || (curLen + phrase.length > 680 && curBatch.length > 0)) {
-          batches.push(curBatch);
-          curBatch = [];
-          curLen = 0;
-        }
-        curBatch.push(phrase);
-        curLen += phrase.length + 1;
+      if (myBodyOnDemandPendingSet.size > 0 && !myBodyOnDemandInFlight) {
+        if (myBodyOnDemandTimer) clearTimeout(myBodyOnDemandTimer);
+        myBodyOnDemandTimer = setTimeout(flushMyBodyOnDemandTranslations, 60);
       }
-      if (curBatch.length > 0) batches.push(curBatch);
-
-      Promise.all(
-        batches.map((batch) =>
-          fetch(
-            `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=${encodeURIComponent(
-              tlTarget
-            )}&dt=t&q=${encodeURIComponent(batch.join('\n'))}`
-          )
-            .then((r) => r.json())
-            .then((data) => {
-              if (reqId !== myBodyLangFetchReqId) return;
-              if (!data || !Array.isArray(data[0])) return;
-              const fullTranslated = data[0].map((seg) => seg[0] || '').join('');
-              const lines = fullTranslated.split('\n');
-              batch.forEach((orig, idx) => {
-                if (lines[idx] && lines[idx].trim()) {
-                  myBodyTranslatedMap[orig] = lines[idx].trim();
-                }
-              });
-            })
-            .catch(() => {})
-        )
-      ).then(() => {
-        if (reqId !== myBodyLangFetchReqId) return;
-        try {
-          localStorage.setItem(cacheKey, JSON.stringify(myBodyTranslatedMap));
-        } catch (e) {}
-        refreshAllMyBodyTranslatedUI();
-      });
     }
     window.applyMyBodyLanguage = applyMyBodyLanguage;
 

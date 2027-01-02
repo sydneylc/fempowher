@@ -6470,11 +6470,11 @@
           }
         }
 
-        // Visual shiny fluid sheen overlay, rupture burst, emptying stream, and slower continuous leaking during WaterBreakingVideo!
+        // Visual shiny fluid sheen overlay, rupture burst, emptying stream through canal, and slower leak inside canal during WaterBreakingVideo!
         if (isWaterBreakingVisual) {
           const ruptureY = Math.max(cervTopY - 2, sacCenterY + sacRy * 0.88);
           const streamStartY = ruptureY - 4;
-          const streamEndY = 362;
+          const streamEndY = 310;
           const streamLen = streamEndY - streamStartY;
 
           // 1) Translucent shiny glossy water glaze curving IN FRONT of the baby so you clearly see the baby surrounded by fluid!
@@ -6777,6 +6777,140 @@
       `;
       const introMarkup = highlighterGroup('vaginal_opening', introitusPath, { strokeW: 2.8, whiteMix: 0.80 });
       html += `<g class="organ-btn ${selectedOrgan === 'vaginal_opening' ? 'selected-organ' : ''}" data-organ="vaginal_opening" onclick="selectOrgan('vaginal_opening', event)" transform="${organTransformAttr('vaginal_opening', 0, voY)}">${introMarkup}</g>`;
+
+      // 12B. WATER BREAKING OUTFLOW DIRECTLY OUT OF VAGINAL OPENING (voY = 382 -> y = 472):
+      // - During Phase 3 (Fluid Emptying): rushing / gushing mini-waterfall fanning out of the vaginal opening with animated white water streaks & splash mist!
+      // - During Phase 4 (Slower Leaking): subsides cleanly into a thin, slow, steady trickle of individual glossy teardrops!
+      if (isWaterBreakingVisual) {
+        const wfTopY = voY - 2;
+        const wfBotY = 470;
+        const wfSpan = wfBotY - wfTopY;
+        let wfMarkup = '';
+
+        // Phase 3: Rushing / Gushing Mini-Waterfall Out of Vaginal Opening
+        if (wbGushIntensity > 0.03) {
+          const wfReach = isWaterBreakingVideoActive
+            ? Math.min(1.0, Math.max(0.12, (wbP - 0.28) / 0.14))
+            : 0.95;
+          const curBotY = wfTopY + wfSpan * wfReach;
+          const gushAmt = Math.min(1.0, wbGushIntensity);
+          const topHalfW = 7 + gushAmt * 6;
+          const botHalfW = 12 + gushAmt * 20 * wfReach;
+          const sway = Math.sin(wbP * Math.PI * 24) * 3.0;
+          const wfMidY = (wfTopY + curBotY) * 0.5;
+
+          wfMarkup += `
+            <g pointer-events="none" opacity="${Math.min(0.96, gushAmt * 1.05).toFixed(2)}">
+              <defs>
+                <linearGradient id="wbWaterfallGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#E0F7FF" stop-opacity="0.95" />
+                  <stop offset="38%" stop-color="#7DD3FC" stop-opacity="0.90" />
+                  <stop offset="78%" stop-color="#38BDF8" stop-opacity="0.82" />
+                  <stop offset="100%" stop-color="#BAE6FD" stop-opacity="0.35" />
+                </linearGradient>
+              </defs>
+              <!-- Outer fanning rushing mini-waterfall body emerging right out of the vaginal opening -->
+              <path
+                d="
+                  M ${(-topHalfW).toFixed(1)} ${wfTopY.toFixed(1)}
+                  Q 0 ${(wfTopY - 4).toFixed(1)} ${topHalfW.toFixed(1)} ${wfTopY.toFixed(1)}
+                  C ${(topHalfW + 5 + sway * 0.4).toFixed(1)} ${wfMidY.toFixed(1)}, ${(botHalfW + sway).toFixed(1)} ${(curBotY - 16).toFixed(1)}, ${(botHalfW + sway * 0.6).toFixed(1)} ${curBotY.toFixed(1)}
+                  Q ${(botHalfW * 0.45).toFixed(1)} ${(curBotY + 7).toFixed(1)} 0 ${(curBotY + 4).toFixed(1)}
+                  Q ${(-botHalfW * 0.45).toFixed(1)} ${(curBotY + 7).toFixed(1)} ${(-botHalfW + sway * 0.6).toFixed(1)} ${curBotY.toFixed(1)}
+                  C ${(-botHalfW + sway).toFixed(1)} ${(curBotY - 16).toFixed(1)}, ${(-topHalfW - 5 + sway * 0.4).toFixed(1)} ${wfMidY.toFixed(1)}, ${(-topHalfW).toFixed(1)} ${wfTopY.toFixed(1)} Z
+                "
+                fill="url(#wbWaterfallGrad)"
+                stroke="#0284C7"
+                stroke-width="2.0"
+                stroke-opacity="0.65"
+                stroke-linejoin="round"
+              />
+              <!-- Inner bright pearl-white gushing core ribbon -->
+              <path
+                d="
+                  M ${(-topHalfW * 0.55).toFixed(1)} ${(wfTopY + 2).toFixed(1)}
+                  L ${(topHalfW * 0.55).toFixed(1)} ${(wfTopY + 2).toFixed(1)}
+                  C ${(topHalfW * 0.8 + sway * 0.3).toFixed(1)} ${wfMidY.toFixed(1)}, ${(botHalfW * 0.58 + sway * 0.5).toFixed(1)} ${(curBotY - 10).toFixed(1)}, ${(botHalfW * 0.52).toFixed(1)} ${(curBotY - 2).toFixed(1)}
+                  Q 0 ${(curBotY + 3).toFixed(1)} ${(-botHalfW * 0.52).toFixed(1)} ${(curBotY - 2).toFixed(1)}
+                  C ${(-botHalfW * 0.58 + sway * 0.5).toFixed(1)} ${(curBotY - 10).toFixed(1)}, ${(-topHalfW * 0.8 + sway * 0.3).toFixed(1)} ${wfMidY.toFixed(1)}, ${(-topHalfW * 0.55).toFixed(1)} ${(wfTopY + 2).toFixed(1)} Z
+                "
+                fill="#FFFFFF"
+                fill-opacity="0.48"
+              />
+          `;
+          // 5 rapid rushing waterfall foam streaks cascading downward!
+          const streakOffsets = [-0.62, -0.30, 0.0, 0.30, 0.62];
+          for (let k = 0; k < streakOffsets.length; k++) {
+            const sp = ((wbP * 8.5) + k * 0.21) % 1.0;
+            const sy0 = wfTopY + sp * Math.max(12, curBotY - wfTopY - 18);
+            const sy1 = Math.min(curBotY, sy0 + 18 + (k % 2) * 8);
+            const frac0 = (sy0 - wfTopY) / Math.max(1, wfSpan);
+            const frac1 = (sy1 - wfTopY) / Math.max(1, wfSpan);
+            const sx0 = streakOffsets[k] * (topHalfW + (botHalfW - topHalfW) * frac0);
+            const sx1 = streakOffsets[k] * (topHalfW + (botHalfW - topHalfW) * frac1);
+            const sAl = Math.sin(sp * Math.PI) * 0.92;
+            wfMarkup += `<line x1="${sx0.toFixed(1)}" y1="${sy0.toFixed(1)}" x2="${sx1.toFixed(1)}" y2="${sy1.toFixed(1)}" stroke="#FFFFFF" stroke-width="${(k === 2 ? 3.0 : 2.2).toFixed(1)}" stroke-linecap="round" opacity="${sAl.toFixed(2)}" />`;
+          }
+          // Foaming splash cloud + arcing spray droplets at the bottom of the mini-waterfall!
+          if (wfReach > 0.55) {
+            const splashAl = Math.min(1, (wfReach - 0.55) / 0.35) * gushAmt;
+            const puffR = 7 + Math.sin(wbP * Math.PI * 28) * 1.8;
+            wfMarkup += `
+              <g opacity="${(splashAl * 0.90).toFixed(2)}">
+                <ellipse cx="0" cy="${(curBotY - 1).toFixed(1)}" rx="${(botHalfW * 0.95).toFixed(1)}" ry="${(puffR * 0.85).toFixed(1)}" fill="#E0F7FF" fill-opacity="0.72" stroke="#38BDF8" stroke-width="1.6" />
+                <ellipse cx="${(-botHalfW * 0.55).toFixed(1)}" cy="${(curBotY - 3).toFixed(1)}" rx="${(puffR * 1.2).toFixed(1)}" ry="${(puffR * 0.72).toFixed(1)}" fill="#FFFFFF" fill-opacity="0.86" />
+                <ellipse cx="${(botHalfW * 0.55).toFixed(1)}" cy="${(curBotY - 3).toFixed(1)}" rx="${(puffR * 1.2).toFixed(1)}" ry="${(puffR * 0.72).toFixed(1)}" fill="#FFFFFF" fill-opacity="0.86" />
+                <ellipse cx="0" cy="${(curBotY - 4).toFixed(1)}" rx="${(puffR * 1.4).toFixed(1)}" ry="${(puffR * 0.8).toFixed(1)}" fill="#FFFFFF" fill-opacity="0.92" />
+              </g>
+            `;
+            for (let mIdx = 0; mIdx < 6; mIdx++) {
+              const mp = ((wbP * 6.5) + mIdx / 6) % 1.0;
+              const sideSign = mIdx % 2 === 0 ? -1 : 1;
+              const mx = sideSign * (botHalfW * 0.45 + mp * 24 + (mIdx % 3) * 4);
+              const my = curBotY - 8 - Math.sin(mp * Math.PI) * 14 + mp * 10;
+              const mr = 2.6 + (mIdx % 2) * 1.1;
+              wfMarkup += `<circle cx="${mx.toFixed(1)}" cy="${my.toFixed(1)}" r="${mr.toFixed(1)}" fill="#BAE6FD" stroke="#0284C7" stroke-width="1.1" opacity="${(Math.sin(mp * Math.PI) * splashAl).toFixed(2)}" />`;
+            }
+          }
+          wfMarkup += `</g>`;
+        }
+
+        // Phase 4: Slower Delicate Continuous Trickle Dripping Out of the Vaginal Opening
+        if (wbSlowLeakIntensity > 0.05) {
+          const leakSway = Math.sin(wbP * Math.PI * 5) * 1.6;
+          wfMarkup += `
+            <g pointer-events="none" opacity="${(wbSlowLeakIntensity * 0.94).toFixed(2)}">
+              <!-- Thin delicate glistening trickle emerging slowly from vaginal opening -->
+              <path
+                d="M 0 ${wfTopY.toFixed(1)} Q ${leakSway.toFixed(1)} ${((wfTopY + 455) * 0.5).toFixed(1)} 0 456"
+                fill="none" stroke="#7DD3FC" stroke-width="3.6" stroke-dasharray="7,8" stroke-linecap="round" stroke-opacity="0.78"
+              />
+              <path
+                d="M -0.8 ${wfTopY.toFixed(1)} Q ${(leakSway - 0.8).toFixed(1)} ${((wfTopY + 455) * 0.5).toFixed(1)} -0.8 456"
+                fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="7,8" stroke-linecap="round" stroke-opacity="0.92"
+              />
+          `;
+          // 3 calm, slow glossy teardrops forming at the vaginal opening & dripping slowly downward
+          for (let dIdx = 0; dIdx < 3; dIdx++) {
+            const dp = isWaterBreakingVideoActive
+              ? (((wbP - 0.68) * 1.65 + dIdx / 3 + 10) % 1.0)
+              : (0.18 + dIdx * 0.30);
+            const dy = wfTopY + 6 + dp * (wfSpan - 6);
+            const dx = Math.sin(dIdx * 2.2) * 3.0;
+            const dr = 4.4;
+            const dOp = Math.sin(dp * Math.PI) * 0.96;
+            wfMarkup += `
+              <g transform="translate(${dx.toFixed(1)}, ${dy.toFixed(1)})" opacity="${dOp.toFixed(2)}">
+                <path d="M 0 ${(-dr * 1.65).toFixed(1)} C ${(dr * 0.95).toFixed(1)} ${(-dr * 0.2).toFixed(1)}, ${dr.toFixed(1)} ${(dr * 0.9).toFixed(1)}, 0 ${(dr * 1.15).toFixed(1)} C ${(-dr).toFixed(1)} ${(dr * 0.9).toFixed(1)}, ${(-dr * 0.95).toFixed(1)} ${(-dr * 0.2).toFixed(1)}, 0 ${(-dr * 1.65).toFixed(1)} Z" fill="#BAE6FD" stroke="#0284C7" stroke-width="1.5" />
+                <circle cx="${(-dr * 0.28).toFixed(1)}" cy="${(dr * 0.1).toFixed(1)}" r="${(dr * 0.34).toFixed(1)}" fill="#FFFFFF" />
+              </g>
+            `;
+          }
+          wfMarkup += `</g>`;
+        }
+
+        html += wfMarkup;
+      }
 
       // -----------------------------------------------------------------------
       // 13. LIVE INTERACTIVE ANATOMY MAP VIDEO LAYER:

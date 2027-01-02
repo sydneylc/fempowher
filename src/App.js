@@ -973,6 +973,56 @@ export default function App() {
     return { cleanTitle: rawTitle, cleanPhone, cleanHotline };
   };
 
+  const splitEmergencyAndWomenHelpline = (rawHotline, fallbackRegionalEmerg) => {
+    const raw = String(rawHotline || '').trim();
+    const fallback = String(fallbackRegionalEmerg || '').trim();
+    if (!raw) {
+      return { emergencyVal: fallback, womenVal: '' };
+    }
+    // Split on bullet (•) or pipe (|) first, then on slash (/) outside parentheses
+    const tokens = [];
+    const primaryParts = raw.split(/\s*[•|]\s*/).map((s) => s.trim()).filter(Boolean);
+    for (const part of primaryParts) {
+      // Split on ' / ' only when outside parentheses
+      let depth = 0;
+      let buf = '';
+      for (let i = 0; i < part.length; i++) {
+        const ch = part[i];
+        if (ch === '(') depth++;
+        else if (ch === ')') depth = Math.max(0, depth - 1);
+        if (depth === 0 && part.slice(i, i + 3) === ' / ') {
+          if (buf.trim()) tokens.push(buf.trim());
+          buf = '';
+          i += 2;
+        } else {
+          buf += ch;
+        }
+      }
+      if (buf.trim()) tokens.push(buf.trim());
+    }
+
+    const womenRegex = /(women|woman|femme|frauen|violencia|g[eé]nero|domestic|abuse|\bgbv\b|\bdsva\b|safe|tlc-mama|kvinnofrid|krisesenter|ligue\s*180|dv\s*helpline|аннa|anna|ncav|\b181\b|\b1091\b|\b3919\b|\b116\s*016\b|\b016\b|\b15900\b|\b12338\b|1800\s*737\s*732|1-800-799|88788)/i;
+    const emergParts = [];
+    const womenParts = [];
+
+    for (let tok of tokens) {
+      if (womenRegex.test(tok)) {
+        // Strip redundant "(Women Helpline)" or "(Women's Helpline)" suffix so "Women Help Line: 181" stays sleek
+        const cleaned = tok.replace(/\s*\(\s*women(?:'s|’s)?\s+help\s*line\s*\)\s*$/i, '').trim();
+        womenParts.push(cleaned || tok);
+      } else {
+        // Strip redundant "(Emergency)" suffix so "Emergency Hotline: 108 / 112" stays sleek
+        const cleaned = tok.replace(/\s*\(\s*emergency\s*\)\s*$/i, '').trim();
+        emergParts.push(cleaned || tok);
+      }
+    }
+
+    // Re-check trailing "(Emergency)" or "(Women Helpline)" that may have been attached to the second number of a pair like "108 / 112 (Emergency)"
+    const emergencyVal = emergParts.join(' / ').trim() || (womenParts.length ? fallback : raw);
+    const womenVal = womenParts.join(' / ').trim();
+    return { emergencyVal, womenVal };
+  };
+
   const getHospitalMainTitleAndPertinentCenters = (c) => {
     const { cleanTitle, cleanPhone, cleanHotline } = getCleanClinicTitleAndPhone(c);
     const explicitCenters =
@@ -2721,37 +2771,66 @@ export default function App() {
                     ),
                     ` ${t.distanceAway})`
                   ),
-                  cleanPhone
-                    ? h(
+                  (() => {
+                    const { emergencyVal, womenVal } = splitEmergencyAndWomenHelpline(cleanHotline, regEmergNum);
+                    const emergDialMatch = String(emergencyVal || firstEmergDial).match(/[\d+][\d\s-]{1,}/);
+                    const emergDialHref = emergDialMatch ? emergDialMatch[0].replace(/[^\d+]/g, '') : firstEmergDial;
+                    const womenDialMatch = String(womenVal || '').match(/[\d+][\d\s-]{1,}/);
+                    const womenDialHref = womenDialMatch ? womenDialMatch[0].replace(/[^\d+]/g, '') : '';
+                    const cleanPhoneHref = cleanPhone ? cleanPhone.replace(/[^\d+]/g, '') : '';
+                    return h(
+                      'div',
+                      { className: 'space-y-0.5 pt-1' },
+                      h(
                         'div',
-                        { className: 'font-bold', style: { color: '#CF366C'} },
-                        h('bdi', null, cleanPhone),
-                        cleanHotline ? ` • ${t.hotlineLabel || 'Hotline:'} ` : '',
-                        cleanHotline && h('bdi', null, cleanHotline)
-                      )
-                    : h(
-                        'div',
-                        { className: 'space-y-0.5 pt-0.5' },
-                        h(
-                          'div',
-                          { className: 'font-bold', style: { color: '#7A1634' } },
-                          t.noPhoneNumberListed || 'No Phone Number Listed'
-                        ),
+                        { className: 'font-bold', style: { color: cleanPhone ? '#CF366C' : '#7A1634' } },
+                        h('span', { style: { color: '#7A1634' } }, `${t.contactLabel || 'Contact:'} `),
+                        cleanPhone
+                          ? h(
+                              'a',
+                              {
+                                href: `tel:${cleanPhoneHref}`,
+                                className: 'underline font-extrabold',
+                                style: { color: '#CF366C' }
+                              },
+                              h('bdi', null, cleanPhone)
+                            )
+                          : (t.noPhoneNumberListed || 'No Phone Number Listed')
+                      ),
+                      emergencyVal &&
                         h(
                           'div',
                           { className: 'font-bold', style: { color: '#CF366C' } },
-                          `${t.regionsEmergencyNumberLabel || "Region's Emergency Number:"} `,
+                          h('span', { style: { color: '#7A1634' } }, `${t.emergencyHotlineLabel || 'Emergency Hotline:'} `),
                           h(
                             'a',
                             {
-                              href: `tel:${firstEmergDial}`,
+                              href: `tel:${emergDialHref}`,
                               className: 'underline font-extrabold',
                               style: { color: '#E30B52' }
                             },
-                            h('bdi', null, regEmergNum)
+                            h('bdi', null, emergencyVal)
                           )
+                        ),
+                      womenVal &&
+                        h(
+                          'div',
+                          { className: 'font-bold', style: { color: '#CF366C' } },
+                          h('span', { style: { color: '#7A1634' } }, `${t.womenHelpLineLabel || 'Women Help Line:'} `),
+                          womenDialHref
+                            ? h(
+                                'a',
+                                {
+                                  href: `tel:${womenDialHref}`,
+                                  className: 'underline font-extrabold',
+                                  style: { color: '#CF366C' }
+                                },
+                                h('bdi', null, womenVal)
+                              )
+                            : h('bdi', null, womenVal)
                         )
-                      ),
+                    );
+                  })(),
                   selectedClinic.website &&
                     String(selectedClinic.website).trim() &&
                     h(
@@ -2895,13 +2974,15 @@ export default function App() {
                     if (tapMatch) {
                       mainPart = tapMatch[1].trim();
                       tapPart = localTapLine;
-                    } else if (!selectedClinic.directionsText?.[lang]) {
+                    } else {
                       tapPart = localTapLine;
                     }
                     const telMatch = mainPart.match(/^(.*?)\s*((?:Tel|Phone|Hotline)\s*:\s*.+)$/i);
                     if (telMatch) {
                       mainPart = telMatch[1].trim();
                       telPart = telMatch[2].trim().replace(/((?:Tel|Phone|Hotline):)\s+/gi, '$1\u00A0');
+                    } else if (cleanPhone) {
+                      telPart = `Tel:\u00A0${cleanPhone}.`;
                     }
                     if (/^Located (?:at|in)\s+/i.test(mainPart)) {
                       mainPart = mainPart.replace(/^Located (?:at|in)\s+/i, `${localLocPrefix} `);

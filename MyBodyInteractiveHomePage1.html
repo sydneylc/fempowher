@@ -10388,6 +10388,34 @@
         const ankleSneakerFill = '#F8FAFC';
         const flatShoeCol = activeClothId === 'long_plain_dress' ? '#3E2723' : '#1E1A24';
 
+        // Exact cubic Bezier x(y) evaluator so every short & 3/4 sleeve hugs the arm seamlessly across ALL 5 body types & 0-100% fullness!
+        const evalCubicAtY = (x0, y0, x1, y1, x2, y2, x3, y3, targetY) => {
+          let lo = 0;
+          let hi = 1;
+          for (let i = 0; i < 18; i++) {
+            const t = (lo + hi) * 0.5;
+            const mt = 1 - t;
+            const y = mt * mt * mt * y0 + 3 * mt * mt * t * y1 + 3 * mt * t * t * y2 + t * t * t * y3;
+            if ((y3 >= y0 && y < targetY) || (y3 < y0 && y > targetY)) lo = t;
+            else hi = t;
+          }
+          const t = (lo + hi) * 0.5;
+          const mt = 1 - t;
+          return mt * mt * mt * x0 + 3 * mt * mt * t * x1 + 3 * mt * t * t * x2 + t * t * t * x3;
+        };
+        const getArmOutAtY = (y) => evalCubicAtY(armOutTop, 104, armOutMid, 150, armOutWrist, 200, armOutWrist, 228, y);
+        const getArmInAtY = (y) => evalCubicAtY(armpitW, 116, armInTop, 146, armInMid, 190, armInWrist, 226, y);
+        const getShortSleeveGeom = (sleeveY, outerEase = 2.8, innerEase = 2.4) => {
+          const midY = (108 + sleeveY) * 0.5;
+          const inY = sleeveY + 2.5;
+          const outMidX = getArmOutAtY(midY) + outerEase;
+          const outX = getArmOutAtY(sleeveY) + outerEase;
+          const inX = Math.max(armpitW + 1.5, getArmInAtY(inY) - innerEase);
+          const inMidX = armpitW + (inX - armpitW) * 0.45;
+          const inMidY = 116 + (inY - 116) * 0.52;
+          return { sleeveY, inY, outMidX, outX, inX, inMidX, inMidY, midY };
+        };
+
         // Reusable bare arms (used by short-sleeve outfits: Shirt & Long Skirt, Sari, Athletic Outfit)
         const buildBareArmsMarkup = (shortSleeve) => {
           const leftArmSvg = `
@@ -10527,8 +10555,7 @@
           const shirtFill = '#DDD0F0';
           const skirtFill = '#B84A39';
           const skirtShade = '#8C3326';
-          const slOutX = (armOutTop + armOutMid) * 0.52 + 2;
-          const slInX = (armInTop + armInMid) * 0.48 - 1;
+          const sl = getShortSleeveGeom(138, 2.8, 2.5);
           outfitBodyMarkup = `
             ${buildShoesMarkup(false)}
             ${buildBareArmsMarkup(true)}
@@ -10549,21 +10576,23 @@
             <!-- Waistband & Flowing Skirt Pleat Lines -->
             <path d="M ${(-waistW - 1.5).toFixed(1)} 185 Q 0 190 ${(waistW + 1.5).toFixed(1)} 185" fill="none" stroke="${skirtShade}" stroke-width="2.2" />
             <path d="M ${(-waistW * 0.42).toFixed(1)} 194 L ${(-skirtBotW * 0.44).toFixed(1)} 382 M 0 194 L 0 384 M ${(waistW * 0.42).toFixed(1)} 194 L ${(skirtBotW * 0.44).toFixed(1)} 382" fill="none" stroke="${skirtShade}" stroke-width="1.6" stroke-linecap="round" opacity="0.65" />
-            <!-- Soft Lavender Short-Sleeve Shirt Tucked Into Skirt -->
+            <!-- Soft Lavender Short-Sleeve Shirt Tucked Into Skirt (Tailored Arm-Contour Sleeves) -->
             <path
               d="
                 M ${(-20 - wNorm * 2.5).toFixed(1)} 81
                 C -9 95, 9 95, ${(20 + wNorm * 2.5).toFixed(1)} 81
                 L ${(shoulderW - 6).toFixed(1)} 82
-                C ${(shoulderW + 2).toFixed(1)} 84, ${(armOutTop + 1).toFixed(1)} 92, ${slOutX.toFixed(1)} 138
-                L ${slInX.toFixed(1)} 141
-                C ${(armInTop + 1).toFixed(1)} 128, ${(armpitW).toFixed(1)} 118, ${(armpitW).toFixed(1)} 116
+                C ${(shoulderW + 2.5).toFixed(1)} 84, ${(armOutTop + 2.6).toFixed(1)} 93, ${(armOutTop + 2.8).toFixed(1)} 108
+                Q ${sl.outMidX.toFixed(1)} ${sl.midY.toFixed(1)} ${sl.outX.toFixed(1)} ${sl.sleeveY}
+                L ${sl.inX.toFixed(1)} ${sl.inY.toFixed(1)}
+                Q ${sl.inMidX.toFixed(1)} ${sl.inMidY.toFixed(1)} ${(armpitW).toFixed(1)} 116
                 C ${(armpitW + (waistW - armpitW) * 0.4).toFixed(1)} 138, ${(waistW + 1).toFixed(1)} 158, ${(waistW + 1.5).toFixed(1)} 178
                 Q 0 183 ${(-waistW - 1.5).toFixed(1)} 178
                 C ${(-waistW - 1).toFixed(1)} 158, ${(-(armpitW + (waistW - armpitW) * 0.4)).toFixed(1)} 138, ${(-armpitW).toFixed(1)} 116
-                C ${(-armpitW).toFixed(1)} 118, ${(-armInTop - 1).toFixed(1)} 128, ${(-slInX).toFixed(1)} 141
-                L ${(-slOutX).toFixed(1)} 138
-                C ${(-armOutTop - 1).toFixed(1)} 92, ${(-shoulderW - 2).toFixed(1)} 84, ${(-shoulderW + 6).toFixed(1)} 82 Z
+                Q ${(-sl.inMidX).toFixed(1)} ${sl.inMidY.toFixed(1)} ${(-sl.inX).toFixed(1)} ${sl.inY.toFixed(1)}
+                L ${(-sl.outX).toFixed(1)} ${sl.sleeveY}
+                Q ${(-sl.outMidX).toFixed(1)} ${sl.midY.toFixed(1)} ${(-armOutTop - 2.8).toFixed(1)} 108
+                C ${(-armOutTop - 2.6).toFixed(1)} 93, ${(-shoulderW - 2.5).toFixed(1)} 84, ${(-shoulderW + 6).toFixed(1)} 82 Z
               "
               fill="${shirtFill}"
               stroke="${strokeCol}"
@@ -10577,8 +10606,7 @@
           const sariFill = '#F59E0B';
           const sariBorder = '#C2185B';
           const sariGold = '#FDE047';
-          const slOutX = (armOutTop + armOutMid) * 0.50 + 2;
-          const slInX = (armInTop + armInMid) * 0.46 - 1;
+          const sl = getShortSleeveGeom(134, 2.5, 2.4);
           const sariBotW = Math.max(hipW + 8, kneeOutW + 18);
           outfitBodyMarkup = `
             ${buildShoesMarkup(false)}
@@ -10589,15 +10617,17 @@
                 M ${(-21 - wNorm * 2.5).toFixed(1)} 81
                 C -9 97, 9 97, ${(21 + wNorm * 2.5).toFixed(1)} 81
                 L ${(shoulderW - 6).toFixed(1)} 82
-                C ${(shoulderW + 2).toFixed(1)} 84, ${(armOutTop + 1).toFixed(1)} 92, ${slOutX.toFixed(1)} 134
-                L ${slInX.toFixed(1)} 137
-                C ${(armInTop + 1).toFixed(1)} 126, ${(armpitW).toFixed(1)} 118, ${(armpitW).toFixed(1)} 116
+                C ${(shoulderW + 2.5).toFixed(1)} 84, ${(armOutTop + 2.4).toFixed(1)} 93, ${(armOutTop + 2.6).toFixed(1)} 108
+                Q ${sl.outMidX.toFixed(1)} ${sl.midY.toFixed(1)} ${sl.outX.toFixed(1)} ${sl.sleeveY}
+                L ${sl.inX.toFixed(1)} ${sl.inY.toFixed(1)}
+                Q ${sl.inMidX.toFixed(1)} ${sl.inMidY.toFixed(1)} ${(armpitW).toFixed(1)} 116
                 C ${(armpitW + (waistW - armpitW) * 0.5).toFixed(1)} 138, ${(waistW + 0.5).toFixed(1)} 154, ${(waistW + 1).toFixed(1)} 172
                 Q 0 176 ${(-waistW - 1).toFixed(1)} 172
                 C ${(-waistW - 0.5).toFixed(1)} 154, ${(-(armpitW + (waistW - armpitW) * 0.5)).toFixed(1)} 138, ${(-armpitW).toFixed(1)} 116
-                C ${(-armpitW).toFixed(1)} 118, ${(-armInTop - 1).toFixed(1)} 126, ${(-slInX).toFixed(1)} 137
-                L ${(-slOutX).toFixed(1)} 134
-                C ${(-armOutTop - 1).toFixed(1)} 92, ${(-shoulderW - 2).toFixed(1)} 84, ${(-shoulderW + 6).toFixed(1)} 82 Z
+                Q ${(-sl.inMidX).toFixed(1)} ${sl.inMidY.toFixed(1)} ${(-sl.inX).toFixed(1)} ${sl.inY.toFixed(1)}
+                L ${(-sl.outX).toFixed(1)} ${sl.sleeveY}
+                Q ${(-sl.outMidX).toFixed(1)} ${sl.midY.toFixed(1)} ${(-armOutTop - 2.6).toFixed(1)} 108
+                C ${(-armOutTop - 2.4).toFixed(1)} 93, ${(-shoulderW - 2.5).toFixed(1)} 84, ${(-shoulderW + 6).toFixed(1)} 82 Z
               "
               fill="${choliFill}"
               stroke="${strokeCol}"
@@ -10662,8 +10692,8 @@
           const dupattaFill = '#1F8A70';
           const goldTrim = '#FDE047';
           const tunicBotW = Math.max(hipW + 5, midThighW + 8);
-          const sleeve34OutX = (armOutMid + armOutWrist) * 0.5;
-          const sleeve34InX = (armInMid + armInWrist) * 0.5;
+          const sleeve34OutX = getArmOutAtY(196);
+          const sleeve34InX = getArmInAtY(198);
           const salwarKneeOut = kneeOutW + 14.0;
           const salwarCalfOut = calfOutW + 17.5;
           const salwarHemOut = Math.max(calfOutW + 20.0, ankleOutW + 22.5);
@@ -10703,19 +10733,19 @@
                 M ${(-20 - wNorm * 2.5).toFixed(1)} 81
                 C -9 97, 9 97, ${(20 + wNorm * 2.5).toFixed(1)} 81
                 L ${(shoulderW - 6).toFixed(1)} 82
-                C ${(shoulderW + 2).toFixed(1)} 84, ${(armOutTop).toFixed(1)} 92, ${(armOutTop + 2).toFixed(1)} 110
-                C ${(armOutMid).toFixed(1)} 148, ${(sleeve34OutX + 1).toFixed(1)} 178, ${(sleeve34OutX + 2).toFixed(1)} 198
-                L ${(sleeve34InX - 1).toFixed(1)} 200
-                C ${(armInTop + 2).toFixed(1)} 150, ${(armpitW).toFixed(1)} 122, ${(armpitW).toFixed(1)} 116
+                C ${(shoulderW + 2).toFixed(1)} 84, ${(armOutTop + 2).toFixed(1)} 92, ${(armOutTop + 2.5).toFixed(1)} 110
+                C ${(armOutMid + 1.5).toFixed(1)} 148, ${(sleeve34OutX + 1.5).toFixed(1)} 178, ${(sleeve34OutX + 2.5).toFixed(1)} 198
+                L ${(sleeve34InX - 2.0).toFixed(1)} 200
+                C ${(armInMid - 1.5).toFixed(1)} 180, ${(armInTop - 1.0).toFixed(1)} 146, ${(armpitW).toFixed(1)} 116
                 C ${(armpitW + (waistW - armpitW) * 0.35).toFixed(1)} 138, ${(waistW + 1).toFixed(1)} 156, ${(waistW + 2).toFixed(1)} 174
                 C ${(hipW + 3).toFixed(1)} 214, ${(tunicBotW).toFixed(1)} 258, ${(tunicBotW + 1).toFixed(1)} 298
                 L ${(-tunicBotW - 1).toFixed(1)} 298
                 C ${(-tunicBotW).toFixed(1)} 258, ${(-hipW - 3).toFixed(1)} 214, ${(-waistW - 2).toFixed(1)} 174
                 C ${(-waistW - 1).toFixed(1)} 156, ${(-(armpitW + (waistW - armpitW) * 0.35)).toFixed(1)} 138, ${(-armpitW).toFixed(1)} 116
-                C ${(-armpitW).toFixed(1)} 122, ${(-armInTop - 2).toFixed(1)} 150, ${(-sleeve34InX + 1).toFixed(1)} 200
-                L ${(-sleeve34OutX - 2).toFixed(1)} 198
-                C ${(-sleeve34OutX - 1).toFixed(1)} 178, ${(-armOutMid).toFixed(1)} 148, ${(-armOutTop - 2).toFixed(1)} 110
-                C ${(-armOutTop).toFixed(1)} 92, ${(-shoulderW - 2).toFixed(1)} 84, ${(-shoulderW + 6).toFixed(1)} 82 Z
+                C ${(-armInTop + 1.0).toFixed(1)} 146, ${(-armInMid + 1.5).toFixed(1)} 180, ${(-sleeve34InX + 2.0).toFixed(1)} 200
+                L ${(-sleeve34OutX - 2.5).toFixed(1)} 198
+                C ${(-sleeve34OutX - 1.5).toFixed(1)} 178, ${(-armOutMid - 1.5).toFixed(1)} 148, ${(-armOutTop - 2.5).toFixed(1)} 110
+                C ${(-armOutTop - 2).toFixed(1)} 92, ${(-shoulderW - 2).toFixed(1)} 84, ${(-shoulderW + 6).toFixed(1)} 82 Z
               "
               fill="${kameezFill}"
               stroke="${strokeCol}"
@@ -10748,8 +10778,7 @@
           const teeFill = '#9CA3AF';
           const teeCollar = '#6B7280';
           const trackFill = '#181A20';
-          const slOutX = (armOutTop + armOutMid) * 0.52 + 2.5;
-          const slInX = (armInTop + armInMid) * 0.48 - 1;
+          const sl = getShortSleeveGeom(140, 3.0, 2.6);
           const looseKnee = kneeOutW + 11.0;
           const looseCalf = calfOutW + 15.5;
           const looseAnkle = Math.max(calfOutW + 19.0, ankleOutW + 22.0);
@@ -10789,21 +10818,23 @@
               d="M ${(hipW + 0.5).toFixed(1)} 208 C ${(hipW + 1.5).toFixed(1)} 245, ${(midThighW + 3.0).toFixed(1)} 290, ${(looseKnee - 4.5).toFixed(1)} 328 C ${(looseCalf - 4.5).toFixed(1)} 356, ${(looseAnkle - 4.5).toFixed(1)} 380, ${(looseAnkle - 4.5).toFixed(1)} 392"
               fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"
             />
-            <!-- Relaxed Heather-Gray Short-Sleeve Workout T-Shirt (Full Coverage Over Waist & Upper Hips) -->
+            <!-- Relaxed Heather-Gray Short-Sleeve Workout T-Shirt (Full Coverage Over Waist & Upper Hips, Tailored Arm-Contour Sleeves) -->
             <path
               d="
                 M ${(-19 - wNorm * 2.5).toFixed(1)} 81
                 C -9 93, 9 93, ${(19 + wNorm * 2.5).toFixed(1)} 81
                 L ${(shoulderW - 5).toFixed(1)} 82
-                C ${(shoulderW + 3).toFixed(1)} 84, ${(armOutTop + 2).toFixed(1)} 92, ${slOutX.toFixed(1)} 140
-                L ${slInX.toFixed(1)} 143
-                C ${(armInTop + 1).toFixed(1)} 128, ${(armpitW).toFixed(1)} 118, ${(armpitW).toFixed(1)} 116
+                C ${(shoulderW + 3).toFixed(1)} 84, ${(armOutTop + 2.8).toFixed(1)} 93, ${(armOutTop + 3.0).toFixed(1)} 108
+                Q ${sl.outMidX.toFixed(1)} ${sl.midY.toFixed(1)} ${sl.outX.toFixed(1)} ${sl.sleeveY}
+                L ${sl.inX.toFixed(1)} ${sl.inY.toFixed(1)}
+                Q ${sl.inMidX.toFixed(1)} ${sl.inMidY.toFixed(1)} ${(armpitW).toFixed(1)} 116
                 C ${(armpitW + (waistW - armpitW) * 0.35 + 2).toFixed(1)} 138, ${(waistW + 2.5).toFixed(1)} 160, ${(hemW + 2).toFixed(1)} ${(hemSideY + 3).toFixed(1)}
                 Q 0 ${(hemCenterY + 6).toFixed(1)} ${(-hemW - 2).toFixed(1)} ${(hemSideY + 3).toFixed(1)}
                 C ${(-waistW - 2.5).toFixed(1)} 160, ${(-(armpitW + (waistW - armpitW) * 0.35 + 2)).toFixed(1)} 138, ${(-armpitW).toFixed(1)} 116
-                C ${(-armpitW).toFixed(1)} 118, ${(-armInTop - 1).toFixed(1)} 128, ${(-slInX).toFixed(1)} 143
-                L ${(-slOutX).toFixed(1)} 140
-                C ${(-armOutTop - 2).toFixed(1)} 92, ${(-shoulderW - 3).toFixed(1)} 84, ${(-shoulderW + 5).toFixed(1)} 82 Z
+                Q ${(-sl.inMidX).toFixed(1)} ${sl.inMidY.toFixed(1)} ${(-sl.inX).toFixed(1)} ${sl.inY.toFixed(1)}
+                L ${(-sl.outX).toFixed(1)} ${sl.sleeveY}
+                Q ${(-sl.outMidX).toFixed(1)} ${sl.midY.toFixed(1)} ${(-armOutTop - 3.0).toFixed(1)} 108
+                C ${(-armOutTop - 2.8).toFixed(1)} 93, ${(-shoulderW - 3).toFixed(1)} 84, ${(-shoulderW + 5).toFixed(1)} 82 Z
               "
               fill="${teeFill}"
               stroke="${strokeCol}"

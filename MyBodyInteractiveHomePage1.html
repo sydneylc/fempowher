@@ -9742,14 +9742,19 @@
       } else if (activeHeadwear === 'hijab') {
         const hjCol = '#6B2145';
         const hjShade = '#4A122E';
-        const hjOut = headRx + 11;
+        const hjOut = headRx + 13.5;
+        // True elliptical face cutout (~94% of natural head width & hairline-to-chin height, zero hair exposed!)
+        const hjFaceRx = headRx - 1.6;
+        const hjFaceTopY = topY + 5.2;
+        const hjFaceBotY = botY - 1.0;
+        const hjFaceRy = (hjFaceBotY - hjFaceTopY) / 2;
         backSvg = `
           <path
             d="
-              M 0 ${(topY - 7).toFixed(1)}
-              C ${(hjOut + 5).toFixed(1)} ${(topY - 5).toFixed(1)}, ${(hjOut + 8).toFixed(1)} 42, ${(hjOut + 6).toFixed(1)} 82
-              L ${(-hjOut - 6).toFixed(1)} 82
-              C ${(-hjOut - 8).toFixed(1)} 42, ${(-hjOut - 5).toFixed(1)} ${(topY - 5).toFixed(1)}, 0 ${(topY - 7).toFixed(1)}
+              M 0 ${(topY - 8).toFixed(1)}
+              C ${(hjOut + 6).toFixed(1)} ${(topY - 6).toFixed(1)}, ${(hjOut + 9).toFixed(1)} 42, ${(hjOut + 7).toFixed(1)} 82
+              L ${(-hjOut - 7).toFixed(1)} 82
+              C ${(-hjOut - 9).toFixed(1)} 42, ${(-hjOut - 6).toFixed(1)} ${(topY - 6).toFixed(1)}, 0 ${(topY - 8).toFixed(1)}
               Z
             "
             fill="${hjCol}"
@@ -9761,14 +9766,14 @@
         frontSvg = `
           <path
             d="
-              M 0 ${(topY - 7).toFixed(1)}
-              C ${(hjOut + 5).toFixed(1)} ${(topY - 5).toFixed(1)}, ${(hjOut + 8).toFixed(1)} 44, ${(hjOut + 9).toFixed(1)} 85
-              Q 0 107 ${(-hjOut - 9).toFixed(1)} 85
-              C ${(-hjOut - 8).toFixed(1)} 44, ${(-hjOut - 5).toFixed(1)} ${(topY - 5).toFixed(1)}, 0 ${(topY - 7).toFixed(1)}
+              M 0 ${(topY - 8).toFixed(1)}
+              C ${(hjOut + 6).toFixed(1)} ${(topY - 6).toFixed(1)}, ${(hjOut + 9).toFixed(1)} 44, ${(hjOut + 10).toFixed(1)} 86
+              Q 0 108 ${(-hjOut - 10).toFixed(1)} 86
+              C ${(-hjOut - 9).toFixed(1)} 44, ${(-hjOut - 6).toFixed(1)} ${(topY - 6).toFixed(1)}, 0 ${(topY - 8).toFixed(1)}
               Z
-              M 0 ${(topY + 5).toFixed(1)}
-              C ${(-headRx + 2).toFixed(1)} ${(topY + 5).toFixed(1)}, ${(-headRx + 2).toFixed(1)} ${(botY - 3).toFixed(1)}, 0 ${(botY - 2).toFixed(1)}
-              C ${(headRx - 2).toFixed(1)} ${(botY - 3).toFixed(1)}, ${(headRx - 2).toFixed(1)} ${(topY + 5).toFixed(1)}, 0 ${(topY + 5).toFixed(1)}
+              M 0 ${hjFaceTopY.toFixed(1)}
+              A ${hjFaceRx.toFixed(1)} ${hjFaceRy.toFixed(1)} 0 1 0 0 ${hjFaceBotY.toFixed(1)}
+              A ${hjFaceRx.toFixed(1)} ${hjFaceRy.toFixed(1)} 0 1 0 0 ${hjFaceTopY.toFixed(1)}
               Z
             "
             fill="${hjCol}"
@@ -9777,7 +9782,7 @@
             stroke-width="2.7"
             stroke-linejoin="round"
           />
-          <path d="M ${(-headRx - 2).toFixed(1)} ${(botY + 5).toFixed(1)} Q 0 ${(botY + 17).toFixed(1)} ${(headRx + 2).toFixed(1)} ${(botY + 5).toFixed(1)}" fill="none" stroke="${hjShade}" stroke-width="2.2" stroke-linecap="round" />
+          <path d="M ${(-headRx - 3).toFixed(1)} ${(botY + 6).toFixed(1)} Q 0 ${(botY + 18).toFixed(1)} ${(headRx + 3).toFixed(1)} ${(botY + 6).toFixed(1)}" fill="none" stroke="${hjShade}" stroke-width="2.2" stroke-linecap="round" />
         `;
       } else if (activeHeadwear === 'bindi') {
         // Traditional Red Sindoor Strip into Hairline Part + Red Circular Bindi layered cleanly over ANY hairstyle!
@@ -9941,14 +9946,22 @@
         const bsFill = '#B91C3B';
         const bsShade = '#881337';
         const bsTrim = '#FDE68A';
-        const bsW = headRx + 15;
+        const bsW = headRx + 17;
+        // True elliptical face cutout (~94% of natural head width & hairline-to-chin height, zero hair exposed!)
+        const bsFaceRx = headRx - 1.6;
+        const bsFaceTopY = topY + 4.8;
+        const bsFaceBotY = botY - 0.8;
+        const bsFaceRy = (bsFaceBotY - bsFaceTopY) / 2;
+        const bsFaceCy = (bsFaceTopY + bsFaceBotY) / 2;
+        const bsTrimRx = bsFaceRx + 2.8;
+        const bsTrimRy = bsFaceRy + 2.4;
         backSvg = `
           <path
             d="
-              M 0 ${(topY - 8).toFixed(1)}
-              C ${(headRx + 11).toFixed(1)} ${(topY - 4).toFixed(1)}, ${(bsW + 2).toFixed(1)} 36, ${(bsW + 3).toFixed(1)} 68
-              Q 0 88 ${(-bsW - 3).toFixed(1)} 68
-              C ${(-bsW - 2).toFixed(1)} 36, ${(-headRx - 11).toFixed(1)} ${(topY - 4).toFixed(1)}, 0 ${(topY - 8).toFixed(1)} Z
+              M 0 ${(topY - 9).toFixed(1)}
+              C ${(headRx + 13).toFixed(1)} ${(topY - 5).toFixed(1)}, ${(bsW + 2).toFixed(1)} 36, ${(bsW + 3).toFixed(1)} 69
+              Q 0 88 ${(-bsW - 3).toFixed(1)} 69
+              C ${(-bsW - 2).toFixed(1)} 36, ${(-headRx - 13).toFixed(1)} ${(topY - 5).toFixed(1)}, 0 ${(topY - 9).toFixed(1)} Z
             "
             fill="${bsFill}"
             stroke="${strokeCol}"
@@ -9957,18 +9970,18 @@
           />
         `;
         frontSvg = `
-          <!-- Triangular Babushka Head Scarf Framing the Blank Face Oval & Sweeping Under Chin -->
+          <!-- Triangular Babushka Head Scarf Framing the Full Natural Face Oval & Sweeping Under Chin -->
           <path
             d="
-              M 0 ${(topY - 8).toFixed(1)}
-              C ${(headRx + 11).toFixed(1)} ${(topY - 4).toFixed(1)}, ${(bsW + 2).toFixed(1)} 38, ${(bsW + 3).toFixed(1)} 68
-              C ${(headRx + 10).toFixed(1)} 75, 14 82, 0 82
-              C -14 82, ${(-headRx - 10).toFixed(1)} 75, ${(-bsW - 3).toFixed(1)} 68
-              C ${(-bsW - 2).toFixed(1)} 38, ${(-headRx - 11).toFixed(1)} ${(topY - 4).toFixed(1)}, 0 ${(topY - 8).toFixed(1)}
+              M 0 ${(topY - 9).toFixed(1)}
+              C ${(headRx + 13).toFixed(1)} ${(topY - 5).toFixed(1)}, ${(bsW + 2).toFixed(1)} 38, ${(bsW + 3).toFixed(1)} 69
+              C ${(headRx + 12).toFixed(1)} 76, 15 82, 0 82
+              C -15 82, ${(-headRx - 12).toFixed(1)} 76, ${(-bsW - 3).toFixed(1)} 69
+              C ${(-bsW - 2).toFixed(1)} 38, ${(-headRx - 13).toFixed(1)} ${(topY - 5).toFixed(1)}, 0 ${(topY - 9).toFixed(1)}
               Z
-              M 0 ${(topY + 4).toFixed(1)}
-              C ${(-headRx + 2).toFixed(1)} ${(topY + 5).toFixed(1)}, ${(-headRx + 1).toFixed(1)} ${(botY - 4).toFixed(1)}, 0 ${(botY - 1).toFixed(1)}
-              C ${(headRx - 1).toFixed(1)} ${(botY - 4).toFixed(1)}, ${(headRx - 2).toFixed(1)} ${(topY + 5).toFixed(1)}, 0 ${(topY + 4).toFixed(1)}
+              M 0 ${bsFaceTopY.toFixed(1)}
+              A ${bsFaceRx.toFixed(1)} ${bsFaceRy.toFixed(1)} 0 1 0 0 ${bsFaceBotY.toFixed(1)}
+              A ${bsFaceRx.toFixed(1)} ${bsFaceRy.toFixed(1)} 0 1 0 0 ${bsFaceTopY.toFixed(1)}
               Z
             "
             fill="${bsFill}"
@@ -9977,8 +9990,8 @@
             stroke-width="2.7"
             stroke-linejoin="round"
           />
-          <!-- Decorative Cream-Gold Babushka Forehead Border Trim -->
-          <path d="M ${(-headRx + 2).toFixed(1)} ${(cy - 2).toFixed(1)} C ${(-headRx + 1).toFixed(1)} ${(topY + 7).toFixed(1)}, ${(headRx - 1).toFixed(1)} ${(topY + 7).toFixed(1)}, ${(headRx - 2).toFixed(1)} ${(cy - 2).toFixed(1)}" fill="none" stroke="${bsTrim}" stroke-width="2.6" stroke-dasharray="3.5,2.5" stroke-linecap="round" />
+          <!-- Decorative Cream-Gold Babushka Forehead Border Trim Following the Full Face Oval -->
+          <path d="M ${(-bsTrimRx).toFixed(1)} ${bsFaceCy.toFixed(1)} A ${bsTrimRx.toFixed(1)} ${bsTrimRy.toFixed(1)} 0 0 1 ${bsTrimRx.toFixed(1)} ${bsFaceCy.toFixed(1)}" fill="none" stroke="${bsTrim}" stroke-width="2.5" stroke-dasharray="3.5,2.5" stroke-linecap="round" />
           <!-- Pointed Scarf Tails Hanging Below the Chin Knot -->
           <path d="M -3 80 L -17 112 L -3 104 L 0 84 Z" fill="${bsFill}" stroke="${strokeCol}" stroke-width="2.4" stroke-linejoin="round" />
           <path d="M 3 80 L 17 112 L 3 104 L 0 84 Z" fill="${bsFill}" stroke="${strokeCol}" stroke-width="2.4" stroke-linejoin="round" />
@@ -10074,7 +10087,7 @@
       const ink = '#141118';
       let overlay = '';
       if (hwId === 'hijab') {
-        overlay = `<path d="M 18 4 C 30 4, 31 20, 31 33 Q 18 36 5 33 C 5 20, 6 4, 18 4 Z M 18 11 C 13 11, 13 24, 18 24 C 23 24, 23 11, 18 11 Z" fill="#6B2145" fill-rule="evenodd" stroke="${ink}" stroke-width="1.7" />`;
+        overlay = `<path d="M 18 3.5 C 31 3.5, 32 20, 32 33 Q 18 36 4 33 C 4 20, 5 3.5, 18 3.5 Z M 18 9.8 A 7.2 8.2 0 1 0 18 26.2 A 7.2 8.2 0 1 0 18 9.8 Z" fill="#6B2145" fill-rule="evenodd" stroke="${ink}" stroke-width="1.65" />`;
       } else if (hwId === 'loose_scarf') {
         overlay = `
           <path d="M 18 4 C 30 4, 31 19, 30 34 L 25 34 L 25 18 C 24 10, 12 10, 11 18 L 11 34 L 6 34 C 5 19, 6 4, 18 4 Z" fill="#2A7B88" stroke="${ink}" stroke-width="1.6" stroke-linejoin="round" />
@@ -10090,9 +10103,9 @@
         `;
       } else if (hwId === 'head_scarf') {
         overlay = `
-          <path d="M 18 4 C 28 5, 31 18, 31 26 C 26 28, 22 29, 18 29 C 14 29, 10 28, 5 26 C 5 18, 8 5, 18 4 Z M 18 10 C 13 10, 13 24, 18 24 C 23 24, 23 10, 18 10 Z" fill="#B91C3B" fill-rule="evenodd" stroke="${ink}" stroke-width="1.6" stroke-linejoin="round" />
-          <path d="M 16 28 L 12 35 L 17 33 Z M 20 28 L 24 35 L 19 33 Z" fill="#B91C3B" stroke="${ink}" stroke-width="1.3" stroke-linejoin="round" />
-          <circle cx="18" cy="28" r="2.2" fill="#881337" stroke="${ink}" stroke-width="1.2" />
+          <path d="M 18 3.5 C 29 4.5, 32 18, 32 26.5 C 27 28.5, 22 29.5, 18 29.5 C 14 29.5, 9 28.5, 4 26.5 C 4 18, 7 4.5, 18 3.5 Z M 18 9.6 A 7.2 8.3 0 1 0 18 26.2 A 7.2 8.3 0 1 0 18 9.6 Z" fill="#B91C3B" fill-rule="evenodd" stroke="${ink}" stroke-width="1.6" stroke-linejoin="round" />
+          <path d="M 16 28.5 L 12 35.5 L 17 33.5 Z M 20 28.5 L 24 35.5 L 19 33.5 Z" fill="#B91C3B" stroke="${ink}" stroke-width="1.3" stroke-linejoin="round" />
+          <circle cx="18" cy="28.5" r="2.2" fill="#881337" stroke="${ink}" stroke-width="1.2" />
         `;
       } else if (hwId === 'headwrap') {
         overlay = `

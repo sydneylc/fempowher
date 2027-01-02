@@ -19093,7 +19093,20 @@
           subtitle: 'Complications During Labor & Delivery:',
           items: [
             { id: 'breech_birth', title: 'Breech Position', desc: 'Baby is positioned feet-first or bottom-first instead of head-down.', bg: '#FFE5EC', keywords: 'breech feet birth' },
-            { id: 'shoulder_dystocia', title: 'Shoulder Dystocia', desc: 'Baby’s shoulder becomes caught behind the pelvic bone during delivery.', bg: '#FFE5EC', keywords: 'shoulder stuck labor mcroberts suprapubic maneuver' },
+            {
+              id: 'shoulder_dystocia',
+              title: 'Shoulder Dystocia',
+              desc: 'Baby’s shoulder becomes caught behind the pelvic bone during delivery.',
+              bg: '#FFE5EC',
+              keywords: 'shoulder stuck labor mcroberts suprapubic maneuver',
+              relatedBrother: {
+                badge: 'Related Procedure',
+                label: 'Shoulder Dystocia Maneuvers',
+                targetTab: 'procedures',
+                targetTopicId: 'pregnancy_birth_procedures',
+                targetSubDropdownId: 'cond_shoulder_dystocia_maneuvers'
+              }
+            },
             { id: 'obstructed_labor', title: 'Obstructed / Prolonged Labor', desc: 'Slow or blocked labor progress through the birth canal.', bg: '#FFE5EC', keywords: 'prolonged labor obstructed' },
             { id: 'postpartum_hemorrhage', title: 'Postpartum Hemorrhage', desc: 'Heavy bleeding after childbirth requiring rapid medical care.', bg: '#FFE5EC', keywords: 'pph heavy bleeding after birth' },
             { id: 'still_birth', title: 'Stillbirth', desc: 'Loss of a baby at or after 20 weeks of pregnancy before or during delivery.', bg: '#FFFFFF', keywords: 'stillbirth loss delivery' }
@@ -19167,6 +19180,38 @@
       renderConditionsProceduresSplitPanel();
     }
     window.toggleCondProcInfoCard = toggleCondProcInfoCard;
+
+    function jumpToRelatedCondProcItem(targetTab, targetTopicId, targetSubDropdownId, ev) {
+      if (ev && typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      if (condProcSearchQuery) {
+        condProcSearchQuery = '';
+        const inp = document.getElementById('cond-proc-search-input');
+        if (inp) inp.value = '';
+        const clrBtn = document.getElementById('cond-proc-search-clear-btn');
+        if (clrBtn) clrBtn.classList.add('hidden');
+      }
+      activeCondProcModeTab = targetTab === 'conditions' ? 'conditions' : 'procedures';
+      if (!isCondProcSplitDrawerOpen) {
+        toggleConditionsProceduresSplitDrawerOpen(true);
+      }
+      const curList = openCondProcTopicIdsByTab[activeCondProcModeTab] || [];
+      if (targetTopicId && !curList.includes(targetTopicId)) {
+        openCondProcTopicIdsByTab[activeCondProcModeTab] = [...curList, targetTopicId];
+      }
+      if (targetSubDropdownId) {
+        openCondProcSubDropdowns[targetSubDropdownId] = true;
+      }
+      renderConditionsProceduresSplitPanel();
+      if (targetSubDropdownId) {
+        requestAnimationFrame(() => {
+          const targetEl = document.querySelector(`[data-cond-proc-card-id="${targetSubDropdownId}"]`);
+          if (targetEl && typeof targetEl.scrollIntoView === 'function') {
+            targetEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+        });
+      }
+    }
+    window.jumpToRelatedCondProcItem = jumpToRelatedCondProcItem;
 
     function handleCondProcSearchInput(val) {
       condProcSearchQuery = String(val || '');
@@ -19297,6 +19342,7 @@
 
           return `
             <div
+              data-cond-proc-card-id="${it.id}"
               onclick="toggleCondProcSubDropdown('${it.id}', event)"
               class="age-sketch-btn ${activeSubCount > 0 ? 'active-age-btn' : ''} p-2.5 text-left flex flex-col justify-start gap-1 cursor-pointer transition"
               style="background-color: ${activeSubCount > 0 ? '#FFF0F6' : (isSubOpen ? '#FFF9FC' : (it.bg || '#FFFFFF'))}; ${isSubOpen || activeSubCount > 0 ? 'border-color:#9F133A;' : ''} ${isSubOpen ? 'grid-column: 1 / -1;' : ''}"
@@ -19347,9 +19393,58 @@
 
         const isAct = activeIds.has(it.id);
         const hasVid = isVideoCapableButton(it);
+        const rb = it.relatedBrother;
+        const relatedBrotherHtml =
+          isAct && rb
+            ? `
+              <div class="w-full mt-1.5 pt-1.5 border-t border-[#9F133A]/25" onclick="event.stopPropagation()">
+                <button
+                  type="button"
+                  onclick="jumpToRelatedCondProcItem('${rb.targetTab}', '${rb.targetTopicId}', '${rb.targetSubDropdownId || ''}', event)"
+                  class="w-full px-2.5 py-1.5 rounded-lg bg-white hover:bg-[#FFF0F6] border-2 border-[#9F133A] text-left flex items-center justify-between gap-2 transition cursor-pointer shadow-2xs"
+                >
+                  <span class="flex flex-col leading-tight">
+                    <span class="text-[9px] font-extrabold uppercase tracking-wider text-[#9F133A]">${trMyBodyPhrase(rb.badge || 'Related Procedure')}</span>
+                    <span class="text-[11px] font-extrabold text-[#2B2235]">${trMyBodyPhrase(rb.label)}</span>
+                  </span>
+                  <span class="text-xs font-black text-[#9F133A] shrink-0">→</span>
+                </button>
+              </div>
+            `
+            : '';
+
+        if (rb) {
+          return `
+            <div
+              role="button"
+              tabindex="0"
+              data-cond-proc-card-id="${it.id}"
+              onclick="toggleAgeFilterById('${it.id}', event)"
+              onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleAgeFilterById('${it.id}', event);}"
+              class="age-sketch-btn ${isAct ? 'active-age-btn' : ''} p-2.5 text-left flex flex-col justify-start gap-1 cursor-pointer transition"
+              style="background-color: ${isAct ? '#FEACEC' : (it.bg || '#FFFFFF')};"
+            >
+              <div class="w-full flex items-start justify-between gap-1.5">
+                <span class="text-xs font-extrabold text-[#2B2235] leading-snug">
+                  ${trMyBodyPhrase(it.title)}${isAct ? ' ✓' : ''}
+                </span>
+                <span class="inline-flex items-center gap-1.5 shrink-0">
+                  ${it.ageBadge ? `<span class="px-1.5 py-0.5 rounded-full bg-white/90 border border-[#EBD6E3] text-[9px] font-extrabold text-[#9F133A] whitespace-nowrap">${trMyBodyPhrase(it.ageBadge)}</span>` : ''}
+                  ${extraMetaTag ? `<span class="px-1.5 py-0.5 rounded-full bg-[#FFF0F6] border border-[#FEACEC] text-[9px] font-extrabold text-[#9F133A] whitespace-nowrap">${extraMetaTag}</span>` : ''}
+                  ${hasVid ? renderMiniVideoPlayBadgeSVG(it.id) : ''}
+                  <span class="text-xs font-black text-[#9F133A] shrink-0">${isAct ? '✓' : '+'}</span>
+                </span>
+              </div>
+              ${it.desc ? `<span class="text-[10.5px] font-semibold text-[#7A1030] leading-snug">${trMyBodyPhrase(it.desc)}</span>` : ''}
+              ${relatedBrotherHtml}
+            </div>
+          `;
+        }
+
         return `
           <button
             type="button"
+            data-cond-proc-card-id="${it.id}"
             onclick="toggleAgeFilterById('${it.id}', event)"
             class="age-sketch-btn ${isAct ? 'active-age-btn' : ''} p-2.5 text-left flex flex-col justify-start gap-1 cursor-pointer transition"
             style="background-color: ${isAct ? '#FEACEC' : (it.bg || '#FFFFFF')};"

@@ -2954,9 +2954,9 @@
       water_breaking: {
         uterus:          { scaleX: 1.48, scaleY: 1.44, morph: 76,  dx: 0, dy: 12 },
         endometrium:     { scaleX: 1.48, scaleY: 1.44, morph: 72,  dx: 0, dy: 12 },
-        cervix:          { scaleX: 1.28, scaleY: 0.85, morph: 68,  dx: 0, dy: 2 },
-        water_sac:       { scaleX: 0.94, scaleY: 0.92, morph: -85, dx: 0, dy: 0 },
-        amniotic_fluid:  { scaleX: 0.74, scaleY: 0.72, morph: -85, dx: 0, dy: 0 },
+        cervix:          { scaleX: 1.36, scaleY: 0.72, morph: 78,  dx: 0, dy: 2 },
+        water_sac:       { scaleX: 0.98, scaleY: 0.96, morph: -40, dx: 0, dy: 0 },
+        amniotic_fluid:  { scaleX: 0.96, scaleY: 0.94, morph: -40, dx: 0, dy: 0 },
         fetus_baby:      { scaleX: 1.00, scaleY: 1.00, morph: 90,  dx: 0, dy: 0 }
       },
       labor_induction: {
@@ -3947,7 +3947,8 @@
       std_syphilis: 'SyphilisVideo',
       pap_smear: 'PapSmearVideo',
       iud_insertion: 'IUDInsertionVideo',
-      dropping_of_baby: 'DroppingOfBabyVideo'
+      dropping_of_baby: 'DroppingOfBabyVideo',
+      water_breaking: 'WaterBreakingVideo'
     };
     window.PlugVideoIntoChoiceButton1 = PlugVideoIntoChoiceButton1;
 
@@ -4561,7 +4562,9 @@
                           ? 'Play IUD Insertion Video on Anatomy Map'
                           : activeVidName === 'DroppingOfBabyVideo'
                             ? 'Play Dropping of Baby Animation on Anatomy Map'
-                            : 'Play Full Menstrual Cycle Video on Anatomy Map'
+                            : activeVidName === 'WaterBreakingVideo'
+                              ? 'Play Water Breaking Animation on Anatomy Map'
+                              : 'Play Full Menstrual Cycle Video on Anatomy Map'
         );
         playBtn.title = playLabel;
         playBtn.setAttribute('aria-label', playLabel);
@@ -4617,15 +4620,17 @@
                         ? 18.5
                         : myBodyMapVideoState.activeSequence === 'DroppingOfBabyVideo'
                           ? 8.4
-                          : myBodyMapVideoState.activeSequence === 'FullMensesCycle'
+                          : myBodyMapVideoState.activeSequence === 'WaterBreakingVideo'
+                            ? 9.6
+                            : myBodyMapVideoState.activeSequence === 'FullMensesCycle'
                       ? 9.2
                       : 12.2;
         const speedMult = myBodyMapVideoState.isSlowHalfSpeed ? 0.5 : 1.0;
         myBodyMapVideoState.progress += (dt * speedMult) / baseDurationSec;
 
         if (myBodyMapVideoState.progress >= 1.0) {
-          if (myBodyMapVideoState.activeSequence === 'DroppingOfBabyVideo') {
-            // Seamlessly loop like a GIF so users can watch baby drop & engage continuously until paused!
+          if (myBodyMapVideoState.activeSequence === 'DroppingOfBabyVideo' || myBodyMapVideoState.activeSequence === 'WaterBreakingVideo') {
+            // Seamlessly loop like a GIF so users can watch continuously until paused!
             myBodyMapVideoState.progress = myBodyMapVideoState.progress % 1.0;
             renderAnatomy({ fastFrameOnly: true });
             myBodyMapVideoState.rafId = requestAnimationFrame(tickMyBodyMapVideo);
@@ -5656,6 +5661,48 @@
       const weekGrowthT = (activePregWeek - 2) / 40; // 0.0 at 2w -> 1.0 at 42w
       const isMapVideoActive = myBodyMapVideoState && myBodyMapVideoState.isPlaying;
       const isDroppingOfBabyVideoActive = isMapVideoActive && myBodyMapVideoState.activeSequence === 'DroppingOfBabyVideo';
+      const isWaterBreakingVideoActive = isMapVideoActive && myBodyMapVideoState.activeSequence === 'WaterBreakingVideo';
+      const isWaterBreakingPreset = hasActivePreset('water_breaking');
+      const isWaterBreakingVisual = isWaterBreakingVideoActive || isWaterBreakingPreset;
+      const wbP = isWaterBreakingVideoActive ? myBodyMapVideoState.progress : 0.72;
+      const wbEase = (v) => 0.5 - 0.5 * Math.cos(Math.max(0, Math.min(1, v)) * Math.PI);
+      // Water Breaking phases:
+      // 0.00..0.22: Intact shiny amniotic sac full around baby (level = 1.0)
+      // 0.22..0.36: Membrane opens at thinned cervix + initial release begins (level = 1.0 -> 0.85)
+      // 0.36..0.68: Main emptying gush out through thinned cervix & vaginal canal (level = 0.85 -> 0.24)
+      // 0.68..0.96: Slower steady leaking continues (level = 0.24 -> 0.16)
+      // 0.96..1.00: Reset refill for continuous GIF looping
+      let wbFluidFillFrac = 1.0;
+      let wbRuptureOpen = 0.0;
+      let wbGushIntensity = 0.0;
+      let wbSlowLeakIntensity = 0.0;
+      if (isWaterBreakingVisual) {
+        if (wbP < 0.22) {
+          wbFluidFillFrac = 1.0;
+          wbRuptureOpen = 0.0;
+        } else if (wbP < 0.36) {
+          const t = (wbP - 0.22) / 0.14;
+          wbRuptureOpen = wbEase(t);
+          wbFluidFillFrac = 1.0 - 0.15 * wbEase(t);
+          wbGushIntensity = 0.55 * wbEase(t);
+        } else if (wbP < 0.68) {
+          const t = (wbP - 0.36) / 0.32;
+          wbRuptureOpen = 1.0;
+          wbFluidFillFrac = 0.85 - 0.61 * wbEase(t);
+          wbGushIntensity = Math.sin(t * Math.PI) * 0.65 + 0.35;
+        } else if (wbP < 0.96) {
+          const t = (wbP - 0.68) / 0.28;
+          wbRuptureOpen = 1.0;
+          wbFluidFillFrac = 0.24 - 0.08 * t;
+          wbGushIntensity = Math.max(0, 0.35 * (1 - t * 3.5));
+          wbSlowLeakIntensity = 1.0;
+        } else {
+          const t = (wbP - 0.96) / 0.04;
+          wbRuptureOpen = 1.0 - wbEase(t);
+          wbFluidFillFrac = 0.16 + 0.84 * wbEase(t);
+          wbSlowLeakIntensity = 1.0 - wbEase(t);
+        }
+      }
       const PRE_CANAL_HEAD_ENGAGED_LABOR_PRESETS = [
         'dropping_of_baby',
         'water_breaking',
@@ -6140,7 +6187,31 @@
           C ${(sacCenterX + sacRx * 1.14).toFixed(1)} ${(sacCenterY - sacRy * 0.90).toFixed(1)}, ${(sacCenterX + sacRx * 1.16).toFixed(1)} ${(sacCenterY + sacRy * 0.72).toFixed(1)}, ${sacCenterX.toFixed(1)} ${(sacCenterY + sacRy).toFixed(1)}
           C ${(sacCenterX - sacRx * 1.14).toFixed(1)} ${(sacCenterY + sacRy * 0.72).toFixed(1)}, ${(sacCenterX - sacRx * 1.12).toFixed(1)} ${(sacCenterY - sacRy * 0.90).toFixed(1)}, ${sacCenterX.toFixed(1)} ${(sacCenterY - sacRy).toFixed(1)} Z
         `;
-        if (isDamagedLoss || isAboutToBirth) {
+        if (isWaterBreakingVisual) {
+          // Luminous translucent sac membrane that visually parts at the bottom over the thinned cervix upon water breaking!
+          const gapHalfW = 14 * wbRuptureOpen;
+          const sacBotY = sacCenterY + sacRy;
+          const sacTopY = sacCenterY - sacRy;
+          if (wbRuptureOpen < 0.08) {
+            waterSacMarkup += `<path d="${wsPath}" fill="#F0FAFF" fill-opacity="0.62" stroke="#0EA5E9" stroke-width="3.0" />`;
+            waterSacMarkup += `<path d="${wsPath}" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-opacity="0.85" />`;
+          } else {
+            // Open-bottom parted amniotic sac membrane right above the thinned cervix
+            const partedSacPath = `
+              M ${(sacCenterX - gapHalfW).toFixed(1)} ${(sacBotY - 2).toFixed(1)}
+              C ${(sacCenterX - sacRx * 1.12).toFixed(1)} ${(sacCenterY + sacRy * 0.72).toFixed(1)}, ${(sacCenterX - sacRx * 1.12).toFixed(1)} ${(sacCenterY - sacRy * 0.90).toFixed(1)}, ${sacCenterX.toFixed(1)} ${sacTopY.toFixed(1)}
+              C ${(sacCenterX + sacRx * 1.14).toFixed(1)} ${(sacCenterY - sacRy * 0.90).toFixed(1)}, ${(sacCenterX + sacRx * 1.14).toFixed(1)} ${(sacCenterY + sacRy * 0.72).toFixed(1)}, ${(sacCenterX + gapHalfW).toFixed(1)} ${(sacBotY - 2).toFixed(1)}
+            `;
+            waterSacMarkup += `<path d="${wsPath}" fill="#F0FAFF" fill-opacity="0.34" stroke="none" />`;
+            waterSacMarkup += `<path d="${partedSacPath}" fill="none" stroke="#0284C7" stroke-width="3.0" stroke-linecap="round" />`;
+            waterSacMarkup += `<path d="${partedSacPath}" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-opacity="0.72" stroke-linecap="round" />`;
+            // Crisp parted membrane flutter tips at the rupture site above the cervix
+            waterSacMarkup += `
+              <path d="M ${(sacCenterX - gapHalfW).toFixed(1)} ${(sacBotY - 2).toFixed(1)} Q ${(sacCenterX - gapHalfW - 5).toFixed(1)} ${(sacBotY + 6).toFixed(1)} ${(sacCenterX - gapHalfW - 10).toFixed(1)} ${(sacBotY + 4).toFixed(1)}" fill="none" stroke="#0284C7" stroke-width="2.6" stroke-linecap="round" />
+              <path d="M ${(sacCenterX + gapHalfW).toFixed(1)} ${(sacBotY - 2).toFixed(1)} Q ${(sacCenterX + gapHalfW + 5).toFixed(1)} ${(sacBotY + 6).toFixed(1)} ${(sacCenterX + gapHalfW + 10).toFixed(1)} ${(sacBotY + 4).toFixed(1)}" fill="none" stroke="#0284C7" stroke-width="2.6" stroke-linecap="round" />
+            `;
+          }
+        } else if (isDamagedLoss || isAboutToBirth) {
           waterSacMarkup += `<path d="${wsPath}" fill="#FFFDF5" fill-opacity="0.72" stroke="#D90429" stroke-width="2.8" stroke-dasharray="6,5" />`;
         } else {
           waterSacMarkup += `<path d="${wsPath}" fill="#FFFDF5" fill-opacity="0.72" stroke="#E09F3E" stroke-width="3.0" />`;
@@ -6149,22 +6220,76 @@
         html += `<g class="organ-btn ${selectedOrgan === 'water_sac' ? 'selected-organ' : ''}" data-organ="water_sac" onclick="selectOrgan('water_sac', event)" transform="${organTransformAttr('water_sac', sacCenterX, sacCenterY)}">${waterSacMarkup}</g>`;
       }
 
-      // 2) AMNIOTIC FLUID (THE FLUID) — Soft translucent cushioning fluid inside the contoured amniotic sac
+      // 2) AMNIOTIC FLUID (THE FLUID) — Luminous glossy water surrounding baby (extra shiny & dynamically draining during Water Breaking!)
       if (isPregActive && pregnancyComponentEnabled.amniotic_fluid) {
-        const flRx = sacRx * 0.91;
-        const flRy = sacRy * 0.91;
+        const flRx = sacRx * 0.92;
+        const flRy = sacRy * 0.92;
         let fluidMarkup = '';
         const flPath = `
           M ${sacCenterX.toFixed(1)} ${(sacCenterY - flRy).toFixed(1)}
           C ${(sacCenterX + flRx * 1.10).toFixed(1)} ${(sacCenterY - flRy * 0.88).toFixed(1)}, ${(sacCenterX + flRx * 1.12).toFixed(1)} ${(sacCenterY + flRy * 0.70).toFixed(1)}, ${sacCenterX.toFixed(1)} ${(sacCenterY + flRy).toFixed(1)}
           C ${(sacCenterX - flRx * 1.10).toFixed(1)} ${(sacCenterY + flRy * 0.70).toFixed(1)}, ${(sacCenterX - flRx * 1.08).toFixed(1)} ${(sacCenterY - flRy * 0.88).toFixed(1)}, ${sacCenterX.toFixed(1)} ${(sacCenterY - flRy).toFixed(1)} Z
         `;
-        fluidMarkup += `<path d="${flPath}" fill="#FFF3D1" fill-opacity="0.48" stroke="#F4A261" stroke-width="1.4" stroke-opacity="0.45" />`;
-        fluidMarkup += `<path d="M ${(sacCenterX - flRx * 0.50).toFixed(1)} ${(sacCenterY - flRy * 0.45).toFixed(1)} Q ${sacCenterX.toFixed(1)} ${(sacCenterY - flRy * 0.62).toFixed(1)} ${(sacCenterX + flRx * 0.50).toFixed(1)} ${(sacCenterY - flRy * 0.45).toFixed(1)}" fill="none" stroke="#FFB703" stroke-width="2.0" stroke-linecap="round" stroke-opacity="0.65" />`;
-        fluidMarkup += `<circle cx="${(sacCenterX - flRx * 0.66).toFixed(1)}" cy="${(sacCenterY + flRy * 0.25).toFixed(1)}" r="3.6" fill="#FFFFFF" fill-opacity="0.82" />`;
-        fluidMarkup += `<circle cx="${(sacCenterX + flRx * 0.66).toFixed(1)}" cy="${(sacCenterY - flRy * 0.22).toFixed(1)}" r="3.0" fill="#FFFFFF" fill-opacity="0.82" />`;
-        if (isAboutToBirth) {
-          fluidMarkup += `<path d="M ${sacCenterX.toFixed(1)} ${(sacCenterY + flRy).toFixed(1)} Q ${(sacCenterX - 6).toFixed(1)} ${(sacCenterY + flRy + 26).toFixed(1)} ${(sacCenterX + 3).toFixed(1)} ${(sacCenterY + flRy + 48).toFixed(1)}" fill="none" stroke="#FFB703" stroke-width="3.4" stroke-dasharray="5,4" stroke-linecap="round" />`;
+        if (isWaterBreakingVisual) {
+          const flTopY = sacCenterY - flRy;
+          const flBotY = sacCenterY + flRy;
+          const fluidSurfaceY = flBotY - (flBotY - flTopY) * wbFluidFillFrac;
+          const waveShift = Math.sin(wbP * Math.PI * 16) * (wbGushIntensity > 0.05 ? 5.5 : 2.2);
+          const waveShift2 = Math.cos(wbP * Math.PI * 12) * (wbGushIntensity > 0.05 ? 4.5 : 1.8);
+          fluidMarkup += `
+            <defs>
+              <linearGradient id="wbShinyFluidGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#E0F7FF" stop-opacity="0.92" />
+                <stop offset="42%" stop-color="#7DD3FC" stop-opacity="0.72" />
+                <stop offset="76%" stop-color="#BAE6FD" stop-opacity="0.80" />
+                <stop offset="100%" stop-color="#E0F2FE" stop-opacity="0.88" />
+              </linearGradient>
+              <linearGradient id="wbSheenSweepGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85" />
+                <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.18" />
+                <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.62" />
+              </linearGradient>
+              <clipPath id="wbFluidLevelClip">
+                <path d="
+                  M ${(sacCenterX - flRx * 1.35).toFixed(1)} ${(fluidSurfaceY).toFixed(1)}
+                  Q ${(sacCenterX - flRx * 0.45).toFixed(1)} ${(fluidSurfaceY + waveShift).toFixed(1)} ${sacCenterX.toFixed(1)} ${(fluidSurfaceY - waveShift2 * 0.5).toFixed(1)}
+                  Q ${(sacCenterX + flRx * 0.45).toFixed(1)} ${(fluidSurfaceY - waveShift).toFixed(1)} ${(sacCenterX + flRx * 1.35).toFixed(1)} ${(fluidSurfaceY).toFixed(1)}
+                  L ${(sacCenterX + flRx * 1.35).toFixed(1)} ${(flBotY + 25).toFixed(1)}
+                  L ${(sacCenterX - flRx * 1.35).toFixed(1)} ${(flBotY + 25).toFixed(1)} Z
+                " />
+              </clipPath>
+            </defs>
+            <!-- Subtle lingering wet sheen along upper sac walls even as main fluid drains -->
+            <path d="${flPath}" fill="#E0F7FF" fill-opacity="0.22" stroke="#38BDF8" stroke-width="1.4" stroke-opacity="0.40" />
+            <!-- Clipped Shiny Liquid Body Surrounding Baby & Draining Downward -->
+            <g clip-path="url(#wbFluidLevelClip)">
+              <path d="${flPath}" fill="url(#wbShinyFluidGrad)" stroke="#0EA5E9" stroke-width="1.8" stroke-opacity="0.65" />
+              <path d="${flPath}" fill="url(#wbSheenSweepGrad)" />
+              <!-- Bright Glossy Water Specular Curves Surrounding Baby -->
+              <path d="M ${(sacCenterX - flRx * 0.80).toFixed(1)} ${(sacCenterY - flRy * 0.35).toFixed(1)} Q ${(sacCenterX - flRx * 0.90).toFixed(1)} ${(sacCenterY + flRy * 0.10).toFixed(1)} ${(sacCenterX - flRx * 0.68).toFixed(1)} ${(sacCenterY + flRy * 0.52).toFixed(1)}" fill="none" stroke="#FFFFFF" stroke-width="4.4" stroke-linecap="round" stroke-opacity="0.88" />
+              <path d="M ${(sacCenterX + flRx * 0.78).toFixed(1)} ${(sacCenterY - flRy * 0.42).toFixed(1)} Q ${(sacCenterX + flRx * 0.90).toFixed(1)} ${(sacCenterY + flRy * 0.05).toFixed(1)} ${(sacCenterX + flRx * 0.66).toFixed(1)} ${(sacCenterY + flRy * 0.48).toFixed(1)}" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" stroke-opacity="0.82" />
+              <!-- Shimmering Pearl Bubbles Suspended in Fluid -->
+              <circle cx="${(sacCenterX - flRx * 0.64).toFixed(1)}" cy="${(sacCenterY + flRy * 0.24 + waveShift * 0.6).toFixed(1)}" r="4.6" fill="#FFFFFF" fill-opacity="0.90" />
+              <circle cx="${(sacCenterX + flRx * 0.62).toFixed(1)}" cy="${(sacCenterY - flRy * 0.16 - waveShift * 0.5).toFixed(1)}" r="3.8" fill="#FFFFFF" fill-opacity="0.88" />
+              <circle cx="${(sacCenterX + flRx * 0.54).toFixed(1)}" cy="${(sacCenterY + flRy * 0.46).toFixed(1)}" r="3.2" fill="#FFFFFF" fill-opacity="0.85" />
+              <circle cx="${(sacCenterX - flRx * 0.48).toFixed(1)}" cy="${(sacCenterY - flRy * 0.46).toFixed(1)}" r="3.4" fill="#FFFFFF" fill-opacity="0.86" />
+              <!-- Bright Animated Meniscus Surface Line Visible as Water Level Empties -->
+              ${
+                wbFluidFillFrac < 0.97
+                  ? `<path d="M ${(sacCenterX - flRx * 1.1).toFixed(1)} ${fluidSurfaceY.toFixed(1)} Q ${(sacCenterX - flRx * 0.45).toFixed(1)} ${(fluidSurfaceY + waveShift).toFixed(1)} ${sacCenterX.toFixed(1)} ${(fluidSurfaceY - waveShift2 * 0.5).toFixed(1)} Q ${(sacCenterX + flRx * 0.45).toFixed(1)} ${(fluidSurfaceY - waveShift).toFixed(1)} ${(sacCenterX + flRx * 1.1).toFixed(1)} ${fluidSurfaceY.toFixed(1)}" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" stroke-opacity="0.95" />
+                     <path d="M ${(sacCenterX - flRx * 1.1).toFixed(1)} ${(fluidSurfaceY + 2.5).toFixed(1)} Q ${(sacCenterX - flRx * 0.45).toFixed(1)} ${(fluidSurfaceY + 2.5 + waveShift).toFixed(1)} ${sacCenterX.toFixed(1)} ${(fluidSurfaceY + 2.5 - waveShift2 * 0.5).toFixed(1)} Q ${(sacCenterX + flRx * 0.45).toFixed(1)} ${(fluidSurfaceY + 2.5 - waveShift).toFixed(1)} ${(sacCenterX + flRx * 1.1).toFixed(1)} ${(fluidSurfaceY + 2.5).toFixed(1)}" fill="none" stroke="#0284C7" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.72" />`
+                  : ''
+              }
+            </g>
+          `;
+        } else {
+          fluidMarkup += `<path d="${flPath}" fill="#FFF3D1" fill-opacity="0.48" stroke="#F4A261" stroke-width="1.4" stroke-opacity="0.45" />`;
+          fluidMarkup += `<path d="M ${(sacCenterX - flRx * 0.50).toFixed(1)} ${(sacCenterY - flRy * 0.45).toFixed(1)} Q ${sacCenterX.toFixed(1)} ${(sacCenterY - flRy * 0.62).toFixed(1)} ${(sacCenterX + flRx * 0.50).toFixed(1)} ${(sacCenterY - flRy * 0.45).toFixed(1)}" fill="none" stroke="#FFB703" stroke-width="2.0" stroke-linecap="round" stroke-opacity="0.65" />`;
+          fluidMarkup += `<circle cx="${(sacCenterX - flRx * 0.66).toFixed(1)}" cy="${(sacCenterY + flRy * 0.25).toFixed(1)}" r="3.6" fill="#FFFFFF" fill-opacity="0.82" />`;
+          fluidMarkup += `<circle cx="${(sacCenterX + flRx * 0.66).toFixed(1)}" cy="${(sacCenterY - flRy * 0.22).toFixed(1)}" r="3.0" fill="#FFFFFF" fill-opacity="0.82" />`;
+          if (isAboutToBirth) {
+            fluidMarkup += `<path d="M ${sacCenterX.toFixed(1)} ${(sacCenterY + flRy).toFixed(1)} Q ${(sacCenterX - 6).toFixed(1)} ${(sacCenterY + flRy + 26).toFixed(1)} ${(sacCenterX + 3).toFixed(1)} ${(sacCenterY + flRy + 48).toFixed(1)}" fill="none" stroke="#FFB703" stroke-width="3.4" stroke-dasharray="5,4" stroke-linecap="round" />`;
+          }
         }
         html += `<g class="organ-btn ${selectedOrgan === 'amniotic_fluid' ? 'selected-organ' : ''}" data-organ="amniotic_fluid" onclick="selectOrgan('amniotic_fluid', event)" transform="${organTransformAttr('amniotic_fluid', sacCenterX, sacCenterY)}">${fluidMarkup}</g>`;
       }
@@ -6342,6 +6467,160 @@
               alpha: Math.min(1, (dropVideoPhaseP - 0.68) * 8) * Math.min(1, (0.94 - dropVideoPhaseP) * 10),
               align: 'start'
             });
+          }
+        }
+
+        // Visual shiny fluid sheen overlay, rupture burst, emptying stream, and slower continuous leaking during WaterBreakingVideo!
+        if (isWaterBreakingVisual) {
+          const ruptureY = Math.max(cervTopY - 2, sacCenterY + sacRy * 0.88);
+          const streamStartY = ruptureY - 4;
+          const streamEndY = 362;
+          const streamLen = streamEndY - streamStartY;
+
+          // 1) Translucent shiny glossy water glaze curving IN FRONT of the baby so you clearly see the baby surrounded by fluid!
+          const glazeAlpha = Math.max(0.10, wbFluidFillFrac * 0.42);
+          const frontGlazeTopY = (sacCenterY + sacRy * 0.90) - (sacRy * 1.80) * wbFluidFillFrac;
+          html += `
+            <g pointer-events="none" opacity="${glazeAlpha.toFixed(2)}">
+              <path d="M ${(babyCenterX - sacRx * 0.72).toFixed(1)} ${(Math.max(frontGlazeTopY + 12, babyCenterY - 45)).toFixed(1)} Q ${(babyCenterX - sacRx * 0.82).toFixed(1)} ${(babyCenterY + 18).toFixed(1)} ${(babyCenterX - sacRx * 0.48).toFixed(1)} ${(babyCenterY + 72).toFixed(1)}" fill="none" stroke="#E0F7FF" stroke-width="7.5" stroke-linecap="round" />
+              <path d="M ${(babyCenterX - sacRx * 0.72).toFixed(1)} ${(Math.max(frontGlazeTopY + 12, babyCenterY - 45)).toFixed(1)} Q ${(babyCenterX - sacRx * 0.82).toFixed(1)} ${(babyCenterY + 18).toFixed(1)} ${(babyCenterX - sacRx * 0.48).toFixed(1)} ${(babyCenterY + 72).toFixed(1)}" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" />
+              <path d="M ${(babyCenterX + sacRx * 0.68).toFixed(1)} ${(Math.max(frontGlazeTopY + 16, babyCenterY - 35)).toFixed(1)} Q ${(babyCenterX + sacRx * 0.80).toFixed(1)} ${(babyCenterY + 20).toFixed(1)} ${(babyCenterX + sacRx * 0.46).toFixed(1)} ${(babyCenterY + 68).toFixed(1)}" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" />
+            </g>
+          `;
+
+          // 2) Rupture opening highlight ripple right at the thinned cervix (Phase 2: p = 0.22..0.42)
+          if (isWaterBreakingVideoActive && wbP >= 0.21 && wbP <= 0.44) {
+            const burstT = (wbP - 0.21) / 0.23;
+            const burstR = 10 + burstT * 26;
+            const burstAlpha = Math.sin(burstT * Math.PI) * 0.88;
+            html += `
+              <g pointer-events="none" opacity="${burstAlpha.toFixed(2)}">
+                <ellipse cx="${sacCenterX.toFixed(1)}" cy="${ruptureY.toFixed(1)}" rx="${burstR.toFixed(1)}" ry="${(burstR * 0.48).toFixed(1)}" fill="#E0F7FF" fill-opacity="0.45" stroke="#0284C7" stroke-width="2.8" stroke-dasharray="5,4" />
+                <ellipse cx="${sacCenterX.toFixed(1)}" cy="${ruptureY.toFixed(1)}" rx="${(burstR * 0.6).toFixed(1)}" ry="${(burstR * 0.28).toFixed(1)}" fill="none" stroke="#FFFFFF" stroke-width="2.4" />
+              </g>
+            `;
+          }
+
+          // 3) Phase 3 Emptying Stream through the thinned cervix & down the vaginal canal
+          if (wbGushIntensity > 0.03) {
+            const reachFrac = isWaterBreakingVideoActive
+              ? Math.min(1.0, Math.max(0.15, (wbP - 0.24) / 0.18))
+              : 0.9;
+            const curEndY = streamStartY + streamLen * reachFrac;
+            const sw = 8 + wbGushIntensity * 11;
+            const sway = Math.sin(wbP * Math.PI * 22) * 3.8;
+            const midY = (streamStartY + curEndY) * 0.5;
+            html += `
+              <g pointer-events="none" opacity="${Math.min(0.92, wbGushIntensity * 0.95).toFixed(2)}">
+                <!-- Outer luminous aqua-blue water ribbon -->
+                <path
+                  d="M ${sacCenterX.toFixed(1)} ${streamStartY.toFixed(1)} Q ${(sacCenterX + sway).toFixed(1)} ${midY.toFixed(1)} ${(sacCenterX - sway * 0.6).toFixed(1)} ${curEndY.toFixed(1)}"
+                  fill="none" stroke="#38BDF8" stroke-width="${(sw + 3.5).toFixed(1)}" stroke-linecap="round" stroke-opacity="0.62"
+                />
+                <path
+                  d="M ${sacCenterX.toFixed(1)} ${streamStartY.toFixed(1)} Q ${(sacCenterX + sway).toFixed(1)} ${midY.toFixed(1)} ${(sacCenterX - sway * 0.6).toFixed(1)} ${curEndY.toFixed(1)}"
+                  fill="none" stroke="#BAE6FD" stroke-width="${sw.toFixed(1)}" stroke-linecap="round" stroke-opacity="0.88"
+                />
+                <!-- Bright white glossy highlight down center of flowing water -->
+                <path
+                  d="M ${(sacCenterX - 1.5).toFixed(1)} ${(streamStartY + 4).toFixed(1)} Q ${(sacCenterX - 1.5 + sway).toFixed(1)} ${midY.toFixed(1)} ${(sacCenterX - 1.5 - sway * 0.6).toFixed(1)} ${(curEndY - 6).toFixed(1)}"
+                  fill="none" stroke="#FFFFFF" stroke-width="${(sw * 0.34).toFixed(1)}" stroke-linecap="round" stroke-opacity="0.92"
+                />
+            `;
+            // Cascading animated shiny droplets during the main emptying gush
+            for (let dIdx = 0; dIdx < 6; dIdx++) {
+              const dropPhase = ((wbP * 4.5) + dIdx / 6) % 1.0;
+              const dy = streamStartY + dropPhase * (curEndY - streamStartY + 26);
+              const dx = sacCenterX + Math.sin(dIdx * 2.1 + wbP * 14) * (6 + dropPhase * 9);
+              const dr = 3.2 + (dIdx % 3) * 1.1;
+              const dOp = Math.sin(dropPhase * Math.PI) * 0.92;
+              html += `
+                <g transform="translate(${dx.toFixed(1)}, ${dy.toFixed(1)})" opacity="${dOp.toFixed(2)}">
+                  <path d="M 0 ${(-dr * 1.5).toFixed(1)} C ${(dr * 0.95).toFixed(1)} ${(-dr * 0.2).toFixed(1)}, ${dr.toFixed(1)} ${(dr * 0.9).toFixed(1)}, 0 ${(dr * 1.15).toFixed(1)} C ${(-dr).toFixed(1)} ${(dr * 0.9).toFixed(1)}, ${(-dr * 0.95).toFixed(1)} ${(-dr * 0.2).toFixed(1)}, 0 ${(-dr * 1.5).toFixed(1)} Z" fill="#7DD3FC" stroke="#0284C7" stroke-width="1.3" />
+                  <circle cx="${(-dr * 0.28).toFixed(1)}" cy="${(dr * 0.1).toFixed(1)}" r="${(dr * 0.32).toFixed(1)}" fill="#FFFFFF" />
+                </g>
+              `;
+            }
+            html += `</g>`;
+          }
+
+          // 4) Phase 4 Slower Steady Continuous Leaking (thin glistening trail + slow individual teardrops!)
+          if (wbSlowLeakIntensity > 0.05) {
+            const slowSway = Math.sin(wbP * Math.PI * 6) * 2.0;
+            html += `
+              <g pointer-events="none" opacity="${(wbSlowLeakIntensity * 0.92).toFixed(2)}">
+                <!-- Thin continuous glistening trickle down thinned cervix & vaginal canal -->
+                <path
+                  d="M ${sacCenterX.toFixed(1)} ${streamStartY.toFixed(1)} Q ${(sacCenterX + slowSway).toFixed(1)} ${((streamStartY + streamEndY) * 0.5).toFixed(1)} ${sacCenterX.toFixed(1)} ${(streamEndY - 8).toFixed(1)}"
+                  fill="none" stroke="#7DD3FC" stroke-width="4.2" stroke-dasharray="9,7" stroke-linecap="round" stroke-opacity="0.72"
+                />
+                <path
+                  d="M ${(sacCenterX - 0.8).toFixed(1)} ${streamStartY.toFixed(1)} Q ${(sacCenterX - 0.8 + slowSway).toFixed(1)} ${((streamStartY + streamEndY) * 0.5).toFixed(1)} ${(sacCenterX - 0.8).toFixed(1)} ${(streamEndY - 8).toFixed(1)}"
+                  fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-dasharray="9,7" stroke-linecap="round" stroke-opacity="0.90"
+                />
+            `;
+            // 3 slow, steady falling glistening droplets (much slower cycle than the initial gush!)
+            for (let sIdx = 0; sIdx < 3; sIdx++) {
+              const slowDropP = isWaterBreakingVideoActive
+                ? (((wbP - 0.68) * 1.9 + sIdx / 3 + 10) % 1.0)
+                : (0.22 + sIdx * 0.28);
+              const sdy = streamStartY + 6 + slowDropP * (streamLen + 14);
+              const sdx = sacCenterX + Math.sin(sIdx * 1.9) * 3.5;
+              const sdr = 4.2;
+              const sOp = Math.sin(slowDropP * Math.PI) * 0.95;
+              html += `
+                <g transform="translate(${sdx.toFixed(1)}, ${sdy.toFixed(1)})" opacity="${sOp.toFixed(2)}">
+                  <path d="M 0 ${(-sdr * 1.65).toFixed(1)} C ${(sdr * 0.95).toFixed(1)} ${(-sdr * 0.2).toFixed(1)}, ${sdr.toFixed(1)} ${(sdr * 0.9).toFixed(1)}, 0 ${(sdr * 1.15).toFixed(1)} C ${(-sdr).toFixed(1)} ${(sdr * 0.9).toFixed(1)}, ${(-sdr * 0.95).toFixed(1)} ${(-sdr * 0.2).toFixed(1)}, 0 ${(-sdr * 1.65).toFixed(1)} Z" fill="#BAE6FD" stroke="#0284C7" stroke-width="1.5" />
+                  <circle cx="${(-sdr * 0.28).toFixed(1)}" cy="${(sdr * 0.1).toFixed(1)}" r="${(sdr * 0.34).toFixed(1)}" fill="#FFFFFF" />
+                </g>
+              `;
+            }
+            html += `</g>`;
+          }
+
+          // 5) Floating red VidspecificLabels narrating each phase cleanly during WaterBreakingVideo
+          if (isWaterBreakingVideoActive) {
+            if (wbP < 0.22) {
+              activeVidspecificLabelsMarkup += renderVidspecificLabel({
+                labelX: 175,
+                labelY: -175,
+                targetX: sacCenterX + sacRx * 0.72,
+                targetY: sacCenterY - sacRy * 0.25,
+                text: 'Shiny Amniotic Fluid Surrounding Baby',
+                alpha: Math.min(1, Math.max(0.95, wbP * 8)) * Math.min(1, (0.22 - wbP) * 10),
+                align: 'start'
+              });
+            } else if (wbP < 0.36) {
+              activeVidspecificLabelsMarkup += renderVidspecificLabel({
+                labelX: 175,
+                labelY: 165,
+                targetX: sacCenterX + 12,
+                targetY: ruptureY,
+                text: 'Amniotic Sac Opens at Thinned Cervix',
+                alpha: Math.min(1, (wbP - 0.22) * 10) * Math.min(1, (0.36 - wbP) * 10),
+                align: 'start'
+              });
+            } else if (wbP < 0.68) {
+              activeVidspecificLabelsMarkup += renderVidspecificLabel({
+                labelX: 175,
+                labelY: 225,
+                targetX: sacCenterX + 10,
+                targetY: 235,
+                text: 'Fluid Emptying Through Thinned Cervix',
+                alpha: Math.min(1, (wbP - 0.36) * 10) * Math.min(1, (0.68 - wbP) * 10),
+                align: 'start'
+              });
+            } else if (wbP < 0.96) {
+              activeVidspecificLabelsMarkup += renderVidspecificLabel({
+                labelX: 175,
+                labelY: 265,
+                targetX: sacCenterX + 8,
+                targetY: 285,
+                text: 'Slower Steady Leaking Continues',
+                alpha: Math.min(1, (wbP - 0.68) * 10) * Math.min(1, (0.96 - wbP) * 12),
+                align: 'start'
+              });
+            }
           }
         }
       }

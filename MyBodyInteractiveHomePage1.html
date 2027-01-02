@@ -3661,6 +3661,7 @@
       // chubbiness: 0.0 = slender/skinnier 2nd trimester baby, 1.0 = adorable chubby 3rd trimester baby
       const chubby = Math.max(0, Math.min(1, Number(opts.chubbiness ?? 1.0)));
       const rotDeg = Number(opts.rotDeg ?? 0) || 0;
+      const flipXSign = opts.flipX ? -1 : 1;
 
       // Subtle anatomical body fullness scaling (slimmer torso/limbs in 2nd trimester, chubby in 3rd!)
       const bodyW = 0.78 + chubby * 0.24; // 0.78 (skinnier) -> 1.02 (chubby)
@@ -3675,7 +3676,7 @@
       // - Curled thighs, knees & two tiny feet tucked up high on upper-left (x ≈ -28..+8, y ≈ -44..-10)
       // - Folded chubby arms & tiny hands tucked cozily near chin & chest (x ≈ -24..+6, y ≈ -6..+16)
       return `
-        <g transform="translate(${cx.toFixed(1)}, ${cy.toFixed(1)}) rotate(${rotDeg.toFixed(1)}) scale(${sizeScale.toFixed(3)})">
+        <g transform="translate(${cx.toFixed(1)}, ${cy.toFixed(1)}) rotate(${rotDeg.toFixed(1)}) scale(${(sizeScale * flipXSign).toFixed(3)}, ${sizeScale.toFixed(3)})">
           <!-- Soft warm glow behind baby -->
           <ellipse cx="0" cy="0" rx="${(38 * bodyW + 6).toFixed(1)}" ry="48" fill="#FFE5D9" fill-opacity="0.30" />
 
@@ -6044,13 +6045,54 @@
       const babyEstRx = activePregWeek <= 10 ? 28 * babyRenderScale : activePregWeek <= 16 ? 30 * babyRenderScale : 37 * babyRenderScale;
       const babyEstRy = activePregWeek <= 10 ? 32 * babyRenderScale : activePregWeek <= 16 ? 36 * babyRenderScale : 49 * babyRenderScale;
 
-      // Compute baby X/Y/Rotation:
-      // - Before dropping (or 34-38w resting): baby sits higher in the uterine dome with a natural head tilt
-      // - Dropping of Baby default & all pre-birth-canal labor stages (Water Breaking, Induction, Onset of Contractions,
-      //   Early Labor, Active Labor, Transition Stage, Dilation & Effacement): baby centers straight head-down with
-      //   head at its lowest engaged point directly against the cervix (+22)
-      // - Pushing: baby descends into the stretched vaginal canal (+92)
-      // - Crowning: widest part of baby's head reaches and stretches the vaginal opening (+188)
+      // Varied natural fetal movement across Weeks 18 through 38 (head-up breech, transverse sideways,
+      // diagonal oblique, and left/right turns) before settling head-down at Week 39-42!
+      const isBreechBirthPreset = hasActivePreset('breech_birth');
+      const getVariedFetalPose = (wk) => {
+        if (wk >= 39) return { rotDeg: 0, flipX: false, dx: 2, dy: 6 };
+        const poses = [
+          [18, { rotDeg: 162,  flipX: false, dx: -2, dy: -6 }], // Head-up oblique
+          [20, { rotDeg: 86,   flipX: true,  dx: -5, dy: -2 }], // Transverse sideways (head left)
+          [22, { rotDeg: -164, flipX: true,  dx: 4,  dy: -4 }], // Head-up breech (flipped)
+          [24, { rotDeg: -88,  flipX: false, dx: 5,  dy: 2  }], // Transverse sideways (head right)
+          [26, { rotDeg: 44,   flipX: true,  dx: -4, dy: 4  }], // Diagonal oblique
+          [28, { rotDeg: 174,  flipX: false, dx: 2,  dy: -4 }], // Head-up breech
+          [30, { rotDeg: -108, flipX: true,  dx: 4,  dy: -1 }], // Transverse-oblique across
+          [32, { rotDeg: -48,  flipX: false, dx: 5,  dy: 3  }], // Oblique turning downward
+          [34, { rotDeg: 146,  flipX: true,  dx: -3, dy: -2 }], // Head-up oblique (still flipping!)
+          [36, { rotDeg: 32,   flipX: false, dx: -5, dy: 4  }], // Diagonal settling downward
+          [38, { rotDeg: -20,  flipX: true,  dx: 5,  dy: 5  }]  // Almost head-down before Week 39
+        ];
+        let best = poses[0][1];
+        let bestDiff = 999;
+        for (const [wKey, pose] of poses) {
+          const diff = Math.abs(wk - wKey);
+          if (diff < bestDiff) {
+            bestDiff = diff;
+            best = pose;
+          }
+        }
+        return best;
+      };
+      const variedPose = activePregWeek >= 18 ? getVariedFetalPose(activePregWeek) : { rotDeg: 0, flipX: false, dx: 3, dy: 4 };
+
+      // Compute baby X/Y/Rotation/Flip:
+      // - Weeks 18-38 during pregnancy: lively varied positions (breech, sideways, diagonal, flipped)
+      // - Weeks 39-42 resting: head-down ready for dropping & labor
+      // - Dropping of Baby default & all pre-birth-canal labor stages: straight head-down engaged at cervix (+22)
+      // - Pushing: descending down stretched vaginal canal (+92)
+      // - Crowning: head at stretched vaginal opening (+188)
+      const babyRotDeg = isDroppingOfBabyVideoActive
+        ? (-18 * (1 - dropAnimEase))
+        : isBreechBirthPreset
+          ? 180
+          : isHeadEngagedOrLower
+            ? 0
+            : variedPose.rotDeg;
+      const babyFlipX = (isDroppingOfBabyVideoActive || isHeadEngagedOrLower || isBreechBirthPreset)
+        ? false
+        : !!variedPose.flipX;
+
       const fullTermEngageBias = isDroppingOfBabyVideoActive
         ? (-28 + 50 * dropAnimEase)
         : isCrowningPreset
@@ -6059,21 +6101,28 @@
             ? 92
             : isPreCanalEngagedLabor
               ? 22
-              : (activePregWeek >= 38 ? 6 : (activePregWeek >= 14 ? 8 : 4));
+              : isBreechBirthPreset
+                ? 4
+                : variedPose.dy;
       const dropCenterDx = isDroppingOfBabyVideoActive
         ? (14 * (1 - dropAnimEase))
-        : isHeadEngagedOrLower
+        : (isHeadEngagedOrLower || isBreechBirthPreset)
           ? 0
-          : (activePregWeek >= 14 ? 8 : 3);
+          : variedPose.dx;
 
       const babyCenterX = pregCenterX + dropCenterDx;
       const babyCenterY = pregCenterY + fullTermEngageBias;
 
-      // Amniotic sac tightly contours around baby (stays anchored inside the uterus once baby descends into the birth canal during Pushing/Crowning)
+      // Amniotic sac tightly contours around baby (adapting cleanly when baby rotates sideways in Weeks 18-38,
+      // and staying anchored inside the uterus once baby descends into the birth canal during Pushing/Crowning)
+      const rotRad = (babyRotDeg * Math.PI) / 180;
+      const rotEstRx = Math.abs(Math.cos(rotRad)) * babyEstRx + Math.abs(Math.sin(rotRad)) * babyEstRy;
+      const rotEstRy = Math.abs(Math.sin(rotRad)) * babyEstRx + Math.abs(Math.cos(rotRad)) * babyEstRy;
       const sacPadX = activePregWeek >= 36 ? 12 : 16;
       const sacPadY = activePregWeek >= 36 ? 12 : 17;
-      const sacRx = Math.max(30 + weekGrowthT * 52, babyEstRx + sacPadX);
-      const sacRy = Math.max(36 + weekGrowthT * 66, babyEstRy + sacPadY);
+      const maxSacRxInCavity = cavW * (utSt.scaleX || 1) * 0.94;
+      const sacRx = Math.min(maxSacRxInCavity, Math.max(30 + weekGrowthT * 52, rotEstRx + sacPadX));
+      const sacRy = Math.max(36 + weekGrowthT * 66, rotEstRy + sacPadY);
       const sacCenterX = (isPushingPreset || isCrowningPreset) ? (pregCenterX - 2) : (babyCenterX - 2);
       const sacCenterY = (isPushingPreset || isCrowningPreset) ? (pregCenterY + 14) : (babyCenterY - 2);
 
@@ -6228,20 +6277,10 @@
           const chubbiness = activePregWeek <= 26
             ? 0.08 + ((activePregWeek - 18) / 8) * 0.24 // 0.08..0.32 (visibly skinnier 2nd-trimester baby!)
             : 0.48 + ((activePregWeek - 28) / 14) * 0.52; // 0.48..1.00 (chubby 3rd-trimester baby!)
-          const rotDeg = isDroppingOfBabyVideoActive
-            ? (-18 * (1 - dropAnimEase))
-            : isHeadEngagedOrLower
-              ? 0
-              : activePregWeek <= 24
-                ? -22 + ((activePregWeek - 18) / 6) * 12
-                : activePregWeek <= 30
-                  ? -10 + ((activePregWeek - 24) / 6) * 10
-                  : activePregWeek <= 38
-                    ? -8
-                    : 0;
           babyMarkup += buildCurledBabySVG(babyCenterX, babyCenterY, babyRenderScale, isDamagedLoss || isStillBirth, {
             chubbiness,
-            rotDeg
+            rotDeg: babyRotDeg,
+            flipX: babyFlipX
           });
         }
         html += `<g class="organ-btn ${selectedOrgan === 'fetus_baby' ? 'selected-organ' : ''}" data-organ="fetus_baby" onclick="selectOrgan('fetus_baby', event)" transform="${organTransformAttr('fetus_baby', babyCenterX, babyCenterY)}">${babyMarkup}</g>`;

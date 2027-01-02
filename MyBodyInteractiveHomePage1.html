@@ -9408,7 +9408,8 @@
     const MY_CHAR_HEADWEAR_OPTIONS = [
       { id: 'none',        label: 'None' },
       { id: 'hijab',       label: 'Hijab' },
-      { id: 'loose_scarf', label: 'Scarf' },
+      { id: 'loose_scarf', label: 'Head Dress' },
+      { id: 'malala_scarf', label: 'Scarf' },
       { id: 'head_scarf',  label: 'Head Scarf' },
       { id: 'headwrap',    label: 'Headwrap' },
       { id: 'bindi',       label: 'Bindi & Sindoor' }
@@ -9435,7 +9436,7 @@
       hairColorPct: 0,               // 0 = Jet Black (#141118)
       hairColorHex: '#141118',
       hairColorLabel: 'Jet Black',
-      headwear: 'none',              // 'none' | 'hijab' | 'loose_scarf' | 'head_scarf' | 'headwrap' | 'bindi'
+      headwear: 'none',              // 'none' | 'hijab' | 'loose_scarf' | 'malala_scarf' | 'head_scarf' | 'headwrap' | 'bindi'
       clothing: 'cobalt_office'      // Default: Cobalt Blue Bell-Sleeve Top + Office Black Pants + Black Shoes!
     };
 
@@ -9852,6 +9853,89 @@
           <path d="M ${(-headRx + 0.5).toFixed(1)} ${(topY + 11).toFixed(1)} Q 0 ${(topY - 5).toFixed(1)} ${(headRx - 0.5).toFixed(1)} ${(topY + 11).toFixed(1)}" fill="none" stroke="${scTrim}" stroke-width="2.1" stroke-linecap="round" />
           <path d="M ${(-headRx - 4).toFixed(1)} 95 Q ${(-headRx - 7).toFixed(1)} 132 ${(-headRx - 1).toFixed(1)} 164 M ${(headRx + 4).toFixed(1)} 95 Q ${(headRx + 7).toFixed(1)} 132 ${(headRx + 1).toFixed(1)} 164" fill="none" stroke="${scShade}" stroke-width="1.8" stroke-linecap="round" />
         `;
+      } else if (activeHeadwear === 'malala_scarf') {
+        // Effortless Draped Dupatta / Shawl Scarf (Malala-style: sits back on crown showing front hair, one side loops softly around neck & over opposite shoulder with embroidered hanging tail!)
+        const msFill = '#657232';
+        const msShade = '#4B5622';
+        const msLight = '#7C8B42';
+        const msGold = '#D8A648';
+        const msRust = '#C45A28';
+        const msW = headRx + 13.5;
+        backSvg = `
+          <!-- Loose Olive Scarf Draping Behind the Crown & Framing Hair Softly From Behind -->
+          <path
+            d="
+              M 0 ${(topY - 9).toFixed(1)}
+              C ${(msW + 2).toFixed(1)} ${(topY - 6).toFixed(1)}, ${(msW + 6).toFixed(1)} 36, ${(msW + 5).toFixed(1)} 92
+              L ${(-msW - 4).toFixed(1)} 92
+              C ${(-msW - 5).toFixed(1)} 36, ${(-msW - 1).toFixed(1)} ${(topY - 6).toFixed(1)}, 0 ${(topY - 9).toFixed(1)} Z
+            "
+            fill="${msShade}"
+            stroke="${strokeCol}"
+            stroke-width="2.6"
+            stroke-linejoin="round"
+          />
+          ${backSvg}
+        `;
+        frontSvg += `
+          <!-- Slim Loose Crown Rim Resting Behind the Front Hairline so Hair Shows Clearly -->
+          <path
+            d="
+              M ${(-headRx - 4).toFixed(1)} ${(topY + 26).toFixed(1)}
+              C ${(-headRx - 11).toFixed(1)} ${(topY + 2).toFixed(1)}, ${(-headRx * 0.58).toFixed(1)} ${(topY - 10).toFixed(1)}, 0 ${(topY - 10).toFixed(1)}
+              C ${(headRx * 0.58).toFixed(1)} ${(topY - 10).toFixed(1)}, ${(headRx + 11).toFixed(1)} ${(topY + 2).toFixed(1)}, ${(headRx + 4).toFixed(1)} ${(topY + 26).toFixed(1)}
+              C ${(headRx + 5.5).toFixed(1)} 48, ${(headRx + 4).toFixed(1)} 68, ${(headRx - 1).toFixed(1)} 82
+              L ${(headRx + 6).toFixed(1)} 84
+              C ${(headRx + 10).toFixed(1)} 64, ${(headRx + 11).toFixed(1)} 36, ${(headRx + 6).toFixed(1)} ${(topY + 18).toFixed(1)}
+              C ${(headRx + 1).toFixed(1)} ${(topY - 2).toFixed(1)}, ${(-headRx - 1).toFixed(1)} ${(topY - 2).toFixed(1)}, ${(-headRx - 6).toFixed(1)} ${(topY + 18).toFixed(1)}
+              C ${(-headRx - 11).toFixed(1)} 36, ${(-headRx - 10).toFixed(1)} 62, ${(-headRx - 6).toFixed(1)} 82
+              L ${(-headRx + 1).toFixed(1)} 80
+              C ${(-headRx - 4).toFixed(1)} 64, ${(-headRx - 5.5).toFixed(1)} 46, ${(-headRx - 4).toFixed(1)} ${(topY + 26).toFixed(1)} Z
+            "
+            fill="${msFill}"
+            stroke="${strokeCol}"
+            stroke-width="2.4"
+            stroke-linejoin="round"
+          />
+          <!-- Long Flowing Embroidered Scarf Tail Hanging Down the Right Side of the Chest -->
+          <path
+            d="
+              M 8 98
+              C 15 118, 12 152, 9 186
+              C 19 191, 31 189, 39 183
+              C 38 150, 39 118, 37 94
+              Z
+            "
+            fill="${msFill}"
+            stroke="${strokeCol}"
+            stroke-width="2.5"
+            stroke-linejoin="round"
+          />
+          <!-- Vertical Soft Pleats & Burnt-Orange/Gold Embroidered Hem on Hanging Tail -->
+          <path d="M 18 106 C 19 132, 18 158, 16 184 M 29 102 C 30 130, 30 156, 29 182" fill="none" stroke="${msShade}" stroke-width="1.6" stroke-linecap="round" />
+          <path d="M 11 154 Q 24 157 38 153 M 10 164 Q 24 167 38 163 M 10 174 Q 24 177 38 173" fill="none" stroke="${msRust}" stroke-width="2.6" stroke-dasharray="3.2,2.4" stroke-linecap="round" />
+          <path d="M 11 159 Q 24 162 38 158 M 10 169 Q 24 172 38 168 M 10 179 Q 24 182 38 178" fill="none" stroke="${msGold}" stroke-width="1.6" stroke-dasharray="2.0,3.0" stroke-linecap="round" />
+
+          <!-- Lush Layered Neck-Wrap Loop Sweeping From Left Cheek Across the Collarbone & Over the Right Shoulder -->
+          <path
+            d="
+              M ${(-headRx - 6).toFixed(1)} 72
+              C ${(-headRx - 8).toFixed(1)} 98, -8 118, 14 114
+              C 30 111, ${(headRx + 15).toFixed(1)} 98, ${(headRx + 18).toFixed(1)} 84
+              C ${(headRx + 14).toFixed(1)} 77, ${(headRx + 5).toFixed(1)} 76, ${(headRx - 2).toFixed(1)} 79
+              C 16 96, -8 98, ${(-headRx + 2).toFixed(1)} 74
+              Z
+            "
+            fill="${msFill}"
+            stroke="${strokeCol}"
+            stroke-width="2.6"
+            stroke-linejoin="round"
+          />
+          <!-- Soft Diagonal Draped Fabric Folds & Fine Gold Trim Along the Neck Loop -->
+          <path d="M ${(-headRx - 3).toFixed(1)} 79 C -16 105, 8 107, ${(headRx + 12).toFixed(1)} 82" fill="none" stroke="${msGold}" stroke-width="1.7" stroke-dasharray="3.0,2.0" stroke-linecap="round" />
+          <path d="M ${(-headRx - 4).toFixed(1)} 86 C -14 111, 10 112, ${(headRx + 14).toFixed(1)} 87" fill="none" stroke="${msShade}" stroke-width="1.9" stroke-linecap="round" />
+          <path d="M -8 101 C 6 104, 22 98, ${(headRx + 8).toFixed(1)} 81" fill="none" stroke="${msLight}" stroke-width="1.5" stroke-linecap="round" opacity="0.85" />
+        `;
       } else if (activeHeadwear === 'head_scarf') {
         // Classic Triangular Babushka / Kerchief Head Scarf (draped closely over head with triangular side wings & tied neatly under chin with two pointed tails!)
         const bsFill = '#B91C3B';
@@ -9995,6 +10079,14 @@
         overlay = `
           <path d="M 18 4 C 30 4, 31 19, 30 34 L 25 34 L 25 18 C 24 10, 12 10, 11 18 L 11 34 L 6 34 C 5 19, 6 4, 18 4 Z" fill="#2A7B88" stroke="${ink}" stroke-width="1.6" stroke-linejoin="round" />
           <path d="M 11.5 13 Q 18 8.5 24.5 13" fill="none" stroke="#E0F2FE" stroke-width="1.4" stroke-linecap="round" />
+        `;
+      } else if (hwId === 'malala_scarf') {
+        overlay = `
+          <path d="M 18 4.5 C 28 4.5, 30 15, 29 25 L 25.5 25 C 26 16, 25 8.5, 18 8.5 C 11 8.5, 10 16, 10.5 25 L 7 25 C 6 15, 8 4.5, 18 4.5 Z" fill="#657232" stroke="${ink}" stroke-width="1.45" stroke-linejoin="round" />
+          <path d="M 21 26 L 27.5 26 L 27 35.5 L 21.5 35.5 Z" fill="#657232" stroke="${ink}" stroke-width="1.3" stroke-linejoin="round" />
+          <path d="M 22.2 32.5 L 26.4 32.5" stroke="#C45A28" stroke-width="1.5" stroke-linecap="round" />
+          <path d="M 7.5 22.5 C 8 29, 17 31, 29.5 24.5 L 28 21.5 C 18 26.5, 11.5 25.5, 10 21.5 Z" fill="#657232" stroke="${ink}" stroke-width="1.45" stroke-linejoin="round" />
+          <path d="M 9.5 24.5 Q 18.5 28.5 28 23.2" fill="none" stroke="#D8A648" stroke-width="1.05" stroke-linecap="round" />
         `;
       } else if (hwId === 'head_scarf') {
         overlay = `
